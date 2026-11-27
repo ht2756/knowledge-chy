@@ -1,0 +1,5 @@
+.venv/
+data/*.xlsx
+data/*.parquet
+__pycache__/
+*.pyc
