@@ -846,7 +846,7 @@ draft → reviewed → signed → issued
 | 数据库 | PostgreSQL 16 | JSONB、数组、pg_trgm |
 | 检索 | pg_trgm + 中文分词 | 首版不用 pgvector |
 | 数据管线 | pandas + Typer CLI | |
-| 前端 | Vue 3 + Element Plus | 若前端人力不足，可先 Jinja2 + HTMX |
+| 前端 | **Vue 3 + Element Plus**（已确认） | 内网后台系统 |
 | LLM | **私有化部署**，OpenAI 兼容 | 数据不出内网 |
 | LLM 网关 | 独立模块 | 字段白名单、脱敏、出网审计、prompt/响应留痕 |
 | 报告 | docxtpl + LibreOffice（独立 worker） | 内置中文字体，独立 profile |
@@ -874,6 +874,8 @@ draft → reviewed → signed → issued
 ```
 
 依赖方向：`pipeline → core`，`app → core`，`core` 不依赖二者。
+
+> **项目重点在中段核心**：`core/engine`（规则 DSL 求值）+ `core/aggregation`（三层聚合）是整个系统的价值所在，优先级高于界面与外围功能。界面只做「录入 → 看结论 → 下报告」三段，不做过度设计。
 
 ---
 
