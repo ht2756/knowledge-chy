@@ -28,6 +28,14 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 PBKDF2_ITERATIONS = 260_000
 
 
+@pytest.fixture(autouse=True)
+def explicit_test_environment(monkeypatch):
+    monkeypatch.setenv("APP_ENV", "test")
+    app_config.get_settings.cache_clear()
+    yield
+    app_config.get_settings.cache_clear()
+
+
 def make_password_hash(password: str, *, salt_seed: str | None = None) -> str:
     """Create a PBKDF2-SHA256 hash compatible with app.services.auth."""
     seed = salt_seed or f"wave04-test:{uuid4().hex}"
@@ -73,7 +81,7 @@ def run_alembic(url: str, action: str, revision: str) -> subprocess.CompletedPro
 
 @pytest.fixture(scope="module")
 def isolated_pg() -> Iterator[tuple[Engine, str]]:
-    """Spin up an ephemeral PG16 container upgraded to 0007_wave04_s6_s7."""
+    """Spin up an ephemeral PG16 container upgraded to the review migration."""
     if (
         not shutil.which("docker")
         or subprocess.run(
@@ -107,7 +115,7 @@ def isolated_pg() -> Iterator[tuple[Engine, str]]:
             run_alembic(url, "upgrade", "head")
             with eng.connect() as conn:
                 rev = conn.scalar(text("SELECT version_num FROM alembic_version"))
-                assert rev == "0007_wave04_s6_s7"
+                assert rev == "0008_wave04_review_fixes"
             yield eng, url
         finally:
             eng.dispose()
@@ -120,6 +128,7 @@ def reset_runtime_caches(monkeypatch: pytest.MonkeyPatch) -> Iterator[Callable[.
     """Helper fixture to override env vars and cleanly restore Settings/Engine caches."""
 
     def _apply(**env_overrides: str | None) -> None:
+        monkeypatch.setenv("APP_ENV", "test")
         for k, v in env_overrides.items():
             if v is None:
                 monkeypatch.delenv(k, raising=False)
@@ -429,7 +438,7 @@ def seed_s7_environment(conn: Connection) -> dict[str, Any]:
                 (
                     'cl_272_4_5_1', '京建发〔2010〕272号', '4.5.1', 'L2',
                     '外墙面砖空鼓、开裂、脱落达到规定比例的，可申请使用维修资金。', '正文',
-                    4, 4, true, true, 'verified'
+                    4, 4, true, false, 'verified'
                 ),
                 (
                     'cl_272_unverified', '京建发〔2010〕272号', '4.9.9', 'L2',
@@ -439,7 +448,7 @@ def seed_s7_environment(conn: Connection) -> dict[str, Any]:
                 (
                     'cl_272_expl', '京建发〔2010〕272号', '4.5.2', 'L2',
                     '此条为条文说明内容，不得作为报告正文依据。', '条文说明',
-                    4, 4, true, true, 'verified'
+                    4, 4, true, false, 'verified'
                 ),
                 (
                     'cl_637_2015_old', 'DB11/ 637-2015', '5.1.1', 'L2',
@@ -450,6 +459,9 @@ def seed_s7_environment(conn: Connection) -> dict[str, Any]:
             """
         )
     )
+
+    from tests.wave04.review_fixture import install_synthetic_clause_reviews
+    install_synthetic_clause_reviews(conn, {"cl_272_4_5_1"})
 
     payload_a = [
         {"col_letter": "A", "header": "唯一标记", "value": "FORBIDDEN_UCODE_A"},
@@ -596,6 +608,9 @@ def create_case_turn_with_facts(
             {"bid": building_id, "pid": publish_id, "tracks": tracks, "fv": fact_version, "wf": workflow_version},
         )
     )
+    from app.repo.case_repo import get_active_editions_for_tracks
+    conn.execute(text("UPDATE assessment_case SET selected_editions=CAST(:editions AS JSONB) WHERE case_id=:cid"),
+                 {"cid": case_id, "editions": json.dumps(get_active_editions_for_tracks(conn, tracks), default=str)})
     conv_id = int(
         conn.scalar(
             text("INSERT INTO conversation (case_id, created_by) VALUES (:cid, 'w04_s7') RETURNING conversation_id"),
@@ -661,7 +676,9 @@ def create_case_turn_with_facts(
                 "cid": case_id,
                 "pid": publish_id,
                 "fv": fact_version,
-                "rjson": json.dumps({"intent": "recurrence_check", "emergency_active": False}),
+                "rjson": json.dumps({"case_id": case_id, "conversation_id": conv_id,
+                    "message_id": msg_id, "fact_version": fact_version, "status": "asking",
+                    "answer": "合成测试事实确认快照", "intent": "recurrence_check", "emergency_active": False}),
             },
         )
     )

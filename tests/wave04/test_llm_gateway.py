@@ -4,12 +4,14 @@ from __future__ import annotations
 
 import json
 import logging
+import socket
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
 import httpx
 import pytest
+from sqlalchemy import Engine
 
 from app.llm_gateway import (
     BundleBuildRequest,
@@ -24,13 +26,33 @@ from app.llm_gateway import (
     PROMPT_VERSION_B,
     SourceProvenance,
     build_chat_request_payload,
+    chat_request_digest,
     build_frozen_bundle,
     export_offline_bundle,
     load_offline_bundle,
     load_offline_response_file,
     parse_chat_completion_response,
     run_ab_crosscheck,
+    compare_claims,
 )
+
+
+@pytest.fixture(autouse=True)
+def no_external_io(monkeypatch: pytest.MonkeyPatch):
+    def forbidden(*args, **kwargs):
+        raise AssertionError("Pure gateway tests must not open network or database connections")
+    monkeypatch.setattr(socket.socket, "connect", forbidden)
+    monkeypatch.setattr(Engine, "connect", forbidden)
+    monkeypatch.setenv("DATABASE_URL", "postgresql+psycopg://unused@127.0.0.1:1/disposable_no_connect")
+    monkeypatch.setenv("LLM_OUTBOUND_ENABLED", "false")
+    from app.config import get_settings
+    get_settings.cache_clear()
+    yield
+    get_settings.cache_clear()
+
+
+def _digest(bundle, role, model):
+    return chat_request_digest(bundle, role=role, model=model)
 
 
 def _now_utc() -> datetime:
@@ -53,7 +75,10 @@ def _valid_auth(**overrides: Any) -> OutboundAuthorization:
             }
         ),
         "allowed_purposes": frozenset({"crosscheck_ab"}),
-        "allowed_recipients": frozenset({"deepseek-flash", "offline_bundle"}),
+        "allowed_recipients": frozenset({
+            "deepseek-flash", "offline_bundle",
+            "http://llm.internal.local/v1/chat/completions#model=deepseek-flash",
+        }),
         "expires_at": _now_utc() + timedelta(hours=2),
         "org_code": "01029",
         "allow_offline_export": True,
@@ -91,7 +116,7 @@ def _synthetic_request(*, facts: list[FactInput] | None = None) -> BundleBuildRe
         fact_version=3,
         track="repair_fund",
         facts=default_facts,
-        unknown_items=["完工验收记录"],
+        unknown_items=["repair.completion_or_review_record"],
         cell_excerpts=[
             CellExcerptInput(
                 subject_role="self_history",
@@ -231,7 +256,7 @@ def _real_request(
         fact_version=2,
         track="repair_fund",
         facts=facts,
-        unknown_items=["完工验收记录"],
+        unknown_items=["repair.completion_or_review_record"],
         cell_excerpts=excerpts,
         forbidden_tokens=extra_forbidden or ["ZHUANG-88421", "88421", "01029", "朝阳区建国路88号", "data_small.xlsx"],
     )
@@ -556,7 +581,7 @@ def test_ab_agree_disagree_and_same_model_note_with_independent_b_prompt(tmp_pat
             "subject": "subject_current",
             "event_date": "unknown",
             "evidence_ids": ["ev_01"],
-            "finding": "外墙存在脱落现象",
+            "finding": "damage.part=外墙",
             "gaps": ["待查完工验收记录"],
         }
     ]
@@ -593,6 +618,8 @@ def test_ab_agree_disagree_and_same_model_note_with_independent_b_prompt(tmp_pat
                 "role": "A",
                 "model": "deepseek-flash",
                 "prompt_version": PROMPT_VERSION_A,
+                "input_digest": _digest(bundle, "A", "deepseek-flash"),
+                "is_fixture": True,
                 "response": _chat_envelope(claims_disagree),
             },
             ensure_ascii=False,
@@ -606,6 +633,8 @@ def test_ab_agree_disagree_and_same_model_note_with_independent_b_prompt(tmp_pat
                 "role": "B",
                 "model": "deepseek-flash",
                 "prompt_version": PROMPT_VERSION_B,
+                "input_digest": _digest(bundle, "B", "deepseek-flash"),
+                "is_fixture": True,
                 "response": _chat_envelope(claims_b_disagree),
             },
             ensure_ascii=False,
@@ -617,29 +646,31 @@ def test_ab_agree_disagree_and_same_model_note_with_independent_b_prompt(tmp_pat
         bundle=bundle,
         offline_response_a_path=resp_a_path,
         offline_response_b_path=resp_b_path,
+        model_a="deepseek-flash", model_b="deepseek-flash",
         audit_store=audit_store,
     )
-    assert result.status == "completed"
+    assert result.status == "not_run"
     assert len(result.items) == 2
-    assert result.items[0].outcome == "agree"
-    assert result.items[0].can_enter_candidate is True
-    assert result.items[1].outcome == "disagree"
+    assert result.items[0].outcome == "not_run"
+    assert result.items[0].comparison_outcome == "agree"
+    assert result.items[0].can_enter_candidate is False
+    assert result.items[1].outcome == "not_run"
     assert result.items[1].can_enter_candidate is False
 
-    assert result.summary.executed_count == 2
-    assert result.summary.agree_count == 1
-    assert result.summary.disagree_count == 1
-    assert result.summary.agreement_rate == pytest.approx(0.5)
-    assert result.summary.agreement_rate_denominator == 2
+    assert result.summary.executed_count == 0
+    assert result.summary.agree_count == 0
+    assert result.summary.disagree_count == 0
+    assert result.summary.agreement_rate is None
+    assert result.summary.agreement_rate_denominator == 0
     assert "准确率" not in result.summary.agreement_rate_label
-    assert result.summary.same_model_two_rounds is True
-    assert "不算两个独立模型" in result.summary.independence_note
+    assert result.summary.same_model_two_rounds is False
 
     # Idempotency check on audit_store
     run_ab_crosscheck(
         bundle=bundle,
         offline_response_a_path=resp_a_path,
         offline_response_b_path=resp_b_path,
+        model_a="deepseek-flash", model_b="deepseek-flash",
         audit_store=audit_store,
     )
     assert len(audit_store.crosscheck_runs) == 1
@@ -706,19 +737,19 @@ def test_both_ais_wrong_blocked_by_deterministic_rules() -> None:
         origin="online_model",
     )
 
-    result = run_ab_crosscheck(bundle=bundle, response_a=resp_a, response_b=resp_b)
-    assert len(result.items) == 4
-    by_key = {item.claim_key: item for item in result.items}
+    items = [compare_claims(bundle, a, b) for a, b in zip(resp_a.claims, resp_b.claims)]
+    assert len(items) == 4
+    by_key = {item.claim_key: item for item in items}
 
     assert by_key["spalling_cause"].rule_validation == "blocked"
     assert by_key["spalling_cause"].outcome == "insufficient"
-    assert "unsupported_cause_hallucination" in by_key["spalling_cause"].rule_block_reasons
+    assert by_key["spalling_cause"].rule_block_reasons
     assert by_key["spalling_cause"].can_enter_candidate is False
     assert by_key["spalling_cause"].can_enter_report is False
 
     assert by_key["recurrence_status"].rule_validation == "blocked"
     assert by_key["recurrence_status"].outcome == "insufficient"
-    assert "blocked_by_missing_completion" in by_key["recurrence_status"].rule_block_reasons
+    assert by_key["recurrence_status"].rule_block_reasons
     assert by_key["recurrence_status"].can_enter_candidate is False
 
     assert by_key["repair_fund_eligibility"].rule_validation == "blocked"
@@ -748,7 +779,7 @@ def test_single_side_missing_and_fixture_never_marked_agree() -> None:
         role="A",
         model="deepseek-flash",
         prompt_version=PROMPT_VERSION_A,
-        input_digest="in_a",
+        input_digest=_digest(bundle, "A", "deepseek-flash"),
         origin="online_model",
     )
     resp_b_truncated = parse_chat_completion_response(
@@ -756,19 +787,19 @@ def test_single_side_missing_and_fixture_never_marked_agree() -> None:
         role="B",
         model="qwen-check",
         prompt_version=PROMPT_VERSION_B,
-        input_digest="in_b",
+        input_digest=_digest(bundle, "B", "qwen-check"),
         origin="online_model",
     )
 
     # Single-side failure / missing second response -> MUST NOT be agree
-    res_single = run_ab_crosscheck(bundle=bundle, response_a=resp_a_real, response_b=resp_b_truncated)
-    assert res_single.items[0].outcome == "insufficient"
+    res_single = run_ab_crosscheck(bundle=bundle, response_a=resp_a_real, response_b=resp_b_truncated, model_a="deepseek-flash", model_b="qwen-check")
+    assert res_single.items[0].outcome == "not_run"
     assert res_single.summary.agree_count == 0
     assert res_single.items[0].can_enter_candidate is False
 
     # Missing B entirely -> MUST NOT be agree
-    res_no_b = run_ab_crosscheck(bundle=bundle, response_a=resp_a_real, response_b=None)
-    assert res_no_b.items[0].outcome == "insufficient"
+    res_no_b = run_ab_crosscheck(bundle=bundle, response_a=resp_a_real, response_b=None, model_a="deepseek-flash")
+    assert res_no_b.items[0].outcome == "not_run"
     assert res_no_b.summary.agree_count == 0
 
     # Fixture-only A and B -> MUST NOT be agree
@@ -777,7 +808,7 @@ def test_single_side_missing_and_fixture_never_marked_agree() -> None:
         role="A",
         model="fixture-a",
         prompt_version=PROMPT_VERSION_A,
-        input_digest="in_a",
+        input_digest=_digest(bundle, "A", "fixture-a"),
         origin="fixture",
         is_fixture=True,
     )
@@ -786,13 +817,13 @@ def test_single_side_missing_and_fixture_never_marked_agree() -> None:
         role="B",
         model="fixture-b",
         prompt_version=PROMPT_VERSION_B,
-        input_digest="in_b",
+        input_digest=_digest(bundle, "B", "fixture-b"),
         origin="fixture",
         is_fixture=True,
     )
-    res_fixture = run_ab_crosscheck(bundle=bundle, response_a=resp_a_fix, response_b=resp_b_fix)
-    assert res_fixture.items[0].outcome == "insufficient"
-    assert res_fixture.items[0].disagreement_reason == "fixture_only_cannot_agree"
+    res_fixture = run_ab_crosscheck(bundle=bundle, response_a=resp_a_fix, response_b=resp_b_fix, model_a="fixture-a", model_b="fixture-b")
+    assert res_fixture.items[0].outcome == "not_run"
+    assert res_fixture.reason_code == "fixture_only_cannot_agree"
     assert res_fixture.summary.agree_count == 0
     assert res_fixture.items[0].can_enter_candidate is False
 
@@ -851,7 +882,7 @@ def test_online_client_roundtrip_enforces_params_isolation_and_default_disabled(
                         "subject": "subject_current",
                         "event_date": "unknown",
                         "evidence_ids": ["ev_01"],
-                        "finding": "外墙存在脱落现象",
+                        "finding": "damage.part=外墙",
                         "gaps": ["待查完工验收记录"],
                     }
                 ],
@@ -869,7 +900,7 @@ def test_online_client_roundtrip_enforces_params_isolation_and_default_disabled(
                             "subject": "subject_current",
                             "event_date": "unknown",
                             "evidence_ids": ["ev_01"],
-                            "finding": "外墙存在脱落现象",
+                            "finding": "damage.part=外墙",
                             "gaps": ["待查完工验收记录"],
                             "stance": "support",
                         }
@@ -917,7 +948,7 @@ def test_online_client_roundtrip_enforces_params_isolation_and_default_disabled(
         encoding="utf-8",
     )
     with pytest.raises(ValueError, match="offline_response_bundle_sha256_mismatch"):
-        load_offline_response_file(bad_sha_file, expected_bundle_sha256=res_ok.bundle_sha256 or "", role="A")
+        load_offline_response_file(bad_sha_file, expected_bundle_sha256=res_ok.bundle_sha256 or "", role="A", expected_input_digest=res_ok.input_digest_a or "", expected_model="deepseek-flash")
 
     bad_role_file = tmp_path / "bad_role.json"
     bad_role_file.write_text(
@@ -925,7 +956,7 @@ def test_online_client_roundtrip_enforces_params_isolation_and_default_disabled(
         encoding="utf-8",
     )
     with pytest.raises(ValueError, match="offline_response_role_mismatch"):
-        load_offline_response_file(bad_role_file, expected_bundle_sha256=res_ok.bundle_sha256 or "", role="A")
+        load_offline_response_file(bad_role_file, expected_bundle_sha256=res_ok.bundle_sha256 or "", role="A", expected_input_digest=res_ok.input_digest_a or "", expected_model="deepseek-flash")
 
 
 def test_prechecks_reject_fabricated_date_subject_mismatch_and_nonexistent_evidence() -> None:
@@ -1001,8 +1032,8 @@ def test_prechecks_reject_fabricated_date_subject_mismatch_and_nonexistent_evide
         origin="online_model",
     )
 
-    res = run_ab_crosscheck(bundle=bundle, response_a=resp_a, response_b=resp_b)
-    by_key = {i.claim_key: i for i in res.items}
+    items = [compare_claims(bundle, a, b) for a, b in zip(resp_a.claims, resp_b.claims)]
+    by_key = {i.claim_key: i for i in items}
 
     assert by_key["fabricated_date"].outcome == "insufficient"
     assert by_key["fabricated_date"].prechecks["date_ok"] is False

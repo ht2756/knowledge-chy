@@ -32,6 +32,33 @@ _EXPLICIT_NAMED_BUILDING_RE = re.compile(
 )
 _COMPARE_CONFIRM_RE = re.compile(r"对比参考|比较参考|作对比|只读参考|仅作参考|参照对比|横向对比")
 _NEW_CASE_CONFIRM_RE = re.compile(r"新建(?:.*评估|.*事项|.*档案)?|另起(?:事项|评估)|单独建档|切换(?:到|评估)")
+_QUOTED_CHOICE_RE = re.compile(r'[‘“「『"\'][^’”」』"\']*[’”」』"\']')
+_DENIED_CHOICE_RE = re.compile(r"不要|不是|不想|不必|不用|不能|并非|别|拒绝|取消|不作为|不作|不新建")
+
+
+def _confirmed_building_modes(raw: str) -> tuple[bool, bool]:
+    """Only affirmative commands resolve a choice; quotations/descriptions do not."""
+    unquoted = _QUOTED_CHOICE_RE.sub("", raw)
+    compare = new_case = False
+    for clause in re.split(r"[，,。；;！？!?\n]", unquoted):
+        clause = re.sub(r"\s+", "", clause).strip()
+        if not clause or _DENIED_CHOICE_RE.search(clause):
+            continue
+        if re.fullmatch(
+            r"(?:请|确认|我选择|选择)?(?:把|将)?(?:隔壁|旁边|邻楼)?"
+            r"(?:[A-Za-z0-9一二三四五六七八九十]+[#号]?[栋幢座楼])?"
+            r"(?:仅|只)?(?:作为|作|用作)?(?:对比参考|比较参考|只读参考|仅作参考|参照对比|横向对比)",
+            clause,
+        ):
+            compare = True
+        if re.fullmatch(
+            r"(?:请|确认|我选择|选择)?(?:为|给)?(?:隔壁|旁边|邻楼)?"
+            r"(?:[A-Za-z0-9一二三四五六七八九十]+[#号]?[栋幢座楼])?"
+            r"(?:新建(?:该楼|独立)?(?:评估事项|评估档案|事项)|另起(?:事项|评估)|单独建档)",
+            clause,
+        ):
+            new_case = True
+    return compare, new_case
 
 
 def is_old_standard_request(text: str, intent: str) -> bool:
@@ -129,8 +156,7 @@ def detect_building_switch_intent(
     cur_tags = _extract_explicit_building_tags(current_building_label)
 
     # Check explicit clarification choice first
-    has_compare = bool(_COMPARE_CONFIRM_RE.search(raw))
-    has_new = bool(_NEW_CASE_CONFIRM_RE.search(raw))
+    has_compare, has_new = _confirmed_building_modes(raw)
 
     mentioned: str | None = None
     m_other = _OTHER_BUILDING_CONTEXT_RE.search(raw)
@@ -161,7 +187,7 @@ def detect_building_switch_intent(
         if named and (cur_tags or len(named) >= 2 or "也有" in raw or "换" in raw or has_new or has_compare):
             mentioned = named[-1]
 
-    if not mentioned and not has_compare and not (has_new and "楼" in raw):
+    if not mentioned and not (_COMPARE_CONFIRM_RE.search(raw) or _NEW_CASE_CONFIRM_RE.search(raw)):
         return BuildingSwitchDetection(detected=False, needs_clarification=False)
 
     if has_compare and not has_new:

@@ -22,6 +22,8 @@ dist/
 # Web
 web/node_modules/
 web/dist/
+web2/node_modules/
+web2/dist/
 
 # Local data: raw workbooks, standards PDFs, client report samples, OCR output
 data/

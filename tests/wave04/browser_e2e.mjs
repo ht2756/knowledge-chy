@@ -2,6 +2,8 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
+import { isCreatedRevisionReady, validateCreatedRevision } from '../../web/tests/revisionAssertions.mjs';
+import { createSseFaultProxy } from '../../web/tests/sseFaultProxy.mjs';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('/Users/huangtao/.npm-global/lib/node_modules/@playwright/cli/node_modules/playwright');
@@ -58,6 +60,7 @@ async function downloadReportViaButton(page, testId, destPath, expectedPrefix = 
 }
 
 async function answerTierQuestionIfPresent(page, qid, optionLabel) {
+  await page.locator('[data-testid="case-workspace"][data-state-ready="true"]').waitFor({ state: 'visible' });
   const btn = page.locator(`[data-testid="answer-${qid}-${optionLabel}"]`);
   if ((await btn.count()) > 0) {
     const beforeTxt = await page.locator('[data-testid="fact-version-tag"]').innerText();
@@ -70,36 +73,51 @@ async function answerTierQuestionIfPresent(page, qid, optionLabel) {
       beforeTxt,
       { timeout: 10000 }
     );
+    await page.locator('[data-testid="case-workspace"][data-state-ready="true"]').waitFor({ state: 'visible' });
     return true;
   }
   return false;
 }
 
-async function waitForRevisionReady(page, timeoutMs = 45000) {
+async function waitForRevisionReady(page, revision, timeoutMs = 45000) {
   await page.locator('[data-testid="render-status-tag"]').waitFor({ state: 'visible', timeout: 15000 });
   await page.waitForFunction(
-    () => {
-      const el = document.querySelector('[data-testid="render-status-tag"]');
-      const pdfBtn = document.querySelector('[data-testid="download-pdf-btn"]');
-      const docxBtn = document.querySelector('[data-testid="download-docx-btn"]');
-      return (
-        el &&
-        el.textContent &&
-        el.textContent.includes('ready') &&
-        pdfBtn &&
-        !pdfBtn.disabled &&
-        docxBtn &&
-        !docxBtn.disabled
-      );
-    },
+    isCreatedRevisionReady,
+    { revisionId: revision.revision_id, revisionNo: revision.revision_no },
     { timeout: timeoutMs }
   );
+}
+
+async function freezeAndWaitForNewRevision(page, caseId, previous = null) {
+  const diagnostic = { case_id: caseId, previous_revision_id: previous?.revision_id ?? null };
+  try {
+    const [response] = await Promise.all([
+      page.waitForResponse((res) => res.request().method() === 'POST' &&
+        new URL(res.url()).pathname === `/api/v1/cases/${caseId}/report-revisions`),
+      page.locator('[data-testid="freeze-revision-btn"]').click(),
+    ]);
+    diagnostic.request = response.request().postDataJSON();
+    diagnostic.response_status = response.status();
+    diagnostic.response = await response.json();
+    const revision = diagnostic.response;
+    validateCreatedRevision({ status: response.status(), request: diagnostic.request, revision, caseId, previous });
+    await waitForRevisionReady(page, revision);
+    return revision;
+  } catch (error) {
+    diagnostic.error = String(error);
+    diagnostic.selected_revision_id = await page.locator('[data-testid="render-status-tag"]')
+      .getAttribute('data-revision-id', { timeout: 1000 }).catch(() => null);
+    diagnostic.screenshot = await shot(page, `freeze_failed_case_${caseId}.png`).catch(() => null);
+    fs.writeFileSync(path.join(ARTIFACT_DIR, `freeze_failed_case_${caseId}.json`), JSON.stringify(diagnostic, null, 2));
+    throw error;
+  }
 }
 
 async function main() {
   const consoleErrors = [];
   const pageErrors = [];
   const unexpectedHttpErrors = [];
+  const intentionalOffline = new WeakSet();
   let loggedIn = false;
 
   const browser = await chromium.launch({
@@ -112,11 +130,14 @@ async function main() {
     acceptDownloads: true,
   });
   const page = await context.newPage();
+  const sseProxy = await createSseFaultProxy(BASE_URL);
 
   const attachListeners = (p) => {
     p.on('console', (msg) => {
       if (msg.type() === 'error') {
         const txt = msg.text();
+        if (intentionalOffline.has(p) && msg.location().url.startsWith(sseProxy.origin) &&
+          (txt.includes('net::ERR_') || txt.includes('503'))) return;
         if (!txt.startsWith('Failed to load resource: the server responded with a status of')) {
           consoleErrors.push(txt);
         }
@@ -128,6 +149,7 @@ async function main() {
     p.on('response', (res) => {
       const status = res.status();
       const url = res.url();
+      if (intentionalOffline.has(p) && url.startsWith(sseProxy.origin) && status === 503) return;
       if (status >= 500) {
         unexpectedHttpErrors.push(`${status} ${url}`);
       } else if (status >= 400) {
@@ -215,15 +237,27 @@ async function main() {
     // 3. Multi-window SSE connection: open Window 2 on the same Case A
     const page2 = await context.newPage();
     attachListeners(page2);
+    await page2.addInitScript((origin) => {
+      const NativeEventSource = window.EventSource;
+      window.EventSource = class extends NativeEventSource {
+        constructor(url, options) {
+          const parsed = new URL(url, location.href);
+          super(/^\/api\/v1\/cases\/\d+\/events$/.test(parsed.pathname)
+            ? `${origin}${parsed.pathname}${parsed.search}` : url, options);
+        }
+      };
+    }, sseProxy.origin);
     await page2.goto(caseAUrl, { waitUntil: 'networkidle' });
     await page.locator('[data-testid="sse-status-tag"]').waitFor({ state: 'visible' });
     await page2.locator('[data-testid="sse-status-tag"]').waitFor({ state: 'visible' });
     await page.waitForFunction(
       () => document.querySelector('[data-testid="sse-status-tag"]')?.textContent?.includes('SSE 实时同步'),
+      null,
       { timeout: 15000 }
     );
     await page2.waitForFunction(
       () => document.querySelector('[data-testid="sse-status-tag"]')?.textContent?.includes('SSE 实时同步'),
+      null,
       { timeout: 15000 }
     );
 
@@ -305,8 +339,7 @@ async function main() {
     const revStatusTxt = await page.locator('[data-testid="review-status-tag"]').innerText();
     assert(revStatusTxt.includes('unreviewed'), `Expected unreviewed tag, got ${revStatusTxt}`);
 
-    await page.locator('[data-testid="freeze-revision-btn"]').click();
-    await waitForRevisionReady(page);
+    const revision1 = await freezeAndWaitForNewRevision(page, caseAId);
 
     const rev1ShaText = await page.locator('[data-testid="pdf-sha256"]').innerText();
     const rev1Sha = rev1ShaText.replace('PDF SHA-256:', '').trim();
@@ -330,11 +363,16 @@ async function main() {
     const fvAfterReload = (await page.locator('[data-testid="fact-version-tag"]').innerText()).trim();
     assert(fvAfterReload === fvBeforeCorrection, `Expected ${fvBeforeCorrection} after reload, got ${fvAfterReload}`);
 
-    // Simulate Window 2 brief offline -> reconnect while Window 1 corrects fact
-    await page2.evaluate(() => {
-      // Force reload/reconnect scenario on page2 after Window 1 updates
-      window.__w04_marker = 'alive';
-    });
+    // Close Window 2's actual SSE transport; offline emulation alone leaves
+    // established Chromium SSE sockets alive and does not test reconnection.
+    assert(sseProxy.connections > 0, 'Window 2 must have a live SSE transport before disconnect');
+    const attemptsBeforeDisconnect = sseProxy.attempts.length;
+    intentionalOffline.add(page2);
+    sseProxy.disconnect();
+    await page2.waitForFunction(
+      () => document.querySelector('[data-testid="sse-status-tag"]')?.textContent?.includes('重连中'),
+      null, { timeout: 15000 }
+    );
     const editBtn = page.locator('[data-testid="edit-fact-q_completion_or_review_record-无完工/复查记录"]');
     await editBtn.waitFor({ state: 'visible' });
     await editBtn.click();
@@ -347,11 +385,16 @@ async function main() {
       { timeout: 10000 }
     );
     const fvAfterCorrection = (await page.locator('[data-testid="fact-version-tag"]').innerText()).trim();
+    await page.locator('[data-testid="case-workspace"][data-state-ready="true"]').waitFor({ state: 'visible' });
+    sseProxy.resume();
     await page2.waitForFunction(
       (expected) => document.querySelector('[data-testid="fact-version-tag"]')?.textContent?.trim() === expected,
       fvAfterCorrection,
       { timeout: 15000 }
     );
+    assert(sseProxy.attempts.slice(attemptsBeforeDisconnect).some((attempt) => !attempt.blocked && attempt.cursor),
+      'SSE reconnect must establish a new transport with its last event cursor');
+    intentionalOffline.delete(page2);
     // Test Window 2 reload (reconnecting EventSource with fresh snapshot) retains exact state
     await page2.reload({ waitUntil: 'networkidle' });
     await page2.waitForFunction(
@@ -391,8 +434,7 @@ async function main() {
       page.waitForURL(new RegExp(`/cases/${caseAId}/report`)),
       page.locator('[data-testid="go-report-btn"]').click(),
     ]);
-    await page.locator('[data-testid="freeze-revision-btn"]').click();
-    await waitForRevisionReady(page);
+    const revision2 = await freezeAndWaitForNewRevision(page, caseAId, revision1);
     await page.locator('[data-testid="section-neighbor-references"]').waitFor({ state: 'visible' });
     assert((await page.locator('[data-testid="report-emergency-banner"]').count()) === 0, 'Rev 2 must NOT show emergency banner');
     const rev2ShaText = await page.locator('[data-testid="pdf-sha256"]').innerText();
@@ -421,8 +463,7 @@ async function main() {
       page.waitForURL(new RegExp(`/cases/${caseAId}/report`)),
       page.locator('[data-testid="go-report-btn"]').click(),
     ]);
-    await page.locator('[data-testid="freeze-revision-btn"]').click();
-    await waitForRevisionReady(page);
+    const revision3 = await freezeAndWaitForNewRevision(page, caseAId, revision2);
 
     await page.locator('[data-testid="report-emergency-banner"]').waitFor({ state: 'visible' });
     const rev3ShaText = await page.locator('[data-testid="pdf-sha256"]').innerText();
@@ -461,6 +502,46 @@ async function main() {
     assert(unmatchedCaseId && unmatchedCaseId !== caseAId, 'Unmatched case creation failed');
     screenshots.push(await shot(page, '09_unmatched_building_case.png'));
 
+    // 11. Neighbor "new case" enters a separate selection step and preserves A facts.
+    await page.goto(caseAUrl, { waitUntil: 'networkidle' });
+    const beforeNeighbor = await (await context.request.get(`${BASE_URL}/api/v1/cases/${caseAId}`)).json();
+    await page.locator('[data-testid="message-input"] input, input[data-testid="message-input"]').first().fill('隔壁B楼也有裂缝');
+    await page.locator('[data-testid="send-message-btn"]').click();
+    await page.locator('[data-testid="building-clarification-card"]').waitFor({ state: 'visible' });
+    const unexpectedNeighborWrites = [];
+    const collectNeighborWrites = (req) => {
+      if (req.method() === 'POST' && /\/api\/v1\/(cases|conversations)(\/|$)/.test(new URL(req.url()).pathname)) {
+        unexpectedNeighborWrites.push(req.url());
+      }
+    };
+    page.on('request', collectNeighborWrites);
+    await page.locator('[data-testid="clarify-new-case-btn"]').click();
+    await page.waitForURL(/\/buildings\?.*newCase=1/);
+    await page.locator('[data-testid="independent-case-step"]').waitFor({ state: 'visible' });
+    page.off('request', collectNeighborWrites);
+    assert(unexpectedNeighborWrites.length === 0, 'New-case navigation must not write A or pretend to create B');
+    await page.locator('[data-testid^="building-item-"]').first().waitFor({ state: 'visible' });
+    const candidate = page.locator('[data-testid^="building-item-"]');
+    const candidateIds = await candidate.evaluateAll((elements) => elements.map((el) => el.dataset.testid.replace('building-item-', '')));
+    const buildingBId = candidateIds.find((id) => id !== String(beforeNeighbor.building_id));
+    assert(buildingBId, 'Independent creation requires another authorized building');
+    await page.locator(`[data-testid="building-item-${buildingBId}"]`).click();
+    const [newCaseResponse] = await Promise.all([
+      page.waitForResponse((res) => res.request().method() === 'POST' && new URL(res.url()).pathname === '/api/v1/cases'),
+      page.locator('[data-testid="start-case-btn"]').click(),
+    ]);
+    assert(newCaseResponse.ok(), `Independent creation failed: ${newCaseResponse.status()}`);
+    const independentCase = await newCaseResponse.json();
+    assert(String(independentCase.case_id) !== String(caseAId), 'Independent case reused A');
+    await page.waitForURL(`**/cases/${independentCase.case_id}`);
+    const afterNeighbor = await (await context.request.get(`${BASE_URL}/api/v1/cases/${caseAId}`)).json();
+    const newCaseDetail = await (await context.request.get(`${BASE_URL}/api/v1/cases/${independentCase.case_id}`)).json();
+    assert(afterNeighbor.fact_version === beforeNeighbor.fact_version &&
+      JSON.stringify(afterNeighbor.facts) === JSON.stringify(beforeNeighbor.facts), 'Independent creation changed A facts');
+    assert(String(newCaseDetail.building_id) === buildingBId && newCaseDetail.facts.length === 0,
+      'Independent B must have its own identity and must not inherit A facts');
+    screenshots.push(await shot(page, '10_neighbor_independent_case.png'));
+
     await page2.close();
 
     assert(consoleErrors.length === 0, `Browser console errors: ${consoleErrors.join(' | ')}`);
@@ -471,6 +552,9 @@ async function main() {
       status: 'ok',
       case_a_id: Number(caseAId),
       unmatched_case_id: Number(unmatchedCaseId),
+      independent_neighbor_case_id: independentCase.case_id,
+      created_revision_ids: [revision1.revision_id, revision2.revision_id, revision3.revision_id],
+      sse_reconnect_attempts: sseProxy.attempts,
       rev1_pdf: rev1PdfInfo,
       rev1_redownload_pdf: rev1Redownload,
       rev1_docx: rev1DocxInfo,
@@ -483,8 +567,16 @@ async function main() {
     };
     fs.writeFileSync(path.join(ARTIFACT_DIR, 'wave04_browser_summary.json'), JSON.stringify(summary, null, 2));
     console.log(JSON.stringify(summary));
+  } catch (error) {
+    await shot(page, 'browser_failure.png').catch(() => {});
+    fs.writeFileSync(path.join(ARTIFACT_DIR, 'browser_failure.json'), JSON.stringify({
+      error: String(error), url: page.url(), consoleErrors, pageErrors, unexpectedHttpErrors,
+      sse_attempts: sseProxy.attempts,
+    }, null, 2));
+    throw error;
   } finally {
     await browser.close();
+    await sseProxy.close();
   }
 }
 

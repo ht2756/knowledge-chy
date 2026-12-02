@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
+import { isCreatedRevisionReady, validateCreatedRevision } from '../../web/tests/revisionAssertions.mjs';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('/Users/huangtao/.npm-global/lib/node_modules/@playwright/cli/node_modules/playwright');
@@ -44,6 +45,38 @@ async function downloadReportPdfViaButton(page, destPath) {
     bytes: buf.length,
     sha256: crypto.createHash('sha256').update(buf).digest('hex'),
   };
+}
+
+async function freezeRevision(page, caseId, previous = null) {
+  const diagnostic = { case_id: caseId, previous_revision_id: previous?.revision_id ?? null };
+  try {
+    const [response] = await Promise.all([
+      page.waitForResponse((res) => res.request().method() === 'POST' &&
+        new URL(res.url()).pathname === `/api/v1/cases/${caseId}/report-revisions`),
+      page.locator('[data-testid="freeze-revision-btn"]').click(),
+    ]);
+    diagnostic.request = response.request().postDataJSON();
+    diagnostic.response_status = response.status();
+    diagnostic.response = await response.json();
+    assert(response.status() === 202, `Freeze must return 202, got ${response.status()}`);
+    const revision = diagnostic.response;
+    const detailResponse = await page.request.get(`${BASE_URL}/api/v1/report-revisions/${revision.revision_id}`);
+    assert(detailResponse.ok(), `Created revision lookup failed: ${detailResponse.status()}`);
+    diagnostic.detail = await detailResponse.json();
+    validateCreatedRevision({ status: response.status(), request: diagnostic.request,
+      revision, caseId, previous, detail: diagnostic.detail });
+    return revision;
+  } catch (error) {
+    diagnostic.error = String(error);
+    diagnostic.screenshot = await shot(page, `freeze_failed_case_${caseId}.png`).catch(() => null);
+    fs.writeFileSync(path.join(ARTIFACT_DIR, `freeze_failed_case_${caseId}.json`), JSON.stringify(diagnostic, null, 2));
+    throw error;
+  }
+}
+
+async function waitForCreatedRevisionReady(page, revision, timeout = 45000) {
+  await page.waitForFunction(isCreatedRevisionReady,
+    { revisionId: revision.revision_id, revisionNo: revision.revision_no }, { timeout });
 }
 
 async function main() {
@@ -183,16 +216,8 @@ async function main() {
       page.locator('[data-testid="go-report-btn"]').click(),
     ]);
     await page.locator('[data-testid="report-disclaimer-bar"]').waitFor({ state: 'visible' });
-    await page.locator('[data-testid="freeze-revision-btn"]').click();
-    await page.locator('[data-testid="render-status-tag"]').waitFor({ state: 'visible' });
-    await page.waitForFunction(
-      () => {
-        const el = document.querySelector('[data-testid="render-status-tag"]');
-        const btn = document.querySelector('[data-testid="download-pdf-btn"]');
-        return el && el.textContent.includes('ready') && btn && !btn.disabled;
-      },
-      { timeout: 45000 }
-    );
+    const caseARevision = await freezeRevision(page, caseAId);
+    await waitForCreatedRevisionReady(page, caseARevision);
     const caseAShaText = await page.locator('[data-testid="pdf-sha256"]').innerText();
     const caseASha = caseAShaText.replace('PDF SHA-256:', '').trim();
     assert(caseASha.length === 64, `Expected 64-char SHA-256 for Case A, got: ${caseAShaText}`);
@@ -231,6 +256,7 @@ async function main() {
     });
 
     // Reload browser page and verify full state recovery
+    await page.locator('[data-testid="case-workspace"][data-state-ready="true"]').waitFor({ state: 'visible' });
     const msgCountBeforeReload = await page.locator('[data-testid="message-stream"] .msg-bubble').count();
     await page.reload({ waitUntil: 'networkidle' });
     await page.locator('[data-testid="fact-version-tag"]').waitFor({ state: 'visible' });
@@ -256,16 +282,8 @@ async function main() {
     const revStatusTxt = await page.locator('[data-testid="review-status-tag"]').innerText();
     assert(revStatusTxt.includes('unreviewed'), `Expected unreviewed tag, got ${revStatusTxt}`);
 
-    await page.locator('[data-testid="freeze-revision-btn"]').click();
-    await page.locator('[data-testid="render-status-tag"]').waitFor({ state: 'visible' });
-    await page.waitForFunction(
-      () => {
-        const el = document.querySelector('[data-testid="render-status-tag"]');
-        const btn = document.querySelector('[data-testid="download-pdf-btn"]');
-        return el && el.textContent.includes('ready') && btn && !btn.disabled;
-      },
-      { timeout: 45000 }
-    );
+    const caseBRevision1 = await freezeRevision(page, caseBId);
+    await waitForCreatedRevisionReady(page, caseBRevision1);
     const rev1ShaText = await page.locator('[data-testid="pdf-sha256"]').innerText();
     const rev1Sha = rev1ShaText.replace('PDF SHA-256:', '').trim();
     assert(rev1Sha.length === 64, `Expected 64-char SHA-256 for Case B rev1, got: ${rev1ShaText}`);
@@ -289,8 +307,9 @@ async function main() {
     ]);
 
     execFileSync('docker', ['stop', workerContainer], { stdio: 'inherit' });
+    let caseBRevision2;
     try {
-      await page.locator('[data-testid="freeze-revision-btn"]').click();
+      caseBRevision2 = await freezeRevision(page, caseBId, caseBRevision1);
       await page.locator('[data-testid="render-pending-alert"]').waitFor({ state: 'visible', timeout: 10000 });
       assert(await page.locator('[data-testid="download-pdf-btn"]').isDisabled(), 'Download must be disabled while pending');
 
@@ -316,14 +335,7 @@ async function main() {
     }
 
     await page.locator('[data-testid="retry-render-btn"]').click();
-    await page.waitForFunction(
-      () => {
-        const el = document.querySelector('[data-testid="render-status-tag"]');
-        const btn = document.querySelector('[data-testid="download-pdf-btn"]');
-        return el && el.textContent.includes('ready') && btn && !btn.disabled;
-      },
-      { timeout: 60000 }
-    );
+    await waitForCreatedRevisionReady(page, caseBRevision2, 60000);
     await page.locator('[data-testid="report-emergency-banner"]').waitFor({ state: 'visible' });
     const rev2ShaText = await page.locator('[data-testid="pdf-sha256"]').innerText();
     const rev2Sha = rev2ShaText.replace('PDF SHA-256:', '').trim();
@@ -351,10 +363,17 @@ async function main() {
       case_b_id: Number(caseBId),
       case_b_rev1_pdf: caseBRev1Info,
       case_b_rev2_pdf: caseBRev2Info,
+      created_revision_ids: [caseARevision.revision_id, caseBRevision1.revision_id, caseBRevision2.revision_id],
       screenshots_dir: ARTIFACT_DIR,
     };
     fs.writeFileSync(path.join(ARTIFACT_DIR, 'e2e_summary.json'), JSON.stringify(summary, null, 2));
     console.log(JSON.stringify(summary));
+  } catch (error) {
+    await shot(page, 'browser_failure.png').catch(() => {});
+    fs.writeFileSync(path.join(ARTIFACT_DIR, 'browser_failure.json'), JSON.stringify({
+      error: String(error), url: page.url(), consoleErrors, pageErrors, unexpectedHttpErrors,
+    }, null, 2));
+    throw error;
   } finally {
     await browser.close();
   }

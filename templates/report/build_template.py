@@ -540,7 +540,7 @@ def build_s7_template(output_path: Path = S7_OUTPUT_PATH) -> Path:
     tp_dist.paragraph_format.space_after = Pt(2.5)
     add_run(
         tp_dist,
-        "历史参考分布（n_eff={{ ts.n_eff }}，仅作参考）：{{ ts.distribution_text }}",
+        "同机构历史目录样本分布（样本数={{ ts.get('sample_count') if ts.get('sample_count') is not none else '未记录' }}，仅作参考）：{{ ts.distribution_text }}",
         size_pt=9,
         color=RGBColor(0x47, 0x55, 0x69),
     )

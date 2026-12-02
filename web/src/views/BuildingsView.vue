@@ -22,6 +22,16 @@
       </div>
     </div>
 
+    <el-alert
+      v-if="independentCreation"
+      type="info"
+      show-icon
+      :closable="false"
+      data-testid="independent-case-step"
+      title="独立建档：尚未创建新事项"
+      description="请明确选择另一栋楼后新建评估；若台账中尚未匹配，请使用“尚未匹配楼幢 · 新建事项”。"
+    />
+
     <el-row :gutter="20">
       <!-- Left: Building Search & List -->
       <el-col :xs="24" :md="9" :lg="8">
@@ -512,7 +522,7 @@
 </template>
 
 <script setup>
-import { computed, onMounted, ref } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { ElMessage } from 'element-plus'
 import { Search, Document } from '@element-plus/icons-vue'
@@ -520,11 +530,14 @@ import { api } from '@/api/client'
 import { useAuthStore } from '@/stores/auth'
 import { useWorkspaceStore } from '@/stores/workspace'
 import EvidenceDrawer from '@/components/EvidenceDrawer.vue'
+import { createRequestScope } from '@/api/requestScope'
 
 const route = useRoute()
 const router = useRouter()
 const authStore = useAuthStore()
 const workspaceStore = useWorkspaceStore()
+const requests = createRequestScope(() => 'buildings')
+const independentCreation = computed(() => route.query.newCase === '1')
 
 const searchQuery = ref('')
 const listLoading = ref(false)
@@ -605,13 +618,17 @@ function extractCitations(ev) {
 }
 
 async function loadBuildings() {
+  const request = requests.begin('list')
+  const selection = selectedBuildingId.value
   listLoading.value = true
   listError.value = ''
   try {
     const res = await api.listBuildings(searchQuery.value.trim())
+    if (!requests.current(request)) return
     buildings.value = Array.isArray(res) ? res : res?.items || res?.buildings || []
     listPublishId.value = res?.publish_id || buildings.value[0]?.publish_id || null
 
+    if (selection !== selectedBuildingId.value || independentCreation.value) return
     const preferredId = route.query.buildingId || workspaceStore.activeBuildingId
     if (preferredId) {
       const match = buildings.value.find((b) => String(b.building_id) === String(preferredId))
@@ -624,15 +641,26 @@ async function loadBuildings() {
       await selectBuilding(buildings.value[0], false)
     }
   } catch (err) {
+    if (!requests.current(request)) return
     listError.value = err?.message || '加载楼幢列表失败'
   } finally {
-    listLoading.value = false
+    if (requests.current(request)) listLoading.value = false
   }
 }
 
 async function selectBuilding(b, updateRoute = true) {
+  if (independentCreation.value && String(b.building_id) === String(route.query.excludeBuildingId)) {
+    ElMessage.warning('请为邻楼独立评估选择另一栋楼')
+    return
+  }
+  const request = requests.begin('timeline')
+  const track = trackFilter.value
+  const changedBuilding = String(selectedBuildingId.value) !== String(b.building_id)
   selectedBuildingId.value = b.building_id
   selectedBuilding.value = b
+  drawerVisible.value = false
+  activeEvidenceId.value = ''
+  if (changedBuilding) buildingCaseDesc.value = ''
   workspaceStore.setBuilding(b.building_id, formatBuildingLabel(b))
 
   if (authStore.prototypeEnabled) {
@@ -644,18 +672,23 @@ async function selectBuilding(b, updateRoute = true) {
   }
 
   if (updateRoute && String(route.query.buildingId || '') !== String(b.building_id)) {
-    router.replace({ name: 'buildings', query: { buildingId: String(b.building_id) } })
+    router.replace({ name: 'buildings', query: { ...route.query, buildingId: String(b.building_id) } })
   }
 
   timelineLoading.value = true
   timelineError.value = ''
   timeline.value = null
   try {
-    timeline.value = await api.getBuildingTimeline(b.building_id, trackFilter.value)
+    const data = await api.getBuildingTimeline(b.building_id, track)
+    if (!requests.current(request) || String(selectedBuildingId.value) !== String(b.building_id) ||
+        track !== trackFilter.value) return
+    if (data?.building_id != null && String(data.building_id) !== String(b.building_id)) return
+    timeline.value = data
   } catch (err) {
+    if (!requests.current(request)) return
     timelineError.value = err?.message || '无权限或无法读取该楼历史时间轴'
   } finally {
-    timelineLoading.value = false
+    if (requests.current(request)) timelineLoading.value = false
   }
 }
 
@@ -680,11 +713,13 @@ function openUnmatchedDialog() {
   unmatchedDialogVisible.value = true
 }
 
-async function navigateToNewCase(created, buildingId, buildingLabel) {
+async function navigateToNewCase(created, buildingId, buildingLabel, scope) {
+  if (!requests.matches(scope)) return
   const caseId = created.case_id
   let conversationId = created.conversation_id
   if (!conversationId) {
     const conv = await api.createConversation(caseId)
+    if (!requests.matches(scope)) return
     conversationId = conv.conversation_id
   }
   workspaceStore.setCaseContext({
@@ -699,7 +734,10 @@ async function navigateToNewCase(created, buildingId, buildingLabel) {
 }
 
 async function startBuildingCase() {
-  if (!selectedBuildingId.value) return
+  if (!selectedBuildingId.value || creatingCase.value || creatingUnmatched.value) return
+  const scope = requests.capture()
+  const buildingId = selectedBuildingId.value
+  if (independentCreation.value && String(buildingId) === String(route.query.excludeBuildingId)) return
   const tracks = authStore.prototypeEnabled ? [...selectedCaseTracks.value] : ['repair_fund']
   if (!tracks.length) {
     ElMessage.warning('请至少选择一个评估轨道')
@@ -710,20 +748,23 @@ async function startBuildingCase() {
     const label = formatBuildingLabel(timeline.value || selectedBuilding.value)
     const defaultDesc = `${label} ${tracks.map(trackShortLabel).join(' / ')} 评估`
     const created = await api.createCase({
-      building_id: Number(selectedBuildingId.value),
+      building_id: Number(buildingId),
       tracks,
       case_mode: 'new_case',
       initial_description: buildingCaseDesc.value.trim() || defaultDesc
     })
-    await navigateToNewCase(created, selectedBuildingId.value, label)
+    await navigateToNewCase(created, buildingId, label, scope)
   } catch (err) {
+    if (!requests.matches(scope)) return
     ElMessage.error(err?.message || '发起评估失败')
   } finally {
-    creatingCase.value = false
+    if (requests.matches(scope)) creatingCase.value = false
   }
 }
 
 async function submitUnmatchedCase() {
+  if (creatingCase.value || creatingUnmatched.value) return
+  const scope = requests.capture()
   const tracks = authStore.prototypeEnabled ? [...unmatchedTracks.value] : ['repair_fund']
   if (!tracks.length) {
     ElMessage.warning('请至少选择一个评估轨道')
@@ -737,19 +778,25 @@ async function submitUnmatchedCase() {
       case_mode: 'new_case',
       initial_description: unmatchedDescription.value.trim() || '尚未匹配楼幢新建评估事项'
     })
+    if (!requests.matches(scope)) return
     unmatchedDialogVisible.value = false
-    await navigateToNewCase(created, null, created.building_alias || '未匹配楼幢（新建事项）')
+    await navigateToNewCase(created, null, created.building_alias || '未匹配楼幢（新建事项）', scope)
   } catch (err) {
+    if (!requests.matches(scope)) return
     ElMessage.error(err?.message || '新建未匹配楼幢事项失败')
   } finally {
-    creatingUnmatched.value = false
+    if (requests.matches(scope)) creatingUnmatched.value = false
   }
 }
 
 onMounted(async () => {
+  const scope = requests.capture()
+  if (independentCreation.value) workspaceStore.reset()
   await authStore.loadCapabilities()
-  await loadBuildings()
+  if (requests.matches(scope)) await loadBuildings()
 })
+
+onBeforeUnmount(() => requests.invalidate())
 </script>
 
 <style scoped>

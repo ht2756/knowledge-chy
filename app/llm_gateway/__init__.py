@@ -16,6 +16,8 @@ from .bundle import (
     CellExcerptInput,
     ClauseLocatorInput,
     FactInput,
+    SupportedAssertion,
+    UnknownItemInput,
     FrozenOutboundBundle,
     assert_no_outbound_leak,
     build_frozen_bundle,
@@ -30,6 +32,7 @@ from .client import (
     ModelResponseResult,
     ParsedClaim,
     build_chat_request_payload,
+    chat_request_digest,
     load_offline_response_file,
     parse_chat_completion_response,
 )
@@ -37,6 +40,7 @@ from .crosscheck import (
     ClaimComparisonItem,
     CrosscheckResult,
     CrosscheckSummary,
+    compare_claims,
     run_ab_crosscheck,
 )
 from .policy import (
@@ -61,6 +65,9 @@ __all__ = [
     "DEFAULT_MAX_TOKENS",
     "DEFAULT_POLICY_VERSION",
     "FactInput",
+    "SupportedAssertion",
+    "UnknownItemInput",
+    "compare_claims",
     "FrozenOutboundBundle",
     "InMemoryAuditStore",
     "LLMGatewayClient",
@@ -75,6 +82,7 @@ __all__ = [
     "SourceProvenance",
     "assert_no_outbound_leak",
     "build_chat_request_payload",
+    "chat_request_digest",
     "build_frozen_bundle",
     "evaluate_outbound_policy",
     "export_offline_bundle",

@@ -245,8 +245,9 @@
 </template>
 
 <script setup>
-import { computed, ref, watch } from 'vue'
+import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import { api } from '@/api/client'
+import { createRequestScope } from '@/api/requestScope'
 
 const props = defineProps({
   modelValue: { type: Boolean, default: false },
@@ -255,6 +256,7 @@ const props = defineProps({
 })
 
 defineEmits(['update:modelValue'])
+const requests = createRequestScope(() => `${props.caseId}:${props.evidenceId}:${props.modelValue}`)
 
 const loading = ref(false)
 const errorMsg = ref('')
@@ -345,28 +347,37 @@ function toggleInlinePdf() {
 
 async function fetchEvidence(id) {
   if (!id) return
+  const request = requests.begin('evidence')
   loading.value = true
   errorMsg.value = ''
   evidence.value = null
   showInlinePdf.value = false
   try {
-    evidence.value = await api.getEvidence(id, props.caseId || null)
+    const data = await api.getEvidence(id, props.caseId || null)
+    if (requests.current(request)) evidence.value = data
   } catch (err) {
+    if (!requests.current(request)) return
     errorMsg.value = err?.message || '原件不可查看 / 未核验'
   } finally {
-    loading.value = false
+    if (requests.current(request)) loading.value = false
   }
 }
 
 watch(
   () => [props.modelValue, props.evidenceId, props.caseId],
   ([visible, id]) => {
+    requests.invalidate()
+    evidence.value = null
+    errorMsg.value = ''
+    loading.value = false
+    showInlinePdf.value = false
     if (visible && id) {
       fetchEvidence(id)
     }
   },
-  { immediate: true }
+  { immediate: true, flush: 'sync' }
 )
+onBeforeUnmount(() => requests.invalidate())
 </script>
 
 <style scoped>

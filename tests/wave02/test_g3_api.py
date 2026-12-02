@@ -1448,10 +1448,9 @@ def test_p1_05_live_pdf_sha256_mismatch_blocks_pages_and_download(
             "expected_fact_version": fv,
         },
     ).json()
-    bad_ev = next(e for e in t_bad["evidence"] if e.get("clause_no") == "4.5.1")
-    assert bad_ev["pdf_available"] is False
-    assert bad_ev["page_from"] is None
-    assert bad_ev["pdf_url"] is None
+    # Invalid original bytes now revoke the citation, so new turns omit it
+    # entirely. The existing token's 404 and redacted detail were checked above.
+    assert not [e for e in t_bad["evidence"] if e.get("clause_no") == "4.5.1"]
 
     fr_bad = client.post(
         f"/api/v1/cases/{case_id}/report-revisions",

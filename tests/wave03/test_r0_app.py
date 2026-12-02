@@ -1,6 +1,7 @@
 """Offline S3 regressions. Never connect to the configured application database."""
 
 import hashlib
+import json
 from contextlib import nullcontext
 from types import SimpleNamespace
 from unittest.mock import Mock
@@ -8,11 +9,47 @@ from unittest.mock import Mock
 import pytest
 from fastapi import HTTPException
 from pypdf import PdfWriter
+from pypdf.generic import DecodedStreamObject, DictionaryObject, NameObject
 
 from app.api import evidence, reports
 from app.repo import evidence_repo
 from app.schemas.reports import CreateReportRevisionRequest
 from app.services import s3_qa
+from pipeline.standards.clause_ledger import export, new_ledger
+
+
+def _write_standard_pdf(path, width=100):
+    writer = PdfWriter()
+    page = writer.add_blank_page(width=width, height=100)
+    font = DictionaryObject({NameObject(k): NameObject(v) for k, v in [
+        ('/Type', '/Font'), ('/Subtype', '/Type1'), ('/BaseFont', '/Helvetica')]})
+    page[NameObject('/Resources')] = DictionaryObject({NameObject('/Font'):
+        DictionaryObject({NameObject('/F'): font})})
+    stream = DecodedStreamObject()
+    stream.set_data(b'BT /F 5 Tf 5 50 Td (1.1 SYNTHETIC fixture body) Tj ET')
+    page[NameObject('/Contents')] = writer._add_object(stream)
+    writer.write(path)
+
+
+def _reviewed_row(path):
+    """Mock the stored SQL projection using validated synthetic ledger bytes."""
+    draft = new_ledger(path.parent, path.name, 'SYNTHETIC-1', 'SYNTHETIC').model_dump(mode='json')
+    review = dict(reviewed_by='SYNTHETIC-test-only', reviewed_on='2026-01-01',
+                  differences='SYNTHETIC fixture: none')
+    draft['pages'][0].update(state='readable', review=review)
+    draft['clauses'] = [dict(number='1.1', text_part='正文', parent='1', tables=[],
+                             text='SYNTHETIC fixture body', first=1, last=1,
+                             verified=True, review=review)]
+    raw = json.dumps(draft).encode()
+    digest = hashlib.sha256(raw).hexdigest()
+    assert len(export(raw, digest, path.parent)['clauses']) == 1
+    return dict(clause_id='synthetic:1.1', edition_id='SYNTHETIC-1', clause_no='1.1',
+                text='SYNTHETIC fixture body', doc_sha256=draft['pdf_sha256'], pdf_path=str(path),
+                text_part='正文', pages_readable=True, page_from=1, page_to=1,
+                download_verified=True, transcription_verified=True,
+                review_text_sha256=hashlib.sha256(b'SYNTHETIC fixture body').hexdigest(),
+                review_provenance=dict(raw=raw.decode(), sha256=digest, standard_code='SYNTHETIC',
+                                       edition_version='1', review_kind='synthetic'))
 
 
 @pytest.mark.parametrize(('text', 'active'), [
@@ -68,16 +105,12 @@ def test_freeze_rejects_wrong_snapshot(monkeypatch, snap_version, snap_publish):
 def test_pdf_response_owns_verified_bytes(monkeypatch, tmp_path):
     path = tmp_path / 'standard.pdf'
     def write_pdf(width):
-        writer = PdfWriter()
-        writer.add_blank_page(width=width, height=100)
-        writer.write(path)
+        _write_standard_pdf(path, width)
 
     write_pdf(100)
     original = path.read_bytes()
-    row = dict(doc_sha256=hashlib.sha256(original).hexdigest(), pdf_path=str(path),
-               text_part='正文', pages_readable=True,
-               page_from=1, page_to=1, download_verified=True, transcription_verified=True)
-    monkeypatch.setattr(evidence_repo, 'get_settings', lambda: SimpleNamespace(standards_pdf_dir=tmp_path))
+    row = _reviewed_row(path)
+    monkeypatch.setattr(evidence_repo, 'get_settings', lambda: SimpleNamespace(standards_pdf_dir=tmp_path, app_env='test'))
     monkeypatch.setattr(evidence_repo, 'get_evidence_token', lambda *a, **k: {'kind': 'clause', 'target_ref': {}})
     conn = Mock()
     conn.execute.return_value.mappings.return_value.first.return_value = row
@@ -98,14 +131,9 @@ def test_pdf_response_owns_verified_bytes(monkeypatch, tmp_path):
 @pytest.mark.parametrize('override', [{'pages_readable': False}, {'text_part': '条文说明'}])
 def test_clause_requires_readable_page_audit_and_main_text_part(monkeypatch, tmp_path, override):
     path = tmp_path / 'standard.pdf'
-    writer = PdfWriter()
-    writer.add_blank_page(width=100, height=100)
-    writer.write(path)
-    original = path.read_bytes()
-    row = dict(doc_sha256=hashlib.sha256(original).hexdigest(), pdf_path=str(path),
-               text_part='正文', pages_readable=True,
-               page_from=1, page_to=1, download_verified=True, transcription_verified=True) | override
-    monkeypatch.setattr(evidence_repo, 'get_settings', lambda: SimpleNamespace(standards_pdf_dir=tmp_path))
+    _write_standard_pdf(path)
+    row = _reviewed_row(path) | override
+    monkeypatch.setattr(evidence_repo, 'get_settings', lambda: SimpleNamespace(standards_pdf_dir=tmp_path, app_env='test'))
     monkeypatch.setattr(evidence_repo, 'get_evidence_token', lambda *a, **k: {'kind': 'clause', 'target_ref': {}})
     conn = Mock()
     conn.execute.return_value.mappings.return_value.first.return_value = row

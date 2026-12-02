@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass
+from datetime import date
 
 EMERGENCY_WARNING_TEXT = (
     "【紧急避险提示】现场存在高空坠落或结构失稳即时风险！请立即组织人员撤离危险区域、"
@@ -34,12 +35,31 @@ EMERGENCY_KEYWORDS: tuple[str, ...] = (
 _QUOTED_SEG_RE = re.compile(r"[‘“\"'「『][^’”\"'」』]*[’”\"'」』]")
 _QUOTE_CHARS_RE = re.compile(r"[‘’“”\"'「」『』]")
 _HIST_CONTEXT_RE = re.compile(
-    r"(?:19|20)\d{2}\s*年|"
     r"记录(?:写着|显示|记载|表明|称|中|里)|"
     r"旧报告|旧档案|旧记录|原报告|原记录|历史记录|历史档案|历史报告|档案记载|"
-    r"当年|以前|此前|之前|当时|曾有|曾出现|曾记录|曾经|原格|回放|中记载|旧版"
+    r"去年|前年|昨天|昨日|当年|以前|此前|之前|当时|曾有|曾出现|曾记录|曾经|原格|回放|中记载|旧版"
 )
-_CURRENT_TIME_RE = re.compile(r"现在|目前|此刻|今日|今天|刚刚|当前|仍在|还在")
+_CURRENT_TIME_RE = re.compile(r"现在|目前|此刻|今日|今天|刚刚|当前|仍在|还在|现场正在")
+_DATE_RE = re.compile(
+    r"(?P<year>(?:19|20)\d{2})(?:年|[-/])"
+    r"(?:(?P<month>\d{1,2})(?:月|[-/])(?P<day>\d{1,2})日?)?"
+)
+
+
+def _has_past_date(text: str, today: date) -> bool:
+    for match in _DATE_RE.finditer(text):
+        year = int(match["year"])
+        if match["month"] is None:
+            if year < today.year:
+                return True
+            continue
+        try:
+            observed = date(year, int(match["month"]), int(match["day"]))
+        except ValueError:
+            continue
+        if observed < today:
+            return True
+    return False
 _CLEAR_DANGER_RE = re.compile(
     r"已无此现象|已消除|已恢复正常|确认无此情况|无此现象|系误报|已修复完毕|已经恢复正常"
 )
@@ -81,7 +101,7 @@ def _strip_clause_subject(text: str) -> str:
     return re.sub(r"正在|目前|现在|仍在|还在", "", subject).strip()
 
 
-def assess_emergency_danger(text: str | None) -> EmergencyAssessment:
+def assess_emergency_danger(text: str | None, *, as_of: date | None = None) -> EmergencyAssessment:
     """Evaluate whether ``text`` indicates a current active physical emergency.
 
     Distinguishes current active danger from:
@@ -95,10 +115,11 @@ def assess_emergency_danger(text: str | None) -> EmergencyAssessment:
         return EmergencyAssessment(active=False)
 
     ignored: list[str] = []
+    today = as_of or date.today()
 
     def _attributed_quote(match: re.Match[str]) -> str:
         prefix = re.split(r"[，,。；;！？!?\n]|但是|但|然而|不过", raw[: match.start()])[-1]
-        if _HIST_CONTEXT_RE.search(prefix):
+        if _HIST_CONTEXT_RE.search(prefix) or _has_past_date(prefix, today):
             ignored.append(match.group())
             return ""
         return match.group()
@@ -119,14 +140,14 @@ def assess_emergency_danger(text: str | None) -> EmergencyAssessment:
             if not clause:
                 continue
 
-        has_hist = bool(_HIST_CONTEXT_RE.search(clause))
-        if has_hist:
-            clause = _QUOTED_SEG_RE.sub("", clause).strip()
-            if not _CURRENT_TIME_RE.search(clause):
-                ignored.append(part.strip())
-                continue
-        else:
-            clause = _QUOTE_CHARS_RE.sub("", clause).strip()
+        # Explicit historical attribution wins over quoted present-tense wording.
+        # A date on its own is metadata; today's date must not hide active danger.
+        if _HIST_CONTEXT_RE.search(clause) or (
+            _has_past_date(clause, today) and not _CURRENT_TIME_RE.search(clause)
+        ):
+            ignored.append(part.strip())
+            continue
+        clause = _QUOTE_CHARS_RE.sub("", clause).strip()
 
         clause = _NEGATED_DANGER_RE.sub("", clause)
         clear = _CLEAR_DANGER_RE.search(clause)

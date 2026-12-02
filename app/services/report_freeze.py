@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import json
-import re
 from copy import deepcopy
 from pathlib import Path
 from typing import Any, Mapping, Sequence
@@ -38,6 +37,9 @@ from core.report import (
     validate_template_version,
 )
 from core.report.builder import TRACK_DISPLAY_LABELS
+from core.report.grounding import render_evidence_claim
+from core.report.validator import validate_selected_editions
+from core.tracks.seeds import TRACK_STANDARD_RULE_SEEDS
 from core.rules import evaluate_case_rules
 
 
@@ -174,7 +176,7 @@ def _load_track_inference_snapshots(
     case_id: int,
     fact_version: int,
 ) -> tuple[dict[str, dict[str, Any]], dict[str, dict[str, Any]]]:
-    """Load persisted inference_result and case_inference_diagnostic rows for (case_id, fact_version)."""
+    """Load current diagnostics only; the online formal retrieval adapter is not enabled."""
     diag_rows = conn.execute(
         text(
             """
@@ -188,26 +190,7 @@ def _load_track_inference_snapshots(
     ).mappings().all()
     diag_by_track = {str(r["track"]): dict(r) for r in diag_rows}
 
-    inf_rows = conn.execute(
-        text(
-            """
-            SELECT ir.track, ir.outcome, ir.tendency_grade, ir.distribution, ir.n_eff,
-                   br.status AS backtest_status
-            FROM inference_result ir
-            JOIN backtest_run br ON br.backtest_run_id = ir.backtest_run_id
-            WHERE ir.case_id = :case_id
-              AND ir.fact_version = :fact_version
-            ORDER BY ir.id DESC
-            """
-        ),
-        {"case_id": case_id, "fact_version": fact_version},
-    ).mappings().all()
-    inf_by_track: dict[str, dict[str, Any]] = {}
-    for r in inf_rows:
-        t = str(r["track"])
-        if t not in inf_by_track:
-            inf_by_track[t] = dict(r)
-    return diag_by_track, inf_by_track
+    return diag_by_track, {}
 
 
 def _resolve_editions_by_track(
@@ -216,33 +199,33 @@ def _resolve_editions_by_track(
     case_row: Mapping[str, Any],
     tracks: list[str],
 ) -> tuple[list[str], dict[str, tuple[str, ...]]]:
-    """Resolve current active selected editions overall and per track."""
+    """Validate pinned case selections without adding unselected current editions."""
+    if case_row.get("edition_overrides"):
+        raise ExportBlockedError("edition_mismatch", "本波未开放旧版覆写。")
     all_selected: list[str] = []
     by_track: dict[str, list[str]] = {t: [] for t in tracks}
-
-    for ed in case_row.get("selected_editions") or []:
+    selections = case_row.get("selected_editions") or []
+    if not selections and str(case_row.get("workflow_version") or "s3") == "s3":
+        selections = get_active_editions_for_track(conn, "repair_fund")
+    for ed in selections:
         if isinstance(ed, dict) and ed.get("edition_id"):
             eid = str(ed["edition_id"]).strip()
             ed_track = str(ed.get("track") or "").strip()
-            if eid and eid not in all_selected:
-                all_selected.append(eid)
-            if ed_track and ed_track in by_track and eid not in by_track[ed_track]:
-                by_track[ed_track].append(eid)
+            if ed_track not in tracks or ed.get("status", "现行") != "现行":
+                raise ExportBlockedError("edition_mismatch", "事项版次绑定的轨道或状态不合法。")
+            validate_selected_editions([ed_track], [eid])
         elif isinstance(ed, str) and ed.strip():
             eid = ed.strip()
-            if eid not in all_selected:
-                all_selected.append(eid)
-
-    for track in tracks:
-        if not by_track[track]:
-            db_eds = get_active_editions_for_track(conn, track)
-            for ed in db_eds:
-                eid = str(ed["edition_id"]).strip()
-                if eid:
-                    by_track[track].append(eid)
-                    if eid not in all_selected:
-                        all_selected.append(eid)
-
+            matching = {r.track for r in TRACK_STANDARD_RULE_SEEDS
+                        if r.edition_id == eid and r.valid_to is None and r.track in tracks}
+            if len(matching) != 1:
+                raise ExportBlockedError("edition_mismatch", "版次未能唯一匹配事项轨道。")
+            ed_track = matching.pop()
+        else:
+            raise ExportBlockedError("edition_mismatch", "事项版次结构不合法。")
+        all_selected.append(eid)
+        by_track[ed_track].append(eid)
+    validate_selected_editions(tracks, all_selected)
     return all_selected, {t: tuple(v) for t, v in by_track.items()}
 
 
@@ -412,23 +395,27 @@ def _collect_auto_s7_claims(
     return claims, facts_summary
 
 
-_CAUSE_CONNECTOR_RE = re.compile(r"(?:系|由|因|导致|引起|造成|成因|原因)")
-_CAUSE_TERMS = ("渗水", "渗漏", "漏水", "冻融", "施工质量问题", "设计缺陷")
-
-
 def _normalize_explicit_claims(explicit_claims: Sequence[Mapping[str, Any]]) -> list[dict[str, Any]]:
-    """Normalize client-submitted claims while flagging implicit unsupported cause assertions."""
-    normalized: list[dict[str, Any]] = []
-    for raw in explicit_claims:
-        item = dict(raw)
-        atype = str(item.get("assertion_type") or "general")
-        text_val = str(item.get("text") or "")
-        if atype == "general" and _CAUSE_CONNECTOR_RE.search(text_val) and any(
-            term in text_val for term in _CAUSE_TERMS
-        ):
-            item["assertion_type"] = "cause_inference"
-        normalized.append(item)
-    return normalized
+    """Keep submitted text for exact grounding checks regardless of assertion_type."""
+    return [dict(raw) for raw in explicit_claims]
+
+
+def _render_auto_claims(
+    claims: Sequence[Mapping[str, Any] | ClaimTuple], registry: Mapping[str, EvidenceRecord],
+) -> list[ClaimTuple]:
+    """Rebuild automatic snapshot prose from freshly resolved source fields."""
+    out: list[ClaimTuple] = []
+    for raw in claims:
+        claim = raw if isinstance(raw, ClaimTuple) else ClaimTuple.model_validate(raw)
+        ev = registry.get(claim.evidence_id)
+        if ev is None:
+            raise ExportBlockedError("missing_evidence", "自动模板缺少有效证据。")
+        rendered = render_evidence_claim(ev)
+        out.append(claim.model_copy(update={
+            "text": rendered.text, "assertion_type": rendered.assertion_type,
+            "target_section": rendered.target_section, "event_date": rendered.event_date,
+        }))
+    return out
 
 
 def build_frozen_report_json(
@@ -477,7 +464,13 @@ def build_frozen_report_json(
         case_row = {**case_row, "workflow_version": str(wf_val or "s3")}
 
     template_version = determine_case_template_version(case_row)
-    tracks = [str(t).strip() for t in (case_row.get("tracks") or ["repair_fund"]) if str(t).strip()]
+    raw_tracks = case_row.get("tracks", ["repair_fund"])
+    if not isinstance(raw_tracks, (list, tuple)) or not all(isinstance(t, str) for t in raw_tracks):
+        raise ExportBlockedError("template_mismatch", "事项轨道结构不合法。")
+    tracks = list(raw_tracks)
+    all_selected_editions, editions_by_track = _resolve_editions_by_track(
+        conn, case_row=case_row, tracks=tracks,
+    )
 
     explicit_list = _normalize_explicit_claims(explicit_claims) if explicit_claims is not None else None
 
@@ -515,11 +508,8 @@ def build_frozen_report_json(
             emergency_active = qa.emergency_active
             emergency_warning = EMERGENCY_WARNING_TEXT if emergency_active else ""
 
-        selected_editions, _ = _resolve_editions_by_track(
-            conn, case_row=case_row, tracks=["repair_fund"]
-        )
-        if not selected_editions:
-            selected_editions = ["京建发〔2010〕272号"]
+        if tracks != ["repair_fund"]:
+            raise ExportBlockedError("template_mismatch", "S3 模板只允许维修资金单轨。")
 
         evidence_registry = _build_authoritative_evidence_registry(
             conn,
@@ -532,11 +522,13 @@ def build_frozen_report_json(
             fact_version=current_fv,
             strict_clause_pdf=(explicit_claims is not None),
         )
+        if explicit_list is None:
+            claims_to_validate = _render_auto_claims(claims_to_validate, evidence_registry)
         return build_s3_report_json(
             case_id=case_id,
             revision_no=revision_no,
             building_alias=building_alias,
-            selected_editions=selected_editions,
+            selected_editions=all_selected_editions,
             facts_summary=facts_summary,
             report_sections=report_sections,
             claims=claims_to_validate,
@@ -574,6 +566,8 @@ def build_frozen_report_json(
         fact_version=current_fv,
         strict_clause_pdf=True,
     )
+    if explicit_list is None:
+        claims_to_validate = _render_auto_claims(claims_to_validate, evidence_registry)
 
     historical_editions, has_hist_suggestion = _collect_building_history_editions(
         conn,
@@ -603,37 +597,30 @@ def build_frozen_report_json(
     emergency_active = bool(rule_eval.emergency_active)
     emergency_warning = EMERGENCY_WARNING_TEXT if emergency_active else ""
 
-    all_selected_editions, editions_by_track = _resolve_editions_by_track(
-        conn, case_row=case_row, tracks=tracks
-    )
-    diag_by_track, inf_by_track = _load_track_inference_snapshots(
+    diag_by_track, _ = _load_track_inference_snapshots(
         conn, case_id=case_id, fact_version=current_fv
     )
 
     track_sections: list[TrackReportSection] = []
     for t in tracks:
         t_verdict = rule_eval.track_verdicts.get(t)
-        inf = inf_by_track.get(t)
         diag = diag_by_track.get(t)
-        if inf is not None:
-            dist = dict(inf["distribution"]) if isinstance(inf.get("distribution"), dict) else None
-            n_eff = float(inf["n_eff"]) if inf.get("n_eff") is not None else None
-            bt_status = str(inf.get("backtest_status") or "published")
-            diag_mode = str(inf.get("outcome") or "rule_only")
-            reason_code = f"inference_{diag_mode}"
-        elif diag is not None:
+        if diag is not None:
             payload_d = dict(diag.get("payload") or {})
             dist = payload_d.get("distribution") if isinstance(payload_d.get("distribution"), dict) else None
-            n_eff = float(payload_d["n_eff"]) if payload_d.get("n_eff") is not None else None
+            # Catalog counts are not the calibrated retrieval's effective sample size.
+            n_eff = None
             bt_status = "unverified"
             diag_mode = str(diag["mode"])
+            if diag_mode not in {"rule_only", "rejected_unverified"}:
+                diag_mode = "rule_only"
             reason_code = str(diag["reason_code"])
         else:
             dist = None
             n_eff = None
             bt_status = "unverified"
             diag_mode = t_verdict.diagnostic_mode if t_verdict else "rule_only"
-            reason_code = t_verdict.reason_code if t_verdict else "rule_only_no_formal_backtest"
+            reason_code = "online_retrieval_not_bound"
 
         track_sections.append(
             TrackReportSection(
@@ -650,9 +637,12 @@ def build_frozen_report_json(
                 ),
                 distribution=dist,
                 n_eff=n_eff,
+                sample_count=int((diag.get("payload") or {}).get("sample_count") or 0) if diag else 0,
                 backtest_status=bt_status,
                 missing_materials=tuple(rule_eval.missing_materials),
-                boundary_notes=tuple(rule_eval.boundary_notes),
+                boundary_notes=(*rule_eval.boundary_notes,
+                                "分布仅为同机构历史目录样本统计，不是经校准的相似度检索，"
+                                "不代表本楼评级或资格；正式在线倾向功能尚未启用。"),
             )
         )
 

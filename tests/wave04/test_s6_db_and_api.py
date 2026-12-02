@@ -23,8 +23,12 @@ from app.llm_gateway import (
     LLMGatewayClient,
     OutboundAuthorization,
     OutboundPolicyError,
+    PROMPT_VERSION_A,
+    PROMPT_VERSION_B,
     SourceProvenance,
     build_frozen_bundle,
+    chat_request_digest,
+    compare_claims,
     export_offline_bundle,
     parse_chat_completion_response,
     persist_outbound_audit,
@@ -738,7 +742,7 @@ def test_llm_gateway_outbound_rejections_sanitization_and_diagnostics(
         DATABASE_URL=url,
         REPORT_OUTPUT_DIR=str(tmp_path / "reports"),
         WAVE04_PROTOTYPE_ENABLED="true",
-        LLM_OUTBOUND_ENABLED="true",
+        LLM_OUTBOUND_ENABLED="false",
     )
     caplog.set_level(logging.DEBUG, logger="app.llm_gateway")
 
@@ -974,7 +978,7 @@ def test_llm_gateway_outbound_rejections_sanitization_and_diagnostics(
                                         "subject": "subject_current",
                                         "event_date": "unknown",
                                         "evidence_ids": [ev_ref],
-                                        "finding": "外墙脱落",
+                                        "finding": "repair.completion_or_review_record=无",
                                         "gaps": [],
                                     }
                                 ]
@@ -987,8 +991,8 @@ def test_llm_gateway_outbound_rejections_sanitization_and_diagnostics(
         },
         role="A",
         model="m-a",
-        prompt_version="v1",
-        input_digest=synth_bundle.bundle_sha256,
+        prompt_version=PROMPT_VERSION_A,
+        input_digest=chat_request_digest(synth_bundle, role="A", model="m-a"),
         origin="fixture",
         is_fixture=True,
     )
@@ -1006,7 +1010,7 @@ def test_llm_gateway_outbound_rejections_sanitization_and_diagnostics(
                                         "subject": "subject_current",
                                         "event_date": "unknown",
                                         "evidence_ids": [ev_ref],
-                                        "finding": "外墙脱落",
+                                        "finding": "repair.completion_or_review_record=无",
                                         "gaps": [],
                                         "stance": "support",
                                     }
@@ -1020,19 +1024,26 @@ def test_llm_gateway_outbound_rejections_sanitization_and_diagnostics(
         },
         role="B",
         model="m-b",
-        prompt_version="v1",
-        input_digest=synth_bundle.bundle_sha256,
+        prompt_version=PROMPT_VERSION_B,
+        input_digest=chat_request_digest(synth_bundle, role="B", model="m-b"),
         origin="fixture",
         is_fixture=True,
     )
     ab_fix = run_ab_crosscheck(
         bundle=synth_bundle,
+        model_a="m-a", model_b="m-b",
         response_a=fixture_res_a,
         response_b=fixture_res_b,
         conn=None,
     )
     assert ab_fix.summary.agree_count == 0
-    assert all(item.outcome != "agree" for item in ab_fix.items)
+    assert ab_fix.status == "not_run"
+    assert ab_fix.summary.executed_count == ab_fix.summary.agreement_rate_denominator == 0
+    assert ab_fix.summary.agreement_rate is None
+    assert ab_fix.summary.not_run_count == 1
+    assert all(item.outcome == "not_run" and not item.can_enter_candidate for item in ab_fix.items)
+    comparison = compare_claims(synth_bundle, fixture_res_a.claims[0], fixture_res_b.claims[0])
+    assert comparison.outcome == "agree" and comparison.can_enter_candidate
     assert secret_reasoning not in caplog.text
 
     # 4c. Two AIs agreeing on wrong conclusions (seepage without evidence, or missing '不' on unverified clause)
@@ -1122,7 +1133,9 @@ def test_llm_gateway_outbound_rejections_sanitization_and_diagnostics(
         )
         assert diag_cnt == 2
 
-    # Late AI crosscheck arriving for expected_fact_version=1 MUST NOT overwrite current fact_version=2 view!
+    # A task starting after correction rejects before bundle construction or persistence.
+    with eng.connect() as conn:
+        before_runs = conn.scalar(text("SELECT COUNT(*) FROM ai_crosscheck_run WHERE case_id = :c"), {"c": cid})
     late_items = run_case_crosscheck_outside_lock(
         case_id=cid,
         org_code="01029",
@@ -1131,6 +1144,8 @@ def test_llm_gateway_outbound_rejections_sanitization_and_diagnostics(
         actor=env_data["user_a"],
     )
     assert late_items == []
+    with eng.connect() as conn:
+        assert conn.scalar(text("SELECT COUNT(*) FROM ai_crosscheck_run WHERE case_id = :c"), {"c": cid}) == before_runs
 
     inf_now = api_client.get(f"/api/v1/cases/{cid}/inference").json()
     assert inf_now["fact_version"] == 2

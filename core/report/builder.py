@@ -22,6 +22,7 @@ from .validator import (
     assert_no_forbidden_tokens,
     validate_claims,
     validate_template_version,
+    validate_selected_editions,
 )
 
 TRACK_DISPLAY_LABELS: dict[str, str] = {
@@ -142,6 +143,10 @@ def build_s3_report_json(
 ) -> dict[str, Any]:
     """Assemble and validate a Wave-02 S3 compatible ``s3_repair_fund_v1`` report_json."""
     validate_template_version(DEFAULT_TEMPLATE_VERSION)
+    editions = list(selected_editions)
+    validate_selected_editions(["repair_fund"], editions)
+    if claims and evidence_registry is None:
+        raise ExportBlockedError("missing_evidence", "报告陈述必须由服务端证据池校验。")
 
     validated_claims = (
         validate_claims(
@@ -151,12 +156,13 @@ def build_s3_report_json(
             current_org_code=current_org_code,
             current_building_id=current_building_id,
             current_fact_version=current_fact_version,
+            selected_editions=editions,
+            tracks=["repair_fund"],
         )
         if evidence_registry is not None
         else [ClaimTuple.model_validate(c) for c in claims]
     )
 
-    editions = [str(e).strip() for e in selected_editions if str(e).strip()] or ["京建发〔2010〕272号"]
     payload: dict[str, Any] = {
         "schema_version": "s3-report-v1",
         "template_version": DEFAULT_TEMPLATE_VERSION,
@@ -223,7 +229,7 @@ def build_s7_multitrack_report_json(
             "S7 多轨汇编器不接受旧模板 s3_repair_fund_v1，请使用 build_s3_report_json。",
         )
 
-    track_list = list(dict.fromkeys(tracks or ["repair_fund"]))
+    track_list = list(tracks)
     supported = set(spec["supported_tracks"])
     unknown_tracks = [t for t in track_list if t not in supported]
     if unknown_tracks:
@@ -233,6 +239,8 @@ def build_s7_multitrack_report_json(
             details={"unknown_tracks": unknown_tracks},
         )
 
+    validate_selected_editions(track_list, selected_editions)
+
     validated_claims = validate_claims(
         claims,
         evidence_registry=evidence_registry,
@@ -240,6 +248,8 @@ def build_s7_multitrack_report_json(
         current_org_code=current_org_code,
         current_building_id=current_building_id,
         current_fact_version=fact_version,
+        selected_editions=selected_editions,
+        tracks=track_list,
     )
 
     # Partition validated claims strictly by domain (disallowing any ungrounded domain mixing)
@@ -296,7 +306,8 @@ def build_s7_multitrack_report_json(
             )
 
     abolished_notices = resolve_abolished_edition_notices(
-        [*selected_editions, *historical_editions]
+        [*selected_editions, *historical_editions,
+         *(evidence_registry[c.evidence_id].edition_code or "" for c in validated_claims)]
     )
 
     clean_warning = _clean_emergency_warning(bool(emergency_active), emergency_warning)
@@ -307,9 +318,14 @@ def build_s7_multitrack_report_json(
 
     normalized_track_sections: list[dict[str, Any]] = []
     for ts in track_sections:
-        normalized_track_sections.append(
-            ts.to_dict() if isinstance(ts, TrackReportSection) else dict(ts)
-        )
+        section = ts.to_dict() if isinstance(ts, TrackReportSection) else dict(ts)
+        if section.get("track") not in track_list:
+            raise ExportBlockedError("template_mismatch", "报告分段轨道与事项不一致。")
+        section_editions = section.get("selected_editions") or []
+        validate_selected_editions([section["track"]], section_editions)
+        if not set(section_editions).issubset(selected_editions):
+            raise ExportBlockedError("edition_mismatch", "分轨报告引用了未选择的版次。")
+        normalized_track_sections.append(section)
 
     sections: dict[str, Any] = {
         "current_facts": {

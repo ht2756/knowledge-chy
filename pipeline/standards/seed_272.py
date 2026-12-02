@@ -1,4 +1,4 @@
-"""Idempotent seeder and PDF page verifier for 京建发〔2010〕272号 clauses."""
+"""Seed pending 272 transcriptions; only explicit approved ledgers establish review."""
 
 from __future__ import annotations
 
@@ -8,12 +8,13 @@ import json
 import re
 import unicodedata
 from pathlib import Path
-from typing import Any
+from typing import Any, Literal
 
 from pypdf import PdfReader
 from sqlalchemy import Engine, text
 
 from pipeline.ingest.db import REPO_ROOT, get_engine
+from pipeline.standards.clause_ledger import import_reviewed_ledger, validate_ledger
 
 EDITION_ID = "京建发〔2010〕272号"
 STANDARD_ID = "JJF_2010_272"
@@ -92,8 +93,20 @@ def seed_272(
     *,
     pdf_path: Path | None = None,
     elements_path: Path | None = None,
+    review_ledger_path: Path | None = None,
+    review_ledger_sha256: str | None = None,
+    review_kind: Literal['human', 'synthetic'] = 'human',
 ) -> dict[str, Any]:
-    """Verify 京建发〔2010〕272号 clauses against PDF pages and idempotently upsert into DB."""
+    """Locate candidate pages; never interpret machine matching as human review.
+
+    For an approved ledger, pass both its path and independently registered
+    original-byte digest. No reviewer, date or disposition is manufactured.
+    """
+    if (review_ledger_path is None) != (review_ledger_sha256 is None):
+        raise ValueError('review ledger path and approved SHA-256 are both required')
+    review_raw = review_ledger_path.read_bytes() if review_ledger_path is not None else None
+    if review_raw is not None and validate_ledger(review_raw, review_ledger_sha256).edition != EDITION_ID:
+        raise ValueError('review ledger must belong to the seeded 272 edition')
     db_engine = engine or get_engine()
     resolved_pdf = pdf_path or (REPO_ROOT / DEFAULT_PDF_REL_PATH)
     resolved_elements = elements_path or (REPO_ROOT / DEFAULT_ELEMENTS_REL_PATH)
@@ -107,7 +120,7 @@ def seed_272(
     try:
         pdf_rel_path = resolved_pdf.relative_to(REPO_ROOT).as_posix()
     except ValueError:
-        pdf_rel_path = DEFAULT_PDF_REL_PATH
+        pdf_rel_path = str(resolved_pdf.resolve())
 
     pages, full_norm_text, spans = _extract_pdf_pages(resolved_pdf)
     elements = json.loads(resolved_elements.read_text(encoding="utf-8"))
@@ -147,7 +160,8 @@ def seed_272(
             "page_from": page_from,
             "page_to": page_to,
             "download_verified": True,
-            "transcription_verified": verified,
+            "transcription_verified": False,
+            "machine_matched": verified,
             "applicability_status": "unconfirmed",
         }
         prepared_clauses.append(row)
@@ -156,7 +170,7 @@ def seed_272(
     missing_required = [
         cno
         for cno in S0_REQUIRED_CLAUSES
-        if cno not in by_no or not by_no[cno]["transcription_verified"]
+        if cno not in by_no or not by_no[cno]["machine_matched"]
     ]
     if missing_required:
         raise RuntimeError(
@@ -201,7 +215,8 @@ def seed_272(
                 )
                 ON CONFLICT (edition_id) DO UPDATE SET
                     doc_sha256 = EXCLUDED.doc_sha256,
-                    pdf_path = EXCLUDED.pdf_path
+                    pdf_path = EXCLUDED.pdf_path,
+                    review_status = 'pending'
                 """
             ),
             {
@@ -256,11 +271,27 @@ def seed_272(
                         page_to = EXCLUDED.page_to,
                         download_verified = EXCLUDED.download_verified,
                         transcription_verified = EXCLUDED.transcription_verified,
+                        review_ledger_sha256 = NULL,
+                        review_text_sha256 = NULL,
                         applicability_status = EXCLUDED.applicability_status
                     """
                 ),
                 row,
             )
+
+        if review_ledger_path is not None:
+            import_reviewed_ledger(
+                conn, raw=review_raw,
+                expected_sha256=review_ledger_sha256,
+                pdf_root=resolved_pdf.resolve().parent,
+                review_kind=review_kind,
+            )
+        reviewed = set(conn.execute(text("""
+            SELECT clause_no FROM clauses
+            WHERE edition_id = :edition AND transcription_verified
+        """), {'edition': EDITION_ID}).scalars())
+        for row in prepared_clauses:
+            row['transcription_verified'] = row['clause_no'] in reviewed
 
     return {
         "edition_id": EDITION_ID,
@@ -268,8 +299,12 @@ def seed_272(
         "pdf_path": pdf_rel_path,
         "page_count": len(pages),
         "total_clauses": len(prepared_clauses),
-        "verified_count": len(verified_nos),
-        "unverified_clauses": unverified_nos,
+        "verified_count": len(reviewed),
+        "unverified_clauses": [r['clause_no'] for r in prepared_clauses
+                               if not r['transcription_verified']],
+        "machine_matched_count": len(verified_nos),
+        "machine_unmatched_clauses": unverified_nos,
+        "review_ledger_sha256": review_ledger_sha256,
         "s0_required_clauses": {
             cno: {
                 "clause_id": by_no[cno]["clause_id"],
@@ -334,6 +369,11 @@ def verify_272(
         ]
         if missing:
             raise RuntimeError(f"S0 required clauses unverified or missing in DB: {missing}")
+        from app.repo.evidence_repo import get_verified_clauses_for_edition
+        live = get_verified_clauses_for_edition(conn, edition_id=EDITION_ID,
+                                               clause_nos=list(S0_REQUIRED_CLAUSES))
+        if {r['clause_no'] for r in live} != set(S0_REQUIRED_CLAUSES):
+            raise RuntimeError('S0 required clauses lack valid live review provenance')
 
     return {
         "edition_id": EDITION_ID,
@@ -347,6 +387,9 @@ def verify_272(
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Seed and verify 京建发〔2010〕272号 clauses")
     parser.add_argument("--database-url", default=None, help="Optional SQLAlchemy database URL")
+    parser.add_argument('--review-ledger', type=Path)
+    parser.add_argument('--review-ledger-sha256', help='Digest from the controlled approval register')
+    parser.add_argument('--review-kind', choices=['human', 'synthetic'], default='human')
     parser.add_argument(
         "--verify-only",
         action="store_true",
@@ -354,7 +397,11 @@ def main(argv: list[str] | None = None) -> int:
     )
     args = parser.parse_args(argv)
     engine = get_engine(args.database_url)
-    summary = verify_272(engine=engine) if args.verify_only else seed_272(engine=engine)
+    summary = verify_272(engine=engine) if args.verify_only else seed_272(
+        engine=engine, review_ledger_path=args.review_ledger,
+        review_ledger_sha256=args.review_ledger_sha256,
+        review_kind=args.review_kind,
+    )
     print(json.dumps(summary, ensure_ascii=False, indent=2))
     return 0
 

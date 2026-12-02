@@ -2,12 +2,13 @@
 
 from __future__ import annotations
 
+from copy import deepcopy
 from typing import Any, Mapping, Sequence
 
 from sqlalchemy import Connection
 
 from app.config import get_settings
-from app.db import db_begin, db_connect
+from app.db import db_begin
 from app.llm_gateway import (
     BundleBuildRequest,
     CellExcerptInput,
@@ -173,11 +174,15 @@ def run_case_crosscheck_outside_lock(
     overwrite a newer ``fact_version`` on ``assessment_case``.
     """
     settings = get_settings()
-    with db_connect() as conn:
-        case_row = get_case_for_org(conn, case_id=case_id, org_code=org_code)
-        if case_row is None:
+    # Serialize the short snapshot read with fact writers; release before any I/O.
+    evidence_items = deepcopy(evidence_items)
+    with db_begin() as conn:
+        case_row = get_case_for_org(conn, case_id=case_id, org_code=org_code, for_update=True)
+        if case_row is None or int(case_row["fact_version"]) != expected_fact_version:
             return []
         facts = list_active_facts(conn, case_id=case_id)
+        if any(int(f["case_id"]) != case_id or int(f["fact_version"]) > expected_fact_version for f in facts):
+            raise ValueError("crosscheck_fact_snapshot_mismatch")
         tracks = [str(t).strip() for t in (case_row.get("tracks") or ["repair_fund"]) if str(t).strip()]
         requests_by_track = {
             t: build_bundle_request_for_case(
@@ -217,6 +222,10 @@ def run_case_crosscheck_outside_lock(
         is_stale = live_fv != expected_fact_version
 
         for t, res in results_by_track.items():
+            if res.fact_version != expected_fact_version or (
+                res.run_record is not None and res.run_record.fact_version != expected_fact_version
+            ):
+                raise ValueError("crosscheck_result_version_mismatch")
             audit_id = persist_outbound_audit(conn, res.outbound_audit)
             if res.run_record is not None:
                 run_rec = res.run_record

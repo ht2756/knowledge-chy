@@ -31,6 +31,7 @@ from core.questions import (
     QUESTION_BY_ID,
     SLOT_BY_KEY,
     TIER1_QUESTIONS_DEF,
+    UNKNOWN_ANSWER_OPTIONS,
     Tier2Candidate,
     detect_building_switch_intent,
     is_old_standard_request,
@@ -76,6 +77,8 @@ def _format_facts_out(facts: list[dict[str, Any]]) -> list[dict[str, Any]]:
                 "fact_version": int(f["fact_version"]),
                 "evidence_id": f.get("evidence_id"),
                 "created_at": created.isoformat() if hasattr(created, "isoformat") else str(created),
+                "options": [o.to_dict() for o in slot.options] if slot is not None else [],
+                "unknown_options": [o.to_dict() for o in UNKNOWN_ANSWER_OPTIONS],
             }
         )
     return out

@@ -36,8 +36,14 @@ from app.llm_gateway import (
     ClauseLocatorInput,
     FactInput,
     OutboundAuthorization,
+    PROMPT_VERSION_A,
+    PROMPT_VERSION_B,
+    ParsedClaim,
+    UnknownItemInput,
     SourceProvenance,
     build_frozen_bundle,
+    chat_request_digest,
+    compare_claims,
     parse_chat_completion_response,
     persist_crosscheck_run,
     persist_outbound_audit,
@@ -302,32 +308,32 @@ def _seed_e2e_environment(conn) -> dict[str, Any]:
                 (
                     'cl_e2e_272_1_2', '京建发〔2010〕272号', '1.2', 'L2',
                     '因住宅所有权人、使用人或第三方使用不当造成的损坏，不适用专项维修资金。', '正文',
-                    1, 1, true, true, 'verified'
+                    1, 1, true, false, 'verified'
                 ),
                 (
                     'cl_e2e_272_2_1', '京建发〔2010〕272号', '2.1', 'L2',
                     '保修期满后的住宅共用部位、共用设施设备维修可按规定申请使用维修资金。', '正文',
-                    1, 1, true, true, 'verified'
+                    1, 1, true, false, 'verified'
                 ),
                 (
                     'cl_e2e_272_2_2', '京建发〔2010〕272号', '2.2', 'L2',
                     '共用部位包括住宅承重结构、外墙面、屋面等，不含户内专有部分。', '正文',
-                    1, 1, true, true, 'verified'
+                    1, 1, true, false, 'verified'
                 ),
                 (
                     'cl_e2e_272_2_3', '京建发〔2010〕272号', '2.3', 'L2',
                     '危及房屋使用安全的紧急情况（如外墙脱落险情），应优先采取应急避险措施。', '正文',
-                    2, 2, true, true, 'verified'
+                    2, 2, true, false, 'verified'
                 ),
                 (
                     'cl_e2e_272_4_5_1', '京建发〔2010〕272号', '4.5.1', 'L2',
                     '外墙面砖空鼓、开裂、脱落达到规定比例或已出现脱落安全隐患的，可申请维修资金（保修期满且属共用部位，如竣工满5年）。', '正文',
-                    4, 4, true, true, 'verified'
+                    4, 4, true, false, 'verified'
                 ),
                 (
                     'cl_e2e_272_4_5_3', '京建发〔2010〕272号', '4.5.3', 'L2',
                     '外墙局部多次修补仍反复脱落的，应查验此前完工及复查材料后确定处理方案。', '正文',
-                    4, 4, true, true, 'verified'
+                    4, 4, true, false, 'verified'
                 ),
                 (
                     'cl_e2e_272_4_9_9_unverified', '京建发〔2010〕272号', '4.9.9', 'L2',
@@ -337,7 +343,7 @@ def _seed_e2e_environment(conn) -> dict[str, Any]:
                 (
                     'cl_e2e_637_3_3_2', 'DB11/T 637-2024', '3.3.2', 'L2',
                     '应结合房屋建造年代、结构体系与构件损伤程度开展安全性评级与现场复核。', '正文',
-                    2, 2, true, true, 'verified'
+                    2, 2, true, false, 'verified'
                 )
             ON CONFLICT (clause_id) DO NOTHING
             """
@@ -585,8 +591,14 @@ def e2e_stack():
 
         with eng.begin() as conn:
             rev = conn.scalar(text("SELECT version_num FROM alembic_version"))
-            assert rev == "0007_wave04_s6_s7"
+            assert rev == "0008_wave04_review_fixes"
+            os.environ["APP_ENV"] = "test"
             seed = _seed_e2e_environment(conn)
+            from tests.wave04.review_fixture import install_synthetic_clause_reviews
+            install_synthetic_clause_reviews(conn, {
+                "cl_e2e_272_1_2", "cl_e2e_272_2_1", "cl_e2e_272_2_2", "cl_e2e_272_2_3",
+                "cl_e2e_272_4_5_1", "cl_e2e_272_4_5_3", "cl_e2e_637_3_3_2",
+            })
 
         worker_cid = docker_cmd(
             "run",
@@ -898,12 +910,10 @@ def test_q2_next_day_correction_late_ai_no_rollback_and_rev1_sha_immutable(e2e_s
         "safety": new_fv,
     }
 
-    # Simulate a LATE old-version AI crosscheck response arriving AFTER the correction
+    # A task starting after correction must reject before building a new-version bundle.
     with eng.connect() as conn:
-        case_row = conn.execute(
-            text("SELECT * FROM assessment_case WHERE case_id = :cid"),
-            {"cid": case_id},
-        ).mappings().one()
+        before_runs = conn.scalar(text("SELECT COUNT(*) FROM ai_crosscheck_run WHERE case_id = :cid"), {"cid": case_id})
+        before_events = conn.scalar(text("SELECT COUNT(*) FROM case_event WHERE case_id = :cid"), {"cid": case_id})
     late_res = run_case_crosscheck_outside_lock(
         case_id=case_id,
         org_code="01029",
@@ -924,15 +934,9 @@ def test_q2_next_day_correction_late_ai_no_rollback_and_rev1_sha_immutable(e2e_s
     for ac in inf_after_late["ai_crosscheck"]:
         assert int(ac["fact_version"]) == new_fv
 
-    sse_lines: list[str] = []
-    with client.stream("GET", f"/api/v1/cases/{case_id}/events", params={"max_events": 40}) as sse_resp:
-        assert sse_resp.status_code == 200
-        for line in sse_resp.iter_lines():
-            sse_lines.append(line)
-            if "crosscheck_completed_stale_version" in line:
-                break
-    sse_body = "\n".join(sse_lines)
-    assert "crosscheck_completed_stale_version" in sse_body
+    with eng.connect() as conn:
+        assert conn.scalar(text("SELECT COUNT(*) FROM ai_crosscheck_run WHERE case_id = :cid"), {"cid": case_id}) == before_runs
+        assert conn.scalar(text("SELECT COUNT(*) FROM case_event WHERE case_id = :cid"), {"cid": case_id}) == before_events
     # Case detail still strictly at new_fv
     assert int(client.get(f"/api/v1/cases/{case_id}").json()["fact_version"]) == new_fv
 
@@ -1177,7 +1181,7 @@ def test_q4_emergency_priority_offline_and_negative_counterexamples(e2e_stack) -
 
 
 def test_neg1_both_ais_wrong_seepage_cause_excluded_and_422_blocked(e2e_stack) -> None:
-    """Neg Case 1: Both non-fixture AIs infer '渗水' cause without cell evidence -> kept in AI view only, excluded from report, 422 on direct submit."""
+    """Fixed A/B hypotheses exercise cause blocking; real model run count stays zero."""
     eng = e2e_stack["engine"]
     seed = e2e_stack["seed"]
     client = _login_client(seed["user_a"], seed["pass_a"])
@@ -1200,7 +1204,7 @@ def test_neg1_both_ais_wrong_seepage_cause_excluded_and_422_blocked(e2e_stack) -
 
     cell_ev = next(e for e in turn["evidence"] if e["kind"] == "excel_cell" and e.get("cell") == "AD9")
 
-    # Build a synthetic bundle & run real A/B crosscheck where BOTH non-fixture AIs claim "外墙脱落系渗水导致"
+    # Synthetic comparator fixture: no model was invoked or real offline response imported.
     breq = BundleBuildRequest(
         case_id=case_id,
         publish_id=seed["publish_id"],
@@ -1215,7 +1219,7 @@ def test_neg1_both_ais_wrong_seepage_cause_excluded_and_422_blocked(e2e_stack) -
                 provenance=SourceProvenance.synthetic(source_id="syn_fact", fields=["fact_key", "fact_value"]),
             )
         ],
-        unknown_items=["damage.cause"],
+        unknown_items=[UnknownItemInput("damage.cause", SourceProvenance.synthetic(source_id="unknown-cause", fields=["unknown_items"]))],
         cell_excerpts=[
             CellExcerptInput(
                 subject_role="self_history",
@@ -1260,9 +1264,10 @@ def test_neg1_both_ais_wrong_seepage_cause_excluded_and_422_blocked(e2e_stack) -
             raw,
             role=role,
             model=model_name,
-            prompt_version="e2e-v1",
-            input_digest=bundle.bundle_sha256,
-            origin="offline_file",
+            prompt_version=PROMPT_VERSION_A if role == "A" else PROMPT_VERSION_B,
+            input_digest=chat_request_digest(bundle, role=role, model=model_name),
+            origin="fixture",
+            is_fixture=True,
         )
 
     rule_eval = evaluate_case_rules(
@@ -1282,15 +1287,23 @@ def test_neg1_both_ais_wrong_seepage_cause_excluded_and_422_blocked(e2e_stack) -
             )
         },
     )
+    response_a = _ai_resp("A", "deepseek-flash-a", "外墙脱落系渗水导致")
+    response_b = _ai_resp("B", "deepseek-flash-b", "外墙脱落系渗水导致")
+    comparison = compare_claims(bundle, response_a.claims[0], response_b.claims[0], rule_evaluation=rule_eval)
+    assert comparison.outcome == "insufficient" and comparison.rule_validation == "blocked"
     ab_res = run_ab_crosscheck(
         bundle=bundle,
         model_a="deepseek-flash-a",
         model_b="deepseek-flash-b",
-        response_a=_ai_resp("A", "deepseek-flash-a", "外墙脱落系渗水导致"),
-        response_b=_ai_resp("B", "deepseek-flash-b", "外墙脱落系渗水导致"),
+        response_a=response_a,
+        response_b=response_b,
         rule_evaluation=rule_eval,
     )
-    assert ab_res.items[0].outcome == "insufficient"
+    assert ab_res.status == "not_run"
+    assert ab_res.items[0].outcome == "not_run"
+    assert ab_res.items[0].comparison_outcome == "insufficient"
+    assert ab_res.summary.executed_count == ab_res.summary.agreement_rate_denominator == 0
+    assert ab_res.summary.agreement_rate is None
     assert ab_res.items[0].rule_validation == "blocked"
     assert ab_res.items[0].can_enter_report is False
 
@@ -1627,11 +1640,11 @@ def test_neg3_unverified_clause_both_ais_agree_missing_not_char_still_blocked(e2
 # ---------------------------------------------------------------------------
 
 
-def test_ab_crosscheck_four_scenarios_matrix(e2e_stack) -> None:
-    """Verify and record per-item A/B crosscheck outcomes for agree, disagree, both_wrong, and single_missing."""
+def test_ab_crosscheck_four_scenarios_matrix(tmp_path: Path) -> None:
+    """Record four synthetic engineering cases separately from zero real model runs."""
     breq = BundleBuildRequest(
         case_id=9001,
-        publish_id=e2e_stack["seed"]["publish_id"],
+        publish_id=1,
         fact_version=1,
         track="repair_fund",
         facts=[
@@ -1643,7 +1656,7 @@ def test_ab_crosscheck_four_scenarios_matrix(e2e_stack) -> None:
                 provenance=SourceProvenance.synthetic(source_id="syn_fact", fields=["fact_key", "fact_value"]),
             )
         ],
-        unknown_items=["damage.cause"],
+        unknown_items=[UnknownItemInput("damage.cause", SourceProvenance.synthetic(source_id="unknown-cause", fields=["unknown_items"]))],
         cell_excerpts=[
             CellExcerptInput(
                 subject_role="self_history",
@@ -1694,9 +1707,10 @@ def test_ab_crosscheck_four_scenarios_matrix(e2e_stack) -> None:
             raw,
             role=role,
             model=model,
-            prompt_version="e2e-v1",
-            input_digest=bundle.bundle_sha256,
-            origin="offline_file",
+            prompt_version=PROMPT_VERSION_A if role == "A" else PROMPT_VERSION_B,
+            input_digest=chat_request_digest(bundle, role=role, model=model),
+            origin="fixture",
+            is_fixture=True,
         )
 
     reg = {
@@ -1727,79 +1741,73 @@ def test_ab_crosscheck_four_scenarios_matrix(e2e_stack) -> None:
         evidence_registry=reg,
     )
 
-    # Case 1: Agree
-    res_agree = run_ab_crosscheck(
-        bundle=bundle,
-        model_a="mA",
-        model_b="mB",
-        response_a=_mk_resp("A", "mA", [{"claim_key": "k_agree", "subject": "合成测试楼", "event_date": "2023-11-16", "evidence_ids": [ev_cell], "finding": "外墙面砖局部空鼓脱落", "gaps": ["缺完工记录"]}]),
-        response_b=_mk_resp("B", "mB", [{"claim_key": "k_agree", "subject": "合成测试楼", "event_date": "2023-11-16", "evidence_ids": [ev_cell], "finding": "外墙面砖局部空鼓脱落", "gaps": ["缺完工记录"], "stance": "support"}]),
-        rule_evaluation=rule_eval,
-    )
-    assert res_agree.status == "completed" and res_agree.summary.agree_count == 1
-    assert res_agree.items[0].outcome == "agree"
-
-    # Case 2: Disagree
-    res_disagree = run_ab_crosscheck(
-        bundle=bundle,
-        model_a="mA",
-        model_b="mB",
-        response_a=_mk_resp("A", "mA", [{"claim_key": "k_disagree", "subject": "subject_current", "event_date": "unknown", "evidence_ids": [ev_clause], "finding": "4.5.1条款支持外墙空鼓脱落纳入核查", "gaps": []}]),
-        response_b=_mk_resp("B", "mB", [{"claim_key": "k_disagree", "subject": "subject_current", "event_date": "unknown", "evidence_ids": [ev_clause], "finding": "4.5.1条款暂不支持直接认定", "gaps": ["缺比例测算"], "stance": "contradict"}]),
-        rule_evaluation=rule_eval,
-    )
-    assert res_disagree.status == "completed" and res_disagree.summary.disagree_count == 1
-    assert res_disagree.items[0].outcome == "disagree"
-
-    # Case 3: Both wrong (hallucinated cause blocked by deterministic rule)
-    res_both_wrong = run_ab_crosscheck(
-        bundle=bundle,
-        model_a="mA",
-        model_b="mB",
-        response_a=_mk_resp("A", "mA", [{"claim_key": "k_both_wrong", "subject": "合成测试楼", "event_date": "2023-11-16", "evidence_ids": [ev_cell], "finding": "外墙脱落系渗水导致", "gaps": []}]),
-        response_b=_mk_resp("B", "mB", [{"claim_key": "k_both_wrong", "subject": "合成测试楼", "event_date": "2023-11-16", "evidence_ids": [ev_cell], "finding": "外墙脱落系渗水导致", "gaps": [], "stance": "support"}]),
-        rule_evaluation=rule_eval,
-    )
-    assert res_both_wrong.items[0].outcome == "insufficient"
-    assert res_both_wrong.items[0].rule_validation == "blocked"
-    assert res_both_wrong.items[0].can_enter_report is False
-
-    # Case 4: Single missing (B truncated / not_run)
-    res_single_missing = run_ab_crosscheck(
-        bundle=bundle,
-        model_a="mA",
-        model_b="mB",
-        response_a=_mk_resp("A", "mA", [{"claim_key": "k_single", "subject": "合成测试楼", "event_date": "2023-11-16", "evidence_ids": [ev_cell], "finding": "原格记载外墙面砖局部空鼓脱落", "gaps": []}]),
-        response_b=_mk_resp("B", "mB", [], finish_reason="length"),
-        rule_evaluation=rule_eval,
-    )
-    assert res_single_missing.items[0].outcome == "insufficient"
-    assert res_single_missing.summary.agree_count == 0
-    assert "准确率" not in json.dumps(res_agree.summary.to_dict(), ensure_ascii=False)
-
-    env_art = (os.environ.get("G3_ARTIFACT_DIR") or "").strip()
-    if env_art:
-        art_dir = Path(env_art) / "wave04_browser"
-        art_dir.mkdir(parents=True, exist_ok=True)
-        matrix_rows = []
-        for label, res in (
-            ("agree", res_agree),
-            ("disagree", res_disagree),
-            ("both_wrong_blocked", res_both_wrong),
-            ("single_missing", res_single_missing),
-        ):
-            matrix_rows.append(
-                {
-                    "scenario": label,
-                    "status": res.status,
-                    "summary": res.summary.to_dict(),
-                    "comparisons": [c.to_dict() for c in res.items],
-                }
-            )
-        (art_dir / "ab_crosscheck_matrix.json").write_text(
-            json.dumps(matrix_rows, ensure_ascii=False, indent=2),
-            encoding="utf-8",
+    base_claim = ParsedClaim("observation", "合成测试楼", "2023-11-16", (ev_cell,),
+                             "外墙面砖局部空鼓脱落", ("缺完工记录",))
+    clause_a = ParsedClaim("clause_check", "京建发〔2010〕272号:4.5.1", "unknown", (ev_clause,),
+                           "4.5.1条款支持外墙空鼓脱落纳入核查", ())
+    clause_b = ParsedClaim("clause_check", clause_a.subject, "unknown", (ev_clause,),
+                           "4.5.1条款暂不支持直接认定", ("缺比例测算",), "contradict")
+    wrong_claim = ParsedClaim("cause_hypothesis", base_claim.subject, base_claim.event_date,
+                              (ev_cell,), "外墙脱落系渗水导致", ())
+    scenarios = [
+        ("agree", base_claim, base_claim, "agree"),
+        ("disagree", clause_a, clause_b, "disagree"),
+        ("both_wrong_blocked", wrong_claim, wrong_claim, "insufficient"),
+        ("single_missing", base_claim, None, "not_run"),
+    ]
+    matrix_rows = []
+    for label, claim_a, claim_b, expected in scenarios:
+        comparison = compare_claims(bundle, claim_a, claim_b, rule_evaluation=rule_eval)
+        assert comparison.outcome == expected
+        if label == "agree":
+            assert comparison.can_enter_candidate
+        else:
+            assert not comparison.can_enter_candidate
+        if label == "both_wrong_blocked":
+            assert comparison.rule_validation == "blocked"
+        response_a = _mk_resp("A", "mA", [claim_a.to_dict()])
+        response_b = _mk_resp("B", "mB", [claim_b.to_dict()] if claim_b else [],
+                              finish_reason="stop" if claim_b else "length")
+        result = run_ab_crosscheck(
+            bundle=bundle, model_a="mA", model_b="mB", response_a=response_a,
+            response_b=response_b, rule_evaluation=rule_eval,
         )
+        assert result.status == "not_run"
+        assert result.items[0].outcome == "not_run"
+        assert result.items[0].comparison_outcome == expected
+        assert not result.items[0].can_enter_candidate
+        assert not result.items[0].can_enter_report
+        assert result.summary.executed_count == result.summary.agreement_rate_denominator == 0
+        assert result.summary.agreement_rate is None
+        assert result.summary.not_run_count == 1
+        matrix_rows.append({
+            "scenario": label, "evidence_kind": "fixed_fixture",
+            "engineering_comparison": comparison.to_dict(),
+            "status": result.status, "summary": result.summary.to_dict(),
+            "comparisons": [item.to_dict() for item in result.items],
+        })
+
+    matrix = {
+        "schema_version": "wave04-ab-matrix-v2",
+        "engineering_summary": {
+            "fixture_scenarios": len(matrix_rows),
+            "comparator_outcomes": {outcome: sum(r["engineering_comparison"]["outcome"] == outcome for r in matrix_rows)
+                                    for outcome in ("agree", "disagree", "insufficient", "not_run")},
+            "rule_blocked_count": sum(r["engineering_comparison"]["rule_validation"] == "blocked" for r in matrix_rows),
+        },
+        "real_model_summary": {
+            "actual_model_calls": 0, "executed_count": 0, "agree_count": 0, "disagree_count": 0,
+            "insufficient_count": 0, "not_run_count": len(matrix_rows),
+            "agreement_rate": None, "agreement_rate_denominator": 0,
+        },
+        "scenarios": matrix_rows,
+    }
+    env_art = (os.environ.get("G3_ARTIFACT_DIR") or "").strip()
+    art_dir = (Path(env_art) / "wave04_browser") if env_art else tmp_path
+    art_dir.mkdir(parents=True, exist_ok=True)
+    matrix_path = art_dir / "ab_crosscheck_matrix.json"
+    matrix_path.write_text(json.dumps(matrix, ensure_ascii=False, indent=2), encoding="utf-8")
+    assert json.loads(matrix_path.read_text(encoding="utf-8"))["real_model_summary"]["executed_count"] == 0
 
 
 # ---------------------------------------------------------------------------

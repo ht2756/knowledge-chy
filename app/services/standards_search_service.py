@@ -7,6 +7,7 @@ from typing import Any
 from sqlalchemy import Connection, text
 
 from app.repo.evidence_repo import (
+    _CLAUSE_REVIEW_SQL,
     _PAGES_READABLE_SQL,
     ensure_clause_evidence_token,
     evaluate_clause_row,
@@ -83,6 +84,7 @@ def search_standards_clauses(
                 c.download_verified,
                 c.transcription_verified,
                 {_PAGES_READABLE_SQL},
+                {_CLAUSE_REVIEW_SQL},
                 se.version AS edition_version,
                 se.status AS edition_status,
                 se.doc_sha256,
@@ -130,6 +132,15 @@ def search_standards_clauses(
         trans_ok = bool(evaluated["transcription_verified"])
         text_part_ok = evaluated["text_part"] == "正文"
         citable = bool(trans_ok and text_part_ok and pdf_ok)
+        if not include_unverified and not citable:
+            continue
+        # A stale stored boolean must not allow a text-only search to reveal an
+        # unreviewed transcription. Metadata remains available for navigation.
+        if q_clean and not citable and not any(
+            q_clean.casefold() in str(r.get(key) or '').casefold()
+            for key in ('clause_no', 'edition_id', 'standard_name', 'standard_code')
+        ):
+            continue
 
         notice = notices_by_ed.get(ed_id)
         if ed_status == "废止" and notice is None:

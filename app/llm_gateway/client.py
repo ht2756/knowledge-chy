@@ -8,15 +8,16 @@ import re
 from dataclasses import dataclass, field
 from datetime import datetime
 from pathlib import Path
-from typing import Any, Literal
+from typing import Any, Callable, Literal
 
 import httpx
 
-from .audit import sha256_canonical, utc_now
-from .bundle import FrozenOutboundBundle
+from .audit import InMemoryAuditStore, sha256_canonical, utc_now
+from .bundle import FrozenOutboundBundle, revalidate_outbound_bundle
+from .policy import OutboundAuthorization, OutboundPolicyError
 
-PROMPT_VERSION_A = "s6-ab-proposer-v1"
-PROMPT_VERSION_B = "s6-ab-verifier-v1"
+PROMPT_VERSION_A = "s6-ab-proposer-v2"
+PROMPT_VERSION_B = "s6-ab-verifier-v2"
 DEFAULT_MAX_TOKENS = 2500
 
 _THINK_TAG_RE = re.compile(r"<think>.*?</think>", re.DOTALL | re.IGNORECASE)
@@ -140,6 +141,13 @@ def parse_chat_completion_response(
 ) -> ModelResponseResult:
     """Parse OpenAI-compatible response, stripping reasoning_content and checking finish_reason == 'stop'."""
     ts = responded_at or utc_now()
+    if isinstance(raw_response, dict) and raw_response.get("model") not in (None, model):
+        return ModelResponseResult(
+            role=role, status="failed", origin=origin, model=model,
+            prompt_version=prompt_version, input_digest=input_digest,
+            output_digest=None, finish_reason=None, responded_at=ts,
+            reason_code="response_model_mismatch", is_fixture=is_fixture or origin == "fixture",
+        )
     if not isinstance(raw_response, dict):
         return ModelResponseResult(
             role=role,
@@ -228,6 +236,8 @@ def parse_chat_completion_response(
         if not isinstance(parsed_json, dict) or not isinstance(parsed_json.get("claims"), list):
             raise ValueError("claims_list_required")
         claims = tuple(_parse_claim_item(item) for item in parsed_json["claims"])
+        if len({c.claim_key for c in claims}) != len(claims):
+            raise ValueError("duplicate_claim_key")
     except (json.JSONDecodeError, ValueError, TypeError) as exc:
         return ModelResponseResult(
             role=role,
@@ -260,7 +270,7 @@ def parse_chat_completion_response(
     )
 
 
-def build_chat_request_payload(
+def _build_chat_request_payload(
     bundle: FrozenOutboundBundle,
     *,
     role: Literal["A", "B"],
@@ -271,6 +281,12 @@ def build_chat_request_payload(
     """Build an allowlisted OpenAI-compatible request body strictly from a FrozenOutboundBundle."""
     if not bundle.audit_record.allowed or bundle.input_scope not in {"synthetic", "authorized_redacted"}:
         raise PermissionError("Cannot build LLM request from unapproved bundle")
+    if role not in {"A", "B"} or not model.strip():
+        raise ValueError("invalid_request_role_or_model")
+    if sha256_canonical(bundle.outbound_payload) != bundle.bundle_sha256:
+        raise ValueError("frozen_bundle_digest_mismatch")
+    if bundle.outbound_payload.get("fact_version") != bundle.fact_version:
+        raise ValueError("frozen_bundle_version_mismatch")
 
     ver = prompt_version or (PROMPT_VERSION_A if role == "A" else PROMPT_VERSION_B)
     if role == "A":
@@ -278,7 +294,8 @@ def build_chat_request_payload(
             "You are Model A (proposer). Read only the frozen evidence bundle JSON and output "
             "candidate claims in JSON: {\"claims\":[{\"claim_key\":...,\"subject\":...,"
             "\"event_date\":...,\"evidence_ids\":[...],\"finding\":...,\"gaps\":[...]}]}. "
-            "Never invent IDs or dates not present in the bundle."
+            "Never invent IDs or dates not present in the bundle. Use exact fact_key=value, "
+            "an exact excerpt, or a server-reviewed supported_assertions finding; do not infer causes or completion."
         )
     else:
         # B is strictly independent and never receives A's output.
@@ -288,7 +305,8 @@ def build_chat_request_payload(
             "{\"claims\":[{\"claim_key\":...,\"subject\":...,\"event_date\":...,"
             "\"evidence_ids\":[...],\"finding\":...,\"gaps\":[...],"
             "\"stance\":\"support|unsupported|contradict\"}]}. "
-            "Never invent IDs or dates not present in the bundle."
+            "Never invent IDs or dates not present in the bundle. Use exact fact_key=value, "
+            "an exact excerpt, or a server-reviewed supported_assertions finding; do not infer causes or completion."
         )
 
     user_content = json.dumps(bundle.outbound_payload, ensure_ascii=False, sort_keys=True)
@@ -307,9 +325,35 @@ def build_chat_request_payload(
             "model": model,
             "prompt_version": ver,
             "bundle_sha256": bundle.bundle_sha256,
+            "request_body": request_body,
         }
     )
     return request_body, input_digest
+
+
+def chat_request_digest(
+    bundle: FrozenOutboundBundle, *, role: Literal["A", "B"], model: str,
+    prompt_version: str | None = None, max_tokens: int = DEFAULT_MAX_TOKENS,
+) -> str:
+    """Pure binding calculation for imported responses, distinct from bundle SHA-256."""
+    return _build_chat_request_payload(
+        bundle, role=role, model=model, prompt_version=prompt_version, max_tokens=max_tokens,
+    )[1]
+
+
+def build_chat_request_payload(
+    bundle: FrozenOutboundBundle, *, role: Literal["A", "B"], model: str,
+    prompt_version: str | None = None, max_tokens: int = DEFAULT_MAX_TOKENS,
+    recipient: str | None = None, authorization: OutboundAuthorization | None = None,
+) -> tuple[dict[str, Any], str]:
+    """Authorize request construction at the current time; no cached grant fallback."""
+    revalidate_outbound_bundle(
+        bundle, recipient=recipient or bundle.recipient, purpose=bundle.purpose,
+        authorization=authorization,
+    )
+    return _build_chat_request_payload(
+        bundle, role=role, model=model, prompt_version=prompt_version, max_tokens=max_tokens,
+    )
 
 
 def load_offline_response_file(
@@ -317,6 +361,9 @@ def load_offline_response_file(
     *,
     expected_bundle_sha256: str,
     role: Literal["A", "B"],
+    expected_input_digest: str,
+    expected_model: str,
+    expected_prompt_version: str | None = None,
 ) -> ModelResponseResult:
     """Import and verify an offline A or B model response file against bundle_sha256."""
     raw = json.loads(response_path.read_text(encoding="utf-8"))
@@ -328,13 +375,16 @@ def load_offline_response_file(
         raise ValueError("offline_response_bundle_sha256_mismatch")
 
     file_role = raw.get("role")
-    if file_role is not None and file_role != role:
+    if file_role != role:
         raise ValueError("offline_response_role_mismatch")
 
     model = str(raw.get("model") or "").strip() or None
-    prompt_version = str(
-        raw.get("prompt_version") or (PROMPT_VERSION_A if role == "A" else PROMPT_VERSION_B)
-    ).strip()
+    prompt_version = str(raw.get("prompt_version") or "").strip()
+    if not expected_model or model != expected_model:
+        raise ValueError("offline_response_model_mismatch")
+    expected_prompt_version = expected_prompt_version or (PROMPT_VERSION_A if role == "A" else PROMPT_VERSION_B)
+    if prompt_version != expected_prompt_version:
+        raise ValueError("offline_response_prompt_version_mismatch")
     is_fixture = bool(raw.get("is_fixture", False))
 
     ts_raw = raw.get("responded_at") or raw.get("timestamp")
@@ -342,14 +392,9 @@ def load_offline_response_file(
     if isinstance(ts_raw, str) and ts_raw.strip():
         responded_at = datetime.fromisoformat(ts_raw.strip().replace("Z", "+00:00"))
 
-    input_digest = sha256_canonical(
-        {
-            "role": role,
-            "model": model,
-            "prompt_version": prompt_version,
-            "bundle_sha256": expected_bundle_sha256,
-        }
-    )
+    input_digest = raw.get("input_digest")
+    if not expected_input_digest or input_digest != expected_input_digest:
+        raise ValueError("offline_response_input_digest_mismatch")
     envelope = raw.get("response")
     if not isinstance(envelope, dict):
         return ModelResponseResult(
@@ -389,6 +434,8 @@ class LLMGatewayClient:
         timeout_seconds: float = 30.0,
         http_client: httpx.Client | None = None,
         network_offline: bool = False,
+        authorization_resolver: Callable[[str], OutboundAuthorization | None] | None = None,
+        audit_store: InMemoryAuditStore | None = None,
     ) -> None:
         self.base_url = (base_url if base_url is not None else os.environ.get("LLM_BASE_URL", "")).strip().rstrip("/")
         self.api_key = (
@@ -399,6 +446,13 @@ class LLMGatewayClient:
         self.timeout_seconds = timeout_seconds
         self._http_client = http_client
         self.network_offline = network_offline
+        self.authorization_resolver = authorization_resolver
+        self.audit_store = audit_store
+        self.last_outbound_audit = None
+
+    def recipient_for_model(self, model: str) -> str:
+        """Authorization recipient is the actual endpoint plus exact requested model."""
+        return f"{self.base_url}/chat/completions#model={model}"
 
     @classmethod
     def from_settings(cls, *, http_client: httpx.Client | None = None) -> "LLMGatewayClient":
@@ -426,14 +480,8 @@ class LLMGatewayClient:
         """Send an allowlisted frozen bundle to the configured OpenAI-compatible endpoint."""
         target_model = (model or os.environ.get("LLM_MODEL", "")).strip()
         ver = prompt_version or (PROMPT_VERSION_A if role == "A" else PROMPT_VERSION_B)
-        input_digest = sha256_canonical(
-            {
-                "role": role,
-                "model": target_model or None,
-                "prompt_version": ver,
-                "bundle_sha256": bundle.bundle_sha256,
-            }
-        )
+        input_digest = None
+        self.last_outbound_audit = None
 
         if self.network_offline or not self.base_url or not target_model:
             return ModelResponseResult(
@@ -461,24 +509,47 @@ class LLMGatewayClient:
                 reason_code="outbound_policy_rejected",
             )
 
-        request_body, input_digest = build_chat_request_payload(
-            bundle,
-            role=role,
-            model=target_model,
-            prompt_version=ver,
-            max_tokens=max_tokens,
-        )
         headers = {"Content-Type": "application/json"}
         if self.api_key:
             headers["Authorization"] = f"Bearer {self.api_key}"
 
         url = f"{self.base_url}/chat/completions"
         try:
+            # Real-data sends require a fresh grant lookup, never a cached allowed flag.
+            authorization = (
+                self.authorization_resolver(bundle.auth_ref)
+                if self.authorization_resolver is not None and bundle.auth_ref else None
+            )
+            self.last_outbound_audit = revalidate_outbound_bundle(
+                bundle, recipient=self.recipient_for_model(target_model), purpose=bundle.purpose,
+                authorization=authorization, audit_store=self.audit_store,
+            )
+            request_body, input_digest = build_chat_request_payload(
+                bundle, role=role, model=target_model, prompt_version=ver, max_tokens=max_tokens,
+                recipient=self.recipient_for_model(target_model), authorization=authorization,
+            )
+            # Serialization/building can outlive a grant. Resolve again at dispatch.
+            authorization = (
+                self.authorization_resolver(bundle.auth_ref)
+                if self.authorization_resolver is not None and bundle.auth_ref else None
+            )
+            self.last_outbound_audit = revalidate_outbound_bundle(
+                bundle, recipient=self.recipient_for_model(target_model), purpose=bundle.purpose,
+                authorization=authorization, audit_store=self.audit_store,
+            )
+        except OutboundPolicyError as exc:
+            self.last_outbound_audit = exc.audit_record
+            return ModelResponseResult(
+                role=role, status="not_run", origin="not_run", model=target_model,
+                prompt_version=ver, input_digest=input_digest, output_digest=None,
+                finish_reason=None, reason_code=exc.reason_code,
+            )
+        try:
             if self._http_client is not None:
-                resp = self._http_client.post(url, json=request_body, headers=headers, timeout=self.timeout_seconds)
+                resp = self._http_client.post(url, json=request_body, headers=headers, timeout=self.timeout_seconds, follow_redirects=False)
             else:
                 with httpx.Client(timeout=self.timeout_seconds) as client:
-                    resp = client.post(url, json=request_body, headers=headers)
+                    resp = client.post(url, json=request_body, headers=headers, follow_redirects=False)
             resp.raise_for_status()
             data = resp.json()
         except (httpx.HTTPError, OSError, ValueError):

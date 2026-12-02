@@ -17,14 +17,14 @@ export const useWorkspaceStore = defineStore('workspace', {
       if (caseId !== undefined && caseId !== null) {
         this.activeCaseId = String(caseId)
       }
-      if (conversationId !== undefined && conversationId !== null) {
-        this.activeConversationId = String(conversationId)
+      if (conversationId !== undefined) {
+        this.activeConversationId = conversationId == null ? null : String(conversationId)
       }
-      if (buildingId !== undefined && buildingId !== null) {
-        this.activeBuildingId = String(buildingId)
+      if (buildingId !== undefined) {
+        this.activeBuildingId = buildingId == null ? null : String(buildingId)
       }
-      if (buildingLabel) {
-        this.activeBuildingLabel = buildingLabel
+      if (buildingLabel !== undefined) {
+        this.activeBuildingLabel = buildingLabel || ''
       }
       if (Array.isArray(tracks) && tracks.length) {
         this.activeTracks = [...tracks]

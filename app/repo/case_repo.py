@@ -590,6 +590,8 @@ def insert_confirmed_fact_for_version(
     building_id: int | None = None,
 ) -> int:
     """Insert a fact at an already-bumped fact_version and supersede prior active facts."""
+    if evidence_id is not None:
+        raise ValueError("new fact evidence must be issued by the server")
     old_rows = conn.execute(
         text(
             """
@@ -834,7 +836,11 @@ def insert_case_event(
     actor: str,
     detail: dict[str, Any] | None = None,
 ) -> int:
-    """Append an event row to case_event and return its event_id."""
+    """Serialize same-case event allocation until commit to preserve SSE order."""
+    conn.execute(
+        text("SELECT case_id FROM assessment_case WHERE case_id=:case_id FOR UPDATE"),
+        {"case_id": case_id},
+    ).one()
     row = conn.execute(
         text(
             """

@@ -1,5 +1,6 @@
 <template>
-  <div class="qa-page" v-loading="pageLoading">
+  <div class="qa-page" v-loading="pageLoading" data-testid="case-workspace"
+    :data-state-ready="!!currentCase && !confirmingQuestionId && !sending">
     <!-- Top Emergency Alert: ONLY when emergency_active === true -->
     <el-alert
       v-if="emergencyActive === true"
@@ -433,13 +434,14 @@
                     </div>
                     <div class="fact-actions" v-if="fact.question_id">
                       <span class="muted-text">更正为：</span>
+                      <span v-if="!factEditOptions(fact).length" class="muted-text">槽位选项待加载，请刷新后更正</span>
                       <el-button
                         v-for="opt in factEditOptions(fact)"
                         :key="opt.value"
                         size="small"
                         link
                         type="primary"
-                        :disabled="isCurrentFactOption(fact, opt)"
+                        :disabled="isCurrentFactOption(fact, opt) || sending || !!confirmingQuestionId || !currentCase"
                         :data-testid="`edit-fact-${fact.question_id}-${opt.label}`"
                         @click="answerQuestion(fact.question_id, opt.value)"
                       >
@@ -475,7 +477,7 @@
 
                 <el-empty
                   v-if="!inferenceTracks.length"
-                  description="当前尚未运行分轨推断（未运行）"
+                  description="当前事实版本的分轨推断待计算（尚无可用结果）"
                   :image-size="48"
                 />
 
@@ -500,13 +502,22 @@
                     </div>
 
                     <div class="inference-meta muted-text">
-                      <span>有效样本数 n_eff：{{ tr.n_eff ?? 0 }}</span>
+                      <span v-if="tr.mode === 'formal_backtest'">有效样本数 n_eff：{{ tr.n_eff ?? 0 }}</span>
+                      <span v-else>历史目录样本数：{{ tr.sample_count ?? '未记录' }}</span>
                       <span> · 结果状态：{{ outcomeLabel(tr.outcome) }}</span>
-                      <span v-if="tr.tendency_grade"> · 历史参考倾向：{{ tr.tendency_grade }}</span>
+                      <span v-if="tr.mode === 'formal_backtest' && tr.tendency_grade"> · 历史参考倾向：{{ tr.tendency_grade }}</span>
+                    </div>
+                    <div v-if="tr.mode !== 'formal_backtest'" class="muted-text">
+                      <div>{{ tr.sample_note || '同机构历史目录统计，非相似度检索，不代表本楼评级或资格。' }}</div>
+                      正式倾向未启用（当前未绑定已评测检索链）。
                     </div>
 
                     <!-- Distribution bars or empty state -->
-                    <div v-if="hasDistribution(tr.distribution)" class="dist-box">
+                    <div v-if="showTrackDistribution(tr)" class="dist-box"
+                      :data-testid="`inference-distribution-${tr.track}`">
+                      <div v-if="tr.mode !== 'formal_backtest'" class="muted-text">
+                        同机构历史目录样本分布（非正式倾向）：
+                      </div>
                       <div
                         v-for="(prob, label) in tr.distribution"
                         :key="label"
@@ -895,7 +906,7 @@
 </template>
 
 <script setup>
-import { computed, onBeforeUnmount, onMounted, reactive, ref, watch } from 'vue'
+import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { ElMessage } from 'element-plus'
 import { Document } from '@element-plus/icons-vue'
@@ -903,6 +914,8 @@ import { api, ApiError, newUuid } from '@/api/client'
 import { useAuthStore } from '@/stores/auth'
 import { useWorkspaceStore } from '@/stores/workspace'
 import EvidenceDrawer from '@/components/EvidenceDrawer.vue'
+import { createRequestScope, currentResults, matchesCase, validFactVersion } from '@/api/requestScope'
+import { CASE_EVENT_NAMES } from '@/api/caseEvents'
 
 const route = useRoute()
 const router = useRouter()
@@ -910,6 +923,8 @@ const authStore = useAuthStore()
 const workspaceStore = useWorkspaceStore()
 
 const caseId = computed(() => String(route.params.caseId))
+const requests = createRequestScope(() => caseId.value)
+const observedVersion = ref(null)
 
 const pageLoading = ref(false)
 const pageError = ref('')
@@ -926,7 +941,6 @@ const sideTab = ref('facts')
 
 const drawerVisible = ref(false)
 const activeEvidenceId = ref('')
-const questionOptionsCache = reactive({})
 
 // Standards active search state
 const stdQuery = ref('')
@@ -944,33 +958,15 @@ let reconnectTimer = null
 let lastSeenEventId = null
 const seenEventIds = new Set()
 
-const fallbackOptions = [
-  { label: '是', value: '是' },
-  { label: '否', value: '否' },
-  { label: '不知道', value: '不知道' }
-]
-
-const defaultUnknownOptions = [
-  { label: '不知道', value: '不知道' },
-  { label: '无法现场测得', value: '无法现场测得' },
-  { label: '不适用', value: '不适用' }
-]
-
-const knownQuestionOptions = {
-  q_completion_or_review_record: [
-    { label: '有相关记录', value: '有（用户自述，未核验原件）' },
-    { label: '无完工/复查记录', value: '无' },
-    { label: '不知道', value: '不知道' }
-  ]
-}
-
-const conversationId = computed(() => {
-  return caseData.value?.conversation_id || workspaceStore.activeConversationId
-})
-
-const factVersion = computed(() => caseData.value?.fact_version ?? 1)
+const currentCase = computed(() => matchesCase(caseData.value, caseId.value) &&
+  caseData.value.fact_version === observedVersion.value ? caseData.value : null)
+const conversationId = computed(() => currentCase.value?.conversation_id || null)
+const factVersion = computed(() => observedVersion.value)
 const caseTracks = computed(() => caseData.value?.tracks?.length ? caseData.value.tracks : ['repair_fund'])
-const latestTurn = computed(() => caseData.value?.latest_turn || null)
+const latestTurn = computed(() => {
+  const turn = currentCase.value?.latest_turn
+  return matchesCase(turn, caseId.value) && turn.fact_version === factVersion.value ? turn : null
+})
 const latestTurnId = computed(() => latestTurn.value?.turn_id || null)
 
 const emergencyActive = computed(() => {
@@ -991,7 +987,6 @@ const emergencyWarningText = computed(() => {
 const buildingLabel = computed(() => {
   return (
     caseData.value?.building_alias ||
-    workspaceStore.activeBuildingLabel ||
     '评估事项'
   )
 })
@@ -1036,7 +1031,7 @@ const selectedEditionsText = computed(() => {
 const messages = computed(() => caseData.value?.messages || [])
 
 const pendingClarification = computed(() => {
-  const c = caseData.value?.pending_building_clarification || latestTurn.value?.pending_building_clarification
+  const c = currentCase.value?.pending_building_clarification
   if (!c || typeof c !== 'object') return null
   if (c.status === 'resolved' || c.needs_clarification === false || c.resolved === true) return null
   return c
@@ -1093,25 +1088,20 @@ const missingMaterials = computed(() => {
 
 const pendingQuestions = computed(() => {
   const q1 = latestTurn.value?.questions
-  const q2 = caseData.value?.pending_questions
+  const q2 = currentCase.value?.pending_questions
   const list = Array.isArray(q1) ? q1 : Array.isArray(q2) ? q2 : []
-  for (const q of list) {
-    if (q.question_id && Array.isArray(q.options) && q.options.length) {
-      questionOptionsCache[q.question_id] = q.options
-    }
-  }
   return list
 })
 
 const allFacts = computed(() => {
-  const list = caseData.value?.facts
+  const list = currentCase.value?.facts
   if (!Array.isArray(list)) return []
   return list.filter((f) => f.verify_status !== 'superseded')
 })
 
 const evidenceList = computed(() => {
   const fromTurn = latestTurn.value?.evidence
-  const fromCase = caseData.value?.evidence
+  const fromCase = currentCase.value?.evidence
   return Array.isArray(fromTurn) && fromTurn.length
     ? fromTurn
     : Array.isArray(fromCase)
@@ -1120,7 +1110,7 @@ const evidenceList = computed(() => {
 })
 
 const neighborReferences = computed(() => {
-  const fromCase = caseData.value?.neighbor_references
+  const fromCase = currentCase.value?.neighbor_references
   const fromTurn = latestTurn.value?.neighbor_references
   return Array.isArray(fromCase) && fromCase.length
     ? fromCase
@@ -1130,25 +1120,17 @@ const neighborReferences = computed(() => {
 })
 
 const inferenceTracks = computed(() => {
-  const fromEndpoint = inferenceData.value?.tracks
-  const fromCase = caseData.value?.inference
-  const list = Array.isArray(fromEndpoint) && fromEndpoint.length
-    ? fromEndpoint
-    : Array.isArray(fromCase)
-      ? fromCase
-      : []
-  return list.filter((item) => item.fact_version === undefined || item.fact_version === factVersion.value || item.is_current !== false)
+  const endpoint = inferenceData.value
+  const list = matchesCase(endpoint, caseId.value) && endpoint.fact_version === factVersion.value
+    ? endpoint.tracks : currentCase.value?.inference
+  return currentResults(list, caseId.value, factVersion.value)
 })
 
 const aiCrosscheckList = computed(() => {
-  const fromEndpoint = inferenceData.value?.ai_crosscheck
-  const fromCase = caseData.value?.ai_crosscheck
-  const list = Array.isArray(fromEndpoint) && fromEndpoint.length
-    ? fromEndpoint
-    : Array.isArray(fromCase)
-      ? fromCase
-      : []
-  return list.filter((item) => item.fact_version === undefined || item.fact_version === factVersion.value || item.is_current !== false)
+  const endpoint = inferenceData.value
+  const list = matchesCase(endpoint, caseId.value) && endpoint.fact_version === factVersion.value
+    ? endpoint.ai_crosscheck : currentCase.value?.ai_crosscheck
+  return currentResults(list, caseId.value, factVersion.value)
 })
 
 function roleLabel(role) {
@@ -1185,7 +1167,7 @@ function questionOptions(q) {
           ? { label: o, value: o }
           : { label: o.label || o.value, value: o.value ?? o.label }
       )
-    : [...fallbackOptions]
+    : []
 
   const extraUnknown = Array.isArray(q.unknown_options) && q.unknown_options.length
     ? q.unknown_options.map((o) =>
@@ -1193,26 +1175,27 @@ function questionOptions(q) {
           ? { label: o, value: o }
           : { label: o.label || o.value, value: o.value ?? o.label }
       )
-    : defaultUnknownOptions
+    : []
 
-  const seen = new Set(base.map((o) => o.label))
+  const seen = new Set(base.map((o) => o.value))
   for (const u of extraUnknown) {
-    if (!seen.has(u.label)) {
+    if (!seen.has(u.value)) {
       base.push(u)
-      seen.add(u.label)
+      seen.add(u.value)
     }
   }
   return base
 }
 
 function factEditOptions(fact) {
-  if (fact.question_id && questionOptionsCache[fact.question_id]) {
-    return questionOptions({ options: questionOptionsCache[fact.question_id] })
-  }
-  if (fact.question_id && knownQuestionOptions[fact.question_id]) {
-    return knownQuestionOptions[fact.question_id]
-  }
-  return [...fallbackOptions, ...defaultUnknownOptions.slice(1)]
+  const definitions = currentCase.value?.fact_question_definitions
+  const definition = Array.isArray(definitions)
+    ? definitions.find((q) => q.question_id === fact.question_id)
+    : definitions?.[fact.question_id]
+  const question = definition || (Array.isArray(fact.options) && fact.options.length ? fact : null) ||
+    pendingQuestions.value.find((q) => q.question_id === fact.question_id)
+  // Missing server definitions must not turn an enum into a yes/no question.
+  return question ? questionOptions(question) : []
 }
 
 function formatFactValue(fact) {
@@ -1286,6 +1269,11 @@ function hasDistribution(dist) {
   return dist && typeof dist === 'object' && Object.keys(dist).length > 0
 }
 
+function showTrackDistribution(track) {
+  return track.fact_version === factVersion.value && hasDistribution(track.distribution) &&
+    (track.mode === 'formal_backtest' || (Number.isInteger(track.sample_count) && track.sample_count > 0))
+}
+
 function crosscheckStatusType(status) {
   if (status === 'agree') return 'success'
   if (status === 'disagree') return 'warning'
@@ -1325,49 +1313,70 @@ function buildEvidencePdfUrl(ev) {
 }
 
 async function fetchInference() {
+  if (!currentCase.value) return
+  const request = requests.begin('inference')
+  const version = factVersion.value
   inferenceLoading.value = true
   try {
-    const inf = await api.getCaseInference(caseId.value)
-    if (inf && Number(inf.fact_version) >= factVersion.value) {
+    const inf = await api.getCaseInference(request.key)
+    if (requests.current(request) && version === factVersion.value &&
+        matchesCase(inf, request.key) && inf.fact_version === version) {
       inferenceData.value = inf
     }
   } catch {
-    // Fallback gracefully to caseData.inference if endpoint is unavailable
+    if (requests.current(request) && version === factVersion.value) inferenceData.value = null
   } finally {
+    if (requests.current(request)) inferenceLoading.value = false
+  }
+}
+
+function observeVersion(version) {
+  if (validFactVersion(version) && (factVersion.value === null || version > factVersion.value)) {
+    observedVersion.value = version
+    inferenceData.value = null
+    drawerVisible.value = false
+    activeEvidenceId.value = ''
+    requests.begin('inference')
     inferenceLoading.value = false
   }
 }
 
 async function refreshCaseState(silent = false) {
+  const request = requests.begin('case')
   if (!silent) {
     pageLoading.value = true
   }
   pageError.value = ''
   try {
-    const data = await api.getCase(caseId.value)
+    const data = await api.getCase(request.key)
+    if (!requests.current(request)) return false
+    if (!matchesCase(data, request.key) || !validFactVersion(data.fact_version) ||
+        data.fact_version < (factVersion.value || 0)) return false
+    observeVersion(data.fact_version)
     caseData.value = data
     if (data.capabilities) {
       authStore.mergeCapabilities(data.capabilities)
     }
     workspaceStore.setCaseContext({
-      caseId: data.case_id || caseId.value,
+      caseId: data.case_id,
       conversationId: data.conversation_id,
       buildingId: data.building_id,
       buildingLabel: data.building_alias,
       tracks: data.tracks
     })
+    return true
   } catch (err) {
+    if (!requests.current(request)) return false
     pageError.value = err?.message || '无法加载评估事项（无权限或不存在）'
+    return false
   } finally {
-    if (!silent) {
-      pageLoading.value = false
-    }
+    if (requests.current(request)) pageLoading.value = false
   }
 }
 
 async function refreshAll(silent = false) {
-  await refreshCaseState(silent)
-  if (!pageError.value) {
+  const scope = requests.capture()
+  if (await refreshCaseState(silent) && requests.matches(scope)) {
     await fetchInference()
   }
 }
@@ -1390,12 +1399,14 @@ function handleSseBusinessEvent(rawEvent) {
   } catch {
     payload = null
   }
+  if (!matchesCase(payload, caseId.value)) return
   const eid = rawEvent.lastEventId || payload?.event_id
   if (eid !== undefined && eid !== null && eid !== '') {
     const key = String(eid)
     if (seenEventIds.has(key)) return
     seenEventIds.add(key)
-    lastSeenEventId = key
+    if (!lastSeenEventId || Number(key) > Number(lastSeenEventId)) lastSeenEventId = key
+    if (seenEventIds.size > 1000) seenEventIds.delete(seenEventIds.values().next().value)
   }
 
   // Guard against stale AI/inference events from older fact versions
@@ -1405,12 +1416,8 @@ function handleSseBusinessEvent(rawEvent) {
     }
   }
 
-  if (payload?.event_type === 'inference_updated' || payload?.event_type === 'crosscheck_updated') {
-    fetchInference()
-    refreshCaseState(true)
-  } else {
-    refreshAll(true)
-  }
+  observeVersion(payload.fact_version)
+  refreshAll(true)
 }
 
 function connectSse() {
@@ -1425,59 +1432,65 @@ function connectSse() {
 
   const es = new EventSource(url, { withCredentials: true })
   eventSource = es
+  const scope = requests.capture()
+  const active = () => eventSource === es && requests.matches(scope)
 
   es.onopen = () => {
+    if (!active()) return
     sseState.value = 'connected'
+    // Native EventSource retries fire open again. Re-read the snapshot even if
+    // no replay events arrive (expired cursor, missed commit, or lost connection).
+    refreshAll(true)
   }
 
   es.addEventListener('heartbeat', () => {
+    if (!active()) return
     sseState.value = 'connected'
   })
 
   es.addEventListener('snapshot_resync', () => {
+    if (!active()) return
+    seenEventIds.clear()
+    lastSeenEventId = null
     sseState.value = 'connected'
     refreshAll(true)
   })
 
   es.addEventListener('access_revoked', () => {
+    if (!active()) return
     sseState.value = 'revoked'
     closeSse()
+    requests.invalidate()
+    caseData.value = null
+    inferenceData.value = null
+    workspaceStore.reset()
   })
 
-  const eventNames = [
-    'case_created',
-    'message_created',
-    'fact_confirmed',
-    'fact_updated',
-    'inference_updated',
-    'crosscheck_updated',
-    'building_clarification',
-    'report_ready',
-    'report_exported',
-    'field_reviewed',
-    'status_changed'
-  ]
-  for (const name of eventNames) {
-    es.addEventListener(name, handleSseBusinessEvent)
+  const handle = (event) => { if (active()) handleSseBusinessEvent(event) }
+  for (const name of CASE_EVENT_NAMES) {
+    es.addEventListener(name, handle)
   }
-  es.onmessage = handleSseBusinessEvent
+  es.onmessage = handle
 
   es.onerror = () => {
-    if (sseState.value === 'revoked') return
+    if (!active() || sseState.value === 'revoked') return
     sseState.value = 'reconnecting'
     if (es.readyState === EventSource.CLOSED) {
       closeSse()
       reconnectTimer = setTimeout(() => {
-        connectSse()
+        if (requests.matches(scope)) connectSse()
       }, 3000)
     }
   }
 }
 
-async function ensureConversationId() {
+async function ensureConversationId(scope, version) {
+  if (!requests.matches(scope) || version !== factVersion.value) return null
   if (conversationId.value) return conversationId.value
-  const conv = await api.createConversation(caseId.value)
-  workspaceStore.setCaseContext({ conversationId: conv.conversation_id })
+  const conv = await api.createConversation(scope.key)
+  if (!requests.matches(scope) || version !== factVersion.value) return null
+  if (currentCase.value) caseData.value.conversation_id = conv.conversation_id
+  workspaceStore.setCaseContext({ caseId: scope.key, conversationId: conv.conversation_id })
   return conv.conversation_id
 }
 
@@ -1488,47 +1501,44 @@ async function triggerQuickAction(intent, text) {
 }
 
 async function submitClarification(choice, text) {
-  if (sending.value) return
-  sending.value = true
-  const clientMsgId = newUuid()
-  try {
-    const convId = await ensureConversationId()
-    const turn = await api.sendMessage(convId, {
-      client_msg_id: clientMsgId,
-      intent: 'auto',
-      text,
-      expected_fact_version: factVersion.value,
-      clarification_choice: choice
-    })
-    ElMessage.success(choice === 'compare_reference' ? '已记录为邻楼只读对比参考' : '已确认新建评估意图')
-    await refreshAll()
-    if (turn?.sections_preview?.created_case_id) {
-      ElMessage.info(`已生成新事项 #${turn.sections_preview.created_case_id}`)
-    }
-  } catch (err) {
-    ElMessage.error(err?.message || '提交澄清选择失败')
-  } finally {
-    sending.value = false
+  if (sending.value || !currentCase.value) return
+  if (choice === 'new_case') {
+    await router.push({ name: 'buildings', query: {
+      newCase: '1', sourceCaseId: caseId.value,
+      ...(caseData.value.building_id != null ? { excludeBuildingId: String(caseData.value.building_id) } : {})
+    } })
+    return
   }
+  await sendCurrentMessage(text, 'auto', choice)
 }
 
 async function submitMessage() {
   const text = draftText.value.trim()
-  if (!text || sending.value) return
+  await sendCurrentMessage(text, selectedIntent.value || 'auto')
+}
 
+async function sendCurrentMessage(text, intent, clarificationChoice) {
+  if (!text || sending.value || confirmingQuestionId.value || !currentCase.value) return
+  const scope = requests.capture()
+  const version = factVersion.value
   sending.value = true
   const clientMsgId = newUuid()
   try {
-    const convId = await ensureConversationId()
-    await api.sendMessage(convId, {
+    const convId = await ensureConversationId(scope, version)
+    if (!convId || !requests.matches(scope) || version !== factVersion.value) return
+    const turn = await api.sendMessage(convId, {
       client_msg_id: clientMsgId,
-      intent: selectedIntent.value || 'auto',
+      intent,
       text,
-      expected_fact_version: factVersion.value
+      expected_fact_version: version,
+      ...(clarificationChoice ? { clarification_choice: clarificationChoice } : {})
     })
-    draftText.value = ''
+    if (!requests.matches(scope) || !matchesCase(turn, scope.key)) return
+    observeVersion(turn.fact_version)
+    if (draftText.value.trim() === text) draftText.value = ''
     await refreshAll()
   } catch (err) {
+    if (!requests.matches(scope)) return
     if (err instanceof ApiError && err.status === 409) {
       conflictAlertMsg.value = err.message || '状态或版本号已更新，已为您刷新最新对话'
       ElMessage.warning(conflictAlertMsg.value)
@@ -1537,24 +1547,28 @@ async function submitMessage() {
       ElMessage.error(err?.message || '发送失败')
     }
   } finally {
-    sending.value = false
+    if (requests.matches(scope)) sending.value = false
   }
 }
 
 async function answerQuestion(questionId, value) {
-  if (!questionId || confirmingQuestionId.value) return
+  if (!questionId || confirmingQuestionId.value || sending.value || !currentCase.value) return
+  const scope = requests.capture()
   confirmingQuestionId.value = questionId
   conflictAlertMsg.value = ''
   try {
-    await api.confirmFact(caseId.value, {
+    const turn = await api.confirmFact(scope.key, {
       question_id: questionId,
       value,
       expected_fact_version: factVersion.value,
       conversation_id: conversationId.value
     })
+    if (!requests.matches(scope) || !matchesCase(turn, scope.key)) return
+    observeVersion(turn.fact_version)
     ElMessage.success('事实已确认并生成新快照')
     await refreshAll()
   } catch (err) {
+    if (!requests.matches(scope)) return
     if (err instanceof ApiError && err.status === 409) {
       conflictAlertMsg.value = err.message || '事实版本冲突（409），已自动刷新最新状态，请确认后重试'
       ElMessage.warning(conflictAlertMsg.value)
@@ -1563,11 +1577,12 @@ async function answerQuestion(questionId, value) {
       ElMessage.error(err?.message || '更新事实失败')
     }
   } finally {
-    confirmingQuestionId.value = ''
+    if (requests.matches(scope)) confirmingQuestionId.value = ''
   }
 }
 
 async function runStandardsSearch() {
+  const request = requests.begin('standards')
   stdLoading.value = true
   stdSearched.value = true
   try {
@@ -1577,12 +1592,14 @@ async function runStandardsSearch() {
       include_unverified: stdIncludeUnverified.value,
       limit: 20
     })
+    if (!requests.current(request)) return
     stdResults.value = Array.isArray(res?.items) ? res.items : []
     stdAbolishedNotices.value = Array.isArray(res?.abolished_notices) ? res.abolished_notices : []
   } catch (err) {
+    if (!requests.current(request)) return
     ElMessage.error(err?.message || '标准条文检索失败')
   } finally {
-    stdLoading.value = false
+    if (requests.current(request)) stdLoading.value = false
   }
 }
 
@@ -1601,23 +1618,37 @@ function goToReport() {
 
 watch(
   () => route.params.caseId,
-  async (newId) => {
+  (newId) => {
+    closeSse()
+    requests.invalidate()
+    caseData.value = null
+    observedVersion.value = null
+    inferenceData.value = null
+    pageError.value = ''
+    conflictAlertMsg.value = ''
+    sending.value = false
+    confirmingQuestionId.value = ''
+    draftText.value = ''
+    drawerVisible.value = false
+    activeEvidenceId.value = ''
+    stdResults.value = []
+    stdAbolishedNotices.value = []
+    stdSearched.value = false
+    stdLoading.value = false
+    inferenceLoading.value = false
+    workspaceStore.reset()
     if (newId) {
       seenEventIds.clear()
       lastSeenEventId = null
-      inferenceData.value = null
-      await refreshAll()
       connectSse()
+      refreshAll()
     }
-  }
+  },
+  { immediate: true, flush: 'sync' }
 )
 
-onMounted(async () => {
-  await refreshAll()
-  connectSse()
-})
-
 onBeforeUnmount(() => {
+  requests.invalidate()
   closeSse()
 })
 </script>

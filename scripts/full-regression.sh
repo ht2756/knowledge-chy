@@ -17,6 +17,7 @@ result=$(cd "$result" && pwd -P)
 printf 'Review directory: %s\n' "$result"
 exec > >(tee "$result/run.log") 2>&1
 export COMPOSE_PROJECT_NAME="$project" COMPOSE_FILE="$root/docker-compose.yml"
+export APP_ENV=test PYTHON_DOTENV_DISABLED=1
 export HOUSE_DB_CONTAINER="$project-db" HOUSE_WORKER_CONTAINER="$project-worker"
 export HOUSE_DB_IMAGE=house-safety-kb-db HOUSE_WORKER_IMAGE=house-safety-kb-report-worker
 export REPORT_OUTPUT_DIR="$result/reports" G3_ARTIFACT_DIR="$result/browser" POSTGRES_DB=wave03_disposable POSTGRES_USER=r0_runner

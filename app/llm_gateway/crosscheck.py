@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import datetime
 from pathlib import Path
 from typing import Any, Literal, Mapping, Sequence
@@ -24,6 +24,7 @@ from .audit import (
     persist_crosscheck_run,
     persist_outbound_audit,
     utc_now,
+    sha256_canonical,
 )
 from .bundle import BundleBuildRequest, FrozenOutboundBundle, build_frozen_bundle
 from .client import (
@@ -32,6 +33,7 @@ from .client import (
     LLMGatewayClient,
     ModelResponseResult,
     ParsedClaim,
+    chat_request_digest,
     load_offline_response_file,
 )
 from .policy import OutboundAuthorization, OutboundPolicyError, get_policy_version
@@ -86,6 +88,7 @@ class ClaimComparisonItem:
     pending_verifier_or_condition: str | None = None
     can_enter_candidate: bool = False
     can_enter_report: bool = False
+    comparison_outcome: ComparisonOutcome | None = None
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -106,6 +109,7 @@ class ClaimComparisonItem:
             "pending_verifier_or_condition": self.pending_verifier_or_condition,
             "can_enter_candidate": self.can_enter_candidate,
             "can_enter_report": self.can_enter_report,
+            "comparison_outcome": self.comparison_outcome,
         }
 
 
@@ -314,7 +318,7 @@ def _check_dates_against_bundle(
         return True, None
     if all(d in (None, "unknown") for d in cited_dates):
         return False, "hallucinated_event_date"
-    if claim.event_date not in cited_dates:
+    if any(d != claim.event_date for d in cited_dates):
         return False, "event_date_not_grounded"
     return True, None
 
@@ -333,6 +337,63 @@ def _summarize_sources(evidence_ids: Sequence[str], bundle: FrozenOutboundBundle
 
 def _normalize_finding(finding: str) -> str:
     return " ".join(finding.strip().lower().split())
+
+
+def _supported_assertion_type(claim: ParsedClaim, bundle: FrozenOutboundBundle) -> str | None:
+    """Require exact evidence support; model agreement cannot establish entailment.
+
+    Free paraphrases remain reviewable but cannot become candidates. Explicit
+    semantic assertions must be supplied by the server's reviewed evidence chain.
+    """
+    for entry in [*bundle.outbound_payload["facts"], *bundle.outbound_payload["cell_excerpts"]]:
+        if entry["evidence_ref"] not in claim.evidence_ids or entry["subject_ref"] != claim.subject:
+            continue
+        if entry.get("status") == "unknown" or entry["event_date"] != claim.event_date:
+            continue
+        for assertion in entry.get("supported_assertions", []):
+            if claim.finding == assertion["finding"]:
+                return assertion["assertion_type"]
+        if "fact_key" in entry and claim.finding == f"{entry['fact_key']}={entry['value']}":
+            return "general"
+        if "excerpt" in entry and claim.finding == entry["excerpt"]:
+            return "general"
+    for entry in bundle.outbound_payload["verified_clauses"]:
+        if (entry["evidence_ref"] in claim.evidence_ids
+            and claim.subject == f"{entry['edition_code']}:{entry['clause_no']}"
+            and claim.event_date == "unknown" and claim.finding == entry.get("clause_excerpt")):
+            return "clause_citation"
+    return None
+
+
+def _validate_response_binding(
+    response: ModelResponseResult, *, bundle: FrozenOutboundBundle, role: Literal["A", "B"],
+    model: str | None,
+) -> ModelResponseResult:
+    if response.status == "not_run" and not response.claims:
+        return response
+    prompt_version = PROMPT_VERSION_A if role == "A" else PROMPT_VERSION_B
+    reason = None
+    if response.role != role:
+        reason = "response_role_mismatch"
+    elif not model or response.model != model:
+        reason = "response_model_mismatch"
+    elif response.prompt_version != prompt_version:
+        reason = "response_prompt_version_mismatch"
+    elif response.status == "ok" and (
+        response.finish_reason != "stop" or response.origin not in {"online_model", "offline_file", "fixture"}
+    ):
+        reason = "response_completion_invalid"
+    elif len({c.claim_key for c in response.claims}) != len(response.claims):
+        reason = "response_duplicate_claim_key"
+    else:
+        expected = chat_request_digest(bundle, role=role, model=model, prompt_version=prompt_version)
+        if response.input_digest != expected:
+            reason = "response_input_digest_mismatch"
+        elif response.status == "ok" and response.output_digest != sha256_canonical([c.to_dict() for c in response.claims]):
+            reason = "response_output_digest_mismatch"
+    if reason:
+        return replace(response, status="failed", claims=(), reason_code=reason)
+    return response
 
 
 def _build_summary(
@@ -424,29 +485,7 @@ def _compare_single_claim(
             can_enter_report=False,
         )
 
-    # Check 0: Dual genuine non-fixture responses
-    if resp_a.is_fixture or resp_b.is_fixture:
-        return ClaimComparisonItem(
-            item_no=item_no,
-            claim_key=claim_key,
-            source_summary=source_summary,
-            subject=ref_claim.subject,
-            event_date=ref_claim.event_date,
-            evidence_ids=evidence_ids,
-            a_judgment=a_judgment,
-            b_judgment=b_judgment,
-            prechecks={"auth_ok": True, "subject_ok": False, "date_ok": False, "evidence_ok": False},
-            rule_validation="not_applicable",
-            rule_block_reasons=("fixture_only_cannot_agree",),
-            outcome="insufficient",
-            tentative_result="仅固定夹具响应，不得写为一致",
-            disagreement_reason="fixture_only_cannot_agree",
-            pending_verifier_or_condition="需双路真实模型或已签名离线真实响应",
-            can_enter_candidate=False,
-            can_enter_report=False,
-        )
-
-    if not resp_a.is_genuine_success or not resp_b.is_genuine_success:
+    if resp_a.status != "ok" or resp_b.status != "ok":
         return ClaimComparisonItem(
             item_no=item_no,
             claim_key=claim_key,
@@ -459,7 +498,7 @@ def _compare_single_claim(
             prechecks={"auth_ok": True, "subject_ok": False, "date_ok": False, "evidence_ok": False},
             rule_validation="not_applicable",
             rule_block_reasons=("single_side_failed_or_missing",),
-            outcome="insufficient",
+            outcome="not_run",
             tentative_result="单路缺失或失败（如截断/未运行），不得写为一致",
             disagreement_reason="single_side_failed_or_missing",
             pending_verifier_or_condition="补齐双路完整 stop 响应或转人工核验",
@@ -600,6 +639,23 @@ def _compare_single_claim(
             can_enter_report=False,
         )
 
+    # Bind each leg to every cited object independently, before comparing meaning.
+    bad_subject_legs = [
+        role for role, claim in (("A", claim_a), ("B", claim_b))
+        if any(registry[eid].subject_id != claim.subject for eid in claim.evidence_ids)
+    ]
+    if bad_subject_legs:
+        return ClaimComparisonItem(
+            item_no=item_no, claim_key=claim_key, source_summary=source_summary,
+            subject=claim_a.subject, event_date=claim_a.event_date, evidence_ids=evidence_ids,
+            a_judgment=a_judgment, b_judgment=b_judgment,
+            prechecks={"auth_ok": True, "subject_ok": False, "date_ok": True, "evidence_ok": True},
+            rule_validation="blocked", rule_block_reasons=("cross_subject_contamination",),
+            outcome="insufficient", tentative_result="引用证据对象与陈述对象不一致",
+            disagreement_reason="cross_subject_contamination",
+            pending_verifier_or_condition=f"核对 {'/'.join(bad_subject_legs)} 路各自证据对象",
+        )
+
     # Check 4: Meaning & B stance comparison
     b_stance = (claim_b.stance or "").lower()
     if b_stance == "contradict":
@@ -666,20 +722,17 @@ def _compare_single_claim(
         )
 
     # Check 5: Deterministic core/rules validation (NEVER overridden even when A & B agree!)
-    assertion_type = _infer_assertion_type(claim_a)
-    subject_type = _infer_subject_type(claim_a.subject, claim_a.evidence_ids, registry)
-    candidate = AICandidateClaim(
-        claim_key=claim_key,
-        finding=claim_a.finding,
-        evidence_ids=claim_a.evidence_ids,
-        assertion_type=assertion_type,
-        subject_type=subject_type,
-        subject_id=claim_a.subject,
-        event_date=claim_a.event_date,
-        agreed_by_both=True,
-    )
+    candidates = [
+        AICandidateClaim(
+            claim_key=claim_key, finding=claim.finding, evidence_ids=claim.evidence_ids,
+            assertion_type=_supported_assertion_type(claim, bundle) or _infer_assertion_type(claim),
+            subject_type=registry[claim.evidence_ids[0]].subject_type,
+            subject_id=claim.subject, event_date=claim.event_date, agreed_by_both=True,
+        )
+        for claim in (claim_a, claim_b)
+    ]
     accepted, rejected = validate_ai_claims_against_rules(
-        [candidate],
+        candidates,
         evidence_registry=registry,
         facts=fact_map,
         emergency_active=rule_eval.emergency_active,
@@ -687,20 +740,12 @@ def _compare_single_claim(
         recurrence_status=rule_eval.recurrence_status,
     )
 
-    # Extra check for English cause keywords (e.g., "possible_seepage") not covered by ZH regex in core/rules
-    en_causes = [kw for kw in _EN_CAUSE_KEYWORDS if kw in claim_a.finding.lower()]
-    en_cause_ungrounded = False
-    if assertion_type == "cause_inference" and en_causes:
-        ev_text = "\n".join(registry[eid].summary.lower() for eid in claim_a.evidence_ids if eid in registry)
-        fact_text = "\n".join(str(v).lower() for v in fact_map.values() if v is not None)
-        if not any(kw in ev_text or kw in fact_text for kw in en_causes):
-            en_cause_ungrounded = True
-
-    if rejected or en_cause_ungrounded:
-        reasons = tuple(r.reason_code for r in rejected) or ("unsupported_cause_hallucination",)
+    unsupported = any(_supported_assertion_type(c, bundle) is None for c in (claim_a, claim_b))
+    if rejected or unsupported:
+        reasons = tuple(dict.fromkeys(r.reason_code for r in rejected)) or ("unsupported_evidence_assertion",)
         detail = rejected[0].reason_detail if rejected else "AI 推断成因在原格与事实中均无依据，不得写入报告。"
         is_evidence_gap = any(
-            rc in {"missing_evidence", "unsupported_cause_hallucination", "blocked_by_missing_completion"}
+            rc in {"missing_evidence", "unsupported_cause_hallucination", "blocked_by_missing_completion", "unsupported_evidence_assertion"}
             for rc in reasons
         )
         return ClaimComparisonItem(
@@ -747,6 +792,29 @@ def _compare_single_claim(
     )
 
 
+def compare_claims(
+    bundle: FrozenOutboundBundle, claim_a: ParsedClaim | None, claim_b: ParsedClaim | None,
+    *, rule_evaluation: CaseRuleEvaluation | None = None,
+) -> ClaimComparisonItem:
+    """Pure comparator for fixture tests; performs no model-run accounting or persistence."""
+    ref_claim = claim_a or claim_b
+    if ref_claim is None:
+        raise ValueError("comparison_requires_at_least_one_claim")
+    if claim_a and claim_b and claim_a.claim_key != claim_b.claim_key:
+        raise ValueError("comparison_claim_key_mismatch")
+    registry, facts = _build_evidence_registry_from_bundle(bundle)
+    evaluation = rule_evaluation or evaluate_case_rules(tracks=[bundle.track], facts=facts, evidence_registry=registry)
+    responses = [ModelResponseResult(
+        role=role, status="ok" if claim is not None else "not_run", origin="fixture", model=None, prompt_version="comparator-only",
+        input_digest=None, output_digest=None, finish_reason="stop", is_fixture=True,
+    ) for role, claim in (("A", claim_a), ("B", claim_b))]
+    return _compare_single_claim(
+        item_no=1, claim_key=ref_claim.claim_key, claim_a=claim_a, claim_b=claim_b,
+        resp_a=responses[0], resp_b=responses[1], bundle=bundle, registry=registry,
+        fact_map=facts, rule_eval=evaluation,
+    )
+
+
 def run_ab_crosscheck(
     *,
     bundle: FrozenOutboundBundle | None = None,
@@ -778,6 +846,8 @@ def run_ab_crosscheck(
     if bundle is None:
         if bundle_request is None:
             raise ValueError("Either bundle or bundle_request must be provided")
+        if client is not None and model_a and response_a is None and offline_response_a_path is None:
+            recipient = client.recipient_for_model(model_a)
         try:
             bundle = build_frozen_bundle(
                 bundle_request,
@@ -867,15 +937,21 @@ def run_ab_crosscheck(
         outbound_audit = OutboundAuditRecord(**{**outbound_audit.__dict__, "audit_id": audit_id})
 
     # Obtain A and B responses (offline file -> explicit response -> online client -> not_run).
+    send_audits: list[OutboundAuditRecord] = []
     if response_a is None:
         if offline_response_a_path is not None:
             response_a = load_offline_response_file(
                 offline_response_a_path,
                 expected_bundle_sha256=bundle.bundle_sha256,
                 role="A",
+                expected_input_digest=chat_request_digest(bundle, role="A", model=model_a or ""),
+                expected_model=model_a,
+                expected_prompt_version=PROMPT_VERSION_A,
             )
         elif client is not None:
             response_a = client.invoke_bundle(bundle, role="A", model=model_a)
+            if client.last_outbound_audit is not None:
+                send_audits.append(client.last_outbound_audit)
         else:
             response_a = ModelResponseResult(
                 role="A",
@@ -895,9 +971,14 @@ def run_ab_crosscheck(
                 offline_response_b_path,
                 expected_bundle_sha256=bundle.bundle_sha256,
                 role="B",
+                expected_input_digest=chat_request_digest(bundle, role="B", model=model_b or ""),
+                expected_model=model_b,
+                expected_prompt_version=PROMPT_VERSION_B,
             )
         elif client is not None:
             response_b = client.invoke_bundle(bundle, role="B", model=model_b)
+            if client.last_outbound_audit is not None:
+                send_audits.append(client.last_outbound_audit)
         else:
             response_b = ModelResponseResult(
                 role="B",
@@ -910,6 +991,13 @@ def run_ab_crosscheck(
                 finish_reason=None,
                 reason_code="no_model_or_offline_response",
             )
+
+    response_a = _validate_response_binding(response_a, bundle=bundle, role="A", model=model_a)
+    response_b = _validate_response_binding(response_b, bundle=bundle, role="B", model=model_b)
+    if send_audits:
+        if conn is not None:
+            send_audits = [replace(a, audit_id=persist_outbound_audit(conn, a)) for a in send_audits]
+        outbound_audit = next((a for a in send_audits if not a.allowed), send_audits[-1])
 
     registry, fact_map = _build_evidence_registry_from_bundle(bundle)
     if rule_evaluation is None:
@@ -944,6 +1032,13 @@ def run_ab_crosscheck(
             )
         )
 
+    fixture_run = response_a.is_fixture or response_b.is_fixture or response_a.origin == "fixture" or response_b.origin == "fixture"
+    if fixture_run:
+        items = [replace(
+            item, comparison_outcome=item.outcome, outcome="not_run", can_enter_candidate=False,
+            tentative_result="固定夹具比较结果；未运行真实双路模型",
+        ) for item in items]
+
     summary = _build_summary(
         items,
         model_a=response_a.model,
@@ -952,7 +1047,14 @@ def run_ab_crosscheck(
         has_real_b=response_b.is_genuine_success,
     )
 
-    if response_a.status == "not_run" and response_b.status == "not_run":
+    binding_failure = next((r.reason_code for r in (response_a, response_b) if r.reason_code.startswith("response_")), None)
+    if binding_failure:
+        overall_status = "rejected"
+        overall_reason = binding_failure
+    elif fixture_run:
+        overall_status = "not_run"
+        overall_reason = "fixture_only_cannot_agree"
+    elif response_a.status == "not_run" and response_b.status == "not_run":
         overall_status: Literal["completed", "partial", "not_run", "rejected"] = "not_run"
         overall_reason = response_a.reason_code or "not_run"
     elif response_a.is_genuine_success and response_b.is_genuine_success:
@@ -985,7 +1087,11 @@ def run_ab_crosscheck(
         digest_b=response_b.output_digest,
         finish_reason_b=response_b.finish_reason,
         comparisons=[item.to_dict() for item in items],
-        summary=summary.to_dict(),
+        summary={**summary.to_dict(), "outbound_checks": [a.to_safe_dict() for a in send_audits], "response_bindings": {
+            role: {"model": r.model, "prompt_version": r.prompt_version,
+                     "input_digest": r.input_digest, "origin": r.origin, "is_fixture": r.is_fixture}
+            for role, r in (("A", response_a), ("B", response_b))
+        }},
         status=overall_status,
     )
     if audit_store is not None:

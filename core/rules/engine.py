@@ -170,20 +170,20 @@ def evaluate_recurrence_without_completion(
     same_part_val = fact_map.get("repair.same_part_confirmed")
 
     comp_str = str(comp_val).strip() if comp_val is not None else ""
-    same_str = str(same_part_val).strip() if same_part_val is not None else ""
 
-    has_unverified_self_claim = (
-        comp_str in {"有（用户自述，系统未核验原件）", "有（用户自述，未核验原件）"}
-        or ("未核验" in comp_str and not completion_document_verified)
-        or (comp_str in {"有", "是", "yes", "true", "有记录"} and not completion_document_verified)
+    completion_claimed = comp_str in {
+        "有（用户自述，系统未核验原件）", "有（用户自述，未核验原件）",
+        "有", "是", "yes", "true", "True", "有记录", "已完工",
+    }
+    has_unverified_self_claim = completion_claimed and not completion_document_verified
+    # A user's answer (including arbitrary legacy text) cannot verify an original.
+    missing_completion = not (completion_document_verified and completion_claimed)
+    same_part_confirmed = (
+        True if same_part_val is True or str(same_part_val).strip().lower() in {"是", "yes", "true"}
+        else False if same_part_val is False or str(same_part_val).strip().lower() in {"否", "no", "false"}
+        else None
     )
-    missing_completion = (
-        comp_val is None
-        or comp_str == "无"
-        or is_unknown_value(comp_str)
-        or has_unverified_self_claim
-    )
-    missing_same_part = same_part_val is None or is_unknown_value(same_str)
+    missing_same_part = same_part_confirmed is not True
 
     conclusions: list[str] = []
     missing: list[str] = []
@@ -196,6 +196,12 @@ def evaluate_recurrence_without_completion(
 
     if intent not in {"recurrence_check", "new_case", "emergency_report"} and not has_historical_repair_suggestion:
         return "not_applicable", has_unverified_self_claim, conclusions, missing, notes
+
+    if same_part_confirmed is False:
+        conclusions.append("本次已确认不是同一部位，不能认定为同部位维修后复发。")
+        if missing_completion:
+            missing.extend(["完工/验收记录：须核验原件", "复查记录：须核实施工后复查结果"])
+        return "not_recurrence", has_unverified_self_claim, conclusions, missing, notes
 
     if missing_completion or missing_same_part:
         conclusions.append(
@@ -210,12 +216,6 @@ def evaluate_recurrence_without_completion(
                 "同部位与当前现场核实：确认本次新脱落部位与历史档案是否同一部位（若存在掉块风险须在安全警戒外核查）"
             )
         return "cannot_confirm", has_unverified_self_claim, conclusions, missing, notes
-
-    if comp_str == "否" or same_str == "否":
-        conclusions.append(
-            "根据当前已确认事实，无法确认属于同一部位维修后复发，本次是否符合维修条件须按新损坏现状另行现场核实。"
-        )
-        return "not_recurrence", has_unverified_self_claim, conclusions, missing, notes
 
     return "verified_recurrence", has_unverified_self_claim, conclusions, missing, notes
 

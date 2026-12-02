@@ -3,11 +3,13 @@
 from __future__ import annotations
 
 import json
-import re
 from typing import Any, Iterable, Mapping, Sequence
 
 from pydantic import ValidationError
 
+from core.tracks.seeds import STANDARD_EDITION_SEEDS, TRACK_STANDARD_RULE_SEEDS
+
+from .grounding import ground_claim_text
 from .models import (
     TEMPLATE_REGISTRY,
     ClaimTuple,
@@ -27,6 +29,7 @@ ERROR_CODES: frozenset[str] = frozenset(
         "forbidden_identifier",
         "template_mismatch",
         "invalid_claim",
+        "edition_mismatch",
     }
 )
 
@@ -45,31 +48,6 @@ _ALLOWED_SECTIONS_BY_SUBJECT: dict[str, frozenset[str]] = {
 }
 
 _UNKNOWN_DATE_MARKERS = frozenset({"", "日期未知", "日期未知（未伪造日期）", "未知"})
-_ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-_COMPLETION_HALLUCINATION_RE = re.compile(
-    r"(?<!未)(?<!不能)(?<!无法)(?<!不等于)(?<!不是)(?<!是否)"
-    r"(?:已完工|已经完工|已完成维修|施工已完成|完工验收合格|确认(?:属于)?修后复发|属于修后复发|本次已符合维修条件|今日仍符合|符合维修条件)"
-)
-_NEIGHBOR_LEAK_TEXT_RE = re.compile(r"本楼(?:也为|评为|定级为|属于)|因此本楼")
-_HISTORY_UPGRADE_RE = re.compile(
-    r"(?<!非)(?<!不代表)(?<!不等于)(?<!不是)"
-    r"(?:本次已符合|今日仍符合|当前符合维修条件|已完工验收|证明已完工)"
-)
-_CAUSE_HALLUCINATION_TERMS: tuple[str, ...] = (
-    "渗水",
-    "渗漏",
-    "漏水",
-    "冻融",
-    "沉降",
-    "施工质量",
-    "老化",
-    "风化",
-    "地震",
-    "撞击",
-    "超载",
-    "人为破坏",
-    "设计缺陷",
-)
 
 
 def validate_template_version(template_version: str) -> dict[str, Any]:
@@ -91,6 +69,28 @@ def _normalize_date_str(val: str | None) -> str | None:
     return None if s in _UNKNOWN_DATE_MARKERS else s
 
 
+def validate_selected_editions(tracks: Sequence[str], selected_editions: Sequence[str]) -> None:
+    """Fail closed on unknown, abolished, duplicate or cross-track selections."""
+    if (
+        not tracks or len(set(tracks)) != len(tracks)
+        or any(t not in {"repair_fund", "safety"} for t in tracks)
+    ):
+        raise ExportBlockedError("template_mismatch", "事项轨道为空、重复或未知。")
+    if not selected_editions or len(set(selected_editions)) != len(selected_editions):
+        raise ExportBlockedError("edition_mismatch", "事项必须绑定非空且不重复的标准版次。")
+    editions = {ed.edition_id: ed for ed in STANDARD_EDITION_SEEDS}
+    active_pairs = {
+        (rule.track, rule.edition_id) for rule in TRACK_STANDARD_RULE_SEEDS
+        if rule.valid_to is None and editions[rule.edition_id].status == "现行"
+    }
+    for edition in selected_editions:
+        if not any((track, edition) in active_pairs for track in tracks):
+            raise ExportBlockedError("edition_mismatch", f"版次 {edition} 非所选轨道现行依据；本波禁止旧版覆写。")
+    for track in tracks:
+        if not any((track, edition) in active_pairs for edition in selected_editions):
+            raise ExportBlockedError("edition_mismatch", f"轨道 {track} 未绑定适用版次。")
+
+
 def validate_claim(
     raw_claim: ClaimTuple | Mapping[str, Any],
     *,
@@ -100,6 +100,8 @@ def validate_claim(
     current_building_id: int | None = None,
     current_fact_version: int | None = None,
     claim_index: int | None = None,
+    selected_editions: Sequence[str] | None = None,
+    tracks: Sequence[str] | None = None,
 ) -> ClaimTuple:
     """Validate one Claim against server-resolved evidence, domain, and version rules."""
     if isinstance(raw_claim, ClaimTuple):
@@ -217,39 +219,6 @@ def validate_claim(
                     "evidence_fact_version": ev.fact_version,
                 },
             )
-        summary_str = str(ev.allowed_summary or "")
-        if ev.is_unknown_fact or any(
-            marker in summary_str for marker in ("未核验", "报修", "不知道", "无")
-        ):
-            if _COMPLETION_HALLUCINATION_RE.search(claim.text):
-                raise ExportBlockedError(
-                    "hallucinated_fact",
-                    "禁止由“曾报修/未核验/未知/无”事实生成“已完工/修后复发/符合维修条件”结论。",
-                    claim_index=claim_index,
-                    details={"evidence_id": claim.evidence_id},
-                )
-
-    elif ev.subject_type == "self_history":
-        ev_date = _normalize_date_str(ev.event_date)
-        cl_date = _normalize_date_str(claim.event_date)
-        if ev_date is None and cl_date is not None and _ISO_DATE_RE.match(cl_date):
-            raise ExportBlockedError(
-                "date_fabricated",
-                f"历史证据 {claim.evidence_id} 日期未知，严禁伪造具体日期 {cl_date}。",
-                claim_index=claim_index,
-            )
-        if ev_date is not None and cl_date is not None and cl_date != ev_date:
-            raise ExportBlockedError(
-                "date_fabricated",
-                f"陈述日期 {cl_date} 与历史证据记录日期 {ev_date} 不一致。",
-                claim_index=claim_index,
-            )
-        if _HISTORY_UPGRADE_RE.search(claim.text):
-            raise ExportBlockedError(
-                "hallucinated_fact",
-                "历史记录不得直接升级为今日仍符合维修条件或已完工验收的当前结论。",
-                claim_index=claim_index,
-            )
 
     elif ev.subject_type == "neighbor_case":
         if claim.assertion_type in {
@@ -258,24 +227,10 @@ def validate_claim(
             "safety_grade",
             "repair_fund_eligible",
             "self_history",
-        } or _NEIGHBOR_LEAK_TEXT_RE.search(claim.text):
+        }:
             raise ExportBlockedError(
                 "subject_mismatch",
                 f"邻楼证据 {claim.evidence_id} 的断言类型 '{claim.assertion_type}' 非法，禁止混入本楼结论。",
-                claim_index=claim_index,
-            )
-        ev_date = _normalize_date_str(ev.event_date)
-        cl_date = _normalize_date_str(claim.event_date)
-        if ev_date is None and cl_date is not None and _ISO_DATE_RE.match(cl_date):
-            raise ExportBlockedError(
-                "date_fabricated",
-                f"邻楼证据 {claim.evidence_id} 日期未知，严禁伪造日期 {cl_date}。",
-                claim_index=claim_index,
-            )
-        if ev_date is not None and cl_date is not None and cl_date != ev_date:
-            raise ExportBlockedError(
-                "date_fabricated",
-                f"邻楼陈述日期 {cl_date} 与许可历史日期 {ev_date} 不一致。",
                 claim_index=claim_index,
             )
 
@@ -295,23 +250,18 @@ def validate_claim(
                 },
             )
 
-    # Cross-domain anti-hallucination guard for ungrounded causal inferences
-    if claim.assertion_type == "cause_inference":
-        ev_summary = str(ev.allowed_summary or "")
-        for term in _CAUSE_HALLUCINATION_TERMS:
-            if term in claim.text and term not in ev_summary:
-                raise ExportBlockedError(
-                    "hallucinated_fact",
-                    f"陈述中包含证据未记载的推测成因“{term}”，禁止补造事实进入报告。",
-                    claim_index=claim_index,
-                    details={
-                        "term": term,
-                        "evidence_id": claim.evidence_id,
-                        "subject_type": ev.subject_type,
-                    },
-                )
+        if selected_editions is None or tracks is None:
+            raise ExportBlockedError("edition_mismatch", "条文引用必须提供事项所选版次和轨道。", claim_index=claim_index)
+        validate_selected_editions(tracks, selected_editions)
+        if ev.edition_code not in selected_editions:
+            raise ExportBlockedError(
+                "edition_mismatch", "条文版次未绑定当前事项，禁止跨版引用。",
+                claim_index=claim_index, details={"edition_code": ev.edition_code},
+            )
 
-    return claim
+    if _normalize_date_str(claim.event_date) != _normalize_date_str(ev.event_date):
+        raise ExportBlockedError("date_fabricated", "陈述日期与证据日期不一致。", claim_index=claim_index)
+    return ground_claim_text(claim, ev, claim_index=claim_index)
 
 
 def validate_claims(
@@ -322,6 +272,8 @@ def validate_claims(
     current_org_code: str | None = None,
     current_building_id: int | None = None,
     current_fact_version: int | None = None,
+    selected_editions: Sequence[str] | None = None,
+    tracks: Sequence[str] | None = None,
 ) -> list[ClaimTuple]:
     """Validate every Claim in sequence; raises ``ExportBlockedError`` on first failure."""
     validated: list[ClaimTuple] = []
@@ -335,6 +287,8 @@ def validate_claims(
                 current_building_id=current_building_id,
                 current_fact_version=current_fact_version,
                 claim_index=idx,
+                selected_editions=selected_editions,
+                tracks=tracks,
             )
         )
     return validated

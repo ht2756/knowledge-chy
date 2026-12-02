@@ -1,5 +1,5 @@
 <template>
-  <div class="report-page" v-loading="loading">
+  <div class="report-page" v-loading="loading" :data-case-id="caseId" :data-fact-version="caseData?.fact_version">
     <!-- Persistent Top Disclaimer & Review Status -->
     <div class="disclaimer-bar section-card" data-testid="report-disclaimer-bar">
       <div class="disclaimer-left">
@@ -55,7 +55,7 @@
         <el-button
           type="primary"
           :loading="creatingRevision"
-          :disabled="!activeTurnId"
+          :disabled="!canFreezeRevision"
           data-testid="freeze-revision-btn"
           @click="freezeNewRevision"
         >
@@ -81,7 +81,8 @@
       </div>
 
       <div class="toolbar-right" v-if="activeRevision">
-        <el-tag :type="statusTagType(jobStatus)" data-testid="render-status-tag">
+        <el-tag :type="statusTagType(jobStatus)" data-testid="render-status-tag"
+          :data-revision-id="activeRevision.revision_id" :data-revision-no="activeRevision.revision_no">
           渲染状态：{{ statusText(jobStatus) }}
         </el-tag>
 
@@ -99,7 +100,7 @@
           type="primary"
           plain
           :loading="downloadingFormat === 'docx'"
-          :disabled="jobStatus !== 'ready'"
+          :disabled="jobStatus !== 'ready' || revisionLoading"
           data-testid="download-docx-btn"
           @click="downloadFile('docx')"
         >
@@ -109,7 +110,7 @@
         <el-button
           type="success"
           :loading="downloadingFormat === 'pdf'"
-          :disabled="jobStatus !== 'ready'"
+          :disabled="jobStatus !== 'ready' || revisionLoading"
           data-testid="download-pdf-btn"
           @click="downloadFile('pdf')"
         >
@@ -130,7 +131,7 @@
     />
 
     <el-alert
-      v-if="jobStatus === 'pending' || jobStatus === 'rendering'"
+      v-if="activeRevision && (jobStatus === 'pending' || jobStatus === 'rendering')"
       type="info"
       show-icon
       :closable="false"
@@ -198,21 +199,21 @@
 
       <!-- S7 Per-Track Historical Distribution Reference & Missing Materials -->
       <section
-        v-if="currentReportJson.track_sections?.length"
+        v-if="reportTrackSections.length"
         class="report-section"
         data-testid="section-track-sections"
       >
-        <h3>分轨历史分布参考与缺失材料清单</h3>
+        <h3>分轨历史资料参考与缺失材料清单</h3>
         <el-alert
           type="info"
           show-icon
           :closable="false"
-          title="各轨道历史分布与规则诊断仅供辅助参考，不代表本楼法定安全评级或维修资金审批结论，报告中不包含 AI 比对单。"
+          title="各轨道历史资料与规则诊断仅供辅助参考，不代表本楼法定安全评级或维修资金审批结论，报告中不包含 AI 比对单。"
           style="margin-bottom: 12px"
         />
         <div class="track-sections-grid">
           <div
-            v-for="ts in currentReportJson.track_sections"
+            v-for="ts in reportTrackSections"
             :key="ts.track"
             class="history-item"
             :data-testid="`report-track-${ts.track}`"
@@ -229,8 +230,16 @@
               适用标准：{{ ts.selected_editions.join('、') }}
             </div>
             <div v-if="ts.conclusion_summary" class="history-item-content">{{ ts.conclusion_summary }}</div>
-            <div v-if="ts.distribution && Object.keys(ts.distribution).length" class="track-dist-tags">
-              <span class="muted-text">历史分布（n_eff={{ ts.n_eff ?? 0 }}）：</span>
+            <div v-if="ts.diagnostic_mode !== 'formal_backtest'" class="muted-text"
+              :data-testid="`report-catalog-${ts.track}`">
+              <div>历史目录样本数：{{ ts.sample_count ?? '未记录' }}</div>
+              <div>{{ ts.sample_note || '同机构历史目录统计，非相似度检索，不代表本楼评级或资格。' }}</div>
+              <div>正式倾向未启用（当前未绑定已评测检索链）。</div>
+            </div>
+            <div v-if="showTrackDistribution(ts)" class="track-dist-tags"
+              :data-testid="`report-distribution-${ts.track}`">
+              <span v-if="ts.diagnostic_mode === 'formal_backtest'" class="muted-text">历史分布（n_eff={{ ts.n_eff ?? 0 }}）：</span>
+              <span v-else class="muted-text">同机构历史目录样本分布（非正式倾向）：</span>
               <el-tag
                 v-for="(prob, label) in ts.distribution"
                 :key="label"
@@ -556,13 +565,14 @@
 </template>
 
 <script setup>
-import { computed, onBeforeUnmount, onMounted, reactive, ref, watch } from 'vue'
+import { computed, onBeforeUnmount, reactive, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { ElMessage } from 'element-plus'
 import { api, ApiError, newUuid } from '@/api/client'
 import { useAuthStore } from '@/stores/auth'
 import { useWorkspaceStore } from '@/stores/workspace'
 import EvidenceDrawer from '@/components/EvidenceDrawer.vue'
+import { createRequestScope, matchesCase, validFactVersion } from '@/api/requestScope'
 
 const route = useRoute()
 const router = useRouter()
@@ -570,8 +580,11 @@ const authStore = useAuthStore()
 const workspaceStore = useWorkspaceStore()
 
 const caseId = computed(() => String(route.params.caseId))
+const requests = createRequestScope(() => caseId.value)
+const initialized = ref(false)
+const revisionLoading = ref(false)
 
-const loading = ref(false)
+const loading = ref(true)
 const creatingRevision = ref(false)
 const retrying = ref(false)
 const downloadingFormat = ref('')
@@ -600,9 +613,14 @@ const reviewForm = reactive({
 })
 
 const activeTurnId = computed(() => {
-  if (route.query.turnId) return Number(route.query.turnId)
-  return caseData.value?.latest_turn?.turn_id || caseData.value?.latest_turn_id || null
+  const turn = caseData.value?.latest_turn
+  return matchesCase(turn, caseId.value) && turn.fact_version === caseData.value?.fact_version
+    ? turn.turn_id : null
 })
+
+const canFreezeRevision = computed(() => initialized.value && !loading.value && !creatingRevision.value &&
+  matchesCase(caseData.value, caseId.value) && validFactVersion(caseData.value?.fact_version) &&
+  Number.isInteger(activeTurnId.value) && activeTurnId.value > 0)
 
 const caseTracks = computed(() => {
   const tr = caseData.value?.tracks
@@ -617,6 +635,23 @@ const activeRevision = computed(() => {
 })
 
 const currentReportJson = computed(() => activeRevision.value?.report_json || null)
+
+const reportTrackSections = computed(() => {
+  const version = activeRevision.value?.fact_version
+  const report = currentReportJson.value
+  if (!validFactVersion(version) || (report?.fact_version != null && report.fact_version !== version)) return []
+  if (!Array.isArray(report?.track_sections)) return []
+  // Historical reports use their own frozen version, not today's case version.
+  return report.track_sections.filter((track) =>
+    (track.fact_version == null || track.fact_version === version) &&
+    (track.case_id == null || matchesCase(track, caseId.value))
+  )
+})
+
+function showTrackDistribution(track) {
+  return track.distribution && Object.keys(track.distribution).length > 0 &&
+    (track.diagnostic_mode === 'formal_backtest' || (Number.isInteger(track.sample_count) && track.sample_count > 0))
+}
 
 const isS7MultiTrack = computed(() => {
   const tpl = activeRevision.value?.template_version || currentReportJson.value?.template_version
@@ -729,16 +764,22 @@ function schedulePollingIfNeeded() {
   stopPolling()
   if (!selectedRevisionId.value) return
   if (jobStatus.value === 'pending' || jobStatus.value === 'rendering') {
+    const scope = requests.capture()
+    const revisionId = selectedRevisionId.value
     pollTimer = setTimeout(async () => {
-      await fetchRevisionDetail(selectedRevisionId.value)
+      if (requests.matches(scope) && revisionId === selectedRevisionId.value) await fetchRevisionDetail(revisionId)
     }, 1500)
   }
 }
 
 async function fetchRevisionDetail(revId) {
   if (!revId) return
+  const request = requests.begin('revision')
+  revisionLoading.value = true
   try {
     const detail = await api.getReportRevision(revId)
+    if (!requests.current(request) || String(selectedRevisionId.value) !== String(revId)) return
+    if (!matchesCase(detail, request.key) || String(detail.revision_id) !== String(revId)) return
     revisionDetail.value = detail
     const idx = revisions.value.findIndex((r) => String(r.revision_id) === String(revId))
     if (idx >= 0) {
@@ -746,15 +787,23 @@ async function fetchRevisionDetail(revId) {
     }
     schedulePollingIfNeeded()
   } catch (err) {
+    if (!requests.current(request)) return
     ElMessage.error(err?.message || '查询报告修订状态失败')
+  } finally {
+    if (requests.current(request)) revisionLoading.value = false
   }
 }
 
 async function loadCaseAndRevisions() {
+  const request = requests.begin('case')
   loading.value = true
+  initialized.value = false
   stopPolling()
   try {
-    const data = await api.getCase(caseId.value)
+    const data = await api.getCase(request.key)
+    if (!requests.current(request)) return
+    if (!matchesCase(data, request.key) || !validFactVersion(data.fact_version) ||
+        data.fact_version < (caseData.value?.fact_version || 0)) return
     caseData.value = data
     if (data.capabilities) {
       authStore.mergeCapabilities(data.capabilities)
@@ -763,14 +812,15 @@ async function loadCaseAndRevisions() {
       reviewForm.track = data.tracks[0]
     }
     workspaceStore.setCaseContext({
-      caseId: data.case_id || caseId.value,
-      conversationId: data.conversation_id || data.conversations?.[0]?.conversation_id,
-      buildingId: data.building_id || data.building?.building_id,
+      caseId: data.case_id,
+      conversationId: data.conversation_id,
+      buildingId: data.building_id,
       buildingLabel: data.building?.display_label || data.building_alias,
       tracks: data.tracks
     })
 
-    const list = Array.isArray(data.report_revisions) ? data.report_revisions : []
+    const list = Array.isArray(data.report_revisions)
+      ? data.report_revisions.filter((revision) => matchesCase(revision, request.key)) : []
     revisions.value = [...list].sort((a, b) => (b.revision_no || 0) - (a.revision_no || 0))
 
     if (revisions.value.length > 0) {
@@ -785,33 +835,64 @@ async function loadCaseAndRevisions() {
       selectedRevisionId.value = null
       revisionDetail.value = null
     }
+    if (requests.current(request)) initialized.value = true
   } catch (err) {
+    if (!requests.current(request)) return
+    setActionError(err, '加载报告状态失败')
     ElMessage.error(err?.message || '加载报告状态失败')
   } finally {
-    loading.value = false
+    if (requests.current(request)) loading.value = false
   }
 }
 
 async function onSelectRevision(revId) {
   stopPolling()
+  selectedRevisionId.value = revId
+  revisionDetail.value = null
   clearActionError()
   await fetchRevisionDetail(revId)
 }
 
 async function freezeNewRevision() {
-  if (!activeTurnId.value || creatingRevision.value) return
+  if (!canFreezeRevision.value) return
+  const scope = requests.capture()
+  const version = caseData.value.fact_version
+  const turnId = activeTurnId.value
   creatingRevision.value = true
   clearActionError()
   try {
-    const created = await api.createReportRevision(caseId.value, {
-      turn_id: Number(activeTurnId.value),
-      expected_fact_version: caseData.value?.fact_version ?? 1,
+    const created = await api.createReportRevision(scope.key, {
+      turn_id: turnId,
+      expected_fact_version: version,
       idempotency_key: newUuid()
     })
+    if (!requests.matches(scope)) return
+    const frozen = created.report_json
+    if (!matchesCase(frozen, scope.key) || !created.revision_id) {
+      throw new Error('冻结响应的事项、事实版本或修订身份不匹配')
+    }
+    let revision = { ...created, case_id: frozen.case_id, fact_version: frozen.fact_version,
+      turn_id: turnId, job_status: created.status }
+    // S3's immutable JSON predates fact_version; verify the persisted revision
+    // metadata instead of inventing a version or changing the frozen schema.
+    if (frozen.fact_version == null && created.template_version === 's3_repair_fund_v1' &&
+        frozen.schema_version === 's3-report-v1') {
+      revision = await api.getReportRevision(created.revision_id)
+      if (!requests.matches(scope)) return
+    }
+    if (!matchesCase(revision, scope.key) || revision.fact_version !== version ||
+        revision.revision_id !== created.revision_id) {
+      throw new Error('冻结响应的事项、事实版本或修订身份不匹配')
+    }
     ElMessage.success(`已冻结修订 #${created.revision_no || created.revision_id}，正在后台渲染 DOCX/PDF`)
+    stopPolling()
+    requests.begin('case')
+    revisions.value = [revision, ...revisions.value.filter((r) => r.revision_id !== created.revision_id)]
     selectedRevisionId.value = created.revision_id
-    await loadCaseAndRevisions()
+    revisionDetail.value = revision
+    await fetchRevisionDetail(created.revision_id)
   } catch (err) {
+    if (!requests.matches(scope)) return
     if (err instanceof ApiError && err.status === 409) {
       setActionError(err, '版本冲突（409）')
       ElMessage.warning(err.message || '事实版本已变更，已刷新最新状态')
@@ -824,28 +905,34 @@ async function freezeNewRevision() {
       ElMessage.error(err?.message || '冻结报告失败')
     }
   } finally {
-    creatingRevision.value = false
+    if (requests.matches(scope)) creatingRevision.value = false
   }
 }
 
 async function retryRender() {
   if (!selectedRevisionId.value || retrying.value) return
+  const request = requests.begin('action')
+  const revId = selectedRevisionId.value
   retrying.value = true
   clearActionError()
   try {
-    await api.retryReportRevision(selectedRevisionId.value)
+    await api.retryReportRevision(revId)
+    if (!requests.current(request) || selectedRevisionId.value !== revId) return
     ElMessage.success('已重新提交 DOCX/PDF 渲染任务')
-    await fetchRevisionDetail(selectedRevisionId.value)
+    await fetchRevisionDetail(revId)
   } catch (err) {
+    if (!requests.current(request) || selectedRevisionId.value !== revId) return
     setActionError(err, '重试渲染失败')
     ElMessage.error(err?.message || '重试渲染失败')
   } finally {
-    retrying.value = false
+    if (requests.current(request)) retrying.value = false
   }
 }
 
 async function downloadFile(format) {
-  if (!selectedRevisionId.value || jobStatus.value !== 'ready' || downloadingFormat.value) return
+  if (!selectedRevisionId.value || jobStatus.value !== 'ready' || revisionLoading.value || downloadingFormat.value) return
+  const scope = requests.capture()
+  const revId = selectedRevisionId.value
   downloadingFormat.value = format
   clearActionError()
   try {
@@ -856,6 +943,7 @@ async function downloadFile(format) {
       `house_safety_case_${caseId.value}_rev_${revNo}.${format}`
     )
   } catch (err) {
+    if (!requests.matches(scope) || selectedRevisionId.value !== revId) return
     if (err instanceof ApiError && err.status === 409) {
       setActionError(err, '下载未就绪（409）')
       ElMessage.warning(err.message || '报告尚未渲染就绪（409）')
@@ -865,12 +953,14 @@ async function downloadFile(format) {
       ElMessage.error(err?.message || '下载失败')
     }
   } finally {
-    downloadingFormat.value = ''
+    if (requests.matches(scope)) downloadingFormat.value = ''
   }
 }
 
 async function submitReview() {
   if (!selectedRevisionId.value || submittingReview.value) return
+  const scope = requests.capture()
+  const revId = selectedRevisionId.value
   if (reviewForm.verdict === 'modify' && !reviewForm.reason.trim()) {
     reviewErrorTitle.value = '输入校验未通过（422）'
     reviewError.value = '选择 modify 时必须填写非空复核理由'
@@ -879,22 +969,24 @@ async function submitReview() {
   submittingReview.value = true
   reviewError.value = ''
   try {
-    await api.submitFieldReview(selectedRevisionId.value, {
+    await api.submitFieldReview(revId, {
       track: reviewForm.track,
       verdict: reviewForm.verdict,
       final_grade: reviewForm.final_grade,
       reason: reviewForm.reason
     })
+    if (!requests.matches(scope) || selectedRevisionId.value !== revId) return
     ElMessage.success('现场复核意见已记录（已冻结原件保持不变）')
     reviewForm.reason = ''
-    await fetchRevisionDetail(selectedRevisionId.value)
+    await fetchRevisionDetail(revId)
   } catch (err) {
+    if (!requests.matches(scope) || selectedRevisionId.value !== revId) return
     const status = err instanceof ApiError ? err.status : null
     reviewErrorTitle.value = status ? `现场复核提交受阻（HTTP ${status}）` : '现场复核提交受阻'
     reviewError.value = err?.message || '现场复核提交失败'
     ElMessage.error(reviewError.value)
   } finally {
-    submittingReview.value = false
+    if (requests.matches(scope)) submittingReview.value = false
   }
 }
 
@@ -910,20 +1002,35 @@ function goBackToQa() {
 watch(
   () => route.params.caseId,
   (newId) => {
+    requests.invalidate()
+    stopPolling()
+    initialized.value = false
+    loading.value = true
+    caseData.value = null
+    revisions.value = []
+    revisionDetail.value = null
+    revisionLoading.value = false
+    creatingRevision.value = false
+    retrying.value = false
+    downloadingFormat.value = ''
+    submittingReview.value = false
+    reviewError.value = ''
+    reviewForm.reason = ''
+    reviewForm.final_grade = ''
+    drawerVisible.value = false
+    activeEvidenceId.value = ''
+    workspaceStore.reset()
     if (newId) {
       selectedRevisionId.value = null
       clearActionError()
       loadCaseAndRevisions()
     }
-  }
+  },
+  { immediate: true, flush: 'sync' }
 )
 
-onMounted(async () => {
-  await authStore.loadCapabilities()
-  await loadCaseAndRevisions()
-})
-
 onBeforeUnmount(() => {
+  requests.invalidate()
   stopPolling()
 })
 </script>

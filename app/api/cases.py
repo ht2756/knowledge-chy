@@ -61,7 +61,7 @@ from app.services.s3_qa import (
     normalize_fact_answer,
 )
 from app.services.sse_service import stream_case_events
-from core.questions import detect_building_switch_intent
+from core.questions import SLOT_BY_KEY, UNKNOWN_ANSWER_OPTIONS, detect_building_switch_intent
 
 router = APIRouter(tags=["cases"])
 
@@ -223,7 +223,7 @@ def create_case_conversation(
 ) -> ConversationCreateResponse:
     """Create a conversation bound to an org-owned assessment case (inherits case facts)."""
     with db_begin() as conn:
-        case_row = get_case_for_org(conn, case_id=case_id, org_code=current_user.org_code)
+        case_row = get_case_for_org(conn, case_id=case_id, org_code=current_user.org_code, for_update=True)
         if case_row is None:
             raise HTTPException(
                 status_code=status.HTTP_404_NOT_FOUND,
@@ -383,6 +383,8 @@ def get_case_detail(
                     "fact_version": int(f["fact_version"]),
                     "evidence_id": f.get("evidence_id"),
                     "created_at": f["created_at"].isoformat(),
+                    "options": [o.to_dict() for o in SLOT_BY_KEY[fkey].options] if fkey in SLOT_BY_KEY else [],
+                    "unknown_options": [o.to_dict() for o in UNKNOWN_ANSWER_OPTIONS],
                 }
             )
             if (qid == "q_active_falling_risk" or fkey in {"repair.active_falling_risk", "damage.obvious_danger_or_tilt"}) and val == "是":
@@ -409,6 +411,16 @@ def get_case_detail(
         messages=messages_out,
         latest_turn=latest_turn,
         facts=facts_out,
+        fact_question_definitions=[
+            {
+                "question_id": slot.question_id, "fact_key": slot.fact_key,
+                "tier": slot.tier, "prompt": slot.prompt, "why_asked": slot.why_asked,
+                "clause_ref": slot.clause_ref,
+                "options": [o.to_dict() for o in slot.options],
+                "unknown_options": [o.to_dict() for o in UNKNOWN_ANSWER_OPTIONS],
+            }
+            for slot in SLOT_BY_KEY.values() if set(slot.tracks).intersection(tracks)
+        ],
         pending_questions=pending_questions,
         evidence=evidence,
         emergency_active=emergency_active,
@@ -827,7 +839,10 @@ def confirm_case_fact(
             detail=f"未知的 question_id：{payload.question_id}",
         )
 
-    display_val, verify_status = normalize_fact_answer(payload.question_id, payload.value)
+    try:
+        display_val, verify_status = normalize_fact_answer(payload.question_id, payload.value)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
     run_crosscheck_params: dict[str, Any] | None = None
 
     with db_begin() as conn:
@@ -843,6 +858,14 @@ def confirm_case_fact(
                 detail="未找到该评估事项或当前机构无权访问",
             )
         workflow_version = str(case_row.get("workflow_version") or "s3")
+
+        # A new confirmation owns a newly issued token; it must never inherit
+        # an arbitrary source token supplied by the client.
+        if payload.evidence_id is not None:
+            raise HTTPException(
+                status_code=422,
+                detail={"error_code": "invalid_fact_evidence", "message": "确认事实的证据编号由服务端生成，请勿提交来源 token。"},
+            )
 
         new_fv = bump_case_fact_version(
             conn,

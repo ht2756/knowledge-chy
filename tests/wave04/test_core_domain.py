@@ -169,7 +169,7 @@ def test_s3_qa_compat_parity() -> None:
         "有（用户自述，系统未核验原件）",
         "confirmed",
     )
-    assert normalize_fact_answer("q_within_warranty", "无法现场测得") == ("不知道", "unknown")
+    assert normalize_fact_answer("q_within_warranty", "无法现场测得") == ("无法现场测得", "unknown")
 
     qs_normal = pending_s3_questions([], emergency_active=False, intent="recurrence_check")
     assert len(qs_normal) == 6
@@ -542,6 +542,8 @@ def _sample_evidence_registry() -> dict[str, EvidenceRecord]:
             verified=True,
             allowed_summary="去年只是报修（无完工验收记录）",
             fact_key="repair.completion_or_review_record",
+            fact_label="上次完工/复查记录",
+            fact_value="去年只是报修",
         ),
         "ev_hist_1": EvidenceRecord(
             evidence_id="ev_hist_1",
@@ -556,6 +558,7 @@ def _sample_evidence_registry() -> dict[str, EvidenceRecord]:
             allowed_summary="外墙局部脱落",
             cell_ref="AD9",
             field_label="现场检查检测情况及主要损坏（仅历史记录）",
+            historical_standard_raw="京建发〔2010〕272号",
         ),
         "ev_hist_nodate": EvidenceRecord(
             evidence_id="ev_hist_nodate",
@@ -806,7 +809,7 @@ def test_build_s7_multitrack_and_s3_compat_reports() -> None:
                 alias="试点A楼",
                 event_date="2023-11-16",
                 cell_ref="AD9",
-                field_label="现场检查检测情况",
+                field_label="现场检查检测情况及主要损坏（仅历史记录）",
                 content="外墙局部脱落",
                 standard_raw="京建发〔2010〕272号",
             ),

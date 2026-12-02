@@ -16,7 +16,9 @@ from app.config import get_settings
 
 from core.evidence_cells import is_safe_excel_cell
 from core.ontology import is_unknown_value
+from core.questions import SLOT_BY_KEY
 from core.report import EvidenceRecord, ExportBlockedError
+from pipeline.standards.clause_ledger import reviewed_entry, validate_ledger
 
 KNOWN_272_CLAUSE_NOS = {
     "1.1", "1.2",
@@ -326,9 +328,41 @@ def _read_verified_pdf(
     return True, candidate, content
 
 
+def _validated_clause_review(row: Mapping[str, Any]) -> dict[str, Any] | None:
+    """Check retained approved bytes and exact current text/page/source bindings."""
+    proof = row.get('review_provenance')
+    if not isinstance(proof, Mapping):
+        return None
+    if proof.get('review_kind') not in {'human', 'synthetic'}:
+        return None
+    if proof['review_kind'] == 'synthetic' and get_settings().app_env != 'test':
+        return None
+    try:
+        ledger = validate_ledger(proof['raw'].encode('utf-8'), proof['sha256'])
+        if (ledger.edition != row['edition_id']
+                or ledger.standard_no != proof['standard_code']
+                or ledger.pdf_sha256 != row['doc_sha256']):
+            return None
+        text_digest = hashlib.sha256(row['text'].encode('utf-8')).hexdigest()
+        if text_digest != row.get('review_text_sha256'):
+            return None
+        entry = reviewed_entry(ledger, number=row['clause_no'], text_part=row['text_part'],
+                               text=row['text'], first=row['page_from'], last=row['page_to'])
+        if entry is None:
+            return None
+        return {'ledger_sha256': proof['sha256'], 'text_sha256': text_digest,
+                'pdf_sha256': ledger.pdf_sha256, 'edition_id': ledger.edition,
+                'edition_version': proof['edition_version'],
+                'review_kind': proof['review_kind'],
+                'clause_no': entry.number, 'page_from': entry.first, 'page_to': entry.last,
+                'review': entry.review.model_dump(mode='json')}
+    except (ValueError, KeyError, TypeError, AttributeError):
+        return None
+
+
 def evaluate_clause_row(row: Mapping[str, Any]) -> dict[str, Any]:
     """Shared verification & page-locator builder for clause rows."""
-    transcription_ok = bool(row.get("transcription_verified"))
+    review = _validated_clause_review(row)
     download_ok = bool(row.get("download_verified"))
     text_part = str(row.get("text_part") or "正文")
     text_part_ok = text_part == "正文"
@@ -337,6 +371,8 @@ def evaluate_clause_row(row: Mapping[str, Any]) -> dict[str, Any]:
         row.get("pdf_path"),
         row.get("doc_sha256"),
     )
+    transcription_ok = bool(row.get('transcription_verified') and review is not None
+                            and integrity_ok and download_ok and pages_readable)
     pdf_available = bool(
         transcription_ok
         and download_ok
@@ -358,7 +394,11 @@ def evaluate_clause_row(row: Mapping[str, Any]) -> dict[str, Any]:
     else:
         heading = f"第 {row.get('clause_no')} 条"
 
-    if not transcription_ok or not text_part_ok:
+    if review is None:
+        reason = "条文缺少与原件、版次、条款文本及物理页一致的人工核验凭据"
+    elif not integrity_ok:
+        reason = "标准原件 PDF 缺失或指纹校验不一致，已禁用条文引用与下载"
+    elif not transcription_ok or not text_part_ok:
         reason = "条文尚未完成核验或非正文栏位，暂不可展示或跳转原页"
     elif not pages_readable:
         reason = "条文所涉物理页尚未通过可读性审计，暂不可跳转原页"
@@ -382,6 +422,7 @@ def evaluate_clause_row(row: Mapping[str, Any]) -> dict[str, Any]:
         "pdf_available": pdf_available,
         "pdf_file": pdf_file,
         "reason": reason,
+        "review_provenance": review if transcription_ok else None,
     }
 
 
@@ -397,6 +438,22 @@ _PAGES_READABLE_SQL = """(
           AND spa.readability = 'readable'
     ) = (COALESCE(c.page_to, c.page_from) - c.page_from + 1)
 ) AS pages_readable"""
+
+# Shared projection for every online evidence consumer. A legacy boolean or a
+# ledger linked to a different edition/version/source can never satisfy it.
+_CLAUSE_REVIEW_SQL = """c.review_text_sha256, (
+    SELECT jsonb_build_object('raw', rl.ledger_raw, 'sha256', rl.ledger_sha256,
+                             'review_kind', rl.review_kind,
+                             'standard_code', rl.standard_code,
+                             'edition_version', rl.edition_version)
+    FROM standard_review_ledger rl
+    WHERE rl.ledger_sha256 = c.review_ledger_sha256
+      AND rl.edition_id = c.edition_id
+      AND rl.edition_version = se.version
+      AND rl.doc_sha256 = se.doc_sha256
+      AND rl.standard_code = (SELECT code FROM standards WHERE standard_id = se.standard_id)
+      AND rl.revoked_at IS NULL
+) AS review_provenance"""
 
 
 def get_verified_clauses_for_edition(
@@ -427,6 +484,7 @@ def get_verified_clauses_for_edition(
                 c.download_verified,
                 c.transcription_verified,
                 {_PAGES_READABLE_SQL},
+                {_CLAUSE_REVIEW_SQL},
                 se.doc_sha256,
                 se.pdf_path
             FROM clauses c
@@ -441,7 +499,8 @@ def get_verified_clauses_for_edition(
         params,
     ).mappings().all()
 
-    return [evaluate_clause_row(r) for r in rows]
+    evaluated = [evaluate_clause_row(r) for r in rows]
+    return [r for r in evaluated if r['transcription_verified'] and r['pdf_available']]
 
 
 def get_evidence_token(
@@ -879,6 +938,7 @@ def resolve_evidence_detail(
                 c.download_verified,
                 c.transcription_verified,
                 {_PAGES_READABLE_SQL},
+                {_CLAUSE_REVIEW_SQL},
                 se.doc_sha256,
                 se.pdf_path
             FROM clauses c
@@ -952,6 +1012,7 @@ def resolve_evidence_pdf_bytes(
                 c.clause_id, c.edition_id, c.clause_no, c.text_part, c.level, c.text,
                 c.page_from, c.page_to, c.download_verified, c.transcription_verified,
                 {_PAGES_READABLE_SQL},
+                {_CLAUSE_REVIEW_SQL},
                 se.doc_sha256, se.pdf_path
             FROM clauses c
             JOIN standard_edition se ON se.edition_id = c.edition_id
@@ -965,13 +1026,7 @@ def resolve_evidence_pdf_bytes(
     ).mappings().first()
     if row is None:
         return None
-    if (
-        not row["transcription_verified"]
-        or not row["download_verified"]
-        or row["text_part"] != "正文"
-        or not row["pages_readable"]
-        or row["page_from"] is None
-    ):
+    if not evaluate_clause_row(row)['pdf_available']:
         return None
     ok, path, content = _read_verified_pdf(row["pdf_path"], row["doc_sha256"])
     return (content, path.name) if ok and path and content is not None else None
@@ -1042,6 +1097,10 @@ def resolve_evidence_record_for_claim(
             allowed_summary=f"{resolved['label']}：{val}",
             is_unknown_fact=is_unk,
             fact_key=str(resolved["fact_key"]),
+            fact_label=(SLOT_BY_KEY[str(resolved["fact_key"])].label
+                        if str(resolved["fact_key"]) in SLOT_BY_KEY else str(resolved["label"])),
+            fact_value=val,
+            fact_verify_status=verify_status,
         )
 
     if kind == "neighbor_chunk":
@@ -1169,6 +1228,7 @@ def resolve_evidence_record_for_claim(
                     c.clause_id, c.edition_id, c.clause_no, c.text_part, c.level, c.text,
                     c.page_from, c.page_to, c.download_verified, c.transcription_verified,
                     {_PAGES_READABLE_SQL},
+                    {_CLAUSE_REVIEW_SQL},
                     se.doc_sha256, se.pdf_path
                 FROM clauses c
                 JOIN standard_edition se ON se.edition_id = c.edition_id
@@ -1194,11 +1254,10 @@ def resolve_evidence_record_for_claim(
                 clause_no=clause_no,
             )
         evaluated = evaluate_clause_row(row)
-        verified = (
-            bool(evaluated["transcription_verified"] and evaluated["pdf_available"] and evaluated["text_part"] == "正文")
-            if strict_clause_pdf
-            else bool(evaluated["transcription_verified"] and evaluated["text_part"] == "正文")
-        )
+        # Keep the legacy parameter callable, but it cannot waive provenance or
+        # original-file integrity for a newly resolved Claim (including S3).
+        verified = bool(evaluated["transcription_verified"] and evaluated["pdf_available"]
+                        and evaluated["text_part"] == "正文")
         return EvidenceRecord(
             evidence_id=evidence_id,
             kind="clause",

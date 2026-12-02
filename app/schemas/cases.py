@@ -125,6 +125,8 @@ class CaseFactOut(BaseModel):
     fact_version: int
     evidence_id: str | None = None
     created_at: str
+    options: list[QuestionOption] = Field(default_factory=list)
+    unknown_options: list[QuestionOption] = Field(default_factory=list)
 
 
 class MessageOut(BaseModel):
@@ -196,6 +198,8 @@ class TrackInferenceOut(BaseModel):
     tendency_grade: str | None = None
     distribution: dict[str, float] = Field(default_factory=dict)
     n_eff: float = 0.0
+    sample_count: int = 0
+    sample_note: str | None = None
     reason_code: str = ""
     reason_detail: str = ""
     rule_version: str | None = None
@@ -316,6 +320,7 @@ class CaseDetailResponse(BaseModel):
     messages: list[MessageOut] = Field(default_factory=list)
     latest_turn: TurnResponse | None = None
     facts: list[CaseFactOut] = Field(default_factory=list)
+    fact_question_definitions: list[QuestionOut] = Field(default_factory=list)
     pending_questions: list[QuestionOut] = Field(default_factory=list)
     evidence: list[EvidenceItemOut] = Field(default_factory=list)
     emergency_active: bool = False

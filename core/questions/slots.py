@@ -428,5 +428,21 @@ for _slot in (*TIER1_SLOTS, *TIER2_SLOTS):
 
 
 def normalize_fact_answer(question_id: str, raw_val: Any) -> tuple[str, str]:
-    """Normalize user fact confirmation into ``(display_value, verify_status)``."""
-    return normalize_answer_value(raw_val, question_id=question_id, preserve_unknown_label=False)
+    """Normalize a slot answer; reject values outside its controlled vocabulary."""
+    question = QUESTION_BY_ID.get(question_id)
+    if question is None:
+        raise ValueError(f"未知问题：{question_id}")
+    value, status = normalize_answer_value(
+        raw_val, question_id=question_id, preserve_unknown_label=True,
+    )
+    if status == "unknown":
+        return value, status
+    if question_id == "q_completion_or_review_record":
+        if value in {"是", "有（用户自述，系统未核验原件）", "已完工"}:
+            return "有（用户自述，系统未核验原件）", "confirmed"
+        if value in {"否", "没有", "没有记录", "无记录", "去年只是报修", "只是报修", "仅报修"}:
+            return "无", "confirmed"
+    allowed = {option["value"] for option in question["options"]}
+    if value not in allowed:
+        raise ValueError(f"问题 {question_id} 不接受该选项：{value}")
+    return value, status

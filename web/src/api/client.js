@@ -194,14 +194,13 @@ export const api = {
       body: payload
     })
   },
-  confirmFact(caseId, { question_id, value, expected_fact_version, conversation_id, evidence_id }) {
+  confirmFact(caseId, { question_id, value, expected_fact_version, conversation_id }) {
     const payload = {
       question_id,
       value,
       expected_fact_version
     }
     if (conversation_id) payload.conversation_id = Number(conversation_id)
-    if (evidence_id) payload.evidence_id = evidence_id
     return apiRequest(`/cases/${encodeURIComponent(caseId)}/facts/confirm`, {
       method: 'POST',
       body: payload

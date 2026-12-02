@@ -6,9 +6,11 @@ import json
 import os
 import re
 import tempfile
-from dataclasses import dataclass, field
+from dataclasses import dataclass, replace
 from pathlib import Path
-from typing import Any, Literal, Sequence
+from typing import Any, Callable, Literal, Sequence
+
+from core.questions import SLOT_BY_KEY
 
 from .audit import InMemoryAuditStore, OutboundAuditRecord, sha256_canonical, utc_now
 from .policy import (
@@ -19,7 +21,7 @@ from .policy import (
     evaluate_outbound_policy,
 )
 
-BUNDLE_SCHEMA_VERSION = "llm-bundle-v1"
+BUNDLE_SCHEMA_VERSION = "llm-bundle-v2"
 
 FORBIDDEN_OUTBOUND_KEYS = frozenset(
     {
@@ -61,6 +63,24 @@ ALLOWED_FACT_VALUE_TYPES = (str, int, float, bool)
 
 
 @dataclass(frozen=True)
+class SupportedAssertion:
+    """Server-reviewed statement supported by this exact evidence object and date.
+
+    Never populate this from model output. Real sources must separately authorize
+    the supported_assertions field; ordinary extracts do not establish causation.
+    """
+
+    finding: str
+    assertion_type: Literal["general", "cause_inference", "completion_confirmed", "recurrence_confirmed"]
+
+
+@dataclass(frozen=True)
+class UnknownItemInput:
+    text: str
+    provenance: SourceProvenance
+
+
+@dataclass(frozen=True)
 class FactInput:
     """Server-side fact candidate to be allowlist-projected into an outbound bundle."""
 
@@ -71,6 +91,7 @@ class FactInput:
     provenance: SourceProvenance
     event_date: str | None = None
     subject_ref: str = "subject_current"
+    supported_assertions: tuple[SupportedAssertion, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -84,6 +105,7 @@ class CellExcerptInput:
     internal_evidence_id: str
     provenance: SourceProvenance
     event_date: str | None = None
+    supported_assertions: tuple[SupportedAssertion, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -111,7 +133,7 @@ class BundleBuildRequest:
     fact_version: int
     track: str
     facts: Sequence[FactInput] = ()
-    unknown_items: Sequence[str] = ()
+    unknown_items: Sequence[str | UnknownItemInput] = ()
     cell_excerpts: Sequence[CellExcerptInput] = ()
     clauses: Sequence[ClauseLocatorInput] = ()
     forbidden_tokens: Sequence[str] = ()
@@ -138,6 +160,38 @@ class FrozenOutboundBundle:
     valid_subjects: frozenset[str]
     known_event_dates: dict[str, str]
     audit_record: OutboundAuditRecord
+    provenances: tuple[SourceProvenance, ...] = ()
+
+
+def revalidate_outbound_bundle(
+    bundle: FrozenOutboundBundle,
+    *,
+    recipient: str,
+    purpose: str,
+    authorization: OutboundAuthorization | None = None,
+    is_offline_export: bool = False,
+    audit_store: InMemoryAuditStore | None = None,
+) -> OutboundAuditRecord:
+    """Check live authorization and exact bytes immediately before a boundary action."""
+    decision = evaluate_outbound_policy(
+        bundle.provenances, recipient=recipient, purpose=purpose,
+        authorization=authorization, case_id=bundle.case_id,
+        bundle_sha256=bundle.bundle_sha256, is_offline_export=is_offline_export,
+        audit_store=None,
+    )
+    record = replace(decision.audit_record, track=bundle.track, fact_version=bundle.fact_version,
+                     publish_id=bundle.publish_id)
+    if authorization is not None and authorization.auth_ref != bundle.auth_ref:
+        record = replace(record, allowed=False, reason_code="authorization_reference_mismatch")
+    if audit_store is not None:
+        record = audit_store.record_outbound(record)
+    if not record.allowed:
+        raise OutboundPolicyError(record.reason_code, decision.reason_detail, record)
+    if sha256_canonical(bundle.outbound_payload) != bundle.bundle_sha256:
+        raise ValueError("frozen_bundle_digest_mismatch")
+    if bundle.outbound_payload.get("fact_version") != bundle.fact_version:
+        raise ValueError("frozen_bundle_version_mismatch")
+    return record
 
 
 def _sanitize_scalar_or_unknown(value: Any) -> Any:
@@ -257,6 +311,9 @@ def build_frozen_bundle(
     provenances.extend(item.provenance for item in request.facts)
     provenances.extend(item.provenance for item in request.cell_excerpts)
     provenances.extend(item.provenance for item in request.clauses)
+    for item in request.unknown_items:
+        if isinstance(item, UnknownItemInput):
+            provenances.append(item.provenance)
 
     decision: PolicyDecision = evaluate_outbound_policy(
         provenances,
@@ -287,6 +344,31 @@ def build_frozen_bundle(
         if audit_store is not None:
             rec = audit_store.record_outbound(rec)
         raise OutboundPolicyError(decision.reason_code, decision.reason_detail, rec)
+
+    invalid_unknown = any(
+        (isinstance(item, str) and item not in SLOT_BY_KEY)
+        or (isinstance(item, UnknownItemInput) and "unknown_items" not in item.provenance.fields)
+        or not isinstance(item, (str, UnknownItemInput))
+        for item in request.unknown_items
+    )
+    invalid_assertions = any(
+        item.supported_assertions and (
+            "supported_assertions" not in item.provenance.fields
+            or any(a.assertion_type not in {"general", "cause_inference", "completion_confirmed", "recurrence_confirmed"}
+                   or not a.finding.strip() for a in item.supported_assertions)
+        )
+        for item in (*request.facts, *request.cell_excerpts)
+    )
+    if invalid_unknown or invalid_assertions:
+        reason = "unknown_item_not_authorized" if invalid_unknown else "assertion_not_authorized"
+        rec = _record_leak_rejection(
+            case_id=request.case_id, track=request.track, fact_version=request.fact_version,
+            publish_id=request.publish_id, input_scope=decision.input_scope,
+            authorization=authorization, recipient=recipient, purpose=purpose,
+            is_offline_export=is_offline_export, policy_version=decision.policy_version,
+            reason_code=reason, audit_store=audit_store,
+        )
+        raise OutboundPolicyError(reason, "Uncontrolled or unauthorised outbound field.", rec)
 
     # Validate clause verification rules and safe fields before constructing allowlist payload.
     for clause in request.clauses:
@@ -362,6 +444,10 @@ def build_frozen_bundle(
                 "status": fact.verify_status,
                 "subject_ref": subj,
                 "event_date": safe_date,
+                "supported_assertions": [
+                    {"finding": a.finding.strip(), "assertion_type": a.assertion_type}
+                    for a in fact.supported_assertions
+                ],
             }
         )
         provenance_map[ev_ref] = {
@@ -386,6 +472,10 @@ def build_frozen_bundle(
                 "field_label": ex.field_label.strip(),
                 "excerpt": ex.excerpt.strip(),
                 "event_date": safe_date,
+                "supported_assertions": [
+                    {"finding": a.finding.strip(), "assertion_type": a.assertion_type}
+                    for a in ex.supported_assertions
+                ],
             }
         )
         provenance_map[ev_ref] = {
@@ -410,6 +500,7 @@ def build_frozen_bundle(
         if cl.clause_excerpt:
             clause_entry["clause_excerpt"] = cl.clause_excerpt.strip()
         clauses_out.append(clause_entry)
+        valid_subjects.add(f"{cl.edition_code.strip()}:{cl.clause_no.strip()}")
         provenance_map[ev_ref] = {
             "internal_evidence_id": cl.internal_evidence_id,
             "source_kind": cl.provenance.source_kind,
@@ -417,7 +508,7 @@ def build_frozen_bundle(
             "subject_type": "standard_clause",
         }
 
-    unknowns_out = [str(u).strip() for u in request.unknown_items if str(u).strip()]
+    unknowns_out = [u.text.strip() if isinstance(u, UnknownItemInput) else u for u in request.unknown_items]
 
     core_payload = {
         "schema_version": BUNDLE_SCHEMA_VERSION,
@@ -430,7 +521,9 @@ def build_frozen_bundle(
         "cell_excerpts": excerpts_out,
         "verified_clauses": clauses_out,
     }
-    pre_sha = sha256_canonical(core_payload)
+    pre_sha = sha256_canonical({
+        "case_id": request.case_id, "publish_id": request.publish_id, "payload": core_payload,
+    })
     bundle_id = f"bnd_{pre_sha[:16]}"
     outbound_payload = {
         "bundle_id": bundle_id,
@@ -493,6 +586,7 @@ def build_frozen_bundle(
         valid_subjects=frozenset(valid_subjects),
         known_event_dates=known_event_dates,
         audit_record=audit_record,
+        provenances=tuple(provenances),
     )
 
 
@@ -505,6 +599,7 @@ def export_offline_bundle(
     authorization: OutboundAuthorization | None = None,
     audit_store: InMemoryAuditStore | None = None,
     policy_version: str | None = None,
+    authorization_resolver: Callable[[str], OutboundAuthorization | None] | None = None,
 ) -> FrozenOutboundBundle:
     """Policy-check, build, and atomically write an offline evidence bundle to disk.
 
@@ -532,8 +627,13 @@ def export_offline_bundle(
     }
     assert_no_outbound_leak(envelope, forbidden_tokens=request.forbidden_tokens)
 
-    output_path.parent.mkdir(parents=True, exist_ok=True)
     encoded = (json.dumps(envelope, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode("utf-8")
+    current_auth = authorization_resolver(frozen.auth_ref) if authorization_resolver and frozen.auth_ref else authorization
+    revalidate_outbound_bundle(
+        frozen, recipient=recipient, purpose=purpose, authorization=current_auth,
+        is_offline_export=True, audit_store=audit_store,
+    )
+    output_path.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(dir=output_path.parent, delete=False) as tmp:
         try:
             tmp.write(encoded)

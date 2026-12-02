@@ -112,6 +112,11 @@ class EvidenceRecord:
     field_label: str | None = None
     is_unknown_fact: bool = False
     fact_key: str | None = None
+    # Optional structured fields populated only by authoritative evidence resolvers.
+    fact_label: str | None = None
+    fact_value: Any = None
+    fact_verify_status: str | None = None
+    historical_standard_raw: str | None = None
 
 
 @dataclass(frozen=True)
@@ -145,6 +150,7 @@ class TrackReportSection:
     conclusion_summary: str = ""
     distribution: dict[str, float] | None = None
     n_eff: float | None = None
+    sample_count: int | None = None
     backtest_status: str = "unverified"
     missing_materials: tuple[str, ...] = ()
     boundary_notes: tuple[str, ...] = ()
@@ -160,6 +166,7 @@ class TrackReportSection:
             "conclusion_summary": self.conclusion_summary,
             "distribution": self.distribution,
             "n_eff": self.n_eff,
+            "sample_count": self.sample_count,
             "backtest_status": self.backtest_status,
             "missing_materials": list(self.missing_materials),
             "boundary_notes": list(self.boundary_notes),
