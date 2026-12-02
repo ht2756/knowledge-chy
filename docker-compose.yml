@@ -1,0 +1,114 @@
+name: house-safety-kb
+
+services:
+  db:
+    build:
+      context: ./docker/postgres
+      dockerfile: Dockerfile
+    image: ${HOUSE_DB_IMAGE:-house-safety-kb-db}
+    container_name: ${HOUSE_DB_CONTAINER:-house-safety-db}
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-house_safety_kb}
+      POSTGRES_USER: ${POSTGRES_USER:-house_safety}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-house_safety_dev}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "pg_isready -U ${POSTGRES_USER:-house_safety} -d ${POSTGRES_DB:-house_safety_kb}",
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 10s
+
+  tei:
+    image: ${TEI_IMAGE:-ghcr.io/huggingface/text-embeddings-inference:cpu-1.5}
+    container_name: house-safety-tei
+    profiles: ["tei"]
+    restart: unless-stopped
+    command:
+      - "--model-id"
+      - "${TEI_MODEL_ID:-BAAI/bge-m3}"
+    ports:
+      - "${TEI_PORT:-8081}:80"
+    volumes:
+      - tei_cache:/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:80/health || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+
+  report-worker:
+    build:
+      context: ./docker/report-worker
+      dockerfile: Dockerfile
+    image: ${HOUSE_WORKER_IMAGE:-house-safety-kb-report-worker}
+    container_name: ${HOUSE_WORKER_CONTAINER:-house-safety-report-worker}
+    profiles: ["report"]
+    restart: unless-stopped
+    working_dir: /app
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-house_safety}:${POSTGRES_PASSWORD:-house_safety_dev}@db:5432/${POSTGRES_DB:-house_safety_kb}
+      REPORT_OUTPUT_DIR: /reports
+      PYTHONPATH: /app
+      PYTHONUNBUFFERED: "1"
+    volumes:
+      - ".:/app"
+      - "${REPORT_OUTPUT_DIR:-./data/reports}:/reports"
+    command: ["python3", "-m", "app.workers.report_worker"]
+    healthcheck:
+      test: ["CMD-SHELL", "soffice --version >/dev/null 2>&1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  api:
+    image: python:3.13-slim
+    container_name: house-safety-api
+    profiles: ["app"]
+    restart: unless-stopped
+    working_dir: /app
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-house_safety}:${POSTGRES_PASSWORD:-house_safety_dev}@db:5432/${POSTGRES_DB:-house_safety_kb}
+      REPORT_OUTPUT_DIR: /reports
+      PYTHONPATH: /app
+      PYTHONUNBUFFERED: "1"
+    ports:
+      - "${API_PORT:-8000}:8000"
+    volumes:
+      - ".:/app"
+      - "${REPORT_OUTPUT_DIR:-./data/reports}:/reports"
+    command: ["sh", "-c", "pip install --no-cache-dir -e . && uvicorn app.main:app --host 0.0.0.0 --port 8000"]
+
+  web:
+    image: node:20-alpine
+    container_name: house-safety-web
+    profiles: ["app"]
+    restart: unless-stopped
+    working_dir: /app/web
+    depends_on:
+      - api
+    environment:
+      VITE_API_PROXY_TARGET: http://api:8000
+    ports:
+      - "${WEB_PORT:-5173}:5173"
+    volumes:
+      - ".:/app"
+    command: ["sh", "-c", "npm install && npm run dev -- --host 0.0.0.0 --port 5173"]
+
+volumes:
+  pgdata:
+  tei_cache:

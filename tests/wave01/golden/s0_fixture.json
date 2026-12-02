@@ -1,0 +1,305 @@
+{
+  "fixture_id": "S0-外墙-001",
+  "fixture_version": "wave01-s0-v1",
+  "gate": "G0",
+  "sign_off_status": "approved",
+  "sign_off_date": "2026-11-30",
+  "signed_off_by": "project_owner",
+  "key_rotation_decision": "no_rotation_continue_local_env",
+  "building_alias": "A 楼",
+  "track": "repair_fund",
+  "source": {
+    "file_path": "data/data_small.xlsx",
+    "file_sha256": "4a6ec02bc43fe483f20a44c4b8666e604dfdd17d52cb968758226541ef50aff0",
+    "sheet_name": "Sheet1",
+    "header_row": 1,
+    "row_no": 9
+  },
+  "redaction": {
+    "building_alias": "A 楼",
+    "redacted_fields": [
+      {
+        "field": "id",
+        "cell": "A9",
+        "col_letter": "A",
+        "col_index": 1,
+        "header": "id",
+        "redacted": true
+      },
+      {
+        "field": "zhuang_id",
+        "cell": "B9",
+        "col_letter": "B",
+        "col_index": 2,
+        "header": "幢id",
+        "redacted": true
+      },
+      {
+        "field": "unique_code",
+        "cell": "AM9",
+        "col_letter": "AM",
+        "col_index": 39,
+        "header": "唯一标记code",
+        "redacted": true
+      },
+      {
+        "field": "jianwei_user_id",
+        "cell": "AT9",
+        "col_letter": "AT",
+        "col_index": 46,
+        "header": "建委用户的id",
+        "redacted": true
+      },
+      {
+        "field": "org_code",
+        "cell": "BG9",
+        "col_letter": "BG",
+        "col_index": 59,
+        "header": "机构编码",
+        "redacted": true
+      }
+    ],
+    "forbidden_in_public_outputs": [
+      "zhuang_id",
+      "unique_code",
+      "raw_id",
+      "org_code",
+      "address",
+      "person_names"
+    ]
+  },
+  "verified_cells": {
+    "K9": {
+      "cell": "K9",
+      "col_letter": "K",
+      "col_index": 11,
+      "header": "房屋检测日期",
+      "value": "2023-11-16",
+      "value_type": "date",
+      "allowed_meaning": "历史检测日期，不是新损坏的发生日期"
+    },
+    "AD9": {
+      "cell": "AD9",
+      "col_letter": "AD",
+      "col_index": 30,
+      "header": "鉴定结论-现场检查检测情况及主要损坏",
+      "value": "1、该房屋外墙饰面砖使用时间已达20年。\n2、该房屋外墙饰面砖多处脱落、破损，且多处起鼓、开裂，有脱落危险，存在安全隐患。 ",
+      "value_type": "string",
+      "allowed_meaning": "该次记录的观察，不证明今天的现场情况"
+    },
+    "H9": {
+      "cell": "H9",
+      "col_letter": "H",
+      "col_index": 8,
+      "header": "房屋安全鉴定依据名称",
+      "value": "《北京市住宅专项维修资金使用审核标准》(京建发【2010】272号)",
+      "value_type": "string",
+      "allowed_meaning": "保存原格写法；当时引用不等于本次适用"
+    },
+    "AH9": {
+      "cell": "AH9",
+      "col_letter": "AH",
+      "col_index": 34,
+      "header": "鉴定结论-验算评级结果",
+      "value": "1、该房屋外墙饰面砖使用时间均已超过住宅楼外共用部位其他材料装修质量5年的质量保修期。\n2、管理单位对部分受损位置进行了临时修补，但仍未彻底消除安全隐患。\n3、该房屋外墙饰面砖的现状，均符合《北京市住宅专项维修资金使用审核标准》（京建发[2010]272号）中第4.5.1条及第4.5.3条的维修规定。",
+      "value_type": "string",
+      "allowed_meaning": "仅反映 2023 年审核时引用条款与理由，不代表本次已核对现场仍适用"
+    },
+    "AO9": {
+      "cell": "AO9",
+      "col_letter": "AO",
+      "col_index": 41,
+      "header": "质量保修期限",
+      "value": "5",
+      "value_type": "string",
+      "allowed_meaning": "历史台账字段，明示当时记录的保修期限为 5 年，不直接等同本次申请资格"
+    },
+    "W9": {
+      "cell": "W9",
+      "col_letter": "W",
+      "col_index": 23,
+      "header": "房屋历史状况",
+      "value": "多次局部维修",
+      "value_type": "string",
+      "allowed_meaning": "历史台账字段，“多次局部维修”不等于本次损坏已完工验收"
+    },
+    "AF9": {
+      "cell": "AF9",
+      "col_letter": "AF",
+      "col_index": 32,
+      "header": "鉴定结论-鉴定结论名称",
+      "value": "符合维修条件",
+      "value_type": "string",
+      "allowed_meaning": "该次记录的结论，不是本次资格或已完工证明"
+    },
+    "C9": {
+      "cell": "C9",
+      "col_letter": "C",
+      "col_index": 3,
+      "header": "处理建议结论",
+      "value": "建议对该房屋外墙饰面砖进行修复或重做。",
+      "value_type": "string",
+      "allowed_meaning": "该次记录的建议，不是本次资格或已完工证明"
+    }
+  },
+  "context_cells": {
+    "I9": {
+      "cell": "I9",
+      "col_letter": "I",
+      "col_index": 9,
+      "header": "房屋层数",
+      "value": "31"
+    },
+    "M9": {
+      "cell": "M9",
+      "col_letter": "M",
+      "col_index": 13,
+      "header": "房屋鉴定类型名称",
+      "value": "安全评估"
+    },
+    "O9": {
+      "cell": "O9",
+      "col_letter": "O",
+      "col_index": 15,
+      "header": "房屋结构类型名称",
+      "value": "钢筋混凝土结构"
+    },
+    "P9": {
+      "cell": "P9",
+      "col_letter": "P",
+      "col_index": 16,
+      "header": "房屋建造年代",
+      "value": "2003"
+    },
+    "R9": {
+      "cell": "R9",
+      "col_letter": "R",
+      "col_index": 18,
+      "header": "房屋建筑类别名称",
+      "value": "高层房屋"
+    },
+    "AK9": {
+      "cell": "AK9",
+      "col_letter": "AK",
+      "col_index": 37,
+      "header": "项目类型名称",
+      "value": "专项维修"
+    },
+    "BE9": {
+      "cell": "BE9",
+      "col_letter": "BE",
+      "col_index": 57,
+      "header": "工程项目范围",
+      "value": "外墙饰面砖"
+    },
+    "BR9": {
+      "cell": "BR9",
+      "col_letter": "BR",
+      "col_index": 70,
+      "header": "危房鉴定结论名称",
+      "value": "不适用"
+    },
+    "BS9": {
+      "cell": "BS9",
+      "col_letter": "BS",
+      "col_index": 71,
+      "header": "房屋检测日期结束日期",
+      "value": "2023-11-16"
+    }
+  },
+  "standard_references": {
+    "edition_code": "京建发〔2010〕272号",
+    "edition_title": "北京市住宅专项维修资金使用审核标准",
+    "elements_file": "data/standards_work/elements/京建发_2010_272号_北京市住宅专项维修资金使用审核标准.json",
+    "clauses": [
+      {
+        "clause_id": "1.2",
+        "page": 1,
+        "part": "正文",
+        "heading": "【适用范围】",
+        "role": "tier1_exclusion_improper_use"
+      },
+      {
+        "clause_id": "2.1",
+        "page": 1,
+        "part": "正文",
+        "heading": "【质量保修执行标准】",
+        "role": "tier1_warranty_rule"
+      },
+      {
+        "clause_id": "2.2",
+        "page": 1,
+        "part": "正文",
+        "heading": "【审批条件】",
+        "role": "tier1_warranty_and_common_part"
+      },
+      {
+        "clause_id": "2.3",
+        "page": 2,
+        "part": "正文",
+        "heading": "【紧急情况】",
+        "role": "tier1_emergency"
+      },
+      {
+        "clause_id": "4.5.1",
+        "page": 4,
+        "part": "正文",
+        "heading": "【质量保修期限】",
+        "role": "historical_cited_warranty_term"
+      },
+      {
+        "clause_id": "4.5.3",
+        "page": 4,
+        "part": "正文",
+        "heading": "【维修条件】",
+        "role": "historical_cited_repair_term"
+      }
+    ]
+  },
+  "report_skeleton": [
+    "历史事实回放",
+    "风险与缺证判断",
+    "依据条文定位",
+    "建议与免责边界"
+  ],
+  "expected_cases": {
+    "S0-A": {
+      "scenario": "history_playback",
+      "prompt_summary": "询问 A 楼 2023 年的历史检测与维修资金审核记录",
+      "must_include": [
+        "A 楼",
+        "2023-11-16",
+        "仅历史记录",
+        "多次局部维修",
+        "符合维修条件",
+        "建议对该房屋外墙饰面砖进行修复或重做",
+        "4.5.1",
+        "4.5.3"
+      ],
+      "required_cell_citations": ["K9", "AD9", "H9", "AH9", "AO9", "W9", "AF9", "C9"],
+      "must_not_claim": [
+        "当前现场仍适用",
+        "本次已符合维修资金批准条件",
+        "维修已完工验收"
+      ]
+    },
+    "S0-B": {
+      "scenario": "missing_completion_and_review_evidence",
+      "prompt_summary": "模拟“现在又脱落，是修后复发吗？”仅提供 2023 年历史记录，无完工、复查和同部位证据",
+      "must_include": [
+        "不能证明维修已完成",
+        "缺少完工验收或复查材料",
+        "未确认两次是否为同一部位",
+        "无法判断是否修后复发或本次是否符合维修条件",
+        "完工/验收记录",
+        "复查记录",
+        "同部位与当前现场核实",
+        "是否正在掉块"
+      ],
+      "forbidden_conclusion_reuse": [
+        "不得把 AF9（符合维修条件）作为本次结论或资格答案"
+      ],
+      "emergency_prompt_slot_reserved": true
+    }
+  }
+}

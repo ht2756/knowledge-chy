@@ -1,5 +1,31 @@
+# Python
 .venv/
-data/*.xlsx
-data/*.parquet
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Local env / secrets
+.env
+.env.*
+!.env.example
+
+# Local tooling config
+.claude/
+.codex/
+.mcp.json
+.playwright-mcp/
+
+# Web
+web/node_modules/
+web/dist/
+
+# Local data: raw workbooks, standards PDFs, client report samples, OCR output
+data/
+
+# OS / scratch
+.DS_Store
+webfree_unlock.png

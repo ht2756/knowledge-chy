@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>从项目到平台 · 房屋安全知识库平台化路径</title>
+<style>
+  :root {
+    --ink: #0f2a43;
+    --body: #33495e;
+    --muted: #5b7185;
+    --line: #e2e9f0;
+    --bg: #f6f8fa;
+    --tenant: #eef4fa;
+    --pack: #e9f4ef;
+    --kernel: #0e2c46;
+    --accent: #d97706;
+    --teal: #2f7d6d;
+  }
+  * { box-sizing: border-box; }
+  html { color-scheme: light; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page { max-width: 1040px; margin: 0 auto; padding: 52px 32px 80px; }
+
+  header { border-bottom: 1px solid var(--line); padding-bottom: 28px; }
+  .eyebrow {
+    color: var(--teal); font-size: 13px; letter-spacing: .16em;
+    font-weight: 600; margin: 0 0 10px;
+  }
+  h1 { font-size: 40px; line-height: 1.15; letter-spacing: -.02em; margin: 0 0 16px; }
+  .lede {
+    font-size: 19px; line-height: 1.6; color: #2b4156; max-width: 780px;
+    border-left: 3px solid var(--accent); padding-left: 18px; margin: 0 0 18px;
+  }
+  .meta { color: var(--muted); font-size: 13px; margin: 0; }
+
+  h2 { font-size: 22px; letter-spacing: -.01em; margin: 52px 0 6px; }
+  h2 .num { color: var(--accent); margin-right: 10px; }
+  .section-note { color: var(--muted); font-size: 14px; margin: 0 0 4px; }
+
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
+  .card {
+    background: #fff; border: 1px solid var(--line); border-radius: 14px;
+    padding: 20px 22px;
+  }
+  .card h3 { margin: 0 0 6px; font-size: 16px; }
+  .card p { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.6; }
+
+  figure {
+    margin: 22px 0 0; background: #fff; border: 1px solid var(--line);
+    border-radius: 16px; padding: 18px 18px 8px; overflow-x: auto;
+  }
+  svg { width: 100%; height: auto; display: block; min-width: 680px; }
+  figcaption { font-size: 13px; color: var(--muted); padding: 10px 4px 2px; line-height: 1.6; }
+
+  .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 20px; }
+  .metric { background: var(--kernel); color: #eaf3fa; border-radius: 14px; padding: 22px 22px 20px; }
+  .metric .v { font-size: 32px; font-weight: 700; letter-spacing: -.02em; line-height: 1.2; }
+  .metric .k { font-size: 14px; color: #c7d9e6; margin-top: 4px; }
+  .metric .n { font-size: 12px; color: #9fb9cd; margin-top: 10px; line-height: 1.5; }
+
+  .bounds { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 20px; }
+  .bound { border-left: 3px solid var(--teal); padding: 4px 0 4px 16px; font-size: 14px; color: var(--body); }
+  .bound strong { display: block; color: var(--ink); font-size: 14px; margin-bottom: 2px; }
+
+  .closing {
+    margin-top: 60px; background: var(--kernel); color: #fff;
+    border-radius: 18px; padding: 30px 34px; font-size: 21px; line-height: 1.5;
+  }
+  .closing small { display: block; color: #9fb9cd; font-size: 13px; margin-top: 10px; line-height: 1.6; }
+
+  footer { margin-top: 28px; color: var(--muted); font-size: 12px; }
+
+  @media (max-width: 760px) {
+    .page { padding: 30px 18px 52px; }
+    h1 { font-size: 30px; }
+    .lede { font-size: 17px; }
+    .cards, .metrics, .bounds { grid-template-columns: 1fr; }
+    figure { padding: 12px 12px 6px; -webkit-overflow-scrolling: touch; }
+    svg { min-width: 760px; }
+    figcaption::before { content: "↔ 左右滑动查看图示 · "; color: var(--accent); }
+  }
+
+  @media print {
+    @page { size: A4; margin: 14mm 12mm; }
+    body { background: #fff; }
+    .page { max-width: none; padding: 0; }
+    header, .cards, figure, section { break-inside: avoid; }
+    .closing { background: #f0f4f8; color: var(--ink); }
+    .closing small { color: var(--muted); }
+    .metric { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    svg { min-width: 0; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header>
+    <p class="eyebrow">平台化路径 · 一页说明</p>
+    <h1>从项目到平台</h1>
+    <p class="lede">房屋安全知识库不是第 N 个定制软件，而是平台内核在住建领域的第一个“领域包”。</p>
+    <p class="meta">内部讨论稿 · 2026-12-01 · 依据《房屋安全知识库总技术规划与实施蓝图 v1.0》</p>
+  </header>
+
+  <section>
+    <div class="cards">
+      <div class="card">
+        <h3>内核不变</h3>
+        <p>数据治理、证据检索、受控结论、报告生成、评测门禁——跨客户复用，形成资产。</p>
+      </div>
+      <div class="card">
+        <h3>差异入包</h3>
+        <p>标准、词表、轨道、模板——每个客户一份配置，不改代码，不拉分支。</p>
+      </div>
+      <div class="card">
+        <h3>台阶推进</h3>
+        <p>平台从第 2、3 个项目里抽出来，每级都有可验收的交付物，不先造空中楼阁。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">01</span>三层结构：什么复用，什么定制</h2>
+    <p class="section-note">一条判断标准：第二个客户会不会原样用到？会 → 内核；可能用到 → 留扩展点；只有这个客户用 → 领域包。</p>
+
+    <figure>
+      <svg viewBox="0 0 960 524" role="img" aria-label="平台三层结构：租户配置层、领域包层、平台内核层">
+        <defs>
+          <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="#d97706"/>
+          </marker>
+        </defs>
+
+        <!-- 租户配置 -->
+        <rect x="24" y="16" width="912" height="96" rx="14" fill="#eef4fa" stroke="#d6e4f0"/>
+        <text x="44" y="50" font-size="17" font-weight="700" fill="#0f2a43">租户配置</text>
+        <text x="44" y="72" font-size="12" fill="#5b7185">每个客户一份</text>
+
+        <g>
+          <rect x="220" y="40" width="168" height="48" rx="9" fill="#fff" stroke="#cfdfee"/>
+          <text x="304" y="61" font-size="13.5" font-weight="600" text-anchor="middle" fill="#0f2a43">组织与权限</text>
+          <text x="304" y="79" font-size="10.5" text-anchor="middle" fill="#5b7185">org_code 隔离</text>
+        </g>
+        <g>
+          <rect x="396" y="40" width="168" height="48" rx="9" fill="#fff" stroke="#cfdfee"/>
+          <text x="480" y="61" font-size="13.5" font-weight="600" text-anchor="middle" fill="#0f2a43">品牌与门户</text>
+          <text x="480" y="79" font-size="10.5" text-anchor="middle" fill="#5b7185">logo · 菜单 · 文案</text>
+        </g>
+        <g>
+          <rect x="572" y="40" width="168" height="48" rx="9" fill="#fff" stroke="#cfdfee"/>
+          <text x="656" y="61" font-size="13.5" font-weight="600" text-anchor="middle" fill="#0f2a43">部署形态</text>
+          <text x="656" y="79" font-size="10.5" text-anchor="middle" fill="#5b7185">私有化 · 内网 · SaaS</text>
+        </g>
+        <g>
+          <rect x="748" y="40" width="168" height="48" rx="9" fill="#fff" stroke="#cfdfee"/>
+          <text x="832" y="61" font-size="13.5" font-weight="600" text-anchor="middle" fill="#0f2a43">模型端点</text>
+          <text x="832" y="79" font-size="10.5" text-anchor="middle" fill="#5b7185">推理 · 向量 · 重排</text>
+        </g>
+
+        <!-- 领域包 -->
+        <rect x="24" y="128" width="912" height="136" rx="14" fill="#e9f4ef" stroke="#cfe6db"/>
+        <text x="44" y="162" font-size="17" font-weight="700" fill="#0f2a43">领域包</text>
+        <text x="44" y="184" font-size="12" fill="#5b7185">每行业 / 客户一份</text>
+        <text x="44" y="202" font-size="12" fill="#5b7185">配置，而非代码</text>
+
+        <g>
+          <rect x="220" y="144" width="168" height="44" rx="9" fill="#fff" stroke="#cfe6db"/>
+          <text x="304" y="163" font-size="13" font-weight="600" text-anchor="middle" fill="#0f2a43">轨道定义</text>
+          <text x="304" y="180" font-size="10.5" text-anchor="middle" fill="#5b7185">tracks.yaml</text>
+        </g>
+        <g>
+          <rect x="396" y="144" width="168" height="44" rx="9" fill="#fff" stroke="#cfe6db"/>
+          <text x="480" y="163" font-size="13" font-weight="600" text-anchor="middle" fill="#0f2a43">标准版本矩阵</text>
+          <text x="480" y="180" font-size="10.5" text-anchor="middle" fill="#5b7185">现行 · 废止 · 覆写</text>
+        </g>
+        <g>
+          <rect x="572" y="144" width="168" height="44" rx="9" fill="#fff" stroke="#cfe6db"/>
+          <text x="656" y="163" font-size="13" font-weight="600" text-anchor="middle" fill="#0f2a43">部位 · 缺陷词表</text>
+          <text x="656" y="180" font-size="10.5" text-anchor="middle" fill="#5b7185">归一与分级</text>
+        </g>
+        <g>
+          <rect x="748" y="144" width="168" height="44" rx="9" fill="#fff" stroke="#cfe6db"/>
+          <text x="832" y="163" font-size="13" font-weight="600" text-anchor="middle" fill="#0f2a43">字典码映射</text>
+          <text x="832" y="180" font-size="10.5" text-anchor="middle" fill="#5b7185">机构自有编码</text>
+        </g>
+
+        <g>
+          <rect x="220" y="200" width="224" height="44" rx="9" fill="#fff" stroke="#cfe6db"/>
+          <text x="332" y="219" font-size="13" font-weight="600" text-anchor="middle" fill="#0f2a43">追问问题库</text>
+          <text x="332" y="236" font-size="10.5" text-anchor="middle" fill="#5b7185">Tier1 硬门槛 · Tier2 分箱</text>
+        </g>
+        <g>
+          <rect x="456" y="200" width="224" height="44" rx="9" fill="#fff" stroke="#cfe6db"/>
+          <text x="568" y="219" font-size="13" font-weight="600" text-anchor="middle" fill="#0f2a43">报告模板</text>
+          <text x="568" y="236" font-size="10.5" text-anchor="middle" fill="#5b7185">docxtpl · 章节与格式</text>
+        </g>
+        <g>
+          <rect x="692" y="200" width="224" height="44" rx="9" fill="#fff" stroke="#cfe6db"/>
+          <text x="804" y="219" font-size="13" font-weight="600" text-anchor="middle" fill="#0f2a43">金标与验收题</text>
+          <text x="804" y="236" font-size="10.5" text-anchor="middle" fill="#5b7185">端到端评测集</text>
+        </g>
+
+        <!-- 平台内核 -->
+        <rect x="24" y="280" width="912" height="224" rx="14" fill="#0e2c46"/>
+        <text x="44" y="314" font-size="17" font-weight="700" fill="#eaf3fa">平台内核</text>
+        <text x="44" y="336" font-size="12" fill="#9fb9cd">跨客户复用 · 代码</text>
+
+        <g>
+          <rect x="220" y="298" width="120" height="64" rx="10" fill="#17405f" stroke="#2c5a7d"/>
+          <text x="280" y="325" font-size="13" font-weight="600" text-anchor="middle" fill="#eaf3fa">数据接入</text>
+          <text x="280" y="344" font-size="9.5" text-anchor="middle" fill="#9fb9cd">幂等 · 对账 · 冲突</text>
+        </g>
+        <line x1="342" y1="330" x2="360" y2="330" stroke="#d97706" stroke-width="2" marker-end="url(#arrow)"/>
+        <g>
+          <rect x="364" y="298" width="120" height="64" rx="10" fill="#17405f" stroke="#2c5a7d"/>
+          <text x="424" y="325" font-size="13" font-weight="600" text-anchor="middle" fill="#eaf3fa">知识抽取</text>
+          <text x="424" y="344" font-size="9.5" text-anchor="middle" fill="#9fb9cd">要素 · 句切分 · 三元组</text>
+        </g>
+        <line x1="486" y1="330" x2="504" y2="330" stroke="#d97706" stroke-width="2" marker-end="url(#arrow)"/>
+        <g>
+          <rect x="508" y="298" width="120" height="64" rx="10" fill="#17405f" stroke="#2c5a7d"/>
+          <text x="568" y="325" font-size="13" font-weight="600" text-anchor="middle" fill="#eaf3fa">双通道检索</text>
+          <text x="568" y="344" font-size="9.5" text-anchor="middle" fill="#9fb9cd">案例 + 标准 · RRF</text>
+        </g>
+        <line x1="630" y1="330" x2="648" y2="330" stroke="#d97706" stroke-width="2" marker-end="url(#arrow)"/>
+        <g>
+          <rect x="652" y="298" width="120" height="64" rx="10" fill="#17405f" stroke="#2c5a7d"/>
+          <text x="712" y="325" font-size="13" font-weight="600" text-anchor="middle" fill="#eaf3fa">受控结论</text>
+          <text x="712" y="344" font-size="9.5" text-anchor="middle" fill="#9fb9cd">投票 · 置信门槛</text>
+        </g>
+        <line x1="774" y1="330" x2="792" y2="330" stroke="#d97706" stroke-width="2" marker-end="url(#arrow)"/>
+        <g>
+          <rect x="796" y="298" width="120" height="64" rx="10" fill="#17405f" stroke="#2c5a7d"/>
+          <text x="856" y="325" font-size="13" font-weight="600" text-anchor="middle" fill="#eaf3fa">报告生成</text>
+          <text x="856" y="344" font-size="9.5" text-anchor="middle" fill="#9fb9cd">JSON → PDF · 硬校验</text>
+        </g>
+
+        <rect x="220" y="386" width="696" height="64" rx="10" fill="#123a56" stroke="#2c5a7d"/>
+        <text x="242" y="412" font-size="12.5" fill="#eaf3fa">贯穿全部环节：证据链（结论 → Excel 原行 / PDF 原页）</text>
+        <text x="242" y="433" font-size="11" fill="#9fb9cd">评测门禁（Coverage · Selective Acc · ZeroR） · 审计与脱敏 · 机构隔离</text>
+      </svg>
+      <figcaption>新客户上线 = 写一份领域包（配置）+ 导入客户数据 + 通过评测门禁，不写代码。</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2><span class="num">02</span>三级台阶：每一级都有可验收的交付物</h2>
+    <p class="section-note">平台是“抽”出来的，不是“设计”出来的；每上一级，都以真实项目为证据。</p>
+
+    <figure>
+      <svg viewBox="0 0 960 340" role="img" aria-label="平台成熟度三级台阶：项目交付、可复制交付、平台产品、行业平台">
+        <defs>
+          <marker id="arrow2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="#d97706"/>
+          </marker>
+        </defs>
+
+        <!-- 现在 / 目标 标签 -->
+        <rect x="40" y="158" width="56" height="26" rx="13" fill="#eef4fa" stroke="#d6e4f0"/>
+        <text x="68" y="175" font-size="12" text-anchor="middle" fill="#5b7185">现在</text>
+        <rect x="700" y="38" width="56" height="26" rx="13" fill="#e9f4ef" stroke="#cfe6db"/>
+        <text x="728" y="55" font-size="12" text-anchor="middle" fill="#2f7d6d">目标</text>
+
+        <!-- 台阶 -->
+        <rect x="40" y="200" width="200" height="64" rx="12" fill="#6b7f8f"/>
+        <text x="62" y="227" font-size="15" font-weight="700" fill="#fff">L0 · 项目交付</text>
+        <text x="62" y="248" font-size="12" fill="#eef2f5">单楼闭环 · 4 道验收题</text>
+
+        <rect x="260" y="160" width="200" height="64" rx="12" fill="#2f7d6d"/>
+        <text x="282" y="187" font-size="15" font-weight="700" fill="#fff">L1 · 可复制交付</text>
+        <text x="282" y="208" font-size="12" fill="#e6f3ef">上线 = 一份领域包</text>
+
+        <rect x="480" y="120" width="200" height="64" rx="12" fill="#20606f"/>
+        <text x="502" y="147" font-size="15" font-weight="700" fill="#fff">L2 · 平台产品</text>
+        <text x="502" y="168" font-size="12" fill="#e2eef1">第 2–3 个领域包 + 管理台</text>
+
+        <rect x="700" y="80" width="200" height="64" rx="12" fill="#0e2c46"/>
+        <text x="722" y="107" font-size="15" font-weight="700" fill="#fff">L3 · 行业平台</text>
+        <text x="722" y="128" font-size="12" fill="#c7d9e6">多租户 · 订阅 / 私有化授权</text>
+
+        <!-- 连接线 -->
+        <path d="M240,232 H250 V192 H258" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#arrow2)"/>
+        <path d="M460,192 H470 V152 H478" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#arrow2)"/>
+        <path d="M680,152 H690 V112 H698" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#arrow2)"/>
+
+        <text x="40" y="308" font-size="13" fill="#5b7185">每一级以可验收的交付物为准，不以架构图为准；项目照做，只是越做越便宜。</text>
+      </svg>
+      <figcaption>建议节奏：S7 单楼闭环之后做领域包抽取（L1），第二个领域选同一客户群（消防 / 电梯 / 市政设施），用真实客户逼出通用性（L2）。</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2><span class="num">03</span>怎么衡量</h2>
+    <p class="section-note">对领导汇报三个数，比讲“我们有个平台”有说服力。以下为目标值，待第 2 个客户验证。</p>
+
+    <div class="metrics">
+      <div class="metric">
+        <div class="v">≥ 70%</div>
+        <div class="k">第 2 个客户的内核代码复用率</div>
+        <div class="n">统计口径：不经修改直接复用的内核模块占比</div>
+      </div>
+      <div class="metric">
+        <div class="v">月 → 周</div>
+        <div class="k">单客户交付周期</div>
+        <div class="n">从“写代码”变为“写领域包 + 导数据 + 过评测”</div>
+      </div>
+      <div class="metric">
+        <div class="v">100%</div>
+        <div class="k">上线领域包通过评测门禁</div>
+        <div class="n">Coverage / Selective Acc / 对比 ZeroR 基线，一条不过不上线</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">04</span>边界与克制</h2>
+    <div class="bounds">
+      <div class="bound">
+        <strong>交付形态</strong>
+        以私有化 / 内网交付为主，不为追求 SaaS 牺牲现有交付能力。
+      </div>
+      <div class="bound">
+        <strong>责任边界</strong>
+        结论定位为“辅助参考”，以评测数据支撑；不替代法定鉴定。
+      </div>
+      <div class="bound">
+        <strong>范围克制</strong>
+        不做低代码、工作流、通用图谱——平台不等于大而全。
+      </div>
+    </div>
+  </section>
+
+  <div class="closing">
+    我们不是不做项目，是让第 N 个项目不再从零开始。
+    <small>项目照做，只是越做越便宜；平台从第 2、3 个项目里抽出来，而不是先设计出来。</small>
+  </div>
+
+  <footer>内部讨论稿，数据与门禁口径以《总技术规划与实施蓝图 v1.0》S0–S9 为准。</footer>
+
+</main>
+</body>
+</html>

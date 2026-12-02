@@ -1,0 +1,119 @@
+version: "wave01-v1"
+items:
+  # ---------------------------------------------------------------------------
+  # repair_fund (京建发〔2010〕272号) Tier 1 反向排除与前置核查项
+  # ---------------------------------------------------------------------------
+  - item_id: rf_improper_use
+    track: repair_fund
+    category: reverse_exclusion
+    question: "损坏是否因住宅所有权人、使用人或第三方使用不当/人为破坏造成？"
+    fact_key: repair.improper_use_or_third_party
+    blocks_positive_tendency: true
+    standard_code: "京建发〔2010〕272号"
+    edition_id: "京建发〔2010〕272号"
+    clause_no: "1.2"
+    page_from: 1
+    page_to: 1
+    element_file: "data/standards_work/elements/京建发_2010_272号_北京市住宅专项维修资金使用审核标准.json"
+    verification_status: pending
+    excerpt_summary: "因住宅所有权人或使用人使用不当，对住宅共用部位、共用设施设备造成损坏的，由责任人承担维修责任，不适用本标准。"
+    condition_note: "命中（为true）时直接阻断正向倾向；未核原文或事实未知时不得作为已成立的排除条件。"
+
+  - item_id: rf_within_warranty
+    track: repair_fund
+    category: reverse_exclusion
+    question: "涉事部位或设施设备是否仍在法定或《住宅质量保证书》承诺的质量保修期内？"
+    fact_key: repair.within_warranty
+    blocks_positive_tendency: true
+    standard_code: "京建发〔2010〕272号"
+    edition_id: "京建发〔2010〕272号"
+    clause_no: "2.1,2.2"
+    page_from: 1
+    page_to: 1
+    element_file: "data/standards_work/elements/京建发_2010_272号_北京市住宅专项维修资金使用审核标准.json"
+    verification_status: pending
+    excerpt_summary: "2.1 执行建设部令第80号、DB11/641-2009及《住宅质量保证书》较高期限；2.2 须在住宅保修期满后方可使用专项维修资金。"
+    condition_note: "保修期内（within_warranty=true）直接阻断正向倾向；分项保修期见第4章（如外墙非涂料饰面不低于5年，4.5.1 p.4）。"
+
+  - item_id: rf_common_part
+    track: repair_fund
+    category: reverse_exclusion
+    question: "损坏部位是否属于住宅共用部位、共用设施设备（而非户内专有部分）？"
+    fact_key: repair.is_common_part
+    blocks_positive_tendency: true
+    standard_code: "京建发〔2010〕272号"
+    edition_id: "京建发〔2010〕272号"
+    clause_no: "2.2"
+    page_from: 1
+    page_to: 1
+    element_file: "data/standards_work/elements/京建发_2010_272号_北京市住宅专项维修资金使用审核标准.json"
+    verification_status: pending
+    excerpt_summary: "住宅保修期满后，住宅共用部位、共用设施设备出现本标准规定的情形的，方可使用住宅专项维修资金。"
+    condition_note: "确认为户内非共用部位（is_common_part=false）时直接阻断正向倾向；未知时标记待核实。"
+
+  - item_id: rf_emergency_situation
+    track: repair_fund
+    category: emergency_threshold
+    question: "是否属于危及房屋使用安全或严重影响使用功能的紧急情况（如屋面/外墙渗漏严重经多次补漏难解决、外墙脱落危险等）？"
+    fact_key: repair.emergency_condition
+    blocks_positive_tendency: false
+    standard_code: "京建发〔2010〕272号"
+    edition_id: "京建发〔2010〕272号"
+    clause_no: "2.3"
+    page_from: 2
+    page_to: 2
+    element_file: "data/standards_work/elements/京建发_2010_272号_北京市住宅专项维修资金使用审核标准.json"
+    verification_status: pending
+    excerpt_summary: "发生危及房屋使用安全或严重影响使用功能情况之一的，不需双三分之二业主讨论通过即可按程序使用专项维修资金应急维修。"
+    condition_note: "影响审批程序与紧急避险提示；如存在正在掉块等即时险情须优先提示避险。"
+
+  # ---------------------------------------------------------------------------
+  # safety (DB11/T 637-2024 / GB 55021-2021 / GB 50292-2015) Tier 1 基础门槛
+  # ---------------------------------------------------------------------------
+  - item_id: safety_build_year_era
+    track: safety
+    category: era_threshold
+    question: "房屋建造年代属于哪个设计规范年代段（1970年代及以前/1980年代/1990年代/2002-2010年/2011年及以后）？"
+    fact_key: building.build_year_era
+    blocks_positive_tendency: false
+    standard_code: "DB11/T 637-2024"
+    edition_id: "DB11/T 637-2024"
+    clause_no: "3.3.2"
+    page_from: 19
+    page_to: 19
+    element_file: "data/standards_work/elements/DB11_T_637-2024_房屋结构综合安全性鉴定标准.json"
+    verification_status: pending
+    excerpt_summary: "按建造年代、原设计标准及剩余工作年限划分A类(70年代及以前)、80年代、B类(90年代)、CA类(2002~2010年)、CB类(2011年及以后)。"
+    condition_note: "直接决定后续工作年限（30/40/50年）与适用规范年代分支。"
+
+  - item_id: safety_load_bearing_involvement
+    track: safety
+    category: structural_threshold
+    question: "本次损伤或拆改是否涉及主体结构承重构件（承重柱、承重墙、主梁、悬挑梁、楼板、屋架或地基基础）？"
+    fact_key: damage.involves_load_bearing
+    blocks_positive_tendency: false
+    standard_code: "GB 55021-2021"
+    edition_id: "GB 55021-2021"
+    clause_no: "4.2.1"
+    page_from: 17
+    page_to: 17
+    element_file: "data/standards_work/elements/GB_55021-2021_既有建筑鉴定与加固通用规范.json"
+    verification_status: pending
+    excerpt_summary: "主体结构承重构件的安全性鉴定，应按承载能力、构造与连接、不适于继续承载的变形和损伤四个鉴定项目评定并取最低一级。"
+    condition_note: "区分主体承重构件与非承重/围护装饰部件，可同步参照 DB11/T 637-2024 第2.1.10条（第13页）主要构件定义。"
+
+  - item_id: safety_obvious_danger
+    track: safety
+    category: danger_threshold
+    question: "现场是否存在明显危险迹象（如建筑物朝一方向倾斜且速度变快、受周边危房直接威胁、承重构件断裂或外墙正在掉块）？"
+    fact_key: damage.obvious_danger_or_tilt
+    blocks_positive_tendency: false
+    standard_code: "DB11/T 637-2024"
+    edition_id: "DB11/T 637-2024"
+    clause_no: "11.2.9"
+    page_from: 102
+    page_to: 102
+    element_file: "data/standards_work/elements/DB11_T_637-2024_房屋结构综合安全性鉴定标准.json"
+    verification_status: pending
+    excerpt_summary: "房屋处于有危房的建筑群中且直接受威胁，或朝一方向倾斜超过限制且速度开始变快，可直接评为Dsu级；另应结合 GB 55021-2021 第2.0.4条（第12页）应急撤离要求。"
+    condition_note: "命中紧急危险描述时立即置顶避险提示，严禁引导靠近测量或拍照。"
