@@ -1,0 +1,5443 @@
+{
+  "metadata": {
+    "edition_id": "DB11/T 1812-2020",
+    "standard_code": "DB11/T 1812-2020",
+    "name_zh": "既有玻璃幕墙安全性检测与鉴定技术规程",
+    "version": "2020",
+    "status": "unknown",
+    "source_pdf": "data/standards/pdfs/DB11_T 1812-2020_既有玻璃幕墙安全性检测与鉴定技术规程.pdf",
+    "source_pdf_sha256": "d2ecf8a5ccffc0fa9b3b9028ec34b616baafffab512a24fc7773d71da936d0a0",
+    "page_count": 40,
+    "doc_type": "engineering_standard",
+    "extractor_version": "v2.0.0",
+    "ocr_engine_version": "tesseract 5.5.2",
+    "publish_date": "2020-12-25",
+    "implement_date": "2021-04-01",
+    "part_boundaries": {
+      "body_start_page": 6,
+      "explanation_start_page": 30,
+      "explanation_source": "heading",
+      "drafting_note_start_page": null,
+      "explanation_body_start_page": 32
+    },
+    "toc_pages": [
+      4,
+      5
+    ]
+  },
+  "chapters": [
+    {
+      "level": "chapter",
+      "id": "1",
+      "title": "总 则",
+      "part": "正文",
+      "toc_page": 1,
+      "toc_physical_page": 4,
+      "body_page": 6,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "2",
+      "title": "术语和符号",
+      "part": "正文",
+      "toc_page": 2,
+      "toc_physical_page": 4,
+      "body_page": 7,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "2.1",
+      "title": "术 语",
+      "part": "正文",
+      "toc_page": 2,
+      "toc_physical_page": 4,
+      "body_page": 7,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "2.2",
+      "title": "符 号",
+      "part": "正文",
+      "toc_page": 2,
+      "toc_physical_page": 4,
+      "body_page": 7,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "3",
+      "title": "基本规定",
+      "part": "正文",
+      "toc_page": 4,
+      "toc_physical_page": 4,
+      "body_page": 9,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "3.1",
+      "title": "一般规定",
+      "part": "正文",
+      "toc_page": 4,
+      "toc_physical_page": 4,
+      "body_page": 9,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "3.2",
+      "title": "安全性鉴定基本程序",
+      "part": "正文",
+      "toc_page": 4,
+      "toc_physical_page": 4,
+      "body_page": 9,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "3.3",
+      "title": "检查、检测抽样规定",
+      "part": "正文",
+      "toc_page": 5,
+      "toc_physical_page": 4,
+      "body_page": 10,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "4",
+      "title": "幕墙材料检查、检测",
+      "part": "正文",
+      "toc_page": 6,
+      "toc_physical_page": 4,
+      "body_page": 11,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "4.1",
+      "title": "一般规定",
+      "part": "正文",
+      "toc_page": 6,
+      "toc_physical_page": 4,
+      "body_page": 11,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "4.2",
+      "title": "玻 璃",
+      "part": "正文",
+      "toc_page": 6,
+      "toc_physical_page": 4,
+      "body_page": 11,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "4.3",
+      "title": "支承结构材料",
+      "part": "正文",
+      "toc_page": 7,
+      "toc_physical_page": 4,
+      "body_page": 12,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "4.4",
+      "title": "硅酮结构密封胶",
+      "part": "正文",
+      "toc_page": 7,
+      "toc_physical_page": 4,
+      "body_page": 12,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "4.5",
+      "title": "五金件及其他配件",
+      "part": "正文",
+      "toc_page": 8,
+      "toc_physical_page": 4,
+      "body_page": 13,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "5",
+      "title": "连接构造、整体及局部变形检查、检测",
+      "part": "正文",
+      "toc_page": 9,
+      "toc_physical_page": 4,
+      "body_page": 14,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "5.1",
+      "title": "一般规定",
+      "part": "正文",
+      "toc_page": 9,
+      "toc_physical_page": 4,
+      "body_page": 14,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "5.2",
+      "title": "连接构造检查、检测",
+      "part": "正文",
+      "toc_page": 9,
+      "toc_physical_page": 4,
+      "body_page": 14,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "5.3",
+      "title": "整体及局部变形检查、检测",
+      "part": "正文",
+      "toc_page": 10,
+      "toc_physical_page": 4,
+      "body_page": 15,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "6",
+      "title": "结构承载力验算",
+      "part": "正文",
+      "toc_page": 11,
+      "toc_physical_page": 4,
+      "body_page": 16,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "6.1",
+      "title": "一般规定",
+      "part": "正文",
+      "toc_page": 11,
+      "toc_physical_page": 4,
+      "body_page": 16,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "6.2",
+      "title": "玻 璃",
+      "part": "正文",
+      "toc_page": 11,
+      "toc_physical_page": 4,
+      "body_page": 16,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "6.3",
+      "title": "框支承玻璃幕墙支承结构",
+      "part": "正文",
+      "toc_page": 11,
+      "toc_physical_page": 4,
+      "body_page": 16,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "6.4",
+      "title": "点支承玻璃幕墙支承结构",
+      "part": "正文",
+      "toc_page": 11,
+      "toc_physical_page": 4,
+      "body_page": 16,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "6.5",
+      "title": "全玻幕墙支承结构",
+      "part": "正文",
+      "toc_page": 12,
+      "toc_physical_page": 4,
+      "body_page": 17,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "7",
+      "title": "鉴定评级及鉴定报告",
+      "part": "正文",
+      "toc_page": 13,
+      "toc_physical_page": 4,
+      "body_page": 18,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "7.1",
+      "title": "鉴定评级规则",
+      "part": "正文",
+      "toc_page": 13,
+      "toc_physical_page": 4,
+      "body_page": 18,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "7.2",
+      "title": "子单元的安全性评级",
+      "part": "正文",
+      "toc_page": 14,
+      "toc_physical_page": 4,
+      "body_page": 19,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "7.3",
+      "title": "分部单元的安全性评级",
+      "part": "正文",
+      "toc_page": 16,
+      "toc_physical_page": 4,
+      "body_page": 21,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "7.4",
+      "title": "鉴定单元的安全性评级",
+      "part": "正文",
+      "toc_page": 17,
+      "toc_physical_page": 4,
+      "body_page": 22,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "7.5",
+      "title": "鉴定报告",
+      "part": "正文",
+      "toc_page": 17,
+      "toc_physical_page": 4,
+      "body_page": 22,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "A.1",
+      "title": "范围",
+      "part": "附录",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 24,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "A.2",
+      "title": "检测原理",
+      "part": "附录",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 24,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "A.3",
+      "title": "检测设备",
+      "part": "附录",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 24,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "A.4",
+      "title": "检测步骤",
+      "part": "附录",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 24,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "A.5",
+      "title": "坠落风险判断",
+      "part": "附录",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 26,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "1",
+      "title": "总 则",
+      "part": "条文说明",
+      "toc_page": 1,
+      "toc_physical_page": 4,
+      "body_page": 32,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "3",
+      "title": "基本规定",
+      "part": "条文说明",
+      "toc_page": 4,
+      "toc_physical_page": 4,
+      "body_page": 33,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "3.1",
+      "title": "一般规定",
+      "part": "条文说明",
+      "toc_page": 4,
+      "toc_physical_page": 4,
+      "body_page": 33,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "3.2",
+      "title": "安全性鉴定基本程序",
+      "part": "条文说明",
+      "toc_page": 4,
+      "toc_physical_page": 4,
+      "body_page": 33,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "3.3",
+      "title": "检测鉴定抽样规定",
+      "part": "条文说明",
+      "toc_page": 5,
+      "toc_physical_page": 4,
+      "body_page": 33,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "4",
+      "title": "幕墙材料检查、检测",
+      "part": "条文说明",
+      "toc_page": 6,
+      "toc_physical_page": 4,
+      "body_page": 34,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "4.1",
+      "title": "一般规定",
+      "part": "条文说明",
+      "toc_page": 6,
+      "toc_physical_page": 4,
+      "body_page": 34,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "4.2",
+      "title": "玻 璃",
+      "part": "条文说明",
+      "toc_page": 6,
+      "toc_physical_page": 4,
+      "body_page": 34,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "4.3",
+      "title": "支承结构材料",
+      "part": "条文说明",
+      "toc_page": 7,
+      "toc_physical_page": 4,
+      "body_page": 35,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "4.4",
+      "title": "硅酮结构密封胶",
+      "part": "条文说明",
+      "toc_page": 7,
+      "toc_physical_page": 4,
+      "body_page": 36,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "5",
+      "title": "连接构造、整体及局部变形检查、检测",
+      "part": "条文说明",
+      "toc_page": 9,
+      "toc_physical_page": 4,
+      "body_page": 37,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "5.1",
+      "title": "一般规定",
+      "part": "条文说明",
+      "toc_page": 9,
+      "toc_physical_page": 4,
+      "body_page": 37,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "6",
+      "title": "结构承载力验算",
+      "part": "条文说明",
+      "toc_page": 11,
+      "toc_physical_page": 4,
+      "body_page": 38,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "6.1",
+      "title": "一般规定",
+      "part": "条文说明",
+      "toc_page": 11,
+      "toc_physical_page": 4,
+      "body_page": 38,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "6.2",
+      "title": "玻璃",
+      "part": "条文说明",
+      "toc_page": 11,
+      "toc_physical_page": 4,
+      "body_page": 38,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "6.3",
+      "title": "框支承玻璃幕墙支承结构",
+      "part": "条文说明",
+      "toc_page": 11,
+      "toc_physical_page": 4,
+      "body_page": 38,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "6.4",
+      "title": "点支承玻璃幕墙支承结构",
+      "part": "条文说明",
+      "toc_page": 11,
+      "toc_physical_page": 4,
+      "body_page": 38,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "7",
+      "title": "鉴定评级及鉴定报告",
+      "part": "条文说明",
+      "toc_page": 13,
+      "toc_physical_page": 4,
+      "body_page": 39,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "7.2",
+      "title": "子单元的的安全性评定",
+      "part": "条文说明",
+      "toc_page": 14,
+      "toc_physical_page": 4,
+      "body_page": 39,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "7.5",
+      "title": "鉴定报告",
+      "part": "条文说明",
+      "toc_page": 17,
+      "toc_physical_page": 4,
+      "body_page": 39,
+      "synthetic_id": false
+    }
+  ],
+  "appendices": [
+    {
+      "level": "appendix",
+      "id": "A",
+      "title": "既有玻璃幕墙面板坠落风险部位定位 振动测试法",
+      "part": "附录",
+      "toc_page": 19,
+      "toc_physical_page": 4,
+      "body_page": 24,
+      "synthetic_id": false,
+      "normative": null
+    }
+  ],
+  "clauses": [
+    {
+      "clause_no": "1.0.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "1",
+      "heading": "为科学、合理地评定北京市既有玻璃幕墙的使用安全性能,规范既有玻璃幕墙安全性",
+      "raw_text": "1.0.1 为科学、合理地评定北京市既有玻璃幕墙的使用安全性能，规范既有玻璃幕墙安全性\n鉴定的内容，统一技术要求，保证鉴定质量，制定本规程。 ",
+      "clean_text": "1.0.1 为科学、合理地评定北京市既有玻璃幕墙的使用安全性能,规范既有玻璃幕墙安全性\n鉴定的内容,统一技术要求,保证鉴定质量,制定本规程。 ",
+      "text_sha256": "9179b7f327a33edf2cccd3bf8ef310e4d0305cc8e429d975d46ca84ca292820b",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": 1,
+      "book_page_to": 1,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            90.0,
+            124.4,
+            505.6,
+            158.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.0.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "1",
+      "heading": "本规程适用于北京市行政区域内既有玻璃幕墙的安全性鉴定。",
+      "raw_text": "1.0.2 本规程适用于北京市行政区域内既有玻璃幕墙的安全性鉴定。 ",
+      "clean_text": "1.0.2 本规程适用于北京市行政区域内既有玻璃幕墙的安全性鉴定。 ",
+      "text_sha256": "a82ad30cf4d0f7aa7eb3d67406a2ebe0539108b99395033740592539de789b8c",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": 1,
+      "book_page_to": 1,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            90.0,
+            168.3,
+            407.9,
+            180.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.0.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "1",
+      "heading": "既有玻璃幕墙安全性鉴定除应符合本规程外,尚应符合国家及北京市现行有关标准的",
+      "raw_text": "1.0.3 既有玻璃幕墙安全性鉴定除应符合本规程外，尚应符合国家及北京市现行有关标准的\n规定。 ",
+      "clean_text": "1.0.3 既有玻璃幕墙安全性鉴定除应符合本规程外,尚应符合国家及北京市现行有关标准的\n规定。 ",
+      "text_sha256": "10a44df977c5b51211228a17b7413d9ad4abc7a351521c7a2f28f49237faa91d",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": 1,
+      "book_page_to": 1,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            90.0,
+            190.4,
+            505.4,
+            223.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "既有玻璃幕墙  existing glass curtain wall",
+      "raw_text": "2.1.1 既有玻璃幕墙  existing glass curtain wall \n已竣工验收或投入使用的玻璃幕墙。 ",
+      "clean_text": "2.1.1 既有玻璃幕墙  existing glass curtain wall \n已竣工验收或投入使用的玻璃幕墙。 ",
+      "text_sha256": "e97a658d44aa43c7b56be271f4dc6e5e3bca7da2e3626618d2856a7cf3378dfd",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            90.0,
+            146.3,
+            307.3,
+            180.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "框支承玻璃幕墙  frame supported glass curtain wall",
+      "raw_text": "2.1.2 框支承玻璃幕墙  frame supported glass curtain wall \n玻璃面板周边由金属框架支承的玻璃幕墙。 ",
+      "clean_text": "2.1.2 框支承玻璃幕墙  frame supported glass curtain wall \n玻璃面板周边由金属框架支承的玻璃幕墙。 ",
+      "text_sha256": "d73bd8eae9f988ee437acd862d32f6d9bab86d28b3b98675209255153a6b925d",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            90.0,
+            190.4,
+            353.1,
+            224.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "点支承玻璃幕墙  point-supported glass curtain wall",
+      "raw_text": "2.1.3 点支承玻璃幕墙  point-supported glass curtain wall \n由玻璃面板、点支承装置和支承结构构成的玻璃幕墙。 ",
+      "clean_text": "2.1.3 点支承玻璃幕墙  point-supported glass curtain wall \n由玻璃面板、点支承装置和支承结构构成的玻璃幕墙。 ",
+      "text_sha256": "2300e8b21470bdd35940fd46577576a5dd014d016d05481dbc55706dedc82838",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            90.0,
+            234.3,
+            365.8,
+            268.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "全玻幕墙  full glass curtain wall",
+      "raw_text": "2.1.4 全玻幕墙  full glass curtain wall \n由玻璃肋和玻璃面板构成的玻璃幕墙。 ",
+      "clean_text": "2.1.4 全玻幕墙  full glass curtain wall \n由玻璃肋和玻璃面板构成的玻璃幕墙。 ",
+      "text_sha256": "ceb413db47627b1c9313107866b68b05b96d05c59b6bc48e004050701bdcd397",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            90.0,
+            278.3,
+            292.2,
+            312.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "杆件体系  rigid component system",
+      "raw_text": "2.1.5 杆件体系  rigid component system \n点支承玻璃幕墙由刚性构件组成的支承结构体系。 ",
+      "clean_text": "2.1.5 杆件体系  rigid component system \n点支承玻璃幕墙由刚性构件组成的支承结构体系。 ",
+      "text_sha256": "2c9a1e1e045956428a5b64cfc3bc61a0520ae76279c3263842906efc4f15cd46",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            90.0,
+            322.4,
+            344.8,
+            356.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "索杆体系  cable and rigid component system",
+      "raw_text": "2.1.6 索杆体系  cable and rigid component system       \n点支承玻璃幕墙由拉索、拉杆和刚性构件组成的支承结构体系。 ",
+      "clean_text": "2.1.6 索杆体系  cable and rigid component system       \n点支承玻璃幕墙由拉索、拉杆和刚性构件组成的支承结构体系。 ",
+      "text_sha256": "51f03331feac5715346fdd42e590ae308a3e83d6c1478e4ebbed875a8e3c14ff",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            90.0,
+            366.3,
+            407.8,
+            400.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.7",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "安全性鉴定  safety appraisal",
+      "raw_text": "2.1.7 安全性鉴定  safety appraisal \n对使用过程中的玻璃幕墙，采用检查、检测与计算，并按子单元、分部单元、鉴定单元\n三个层次进行的安全性能鉴定评级。 ",
+      "clean_text": "2.1.7 安全性鉴定  safety appraisal \n对使用过程中的玻璃幕墙,采用检查、检测与计算,并按子单元、分部单元、鉴定单元\n三个层次进行的安全性能鉴定评级。 ",
+      "text_sha256": "7594205d543d59c5d50087d8029f172c3f261bbeeae0354a25f8eb763df71ae6",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            90.0,
+            410.3,
+            505.6,
+            465.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.8",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "鉴定单元  appraisal system",
+      "raw_text": "2.1.8 鉴定单元  appraisal system \n根据玻璃幕墙的结构和工艺特点及幕墙工程规模，将其划分为若干个可以独立进行鉴定\n的范围。 ",
+      "clean_text": "2.1.8 鉴定单元  appraisal system \n根据玻璃幕墙的结构和工艺特点及幕墙工程规模,将其划分为若干个可以独立进行鉴定\n的范围。 ",
+      "text_sha256": "e6fc8df0353c308dc3802aa7d4d15588f18f79d5bc125ae424eaeb65f769845b",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            90.0,
+            476.3,
+            505.6,
+            532.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.9",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "分部单元  parcel system",
+      "raw_text": "2.1.9 分部单元  parcel system \n在确定的鉴定单元内，按影响玻璃幕墙安全性的主要因素，将鉴定单元划分为若干个\n可以独立鉴定的内容。 ",
+      "clean_text": "2.1.9 分部单元  parcel system \n在确定的鉴定单元内,按影响玻璃幕墙安全性的主要因素,将鉴定单元划分为若干个\n可以独立鉴定的内容。 ",
+      "text_sha256": "052cf470394b5e23d9b655e943255257e61ea04783f05ea9c7d9c621609c9966",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            90.0,
+            542.3,
+            502.1,
+            598.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.10",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "子单元  sub-system",
+      "raw_text": "2.1.10 子单元  sub-system \n分部单元中所包括的各种检查、检测内容。 ",
+      "clean_text": "2.1.10 子单元  sub-system \n分部单元中所包括的各种检查、检测内容。 ",
+      "text_sha256": "1f2f3f4b283355187cc02564aab47676f52389206a168451895ae61634242800",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            90.0,
+            608.3,
+            318.1,
+            641.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.11",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "子单元集  assembly of sub-system",
+      "raw_text": "2.1.11 子单元集  assembly of sub-system \n同类子单元的集合。 ",
+      "clean_text": "2.1.11 子单元集  assembly of sub-system \n同类子单元的集合。 ",
+      "text_sha256": "b5a2c5c57c2a8c282f6f0e84e8b9e21eb94da443b58c8529a89a6979a9448d76",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            90.0,
+            652.4,
+            282.5,
+            686.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "有下列情况之一的既有玻璃幕墙应进行安全性鉴定:",
+      "raw_text": "3.1.1 有下列情况之一的既有玻璃幕墙应进行安全性鉴定： \n1 国家相关玻璃幕墙设计、制作、安装和验收等技术标准规范实施之前完成建设的玻璃\n幕墙； \n2 工程技术资料、质量保证资料不齐全；   \n3 遭遇地震、火灾、雷击、爆炸或强风袭击等出现幕墙损坏情况；  \n4 发生幕墙玻璃整体坠落、破碎、开启部分坠落或构件损坏等情况；  \n5 玻璃幕墙使用过程中发现质量问题，产权方或责任方要求进行检测鉴定；  \n6 玻璃幕墙自竣工验收交付使用后，每10 年应进行一次安全性鉴定；  \n7 玻璃幕墙达到设计使用年限拟继续使用时； \n8 其他需要进行安全性鉴定的情况。 ",
+      "clean_text": "3.1.1 有下列情况之一的既有玻璃幕墙应进行安全性鉴定: \n1 国家相关玻璃幕墙设计、制作、安装和验收等技术标准规范实施之前完成建设的玻璃\n幕墙; \n2 工程技术资料、质量保证资料不齐全;   \n3 遭遇地震、火灾、雷击、爆炸或强风袭击等出现幕墙损坏情况;  \n4 发生幕墙玻璃整体坠落、破碎、开启部分坠落或构件损坏等情况;  \n5 玻璃幕墙使用过程中发现质量问题,产权方或责任方要求进行检测鉴定;  \n6 玻璃幕墙自竣工验收交付使用后,每10 年应进行一次安全性鉴定;  \n7 玻璃幕墙达到设计使用年限拟继续使用时; \n8 其他需要进行安全性鉴定的情况。 ",
+      "text_sha256": "6f733aa041f61b254f63733eea3e5707af82e8800b68869d739801c7a7f3b1a7",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            90.0,
+            146.3,
+            505.2,
+            356.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "既有玻璃幕墙的安全性鉴定的鉴定评级层次,宜按下列步骤进行:",
+      "raw_text": "3.1.2 既有玻璃幕墙的安全性鉴定的鉴定评级层次，宜按下列步骤进行：  \n1 选定待鉴定的玻璃幕墙鉴定单元； \n2 在选定的鉴定单元中分幕墙材料、连接构造、整体及局部变形、结构承载力验算四个\n分部单元进行鉴定； \n3 在上述四个分部单元中根据各自具体的子单元进行鉴定。并应符合表3.1.2 的规定。 \n表3.1.2 各分部单元对应的子单元内容 \n分部单元 \n对应子单元 \n幕墙材料 \n玻璃、支承结构材料、硅酮结构密封胶、五金件及其他配件 \n连接构造 \n预埋件与幕墙连接节点、后置埋件与幕墙连接节点、立柱与横梁等连接节点、变形缝连接节点、\n点支承装置的节点、拉杆（索）结构节点、全玻璃幕墙的玻璃与吊夹具连接节点、玻璃幕墙开\n启窗、玻璃幕墙顶部连接处、玻璃幕墙底部连接处、幕墙内排水构造、防火构造、防雷构造 \n整体及局部变形 \n幕墙竖缝及墙面垂直度、幕墙平面度、竖缝直线度、横缝直线度、缝宽度差（与设计值比较）、\n相邻面板接缝高低差 \n结构承载力验算 \n结构构件、节点的承载力、构件的变形 ",
+      "clean_text": "3.1.2 既有玻璃幕墙的安全性鉴定的鉴定评级层次,宜按下列步骤进行:  \n1 选定待鉴定的玻璃幕墙鉴定单元; \n2 在选定的鉴定单元中分幕墙材料、连接构造、整体及局部变形、结构承载力验算四个\n分部单元进行鉴定; \n3 在上述四个分部单元中根据各自具体的子单元进行鉴定。并应符合表3.1.2 的规定。 \n表3.1.2 各分部单元对应的子单元内容 ",
+      "text_sha256": "984dde1c291381f1d58e399f9061866369e245c0edd927107f0e592acb668dab",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            90.0,
+            366.3,
+            505.2,
+            665.9
+          ]
+        }
+      ],
+      "tables": [
+        "3.1.2"
+      ],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "3.1.2"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.2",
+      "heading": "既有玻璃幕墙的安全性鉴定,应按下列程序进行:",
+      "raw_text": "3.2.1 既有玻璃幕墙的安全性鉴定，应按下列程序进行： \n1 接受委托； \n2 进行初始调查、现场查勘和资料收集； \n3 制订检查、检测方案并经有关各方确认；  \n4 确认仪器、设备状况，现场检查与检测；如有必要应补充检测； \n5 计算书复核或结构承载力验算； \n6 分析论证、出具安全性鉴定报告，提出处理意见。 ",
+      "clean_text": "3.2.1 既有玻璃幕墙的安全性鉴定,应按下列程序进行: \n1 接受委托; \n2 进行初始调查、现场查勘和资料收集; \n3 制订检查、检测方案并经有关各方确认;  \n4 确认仪器、设备状况,现场检查与检测;如有必要应补充检测; \n5 计算书复核或结构承载力验算; \n6 分析论证、出具安全性鉴定报告,提出处理意见。 ",
+      "text_sha256": "f996ef090edd50ee09b50fc807887b070f71a5138c8f8dd61df9c4d790db5a68",
+      "page_from": 9,
+      "page_to": 10,
+      "book_page_from": 4,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            90.0,
+            721.4,
+            355.4,
+            755.0
+          ]
+        },
+        {
+          "page": 10,
+          "bbox": [
+            105.8,
+            80.3,
+            413.3,
+            180.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.2",
+      "heading": "既有玻璃幕墙的初始调查、现场查勘应包括工程概况、技术资料、工程质量保证资料、",
+      "raw_text": "3.2.2 既有玻璃幕墙的初始调查、现场查勘应包括工程概况、技术资料、工程质量保证资料、\n维修记录等。 ",
+      "clean_text": "3.2.2 既有玻璃幕墙的初始调查、现场查勘应包括工程概况、技术资料、工程质量保证资料、\n维修记录等。 ",
+      "text_sha256": "92c261f8a1c0fc46761d0589d8b068f2a1dbf0cf5595f31e00b023ef8c77e33e",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            90.0,
+            190.4,
+            510.7,
+            224.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.2",
+      "heading": "应根据委托方提供的各种资料和调查情况,确定检查、检测方案,方案应包括检查、",
+      "raw_text": "3.2.3 应根据委托方提供的各种资料和调查情况，确定检查、检测方案，方案应包括检查、\n检测内容、方法和进度等。 ",
+      "clean_text": "3.2.3 应根据委托方提供的各种资料和调查情况,确定检查、检测方案,方案应包括检查、\n检测内容、方法和进度等。 ",
+      "text_sha256": "c02e10f8825386a1afe3e35edb50055edbf29d92a74d6c331b3750d437beccc3",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            90.0,
+            234.3,
+            510.4,
+            268.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "既有玻璃幕墙外观质量检查,应在检测鉴定抽样开始前进行,且应为全数检查。",
+      "raw_text": "3.3.1 既有玻璃幕墙外观质量检查，应在检测鉴定抽样开始前进行，且应为全数检查。 ",
+      "clean_text": "3.3.1 既有玻璃幕墙外观质量检查,应在检测鉴定抽样开始前进行,且应为全数检查。 ",
+      "text_sha256": "237157129b121afaae3dc550033e26846c18ff2f4a83c28e22d73df5cf780eca",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            90.0,
+            322.4,
+            492.0,
+            334.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "抽样部位应符合下列规定:",
+      "raw_text": "3.3.2 抽样部位应符合下列规定：  \n1 人员密集、流动性大的商业中心、交通枢纽、公共文化体育设施等场所的出入口、人\n员通道、幕墙开启部分，应进行重点检测；  \n2 应检测玻璃幕墙工程的每个立面。在保证检测安全的前提下，宜选取日晒时间较长、\n温差较大、受风压较大和受力最不利部位的板块； \n3 在立面上的分布不应过于集中，应分布在大面、角部、底部和顶部等具有代表性区域。 ",
+      "clean_text": "3.3.2 抽样部位应符合下列规定:  \n1 人员密集、流动性大的商业中心、交通枢纽、公共文化体育设施等场所的出入口、人\n员通道、幕墙开启部分,应进行重点检测;  \n2 应检测玻璃幕墙工程的每个立面。在保证检测安全的前提下,宜选取日晒时间较长、\n温差较大、受风压较大和受力最不利部位的板块; \n3 在立面上的分布不应过于集中,应分布在大面、角部、底部和顶部等具有代表性区域。 ",
+      "text_sha256": "400499455a671adb1a2daffbbc79e12cad1a996da97f8fffed22ae16a7ab7f2b",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            90.0,
+            344.3,
+            510.7,
+            466.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "应根据检查、检测项目的特点,选择下列抽样方案:",
+      "raw_text": "3.3.3 应根据检查、检测项目的特点，选择下列抽样方案：  \n1 幕墙材料的现场检查、检测，当档案资料完整、齐全时，可仅进行校核性检查、检测；\n符合原设计要求时，可采用原设计资料给出的结果；当缺少资料或有怀疑时，应进行详细检\n查、检测。详细检查、检测时应将同一厂家生产的同一型号、规格、批号的构件和材料作为\n一个检验批，每批宜随机抽取3%且不应少于5 件。每层楼不应少于1 件。必要时可加大抽\n样量； \n2 连接构造的现场检查、检测，当图纸资料完整时，可仅进行现场抽样复核；当缺少资\n料或资料基本齐全但有质疑时，每类宜按各类节点总数的5%抽样检验，且每类节点不应少\n于3 个；锚栓宜按5‰抽样检验，且每种锚栓不应小于5 根。必要时可加大抽样量； \n3 整体及局部变形的现场检查、检测，应在普查的基础上，对其中有明显变形的构件进\n行检测，竖向构件或拼缝、横向构件或拼缝宜各抽查5%，且不应少于3 条。必要时可加大\n抽样量。 ",
+      "clean_text": "3.3.3 应根据检查、检测项目的特点,选择下列抽样方案:  \n1 幕墙材料的现场检查、检测,当档案资料完整、齐全时,可仅进行校核性检查、检测;\n符合原设计要求时,可采用原设计资料给出的结果;当缺少资料或有怀疑时,应进行详细检\n查、检测。详细检查、检测时应将同一厂家生产的同一型号、规格、批号的构件和材料作为\n一个检验批,每批宜随机抽取3%且不应少于5 件。每层楼不应少于1 件。必要时可加大抽\n样量; \n2 连接构造的现场检查、检测,当图纸资料完整时,可仅进行现场抽样复核;当缺少资\n料或资料基本齐全但有质疑时,每类宜按各类节点总数的5%抽样检验,且每类节点不应少\n于3 个;锚栓宜按5‰抽样检验,且每种锚栓不应小于5 根。必要时可加大抽样量; \n3 整体及局部变形的现场检查、检测,应在普查的基础上,对其中有明显变形的构件进\n行检测,竖向构件或拼缝、横向构件或拼缝宜各抽查5%,且不应少于3 条。必要时可加大\n抽样量。 ",
+      "text_sha256": "f8c93ad78bdd21ec0ecbb5f86c7793e1ceb1539102388fe413e10920e5fa1909",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            90.0,
+            476.3,
+            510.8,
+            730.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.1",
+      "heading": "玻璃幕墙材料应包括玻璃、支承结构材料、硅酮结构密封胶、五金件及其他配件等。",
+      "raw_text": "4.1.1 玻璃幕墙材料应包括玻璃、支承结构材料、硅酮结构密封胶、五金件及其他配件等。 ",
+      "clean_text": "4.1.1 玻璃幕墙材料应包括玻璃、支承结构材料、硅酮结构密封胶、五金件及其他配件等。 ",
+      "text_sha256": "51c526887f5a50e4af01cb964701595e9efec0e01f70a29c9a88198cd4818790",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            90.0,
+            146.3,
+            510.4,
+            158.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.1",
+      "heading": "玻璃幕墙主要材料应检查下列内容:",
+      "raw_text": "4.1.2 玻璃幕墙主要材料应检查下列内容：  \n1 材料的出厂合格证和复验报告； \n2 材料品种、特征参数、强度等与设计文件的相符情况； \n3 主要结构材料的制作偏差、锈蚀和腐蚀、损坏等情况。 ",
+      "clean_text": "4.1.2 玻璃幕墙主要材料应检查下列内容:  \n1 材料的出厂合格证和复验报告; \n2 材料品种、特征参数、强度等与设计文件的相符情况; \n3 主要结构材料的制作偏差、锈蚀和腐蚀、损坏等情况。 ",
+      "text_sha256": "e235e2b5cd60fe1735455b8f7e85e80dcb934218581583961562e7bb3c6be477",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            90.0,
+            168.3,
+            371.2,
+            246.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.1",
+      "heading": "玻璃幕墙材料的检测方法应符合现行行业标准《玻璃幕墙工程质量检验标准》JGJ/T",
+      "raw_text": "4.1.3 玻璃幕墙材料的检测方法应符合现行行业标准《玻璃幕墙工程质量检验标准》JGJ/T \n139 的规定。 ",
+      "clean_text": "4.1.3 玻璃幕墙材料的检测方法应符合现行行业标准《玻璃幕墙工程质量检验标准》JGJ/T \n139 的规定。 ",
+      "text_sha256": "3aab383ff62ba07d45310d39882d92770467576a819190baea2c5e2306bcc1ff",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            90.0,
+            256.4,
+            508.0,
+            290.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "玻璃的检查、检测应包括品种、外观质量、边缘处理情况、边长、厚度、应力等。",
+      "raw_text": "4.2.1 玻璃的检查、检测应包括品种、外观质量、边缘处理情况、边长、厚度、应力等。 ",
+      "clean_text": "4.2.1 玻璃的检查、检测应包括品种、外观质量、边缘处理情况、边长、厚度、应力等。 ",
+      "text_sha256": "18a01b7d2290194e978cf8ce0a88b69fed33fad3d434dc2bdac1ca3be1aeaea3",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            90.0,
+            344.3,
+            502.4,
+            356.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "玻璃厚度、外观质量、边长、应力的检查、检测的方法应符合现行行业标准《玻璃幕",
+      "raw_text": "4.2.2 玻璃厚度、外观质量、边长、应力的检查、检测的方法应符合现行行业标准《玻璃幕\n墙工程质量检验标准》JGJ/T 139 的规定。 ",
+      "clean_text": "4.2.2 玻璃厚度、外观质量、边长、应力的检查、检测的方法应符合现行行业标准《玻璃幕\n墙工程质量检验标准》JGJ/T 139 的规定。 ",
+      "text_sha256": "a180102472ae9d611000cde515a5db6dbeccf8159d16e95f214b6e91575e4af6",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            90.0,
+            366.6,
+            505.4,
+            400.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "玻璃的外观质量应符合下列规定:",
+      "raw_text": "4.2.3 玻璃的外观质量应符合下列规定：  \n1 玻璃表面不应有明显的划伤、损伤、霉变等现象； \n2 中空玻璃不应有起雾、结露和霉变等现象； \n3 夹层玻璃不应有分层、脱胶、起泡现象； \n4 镀膜（Low-E）玻璃不应有脱膜和氧化变色现象。 ",
+      "clean_text": "4.2.3 玻璃的外观质量应符合下列规定:  \n1 玻璃表面不应有明显的划伤、损伤、霉变等现象; \n2 中空玻璃不应有起雾、结露和霉变等现象; \n3 夹层玻璃不应有分层、脱胶、起泡现象; \n4 镀膜(Low-E)玻璃不应有脱膜和氧化变色现象。 ",
+      "text_sha256": "46ea7551fb1c978243cc36e79647166e2133e3aab6fccd8697e4f00d7c016c42",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            90.0,
+            410.3,
+            350.2,
+            510.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "玻璃边缘处理情况的检查,应采用目视观察的方法,检查玻璃的磨边、倒棱、倒角质",
+      "raw_text": "4.2.4 玻璃边缘处理情况的检查，应采用目视观察的方法，检查玻璃的磨边、倒棱、倒角质\n量，是否有缺棱、掉角等缺陷。 ",
+      "clean_text": "4.2.4 玻璃边缘处理情况的检查,应采用目视观察的方法,检查玻璃的磨边、倒棱、倒角质\n量,是否有缺棱、掉角等缺陷。 ",
+      "text_sha256": "8e08212686a9daf264c07655fcca97956f71f826de7ed0a717efa5969ec8a81b",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            90.0,
+            520.7,
+            505.3,
+            554.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.2.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "钢化玻璃出现下列情况之一时,应按现行国家标准《玻璃缺陷检测方法光弹扫描法》",
+      "raw_text": "4.2.5 钢化玻璃出现下列情况之一时，应按现行国家标准《玻璃缺陷检测方法光弹扫描法》\nGB/T 30020 进行钢化玻璃破裂风险检测：  \n1 年破裂率大于0.1% ，或5 年累计破裂率大于0.3%的幕墙钢化玻璃； \n   2 破裂后会带来严重安全隐患的钢化玻璃； \n3 使用单位要求进行破裂风险检测的钢化玻璃。 ",
+      "clean_text": "4.2.5 钢化玻璃出现下列情况之一时,应按现行国家标准《玻璃缺陷检测方法光弹扫描法》\nGB/T 30020 进行钢化玻璃破裂风险检测:  \n1 年破裂率大于0.1% ,或5 年累计破裂率大于0.3%的幕墙钢化玻璃; \n   2 破裂后会带来严重安全隐患的钢化玻璃; \n3 使用单位要求进行破裂风险检测的钢化玻璃。 ",
+      "text_sha256": "c326425855a25f4daed2cd585bdcf2c72b159c347f3a5b6f14dcef483f495caa",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            90.0,
+            564.6,
+            510.4,
+            664.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.2.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "既有幕墙玻璃发生整体坠落情况时,应采用合适的检查、检测方法,查明玻璃坠落的",
+      "raw_text": "4.2.6 既有幕墙玻璃发生整体坠落情况时，应采用合适的检查、检测方法，查明玻璃坠落的\n可能原因。对幕墙玻璃整体坠落风险进行整体排查或抽样检测时，可按本规程附录A 进行。 ",
+      "clean_text": "4.2.6 既有幕墙玻璃发生整体坠落情况时,应采用合适的检查、检测方法,查明玻璃坠落的\n可能原因。对幕墙玻璃整体坠落风险进行整体排查或抽样检测时,可按本规程附录A 进行。 ",
+      "text_sha256": "4cf62a760d76078d9b86835e4a009895e3ca3b33c04e445aa440695b540c8e24",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            90.0,
+            674.6,
+            510.7,
+            708.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "appendix",
+          "target": "A"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.3",
+      "heading": "铝合金型材的检查、检测应包括规格、厚度、韦氏硬度、表面质量、表面防腐处理。",
+      "raw_text": "4.3.1 铝合金型材的检查、检测应包括规格、厚度、韦氏硬度、表面质量、表面防腐处理。\n钢材的检查、检测应包括规格、厚度、表面质量、防腐处理。 ",
+      "clean_text": "4.3.1 铝合金型材的检查、检测应包括规格、厚度、韦氏硬度、表面质量、表面防腐处理。\n钢材的检查、检测应包括规格、厚度、表面质量、防腐处理。 ",
+      "text_sha256": "33cba5bfe213d952379db55a150c5288c4d9524a60dad08d1c0ca20f7d57c105",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            90.0,
+            102.6,
+            510.4,
+            136.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.3",
+      "heading": "铝合金型材、钢材的外观质量应符合下列规定:",
+      "raw_text": "4.3.2 铝合金型材、钢材的外观质量应符合下列规定: \n1 铝合金型材与其它金属接触部位不应有电化学腐蚀现象，检查部位应包括螺栓连接、\n与主体结构连接处和避雷跨接点等处的铝合金型材； \n2 主要受力部位的铝合金型材、钢材不应有变形、损坏现象。 ",
+      "clean_text": "4.3.2 铝合金型材、钢材的外观质量应符合下列规定: \n1 铝合金型材与其它金属接触部位不应有电化学腐蚀现象,检查部位应包括螺栓连接、\n与主体结构连接处和避雷跨接点等处的铝合金型材; \n2 主要受力部位的铝合金型材、钢材不应有变形、损坏现象。 ",
+      "text_sha256": "272ca6da50971e341c034a121ac8342ff612c7e81a9d898e718f4e6dab803022",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            90.0,
+            146.3,
+            505.2,
+            224.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.3",
+      "heading": "当出现以下情况时,应截取非主要受力部位的铝合金型材,按现行国家标准《铝合金",
+      "raw_text": "4.3.3 当出现以下情况时，应截取非主要受力部位的铝合金型材，按现行国家标准《铝合金\n建筑型材》GB/T5237 规定的试验方法进行材料性能试验: \n1 所用铝材无出厂证明、无检验报告或无法说明材料品质； \n2 所用铝合金韦氏硬度不符合规范要求。 ",
+      "clean_text": "4.3.3 当出现以下情况时,应截取非主要受力部位的铝合金型材,按现行国家标准《铝合金\n建筑型材》GB/T5237 规定的试验方法进行材料性能试验: \n1 所用铝材无出厂证明、无检验报告或无法说明材料品质; \n2 所用铝合金韦氏硬度不符合规范要求。 ",
+      "text_sha256": "a79d68176640569072ce1059ac2661007962d6ff94ead5fe9e77e0f63d0ed1cb",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            90.0,
+            234.6,
+            505.4,
+            312.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.3.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.3",
+      "heading": "对全玻幕墙,应检测玻璃肋的截面厚度及截面高度。",
+      "raw_text": "4.3.4 对全玻幕墙，应检测玻璃肋的截面厚度及截面高度。 ",
+      "clean_text": "4.3.4 对全玻幕墙,应检测玻璃肋的截面厚度及截面高度。 ",
+      "text_sha256": "ab0b82fe1a2063e24678b7c09eeb9235d074f84e57fd0a0afe931bf26e49246e",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            90.0,
+            322.4,
+            365.9,
+            334.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.3.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.3",
+      "heading": "不锈钢索杆材料应检查其有无锈蚀、裂纹、变形、钢索断丝等现象。",
+      "raw_text": "4.3.5 不锈钢索杆材料应检查其有无锈蚀、裂纹、变形、钢索断丝等现象。 ",
+      "clean_text": "4.3.5 不锈钢索杆材料应检查其有无锈蚀、裂纹、变形、钢索断丝等现象。 ",
+      "text_sha256": "beaf11377a451078534ed0c93fdf4eea7d865afa69758a62ec9dd3c43dc539d2",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            90.0,
+            344.3,
+            439.4,
+            356.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.4.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.4",
+      "heading": "硅酮结构密封胶的检查、检测应包括注胶宽度、厚度、外观质量、邵氏硬度,必要时",
+      "raw_text": "4.4.1 硅酮结构密封胶的检查、检测应包括注胶宽度、厚度、外观质量、邵氏硬度，必要时\n通过破坏性取样进行拉伸粘结性能和物理性能试验。 ",
+      "clean_text": "4.4.1 硅酮结构密封胶的检查、检测应包括注胶宽度、厚度、外观质量、邵氏硬度,必要时\n通过破坏性取样进行拉伸粘结性能和物理性能试验。 ",
+      "text_sha256": "13a683434dfb68dd1e4997e3f20420e3b1dbb7b0b08d4a9b6c9ea1210f87c5fe",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            90.0,
+            410.3,
+            505.3,
+            444.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.4.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.4",
+      "heading": "硅酮结构密封胶的外观质量检查应符合下列规定:",
+      "raw_text": "4.4.2 硅酮结构密封胶的外观质量检查应符合下列规定： \n1 从幕墙外侧检查时，应检查玻璃与硅酮结构密封胶粘结面是否出现粘结不连续的缺陷，\n粘结面处玻璃表观是否均匀一致； \n2 从幕墙内侧检查时，应检查硅酮结构密封胶与相邻粘结材料处有无变（褪）色、化学\n析出物等现象，有无潮湿、漏水现象。 ",
+      "clean_text": "4.4.2 硅酮结构密封胶的外观质量检查应符合下列规定: \n1 从幕墙外侧检查时,应检查玻璃与硅酮结构密封胶粘结面是否出现粘结不连续的缺陷,\n粘结面处玻璃表观是否均匀一致; \n2 从幕墙内侧检查时,应检查硅酮结构密封胶与相邻粘结材料处有无变(褪)色、化学\n析出物等现象,有无潮湿、漏水现象。 ",
+      "text_sha256": "4ffb0c86ef81d1e48c58841510742c645a3381626eadd68836d6fd6c673dc2a7",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            90.0,
+            454.4,
+            510.8,
+            554.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.4.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.4",
+      "heading": "硅酮结构密封胶的邵氏硬度应符合现行国家标准《建筑用硅酮结构密封胶》GB 16776",
+      "raw_text": "4.4.3 硅酮结构密封胶的邵氏硬度应符合现行国家标准《建筑用硅酮结构密封胶》GB 16776\n的规定。当硅酮结构密封胶的邵氏硬度超过规定范围或粘结面质量达不到要求时，应进行硅\n酮结构密封胶的粘结拉伸强度和断裂伸长率检测。 ",
+      "clean_text": "4.4.3 硅酮结构密封胶的邵氏硬度应符合现行国家标准《建筑用硅酮结构密封胶》GB 16776\n的规定。当硅酮结构密封胶的邵氏硬度超过规定范围或粘结面质量达不到要求时,应进行硅\n酮结构密封胶的粘结拉伸强度和断裂伸长率检测。 ",
+      "text_sha256": "9f75fd50ca848e714ed172c44d079c68c9e29071913655bb2600a9580e0c733e",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            90.0,
+            564.3,
+            505.6,
+            620.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.4.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.4",
+      "heading": "注胶宽度、厚度可通过已损坏玻璃取样或根据需要以与委托方商定的方法抽样进行破",
+      "raw_text": "4.4.4 注胶宽度、厚度可通过已损坏玻璃取样或根据需要以与委托方商定的方法抽样进行破\n坏性检测；非破损检测时可通过检查质量保证资料获取数据，核对注胶宽度、厚度是否符合\n设计要求。 ",
+      "clean_text": "4.4.4 注胶宽度、厚度可通过已损坏玻璃取样或根据需要以与委托方商定的方法抽样进行破\n坏性检测;非破损检测时可通过检查质量保证资料获取数据,核对注胶宽度、厚度是否符合\n设计要求。 ",
+      "text_sha256": "433d044e405320243d0f9a2520734821240af118937893f0dd094ca6a8892301",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            90.0,
+            630.6,
+            505.6,
+            686.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.4.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.4",
+      "heading": "当铝合金型材表面要求采用底漆处理时,应检查硅酮结构密封胶底漆处理施工记录。",
+      "raw_text": "4.4.5 当铝合金型材表面要求采用底漆处理时，应检查硅酮结构密封胶底漆处理施工记录。 ",
+      "clean_text": "4.4.5 当铝合金型材表面要求采用底漆处理时,应检查硅酮结构密封胶底漆处理施工记录。 ",
+      "text_sha256": "328ce3c44736f2bdad59accfb3c25492bb35c2092db22d7748edd4e7b869fa01",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            90.0,
+            696.3,
+            510.4,
+            708.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.5.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.5",
+      "heading": "五金件及其他配件的检查应包括五金件外观质量、使用功能等。",
+      "raw_text": "4.5.1 五金件及其他配件的检查应包括五金件外观质量、使用功能等。 ",
+      "clean_text": "4.5.1 五金件及其他配件的检查应包括五金件外观质量、使用功能等。 ",
+      "text_sha256": "b6182177ef67f7169f0ebd67c220396375a5f03516449d7e5a287a54f8893d02",
+      "page_from": 13,
+      "page_to": 13,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": [
+            90.0,
+            102.3,
+            418.4,
+            114.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.5.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.5",
+      "heading": "玻璃幕墙中与铝合金型材接触的五金件应采用不锈钢材或铝制品,否则应加设绝缘垫",
+      "raw_text": "4.5.2 玻璃幕墙中与铝合金型材接触的五金件应采用不锈钢材或铝制品，否则应加设绝缘垫\n片。 ",
+      "clean_text": "4.5.2 玻璃幕墙中与铝合金型材接触的五金件应采用不锈钢材或铝制品,否则应加设绝缘垫\n片。 ",
+      "text_sha256": "d06404e7a45c7fc8dfc83b815082fb5360562e9fafbb23ccb98241e252a9917f",
+      "page_from": 13,
+      "page_to": 13,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": [
+            90.0,
+            124.7,
+            505.4,
+            158.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.5.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.5",
+      "heading": "除不锈钢外,其他钢型材应进行表面热浸镀锌或其他防腐处理。",
+      "raw_text": "4.5.3 除不锈钢外，其他钢型材应进行表面热浸镀锌或其他防腐处理。 ",
+      "clean_text": "4.5.3 除不锈钢外,其他钢型材应进行表面热浸镀锌或其他防腐处理。 ",
+      "text_sha256": "e6d75dcbb145acc3a891209d0afc09ab7a718485565960586d5f9d3f69ce0603",
+      "page_from": 13,
+      "page_to": 13,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": [
+            90.0,
+            168.3,
+            418.4,
+            180.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.1",
+      "heading": "玻璃幕墙连接构造检查应包括下列内容:",
+      "raw_text": "5.1.1 玻璃幕墙连接构造检查应包括下列内容： \n1 玻璃幕墙的设计图及竣工文件资料； \n2 连接构造与设计文件、竣工图纸以及与项目报建或设计审查时有效的国家、行业和地\n方标准的相符情况； \n3 当设计文件、竣工图纸等不齐全时，应补充测绘玻璃幕墙的典型分格、与主体结构连\n接方式和主要构造节点等。 ",
+      "clean_text": "5.1.1 玻璃幕墙连接构造检查应包括下列内容: \n1 玻璃幕墙的设计图及竣工文件资料; \n2 连接构造与设计文件、竣工图纸以及与项目报建或设计审查时有效的国家、行业和地\n方标准的相符情况; \n3 当设计文件、竣工图纸等不齐全时,应补充测绘玻璃幕墙的典型分格、与主体结构连\n接方式和主要构造节点等。 ",
+      "text_sha256": "235b2c6d5b82acea6a0ef855e192290d439e5c530ea7d6f167df5af5a459229c",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": 9,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            90.0,
+            146.3,
+            505.6,
+            268.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.1",
+      "heading": "当隐蔽验收记录不齐全时,可采用无损或局部破损的方法进行抽样检查和检测,必要",
+      "raw_text": "5.1.2 当隐蔽验收记录不齐全时，可采用无损或局部破损的方法进行抽样检查和检测，必要\n时可暴露隐蔽部分进行检查和检测。对检查、检测造成的破坏及损伤，应及时进行修复并进\n行加强处理。 ",
+      "clean_text": "5.1.2 当隐蔽验收记录不齐全时,可采用无损或局部破损的方法进行抽样检查和检测,必要\n时可暴露隐蔽部分进行检查和检测。对检查、检测造成的破坏及损伤,应及时进行修复并进\n行加强处理。 ",
+      "text_sha256": "a6bcb38ad85e64b1a624dc4d074088d929b59919c940c1c72089c0555c2146b7",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": 9,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            90.0,
+            278.6,
+            505.6,
+            334.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.1",
+      "heading": "当玻璃幕墙连接构造的技术资料不齐全,或与设计不相符时,应抽样检查和检测以确",
+      "raw_text": "5.1.3 当玻璃幕墙连接构造的技术资料不齐全，或与设计不相符时，应抽样检查和检测以确\n定玻璃幕墙结构承载力验算所需要的连接构造参数。 ",
+      "clean_text": "5.1.3 当玻璃幕墙连接构造的技术资料不齐全,或与设计不相符时,应抽样检查和检测以确\n定玻璃幕墙结构承载力验算所需要的连接构造参数。 ",
+      "text_sha256": "6504aec5ea38483f7c7b3a3f55bb122db923d95a7cad1a7f335fe65b62efc363",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": 9,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            90.0,
+            344.6,
+            505.4,
+            378.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.2",
+      "heading": "玻璃幕墙的连接构造检查、检测应包括下列内容:",
+      "raw_text": "5.2.1 玻璃幕墙的连接构造检查、检测应包括下列内容： \n1 预埋件与幕墙连接节点； \n2 后置埋件与幕墙连接节点； \n3 立柱与横梁等连接节点； \n4 变形缝连接节点； \n5 点支承装置的节点； \n6 拉杆（索）结构节点； \n7 全玻璃幕墙的玻璃与吊夹具连接节点； \n8 玻璃幕墙开启窗； \n9 玻璃幕墙顶部连接处； \n10 玻璃幕墙底部连接处； \n11 幕墙内排水构造； \n12 防火构造； \n13 防雷构造。 ",
+      "clean_text": "5.2.1 玻璃幕墙的连接构造检查、检测应包括下列内容: \n1 预埋件与幕墙连接节点; \n2 后置埋件与幕墙连接节点; \n3 立柱与横梁等连接节点; \n4 变形缝连接节点; \n5 点支承装置的节点; \n6 拉杆(索)结构节点; \n7 全玻璃幕墙的玻璃与吊夹具连接节点; \n8 玻璃幕墙开启窗; \n9 玻璃幕墙顶部连接处; \n10 玻璃幕墙底部连接处; \n11 幕墙内排水构造; \n12 防火构造; \n13 防雷构造。 ",
+      "text_sha256": "12687a9290a88226882932e77bf36dd38bcd4356b2d9a70a8ee782b1b691650d",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": 9,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            90.0,
+            432.3,
+            355.4,
+            730.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.2",
+      "heading": "连接构造检查、检测应按现行国家标准《玻璃幕墙工程质量检验标准》JGJ/T 139 规",
+      "raw_text": "5.2.2 连接构造检查、检测应按现行国家标准《玻璃幕墙工程质量检验标准》JGJ/T 139 规\n定的方法进行。 ",
+      "clean_text": "5.2.2 连接构造检查、检测应按现行国家标准《玻璃幕墙工程质量检验标准》JGJ/T 139 规\n定的方法进行。 ",
+      "text_sha256": "cf06dc468d6aa899926b72a41bdbd0efd83fe0a1e3eed27cbbd4a200d2b9da48",
+      "page_from": 14,
+      "page_to": 15,
+      "book_page_from": 9,
+      "book_page_to": 10,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            90.0,
+            740.3,
+            505.4,
+            752.0
+          ]
+        },
+        {
+          "page": 15,
+          "bbox": [
+            90.0,
+            80.3,
+            166.2,
+            92.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.3",
+      "heading": "玻璃幕墙的整体及局部变形检查、检测应包括下列内容:",
+      "raw_text": "5.3.1 玻璃幕墙的整体及局部变形检查、检测应包括下列内容： \n1 幕墙竖缝及墙面垂直度； \n2 幕墙平面度； \n3 竖缝直线度； \n4 横缝直线度； \n5 缝宽度差（与设计值比较）； \n6 相邻面板接缝高低差。 ",
+      "clean_text": "5.3.1 玻璃幕墙的整体及局部变形检查、检测应包括下列内容: \n1 幕墙竖缝及墙面垂直度; \n2 幕墙平面度; \n3 竖缝直线度; \n4 横缝直线度; \n5 缝宽度差(与设计值比较); \n6 相邻面板接缝高低差。 ",
+      "text_sha256": "49a210e6ee69a25bc95226e1c8a91775e726e622a2df411480ad13f5da037210",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": 10,
+      "book_page_to": 10,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": [
+            90.0,
+            146.3,
+            386.9,
+            290.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.3",
+      "heading": "整体及局部变形检查、检测应按现行国家标准《玻璃幕墙工程质量检验标准》JGJ/T",
+      "raw_text": "5.3.2 整体及局部变形检查、检测应按现行国家标准《玻璃幕墙工程质量检验标准》JGJ/T \n139 规定的方法进行。 ",
+      "clean_text": "5.3.2 整体及局部变形检查、检测应按现行国家标准《玻璃幕墙工程质量检验标准》JGJ/T \n139 规定的方法进行。 ",
+      "text_sha256": "0e498d06dccc5acd2a73ef54160099f1db50e820988bd2a4702d21e9b79c2a8c",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": 10,
+      "book_page_to": 10,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": [
+            90.0,
+            300.3,
+            506.4,
+            334.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.1",
+      "heading": "玻璃幕墙材料的强度设计值应按实际状态确定,并应符合下列规定:",
+      "raw_text": "6.1.1 玻璃幕墙材料的强度设计值应按实际状态确定，并应符合下列规定： \n1 当原设计文件有效，且材料无严重的性能退化、施工偏差在允许范围内时，可采用材\n料强度标准值； \n2 检测表明不符合上款要求时，应按实际检测结果进行验算。 ",
+      "clean_text": "6.1.1 玻璃幕墙材料的强度设计值应按实际状态确定,并应符合下列规定: \n1 当原设计文件有效,且材料无严重的性能退化、施工偏差在允许范围内时,可采用材\n料强度标准值; \n2 检测表明不符合上款要求时,应按实际检测结果进行验算。 ",
+      "text_sha256": "a196d29bbee50059e6479aff5a573649bf0efaa09e0c297c40fcf14f4b86fea9",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": 11,
+      "book_page_to": 11,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            90.0,
+            146.3,
+            505.6,
+            224.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.1",
+      "heading": "玻璃幕墙的构件和节点核验应按实际状态确定,并应符合下列规定:",
+      "raw_text": "6.1.2 玻璃幕墙的构件和节点核验应按实际状态确定，并应符合下列规定： \n1 构件和节点的几何参数应采用实测值，并应记入锈蚀、腐蚀和施工偏差等因素的影响； \n2 计算模型和边界条件应符合实际状态。 ",
+      "clean_text": "6.1.2 玻璃幕墙的构件和节点核验应按实际状态确定,并应符合下列规定: \n1 构件和节点的几何参数应采用实测值,并应记入锈蚀、腐蚀和施工偏差等因素的影响; \n2 计算模型和边界条件应符合实际状态。 ",
+      "text_sha256": "f581afcde1925e698e88f198ae5b118e535bc453d76d9a8a499def4fb77405e8",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": 11,
+      "book_page_to": 11,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            90.0,
+            234.3,
+            510.8,
+            290.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.1",
+      "heading": "当原设计文件有效(含有效计算书)且检查、检测结果符合设计要求时,可不进行结",
+      "raw_text": "6.1.3 当原设计文件有效（含有效计算书）且检查、检测结果符合设计要求时，可不进行结\n构承载力验算；现场检查、检测结果严重不符合设计要求，其他任意分部单元出现Du 级时\n可不进行结构承载力验算，结构承载力验算分部单元直接评为Du 级。 ",
+      "clean_text": "6.1.3 当原设计文件有效(含有效计算书)且检查、检测结果符合设计要求时,可不进行结\n构承载力验算;现场检查、检测结果严重不符合设计要求,其他任意分部单元出现Du 级时\n可不进行结构承载力验算,结构承载力验算分部单元直接评为Du 级。 ",
+      "text_sha256": "be0ddc750dc48767aea544f1abbd94d3c77dc148cf37c7a32b13b4894c909467",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": 11,
+      "book_page_to": 11,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            90.0,
+            300.6,
+            505.6,
+            356.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.2",
+      "heading": "在垂直于玻璃平面的风荷载和地震作用下,玻璃面板最大应力和挠度应按现行行业标",
+      "raw_text": "6.2.1 在垂直于玻璃平面的风荷载和地震作用下，玻璃面板最大应力和挠度应按现行行业标\n准《玻璃幕墙工程技术规范》JGJ 102 的规定进行验算。 ",
+      "clean_text": "6.2.1 在垂直于玻璃平面的风荷载和地震作用下,玻璃面板最大应力和挠度应按现行行业标\n准《玻璃幕墙工程技术规范》JGJ 102 的规定进行验算。 ",
+      "text_sha256": "b1e900122bf9e9aca0d4358ded2de31fbc714039950fe469ab9c263a531d3cff",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": 11,
+      "book_page_to": 11,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            90.0,
+            410.6,
+            505.4,
+            444.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.2",
+      "heading": "特殊形式的玻璃宜采用有限元方法进行计算分析,采用有限元分析时应考虑几何非线",
+      "raw_text": "6.2.2 特殊形式的玻璃宜采用有限元方法进行计算分析，采用有限元分析时应考虑几何非线\n性的影响，计算时边界条件应符合工程实际支承情况。 ",
+      "clean_text": "6.2.2 特殊形式的玻璃宜采用有限元方法进行计算分析,采用有限元分析时应考虑几何非线\n性的影响,计算时边界条件应符合工程实际支承情况。 ",
+      "text_sha256": "71e3f6c439b3bac71b6d52fd646a2bf513449d858347172d7ba593e42d5a3e18",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": 11,
+      "book_page_to": 11,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            90.0,
+            454.7,
+            505.4,
+            488.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.3",
+      "heading": "玻璃幕墙的立柱应根据实际支承条件,采用合适的计算模型进行结构承载力验算。",
+      "raw_text": "6.3.1 玻璃幕墙的立柱应根据实际支承条件，采用合适的计算模型进行结构承载力验算。 ",
+      "clean_text": "6.3.1 玻璃幕墙的立柱应根据实际支承条件,采用合适的计算模型进行结构承载力验算。 ",
+      "text_sha256": "457db49bfeb5abb99b089886840ffd07fdc83846323a8a26c5eb5130bd90e7fc",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": 11,
+      "book_page_to": 11,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            90.0,
+            542.3,
+            502.4,
+            554.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.3",
+      "heading": "玻璃幕墙的立柱由于安装制造而产生压应力时,应进行立柱截面的偏心受压承载力验",
+      "raw_text": "6.3.2 玻璃幕墙的立柱由于安装制造而产生压应力时，应进行立柱截面的偏心受压承载力验\n算。 ",
+      "clean_text": "6.3.2 玻璃幕墙的立柱由于安装制造而产生压应力时,应进行立柱截面的偏心受压承载力验\n算。 ",
+      "text_sha256": "5ac1592cd376e23cc4bf4d97b5015772eddb0b6a91be49d9c65864ad06125b2b",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": 11,
+      "book_page_to": 11,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            90.0,
+            564.6,
+            505.4,
+            598.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.3",
+      "heading": "玻璃在横梁上偏置使横梁产生较大的扭矩时,应进行横梁抗扭承载力验算。",
+      "raw_text": "6.3.3 玻璃在横梁上偏置使横梁产生较大的扭矩时，应进行横梁抗扭承载力验算。 ",
+      "clean_text": "6.3.3 玻璃在横梁上偏置使横梁产生较大的扭矩时,应进行横梁抗扭承载力验算。 ",
+      "text_sha256": "f5f23feb34a5c97c92c862f949b4f9807779d461d5918e65131e5ec7f5135e88",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": 11,
+      "book_page_to": 11,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            90.0,
+            608.3,
+            471.0,
+            620.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.3.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.3",
+      "heading": "玻璃幕墙横梁受外力作用发生变形时,其变形量应在允许范围内,并应对其横梁挠度",
+      "raw_text": "6.3.4 玻璃幕墙横梁受外力作用发生变形时，其变形量应在允许范围内，并应对其横梁挠度\n进行验算，对引起横梁挠曲的原因应进行分析。 ",
+      "clean_text": "6.3.4 玻璃幕墙横梁受外力作用发生变形时,其变形量应在允许范围内,并应对其横梁挠度\n进行验算,对引起横梁挠曲的原因应进行分析。 ",
+      "text_sha256": "2dec459c04746a9167891d58cc025cf31a32c1779572d66c9a117271d0c148d6",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": 11,
+      "book_page_to": 11,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            90.0,
+            630.6,
+            505.4,
+            664.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.4.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.4",
+      "heading": "杆件体系应验算各种受力状况下的杆件强度、局部稳定和整体稳定。",
+      "raw_text": "6.4.1 杆件体系应验算各种受力状况下的杆件强度、局部稳定和整体稳定。 ",
+      "clean_text": "6.4.1 杆件体系应验算各种受力状况下的杆件强度、局部稳定和整体稳定。 ",
+      "text_sha256": "1824a2c8a3f280f3b8a8fc490125c0331976cb2ef0619f5fc7e9fc44b7dd115b",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": 11,
+      "book_page_to": 11,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            90.0,
+            718.4,
+            439.4,
+            730.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.4.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.4",
+      "heading": "索杆体系应验算在各种受力状况下的拉杆强度、局部稳定和整体稳定,并验算拉杆、",
+      "raw_text": "6.4.2 索杆体系应验算在各种受力状况下的拉杆强度、局部稳定和整体稳定，并验算拉杆、\n拉索的张力，保证索杆体系在各种受力状况下的强度、整体稳定和结构刚度。 ",
+      "clean_text": "6.4.2 索杆体系应验算在各种受力状况下的拉杆强度、局部稳定和整体稳定,并验算拉杆、\n拉索的张力,保证索杆体系在各种受力状况下的强度、整体稳定和结构刚度。 ",
+      "text_sha256": "431624c0abdb789ffb198f1dc1b9f0e1f7934e05b1d1a587118417879a76f3c8",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": 12,
+      "book_page_to": 12,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": [
+            90.0,
+            80.6,
+            510.4,
+            114.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.4.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.4",
+      "heading": "非自平衡形式的索杆体系应验算其对主体结构的影响。",
+      "raw_text": "6.4.3 非自平衡形式的索杆体系应验算其对主体结构的影响。 ",
+      "clean_text": "6.4.3 非自平衡形式的索杆体系应验算其对主体结构的影响。 ",
+      "text_sha256": "4741a9348ca04a64e0640eac285c45f7f463d7275210ddd15eb6b0782d6bd372",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": 12,
+      "book_page_to": 12,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": [
+            90.0,
+            124.4,
+            376.4,
+            136.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.5.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.5",
+      "heading": "全玻幕墙的玻璃肋的挠度应按现行行业标准《玻璃幕墙工程技术规范》JGJ 102 的规",
+      "raw_text": "6.5.1 全玻幕墙的玻璃肋的挠度应按现行行业标准《玻璃幕墙工程技术规范》JGJ 102 的规\n定进行验算。高度大于8m 的玻璃肋宜进行平面外的稳定验算；高度大于12m 的玻璃肋应\n进行平面外的稳定验算。 ",
+      "clean_text": "6.5.1 全玻幕墙的玻璃肋的挠度应按现行行业标准《玻璃幕墙工程技术规范》JGJ 102 的规\n定进行验算。高度大于8m 的玻璃肋宜进行平面外的稳定验算;高度大于12m 的玻璃肋应\n进行平面外的稳定验算。 ",
+      "text_sha256": "37eab181b451da5d5291c147b589078a40a0d3e42dba7d7bd6df7a200bd4759b",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": 12,
+      "book_page_to": 12,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": [
+            90.0,
+            190.4,
+            505.2,
+            246.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.5.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.5",
+      "heading": "全玻幕墙的胶缝承载力应按现行行业标准《玻璃幕墙工程技术规范》JGJ 102 的要求",
+      "raw_text": "6.5.2 全玻幕墙的胶缝承载力应按现行行业标准《玻璃幕墙工程技术规范》JGJ 102 的要求\n进行验算。 ",
+      "clean_text": "6.5.2 全玻幕墙的胶缝承载力应按现行行业标准《玻璃幕墙工程技术规范》JGJ 102 的要求\n进行验算。 ",
+      "text_sha256": "1542c6eb6b3751ef813f9efb3882f0b705feecdb8c6165182ae24b9e197a0275",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": 12,
+      "book_page_to": 12,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": [
+            90.0,
+            256.4,
+            505.2,
+            290.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.5.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.5",
+      "heading": "当玻璃肋采用金属件连接时,应验算其能承受截面的弯矩值和剪力值。",
+      "raw_text": "6.5.3 当玻璃肋采用金属件连接时，应验算其能承受截面的弯矩值和剪力值。 ",
+      "clean_text": "6.5.3 当玻璃肋采用金属件连接时,应验算其能承受截面的弯矩值和剪力值。 ",
+      "text_sha256": "fb7660bfdd96b6992851ce918190b80c9197715a9fa1594ea5da0f1394314cde",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": 12,
+      "book_page_to": 12,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": [
+            90.0,
+            299.0,
+            450.4,
+            312.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.1",
+      "heading": "既有玻璃幕墙安全性鉴定评级的层次、等级划分应符合下列规定:",
+      "raw_text": "7.1.1 既有玻璃幕墙安全性鉴定评级的层次、等级划分应符合下列规定： \n1 安全性鉴定评级，应按子单元、分部单元和鉴定单元三个层次划分。每一层次分为四\n个安全性等级，从第一层开始，逐层进行； \n2 子单元的安全性鉴定宜分为au、bu、cu、du 四个等级；分部单元的安全性鉴定宜分为\nAu、Bu、Cu、Du 四个等级；鉴定单元的安全性鉴定宜分为A、B、C、D 四个等级。安全性\n鉴定评级的层次、等级划分应符合表7.1.1-1 的规定。 \n表7.1.1-1  安全性鉴定评级的层次、等级划分 \n层次 \n一 \n二 \n三 \n层名 \n子单元 \n分部单元 \n鉴定单元 \n安全性\n鉴定 \n等级 \nau、bu、cu、du \nAu、Bu、Cu、Du \nA、B、C、D \n幕墙材料 \n按表7.2.1 评定单个子单\n元等级 \n子单元集评\n级 \n幕墙材料分部单元评\n级 \n鉴定单元安全性评\n级 \n连接构造 \n按表7.2.2 评定单个子单\n元等级 \n子单元集评\n级 \n连接构造分部单元评\n级 \n整体及局部变形 \n按表7.2.3 评定单个子单\n元等级 \n子单元集评\n级 \n整体及局部变形分部\n单元评级 \n结构承载力验算 \n按表7.2.4 评定单个子单\n元等级 \n结构承载力验算分部单元评级 \n3 安全性鉴定评级标准和处理要求，应符合表7.1.1-2 的规定。 \n表 7.1.1-2  既有玻璃幕墙安全性鉴定评级标准和处理要求 \n鉴定评级 \n分 级 标 准 \n处理要求 \n子单元鉴定评\n级 \nau \n安全性符合本规程对au 级的要求， 不影响玻璃幕墙的继续使用\n不必采取措施 \nbu \n安全性略低于本规程对级au 的要求，尚不显著影响玻璃幕墙的\n继续使用 \n可不采取措施 \ncu \n安全性不符合本规程对au 级的要求， 显著影响玻璃幕墙的继续\n使用 \n应采取措施 \ndu \n安全性极不符合本规程对au 级的要求， 严重影响玻璃幕墙的继\n续使用 \n应及时或立即采取措\n施 \n分部单元鉴定\n评级 \nAu \n安全性符合本规程对Au 级的要求， 不影响玻璃幕墙的继续使用\n不必采取措施 \nBu \n安全性略低于本规程对Au 级的要求， 尚不显著影响玻璃幕墙的\n继续使用 \n可不采取措施 \nCu \n安全性不符合本规程对Au 级的要求， 显著影响玻璃幕墙的继续\n使用 \n应采取措施 \nDu \n安全性极不符合本规程对Au 级的要求，严重影响玻璃幕墙的继\n续使用 \n应及时或立即采取措\n施 \n鉴定单元鉴定\n评级 \nA \n安全性符合本规程对A 级的要求，不影响玻璃幕墙的继续使用\n不必采取措施 \nB \n安全性略低于本规程对A 级的要求，尚不显著影响玻璃幕墙的\n继续使用 \n可不采取措施 \nC \n安全性不符合于本规程对A 级的要求，显著影响玻璃幕墙的继\n续使用 \n应采取措施 \nD \n安全性严重不符合于本规程对A 级的要求，严重影响玻璃幕墙\n的继续使用 \n应及时或立即采取措\n施 ",
+      "clean_text": "7.1.1 既有玻璃幕墙安全性鉴定评级的层次、等级划分应符合下列规定: \n1 安全性鉴定评级,应按子单元、分部单元和鉴定单元三个层次划分。每一层次分为四\n个安全性等级,从第一层开始,逐层进行; \n2 子单元的安全性鉴定宜分为au、bu、cu、du 四个等级;分部单元的安全性鉴定宜分为\nAu、Bu、Cu、Du 四个等级;鉴定单元的安全性鉴定宜分为A、B、C、D 四个等级。安全性\n鉴定评级的层次、等级划分应符合表7.1.1-1 的规定。 \n表7.1.1-1  安全性鉴定评级的层次、等级划分 \n3 安全性鉴定评级标准和处理要求,应符合表7.1.1-2 的规定。 \n表 7.1.1-2  既有玻璃幕墙安全性鉴定评级标准和处理要求 \n分部单元鉴定\n评级 \nAu \n安全性符合本规程对Au 级的要求, 不影响玻璃幕墙的继续使用\n不必采取措施 \nBu \n安全性略低于本规程对Au 级的要求, 尚不显著影响玻璃幕墙的\n继续使用 \n可不采取措施 \nCu \n安全性不符合本规程对Au 级的要求, 显著影响玻璃幕墙的继续\n使用 \n应采取措施 \nDu \n安全性极不符合本规程对Au 级的要求,严重影响玻璃幕墙的继\n续使用 \n应及时或立即采取措\n施 \n鉴定单元鉴定\n评级 \nA \n安全性符合本规程对A 级的要求,不影响玻璃幕墙的继续使用\n不必采取措施 \nB \n安全性略低于本规程对A 级的要求,尚不显著影响玻璃幕墙的\n继续使用 \n可不采取措施 \nC \n安全性不符合于本规程对A 级的要求,显著影响玻璃幕墙的继\n续使用 \n应采取措施 \nD \n安全性严重不符合于本规程对A 级的要求,严重影响玻璃幕墙\n的继续使用 \n应及时或立即采取措\n施 ",
+      "text_sha256": "ef13c05135623ba2549aff832009aeb91265dc3bfdc84e6c8c3c5c0bd2ee34f2",
+      "page_from": 18,
+      "page_to": 19,
+      "book_page_from": 13,
+      "book_page_to": 14,
+      "page_spans": [
+        {
+          "page": 18,
+          "bbox": [
+            90.0,
+            161.9,
+            505.6,
+            748.8
+          ]
+        },
+        {
+          "page": 19,
+          "bbox": [
+            105.1,
+            86.8,
+            487.8,
+            360.9
+          ]
+        }
+      ],
+      "tables": [
+        "7.1.1-1",
+        "7.1.1-2"
+      ],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "7.1.1-1"
+        },
+        {
+          "type": "table",
+          "target": "7.1.1-2"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.1",
+      "heading": "在既有玻璃幕墙安全性鉴定过程中,当发现调查资料不足时,应及时组织补充调查。",
+      "raw_text": "7.1.2 在既有玻璃幕墙安全性鉴定过程中，当发现调查资料不足时，应及时组织补充调查。 ",
+      "clean_text": "7.1.2 在既有玻璃幕墙安全性鉴定过程中,当发现调查资料不足时,应及时组织补充调查。 ",
+      "text_sha256": "1dcc9083cf49e60fd766499afc1ca86da8da1365a286340661d8bdd9669b1bd2",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": 14,
+      "book_page_to": 14,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            90.0,
+            375.6,
+            510.4,
+            387.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.1",
+      "heading": "既有玻璃幕墙安全性鉴定工作完成后,应提出鉴定报告。鉴定报告的编写应符合本规",
+      "raw_text": "7.1.3 既有玻璃幕墙安全性鉴定工作完成后，应提出鉴定报告。鉴定报告的编写应符合本规\n程第7.5 节的要求。 ",
+      "clean_text": "7.1.3 既有玻璃幕墙安全性鉴定工作完成后,应提出鉴定报告。鉴定报告的编写应符合本规\n程第7.5 节的要求。 ",
+      "text_sha256": "cc34cd405de1d0fdf6f32d60e2af18188e5e3f8cee02137e31d1f67908017663",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": 14,
+      "book_page_to": 14,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            90.0,
+            397.9,
+            505.4,
+            431.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.2",
+      "heading": "幕墙材料各子单元的安全性等级应按表7.2.1 进行评定。",
+      "raw_text": "7.2.1 幕墙材料各子单元的安全性等级应按表7.2.1 进行评定。 \n表 7.2.1  幕墙材料各子单元的安全性等级评定 \n子单元\nau 级 \nbu 级 \ncu 级 \ndu 级 \n玻璃 \n1 玻璃厚度及品种符\n合设计要求； \n2 玻璃为安全玻璃； \n3 玻璃质量满足本标\n准的相关要求。 \n1  玻璃厚度及品种符\n合设计要求； \n2  玻璃为安全玻璃；\n3  玻璃质量不满足本\n标准的相关要求，但\n不影响使用。 \n1 玻璃厚度或品种不符合设\n计要求，但经核算可满足本\n工程使用要求； \n2 玻璃不是安全玻璃； \n3 玻璃有裂纹、爆边等缺陷。\n1 玻璃厚度经核算不满足\n本工程使用要求； \n2 玻璃不是安全玻璃； \n3 玻璃存在较多破损。 \n支承结\n构材料\n1  规格符合设计要\n求； \n2  壁厚符合构造要\n求； \n3  表面涂层完好，基\n本无缺陷。 \n4 支承结构材料质量\n1 规格符合设计要求；\n2 壁厚符合构造要\n求； \n3 表面涂层有一定缺\n陷或锈蚀。 \n4 支承结构材料质量\n不满足本标准的相关\n1 规格不符合设计要求，但\n经核算可满足本工程使用要\n求； \n2 壁厚不符合构造要求，但\n经核算可满足本工程使用要\n求； \n3 表面涂层有一定缺陷或较\n1 规格不符合设计要求，经\n核算不满足使用要求； \n2 壁厚不符合构造要求；\n经核算不满足本工程使用\n要求； \n3 表面涂层有严重缺陷或\n严重锈蚀。 \n满足本标准的相关要\n求。 \n要求，但不影响使用。\n严重的锈蚀。 \n4 支承结构材料有一定变\n形、损坏等缺陷。 \n4 支承结构材料有严重变\n形、损坏等缺陷。 \n硅酮 \n结构密\n封胶 \n1  现场检测结构胶无\n异常，无脱胶现象； \n2  实验室检测标准状\n态的粘结强度≥\n0.6MPa； \n3  邵氏硬度≤40； \n4  结构胶的粘接厚\n度、宽度符合设计、规\n范要求。 \n1  现场检测结构胶无\n异常，无脱胶现象； \n2  实验室检测标准状\n态的粘结强度≥\n0.45MPa； \n3  邵氏硬度≤50； \n4  结构胶的粘接厚\n度、宽度符合设计、\n规范要求。 \n1  邵氏硬度50~60； \n2 结构胶的粘接厚度、宽度\n不符合设计、规范要求，经\n验算可满足本工程的使用要\n求。 \n1  现场检测结构胶有异\n常，有脱胶现象； \n2  实验室检测标准状态的\n粘结强度＜0.45MPa，经核\n算粘结强度不能满足本工\n程的使用要求； \n3  邵氏硬度≥60； \n4  结构胶的粘接厚度、宽\n度符合不符合设计、规范\n要求，经验算不满足本工\n程的使用要求。 \n五金件\n及其他\n配件 \n1  规格、数量符合设\n计或相关规范要求； \n2  五金件及连接件完\n好无损。 \n1  规格、数量符合设\n计或相关规范要求；\n2  五金件及连接件\n有轻微锈蚀。 \n1  规格、数量不能完全符合\n设计或相关规范要求； \n2  五金件及连接件锈蚀。 \n1  规格、数量不符合设计\n或相关规范要求； \n2  五金件及连接件锈蚀\n严重。 \n注：表7.2.1 中判定为au 级、bu 级的子单元，表中本级中的几条均应满足；判定为cu 级、du 级的子单元只需满足本级中的其中\n一条。 ",
+      "clean_text": "7.2.1 幕墙材料各子单元的安全性等级应按表7.2.1 进行评定。 \n表 7.2.1  幕墙材料各子单元的安全性等级评定 \n满足本标准的相关要\n求。 \n要求,但不影响使用。\n严重的锈蚀。 \n4 支承结构材料有一定变\n形、损坏等缺陷。 \n4 支承结构材料有严重变\n形、损坏等缺陷。 \n硅酮 \n结构密\n封胶 \n1  现场检测结构胶无\n异常,无脱胶现象; \n2  实验室检测标准状\n态的粘结强度≥\n0.6MPa; \n3  邵氏硬度≤40; \n4  结构胶的粘接厚\n度、宽度符合设计、规\n范要求。 \n1  现场检测结构胶无\n异常,无脱胶现象; \n2  实验室检测标准状\n态的粘结强度≥\n0.45MPa; \n3  邵氏硬度≤50; \n4  结构胶的粘接厚\n度、宽度符合设计、\n规范要求。 \n1  邵氏硬度50~60; \n2 结构胶的粘接厚度、宽度\n不符合设计、规范要求,经\n验算可满足本工程的使用要\n求。 \n1  现场检测结构胶有异\n常,有脱胶现象; \n2  实验室检测标准状态的\n粘结强度<0.45MPa,经核\n算粘结强度不能满足本工\n程的使用要求; \n3  邵氏硬度≥60; \n4  结构胶的粘接厚度、宽\n度符合不符合设计、规范\n要求,经验算不满足本工\n程的使用要求。 \n五金件\n及其他\n配件 \n1  规格、数量符合设\n计或相关规范要求; \n2  五金件及连接件完\n好无损。 \n1  规格、数量符合设\n计或相关规范要求;\n2  五金件及连接件\n有轻微锈蚀。 \n1  规格、数量不能完全符合\n设计或相关规范要求; \n2  五金件及连接件锈蚀。 \n1  规格、数量不符合设计\n或相关规范要求; \n2  五金件及连接件锈蚀\n严重。 \n注:表7.2.1 中判定为au 级、bu 级的子单元,表中本级中的几条均应满足;判定为cu 级、du 级的子单元只需满足本级中的其中\n一条。 ",
+      "text_sha256": "bbba23ce0c70ea331dd1e99c8c9da638e017c08c57b024b436081839ace3732f",
+      "page_from": 19,
+      "page_to": 20,
+      "book_page_from": 14,
+      "book_page_to": 15,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            90.0,
+            509.1,
+            488.8,
+            761.3
+          ]
+        },
+        {
+          "page": 20,
+          "bbox": [
+            90.0,
+            76.4,
+            505.6,
+            412.4
+          ]
+        }
+      ],
+      "tables": [
+        "7.2.1"
+      ],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "7.2.1"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.2",
+      "heading": "连接构造各子单元的安全性等级应按表7.2.2 进行评定。",
+      "raw_text": "7.2.2 连接构造各子单元的安全性等级应按表7.2.2 进行评定。 \n表7.2.2  连接构造各子单元的安全性等级评定 \n子单元 \nau 级 \nbu 级 \ncu 级 \ndu 级 \n预埋件与幕墙连接节点\n符合本标准的\n规定。 \n基本符合本标准\n的规定，局部螺栓\n连接无防脱防滑\n措施。 \n连接件、绝缘皮、紧固件\n的规格、数量基本符合本\n标准的要求，预埋件有松\n动现象，连接件与立柱连\n接不牢固。 \n连接件、绝缘皮、紧固件\n的规格、数量不符合本标\n准的要求，预埋件严重松\n动甚至松脱，连接件与立\n柱连接不可靠。 \n后置埋件与幕墙连接节\n点 \n符合本标准的\n规定。 \n基本符合本标准\n的规定，局部锚栓\n连接无防滑措施。\n锚栓的类型、规格、数量、\n布置位置基本符合本标准\n的规定。后置埋件不牢靠，\n套管存在外露现象。 \n锚栓的类型、规格、数量、\n布置位置不符合本标准\n的规定。后置埋件严重不\n牢靠，套管存在严重外露\n现象。 \n立柱与横梁等连接节点\n符合本标准的\n规定。 \n基本符合本标准\n的规定，局部连接\n无防松脱措施。 \n立柱、横梁连接有松动现\n象，部分连接处未设置橡\n胶垫片或未使用密封胶进\n行密封。 \n立柱、横梁连接严重松\n动、芯管材质与规格、螺\n栓数量不符合本标准的\n规定。 \n变形缝连接节点 \n点支承装置的节点 \n拉杆（索）结构节点 \n符合本标准的\n规定。 \n基本符合本标准\n的规定。 \n构造方式不符合规范和设\n计要求，局部存在构造缺\n陷。 \n构造方式存在严重缺陷，\n严重不符合规范和设计\n要求。 \n全玻璃幕墙的玻璃与吊\n夹具连接节点 \n玻璃幕墙开启窗 \n玻璃幕墙顶部连接处 \n玻璃幕墙底部连接处 \n幕墙内排水构造 \n防火构造 \n防雷构造 ",
+      "clean_text": "7.2.2 连接构造各子单元的安全性等级应按表7.2.2 进行评定。 \n表7.2.2  连接构造各子单元的安全性等级评定 \n拉杆(索)结构节点 \n符合本标准的\n规定。 \n基本符合本标准\n的规定。 \n构造方式不符合规范和设\n计要求,局部存在构造缺\n陷。 \n构造方式存在严重缺陷,\n严重不符合规范和设计\n要求。 \n全玻璃幕墙的玻璃与吊\n夹具连接节点 \n玻璃幕墙开启窗 \n玻璃幕墙顶部连接处 \n玻璃幕墙底部连接处 \n幕墙内排水构造 \n防火构造 \n防雷构造 ",
+      "text_sha256": "274455876f392a196e6de8ee661260f51429fbf33c432099f4c3685c3245a4bf",
+      "page_from": 20,
+      "page_to": 21,
+      "book_page_from": 15,
+      "book_page_to": 16,
+      "page_spans": [
+        {
+          "page": 20,
+          "bbox": [
+            90.0,
+            422.7,
+            499.6,
+            743.3
+          ]
+        },
+        {
+          "page": 21,
+          "bbox": [
+            103.0,
+            76.6,
+            497.0,
+            256.0
+          ]
+        }
+      ],
+      "tables": [
+        "7.2.2"
+      ],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "7.2.2"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.2",
+      "heading": "整体及局部变形各子单元的安全性等级应按表7.2.3 进行评定。",
+      "raw_text": "7.2.3 整体及局部变形各子单元的安全性等级应按表7.2.3 进行评定。 \n表7.2.3  整体及局部变形各子单元的安全性等级评定 \n子单元 \nau 级 \nbu 级 \ncu 级 \ndu 级 \n幕墙竖缝及墙面垂\n直度 \n实测偏差值在《建筑幕\n墙》GB/T 21086 规定的\n最大偏差值的0.9 倍以\n内。 \n实测偏差符合\n《建筑幕墙》\nGB/T 21086 的规\n定。 \n实测偏差值超过《建\n筑幕墙》GB/T 21086\n的规定，但局部维修\n后可满足要求。 \n实测偏差值超过《建筑幕\n墙》GB/T 21086 规定的最\n大偏差值，适修性差。 \n幕墙平面度 \n竖缝直线度 \n横缝直线度 \n缝宽度差（与设计值\n比较） \n相邻面板接缝高低\n差 ",
+      "clean_text": "7.2.3 整体及局部变形各子单元的安全性等级应按表7.2.3 进行评定。 \n表7.2.3  整体及局部变形各子单元的安全性等级评定 ",
+      "text_sha256": "0b98b6f5e71a290fb2b6f3386eaf7626b11abf873a2a57e991ad9226e0db3665",
+      "page_from": 21,
+      "page_to": 21,
+      "book_page_from": 16,
+      "book_page_to": 16,
+      "page_spans": [
+        {
+          "page": 21,
+          "bbox": [
+            90.0,
+            271.4,
+            495.7,
+            483.0
+          ]
+        }
+      ],
+      "tables": [
+        "7.2.3"
+      ],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "7.2.3"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.2",
+      "heading": "结构承载力验算各子单元的安全性等级应按表7.2.4 进行评定。",
+      "raw_text": "7.2.4 结构承载力验算各子单元的安全性等级应按表7.2.4 进行评定。 \n表7.2.4  结构承载力验算各子单元的安全性等级评定 \n子单元 \nau 级 \nbu 级 \ncu 级 \ndu 级 \n结构构件、节点的\n承载力 \nf/σ≥1.00 \n0.90≤f/σ<1.00 \n0.85≤f/σ<0.90 \n f/σ<0.85 \n构件的变形 \ndf, lim/df ≥0.95 \n0.90≤df, lim/df <0.95 \n0.85≤df, lim/df <0.90 \n df, lim/df <0.85 ",
+      "clean_text": "7.2.4 结构承载力验算各子单元的安全性等级应按表7.2.4 进行评定。 \n表7.2.4  结构承载力验算各子单元的安全性等级评定 ",
+      "text_sha256": "0b44819c588f4b25275fb5045183baec7dc6a01be9f5e36e1d3f87afc3f73464",
+      "page_from": 21,
+      "page_to": 21,
+      "book_page_from": 16,
+      "book_page_to": 16,
+      "page_spans": [
+        {
+          "page": 21,
+          "bbox": [
+            90.0,
+            495.2,
+            478.1,
+            600.7
+          ]
+        }
+      ],
+      "tables": [
+        "7.2.4"
+      ],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "7.2.4"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.3",
+      "heading": "既有玻璃幕墙安全性的第二层次分部单元(幕墙材料、连接构造、整体及局部变形)",
+      "raw_text": "7.3.1 既有玻璃幕墙安全性的第二层次分部单元（幕墙材料、连接构造、整体及局部变形）\n各子单元集的安全性评级，应按表7.3.1 的规则评定，子单元集按表7.3.1 评定后，应取其中\n最低的级别作为所属分部单元的安全性等级（Au、Bu、Cu、Du）。 \n表7.3.1  各子单元集安全性等级的评定 \n等级 \n子单元 \nAu \n该子单元集中，不含cu 级和du 级，可含bu 级，但含量不多于25％。 \nBu \n该子单元集中，不含du 级；可含cu级，但含量不应多于15％。 \nCu \n该子单元集中，可含cu级和du 级；若仅含cu 级，其含量不应多于40%；若仅含du 级，其含量不应\n多于10%；若同时含有cu级和du 级，cu 级含量不应多于25%；du 级含量不应多于3%。 \nDu \n该子单元集中，cu 级或du 级含量多于Cu 级的规定数。 ",
+      "clean_text": "7.3.1 既有玻璃幕墙安全性的第二层次分部单元(幕墙材料、连接构造、整体及局部变形)\n各子单元集的安全性评级,应按表7.3.1 的规则评定,子单元集按表7.3.1 评定后,应取其中\n最低的级别作为所属分部单元的安全性等级(Au、Bu、Cu、Du)。 \n表7.3.1  各子单元集安全性等级的评定 ",
+      "text_sha256": "23a3c893c40a314338e573a0337341019914a210fb373b15bc5f12e82ead1b6a",
+      "page_from": 21,
+      "page_to": 22,
+      "book_page_from": 16,
+      "book_page_to": 17,
+      "page_spans": [
+        {
+          "page": 21,
+          "bbox": [
+            90.0,
+            688.3,
+            510.4,
+            743.9
+          ]
+        },
+        {
+          "page": 22,
+          "bbox": [
+            126.6,
+            82.0,
+            488.6,
+            269.0
+          ]
+        }
+      ],
+      "tables": [
+        "7.3.1"
+      ],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "7.3.1"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.3",
+      "heading": "既有玻璃幕墙结构承载力验算分部单元的安全性评级,应按本规程表7.2.4 评定后,",
+      "raw_text": "7.3.2 既有玻璃幕墙结构承载力验算分部单元的安全性评级，应按本规程表7.2.4 评定后，\n取其中最低的级别（au、bu、cu、du）作为结构承载力验算分部单元的安全性等级（Au、Bu、\nCu、Du）。 ",
+      "clean_text": "7.3.2 既有玻璃幕墙结构承载力验算分部单元的安全性评级,应按本规程表7.2.4 评定后,\n取其中最低的级别(au、bu、cu、du)作为结构承载力验算分部单元的安全性等级(Au、Bu、\nCu、Du)。 ",
+      "text_sha256": "9c3e46fb46463db9d8ebc0e860e1ebf39c533f2289a17371baad44d38c670d56",
+      "page_from": 22,
+      "page_to": 22,
+      "book_page_from": 17,
+      "book_page_to": 17,
+      "page_spans": [
+        {
+          "page": 22,
+          "bbox": [
+            90.0,
+            287.1,
+            510.6,
+            343.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "7.2.4"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.4.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.4",
+      "heading": "既有玻璃幕墙第三层次鉴定单元的安全性鉴定评级,应根据其分部单元的安全性等",
+      "raw_text": "7.4.1 既有玻璃幕墙第三层次鉴定单元的安全性鉴定评级，应根据其分部单元的安全性等\n级，及与整幢建筑有关的其他安全问题进行综合评定。 ",
+      "clean_text": "7.4.1 既有玻璃幕墙第三层次鉴定单元的安全性鉴定评级,应根据其分部单元的安全性等\n级,及与整幢建筑有关的其他安全问题进行综合评定。 ",
+      "text_sha256": "26473b01c3ac9922a3f347718a1d4dd6687a29c851835c41d1b87df2cb21580a",
+      "page_from": 22,
+      "page_to": 22,
+      "book_page_from": 17,
+      "book_page_to": 17,
+      "page_spans": [
+        {
+          "page": 22,
+          "bbox": [
+            90.0,
+            413.0,
+            505.4,
+            446.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.4.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.4",
+      "heading": "既有玻璃幕墙鉴定单元安全性能等级的综合评定应按表7.4.2 规定进行。",
+      "raw_text": "7.4.2 既有玻璃幕墙鉴定单元安全性能等级的综合评定应按表7.4.2 规定进行。 \n表7.4.2  玻璃幕墙鉴定单元安全性能等级的综合评定 \n等级 \n分级标准 \n分部单元安全等级 \nA 级 \n安全性能符合要求，不影响玻璃幕墙的继续使\n用 \n结构承载力验算分部单元、幕墙材料分部\n单元、连接构造分部单元为Au 级，整体及\n局部变形分部单元不低于Bu 级 \nB 级 \n安全性能略低，尚不显著影响玻璃幕墙的继续\n使用 \n分部单元不低于Bu 级 \nC 级 \n安全性能不足，已显著影响玻璃幕墙的继续使\n用 \n任一分部单元为Cu 级 \nD 级 \n安全性能严重不符合要求，已严重影响玻璃幕\n墙的继续使用 \n任一分部单元为Du 级 ",
+      "clean_text": "7.4.2 既有玻璃幕墙鉴定单元安全性能等级的综合评定应按表7.4.2 规定进行。 \n表7.4.2  玻璃幕墙鉴定单元安全性能等级的综合评定 ",
+      "text_sha256": "f41905a3eaaf3a5760195fde43304907589f3a63db7d65d5722e376f692fde75",
+      "page_from": 22,
+      "page_to": 22,
+      "book_page_from": 17,
+      "book_page_to": 17,
+      "page_spans": [
+        {
+          "page": 22,
+          "bbox": [
+            90.0,
+            456.8,
+            488.8,
+            649.4
+          ]
+        }
+      ],
+      "tables": [
+        "7.4.2"
+      ],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "7.4.2"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.5.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.5",
+      "heading": "玻璃幕墙安全性鉴定报告应包括下列信息:",
+      "raw_text": "7.5.1 玻璃幕墙安全性鉴定报告应包括下列信息：  \n1 建筑物的建设单位、业主的基本信息； \n2 玻璃幕墙的设计单位、施工单位的基本信息； \n   3 玻璃幕墙工程基本信息； \n4 玻璃幕墙的施工、使用、维修情况； \n5 检测用仪器设备等。 ",
+      "clean_text": "7.5.1 玻璃幕墙安全性鉴定报告应包括下列信息:  \n1 建筑物的建设单位、业主的基本信息; \n2 玻璃幕墙的设计单位、施工单位的基本信息; \n   3 玻璃幕墙工程基本信息; \n4 玻璃幕墙的施工、使用、维修情况; \n5 检测用仪器设备等。 ",
+      "text_sha256": "da6500dc262f19f54bf9fc173c900d439f4ebc434ce288037bc36f8762890e31",
+      "page_from": 22,
+      "page_to": 23,
+      "book_page_from": 17,
+      "book_page_to": 18,
+      "page_spans": [
+        {
+          "page": 22,
+          "bbox": [
+            90.0,
+            705.8,
+            329.0,
+            761.5
+          ]
+        },
+        {
+          "page": 23,
+          "bbox": [
+            90.0,
+            80.3,
+            287.0,
+            136.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.5.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.5",
+      "heading": "玻璃幕墙安全性鉴定报告应包括下列内容:",
+      "raw_text": "7.5.2 玻璃幕墙安全性鉴定报告应包括下列内容：  \n1 检测鉴定依据； \n2 检查、检测结果； \n3 安全等级评定； \n4 处理建议。 ",
+      "clean_text": "7.5.2 玻璃幕墙安全性鉴定报告应包括下列内容:  \n1 检测鉴定依据; \n2 检查、检测结果; \n3 安全等级评定; \n4 处理建议。 ",
+      "text_sha256": "c31c2495fa88e342cfbe19673ab6cd85efbc60a295ad57ff7aed37784c691b7d",
+      "page_from": 23,
+      "page_to": 23,
+      "book_page_from": 18,
+      "book_page_to": 18,
+      "page_spans": [
+        {
+          "page": 23,
+          "bbox": [
+            90.0,
+            146.3,
+            329.0,
+            246.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.5.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.5",
+      "heading": "既有玻璃幕墙应根据安全性等级和具体情况提出处理建议,并应包括下列内容:",
+      "raw_text": "7.5.3 既有玻璃幕墙应根据安全性等级和具体情况提出处理建议，并应包括下列内容：  \n1 安全性鉴定为B 级时应维修； \n2 安全性鉴定为B 级或C 级时应更换材料或构件； \n3 安全性鉴定为C 级或D 级时应加固构件或节点； \n4 安全性鉴定为D 级时应拆除部分或全部结构。 ",
+      "clean_text": "7.5.3 既有玻璃幕墙应根据安全性等级和具体情况提出处理建议,并应包括下列内容:  \n1 安全性鉴定为B 级时应维修; \n2 安全性鉴定为B 级或C 级时应更换材料或构件; \n3 安全性鉴定为C 级或D 级时应加固构件或节点; \n4 安全性鉴定为D 级时应拆除部分或全部结构。 ",
+      "text_sha256": "3bcba0ed5f11de9c42c7ecd7a15c0263ee38174be7ee3991efbaf64beea02026",
+      "page_from": 23,
+      "page_to": 23,
+      "book_page_from": 18,
+      "book_page_to": 18,
+      "page_spans": [
+        {
+          "page": 23,
+          "bbox": [
+            90.0,
+            256.4,
+            497.2,
+            356.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "A.1.1",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "A.1",
+      "heading": "本方法规定了采用振动测试法检测既有玻璃幕墙面板坠落风险部位定位的检测原理、",
+      "raw_text": "A.1.1 本方法规定了采用振动测试法检测既有玻璃幕墙面板坠落风险部位定位的检测原理、\n检测装置、检测步骤、坠落风险判定。 ",
+      "clean_text": "A.1.1 本方法规定了采用振动测试法检测既有玻璃幕墙面板坠落风险部位定位的检测原理、\n检测装置、检测步骤、坠落风险判定。 ",
+      "text_sha256": "32afefa11a4d3016d03a5ada8ba06f32601f241ba4e458eef105363fb2958fd0",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": 19,
+      "book_page_to": 19,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": [
+            90.0,
+            140.3,
+            510.4,
+            173.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "A.1.2",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "A.1",
+      "heading": "本方法适用于既有隐框玻璃幕墙硅酮结构密封胶及中空玻璃二道密封胶的粘结可靠",
+      "raw_text": "A.1.2 本方法适用于既有隐框玻璃幕墙硅酮结构密封胶及中空玻璃二道密封胶的粘结可靠\n性退化或其他支承结构的玻璃面板出现支承松动并存在坠落风险隐患部位的定位检测，可用\n于既有玻璃幕墙支承牢固度及坠落风险评估。 ",
+      "clean_text": "A.1.2 本方法适用于既有隐框玻璃幕墙硅酮结构密封胶及中空玻璃二道密封胶的粘结可靠\n性退化或其他支承结构的玻璃面板出现支承松动并存在坠落风险隐患部位的定位检测,可用\n于既有玻璃幕墙支承牢固度及坠落风险评估。 ",
+      "text_sha256": "1083a9551751fdbabc3807873c83a6e5275aa1eab28cdbc596b6bc1674872d65",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": 19,
+      "book_page_to": 19,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": [
+            90.0,
+            184.2,
+            505.6,
+            239.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "A.2.1",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "A.2",
+      "heading": "当幕墙玻璃面板物理参数和力学参数不发生改变时,用于支承、粘结、连接玻璃面板",
+      "raw_text": "A.2.1 当幕墙玻璃面板物理参数和力学参数不发生改变时，用于支承、粘结、连接玻璃面板\n的材料及构造发生松动、脱粘、损伤或性能衰降时(上述统称玻璃面板支承薄弱部位），均\n会导致玻璃面板固有频率下降。通常支承松动、脱粘、损伤或性能衰降越严重，其对应的玻\n璃面板固有频率会越低，坠落风险也越大。通过对材料物理参数、支承形式、形状尺寸完全\n相同的幕墙玻璃面板的固有频率测试，对所测幕墙玻璃面板固有频率值大小进行比较，最小\n频率值对应的玻璃面板其支承牢固程度应为最薄弱，坠落风险概率也最大。基于此方法，选\n择支承体系最薄弱部位的玻璃面板进行支承牢固度进一步检测，以确定其是否存在坠落风\n险。 ",
+      "clean_text": "A.2.1 当幕墙玻璃面板物理参数和力学参数不发生改变时,用于支承、粘结、连接玻璃面板\n的材料及构造发生松动、脱粘、损伤或性能衰降时(上述统称玻璃面板支承薄弱部位),均\n会导致玻璃面板固有频率下降。通常支承松动、脱粘、损伤或性能衰降越严重,其对应的玻\n璃面板固有频率会越低,坠落风险也越大。通过对材料物理参数、支承形式、形状尺寸完全\n相同的幕墙玻璃面板的固有频率测试,对所测幕墙玻璃面板固有频率值大小进行比较,最小\n频率值对应的玻璃面板其支承牢固程度应为最薄弱,坠落风险概率也最大。基于此方法,选\n择支承体系最薄弱部位的玻璃面板进行支承牢固度进一步检测,以确定其是否存在坠落风\n险。 ",
+      "text_sha256": "943ff62233a4f6c218160c1071c64d90f9fe09f3fc50e9c24b2acd2c863ae61b",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": 19,
+      "book_page_to": 19,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": [
+            90.0,
+            287.9,
+            505.6,
+            453.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "A.3.1",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "A.3",
+      "heading": "激励装置",
+      "raw_text": "A.3.1 激励装置     \n用于激振幕墙玻璃面板，使其自由振动，应采用橡胶锥或木制锤。 ",
+      "clean_text": "A.3.1 激励装置     \n用于激振幕墙玻璃面板,使其自由振动,应采用橡胶锥或木制锤。 ",
+      "text_sha256": "c388211be68200a50a011c18e763341fb0e82910880d6862f7c86a946c8b472e",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": 19,
+      "book_page_to": 19,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": [
+            90.0,
+            501.2,
+            430.6,
+            534.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "A.3.2",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "A.3",
+      "heading": "拾振装置",
+      "raw_text": "A.3.2 拾振装置 \n用于接收幕墙面板的振动信号，应采用加速度传感器，加速度传感器要求轴向灵敏度\n0V/g～50mV/g，测量范围：±100g，频率响应：0.5Hz～5kHz。 ",
+      "clean_text": "A.3.2 拾振装置 \n用于接收幕墙面板的振动信号,应采用加速度传感器,加速度传感器要求轴向灵敏度\n0V/g~50mV/g,测量范围:±100g,频率响应:0.5Hz~5kHz。 ",
+      "text_sha256": "a79f55f35579f03ef69acd8f3e01cdfe75a20e546fb23efcb4d65025acbf2a57",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": 19,
+      "book_page_to": 19,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": [
+            90.0,
+            553.2,
+            505.4,
+            616.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "A.3.3",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "A.3",
+      "heading": "信号处理装置",
+      "raw_text": "A.3.3 信号处理装置 \n    信号处理装置包括数据采集系统及分析系统，用于获得幕墙面板的振动固有频率。数据\n采集系统最高采样频率应高于51.2kHz，A/D 分辨率为24 位，动态范围为120dB，输入量\n程为正负10V，总谐波失真应小于0.02%，通道间串扰应为-100dB；输入阻抗应大于10MΩ。 ",
+      "clean_text": "A.3.3 信号处理装置 \n    信号处理装置包括数据采集系统及分析系统,用于获得幕墙面板的振动固有频率。数据\n采集系统最高采样频率应高于51.2kHz,A/D 分辨率为24 位,动态范围为120dB,输入量\n程为正负10V,总谐波失真应小于0.02%,通道间串扰应为-100dB;输入阻抗应大于10MΩ。 ",
+      "text_sha256": "bcae06c2894d143e2f67f310ca12971fab64bbd5c0f147e4b5526bf11c36afa0",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": 19,
+      "book_page_to": 19,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": [
+            90.0,
+            634.8,
+            510.7,
+            720.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "A.4.1",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "A.4",
+      "heading": "玻璃幕墙工程资料审查",
+      "raw_text": "A.4.1 玻璃幕墙工程资料审查 \n检测前，应先审查玻璃幕墙设计图、竣工图（或施工图）、设计变更文件及玻璃面板的\n材质、型号、种类、产品合格证书、性能检测报告、进场验收记录和复验报告等，并确定玻\n璃规格尺寸及安装方式。 ",
+      "clean_text": "A.4.1 玻璃幕墙工程资料审查 \n检测前,应先审查玻璃幕墙设计图、竣工图(或施工图)、设计变更文件及玻璃面板的\n材质、型号、种类、产品合格证书、性能检测报告、进场验收记录和复验报告等,并确定玻\n璃规格尺寸及安装方式。 ",
+      "text_sha256": "d4d537047066d6ac332566df7d9ebccecc37ebd70422d357a96e51d41b82511b",
+      "page_from": 25,
+      "page_to": 25,
+      "book_page_from": 20,
+      "book_page_to": 20,
+      "page_spans": [
+        {
+          "page": 25,
+          "bbox": [
+            90.0,
+            80.6,
+            505.6,
+            165.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "A.4.2",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "A.4",
+      "heading": "检测批及抽样位置及数量的确定",
+      "raw_text": "A.4.2 检测批及抽样位置及数量的确定 \n    根据玻璃幕墙的设计图纸，对幕墙的结构布置、分格形式进行现场核查，将相同尺寸及\n规格、安装方式相同的幕墙玻璃划分为同一个检测批。如对该批次所有幕墙玻璃均需判别其\n坠落风险时，应对每块幕墙玻璃固有频率都进行测量，如只需在该批次幕墙玻璃中抽样检测\n其支承牢固度情况时，应随机抽取不少于20 片玻璃进行固有频率测量，并将所测试的玻璃\n中选择固有频率值最小的玻璃作为一个抽样部位。 ",
+      "clean_text": "A.4.2 检测批及抽样位置及数量的确定 \n    根据玻璃幕墙的设计图纸,对幕墙的结构布置、分格形式进行现场核查,将相同尺寸及\n规格、安装方式相同的幕墙玻璃划分为同一个检测批。如对该批次所有幕墙玻璃均需判别其\n坠落风险时,应对每块幕墙玻璃固有频率都进行测量,如只需在该批次幕墙玻璃中抽样检测\n其支承牢固度情况时,应随机抽取不少于20 片玻璃进行固有频率测量,并将所测试的玻璃\n中选择固有频率值最小的玻璃作为一个抽样部位。 ",
+      "text_sha256": "720f532bf7de158c66c9bd8f29c1d921e1bc3b331664f0e938c727d0326cd14d",
+      "page_from": 25,
+      "page_to": 25,
+      "book_page_from": 20,
+      "book_page_to": 20,
+      "page_spans": [
+        {
+          "page": 25,
+          "bbox": [
+            90.0,
+            184.2,
+            505.6,
+            313.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "A.4.3",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "A.4",
+      "heading": "幕墙玻璃尺寸获取",
+      "raw_text": "A.4.3 幕墙玻璃尺寸获取 \n对需检测批的幕墙玻璃尺寸进行现场测量，长、宽尺寸应采用卷尺或直尺测量，精\n确至1mm，厚度应采用游标卡尺测量，精确至0.2mm。如上述尺寸无法现场获得，也可\n根据玻璃幕墙工程资料，获得该检测批玻璃面板的尺寸。 ",
+      "clean_text": "A.4.3 幕墙玻璃尺寸获取 \n对需检测批的幕墙玻璃尺寸进行现场测量,长、宽尺寸应采用卷尺或直尺测量,精\n确至1mm,厚度应采用游标卡尺测量,精确至0.2mm。如上述尺寸无法现场获得,也可\n根据玻璃幕墙工程资料,获得该检测批玻璃面板的尺寸。 ",
+      "text_sha256": "4a50f0a3f6707197b58c1f6498fe5d8a5881a5c7646dc94d608294607560cf1f",
+      "page_from": 25,
+      "page_to": 25,
+      "book_page_from": 20,
+      "book_page_to": 20,
+      "page_spans": [
+        {
+          "page": 25,
+          "bbox": [
+            90.0,
+            331.8,
+            505.1,
+            417.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "A.4.4",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "A.4",
+      "heading": "固有频率测量部位选取,应符合下列规定:",
+      "raw_text": "A.4.4 固有频率测量部位选取，应符合下列规定：  \n1 确定隐框幕墙硅酮结构胶粘结牢固度时，测量直接与铝型材框架粘结的那片玻璃的固\n有频率； \n2 确定中空玻璃二道密封胶粘结牢固度时，应测量中空玻璃外片的固有频率； \n3 确定其他固定方式的幕墙玻璃支承牢固度时，应测量被支承固定对应的那片玻璃的固\n有频率。 ",
+      "clean_text": "A.4.4 固有频率测量部位选取,应符合下列规定:  \n1 确定隐框幕墙硅酮结构胶粘结牢固度时,测量直接与铝型材框架粘结的那片玻璃的固\n有频率; \n2 确定中空玻璃二道密封胶粘结牢固度时,应测量中空玻璃外片的固有频率; \n3 确定其他固定方式的幕墙玻璃支承牢固度时,应测量被支承固定对应的那片玻璃的固\n有频率。 ",
+      "text_sha256": "caf1642f9781cd4f6b9803cd03c68178fc2d4fc71876679e840548a8fff01261",
+      "page_from": 25,
+      "page_to": 25,
+      "book_page_from": 20,
+      "book_page_to": 20,
+      "page_spans": [
+        {
+          "page": 25,
+          "bbox": [
+            90.0,
+            435.5,
+            505.6,
+            564.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "A.4.5",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "A.4",
+      "heading": "幕墙玻璃固有频率现场测量,应符合下列规定:",
+      "raw_text": "A.4.5 幕墙玻璃固有频率现场测量，应符合下列规定： \n1 将拾振传感器紧贴于幕墙玻璃面板上，为更容易获得幕墙玻璃面板的一阶振动固有频\n率，拾振传感器应置于玻璃面板的板中心位置； \n2 开启信号处理装置，设置好检测参数，使设备处于正常状态； \n3 采用激振锤瞬态激励方式，轻敲玻璃面板，使其处于瞬态振动状态，振动信号经拾振\n传感器获取，并经信号处理装置及软件分析，获得玻璃面板的振动固有频率，精确到0.1Hz； \n4 进行固有频率测试时，每块玻璃面板应测量三次，如同一块玻璃面板测量的固有频率\n相差5%以上，需重新测量，固有频率取三次测量平均值作为最终结果值。玻璃面板的固有\n频率通过频响函数曲线读取，如图A.4.5 所示。 \n 图A.4.5  幕墙玻璃面板振动频响函数曲线（峰值最高处对应的频率为固有频率） ",
+      "clean_text": "A.4.5 幕墙玻璃固有频率现场测量,应符合下列规定: \n1 将拾振传感器紧贴于幕墙玻璃面板上,为更容易获得幕墙玻璃面板的一阶振动固有频\n率,拾振传感器应置于玻璃面板的板中心位置; \n2 开启信号处理装置,设置好检测参数,使设备处于正常状态; \n3 采用激振锤瞬态激励方式,轻敲玻璃面板,使其处于瞬态振动状态,振动信号经拾振\n传感器获取,并经信号处理装置及软件分析,获得玻璃面板的振动固有频率,精确到0.1Hz; \n4 进行固有频率测试时,每块玻璃面板应测量三次,如同一块玻璃面板测量的固有频率\n相差5%以上,需重新测量,固有频率取三次测量平均值作为最终结果值。玻璃面板的固有\n频率通过频响函数曲线读取,如图A.4.5 所示。 \n 图A.4.5  幕墙玻璃面板振动频响函数曲线(峰值最高处对应的频率为固有频率) ",
+      "text_sha256": "a249c788e4fe78c83d9453fb75a81f2bb37b3c0288a1a24ed0d451b4339d594b",
+      "page_from": 25,
+      "page_to": 26,
+      "book_page_from": 20,
+      "book_page_to": 21,
+      "page_spans": [
+        {
+          "page": 25,
+          "bbox": [
+            90.0,
+            583.1,
+            510.8,
+            756.2
+          ]
+        },
+        {
+          "page": 26,
+          "bbox": [
+            90.0,
+            80.3,
+            471.7,
+            290.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "A.5.1",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "A.5",
+      "heading": "幕墙玻璃的下频率限值确定",
+      "raw_text": "A.5.1 幕墙玻璃的下频率限值确定 \n 对于边缘胶粘结支承的玻璃面板，其理论频率应高于边缘简支对应的频率，因此，可以\n把边缘简支对应的频率作为该玻璃面板的固有频率下限值（最小值）。对于四边胶粘结支承\n的矩形玻璃面板，四边简支对应的一阶理论固有频率（频率下限值）按下式计算: \n)\n1\n(\n12\n)\n1\n1\n(\n2\n3\n2 v\n2 m\n2 Eh\nmin\nb\na\n−\n+\n= π\nω\n              (A.5.1) \n式中：\nmin\nω\n－玻璃面板一阶固有频率下限值，单位为弧度/秒，rad/s； \na －玻璃面板的长边尺寸，单位为米，m； \nb －玻璃面板的短边尺寸，单位为米，m； \nh －玻璃面板的厚度，单位为毫米，mm； \nm －每单位面积的玻璃面板的质量，单位为千克/平方米，kg/m2； \nE －玻璃面板的弹性模量，单位为帕，Pa，一般取值为70×109Pa； \nv －玻璃面板的泊松比，无纲量，一般取0.24。 \n对于其他异形或不是四边支承形式的玻璃面板，可由相关理论解析或有限元计算方法确\n定其固有频率下限值。 ",
+      "clean_text": "A.5.1 幕墙玻璃的下频率限值确定 \n 对于边缘胶粘结支承的玻璃面板,其理论频率应高于边缘简支对应的频率,因此,可以\n把边缘简支对应的频率作为该玻璃面板的固有频率下限值(最小值)。对于四边胶粘结支承\n的矩形玻璃面板,四边简支对应的一阶理论固有频率(频率下限值)按下式计算: \n)\n1\n(\n12\n)\n1\n1\n(\n2\n3\n2 v\n2 m\n2 Eh\nmin\nb\na\n−\n+\n= π\nω\n              (A.5.1) \n式中:\nmin\nω\n-玻璃面板一阶固有频率下限值,单位为弧度/秒,rad/s; \na -玻璃面板的长边尺寸,单位为米,m; \nb -玻璃面板的短边尺寸,单位为米,m; \nh -玻璃面板的厚度,单位为毫米,mm; \nm -每单位面积的玻璃面板的质量,单位为千克/平方米,kg/m2; \nE -玻璃面板的弹性模量,单位为帕,Pa,一般取值为70×109Pa; \nv -玻璃面板的泊松比,无纲量,一般取0.24。 \n对于其他异形或不是四边支承形式的玻璃面板,可由相关理论解析或有限元计算方法确\n定其固有频率下限值。 ",
+      "text_sha256": "6993da149e20fc960aadfd8ed0d484efec1128dfe671d0b42f60616d8413eae0",
+      "page_from": 26,
+      "page_to": 27,
+      "book_page_from": 21,
+      "book_page_to": 22,
+      "page_spans": [
+        {
+          "page": 26,
+          "bbox": [
+            90.0,
+            338.0,
+            505.6,
+            711.7
+          ]
+        },
+        {
+          "page": 27,
+          "bbox": [
+            90.0,
+            80.6,
+            505.6,
+            114.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "A.5.2",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "A.5",
+      "heading": "玻璃面板坠落风险判断,应符合下列规定:",
+      "raw_text": "A.5.2 玻璃面板坠落风险判断，应符合下列规定： \n1 当所测玻璃面板固有频率低于其频率下限值时，则可判定该玻璃面板支承不牢固，\n存在坠落风险； \n2 当所测玻璃面板固有频率高于频率下限值时，或者现场检测时无法确定被检测玻璃的\n固有频率下限值时，应对被检测批次所测的玻璃面板的固有频率值进行大小排序，并将最小\n频率值对应的玻璃面板作为该检测批次玻璃面板支承最薄弱部位，同时进一步对该部位玻璃\n支承牢固度进行检测，以确定其是否存在坠落风险。对于隐框玻璃幕墙硅酮结构密封胶或中\n空玻璃二道密封胶粘结牢固度检测时，应按现行行业标准《玻璃幕墙粘结可靠性检测评估技\n术标准》JGJ/T 413 执行，对于其他支承形式的幕墙玻璃支承牢固度检测时，应暴露该块玻\n璃面板的支承结构，以确定其是否存在松动或损伤情况，评价其坠落风险。 \n3 当对以上支承最薄弱部位的玻璃面板进行进一步支承牢固度检测并确认无坠落风险\n后，则可确定该检测批次其他幕墙玻璃无坠落风险。 \n4 当对以上支承最薄弱部位的玻璃面板进行进一步支承牢固度检测后确定其存在坠落\n风险时，则应对固有频率值倒数第二小的玻璃面板继续进行支承牢固度检测，直至被检测的\n玻璃面板被认定为无坠落风险为止，依此依次排除全部有坠落风险的玻璃面板。  ",
+      "clean_text": "A.5.2 玻璃面板坠落风险判断,应符合下列规定: \n1 当所测玻璃面板固有频率低于其频率下限值时,则可判定该玻璃面板支承不牢固,\n存在坠落风险; \n2 当所测玻璃面板固有频率高于频率下限值时,或者现场检测时无法确定被检测玻璃的\n固有频率下限值时,应对被检测批次所测的玻璃面板的固有频率值进行大小排序,并将最小\n频率值对应的玻璃面板作为该检测批次玻璃面板支承最薄弱部位,同时进一步对该部位玻璃\n支承牢固度进行检测,以确定其是否存在坠落风险。对于隐框玻璃幕墙硅酮结构密封胶或中\n空玻璃二道密封胶粘结牢固度检测时,应按现行行业标准《玻璃幕墙粘结可靠性检测评估技\n术标准》JGJ/T 413 执行,对于其他支承形式的幕墙玻璃支承牢固度检测时,应暴露该块玻\n璃面板的支承结构,以确定其是否存在松动或损伤情况,评价其坠落风险。 \n3 当对以上支承最薄弱部位的玻璃面板进行进一步支承牢固度检测并确认无坠落风险\n后,则可确定该检测批次其他幕墙玻璃无坠落风险。 \n4 当对以上支承最薄弱部位的玻璃面板进行进一步支承牢固度检测后确定其存在坠落\n风险时,则应对固有频率值倒数第二小的玻璃面板继续进行支承牢固度检测,直至被检测的\n玻璃面板被认定为无坠落风险为止,依此依次排除全部有坠落风险的玻璃面板。  ",
+      "text_sha256": "f35e0b920217f8ad44da632696c858d6ffea8d498c74d9c700402b3d0900dd35",
+      "page_from": 27,
+      "page_to": 27,
+      "book_page_from": 22,
+      "book_page_to": 22,
+      "page_spans": [
+        {
+          "page": 27,
+          "bbox": [
+            90.0,
+            138.6,
+            505.6,
+            468.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.0.1",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "1",
+      "heading": "20 世纪80 年代初,北京建造了我国第一幢真正意义上的玻璃幕墙建筑——长城饭店,",
+      "raw_text": "1.0.1 20 世纪80 年代初，北京建造了我国第一幢真正意义上的玻璃幕墙建筑——长城饭店，\n经过30 多年的不断发展，北京市拥有的玻璃幕墙数量和面积均位于全国前列。在玻璃幕墙\n的使用过程中，经调研发现部分玻璃幕墙存在一定的安全隐患，安全状况值得关注。 \n住房和城乡建设部《既有建筑幕墙安全维护管理办法》建质【2006】291 号文件规定“建\n筑幕墙工程自竣工验收交付使用后，原则上每十年进行一次安全性鉴定”。但是，目前本市\n还没有指导既有玻璃幕墙安全性鉴定的技术标准或规范，为了确保玻璃幕墙安全使用，有必\n要建立玻璃幕墙在安全性能方面的检测鉴定技术手段，为开展既有玻璃幕墙的维修与加固改\n造提供技术与标准支撑。为此，根据北京市建设行政主管部门的要求，在总结科研成果和实\n践经验的基础上制定了本规程。 ",
+      "clean_text": "1.0.1 20 世纪80 年代初,北京建造了我国第一幢真正意义上的玻璃幕墙建筑——长城饭店,\n经过30 多年的不断发展,北京市拥有的玻璃幕墙数量和面积均位于全国前列。在玻璃幕墙\n的使用过程中,经调研发现部分玻璃幕墙存在一定的安全隐患,安全状况值得关注。 \n住房和城乡建设部《既有建筑幕墙安全维护管理办法》建质【2006】291 号文件规定“建\n筑幕墙工程自竣工验收交付使用后,原则上每十年进行一次安全性鉴定”。但是,目前本市\n还没有指导既有玻璃幕墙安全性鉴定的技术标准或规范,为了确保玻璃幕墙安全使用,有必\n要建立玻璃幕墙在安全性能方面的检测鉴定技术手段,为开展既有玻璃幕墙的维修与加固改\n造提供技术与标准支撑。为此,根据北京市建设行政主管部门的要求,在总结科研成果和实\n践经验的基础上制定了本规程。 ",
+      "text_sha256": "5f0f28d31e3da663f0b88c35313947ab00c619a6729b3c77609cf358cd98084a",
+      "page_from": 32,
+      "page_to": 32,
+      "book_page_from": 27,
+      "book_page_to": 27,
+      "page_spans": [
+        {
+          "page": 32,
+          "bbox": [
+            90.0,
+            124.4,
+            510.8,
+            312.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "1.0.2",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "1",
+      "heading": "新建玻璃幕墙工程应按照现行国家、行业和本市标准、规范进行设计、施工和验收,",
+      "raw_text": "1.0.2 新建玻璃幕墙工程应按照现行国家、行业和本市标准、规范进行设计、施工和验收，\n原则上应通过建设前或建设过程中的技术、质量和管理措施来确保新建玻璃幕墙工程的安全\n性。本规程适用于已建成并在使用中的玻璃幕墙的安全性鉴定。既有玻璃雨篷、玻璃采光顶、\n石材及金属幕墙、室外玻璃栏板在专业检测鉴定规范出台之前可参照本规程对其进行安全性\n鉴定。 ",
+      "clean_text": "1.0.2 新建玻璃幕墙工程应按照现行国家、行业和本市标准、规范进行设计、施工和验收,\n原则上应通过建设前或建设过程中的技术、质量和管理措施来确保新建玻璃幕墙工程的安全\n性。本规程适用于已建成并在使用中的玻璃幕墙的安全性鉴定。既有玻璃雨篷、玻璃采光顶、\n石材及金属幕墙、室外玻璃栏板在专业检测鉴定规范出台之前可参照本规程对其进行安全性\n鉴定。 ",
+      "text_sha256": "d0dd82a3ab412fd2fb148a5652dedab7c458b33016662c0138a02a3b38f73e81",
+      "page_from": 32,
+      "page_to": 32,
+      "book_page_from": 27,
+      "book_page_to": 27,
+      "page_spans": [
+        {
+          "page": 32,
+          "bbox": [
+            90.0,
+            322.7,
+            510.7,
+            422.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "3.1.1",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "玻璃幕墙是一种需定期维护的建筑外围护结构。在使用过程中玻璃幕墙的部分材料、",
+      "raw_text": "3.1.1 玻璃幕墙是一种需定期维护的建筑外围护结构。在使用过程中玻璃幕墙的部分材料、\n构件、节点等会出现不同程度的缺陷。硅酮结构密封胶生产商一般提供十年的保质期，其性\n能也会随时间而老化，有些还属于假冒、劣质产品。在国家相关行业协会和地方政府组织的\n既有玻璃幕墙安全普查中也发现了玻璃幕墙存在玻璃破碎、节点连接松动、开启扇五金变形\n或损坏的现象。通过调研发现北京地区的既有玻璃幕墙也存在上述安全质量问题。住房和城\n乡建设部《既有建筑幕墙安全维护管理办法》建质【2006】291 号文件规定“建筑幕墙工程\n自竣工验收交付使用后，原则上每十年进行一次安全性鉴定”。 玻璃幕墙达到设计使用年限\n拟继续使用时，后续鉴定周期会缩短。其他需要进行安全鉴定的情况：如既有玻璃幕墙改造\n前、停建玻璃幕墙工程复工前。 ",
+      "clean_text": "3.1.1 玻璃幕墙是一种需定期维护的建筑外围护结构。在使用过程中玻璃幕墙的部分材料、\n构件、节点等会出现不同程度的缺陷。硅酮结构密封胶生产商一般提供十年的保质期,其性\n能也会随时间而老化,有些还属于假冒、劣质产品。在国家相关行业协会和地方政府组织的\n既有玻璃幕墙安全普查中也发现了玻璃幕墙存在玻璃破碎、节点连接松动、开启扇五金变形\n或损坏的现象。通过调研发现北京地区的既有玻璃幕墙也存在上述安全质量问题。住房和城\n乡建设部《既有建筑幕墙安全维护管理办法》建质【2006】291 号文件规定“建筑幕墙工程\n自竣工验收交付使用后,原则上每十年进行一次安全性鉴定”。 玻璃幕墙达到设计使用年限\n拟继续使用时,后续鉴定周期会缩短。其他需要进行安全鉴定的情况:如既有玻璃幕墙改造\n前、停建玻璃幕墙工程复工前。 ",
+      "text_sha256": "5284f3e7103347054661ea727cd277e860ea366ba4c0c6fb7d3f7a55dbc81354",
+      "page_from": 33,
+      "page_to": 33,
+      "book_page_from": 28,
+      "book_page_to": 28,
+      "page_spans": [
+        {
+          "page": 33,
+          "bbox": [
+            90.0,
+            146.6,
+            510.4,
+            334.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "3.2.1",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "3.2",
+      "heading": "安全性鉴定基本程序执行时可根据既有玻璃幕墙规模、种类、检测难易程度等情况进",
+      "raw_text": "3.2.1 安全性鉴定基本程序执行时可根据既有玻璃幕墙规模、种类、检测难易程度等情况进\n行具体安排。 \n3.2.2、3.2.3 条文中规定的初步调查和实体检测的工作内容较为系统，但不要求全面执行。\n至于每一调查项目需做哪些具体工作，还需根据实际所遇到的问题进行研究，才能使鉴定人\n员所制定的鉴定方案具有良好的针对性。规定的接受委托、初步调查、制订鉴定方案、实体\n检测、计算分析、鉴定报告等程序应依次开展。工作内容的安排应遵从以下原则:对于设计\n文件、工程质量保证资料齐全的玻璃幕墙检测鉴定，应以这些技术资料的核查、现场相符情\n况检查为主；对于设计文件、工程质量保证资料不齐全的玻璃幕墙检测鉴定，在已有的技术\n资料基础上，以现场相符情况检测、现场检测鉴定手段为主。 ",
+      "clean_text": "3.2.1 安全性鉴定基本程序执行时可根据既有玻璃幕墙规模、种类、检测难易程度等情况进\n行具体安排。 \n3.2.2、3.2.3 条文中规定的初步调查和实体检测的工作内容较为系统,但不要求全面执行。\n至于每一调查项目需做哪些具体工作,还需根据实际所遇到的问题进行研究,才能使鉴定人\n员所制定的鉴定方案具有良好的针对性。规定的接受委托、初步调查、制订鉴定方案、实体\n检测、计算分析、鉴定报告等程序应依次开展。工作内容的安排应遵从以下原则:对于设计\n文件、工程质量保证资料齐全的玻璃幕墙检测鉴定,应以这些技术资料的核查、现场相符情\n况检查为主;对于设计文件、工程质量保证资料不齐全的玻璃幕墙检测鉴定,在已有的技术\n资料基础上,以现场相符情况检测、现场检测鉴定手段为主。 ",
+      "text_sha256": "1ebacc0f4dcbfaac2399e873fb1da049b3a67920528ec2850dccea5db972b52a",
+      "page_from": 33,
+      "page_to": 33,
+      "book_page_from": 28,
+      "book_page_to": 28,
+      "page_spans": [
+        {
+          "page": 33,
+          "bbox": [
+            90.0,
+            388.4,
+            510.8,
+            576.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "3.3.3",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "在玻璃幕墙工程现场检验幕墙工程中使用的各种材料,应按要求划分检验批,并根",
+      "raw_text": "3.3.3  在玻璃幕墙工程现场检验幕墙工程中使用的各种材料，应按要求划分检验批，并根\n据规定的比例进行抽样检验。根据《玻璃幕墙工程质量检验标准》JGJ/T 139 中规定的抽样\n检验要求，决定隐蔽工程连接构造节点以及整体及局部变形检验的抽样数量。变形超限、重\n点怀疑部位可加大抽样量。 ",
+      "clean_text": "3.3.3  在玻璃幕墙工程现场检验幕墙工程中使用的各种材料,应按要求划分检验批,并根\n据规定的比例进行抽样检验。根据《玻璃幕墙工程质量检验标准》JGJ/T 139 中规定的抽样\n检验要求,决定隐蔽工程连接构造节点以及整体及局部变形检验的抽样数量。变形超限、重\n点怀疑部位可加大抽样量。 ",
+      "text_sha256": "c38791dea32075fabd35ed519729d5a30fdb6c672a4971a6409c29f3dce6d254",
+      "page_from": 33,
+      "page_to": 33,
+      "book_page_from": 28,
+      "book_page_to": 28,
+      "page_spans": [
+        {
+          "page": 33,
+          "bbox": [
+            90.0,
+            630.3,
+            505.6,
+            708.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.1.1",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "4.1",
+      "heading": "玻璃幕墙主要幕墙材料(玻璃、铝合金型材、钢材、硅酮结构密封胶)在早期工程应",
+      "raw_text": "4.1.1 玻璃幕墙主要幕墙材料（玻璃、铝合金型材、钢材、硅酮结构密封胶）在早期工程应\n用中存在以下问题： \n1 玻璃方面：早期玻璃幕墙使用浮法玻璃、半钢化玻璃的工程较多；中空玻璃、夹层玻\n璃设计中存在外片采用钢化玻璃或厚度大、内片采用浮法玻璃或厚度小的情况，存在安全隐\n患；钢化玻璃应用时存在自爆、热炸裂现象。 \n2 铝合金型材方面：少量工程主要受力杆件的铝合金型材壁厚达不到现行标准规定的要\n求；铝合金型材牌号不一致造成应用中的混乱，实际应用中存在设计为高强度铝合金型材，\n但使用低强度铝合金型材的情况。 \n3 钢材方面：防腐措施采用冷镀锌、防腐涂料；主要受力杆件采用铝合金型材，节头内\n芯采用钢材。 \n4 硅酮结构密封胶方面：早期硅酮结构密封胶以进口产品为主，假冒伪劣产品较多；部\n分早期硅酮结构密封胶未进行粘结性、粘结强度试验；工程实例表明硅酮结构密封胶存在老\n化现象，劣质产品的老化速度较快。 ",
+      "clean_text": "4.1.1 玻璃幕墙主要幕墙材料(玻璃、铝合金型材、钢材、硅酮结构密封胶)在早期工程应\n用中存在以下问题: \n1 玻璃方面:早期玻璃幕墙使用浮法玻璃、半钢化玻璃的工程较多;中空玻璃、夹层玻\n璃设计中存在外片采用钢化玻璃或厚度大、内片采用浮法玻璃或厚度小的情况,存在安全隐\n患;钢化玻璃应用时存在自爆、热炸裂现象。 \n2 铝合金型材方面:少量工程主要受力杆件的铝合金型材壁厚达不到现行标准规定的要\n求;铝合金型材牌号不一致造成应用中的混乱,实际应用中存在设计为高强度铝合金型材,\n但使用低强度铝合金型材的情况。 \n3 钢材方面:防腐措施采用冷镀锌、防腐涂料;主要受力杆件采用铝合金型材,节头内\n芯采用钢材。 \n4 硅酮结构密封胶方面:早期硅酮结构密封胶以进口产品为主,假冒伪劣产品较多;部\n分早期硅酮结构密封胶未进行粘结性、粘结强度试验;工程实例表明硅酮结构密封胶存在老\n化现象,劣质产品的老化速度较快。 ",
+      "text_sha256": "42738756662ec0b34f5fcfb53989d6a697824394a9c1ac26bb935817306b1943",
+      "page_from": 34,
+      "page_to": 34,
+      "book_page_from": 29,
+      "book_page_to": 29,
+      "page_spans": [
+        {
+          "page": 34,
+          "bbox": [
+            90.0,
+            146.3,
+            510.2,
+            422.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.1.2",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "4.1",
+      "heading": "既有玻璃幕墙主要结构材料的检查、检测应以检查材料出厂合格证和复验报告为基",
+      "raw_text": "4.1.2 既有玻璃幕墙主要结构材料的检查、检测应以检查材料出厂合格证和复验报告为基\n础，并检查实际应用材料与设计和规范的相符性，必要时进行现场、实验室的检测。此部分\n检测目的是提供结构承载力验算所需的材料品种、几何特征、材料强度标准值等参数。 ",
+      "clean_text": "4.1.2 既有玻璃幕墙主要结构材料的检查、检测应以检查材料出厂合格证和复验报告为基\n础,并检查实际应用材料与设计和规范的相符性,必要时进行现场、实验室的检测。此部分\n检测目的是提供结构承载力验算所需的材料品种、几何特征、材料强度标准值等参数。 ",
+      "text_sha256": "243af2c1a93f66c6cc080df4e589b55ce06b5a325181aa67395be61b4be042a3",
+      "page_from": 34,
+      "page_to": 34,
+      "book_page_from": 29,
+      "book_page_to": 29,
+      "page_spans": [
+        {
+          "page": 34,
+          "bbox": [
+            90.0,
+            432.6,
+            505.6,
+            488.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.1.3",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "4.1",
+      "heading": "玻璃幕墙材料的检测方法也可根据实际情况采用相关标准。",
+      "raw_text": "4.1.3 玻璃幕墙材料的检测方法也可根据实际情况采用相关标准。 ",
+      "clean_text": "4.1.3 玻璃幕墙材料的检测方法也可根据实际情况采用相关标准。 ",
+      "text_sha256": "0f1088741ca38469c01db065f27819232110cacf8b86ded000283584a946b2dd",
+      "page_from": 34,
+      "page_to": 34,
+      "book_page_from": 29,
+      "book_page_to": 29,
+      "page_spans": [
+        {
+          "page": 34,
+          "bbox": [
+            90.0,
+            498.3,
+            397.4,
+            510.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.2.1",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "确定玻璃品种时,需进一步区分是钢化、半钢化或普通平板玻璃。玻璃的品种可以通",
+      "raw_text": "4.2.1 确定玻璃品种时，需进一步区分是钢化、半钢化或普通平板玻璃。玻璃的品种可以通\n过检测玻璃的应力情况来判别，可以采用便携式钢化玻璃鉴别仪、便携式应力分析仪等仪器\n设备作为辅助手段。中空玻璃的厚度和空气层厚度可以通过激光测厚等无损检测方法来测\n定。Low-E 玻璃可以采用便携式Low-E 玻璃鉴别仪进行鉴别。Low-E 玻璃的膜面位置及膜\n面辐射率可以采用便携式中空玻璃辐射率测量仪来测定。中空玻璃腔体中惰性气体含量应采\n用惰性气体分析仪无损检测。 ",
+      "clean_text": "4.2.1 确定玻璃品种时,需进一步区分是钢化、半钢化或普通平板玻璃。玻璃的品种可以通\n过检测玻璃的应力情况来判别,可以采用便携式钢化玻璃鉴别仪、便携式应力分析仪等仪器\n设备作为辅助手段。中空玻璃的厚度和空气层厚度可以通过激光测厚等无损检测方法来测\n定。Low-E 玻璃可以采用便携式Low-E 玻璃鉴别仪进行鉴别。Low-E 玻璃的膜面位置及膜\n面辐射率可以采用便携式中空玻璃辐射率测量仪来测定。中空玻璃腔体中惰性气体含量应采\n用惰性气体分析仪无损检测。 ",
+      "text_sha256": "a74711ea05b5246dfb9e5744e8e84fc63da81045b315a2d3c66fce45ab05ab8f",
+      "page_from": 34,
+      "page_to": 34,
+      "book_page_from": 29,
+      "book_page_to": 29,
+      "page_spans": [
+        {
+          "page": 34,
+          "bbox": [
+            90.0,
+            564.6,
+            505.6,
+            686.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.2.3",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "根据《玻璃幕墙工程质量检验标准》JGJ/T 139 的检测内容,本规程补充了涉及到玻",
+      "raw_text": "4.2.3 根据《玻璃幕墙工程质量检验标准》JGJ/T 139 的检测内容，本规程补充了涉及到玻\n璃结构安全的检测内容。玻璃出现裂缝、缺棱掉角等缺陷不应存在。中空玻璃如出现起雾现\n象，说明其密封性能已丧失，其承载能力也受到影响，其保温性能也基本失效。中空玻璃漏\n气不光会出现起雾现象，影响视野和节能效果，对中空玻璃的承载能力也有重要的影响。在\n中空层气体密封情况下，气体的传递作用能够将一部分外荷载传递给另一片玻璃，但是当气\n体层泄漏时，中空层气体则完全丧失了传递荷载的作用，此时，中空玻璃承受荷载完全由直\n接受力的那片玻璃承担。正因为中空玻璃中空气体层在密封和泄漏状态下其承载变形性能存\n在明显差别，基于这个现象，只要给中空玻璃一面的玻璃施加一定荷载，并通过检测设备测\n量任一面玻璃的变形或中空层厚度的变化，就能达到识别中空玻璃的密封性能。玻璃幕墙的\n开启扇通常是采用硅酮结构密封胶将中空玻璃粘接在开启扇副框上，中空玻璃的外片只靠结\n构胶与中空玻璃间隔条粘接在一起，并完全暴露于空气中，如果结构胶发生老化，粘接性能\n失效，开启扇中空玻璃的外片则存在整片脱落的风险，在实际调查中很多工程都存在这种安\n全质量问题，所以，外开扇中空玻璃的安全状况应特别关注。 镀膜玻璃的镀膜质量和功能\n保留能力直接影响幕墙的保温隔热效果，一般镀膜玻璃的保质期在十年左右，必要时，可对\n其进行检测确定。 ",
+      "clean_text": "4.2.3 根据《玻璃幕墙工程质量检验标准》JGJ/T 139 的检测内容,本规程补充了涉及到玻\n璃结构安全的检测内容。玻璃出现裂缝、缺棱掉角等缺陷不应存在。中空玻璃如出现起雾现\n象,说明其密封性能已丧失,其承载能力也受到影响,其保温性能也基本失效。中空玻璃漏\n气不光会出现起雾现象,影响视野和节能效果,对中空玻璃的承载能力也有重要的影响。在\n中空层气体密封情况下,气体的传递作用能够将一部分外荷载传递给另一片玻璃,但是当气\n体层泄漏时,中空层气体则完全丧失了传递荷载的作用,此时,中空玻璃承受荷载完全由直\n接受力的那片玻璃承担。正因为中空玻璃中空气体层在密封和泄漏状态下其承载变形性能存\n在明显差别,基于这个现象,只要给中空玻璃一面的玻璃施加一定荷载,并通过检测设备测\n量任一面玻璃的变形或中空层厚度的变化,就能达到识别中空玻璃的密封性能。玻璃幕墙的\n开启扇通常是采用硅酮结构密封胶将中空玻璃粘接在开启扇副框上,中空玻璃的外片只靠结\n构胶与中空玻璃间隔条粘接在一起,并完全暴露于空气中,如果结构胶发生老化,粘接性能\n失效,开启扇中空玻璃的外片则存在整片脱落的风险,在实际调查中很多工程都存在这种安\n全质量问题,所以,外开扇中空玻璃的安全状况应特别关注。 镀膜玻璃的镀膜质量和功能\n保留能力直接影响幕墙的保温隔热效果,一般镀膜玻璃的保质期在十年左右,必要时,可对\n其进行检测确定。 ",
+      "text_sha256": "59f5ca0605ec0412edb2f225de76d1f995686cd9b9a358d716412e854e27c17f",
+      "page_from": 34,
+      "page_to": 35,
+      "book_page_from": 29,
+      "book_page_to": 30,
+      "page_spans": [
+        {
+          "page": 34,
+          "bbox": [
+            90.0,
+            696.3,
+            505.6,
+            751.2
+          ]
+        },
+        {
+          "page": 35,
+          "bbox": [
+            90.0,
+            80.6,
+            505.6,
+            334.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.2.5",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "玻璃破碎的原因很多,如室内外环境影响、玻璃镶嵌方式、热炸裂等原因。采用现有",
+      "raw_text": "4.2.5 玻璃破碎的原因很多，如室内外环境影响、玻璃镶嵌方式、热炸裂等原因。采用现有\n的技术手段尚不能完全保障玻璃的安全使用，玻璃破裂的原因也十分复杂，因此检测时可分\n析原因，较难给出准确的安全保障。发生钢化玻璃爆裂时，若委托方需要确定爆裂的原因，\n应尽可能通过技术手段进一步进行分析，查明爆裂的原因，采取措施消除隐患。计算钢化玻\n璃破裂率时，如某建筑物立面共100 块由三片玻璃复合而成的玻璃，其中一块玻璃的三片玻\n璃中的一片破裂，则该建筑物立面的爆裂率为1/300。 ",
+      "clean_text": "4.2.5 玻璃破碎的原因很多,如室内外环境影响、玻璃镶嵌方式、热炸裂等原因。采用现有\n的技术手段尚不能完全保障玻璃的安全使用,玻璃破裂的原因也十分复杂,因此检测时可分\n析原因,较难给出准确的安全保障。发生钢化玻璃爆裂时,若委托方需要确定爆裂的原因,\n应尽可能通过技术手段进一步进行分析,查明爆裂的原因,采取措施消除隐患。计算钢化玻\n璃破裂率时,如某建筑物立面共100 块由三片玻璃复合而成的玻璃,其中一块玻璃的三片玻\n璃中的一片破裂,则该建筑物立面的爆裂率为1/300。 ",
+      "text_sha256": "7d37dfbe47e9f05d2c5084a867323d56ce4cd86c439f32ed2da5b295fb8051f9",
+      "page_from": 35,
+      "page_to": 35,
+      "book_page_from": 30,
+      "book_page_to": 30,
+      "page_spans": [
+        {
+          "page": 35,
+          "bbox": [
+            90.0,
+            344.6,
+            510.2,
+            466.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.2.6",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "幕墙玻璃边界支承状况与其固有频率和玻璃本身坠落风险呈对应关系。通过振动测试",
+      "raw_text": "4.2.6 幕墙玻璃边界支承状况与其固有频率和玻璃本身坠落风险呈对应关系。通过振动测试\n技术获得幕墙玻璃的固有频率，并与幕墙玻璃处于四边简支状态下的基频进行比较，从而获\n得幕墙玻璃的坠落风险等级。 ",
+      "clean_text": "4.2.6 幕墙玻璃边界支承状况与其固有频率和玻璃本身坠落风险呈对应关系。通过振动测试\n技术获得幕墙玻璃的固有频率,并与幕墙玻璃处于四边简支状态下的基频进行比较,从而获\n得幕墙玻璃的坠落风险等级。 ",
+      "text_sha256": "7d6a5244dcb19a45fde58e925adbba5bae32c3389f54572576d8ae716d0ba4c7",
+      "page_from": 35,
+      "page_to": 35,
+      "book_page_from": 30,
+      "book_page_to": 30,
+      "page_spans": [
+        {
+          "page": 35,
+          "bbox": [
+            90.0,
+            476.6,
+            505.6,
+            532.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.3.2",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "4.3",
+      "heading": "除了《玻璃幕墙工程质量检验标准》JGJ/T 139 规定的有关检测内容,本规程补充了",
+      "raw_text": "4.3.2 除了《玻璃幕墙工程质量检验标准》JGJ/T 139 规定的有关检测内容，本规程补充了\n涉及幕墙结构安全的铝合金型材电化学腐蚀的检查要求。检查部位包括螺栓连接、与主体结\n构的连接处、避雷跨接点等处的铝合金型材。 ",
+      "clean_text": "4.3.2 除了《玻璃幕墙工程质量检验标准》JGJ/T 139 规定的有关检测内容,本规程补充了\n涉及幕墙结构安全的铝合金型材电化学腐蚀的检查要求。检查部位包括螺栓连接、与主体结\n构的连接处、避雷跨接点等处的铝合金型材。 ",
+      "text_sha256": "3d9208cf4f93e7c723db584ae9c8c313906d0c810a80fcb4fbcd72bbf9b7c3c3",
+      "page_from": 35,
+      "page_to": 35,
+      "book_page_from": 30,
+      "book_page_to": 30,
+      "page_spans": [
+        {
+          "page": 35,
+          "bbox": [
+            90.0,
+            586.4,
+            505.6,
+            642.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.3.3",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "4.3",
+      "heading": "铝合金型材通常采用6×××系列的以硅、镁为主要合金元素的铝合金型材,但6×××",
+      "raw_text": "4.3.3 铝合金型材通常采用6×××系列的以硅、镁为主要合金元素的铝合金型材，但6×××\n系列铝合金型材的状态不同，其强度差异较大。当所有铝材无出厂证明、无检验报告或无法\n说明材料品质和韦氏硬度不符合规范要求时，应截取非主要受力部位的铝合金型材，以确定\n幕墙主要受力杆件结构承载力验算时铝合金材料强度标准值。 ",
+      "clean_text": "4.3.3 铝合金型材通常采用6×××系列的以硅、镁为主要合金元素的铝合金型材,但6×××\n系列铝合金型材的状态不同,其强度差异较大。当所有铝材无出厂证明、无检验报告或无法\n说明材料品质和韦氏硬度不符合规范要求时,应截取非主要受力部位的铝合金型材,以确定\n幕墙主要受力杆件结构承载力验算时铝合金材料强度标准值。 ",
+      "text_sha256": "7e54612989e15b017f61bf531287b306f8fefbe92b8204526ece4bb570246c45",
+      "page_from": 35,
+      "page_to": 35,
+      "book_page_from": 30,
+      "book_page_to": 30,
+      "page_spans": [
+        {
+          "page": 35,
+          "bbox": [
+            90.0,
+            652.4,
+            505.6,
+            730.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.4.2",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "4.4",
+      "heading": "硅酮结构密封胶外观质量检查除了《玻璃幕墙工程质量检验标准》JGJ/T 139 规定以",
+      "raw_text": "4.4.2 硅酮结构密封胶外观质量检查除了《玻璃幕墙工程质量检验标准》JGJ/T 139 规定以\n外，增加了检查硅酮结构密封胶与粘结材料之间外观质量检查内容。 ",
+      "clean_text": "4.4.2 硅酮结构密封胶外观质量检查除了《玻璃幕墙工程质量检验标准》JGJ/T 139 规定以\n外,增加了检查硅酮结构密封胶与粘结材料之间外观质量检查内容。 ",
+      "text_sha256": "eb2f68c80a739087e72b451a843dd4dbb143d147afc2eb31dbd48295f5dafc83",
+      "page_from": 36,
+      "page_to": 36,
+      "book_page_from": 31,
+      "book_page_to": 31,
+      "page_spans": [
+        {
+          "page": 36,
+          "bbox": [
+            90.0,
+            102.3,
+            503.9,
+            136.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.4.3",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "4.4",
+      "heading": "经研究表明,随着硅酮结构密封胶的老化,其邵氏硬度会变大。因此检测硅酮结构密",
+      "raw_text": "4.4.3 经研究表明，随着硅酮结构密封胶的老化，其邵氏硬度会变大。因此检测硅酮结构密\n封胶的邵氏硬度可简捷、迅速地反映其老化情况。《建筑用硅酮结构密封胶》GB 16776 规\n定，硅酮结构密封胶的邵氏硬度指标值为20～60。但由于硅酮结构密封胶的品种很多，其\n初始邵氏硬度、硬度发展趋势不同，现有的试验数据尚不能全部反映各种硅酮结构密封胶邵\n氏硬度随时间而变化的规律，故检测单位应结合《建筑用硅酮结构密封胶》GB 16776 和玻\n璃幕墙的硅酮结构密封胶的综合情况做出判断。玻璃幕墙用密封材料主要是密封胶和密封胶\n条，应进行密封胶的外观质量检查以及密封胶条的外观质量检查。 ",
+      "clean_text": "4.4.3 经研究表明,随着硅酮结构密封胶的老化,其邵氏硬度会变大。因此检测硅酮结构密\n封胶的邵氏硬度可简捷、迅速地反映其老化情况。《建筑用硅酮结构密封胶》GB 16776 规\n定,硅酮结构密封胶的邵氏硬度指标值为20~60。但由于硅酮结构密封胶的品种很多,其\n初始邵氏硬度、硬度发展趋势不同,现有的试验数据尚不能全部反映各种硅酮结构密封胶邵\n氏硬度随时间而变化的规律,故检测单位应结合《建筑用硅酮结构密封胶》GB 16776 和玻\n璃幕墙的硅酮结构密封胶的综合情况做出判断。玻璃幕墙用密封材料主要是密封胶和密封胶\n条,应进行密封胶的外观质量检查以及密封胶条的外观质量检查。 ",
+      "text_sha256": "27bd2a07ec419578e933d01a6f8ed5ef9a0859c1b809d2f86690b5479f01e410",
+      "page_from": 36,
+      "page_to": 36,
+      "book_page_from": 31,
+      "book_page_to": 31,
+      "page_spans": [
+        {
+          "page": 36,
+          "bbox": [
+            90.0,
+            146.6,
+            505.6,
+            290.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "5.1.1",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "5.1",
+      "heading": "工程设计文件、质量保证资料(材料质保书和检测报告、隐蔽验收记录等)是既有玻",
+      "raw_text": "5.1.1 工程设计文件、质量保证资料（材料质保书和检测报告、隐蔽验收记录等）是既有玻\n璃幕墙工程检测鉴定的重要依据，检查这些技术文件可减少大量现场检查和检测工作，现场\n检测可以少量抽样复核，重点对性能可能发生退化的材料、可能出现松动滑移的节点进行检\n测。经调研发现，早期玻璃幕墙工程在工程技术文件的整理、归档方面较为欠缺。当玻璃幕\n墙工程经调查无合格的施工验收记录和施工过程质量记录时，应对幕墙结构和构造做补充检\n查或检测。如质量无明显疑问时可仅作幕墙体系的表观检查，做好记录；如有明显质量问题\n时，除检查外尚应辅以检测，检查内容按工程实际情况确定。 \n检查结构和构造与设计文件、竣工图纸以及与项目报建或设计审查时有效的国家、行业\n和地方标准的相符情况时，当该时点没有可依据的国家、行业和地方标准的，可按现行国家、\n行业和地方标准执行。 ",
+      "clean_text": "5.1.1 工程设计文件、质量保证资料(材料质保书和检测报告、隐蔽验收记录等)是既有玻\n璃幕墙工程检测鉴定的重要依据,检查这些技术文件可减少大量现场检查和检测工作,现场\n检测可以少量抽样复核,重点对性能可能发生退化的材料、可能出现松动滑移的节点进行检\n测。经调研发现,早期玻璃幕墙工程在工程技术文件的整理、归档方面较为欠缺。当玻璃幕\n墙工程经调查无合格的施工验收记录和施工过程质量记录时,应对幕墙结构和构造做补充检\n查或检测。如质量无明显疑问时可仅作幕墙体系的表观检查,做好记录;如有明显质量问题\n时,除检查外尚应辅以检测,检查内容按工程实际情况确定。 \n检查结构和构造与设计文件、竣工图纸以及与项目报建或设计审查时有效的国家、行业\n和地方标准的相符情况时,当该时点没有可依据的国家、行业和地方标准的,可按现行国家、\n行业和地方标准执行。 ",
+      "text_sha256": "ff61ee366d48e0a22ce98402f23c5e9abad6c8df37035a6963387d57b4783b55",
+      "page_from": 37,
+      "page_to": 37,
+      "book_page_from": 32,
+      "book_page_to": 32,
+      "page_spans": [
+        {
+          "page": 37,
+          "bbox": [
+            90.0,
+            146.3,
+            510.7,
+            356.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "5.1.2",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "5.1",
+      "heading": "无损检测领域中应用广泛的综合观察镜主要包括笔式反光镜、笔式深孔镜、笔式直角",
+      "raw_text": "5.1.2 无损检测领域中应用广泛的综合观察镜主要包括笔式反光镜、笔式深孔镜、笔式直角\n镜、笔式放大镜、内窥镜等带光源的观察工具。经实测应用，表面综合观察镜能较为方便地\n应用于玻璃幕墙节点、构造的检查工作中，且对待测节点构造的影响可降至最少。 ",
+      "clean_text": "5.1.2 无损检测领域中应用广泛的综合观察镜主要包括笔式反光镜、笔式深孔镜、笔式直角\n镜、笔式放大镜、内窥镜等带光源的观察工具。经实测应用,表面综合观察镜能较为方便地\n应用于玻璃幕墙节点、构造的检查工作中,且对待测节点构造的影响可降至最少。 ",
+      "text_sha256": "31ba596ab197960771d2c73eb17958c1f3762afad675d3327035812812748228",
+      "page_from": 37,
+      "page_to": 37,
+      "book_page_from": 32,
+      "book_page_to": 32,
+      "page_spans": [
+        {
+          "page": 37,
+          "bbox": [
+            90.0,
+            366.6,
+            505.6,
+            422.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "6.1.1",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "6.1",
+      "heading": "玻璃幕墙材料——玻璃、铝合金型材、钢材、硅酮结构密封胶的标准值在规范中均有",
+      "raw_text": "6.1.1 玻璃幕墙材料——玻璃、铝合金型材、钢材、硅酮结构密封胶的标准值在规范中均有\n规定，若经检查和检测，玻璃幕墙材料的品种和强度符合有关规范和设计要求，则可采用规\n范规定的设计值。 ",
+      "clean_text": "6.1.1 玻璃幕墙材料——玻璃、铝合金型材、钢材、硅酮结构密封胶的标准值在规范中均有\n规定,若经检查和检测,玻璃幕墙材料的品种和强度符合有关规范和设计要求,则可采用规\n范规定的设计值。 ",
+      "text_sha256": "86625fda6693aa99eaf73ded8929ed7fb2181127315f7ec86902aba5d3417ad8",
+      "page_from": 38,
+      "page_to": 38,
+      "book_page_from": 33,
+      "book_page_to": 33,
+      "page_spans": [
+        {
+          "page": 38,
+          "bbox": [
+            90.0,
+            124.4,
+            505.4,
+            180.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "6.1.2",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "6.1",
+      "heading": "玻璃幕墙检测鉴定应尽可能符合实际结构和构造,通过抽样检测可掌握材料偏差、施",
+      "raw_text": "6.1.2 玻璃幕墙检测鉴定应尽可能符合实际结构和构造，通过抽样检测可掌握材料偏差、施\n工偏差等因素的不利影响，如铝合金型材的壁厚普遍为负偏差，按实际截面计算比按公称面\n积计算更接近工程实际应用。 ",
+      "clean_text": "6.1.2 玻璃幕墙检测鉴定应尽可能符合实际结构和构造,通过抽样检测可掌握材料偏差、施\n工偏差等因素的不利影响,如铝合金型材的壁厚普遍为负偏差,按实际截面计算比按公称面\n积计算更接近工程实际应用。 ",
+      "text_sha256": "cb91a44ea05abcb4065d823f9e3abeb2e212632924d7704550e80f82f3aa1426",
+      "page_from": 38,
+      "page_to": 38,
+      "book_page_from": 33,
+      "book_page_to": 33,
+      "page_spans": [
+        {
+          "page": 38,
+          "bbox": [
+            90.0,
+            190.7,
+            505.6,
+            246.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "6.2.2",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "6.2",
+      "heading": "特殊形式的玻璃一般为对边支撑玻璃或点支撑玻璃,点支承玻璃通常采用四点支撑或",
+      "raw_text": "6.2.2 特殊形式的玻璃一般为对边支撑玻璃或点支撑玻璃，点支承玻璃通常采用四点支撑或\n六点支撑方式，孔边应力往往是计算时的控制应力，孔边应力决定开孔位置、孔边处理等因\n素。点支承玻璃的应力和挠度计算除按现行行业标准外，可采用有限元方法计算。试验的校\n核对于点支承玻璃的有限元计算是相当重要的。 ",
+      "clean_text": "6.2.2 特殊形式的玻璃一般为对边支撑玻璃或点支撑玻璃,点支承玻璃通常采用四点支撑或\n六点支撑方式,孔边应力往往是计算时的控制应力,孔边应力决定开孔位置、孔边处理等因\n素。点支承玻璃的应力和挠度计算除按现行行业标准外,可采用有限元方法计算。试验的校\n核对于点支承玻璃的有限元计算是相当重要的。 ",
+      "text_sha256": "0bd17d65a32db4834deabff27628da0e1bb2fc4897e989b2179751fdf893a0d4",
+      "page_from": 38,
+      "page_to": 38,
+      "book_page_from": 33,
+      "book_page_to": 33,
+      "page_spans": [
+        {
+          "page": 38,
+          "bbox": [
+            90.0,
+            300.6,
+            505.6,
+            378.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "6.3.2",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "6.3",
+      "heading": "玻璃幕墙的立柱一般按拉弯杆件设计、安装,但工程应用中某些特殊部位可能按压弯",
+      "raw_text": "6.3.2 玻璃幕墙的立柱一般按拉弯杆件设计、安装，但工程应用中某些特殊部位可能按压弯\n杆件安装，此部分立柱应进行压弯验算。 ",
+      "clean_text": "6.3.2 玻璃幕墙的立柱一般按拉弯杆件设计、安装,但工程应用中某些特殊部位可能按压弯\n杆件安装,此部分立柱应进行压弯验算。 ",
+      "text_sha256": "004253eff78d01a0ce43f27a6df0177835d8729a4b8103a95d615b71294a71cf",
+      "page_from": 38,
+      "page_to": 38,
+      "book_page_from": 33,
+      "book_page_to": 33,
+      "page_spans": [
+        {
+          "page": 38,
+          "bbox": [
+            90.0,
+            432.6,
+            505.4,
+            466.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "6.4.3",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "6.4",
+      "heading": "索杆体系按构造方式分为自平衡形式、非自平衡形式。自平衡形式是指拉索、拉杆的",
+      "raw_text": "6.4.3 索杆体系按构造方式分为自平衡形式、非自平衡形式。自平衡形式是指拉索、拉杆的\n预应力不传递到主体结构上、由索杆体系中刚性杆件平衡。非自平衡形式是指拉索、拉杆的\n预应力传递到主体结构上、由主体结构平衡。 ",
+      "clean_text": "6.4.3 索杆体系按构造方式分为自平衡形式、非自平衡形式。自平衡形式是指拉索、拉杆的\n预应力不传递到主体结构上、由索杆体系中刚性杆件平衡。非自平衡形式是指拉索、拉杆的\n预应力传递到主体结构上、由主体结构平衡。 ",
+      "text_sha256": "7c7562cb7b8f2258ea9b65714cf337c229c32f0690bfaeedf74d8798774629c1",
+      "page_from": 38,
+      "page_to": 38,
+      "book_page_from": 33,
+      "book_page_to": 33,
+      "page_spans": [
+        {
+          "page": 38,
+          "bbox": [
+            90.0,
+            630.6,
+            505.6,
+            686.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "7.2.1",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "7.2",
+      "heading": "材料的实际使用规格及耗损情况直接影有幕墙的承载能力。检测鉴定实践中发现不",
+      "raw_text": "7.2.1 材料的实际使用规格及耗损情况直接影有幕墙的承载能力。检测鉴定实践中发现不\n少的幕墙立柱、横梁材料的壁厚比设计要求的薄。这种情况就应根据检测实际壁厚进行校核\n计算或现场加载试验。检测中也发现有不少假冒伪劣硅酮结构胶出现，劣质胶使用几年，邵\n氏硬度就已接近60。 ",
+      "clean_text": "7.2.1 材料的实际使用规格及耗损情况直接影有幕墙的承载能力。检测鉴定实践中发现不\n少的幕墙立柱、横梁材料的壁厚比设计要求的薄。这种情况就应根据检测实际壁厚进行校核\n计算或现场加载试验。检测中也发现有不少假冒伪劣硅酮结构胶出现,劣质胶使用几年,邵\n氏硬度就已接近60。 ",
+      "text_sha256": "1b39de8dba7c59ea956897e174d893a32961f0b436c4651c194797e30e5631c0",
+      "page_from": 39,
+      "page_to": 39,
+      "book_page_from": 34,
+      "book_page_to": 34,
+      "page_spans": [
+        {
+          "page": 39,
+          "bbox": [
+            90.0,
+            146.6,
+            505.6,
+            224.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "7.2.2",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "7.2",
+      "heading": "在检测中发现连接构造不当的现象时有出现,构造的正确性与可靠性总是结构件正常",
+      "raw_text": "7.2.2 在检测中发现连接构造不当的现象时有出现，构造的正确性与可靠性总是结构件正常\n承载能力的最重要的保证。且构造出了严重问题(特别是连接构造)，便会直接危及结构的安\n全。因此，即使结构构件的承载力验算结果符合本规程对安全性的要求，但若构造不当，其\n造成的问题仍然可导致构件或其它连接的工作恶化，以致最终危及结构安全。因此，有必要\n设置此检查项目，对结构构造的安全性进行检查与评定。 ",
+      "clean_text": "7.2.2 在检测中发现连接构造不当的现象时有出现,构造的正确性与可靠性总是结构件正常\n承载能力的最重要的保证。且构造出了严重问题(特别是连接构造),便会直接危及结构的安\n全。因此,即使结构构件的承载力验算结果符合本规程对安全性的要求,但若构造不当,其\n造成的问题仍然可导致构件或其它连接的工作恶化,以致最终危及结构安全。因此,有必要\n设置此检查项目,对结构构造的安全性进行检查与评定。 ",
+      "text_sha256": "2c781075ec1235b4817dc1d1a32674b7d55ebf74656d2399999ca2788862c3f6",
+      "page_from": 39,
+      "page_to": 39,
+      "book_page_from": 34,
+      "book_page_to": 34,
+      "page_spans": [
+        {
+          "page": 39,
+          "bbox": [
+            90.0,
+            234.6,
+            505.6,
+            334.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "7.2.3",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "7.2",
+      "heading": "玻璃幕墙整体及局部变形超过要求时,构件和节点可能未达到极限承载能力,但往往",
+      "raw_text": "7.2.3 玻璃幕墙整体及局部变形超过要求时，构件和节点可能未达到极限承载能力，但往往\n失去了继续承载的功能，如压码、连接件的松动、滑动。 ",
+      "clean_text": "7.2.3 玻璃幕墙整体及局部变形超过要求时,构件和节点可能未达到极限承载能力,但往往\n失去了继续承载的功能,如压码、连接件的松动、滑动。 ",
+      "text_sha256": "be440e3a1d265f83a3dc0953629571a4064de8d7bf29b880c4246700d85c57e0",
+      "page_from": 39,
+      "page_to": 39,
+      "book_page_from": 34,
+      "book_page_to": 34,
+      "page_spans": [
+        {
+          "page": 39,
+          "bbox": [
+            90.0,
+            344.6,
+            505.4,
+            378.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "7.2.4",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "7.2",
+      "heading": "结构件的承载力是幕墙安全与否的主要因素。一般情况下,有正规而完整的设计文件,",
+      "raw_text": "7.2.4 结构件的承载力是幕墙安全与否的主要因素。一般情况下，有正规而完整的设计文件，\n正规的审图报告显示设计承载能力满足工程要求，且检测结果表明材料符合设计要求并无明\n显耗损、结构构造符合设计及标准要求、构件及节点变形符合规范要求，竣工后未作结构改\n动，则可认为承载能力能继续满足原使用要求，不必再次进行结构承载力验算。反之则应根\n据检测的结果技相关规范进行承载力验算。若构件构造复杂，不容易较准确的测定其截面参\n数，核算条件不具备时，可采用现场加载的方法对其进行试验，可根据试验结果及检测的具\n体情况评定幕墙的承载能力安全等级。 ",
+      "clean_text": "7.2.4 结构件的承载力是幕墙安全与否的主要因素。一般情况下,有正规而完整的设计文件,\n正规的审图报告显示设计承载能力满足工程要求,且检测结果表明材料符合设计要求并无明\n显耗损、结构构造符合设计及标准要求、构件及节点变形符合规范要求,竣工后未作结构改\n动,则可认为承载能力能继续满足原使用要求,不必再次进行结构承载力验算。反之则应根\n据检测的结果技相关规范进行承载力验算。若构件构造复杂,不容易较准确的测定其截面参\n数,核算条件不具备时,可采用现场加载的方法对其进行试验,可根据试验结果及检测的具\n体情况评定幕墙的承载能力安全等级。 ",
+      "text_sha256": "dd0f40f5d2b1c572c77502496b3cc5a11904983377f1ad113db9fe5de11fa452",
+      "page_from": 39,
+      "page_to": 39,
+      "book_page_from": 34,
+      "book_page_to": 34,
+      "page_spans": [
+        {
+          "page": 39,
+          "bbox": [
+            90.0,
+            388.7,
+            510.7,
+            532.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "7.5.1",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "7.5",
+      "heading": "~7.5.3 鉴定报告的编写要求:本规程对鉴定报告的格式不强求统一,但应包括本条",
+      "raw_text": "7.5.1~7.5.3 鉴定报告的编写要求：本规程对鉴定报告的格式不强求统一，但应包括本条\n规定的内容，以保证鉴定报告的质量。长期以来的鉴定经验表明，尽管严格的按照检测结果\n评价，但鉴定人员的结论总是与以后的维修和使用相联系，特别是C 级或接近C 级边缘的\n玻璃幕墙，其如何观察、维修、使用，在很大程度上左右着鉴定的最后结论。一般来说，鉴\n定人员对容易加固的结构其结论往往是建议保留原件；对很难修复的结构或容易更换的构\n件，其结论往往倾向于更换。这说明鉴定人员总要考虑结构的适修性问题。所谓的适修性，\n是指一种能反映玻璃幕墙适修程度与修复价值的技术与经济综合特性。对于这一特性，委托\n方尤为关注。因为玻璃幕墙的鉴定评级固然重要，但他们更需知道的是该玻璃幕墙能否修复\n和是否值得修复的问题，要求在鉴定报告中有所交代。玻璃幕墙的安全性能等级评定为B\n级、C 级或D 级时，应根据缺陷严重程度和具体情况有选择地提出措施。 ",
+      "clean_text": "7.5.1~7.5.3 鉴定报告的编写要求:本规程对鉴定报告的格式不强求统一,但应包括本条\n规定的内容,以保证鉴定报告的质量。长期以来的鉴定经验表明,尽管严格的按照检测结果\n评价,但鉴定人员的结论总是与以后的维修和使用相联系,特别是C 级或接近C 级边缘的\n玻璃幕墙,其如何观察、维修、使用,在很大程度上左右着鉴定的最后结论。一般来说,鉴\n定人员对容易加固的结构其结论往往是建议保留原件;对很难修复的结构或容易更换的构\n件,其结论往往倾向于更换。这说明鉴定人员总要考虑结构的适修性问题。所谓的适修性,\n是指一种能反映玻璃幕墙适修程度与修复价值的技术与经济综合特性。对于这一特性,委托\n方尤为关注。因为玻璃幕墙的鉴定评级固然重要,但他们更需知道的是该玻璃幕墙能否修复\n和是否值得修复的问题,要求在鉴定报告中有所交代。玻璃幕墙的安全性能等级评定为B\n级、C 级或D 级时,应根据缺陷严重程度和具体情况有选择地提出措施。 ",
+      "text_sha256": "e4257abfb9a6ccacc3a578fe949c6442ffa1a3f5703c13d59d87ea7b2e211f31",
+      "page_from": 39,
+      "page_to": 40,
+      "book_page_from": 34,
+      "book_page_to": 35,
+      "page_spans": [
+        {
+          "page": 39,
+          "bbox": [
+            90.0,
+            586.4,
+            510.2,
+            751.2
+          ]
+        },
+        {
+          "page": 40,
+          "bbox": [
+            90.0,
+            80.3,
+            498.9,
+            114.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    }
+  ],
+  "tables": [
+    {
+      "table_no": "3.1.2",
+      "title": "各分部单元对应的子单元内容",
+      "parent_clause_no": "3.1.2",
+      "part": "正文",
+      "page_from": 9,
+      "page_to": 9,
+      "headers": [
+        [
+          "分部单元",
+          "对应子单元"
+        ]
+      ],
+      "rows_json": [
+        [
+          "幕墙材料",
+          "玻璃、支承结构材料、硅酮结构密封胶、五金件及其他配件"
+        ],
+        [
+          "连接构造",
+          "预埋件与幕墙连接节点、后置埋件与幕墙连接节点、立柱与横梁等连接节点、变形缝连接节点、 点支承装置的节点、拉杆（索）结构节点、全玻璃幕墙的玻璃与吊夹具连接节点、玻璃幕墙开 启窗、玻璃幕墙顶部连接处、玻璃幕墙底部连接处、幕墙内排水构造、防火构造、防雷构造"
+        ],
+        [
+          "整体及局部变形",
+          "幕墙竖缝及墙面垂直度、幕墙平面度、竖缝直线度、横缝直线度、缝宽度差（与设计值比较）、 相邻面板接缝高低差"
+        ],
+        [
+          "结构承载力验算",
+          "结构构件、节点的承载力、构件的变形"
+        ]
+      ],
+      "markdown": "| 分部单元 | 对应子单元 |\n| --- | --- |\n| 幕墙材料 | 玻璃、支承结构材料、硅酮结构密封胶、五金件及其他配件 |\n| 连接构造 | 预埋件与幕墙连接节点、后置埋件与幕墙连接节点、立柱与横梁等连接节点、变形缝连接节点、 点支承装置的节点、拉杆（索）结构节点、全玻璃幕墙的玻璃与吊夹具连接节点、玻璃幕墙开 启窗、玻璃幕墙顶部连接处、玻璃幕墙底部连接处、幕墙内排水构造、防火构造、防雷构造 |\n| 整体及局部变形 | 幕墙竖缝及墙面垂直度、幕墙平面度、竖缝直线度、横缝直线度、缝宽度差（与设计值比较）、 相邻面板接缝高低差 |\n| 结构承载力验算 | 结构构件、节点的承载力、构件的变形 |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        111.3,
+        490.2,
+        501.2,
+        668.9
+      ],
+      "page_bboxes": {
+        "9": [
+          111.3,
+          490.2,
+          501.2,
+          668.9
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 2,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "7.1.1-1",
+      "title": "安全性鉴定评级的层次、等级划分",
+      "parent_clause_no": "7.1.1",
+      "part": "正文",
+      "page_from": 18,
+      "page_to": 18,
+      "headers": [
+        [
+          "层次",
+          "",
+          "一",
+          "二",
+          "",
+          "三"
+        ]
+      ],
+      "rows_json": [
+        [
+          "层名",
+          "",
+          "子单元",
+          "分部单元",
+          "",
+          "鉴定单元"
+        ],
+        [
+          "安全性 鉴定",
+          "等级",
+          "au、bu、cu、du",
+          "Au、Bu、Cu、Du",
+          "",
+          "A、B、C、D"
+        ],
+        [
+          "",
+          "幕墙材料",
+          "按表7.2.1 评定单个子单 元等级",
+          "子单元集评 级",
+          "幕墙材料分部单元评 级",
+          "鉴定单元安全性评 级"
+        ],
+        [
+          "",
+          "连接构造",
+          "按表7.2.2 评定单个子单 元等级",
+          "子单元集评 级",
+          "连接构造分部单元评 级",
+          ""
+        ],
+        [
+          "",
+          "整体及局部变形",
+          "按表7.2.3 评定单个子单 元等级",
+          "子单元集评 级",
+          "整体及局部变形分部 单元评级",
+          ""
+        ],
+        [
+          "",
+          "结构承载力验算",
+          "按表7.2.4 评定单个子单 元等级",
+          "结构承载力验算分部单元评级",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| 层次 |  | 一 | 二 |  | 三 |\n| --- | --- | --- | --- | --- | --- |\n| 层名 |  | 子单元 | 分部单元 |  | 鉴定单元 |\n| 安全性 鉴定 | 等级 | au、bu、cu、du | Au、Bu、Cu、Du |  | A、B、C、D |\n|  | 幕墙材料 | 按表7.2.1 评定单个子单 元等级 | 子单元集评 级 | 幕墙材料分部单元评 级 | 鉴定单元安全性评 级 |\n|  | 连接构造 | 按表7.2.2 评定单个子单 元等级 | 子单元集评 级 | 连接构造分部单元评 级 |  |\n|  | 整体及局部变形 | 按表7.2.3 评定单个子单 元等级 | 子单元集评 级 | 整体及局部变形分部 单元评级 |  |\n|  | 结构承载力验算 | 按表7.2.4 评定单个子单 元等级 | 结构承载力验算分部单元评级 |  |  |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        97.0,
+        307.8,
+        494.1,
+        526.3
+      ],
+      "page_bboxes": {
+        "18": [
+          97.0,
+          307.8,
+          494.1,
+          526.3
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 6,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "7.1.1-2",
+      "title": "既有玻璃幕墙安全性鉴定评级标准和处理要求",
+      "parent_clause_no": "7.1.1",
+      "part": "正文",
+      "page_from": 18,
+      "page_to": 19,
+      "headers": [
+        [
+          "鉴定评级",
+          "分 级 标 准",
+          "",
+          "处理要求"
+        ]
+      ],
+      "rows_json": [
+        [
+          "子单元鉴定评 级",
+          "au",
+          "安全性符合本规程对au 级的要求， 不影响玻璃幕墙的继续使用",
+          "不必采取措施"
+        ],
+        [
+          "",
+          "bu",
+          "安全性略低于本规程对级 au 的要求，尚不显著影响玻璃幕墙的 继续使用",
+          "可不采取措施"
+        ],
+        [
+          "",
+          "cu",
+          "安全性不符合本规程对au 级的要求， 显著影响玻璃幕墙的继续 使用",
+          "应采取措施"
+        ],
+        [
+          "",
+          "du",
+          "安全性极不符合本规程对au 级的要求， 严重影响玻璃幕墙的继 续使用",
+          "应及时或立即采取措 施"
+        ],
+        [
+          "",
+          "、设备状",
+          "况，现场检查与检测；如有必要应补充检测；",
+          ""
+        ],
+        [
+          "",
+          "核或结构 、出具安",
+          "承载力验算； 全性鉴定报告，提出处理意见。",
+          ""
+        ],
+        [
+          "",
+          "璃幕墙的",
+          "初始调查、现场查勘应包括工程概况、技术资料",
+          "、工程质量保证资"
+        ],
+        [
+          ".2.3 应根据 测内容、方 .3.1 既有玻 .3.2 抽样部",
+          "委托方提",
+          "供的各种资料和调查情况，确定检查、检测方案",
+          "，方案应包括检"
+        ],
+        [
+          "",
+          "法和进度",
+          "等。",
+          ""
+        ],
+        [
+          "",
+          "璃幕墙外",
+          "3.3 检查、检测抽样规定 观质量检查，应在检测鉴定抽样开始前进行，且",
+          "应为全数检查。"
+        ],
+        [
+          "",
+          "位应符合",
+          "下列规定：",
+          ""
+        ]
+      ],
+      "markdown": "| 鉴定评级 | 分 级 标 准 |  | 处理要求 |\n| --- | --- | --- | --- |\n| 子单元鉴定评 级 | au | 安全性符合本规程对au 级的要求， 不影响玻璃幕墙的继续使用 | 不必采取措施 |\n|  | bu | 安全性略低于本规程对级 au 的要求，尚不显著影响玻璃幕墙的 继续使用 | 可不采取措施 |\n|  | cu | 安全性不符合本规程对au 级的要求， 显著影响玻璃幕墙的继续 使用 | 应采取措施 |\n|  | du | 安全性极不符合本规程对au 级的要求， 严重影响玻璃幕墙的继 续使用 | 应及时或立即采取措 施 |\n|  | 、设备状 | 况，现场检查与检测；如有必要应补充检测； |  |\n|  | 核或结构 、出具安 | 承载力验算； 全性鉴定报告，提出处理意见。 |  |\n|  | 璃幕墙的 | 初始调查、现场查勘应包括工程概况、技术资料 | 、工程质量保证资 |\n| .2.3 应根据 测内容、方 .3.1 既有玻 .3.2 抽样部 | 委托方提 | 供的各种资料和调查情况，确定检查、检测方案 | ，方案应包括检 |\n|  | 法和进度 | 等。 |  |\n|  | 璃幕墙外 | 3.3 检查、检测抽样规定 观质量检查，应在检测鉴定抽样开始前进行，且 | 应为全数检查。 |\n|  | 位应符合 | 下列规定： |  |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        97.0,
+        570.7,
+        494.1,
+        755.2
+      ],
+      "page_bboxes": {
+        "18": [
+          97.0,
+          570.7,
+          494.1,
+          755.2
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [
+        19
+      ],
+      "column_count": 4,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "7.2.1",
+      "title": "幕墙材料各子单元的安全性等级评定",
+      "parent_clause_no": "7.2.1",
+      "part": "正文",
+      "page_from": 19,
+      "page_to": 19,
+      "headers": [
+        [
+          "子单元",
+          "au 级",
+          "bu 级",
+          "cu 级",
+          "du 级"
+        ]
+      ],
+      "rows_json": [
+        [
+          "玻璃",
+          "1 玻璃厚度及品种符 合设计要求； 2 玻璃为安全玻璃； 3 玻璃质量满足本标 准的相关要求。",
+          "1 玻璃厚度及品种符 合设计要求； 2 玻璃为安全玻璃； 3 玻璃质量不满足本 标准的相关要求，但 不影响使用。",
+          "1 玻璃厚度或品种不符合设 计要求，但经核算可满足本 工程使用要求； 2 玻璃不是安全玻璃； 3 玻璃有裂纹、爆边等缺陷。",
+          "1 玻璃厚度经核算不满足 本工程使用要求； 2 玻璃不是安全玻璃； 3 玻璃存在较多破损。"
+        ],
+        [
+          "支承结 构材料",
+          "1 规格符合设计要 求； 2 壁厚符合构造要 求； 3 表面涂层完好，基 本无缺陷。 4 支承结构材料质量",
+          "1 规格符合设计要求； 2 壁厚符合构造要 求； 3 表面涂层有一定缺 陷或锈蚀。 4 支承结构材料质量 不满足本标准的相关",
+          "1 规格不符合设计要求，但 经核算可满足本工程使用要 求； 2 壁厚不符合构造要求，但 经核算可满足本工程使用要 求； 3 表面涂层有一定缺陷或较",
+          "1 规格不符合设计要求，经 核算不满足使用要求； 2 壁厚不符合构造要求； 经核算不满足本工程使用 要求； 3 表面涂层有严重缺陷或 严重锈蚀。"
+        ]
+      ],
+      "markdown": "| 子单元 | au 级 | bu 级 | cu 级 | du 级 |\n| --- | --- | --- | --- | --- |\n| 玻璃 | 1 玻璃厚度及品种符 合设计要求； 2 玻璃为安全玻璃； 3 玻璃质量满足本标 准的相关要求。 | 1 玻璃厚度及品种符 合设计要求； 2 玻璃为安全玻璃； 3 玻璃质量不满足本 标准的相关要求，但 不影响使用。 | 1 玻璃厚度或品种不符合设 计要求，但经核算可满足本 工程使用要求； 2 玻璃不是安全玻璃； 3 玻璃有裂纹、爆边等缺陷。 | 1 玻璃厚度经核算不满足 本工程使用要求； 2 玻璃不是安全玻璃； 3 玻璃存在较多破损。 |\n| 支承结 构材料 | 1 规格符合设计要 求； 2 壁厚符合构造要 求； 3 表面涂层完好，基 本无缺陷。 4 支承结构材料质量 | 1 规格符合设计要求； 2 壁厚符合构造要 求； 3 表面涂层有一定缺 陷或锈蚀。 4 支承结构材料质量 不满足本标准的相关 | 1 规格不符合设计要求，但 经核算可满足本工程使用要 求； 2 壁厚不符合构造要求，但 经核算可满足本工程使用要 求； 3 表面涂层有一定缺陷或较 | 1 规格不符合设计要求，经 核算不满足使用要求； 2 壁厚不符合构造要求； 经核算不满足本工程使用 要求； 3 表面涂层有严重缺陷或 严重锈蚀。 |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        97.0,
+        545.0,
+        494.1,
+        765.0
+      ],
+      "page_bboxes": {
+        "19": [
+          97.0,
+          545.0,
+          494.1,
+          765.0
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 5,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "7.2.2",
+      "title": "连接构造各子单元的安全性等级评定",
+      "parent_clause_no": "7.2.2",
+      "part": "正文",
+      "page_from": 20,
+      "page_to": 20,
+      "headers": [
+        [
+          "子单元",
+          "au 级",
+          "bu 级",
+          "cu 级",
+          "du 级"
+        ]
+      ],
+      "rows_json": [
+        [
+          "预埋件与幕墙连接节点",
+          "符合本标准的 规定。",
+          "基本符合本标准 的规定，局部螺栓 连接无防脱防滑 措施。",
+          "连接件、绝缘皮、紧固件 的规格、数量基本符合本 标准的要求，预埋件有松 动现象，连接件与立柱连 接不牢固。",
+          "连接件、绝缘皮、紧固件 的规格、数量不符合本标 准的要求，预埋件严重松 动甚至松脱，连接件与立 柱连接不可靠。"
+        ],
+        [
+          "后置埋件与幕墙连接节 点",
+          "符合本标准的 规定。",
+          "基本符合本标准 的规定，局部锚栓 连接无防滑措施。",
+          "锚栓的类型、规格、数量、 布置位置基本符合本标准 的规定。后置埋件不牢靠， 套管存在外露现象。",
+          "锚栓的类型、规格、数量、 布置位置不符合本标准 的规定。后置埋件严重不 牢靠，套管存在严重外露 现象。"
+        ],
+        [
+          "立柱与横梁等连接节点",
+          "符合本标准的 规定。",
+          "基本符合本标准 的规定，局部连接 无防松脱措施。",
+          "立柱、横梁连接有松动现 象，部分连接处未设置橡 胶垫片或未使用密封胶进 行密封。",
+          "立柱、横梁连接严重松 动、芯管材质与规格、螺 栓数量不符合本标准的 规定。"
+        ],
+        [
+          "变形缝连接节点",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "点支承装置的节点",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4 确认 5 计算 6 分析 .2.2 既 修记录 .2.3 应 测内容",
+          "仪器、设备状况 书复核或结构承 论证、出具安全 有玻璃幕墙的初始 等。 根据委托方提供的 、方法和进度等。",
+          "，现场检查与检测 载力验算； 性鉴定报告，提出 调查、现场查勘应 各种资料和调查情",
+          "；如有必要应补充检测 处理意见。 包括工程概况、技术资 况，确定检查、检测",
+          "； 料、工程质量保证资 方案，方案应包括检"
+        ],
+        [
+          ".3.1 既 .3.2 抽",
+          "有玻璃幕墙外观质 样部位应符合下列",
+          "3.3 检查、 量检查，应在检测 规定：",
+          "检测抽样规定 鉴定抽样开始前进行",
+          "，且应为全数检查。"
+        ]
+      ],
+      "markdown": "| 子单元 | au 级 | bu 级 | cu 级 | du 级 |\n| --- | --- | --- | --- | --- |\n| 预埋件与幕墙连接节点 | 符合本标准的 规定。 | 基本符合本标准 的规定，局部螺栓 连接无防脱防滑 措施。 | 连接件、绝缘皮、紧固件 的规格、数量基本符合本 标准的要求，预埋件有松 动现象，连接件与立柱连 接不牢固。 | 连接件、绝缘皮、紧固件 的规格、数量不符合本标 准的要求，预埋件严重松 动甚至松脱，连接件与立 柱连接不可靠。 |\n| 后置埋件与幕墙连接节 点 | 符合本标准的 规定。 | 基本符合本标准 的规定，局部锚栓 连接无防滑措施。 | 锚栓的类型、规格、数量、 布置位置基本符合本标准 的规定。后置埋件不牢靠， 套管存在外露现象。 | 锚栓的类型、规格、数量、 布置位置不符合本标准 的规定。后置埋件严重不 牢靠，套管存在严重外露 现象。 |\n| 立柱与横梁等连接节点 | 符合本标准的 规定。 | 基本符合本标准 的规定，局部连接 无防松脱措施。 | 立柱、横梁连接有松动现 象，部分连接处未设置橡 胶垫片或未使用密封胶进 行密封。 | 立柱、横梁连接严重松 动、芯管材质与规格、螺 栓数量不符合本标准的 规定。 |\n| 变形缝连接节点 |  |  |  |  |\n| 点支承装置的节点 |  |  |  |  |\n| 4 确认 5 计算 6 分析 .2.2 既 修记录 .2.3 应 测内容 | 仪器、设备状况 书复核或结构承 论证、出具安全 有玻璃幕墙的初始 等。 根据委托方提供的 、方法和进度等。 | ，现场检查与检测 载力验算； 性鉴定报告，提出 调查、现场查勘应 各种资料和调查情 | ；如有必要应补充检测 处理意见。 包括工程概况、技术资 况，确定检查、检测 | ； 料、工程质量保证资 方案，方案应包括检 |\n| .3.1 既 .3.2 抽 | 有玻璃幕墙外观质 样部位应符合下列 | 3.3 检查、 量检查，应在检测 规定： | 检测抽样规定 鉴定抽样开始前进行 | ，且应为全数检查。 |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        97.0,
+        458.7,
+        501.2,
+        750.2
+      ],
+      "page_bboxes": {
+        "20": [
+          97.0,
+          458.7,
+          501.2,
+          750.2
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 5,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "7.2.3",
+      "title": "整体及局部变形各子单元的安全性等级评定",
+      "parent_clause_no": "7.2.3",
+      "part": "正文",
+      "page_from": 21,
+      "page_to": 21,
+      "headers": [
+        [
+          "子单元",
+          "au 级",
+          "bu 级",
+          "cu 级",
+          "du 级"
+        ]
+      ],
+      "rows_json": [
+        [
+          "幕墙竖缝及墙面垂 直度",
+          "实测偏差值在《建筑幕 墙》GB/T 21086 规定的 最大偏差值的0.9 倍以 内。",
+          "实测偏差符合 《建筑幕墙》 GB/T 21086 的规 定。",
+          "实测偏差值超过《建 筑幕墙》GB/T 21086 的规定，但局部维修 后可满足要求。",
+          "实测偏差值超过《建筑幕 墙》GB/T 21086 规定的最 大偏差值，适修性差。"
+        ],
+        [
+          "幕墙平面度",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "竖缝直线度",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "横缝直线度",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "缝宽度差（与设计值 比较）",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "相邻面板接缝高低 差",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| 子单元 | au 级 | bu 级 | cu 级 | du 级 |\n| --- | --- | --- | --- | --- |\n| 幕墙竖缝及墙面垂 直度 | 实测偏差值在《建筑幕 墙》GB/T 21086 规定的 最大偏差值的0.9 倍以 内。 | 实测偏差符合 《建筑幕墙》 GB/T 21086 的规 定。 | 实测偏差值超过《建 筑幕墙》GB/T 21086 的规定，但局部维修 后可满足要求。 | 实测偏差值超过《建筑幕 墙》GB/T 21086 规定的最 大偏差值，适修性差。 |\n| 幕墙平面度 |  |  |  |  |\n| 竖缝直线度 |  |  |  |  |\n| 横缝直线度 |  |  |  |  |\n| 缝宽度差（与设计值 比较） |  |  |  |  |\n| 相邻面板接缝高低 差 |  |  |  |  |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        97.0,
+        307.4,
+        501.1,
+        486.7
+      ],
+      "page_bboxes": {
+        "21": [
+          97.0,
+          307.4,
+          501.1,
+          486.7
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 5,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "7.2.4",
+      "title": "结构承载力验算各子单元的安全性等级评定",
+      "parent_clause_no": "7.2.4",
+      "part": "正文",
+      "page_from": 21,
+      "page_to": 21,
+      "headers": [
+        [
+          "子单元",
+          "au 级",
+          "bu 级",
+          "cu 级",
+          "du 级"
+        ]
+      ],
+      "rows_json": [
+        [
+          "结构构件、节点的 承载力",
+          "f/σ≥1.00",
+          "0.90≤f/σ<1.00",
+          "0.85≤f/σ<0.90",
+          "f/σ<0.85"
+        ],
+        [
+          "构件的变形",
+          "df, lim/df ≥0.95",
+          "0.90≤df, lim/df <0.95",
+          "0.85≤df, lim/df <0.90",
+          "df, lim/df <0.85"
+        ],
+        [
+          "3 制订检查、检",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4 确认仪器、设",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "5 计算书复核或",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "6 分析论证、出",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          ".2.2 既有玻璃幕墙",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "修记录等。 .2.3 应根据委托方",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "测内容、方法和进",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| 子单元 | au 级 | bu 级 | cu 级 | du 级 |\n| --- | --- | --- | --- | --- |\n| 结构构件、节点的 承载力 | f/σ≥1.00 | 0.90≤f/σ<1.00 | 0.85≤f/σ<0.90 | f/σ<0.85 |\n| 构件的变形 | df, lim/df ≥0.95 | 0.90≤df, lim/df <0.95 | 0.85≤df, lim/df <0.90 | df, lim/df <0.85 |\n| 3 制订检查、检 |  |  |  |  |\n| 4 确认仪器、设 |  |  |  |  |\n| 5 计算书复核或 |  |  |  |  |\n| 6 分析论证、出 |  |  |  |  |\n| .2.2 既有玻璃幕墙 |  |  |  |  |\n| 修记录等。 .2.3 应根据委托方 |  |  |  |  |\n| 测内容、方法和进 |  |  |  |  |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        97.0,
+        531.2,
+        494.1,
+        612.1
+      ],
+      "page_bboxes": {
+        "21": [
+          97.0,
+          531.2,
+          494.1,
+          612.1
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 5,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "7.3.1",
+      "title": "各子单元集安全性等级的评定",
+      "parent_clause_no": "7.3.1",
+      "part": "正文",
+      "page_from": 22,
+      "page_to": 22,
+      "headers": [
+        [
+          "等级",
+          "子单元"
+        ]
+      ],
+      "rows_json": [
+        [
+          "Au",
+          "该子单元集中，不含cu 级和du 级，可含bu 级，但含量不多于25％。"
+        ],
+        [
+          "Bu",
+          "该子单元集中，不含du 级；可含cu级，但含量不应多于15％。"
+        ],
+        [
+          "Cu",
+          "该子单元集中，可含cu级和du 级；若仅含cu 级，其含量不应多于40%；若仅含du 级，其含量不应 多于10%；若同时含有cu级和du 级，cu 级含量不应多于25%；du 级含量不应多于3%。"
+        ],
+        [
+          "Du",
+          "该子单元集中，cu 级或du 级含量多于Cu 级的规定数。"
+        ]
+      ],
+      "markdown": "| 等级 | 子单元 |\n| --- | --- |\n| Au | 该子单元集中，不含cu 级和du 级，可含bu 级，但含量不多于25％。 |\n| Bu | 该子单元集中，不含du 级；可含cu级，但含量不应多于15％。 |\n| Cu | 该子单元集中，可含cu级和du 级；若仅含cu 级，其含量不应多于40%；若仅含du 级，其含量不应 多于10%；若同时含有cu级和du 级，cu 级含量不应多于25%；du 级含量不应多于3%。 |\n| Du | 该子单元集中，cu 级或du 级含量多于Cu 级的规定数。 |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        104.1,
+        94.2,
+        494.1,
+        278.7
+      ],
+      "page_bboxes": {
+        "22": [
+          104.1,
+          94.2,
+          494.1,
+          278.7
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 2,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "7.4.2",
+      "title": "玻璃幕墙鉴定单元安全性能等级的综合评定",
+      "parent_clause_no": "7.4.2",
+      "part": "正文",
+      "page_from": 22,
+      "page_to": 22,
+      "headers": [
+        [
+          "等级",
+          "分级标准",
+          "分部单元安全等级"
+        ]
+      ],
+      "rows_json": [
+        [
+          "A 级",
+          "安全性能符合要求，不影响玻璃幕墙的继续使 用",
+          "结构承载力验算分部单元、幕墙材料分部 单元、连接构造分部单元为Au 级，整体及 局部变形分部单元不低于Bu 级"
+        ],
+        [
+          "B 级",
+          "安全性能略低，尚不显著影响玻璃幕墙的继续 使用",
+          "分部单元不低于Bu 级"
+        ],
+        [
+          "C 级",
+          "安全性能不足，已显著影响玻璃幕墙的继续使 用",
+          "任一分部单元为Cu 级"
+        ],
+        [
+          "D 级",
+          "安全性能严重不符合要求，已严重影响玻璃幕 墙的继续使用",
+          "任一分部单元为Du 级"
+        ]
+      ],
+      "markdown": "| 等级 | 分级标准 | 分部单元安全等级 |\n| --- | --- | --- |\n| A 级 | 安全性能符合要求，不影响玻璃幕墙的继续使 用 | 结构承载力验算分部单元、幕墙材料分部 单元、连接构造分部单元为Au 级，整体及 局部变形分部单元不低于Bu 级 |\n| B 级 | 安全性能略低，尚不显著影响玻璃幕墙的继续 使用 | 分部单元不低于Bu 级 |\n| C 级 | 安全性能不足，已显著影响玻璃幕墙的继续使 用 | 任一分部单元为Cu 级 |\n| D 级 | 安全性能严重不符合要求，已严重影响玻璃幕 墙的继续使用 | 任一分部单元为Du 级 |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        104.1,
+        492.6,
+        494.1,
+        653.4
+      ],
+      "page_bboxes": {
+        "22": [
+          104.1,
+          492.6,
+          494.1,
+          653.4
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 3,
+      "has_note_marker": false
+    }
+  ],
+  "terms": [
+    {
+      "clause_no": "2.1.1",
+      "term": "既有玻璃幕墙",
+      "definition": "2.1.1 既有玻璃幕墙  existing glass curtain wall \n已竣工验收或投入使用的玻璃幕墙。 ",
+      "page_from": 7
+    },
+    {
+      "clause_no": "2.1.2",
+      "term": "框支承玻璃幕墙",
+      "definition": "2.1.2 框支承玻璃幕墙  frame supported glass curtain wall \n玻璃面板周边由金属框架支承的玻璃幕墙。 ",
+      "page_from": 7
+    },
+    {
+      "clause_no": "2.1.3",
+      "term": "点支承玻璃幕墙",
+      "definition": "2.1.3 点支承玻璃幕墙  point-supported glass curtain wall \n由玻璃面板、点支承装置和支承结构构成的玻璃幕墙。 ",
+      "page_from": 7
+    },
+    {
+      "clause_no": "2.1.4",
+      "term": "全玻幕墙",
+      "definition": "2.1.4 全玻幕墙  full glass curtain wall \n由玻璃肋和玻璃面板构成的玻璃幕墙。 ",
+      "page_from": 7
+    },
+    {
+      "clause_no": "2.1.5",
+      "term": "杆件体系",
+      "definition": "2.1.5 杆件体系  rigid component system \n点支承玻璃幕墙由刚性构件组成的支承结构体系。 ",
+      "page_from": 7
+    },
+    {
+      "clause_no": "2.1.6",
+      "term": "索杆体系",
+      "definition": "2.1.6 索杆体系  cable and rigid component system       \n点支承玻璃幕墙由拉索、拉杆和刚性构件组成的支承结构体系。 ",
+      "page_from": 7
+    },
+    {
+      "clause_no": "2.1.7",
+      "term": "安全性鉴定",
+      "definition": "2.1.7 安全性鉴定  safety appraisal \n对使用过程中的玻璃幕墙,采用检查、检测与计算,并按子单元、分部单元、鉴定单元\n三个层次进行的安全性能鉴定评级。 ",
+      "page_from": 7
+    },
+    {
+      "clause_no": "2.1.8",
+      "term": "鉴定单元",
+      "definition": "2.1.8 鉴定单元  appraisal system \n根据玻璃幕墙的结构和工艺特点及幕墙工程规模,将其划分为若干个可以独立进行鉴定\n的范围。 ",
+      "page_from": 7
+    },
+    {
+      "clause_no": "2.1.9",
+      "term": "分部单元",
+      "definition": "2.1.9 分部单元  parcel system \n在确定的鉴定单元内,按影响玻璃幕墙安全性的主要因素,将鉴定单元划分为若干个\n可以独立鉴定的内容。 ",
+      "page_from": 7
+    },
+    {
+      "clause_no": "2.1.10",
+      "term": "子单元",
+      "definition": "2.1.10 子单元  sub-system \n分部单元中所包括的各种检查、检测内容。 ",
+      "page_from": 7
+    },
+    {
+      "clause_no": "2.1.11",
+      "term": "子单元集",
+      "definition": "2.1.11 子单元集  assembly of sub-system \n同类子单元的集合。 ",
+      "page_from": 7
+    }
+  ],
+  "referenced_standards": [],
+  "formulas": [],
+  "toc": {
+    "pages": [
+      4,
+      5
+    ],
+    "entries": [
+      {
+        "level": "chapter",
+        "id": "1",
+        "title": "总则",
+        "book_page": 1,
+        "physical_page": 4
+      },
+      {
+        "level": "chapter",
+        "id": "2",
+        "title": "术语和符号",
+        "book_page": 2,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "2.1",
+        "title": "术语",
+        "book_page": 2,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "2.2",
+        "title": "符号",
+        "book_page": 2,
+        "physical_page": 4
+      },
+      {
+        "level": "chapter",
+        "id": "3",
+        "title": "基本规定",
+        "book_page": 4,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "3.1",
+        "title": "一般规定",
+        "book_page": 4,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "3.2",
+        "title": "安全性鉴定基本程序",
+        "book_page": 4,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "3.3",
+        "title": "检测鉴定抽样规定",
+        "book_page": 5,
+        "physical_page": 4
+      },
+      {
+        "level": "chapter",
+        "id": "4",
+        "title": "幕墙材料检查、检测",
+        "book_page": 6,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "4.1",
+        "title": "一般规定",
+        "book_page": 6,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "4.2",
+        "title": "玻璃",
+        "book_page": 6,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "4.3",
+        "title": "支承结构材料",
+        "book_page": 7,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "4.4",
+        "title": "硅酮结构密封胶",
+        "book_page": 7,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "4.5",
+        "title": "五金件及其他配件",
+        "book_page": 8,
+        "physical_page": 4
+      },
+      {
+        "level": "chapter",
+        "id": "5",
+        "title": "连接构造、整体及局部变形检查、检测",
+        "book_page": 9,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "5.1",
+        "title": "一般规定",
+        "book_page": 9,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "5.2",
+        "title": "连接构造检查、检测",
+        "book_page": 9,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "5.3",
+        "title": "整体及局部变形检查、检测",
+        "book_page": 10,
+        "physical_page": 4
+      },
+      {
+        "level": "chapter",
+        "id": "6",
+        "title": "结构承载力验算",
+        "book_page": 11,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "6.1",
+        "title": "一般规定",
+        "book_page": 11,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "6.2",
+        "title": "玻璃",
+        "book_page": 11,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "6.3",
+        "title": "框支撑玻璃幕墙支承结构",
+        "book_page": 11,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "6.4",
+        "title": "点支承玻璃幕墙支承结构",
+        "book_page": 11,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "6.5",
+        "title": "全玻幕墙支承结构",
+        "book_page": 12,
+        "physical_page": 4
+      },
+      {
+        "level": "chapter",
+        "id": "7",
+        "title": "鉴定评级及鉴定报告",
+        "book_page": 13,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "7.1",
+        "title": "鉴定评级规则",
+        "book_page": 13,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "7.2",
+        "title": "子单元的安全性评级",
+        "book_page": 14,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "7.3",
+        "title": "分部单元的安全性评级",
+        "book_page": 16,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "7.4",
+        "title": "鉴定单元的安全性评级",
+        "book_page": 17,
+        "physical_page": 4
+      },
+      {
+        "level": "section",
+        "id": "7.5",
+        "title": "鉴定报告",
+        "book_page": 17,
+        "physical_page": 4
+      },
+      {
+        "level": "appendix",
+        "id": "A",
+        "title": "既有玻璃幕墙面板坠落风险排查法 振动测试法",
+        "book_page": 19,
+        "physical_page": 4
+      }
+    ]
+  },
+  "preamble": [
+    {
+      "part": "正文",
+      "page": 7,
+      "text": "au、bu、cu、du——玻璃幕墙子单元的鉴定等级;"
+    },
+    {
+      "part": "正文",
+      "page": 8,
+      "text": "Au、Bu、Cu、Du——玻璃幕墙分部单元的鉴定等级;"
+    },
+    {
+      "part": "正文",
+      "page": 8,
+      "text": "A、B、C、D——玻璃幕墙鉴定单元的鉴定等级;"
+    },
+    {
+      "part": "正文",
+      "page": 8,
+      "text": "σ——荷载作用产生的构件截面最大应力设计值;"
+    },
+    {
+      "part": "正文",
+      "page": 8,
+      "text": "f——构件材料强度设计值;"
+    },
+    {
+      "part": "正文",
+      "page": 8,
+      "text": "df, lim——构件挠度限值;"
+    },
+    {
+      "part": "正文",
+      "page": 8,
+      "text": "df——构件在风荷载标准值或永久荷载标准值作用下产生的挠度值。"
+    },
+    {
+      "part": "条文说明",
+      "page": 38,
+      "text": "6.4.1、6.4.2 近年来,点支承玻璃幕墙在大型公用建筑中应用越来越广泛,点支承玻璃幕"
+    },
+    {
+      "part": "条文说明",
+      "page": 38,
+      "text": "墙的支承结构主要分为杆件体系(刚性体系)、索杆体系(柔性体系)二类,现行国家、行"
+    },
+    {
+      "part": "条文说明",
+      "page": 38,
+      "text": "业标准中杆件体系的计算较为成熟,点支承玻璃幕墙中的相关计算内容应遵照执行相关国"
+    },
+    {
+      "part": "条文说明",
+      "page": 38,
+      "text": "家、行业标准。点支承玻璃幕墙的索杆体系计算理论、标准尚不齐全。本条文仅对索杆体系"
+    },
+    {
+      "part": "条文说明",
+      "page": 38,
+      "text": "的计算内容作了原则性的规定。"
+    }
+  ],
+  "partial_revision": null
+}

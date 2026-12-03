@@ -1,0 +1,2604 @@
+{
+  "metadata": {
+    "edition_id": "城住字〔84〕第678号",
+    "standard_code": null,
+    "name_zh": "房屋完损等级评定标准",
+    "version": null,
+    "status": "unknown",
+    "source_pdf": "data/standards/pdfs/城住字〔84〕第678号_房屋完损等级评定标准.pdf",
+    "source_pdf_sha256": "2f8ea48e6abebd4e09a17e1a95318a70a9bf601c30e2310b7760c95da7ff9d44",
+    "page_count": 9,
+    "doc_type": "engineering_standard",
+    "extractor_version": "v2.0.0",
+    "ocr_engine_version": "tesseract 5.5.2",
+    "publish_date": null,
+    "implement_date": null,
+    "part_boundaries": {
+      "body_start_page": 1,
+      "explanation_start_page": null,
+      "explanation_source": null,
+      "drafting_note_start_page": null,
+      "explanation_body_start_page": null
+    },
+    "toc_pages": []
+  },
+  "chapters": [],
+  "appendices": [],
+  "clauses": [
+    {
+      "clause_no": "3.1.1.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "楼地面:",
+      "raw_text": "3.1.1.5楼地面：\na.整体面层平整完好，无空鼓、裂缝、起砂；\nb.木楼地面平整坚固，无腐朽、下沉，无较多磨损和稀缝；\nc.砖、混凝土块料面层平整，无碎裂；\nd.灰土地面平整完好。",
+      "clean_text": "3.1.1.5楼地面:\na.整体面层平整完好,无空鼓、裂缝、起砂;\nb.木楼地面平整坚固,无腐朽、下沉,无较多磨损和稀缝;\nc.砖、混凝土块料面层平整,无碎裂;\nd.灰土地面平整完好。",
+      "text_sha256": "8746b0b737cc4b7e46e4c7930ac95b1f4f73c97744374b41554ad411844e33e8",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            55.5,
+            404.7,
+            178.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "装修部分:",
+      "raw_text": "3.1.2装修部分：",
+      "clean_text": "3.1.2装修部分:",
+      "text_sha256": "f6bc90893c8865e312a1ba273870fb0d0c149af4d4369f66c6d09b1f5fbc3db4",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            187.5,
+            177.9,
+            204.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "门窗:完整无损,开关灵活,玻璃、五金齐全,纱窗完整,油漆完好(允许",
+      "raw_text": "3.1.2.1门窗：完整无损，开关灵活，玻璃、五金齐全，纱窗完整，油漆完好(允许\n有个别钢门、窗轻度锈蚀，其他结构房屋无油漆要求)。",
+      "clean_text": "3.1.2.1门窗:完整无损,开关灵活,玻璃、五金齐全,纱窗完整,油漆完好(允许\n有个别钢门、窗轻度锈蚀,其他结构房屋无油漆要求)。",
+      "text_sha256": "d6941f543e51776af363cb1c4a1c0573b597566c497cbc75588f41fac5c80c50",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            213.8,
+            516.2,
+            251.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "外抹灰:完整牢固,无空鼓、剥落、破损和裂缝(风裂除外),勾缝砂浆密",
+      "raw_text": "3.1.2.2外抹灰：完整牢固，无空鼓、剥落、破损和裂缝(风裂除外),勾缝砂浆密\n实。\n其他结构房屋以完整无破损为标准。",
+      "clean_text": "3.1.2.2外抹灰:完整牢固,无空鼓、剥落、破损和裂缝(风裂除外),勾缝砂浆密\n实。\n其他结构房屋以完整无破损为标准。",
+      "text_sha256": "376cc23bba90db69261141d4d203ebb10a77fc706ce9a19ffb801914330f54de",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            261.0,
+            516.2,
+            324.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "内抹灰:完整、牢固、无破损、空鼓和裂缝(风裂除外);其他结构房屋以完",
+      "raw_text": "3.1.2.3内抹灰：完整、牢固、无破损、空鼓和裂缝(风裂除外);其他结构房屋以完\n整无破损为标准。",
+      "clean_text": "3.1.2.3内抹灰:完整、牢固、无破损、空鼓和裂缝(风裂除外);其他结构房屋以完\n整无破损为标准。",
+      "text_sha256": "94d7bfe9b654ae5bf1cc0ecb2e9f204d05d52a5eb594a1a7828ee5e526b477db",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            333.8,
+            516.2,
+            370.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "顶棚:完整牢固、无破损、变形、腐朽和下垂脱落,油漆完好。",
+      "raw_text": "3.1.2.4顶棚：完整牢固、无破损、变形、腐朽和下垂脱落，油漆完好。",
+      "clean_text": "3.1.2.4顶棚:完整牢固、无破损、变形、腐朽和下垂脱落,油漆完好。",
+      "text_sha256": "f2f88c57382331f28385009857e24ab72d1c47fca8079c1961ce50106e5f410f",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            381.0,
+            462.2,
+            397.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.2.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "细木装修:完整牢固,油漆完好。",
+      "raw_text": "3.1.2.5细木装修：完整牢固，油漆完好。",
+      "clean_text": "3.1.2.5细木装修:完整牢固,油漆完好。",
+      "text_sha256": "3a3acb5132abe85aed77e172a82a259262f8162d40a4d4cf90574870c24d9505",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            407.3,
+            306.2,
+            424.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "设备部分",
+      "raw_text": "3.1.3设备部分",
+      "clean_text": "3.1.3设备部分",
+      "text_sha256": "1721b3c17e517050cd1ebe95bcaa44d42aadab606cf5a4ea20bdeb06484f674c",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            433.5,
+            165.9,
+            450.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "水卫:上、下水管道畅通,各种卫生器具完好,零件齐全无损。",
+      "raw_text": "3.1.3.1水卫：上、下水管道畅通，各种卫生器具完好，零件齐全无损。",
+      "clean_text": "3.1.3.1水卫:上、下水管道畅通,各种卫生器具完好,零件齐全无损。",
+      "text_sha256": "eb8e729e68a79f6b0157b46e19e03b138dba2343801d728f10332672b0ea045b",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            459.8,
+            462.2,
+            476.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "电照:电器设备、线路、各种照明装置完好牢固,绝缘良好。",
+      "raw_text": "3.1.3.2电照：电器设备、线路、各种照明装置完好牢固，绝缘良好。",
+      "clean_text": "3.1.3.2电照:电器设备、线路、各种照明装置完好牢固,绝缘良好。",
+      "text_sha256": "0f95882876ee3f83e0bd90dd9c2d84cf80b94504b1e47f4e023cfa50993e7a0d",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            486.0,
+            450.2,
+            502.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "暖气:设备、管道、烟道畅通、完好,无堵、冒、漏,使用正常。",
+      "raw_text": "3.1.3.3暖气：设备、管道、烟道畅通、完好，无堵、冒、漏，使用正常。",
+      "clean_text": "3.1.3.3暖气:设备、管道、烟道畅通、完好,无堵、冒、漏,使用正常。",
+      "text_sha256": "ce56ddb1088d143981f77b2819421fbc54ed8027c784bb1453a8d62bd060fc2d",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            513.0,
+            474.2,
+            529.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.3.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "特种设备:现状良好,使用正常。",
+      "raw_text": "3.1.3.4特种设备：现状良好，使用正常。\n3.2基本完好标准",
+      "clean_text": "3.1.3.4特种设备:现状良好,使用正常。\n3.2基本完好标准",
+      "text_sha256": "e444adb31c1192010af6bec5ae863526f083145d3789c8bc84fd61c8b01dec67",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            539.3,
+            306.2,
+            582.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "结构部分:",
+      "raw_text": "3.2.1结构部分：",
+      "clean_text": "3.2.1结构部分:",
+      "text_sha256": "6772719d62854fd44161bfb22e7513c686b32be513611d73877683be4597a62a",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            591.8,
+            177.9,
+            608.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "地基基础:有承载能力、稍有超过允许范围的不均匀沉降,但已稳定。",
+      "raw_text": "3.2.1.1地基基础：有承载能力、稍有超过允许范围的不均匀沉降，但已稳定。",
+      "clean_text": "3.2.1.1地基基础:有承载能力、稍有超过允许范围的不均匀沉降,但已稳定。",
+      "text_sha256": "bc567667fe072927f4c3c9de20186055a28418592cbf71d6f1c3319e637e1ff8",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            618.0,
+            498.2,
+            634.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "承重构件:有少量损坏,基本牢固。",
+      "raw_text": "3.2.1.2承重构件：有少量损坏，基本牢固。\na.钢筋混凝土个别构件有轻微变形、细小裂缝，混凝土有轻度剥落、露筋；\nb.钢屋架平直不变形，各节点焊接完好，表面稍有锈蚀，钢筋混凝土屋架无混凝\n土剥落，节点牢固完好，钢杆件表面稍有锈蚀；木屋架的各部件节点连接基本完\n好，稍有隙缝，铁件齐全，有少量生锈；\nc. 沉重砖墙(柱)、砌块有少量细裂缝；\nd.木构件稍有变形、裂缝、倾斜，个别节点和支撑稍有松动，铁件稍有锈蚀；\ne. 竹结构节点基本牢固，轻度蛀蚀，铁件稍锈蚀。",
+      "clean_text": "3.2.1.2承重构件:有少量损坏,基本牢固。\na.钢筋混凝土个别构件有轻微变形、细小裂缝,混凝土有轻度剥落、露筋;\nb.钢屋架平直不变形,各节点焊接完好,表面稍有锈蚀,钢筋混凝土屋架无混凝\n土剥落,节点牢固完好,钢杆件表面稍有锈蚀;木屋架的各部件节点连接基本完\n好,稍有隙缝,铁件齐全,有少量生锈;\nc. 沉重砖墙(柱)、砌块有少量细裂缝;\nd.木构件稍有变形、裂缝、倾斜,个别节点和支撑稍有松动,铁件稍有锈蚀;\ne. 竹结构节点基本牢固,轻度蛀蚀,铁件稍锈蚀。",
+      "text_sha256": "b30669cf0f70a26cea23526470f8e47cb9981150da18c92c35e81a3733ba39f2",
+      "page_from": 3,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            645.0,
+            516.2,
+            754.8
+          ]
+        },
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            29.3,
+            500.6,
+            98.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "非沉重墙:有少量损坏,但基本牢固。",
+      "raw_text": "3.2.1.3非沉重墙：有少量损坏，但基本牢固。\na.预制墙板稍有裂缝、渗水，嵌缝不密实，间隔墙面层稍有破损；\nb.外转墙面稍有风化，转墙体轻度裂缝，勒脚有侵蚀；\nc.石墙稍有裂缝、弓凸；\nd.木、竹、芦帘、苇箔等墙体基本完整，稍有破损。",
+      "clean_text": "3.2.1.3非沉重墙:有少量损坏,但基本牢固。\na.预制墙板稍有裂缝、渗水,嵌缝不密实,间隔墙面层稍有破损;\nb.外转墙面稍有风化,转墙体轻度裂缝,勒脚有侵蚀;\nc.石墙稍有裂缝、弓凸;\nd.木、竹、芦帘、苇箔等墙体基本完整,稍有破损。",
+      "text_sha256": "36b051e20b296157de1706df6ec6e34fbab01a4b94f7349d32e53e53da94a147",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            108.8,
+            440.5,
+            230.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.1.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "屋面:局部渗漏,积尘较多,排水基本畅通。",
+      "raw_text": "3.2.1.4屋面：局部渗漏，积尘较多，排水基本畅通。\na.平屋面隔热层、保温层稍有损坏，卷材防水层稍有空鼓、翘边和封口不严，刚\n性房水层稍有龟裂，块体房水层稍有脱壳；\nb. 平瓦屋面少量瓦片裂碎、缺角、风化，瓦出线稍有裂缝；\nc.青瓦屋面瓦垄少量不直，少量瓦片破碎，节筒俯瓦有松动，灰梗有裂缝，屋脊\n抹灰有裂缝；\nd.铁皮屋面少量咬口或嵌缝不严实，部分铁皮生锈，油漆脱皮；\ne.石灰炉渣、青灰屋面稍有裂缝，油毡屋面少量破洞。",
+      "clean_text": "3.2.1.4屋面:局部渗漏,积尘较多,排水基本畅通。\na.平屋面隔热层、保温层稍有损坏,卷材防水层稍有空鼓、翘边和封口不严,刚\n性房水层稍有龟裂,块体房水层稍有脱壳;\nb. 平瓦屋面少量瓦片裂碎、缺角、风化,瓦出线稍有裂缝;\nc.青瓦屋面瓦垄少量不直,少量瓦片破碎,节筒俯瓦有松动,灰梗有裂缝,屋脊\n抹灰有裂缝;\nd.铁皮屋面少量咬口或嵌缝不严实,部分铁皮生锈,油漆脱皮;\ne.石灰炉渣、青灰屋面稍有裂缝,油毡屋面少量破洞。",
+      "text_sha256": "8f3e42f5bcda2195ee711ede5352a3d6405fdf153d6c777d4d564aa855816746",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            240.8,
+            516.2,
+            430.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.1.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "楼地面:",
+      "raw_text": "3.2.1.5楼地面：\na.整体面层稍有裂缝、空鼓、起砂；\nb.木楼地面稍有磨损和稀缝，轻度颤动；\nc.砖、混凝土块料面层磨损起砂，稍有裂缝、空鼓；\nd.灰土地面有磨损、裂缝。",
+      "clean_text": "3.2.1.5楼地面:\na.整体面层稍有裂缝、空鼓、起砂;\nb.木楼地面稍有磨损和稀缝,轻度颤动;\nc.砖、混凝土块料面层磨损起砂,稍有裂缝、空鼓;\nd.灰土地面有磨损、裂缝。",
+      "text_sha256": "30c4bad05e4895fb8705affead914718d681f9f4848c880d576be449031dc2c7",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            439.5,
+            367.3,
+            562.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "装修部分:",
+      "raw_text": "3.2.2装修部分：",
+      "clean_text": "3.2.2装修部分:",
+      "text_sha256": "a5496367f4f197b8c54c0b7cf3dee05c3aeb327b8df2d5e541b293f519b6adf1",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            571.5,
+            177.9,
+            588.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "门窗:少量变形、开关不灵,玻璃、五金、纱窗少量残缺,油漆失光。",
+      "raw_text": "3.2.2.1门窗：少量变形、开关不灵，玻璃、五金、纱窗少量残缺，油漆失光。",
+      "clean_text": "3.2.2.1门窗:少量变形、开关不灵,玻璃、五金、纱窗少量残缺,油漆失光。",
+      "text_sha256": "bc20bee9a3956523a290f88fc0cd1de43fefc6f2ef7112c516a7cceec0907a38",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            597.8,
+            498.2,
+            614.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "外抹灰:稍有空鼓、裂缝、风化、剥落,勾缝砂浆少量酥松脱落。",
+      "raw_text": "3.2.2.2外抹灰：稍有空鼓、裂缝、风化、剥落，勾缝砂浆少量酥松脱落。\n3.2.2.2  外抹灰：部分有空鼓、裂缝、风化、剥落，勾缝砂浆部分松酥脱落。",
+      "clean_text": "3.2.2.2外抹灰:稍有空鼓、裂缝、风化、剥落,勾缝砂浆少量酥松脱落。\n3.2.2.2  外抹灰:部分有空鼓、裂缝、风化、剥落,勾缝砂浆部分松酥脱落。",
+      "text_sha256": "e82500d5bdc4e8dba2da5ddd2c8779ac0a4bd120f540b748fc14a93d479fc841",
+      "page_from": 4,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            624.0,
+            474.2,
+            640.8
+          ]
+        },
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            427.5,
+            492.2,
+            444.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "内抹灰:稍有空鼓、裂缝、剥落。",
+      "raw_text": "3.2.2.3内抹灰：稍有空鼓、裂缝、剥落。",
+      "clean_text": "3.2.2.3内抹灰:稍有空鼓、裂缝、剥落。",
+      "text_sha256": "842deafa01400492c46912ef8a50328081bca1a6cd12ec58e02d8f94339fe5d6",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            651.0,
+            306.2,
+            667.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "顶棚:无明显变形、下垂,抹灰层稍有裂缝,面层稍有脱钉、翘角、松",
+      "raw_text": "3.2.2.4顶棚：无明显变形、下垂，抹灰层稍有裂缝，面层稍有脱钉、翘角、松\n动，压条有脱落。",
+      "clean_text": "3.2.2.4顶棚:无明显变形、下垂,抹灰层稍有裂缝,面层稍有脱钉、翘角、松\n动,压条有脱落。",
+      "text_sha256": "8d9eb5bc491acf5709587bee8f032aa67a57d633bb613ffe1fd61024c8bb0eee",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            677.3,
+            516.2,
+            714.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.2.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "细木装修:稍有松动、残缺,油漆基本完好。",
+      "raw_text": "3.2.2.5细木装修：稍有松动、残缺，油漆基本完好。",
+      "clean_text": "3.2.2.5细木装修:稍有松动、残缺,油漆基本完好。",
+      "text_sha256": "823ffbb5f9ed35ecd3507422abf18755567db6f94898ae95be0670bff76049a6",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            723.8,
+            366.2,
+            740.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "设备部分:",
+      "raw_text": "3.2.3设备部分：",
+      "clean_text": "3.2.3设备部分:",
+      "text_sha256": "6378f0fc82c817813af89244a1f4b673b9169288c436be4d0bb948106eb2e56b",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            29.3,
+            177.9,
+            46.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "水卫:上、下水管道基本畅通,卫生器具基本完好,个别零件残缺损坏。",
+      "raw_text": "3.2.3.1水卫：上、下水管道基本畅通，卫生器具基本完好，个别零件残缺损坏。",
+      "clean_text": "3.2.3.1水卫:上、下水管道基本畅通,卫生器具基本完好,个别零件残缺损坏。",
+      "text_sha256": "89ca00a66fe6704726dfa2fe79dca36761bcd823948463a3074ecd5096b65734",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            55.5,
+            510.2,
+            72.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "电照:电气设备、线路、照明装置基本完好,个别零件损坏。",
+      "raw_text": "3.2.3.2  电照：电气设备、线路、照明装置基本完好，个别零件损坏。",
+      "clean_text": "3.2.3.2  电照:电气设备、线路、照明装置基本完好,个别零件损坏。",
+      "text_sha256": "dfd8a08cb3ee6b62d83f4edd5cc55ebbc57ea08b1f9f7cb4a47e09c76da990ab",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            81.8,
+            456.2,
+            98.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "暖气:设备、管道、烟道基本畅通,稍有锈蚀,个别零件损坏,基本能正",
+      "raw_text": "3.2.3.3  暖气：设备、管道、烟道基本畅通，稍有锈蚀，个别零件损坏，基本能正\n常使用。",
+      "clean_text": "3.2.3.3  暖气:设备、管道、烟道基本畅通,稍有锈蚀,个别零件损坏,基本能正\n常使用。",
+      "text_sha256": "beb2fb3ce89b918870155dedacc051d566bf9aff6bc380892555a689e0f6f0ef",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            108.8,
+            516.2,
+            145.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.3.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "特种设备:现状基本良好,能正常使用。",
+      "raw_text": "3.2.3.4特种设备：现状基本良好，能正常使用。\n3.3  一般损坏标准",
+      "clean_text": "3.2.3.4特种设备:现状基本良好,能正常使用。\n3.3  一般损坏标准",
+      "text_sha256": "f1f20e54fb6b8da58d6815d95d17235038d406ac745e6de31ddbe6c490a29adc",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            155.3,
+            342.2,
+            198.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "结构部分",
+      "raw_text": "3.3.1  结构部分",
+      "clean_text": "3.3.1  结构部分",
+      "text_sha256": "43375edf273343f69083257651c944a8271348893a2fe673e52706ccbefc622a",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            207.8,
+            171.9,
+            224.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "地基基础,局部承载能力不足,有超过允许范围的不均匀沉降,对上部结",
+      "raw_text": "3.3.1.1地基基础，局部承载能力不足，有超过允许范围的不均匀沉降，对上部结\n构稍有影响。",
+      "clean_text": "3.3.1.1地基基础,局部承载能力不足,有超过允许范围的不均匀沉降,对上部结\n构稍有影响。",
+      "text_sha256": "216bb44d4702b47e234e99be282321cb8d7ae44b28a20d7483d983afa1e20d6e",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            234.8,
+            516.2,
+            271.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "承重构件:有较多损坏,强度已有所减弱。",
+      "raw_text": "3.3.1.2  承重构件：有较多损坏，强度已有所减弱。\na.钢筋混凝土构件有局部变形、裂缝，混凝土剥落露筋锈蚀、变形、裂缝值稍超\n过设计规范的规定，混凝土剥落面积占全部面积的10%以内，露筋锈蚀；\nb.钢屋架有轻微倾斜或变形，少部支撑部件损坏，锈蚀严重，钢筋混凝土屋架有\n剥落，露筋、钢杆有锈蚀；木屋架有局部腐朽、蛀蚀，个别节点连接松动，木质\n有裂缝、变形、倾斜等损坏，铁件锈蚀；\nc.承重墙体(柱)、砌块有部分裂缝、倾斜、弓凸、风化、腐蚀和灰缝酥松等损\n坏；\nd.木结构局部有倾斜、下垂、侧向变形、腐朽、裂缝，少数节点松动，脱榫，铁\n件锈蚀；\ne.竹构件个别节点松动，竹材有部分开裂、蛀蚀、腐朽、局部构件变形。",
+      "clean_text": "3.3.1.2  承重构件:有较多损坏,强度已有所减弱。\na.钢筋混凝土构件有局部变形、裂缝,混凝土剥落露筋锈蚀、变形、裂缝值稍超\n过设计规范的规定,混凝土剥落面积占全部面积的10%以内,露筋锈蚀;\nb.钢屋架有轻微倾斜或变形,少部支撑部件损坏,锈蚀严重,钢筋混凝土屋架有\n剥落,露筋、钢杆有锈蚀;木屋架有局部腐朽、蛀蚀,个别节点连接松动,木质\n有裂缝、变形、倾斜等损坏,铁件锈蚀;\nc.承重墙体(柱)、砌块有部分裂缝、倾斜、弓凸、风化、腐蚀和灰缝酥松等损\n坏;\nd.木结构局部有倾斜、下垂、侧向变形、腐朽、裂缝,少数节点松动,脱榫,铁\n件锈蚀;\ne.竹构件个别节点松动,竹材有部分开裂、蛀蚀、腐朽、局部构件变形。",
+      "text_sha256": "8b2193fbc021742ba8f289eed07ad1e471c669c2492c89e9aa7d669d74c03855",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            281.3,
+            516.2,
+            532.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "非承重墙:有较多损坏,强度减弱。",
+      "raw_text": "3.3.1.3  非承重墙：有较多损坏，强度减弱。\na.预制墙板的边、角有裂缝，拼缝处嵌缝料部分脱落，有渗水，间隔墙层局部损\n坏；\nb.砖墙有裂缝、弓凸、倾斜、风化、腐蚀，灰缝有酥松，勒脚有部分侵蚀剥落：\nc.石墙部分开裂、弓凸、风化、砂浆酥松，个别石块脱落；\nd.木、竹、芦帘墙体部分严重破损，土墙稍有倾斜，硝碱。",
+      "clean_text": "3.3.1.3  非承重墙:有较多损坏,强度减弱。\na.预制墙板的边、角有裂缝,拼缝处嵌缝料部分脱落,有渗水,间隔墙层局部损\n坏;\nb.砖墙有裂缝、弓凸、倾斜、风化、腐蚀,灰缝有酥松,勒脚有部分侵蚀剥落:\nc.石墙部分开裂、弓凸、风化、砂浆酥松,个别石块脱落;\nd.木、竹、芦帘墙体部分严重破损,土墙稍有倾斜,硝碱。",
+      "text_sha256": "0c1dd13650c3e07dbd064a0135570e4323e34f3cb49bca9bab6e3681435c5142",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            541.5,
+            516.2,
+            684.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.1.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "屋面:局部漏雨,木基层局部腐朽、变形、损坏、钢筋混凝土屋板局部下",
+      "raw_text": "3.3.1.4  屋面：局部漏雨，木基层局部腐朽、变形、损坏、钢筋混凝土屋板局部下\n滑，屋面高低不平，排水设施锈蚀、断裂。\na.平屋面保温层、隔热层较多损坏，卷材防水层部分有空鼓、翘边和封口脱开，\n刚性防水层部分有裂缝、起壳，块体防水层部分有松动、风化、腐蚀；\nb.平瓦屋面部分瓦片有破碎、风化，瓦出线严重裂缝、起壳，脊瓦局部松动、破\n损；\nc.青瓦屋面部分瓦片风化、破碎、翘角、瓦垄不顺直，节筒俯瓦破碎残缺，灰梗\n部分脱落，屋脊抹灰有脱落，瓦片松动；\nd.铁皮屋面部分咬口或嵌缝不严实，铁皮严重锈烂；\ne.石灰炉渣、青灰屋面，局部风化脱壳、剥落，油毡屋面有破洞。",
+      "clean_text": "3.3.1.4  屋面:局部漏雨,木基层局部腐朽、变形、损坏、钢筋混凝土屋板局部下\n滑,屋面高低不平,排水设施锈蚀、断裂。\na.平屋面保温层、隔热层较多损坏,卷材防水层部分有空鼓、翘边和封口脱开,\n刚性防水层部分有裂缝、起壳,块体防水层部分有松动、风化、腐蚀;\nb.平瓦屋面部分瓦片有破碎、风化,瓦出线严重裂缝、起壳,脊瓦局部松动、破\n损;\nc.青瓦屋面部分瓦片风化、破碎、翘角、瓦垄不顺直,节筒俯瓦破碎残缺,灰梗\n部分脱落,屋脊抹灰有脱落,瓦片松动;\nd.铁皮屋面部分咬口或嵌缝不严实,铁皮严重锈烂;\ne.石灰炉渣、青灰屋面,局部风化脱壳、剥落,油毡屋面有破洞。",
+      "text_sha256": "8e1d15c2bef70a2f81c2472def1b4b3fee579a07bce357f4ddce7edc88bd3715",
+      "page_from": 5,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            693.8,
+            516.2,
+            730.8
+          ]
+        },
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            212.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.1.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "楼地面:",
+      "raw_text": "3.3.1.5楼地面：\na.整体面层部分裂缝、空鼓、剥落，严重起砂；\nb.木楼地面部分有磨损、蛀蚀、翘裂、松动、稀缝，局部变形下沉，有颤动；\nc.砖、混凝土块料面层磨损，部分破损、裂缝、脱落，高低不平；\nd.灰土地面坑洼不平。",
+      "clean_text": "3.3.1.5楼地面:\na.整体面层部分裂缝、空鼓、剥落,严重起砂;\nb.木楼地面部分有磨损、蛀蚀、翘裂、松动、稀缝,局部变形下沉,有颤动;\nc.砖、混凝土块料面层磨损,部分破损、裂缝、脱落,高低不平;\nd.灰土地面坑洼不平。",
+      "text_sha256": "e372887b0cbb51e0d2779086b4d1db9bee208e3f1f1c01612d00cdde83cde65d",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            222.8,
+            500.7,
+            344.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "装修部分:",
+      "raw_text": "3.3.2  装修部分：",
+      "clean_text": "3.3.2  装修部分:",
+      "text_sha256": "ebcdb7e521b6bd31a9dc0858b0d9b328624c6e12cfaaf402ef20b8876a2de9c4",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            354.0,
+            183.9,
+            370.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "门窗:木门窗部分翘裂,榫头松动,木质腐朽,开关不灵;钢门、窗部分",
+      "raw_text": "3.3.2.1  门窗：木门窗部分翘裂，榫头松动，木质腐朽，开关不灵；钢门、窗部分\n铁胀变形、锈蚀、玻璃、五金、纱窗部分残缺；油漆老化翘皮、剥落。",
+      "clean_text": "3.3.2.1  门窗:木门窗部分翘裂,榫头松动,木质腐朽,开关不灵;钢门、窗部分\n铁胀变形、锈蚀、玻璃、五金、纱窗部分残缺;油漆老化翘皮、剥落。",
+      "text_sha256": "5aac7abfaf4ac870b480ae61606746eacaaad51405734ea3bb22bf8363c70ac6",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            381.0,
+            516.2,
+            418.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "内抹灰:部分空鼓、裂缝、剥落。",
+      "raw_text": "3.3.2.3  内抹灰：部分空鼓、裂缝、剥落。",
+      "clean_text": "3.3.2.3  内抹灰:部分空鼓、裂缝、剥落。",
+      "text_sha256": "dc7804fdcc4ed663bda4e3fa48841e1d168f4632adba0a5b2a1143cfa61e07f9",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            453.8,
+            312.2,
+            470.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "顶棚:有明显变形、下垂、抹灰层局部有裂缝,面层局部有脱钉、翘角、",
+      "raw_text": "3.3.2.4  顶棚：有明显变形、下垂、抹灰层局部有裂缝，面层局部有脱钉、翘角、\n松动，部分压条脱落。",
+      "clean_text": "3.3.2.4  顶棚:有明显变形、下垂、抹灰层局部有裂缝,面层局部有脱钉、翘角、\n松动,部分压条脱落。",
+      "text_sha256": "f2f8146482161c8d74d172ceb9014cbc7bafb6df31ecf2289c1e2829541cc9aa",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            480.0,
+            516.2,
+            517.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.2.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "细木装修:木质部分腐朽、蛀蚀、破裂,油漆老化。",
+      "raw_text": "3.3.2.5  细木装修：木质部分腐朽、蛀蚀、破裂，油漆老化。",
+      "clean_text": "3.3.2.5  细木装修:木质部分腐朽、蛀蚀、破裂,油漆老化。",
+      "text_sha256": "28e98a0c518106683ed08a97321c342329ebef1922f883dac24d878c379631c5",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            527.3,
+            408.2,
+            544.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "设备部分:",
+      "raw_text": "3.3.3  设备部分：\n3.3.3  设备部分：",
+      "clean_text": "3.3.3  设备部分:\n3.3.3  设备部分:",
+      "text_sha256": "4c07fcb3299a5258aaf60b226c71c31a0bd876488ad89a77dd77de84ab4b7e23",
+      "page_from": 6,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            553.5,
+            183.9,
+            570.3
+          ]
+        },
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            433.5,
+            183.9,
+            450.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "水卫:上、下水道不够畅通,管道有积垢、锈蚀,个别滴、漏、冒;卫生",
+      "raw_text": "3.3.3.1  水卫：上、下水道不够畅通，管道有积垢、锈蚀，个别滴、漏、冒；卫生\n器具零件部分损坏、残缺。",
+      "clean_text": "3.3.3.1  水卫:上、下水道不够畅通,管道有积垢、锈蚀,个别滴、漏、冒;卫生\n器具零件部分损坏、残缺。",
+      "text_sha256": "5979b457539582fca99e4eb64386cf29187aff27d87e59f54223e163d099b112",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            579.8,
+            516.2,
+            616.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "电照:设备陈旧、电线部分老化,绝缘性能差,少量照明装置有损坏、残",
+      "raw_text": "3.3.3.2  电照：设备陈旧、电线部分老化，绝缘性能差，少量照明装置有损坏、残\n缺。",
+      "clean_text": "3.3.3.2  电照:设备陈旧、电线部分老化,绝缘性能差,少量照明装置有损坏、残\n缺。",
+      "text_sha256": "948c683a430e55ee917195aa1930f04793316aa03f43910453799f0f65dc48e3",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            627.0,
+            516.2,
+            664.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "暖气:部分设备、管道锈蚀严重,零件损坏,有滴、冒、跑现象,供气不",
+      "raw_text": "3.3.3.3  暖气：部分设备、管道锈蚀严重，零件损坏，有滴、冒、跑现象，供气不\n正常。",
+      "clean_text": "3.3.3.3  暖气:部分设备、管道锈蚀严重,零件损坏,有滴、冒、跑现象,供气不\n正常。",
+      "text_sha256": "567d8cfc0df01294c48a14b3d10a0f4eb4ce1f29937a003fdb7d0e2f89278daf",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            673.5,
+            516.2,
+            710.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.3.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "特种设备:不能正常使用。",
+      "raw_text": "3.3.3.4  特种设备：不能正常使用。\n3.4  严重损坏标准",
+      "clean_text": "3.3.3.4  特种设备:不能正常使用。\n3.4  严重损坏标准",
+      "text_sha256": "d181583ff1688f9da289de40f5201bfbe8fad1099093ca468ad531cf9988c920",
+      "page_from": 6,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            720.0,
+            276.2,
+            736.8
+          ]
+        },
+        {
+          "page": 7,
+          "bbox": [
+            95.8,
+            29.3,
+            187.7,
+            46.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.4.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "结构部分:",
+      "raw_text": "3.4.1  结构部分：",
+      "clean_text": "3.4.1  结构部分:",
+      "text_sha256": "517d2bf54d56f8e819c569c9f69fa62e294c24ddc7efa7c2b4f4da4c495d4ad6",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            95.8,
+            55.5,
+            183.9,
+            72.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.4.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "地基基础:承载能力不足,有明显不均匀沉降或明显滑运、压碎、折断、",
+      "raw_text": "3.4.1.1  地基基础：承载能力不足，有明显不均匀沉降或明显滑运、压碎、折断、\n冻酥、腐蚀等损坏，并且仍在继续发展，对上部结构有明显影响。",
+      "clean_text": "3.4.1.1  地基基础:承载能力不足,有明显不均匀沉降或明显滑运、压碎、折断、\n冻酥、腐蚀等损坏,并且仍在继续发展,对上部结构有明显影响。",
+      "text_sha256": "b5de5dcc5735c4913805cfd76594a84d354088a46a77ab32eda0b8a1f95ffbe6",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            95.8,
+            81.8,
+            516.2,
+            119.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.4.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "承重构件:明显损坏,强度不足。",
+      "raw_text": "3.4.1.2  承重构件：明显损坏，强度不足。\na.钢筋混凝土构件有明显下垂变形、裂缝，混凝土剥落和露筋锈蚀严重，下垂变\n形、裂缝值超过设计规范的规定，混凝土剥落面积占全面积的10%以上；\nb.钢屋架明显侧斜或变形，部分支撑弯曲松脱，锈蚀严重，钢筋混凝土屋架有倾\n斜，混凝土严重腐蚀剥落、露筋锈蚀，部分支撑损坏，连接件不齐全，钢杆锈蚀\n严重；木屋架端节点腐朽、蛀蚀，节点连接松动，夹板有裂缝，屋架有明显下垂\n或倾斜，铁件严重锈蚀，支撑松动；\nc.承重墙体(柱)、砌块强度和稳定性严重不足，有严重裂缝、倾斜、弓凸、风\n化、腐蚀和灰缝严重酥松损坏；\nd.木构件严重倾斜、下垂，侧向变形、腐朽、蛀蚀、裂缝、木质脆枯，节点松\n动，榫头折断拔出、榫眼压裂，铁件严重锈蚀和部分残缺；\ne.竹构件节点松动、变形，竹材变曲断裂、腐朽，整个房屋倾斜变形。",
+      "clean_text": "3.4.1.2  承重构件:明显损坏,强度不足。\na.钢筋混凝土构件有明显下垂变形、裂缝,混凝土剥落和露筋锈蚀严重,下垂变\n形、裂缝值超过设计规范的规定,混凝土剥落面积占全面积的10%以上;\nb.钢屋架明显侧斜或变形,部分支撑弯曲松脱,锈蚀严重,钢筋混凝土屋架有倾\n斜,混凝土严重腐蚀剥落、露筋锈蚀,部分支撑损坏,连接件不齐全,钢杆锈蚀\n严重;木屋架端节点腐朽、蛀蚀,节点连接松动,夹板有裂缝,屋架有明显下垂\n或倾斜,铁件严重锈蚀,支撑松动;\nc.承重墙体(柱)、砌块强度和稳定性严重不足,有严重裂缝、倾斜、弓凸、风\n化、腐蚀和灰缝严重酥松损坏;\nd.木构件严重倾斜、下垂,侧向变形、腐朽、蛀蚀、裂缝、木质脆枯,节点松\n动,榫头折断拔出、榫眼压裂,铁件严重锈蚀和部分残缺;\ne.竹构件节点松动、变形,竹材变曲断裂、腐朽,整个房屋倾斜变形。",
+      "text_sha256": "6e96641534e75bc8ac7371e7ca7e373a6d8134bf1a770c08b51ca9f06dea7500",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            95.8,
+            129.0,
+            516.2,
+            400.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.4.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "非承重墙:有严重损坏,强度不足。",
+      "raw_text": "3.4.1.3  非承重墙：有严重损坏，强度不足。\na.预制墙板严重裂缝、变形，节点锈蚀，拼缝嵌料脱落，严重漏水，间隔墙立筋\n松动、断裂，面层严重破损；\nb.砖墙有严重裂缝、弓凸、倾斜、风化、腐蚀，灰缝酥松；\nc.石墙严重开裂、下沉、弓凸、断裂，砂浆酥松，石块脱落；\nd.木、竹、芦帘、苇箔等墙体严重破损，土墙倾斜、硝碱。",
+      "clean_text": "3.4.1.3  非承重墙:有严重损坏,强度不足。\na.预制墙板严重裂缝、变形,节点锈蚀,拼缝嵌料脱落,严重漏水,间隔墙立筋\n松动、断裂,面层严重破损;\nb.砖墙有严重裂缝、弓凸、倾斜、风化、腐蚀,灰缝酥松;\nc.石墙严重开裂、下沉、弓凸、断裂,砂浆酥松,石块脱落;\nd.木、竹、芦帘、苇箔等墙体严重破损,土墙倾斜、硝碱。",
+      "text_sha256": "aa425e465c56c63367e2d5da6e1b8ab12243c20b091af2acc7e9ecdf417967f1",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            95.8,
+            409.5,
+            516.2,
+            552.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.4.1.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "屋面:严重漏雨。木基层腐烂、蛀蚀、变形损坏,屋面高低不平,排水设",
+      "raw_text": "3.4.1.4  屋面：严重漏雨。木基层腐烂、蛀蚀、变形损坏，屋面高低不平，排水设\n施严重锈蚀、断裂、残缺不全。\na.平屋面保温层、隔热层严重损坏，卷材防水层普遍老化、断裂、翘边和封口脱\n开，沥青流淌，刚性防水层严重开裂、起壳、脱落，块体防水层严重松动、腐\n蚀、破损；\nb.平瓦屋面瓦片零乱不落槽，严重破碎、风化，瓦出线破损、脱落，脊瓦严重松\n动破损；\nc.青瓦屋面瓦片零乱，风化、碎瓦多，瓦垄不直、脱脚，节筒俯瓦严重脱落残\n缺，灰梗脱落，屋脊严重损坏；\nd.铁皮屋面严重锈烂，变形下垂；\ne.石灰炉渣、青灰屋面大部冻鼓、裂缝、脱壳、剥落，油毡屋面严重老化，大部\n损坏。",
+      "clean_text": "3.4.1.4  屋面:严重漏雨。木基层腐烂、蛀蚀、变形损坏,屋面高低不平,排水设\n施严重锈蚀、断裂、残缺不全。\na.平屋面保温层、隔热层严重损坏,卷材防水层普遍老化、断裂、翘边和封口脱\n开,沥青流淌,刚性防水层严重开裂、起壳、脱落,块体防水层严重松动、腐\n蚀、破损;\nb.平瓦屋面瓦片零乱不落槽,严重破碎、风化,瓦出线破损、脱落,脊瓦严重松\n动破损;\nc.青瓦屋面瓦片零乱,风化、碎瓦多,瓦垄不直、脱脚,节筒俯瓦严重脱落残\n缺,灰梗脱落,屋脊严重损坏;\nd.铁皮屋面严重锈烂,变形下垂;\ne.石灰炉渣、青灰屋面大部冻鼓、裂缝、脱壳、剥落,油毡屋面严重老化,大部\n损坏。",
+      "text_sha256": "9f31e964ba1b9735f684f50a3abe87289b1d140dfd904b4acf724f1004c898de",
+      "page_from": 7,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            95.8,
+            561.8,
+            516.2,
+            760.1
+          ]
+        },
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            92.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.4.1.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "楼地面:",
+      "raw_text": "3.4.1.5  楼地面：\na.整体面层严重起砂、剥落、裂缝、沉陷、空鼓；\nb.木楼地面有严重磨损、蛀蚀、翘裂、松动、稀缝、变形下沉、颤动；\nc.砖、混凝土块料面层严重脱落、下沉、高低不平、破碎、残缺不全；\nd.灰土地面严重坑洼不平。",
+      "clean_text": "3.4.1.5  楼地面:\na.整体面层严重起砂、剥落、裂缝、沉陷、空鼓;\nb.木楼地面有严重磨损、蛀蚀、翘裂、松动、稀缝、变形下沉、颤动;\nc.砖、混凝土块料面层严重脱落、下沉、高低不平、破碎、残缺不全;\nd.灰土地面严重坑洼不平。",
+      "text_sha256": "e993e186fc062d8a84b53d2ead2dc2ddc9c85ecab69fb9b723cbb12f40de8697",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            102.8,
+            464.7,
+            224.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.4.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "装修部分:",
+      "raw_text": "3.4.2装修部分：",
+      "clean_text": "3.4.2装修部分:",
+      "text_sha256": "80d5985014ea64907983e8fc0e336f5482ad62b7814da8a05399b09956bcbe70",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            234.8,
+            177.9,
+            251.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.4.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "门窗:木质腐朽,开关普遍不灵,榫头松动、翘裂、钢门、窗严重变形锈",
+      "raw_text": "3.4.2.1门窗：木质腐朽，开关普遍不灵，榫头松动、翘裂、钢门、窗严重变形锈\n蚀，玻璃、五金、纱窗残缺，油漆剥落见底。",
+      "clean_text": "3.4.2.1门窗:木质腐朽,开关普遍不灵,榫头松动、翘裂、钢门、窗严重变形锈\n蚀,玻璃、五金、纱窗残缺,油漆剥落见底。",
+      "text_sha256": "d0c8a76e26fa40cdfc6d0064af2fa56d4c72a93e918a40fb9946a9e0baea3fd2",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            261.0,
+            516.2,
+            298.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.4.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "外抹灰:严重空鼓、裂缝、剥落,墙面渗水,勾缝砂浆严重松酥脱落。",
+      "raw_text": "3.4.2.2  外抹灰：严重空鼓、裂缝、剥落，墙面渗水，勾缝砂浆严重松酥脱落。",
+      "clean_text": "3.4.2.2  外抹灰:严重空鼓、裂缝、剥落,墙面渗水,勾缝砂浆严重松酥脱落。",
+      "text_sha256": "09faaa96290f73555095e0a94d19e941e47fa2f17ff20f14c5d869371aad577f",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            307.5,
+            504.2,
+            324.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.4.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "内抹灰:严重空鼓、裂缝、剥落。",
+      "raw_text": "3.4.2.3  内抹灰：严重空鼓、裂缝、剥落。",
+      "clean_text": "3.4.2.3  内抹灰:严重空鼓、裂缝、剥落。",
+      "text_sha256": "96cb30b2daf619f9e62bf1e48c6f8a5c4cd9bbcc9ab7e09c07f88a4b9cf9cb5f",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            333.8,
+            312.2,
+            350.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.4.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "顶棚:严重变形下垂,木筋弯曲翘裂、腐朽、蛀蚀,面层严重破损,压条",
+      "raw_text": "3.4.2.4  顶棚：严重变形下垂，木筋弯曲翘裂、腐朽、蛀蚀，面层严重破损，压条\n脱落，油漆见底。",
+      "clean_text": "3.4.2.4  顶棚:严重变形下垂,木筋弯曲翘裂、腐朽、蛀蚀,面层严重破损,压条\n脱落,油漆见底。",
+      "text_sha256": "4a71f224947dd4a99794119678a0a3cb2ec8804fd051ff47d31272ed67f0baf7",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            360.0,
+            516.2,
+            397.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.4.2.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "细木装修:木质腐朽、蛀蚀、破裂,油漆老化见底。",
+      "raw_text": "3.4.2.5  细木装修：木质腐朽、蛀蚀、破裂，油漆老化见底。",
+      "clean_text": "3.4.2.5  细木装修:木质腐朽、蛀蚀、破裂,油漆老化见底。",
+      "text_sha256": "65a41855cb158ba7eb55ce6c0c8301b6ed3c14b148c204839b4413833e39ef43",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            407.3,
+            408.2,
+            424.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.4.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "水卫:下水道严重堵塞、锈蚀、漏水;卫生器具零件严重损坏、残落。",
+      "raw_text": "3.4.3.1  水卫：下水道严重堵塞、锈蚀、漏水；卫生器具零件严重损坏、残落。",
+      "clean_text": "3.4.3.1  水卫:下水道严重堵塞、锈蚀、漏水;卫生器具零件严重损坏、残落。",
+      "text_sha256": "dc55028349b63b6ba191a928140d8607e69b7da464e28a83c43570153b1b881d",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            459.8,
+            504.2,
+            476.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.4.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "电照:设备陈旧残缺,电线普遍老化、零乱,照明装置残缺不齐,绝缘不",
+      "raw_text": "3.4.3.2电照：设备陈旧残缺，电线普遍老化、零乱，照明装置残缺不齐，绝缘不\n符合安全用电要求。",
+      "clean_text": "3.4.3.2电照:设备陈旧残缺,电线普遍老化、零乱,照明装置残缺不齐,绝缘不\n符合安全用电要求。",
+      "text_sha256": "96a712d666a6c173804365d3017e44890e4e6ecd89bdd175b81caf80b2fe7c66",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            486.0,
+            516.2,
+            523.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.4.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "暖气:设备、管道锈蚀严重,零件损坏、残缺不齐,跑、冒、滴现象严",
+      "raw_text": "3.4.3.3  暖气：设备、管道锈蚀严重，零件损坏、残缺不齐，跑、冒、滴现象严\n重，基本上已无法使用。",
+      "clean_text": "3.4.3.3  暖气:设备、管道锈蚀严重,零件损坏、残缺不齐,跑、冒、滴现象严\n重,基本上已无法使用。",
+      "text_sha256": "e6296242609b21aa76a557dbc33e01b5898dcd31ed1fed6ada374221e646c05d",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            533.3,
+            516.2,
+            570.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.4.3.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "特种设备:严重损坏,已无法使用。",
+      "raw_text": "3.4.3.4  特种设备：严重损坏，已无法使用。\n4.房屋完损等级评定方法\n4.1 钢筋混凝土结构、混合结构、砖木结构房屋完损等级评定方法。",
+      "clean_text": "3.4.3.4  特种设备:严重损坏,已无法使用。\n4.房屋完损等级评定方法\n4.1 钢筋混凝土结构、混合结构、砖木结构房屋完损等级评定方法。",
+      "text_sha256": "4cfe5483fcf7bc1df2efc453a2f390b260e19c7e425bcd72793c90f61cda844b",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            579.8,
+            448.7,
+            649.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "凡符合下列条件之一者可评为完好房。",
+      "raw_text": "4.1.1 凡符合下列条件之一者可评为完好房。",
+      "clean_text": "4.1.1 凡符合下列条件之一者可评为完好房。",
+      "text_sha256": "e776c39513fa7c13829e5456ad93f54e8e52792132ec7f7e6d6b0ae1392d8374",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            659.3,
+            324.9,
+            676.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "结构、装修、设备部分各项完损程度符合完好标准。",
+      "raw_text": "4.1.1.1 结构、装修、设备部分各项完损程度符合完好标准。",
+      "clean_text": "4.1.1.1 结构、装修、设备部分各项完损程度符合完好标准。",
+      "text_sha256": "348460b655a94190ff972421c73e35d5261b8c26faf309b862e54e5ef253caf8",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            685.5,
+            405.2,
+            702.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "在装修、设备部分中有一、二项完损程度符合基本完好的标准,其余符合",
+      "raw_text": "4.1.1.2 在装修、设备部分中有一、二项完损程度符合基本完好的标准，其余符合\n完好标准。",
+      "clean_text": "4.1.1.2 在装修、设备部分中有一、二项完损程度符合基本完好的标准,其余符合\n完好标准。",
+      "text_sha256": "d490cbf870d53e0db401142c0e895568df16b1f1bedf3f3055601e5b65678b9b",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            711.8,
+            516.2,
+            748.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "凡符合下列条件之一者可评为基本完好房。",
+      "raw_text": "4.1.2 凡符合下列条件之一者可评为基本完好房。",
+      "clean_text": "4.1.2 凡符合下列条件之一者可评为基本完好房。",
+      "text_sha256": "94ebc663372d52717b722c45f77f2b3a9c8fd0bf79df1a4f9cbc248c12e93020",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            29.3,
+            348.9,
+            46.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "结构、装修、设备部分各项完损程度符合基本完好标准。",
+      "raw_text": "4.1.2.1 结构、装修、设备部分各项完损程度符合基本完好标准。",
+      "clean_text": "4.1.2.1 结构、装修、设备部分各项完损程度符合基本完好标准。",
+      "text_sha256": "62b10764bf37069d2adba309beed98fbf42d19abcff193d179087ae299f5f5ad",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            55.5,
+            429.2,
+            72.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "在装修、设备部分中有一、二项完损程度符合一般损坏的标准,其余符合",
+      "raw_text": "4.1.2.2 在装修、设备部分中有一、二项完损程度符合一般损坏的标准，其余符合\n基本完好以上的标准。",
+      "clean_text": "4.1.2.2 在装修、设备部分中有一、二项完损程度符合一般损坏的标准,其余符合\n基本完好以上的标准。",
+      "text_sha256": "6c2884218e9106cb05adb91ae47d342f3d1c3c0198598540a1b75b0c25203b6d",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            81.8,
+            516.2,
+            119.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "结构部分除基础、承重构件、屋面外、可有一项和装修或设备部分中的一",
+      "raw_text": "4. 1.2.3 结构部分除基础、承重构件、屋面外、可有一项和装修或设备部分中的一\n项符合一般损坏标准，其余符合基本完好以上标准。",
+      "clean_text": "4. 1.2.3 结构部分除基础、承重构件、屋面外、可有一项和装修或设备部分中的一\n项符合一般损坏标准,其余符合基本完好以上标准。",
+      "text_sha256": "0c074cf3cf91ef9dbfb620824cd6c03c004e1270d729e69dde0b293c4806868a",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            129.0,
+            516.2,
+            166.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "凡符合下列条件之一者可评为一般损坏房:",
+      "raw_text": "4. 1.3 凡符合下列条件之一者可评为一般损坏房：",
+      "clean_text": "4. 1.3 凡符合下列条件之一者可评为一般损坏房:",
+      "text_sha256": "511a3bc67469e90bd0122945b3d55e0c7a547715178833f469ba6d430a5c9af6",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            175.5,
+            351.9,
+            192.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "结构、装修、设备部分各项完损程度符合一般损坏的标准。",
+      "raw_text": "4.1.3.1 结构、装修、设备部分各项完损程度符合一般损坏的标准。",
+      "clean_text": "4.1.3.1 结构、装修、设备部分各项完损程度符合一般损坏的标准。",
+      "text_sha256": "7a81109a2e802368a1a5fd1952e5d43bd385f0182584b782b3003d3b9a1fa2c1",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            201.8,
+            441.2,
+            218.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "在装修、设备部分中有一、二项完损程度符合严重损坏标准,其余符合一",
+      "raw_text": "4.1.3.2 在装修、设备部分中有一、二项完损程度符合严重损坏标准，其余符合一\n般损坏以上标准。",
+      "clean_text": "4.1.3.2 在装修、设备部分中有一、二项完损程度符合严重损坏标准,其余符合一\n般损坏以上标准。",
+      "text_sha256": "f8b94616d9cd874e8be58703c84c7a78bea8ed60ce2f726b641ccead37116b8a",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            228.8,
+            516.2,
+            265.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "结构部分除基础、承重构件、屋面外,可有一项和装修或设备部分中的一",
+      "raw_text": "4.1.3.3  结构部分除基础、承重构件、屋面外，可有一项和装修或设备部分中的一\n项完损程度符合严重损坏的标准，其余符合一般损坏以上的标准。",
+      "clean_text": "4.1.3.3  结构部分除基础、承重构件、屋面外,可有一项和装修或设备部分中的一\n项完损程度符合严重损坏的标准,其余符合一般损坏以上的标准。",
+      "text_sha256": "f5d80b516f02825967b90c85a5da26d66ba06f6f12d57f8a99812683e932d26f",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            275.3,
+            516.2,
+            312.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "凡符合下列条件之一者可评为严重损坏房:",
+      "raw_text": "4.1.4 凡符合下列条件之一者可评为严重损坏房：",
+      "clean_text": "4.1.4 凡符合下列条件之一者可评为严重损坏房:",
+      "text_sha256": "3e5506aa1c361df4a13d0eb5b0a38b46481a530bfc4e15a4bd78b3b92438e870",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            321.8,
+            348.9,
+            338.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.4.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "结构、装修、设备部分各项完损程度符合严重损坏标准。",
+      "raw_text": "4.1.4.1 结构、装修、设备部分各项完损程度符合严重损坏标准。",
+      "clean_text": "4.1.4.1 结构、装修、设备部分各项完损程度符合严重损坏标准。",
+      "text_sha256": "684141810f85261adb256b1e81f8e61339d598e81f1159862e1b3b4613d49124",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            348.0,
+            429.2,
+            364.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.4.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "在结构、装修、设备部分中有少数项目完损程度符合一般损坏标准,其余",
+      "raw_text": "4.1.4.2 在结构、装修、设备部分中有少数项目完损程度符合一般损坏标准，其余\n符合严重损坏的标准。\n4.2  其他结构房屋完损等级评定方法：",
+      "clean_text": "4.1.4.2 在结构、装修、设备部分中有少数项目完损程度符合一般损坏标准,其余\n符合严重损坏的标准。\n4.2  其他结构房屋完损等级评定方法:",
+      "text_sha256": "7d889b095cef0a4e6f1e63dbd41929b8de30342b90e003f9dad342090fa585d8",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            375.0,
+            516.2,
+            438.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "结构、装修、设备部分各项完损程度符合完好标准的,可评为完好房。",
+      "raw_text": "4.2.1 结构、装修、设备部分各项完损程度符合完好标准的，可评为完好房。",
+      "clean_text": "4.2.1 结构、装修、设备部分各项完损程度符合完好标准的,可评为完好房。",
+      "text_sha256": "c87974b34a6f0e4e629e5091526db8626b4b66e1b78183d2a7f0ed967f6eb3a9",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            447.8,
+            492.9,
+            464.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "结构、装修、设备部分各项完好程度符合基本完好标准,或者有少量项目",
+      "raw_text": "4.2.2 结构、装修、设备部分各项完好程度符合基本完好标准，或者有少量项目\n完好程度符合完好标准的，可评为基本完好房。",
+      "clean_text": "4.2.2 结构、装修、设备部分各项完好程度符合基本完好标准,或者有少量项目\n完好程度符合完好标准的,可评为基本完好房。",
+      "text_sha256": "09f53928b09d9553b0f83655837989fdbef866fec43ac31e4ad708922975c069",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            474.0,
+            516.2,
+            511.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "结构、装修、设备部分各项完损程度符合一般损坏标准,或者有少量项目",
+      "raw_text": "4. 2. 3 结构、装修、设备部分各项完损程度符合一般损坏标准，或者有少量项目\n完损程度符合基本完好标准的，可评为一般损坏房。",
+      "clean_text": "4. 2. 3 结构、装修、设备部分各项完损程度符合一般损坏标准,或者有少量项目\n完损程度符合基本完好标准的,可评为一般损坏房。",
+      "text_sha256": "60839e5961742da6f844f68dbd5f492faba615c33ebe5d6c05086dc3cbfe593c",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            521.3,
+            516.2,
+            558.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "结构、装修、设备部分各项完损程度符合严重损坏标准,或者有少量项目",
+      "raw_text": "4.2.4 结构、装修、设备部分各项完损程度符合严重损坏标准，或者有少量项目\n完损程度符合一般损坏标准的，可评为严重损坏房。\n载）；由网页正文转换生成，非官方PDF。",
+      "clean_text": "4.2.4 结构、装修、设备部分各项完损程度符合严重损坏标准,或者有少量项目\n完损程度符合一般损坏标准的,可评为严重损坏房。\n载);由网页正文转换生成,非官方PDF。",
+      "text_sha256": "c6976d7c6d2f3b3be0f5284b5e01f4867bd1baa392e8d958bfb5136451a28fc9",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            567.8,
+            516.2,
+            663.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    }
+  ],
+  "tables": [],
+  "terms": [],
+  "referenced_standards": [],
+  "formulas": [],
+  "toc": {
+    "pages": [],
+    "entries": []
+  },
+  "preamble": [
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "房屋完损等级评定标准(试行)"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "城乡建设环境保护部批准  1984年11月8日"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "城住字〔1984〕第678号  自1985年1月1日起试行"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "为了统一评定各类房屋的完损等级标准,科学地制定房屋维修计划,尽快地提高"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "房屋完好率,我部委托无锡市房地产管理局编写了《房屋完损等级评定标准》,"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "现批准自1985年1月1日起在房地产管理所试行。"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "1引言"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "1.1为使房地产管理部门掌握各类房屋的完损情况,并为房屋技术管理和修缮计"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "划的安排以及城市规划、改造提供基础资料和依据,特制订本标准。"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "1.2本标准适用于房地产管理部门经营的房屋。对单位自管房(不包括工业建筑)或"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "私房进行鉴定、管理时,其完损等级的评定,也可适用本标准。在评定古典建筑"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "的完损等级时,本标准可作参考。"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "1.3对现有房屋原设计质量和原使用功能的鉴定,不属本标准的评定范围。"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "2一般规定"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "2.1房屋按常用结构分成下列各类:"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "a.钢筋混凝土结构——承重的主要结构是用钢筋混凝土建造的(钢或钢筋混凝土结"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "构参照列入);"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "b.混合结构——承重的主要结构是用钢筋混凝上和砖木建造的;"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "c.砖木结构—一承重的主要结构是用砖木建造的;"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "d.其他结构——承重的主要结构足用竹木、砖石、土建造的简易房屋。"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "2.2房屋完损状况,根据各类房屋的结构、装修、设备等组成部分的完好、损坏"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "程度,分成下列各类:"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "a.完好房;"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "b.基本完好房;"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "c.一般损坏房;"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "d.严重损坏房;"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "e.危险房;"
+    },
+    {
+      "part": "正文",
+      "page": 3,
+      "text": "e.石灰炉渣、青灰屋面光滑平整,油毡屋面牢固无破洞。"
+    }
+  ],
+  "partial_revision": null
+}

@@ -1,0 +1,3443 @@
+{
+  "metadata": {
+    "edition_id": "JGJ/T 139-2020",
+    "standard_code": "JGJ/T 139-2020",
+    "name_zh": "玻璃幕墙工程质量检验标准",
+    "version": "2020",
+    "status": "current",
+    "source_pdf": "data/standards/pdfs/JGJ_T 139-2020_玻璃幕墙工程质量检验标准.pdf",
+    "source_pdf_sha256": "d3a6d2d8a4408be580fdf09fa4c0de3f064b4a39fc971aa32ff3a04dafd85c7e",
+    "page_count": 43,
+    "doc_type": "engineering_standard",
+    "extractor_version": "v2.0.0",
+    "ocr_engine_version": "tesseract 5.5.2",
+    "publish_date": null,
+    "implement_date": null,
+    "part_boundaries": {
+      "body_start_page": 7,
+      "explanation_start_page": null,
+      "explanation_source": null,
+      "drafting_note_start_page": null,
+      "explanation_body_start_page": null
+    },
+    "toc_pages": [
+      3
+    ]
+  },
+  "chapters": [
+    {
+      "level": "chapter",
+      "id": "2",
+      "title": "材料现场检验",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 8,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "2.1",
+      "title": "一般规定",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 8,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "2.2",
+      "title": "铝合金型材",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 8,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "2.3",
+      "title": "/钢材",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 9,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "2.4",
+      "title": "玻 璃",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 9,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "2.5",
+      "title": "和硅酮结构胶及密封材料",
+      "part": "正文",
+      "toc_page": 6,
+      "toc_physical_page": 3,
+      "body_page": 12,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "2.6",
+      "title": "五金件及其他配件",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 14,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "3.3",
+      "title": "质量保证资料",
+      "part": "正文",
+      "toc_page": 12,
+      "toc_physical_page": 3,
+      "body_page": 18,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "3",
+      "title": "隐框玻璃板块在安装后,幕墙平面度允许偏差应为",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 29,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "4",
+      "title": "施工安装的自查记录。 VG",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 32,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "5",
+      "title": "淋水试验记录。 NAN",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 32,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "6",
+      "title": "隐蔽工程验收记录。 人人",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 32,
+      "synthetic_id": false
+    }
+  ],
+  "appendices": [
+    {
+      "level": "appendix",
+      "id": "B",
+      "title": "硅酮结构胶粘结情况及",
+      "part": "附录",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 34,
+      "synthetic_id": false,
+      "normative": null
+    },
+    {
+      "level": "appendix",
+      "id": "D",
+      "title": "幕墙淋水现场检验方法",
+      "part": "附录",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 38,
+      "synthetic_id": false,
+      "normative": null
+    }
+  ],
+  "clauses": [
+    {
+      "clause_no": "1.0.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "为统一残璃幕墙工程质量检验的方法 -的fsor",
+      "raw_text": "1.0.1 为统一残璃幕墙工程质量检验的方法 -的fsor\n程质量，制定本标准。         2",
+      "clean_text": "1.0.1 为统一残璃幕墙工程质量检验的方法 -的fsor\n程质量,制定本标准。         2",
+      "text_sha256": "75dfc5eeb38951166b286e8773239089a0404ad60625f3d0837d0082890b6449",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.0.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "本标准适用于新建、既有及维     筑玻璃幕墙工",
+      "raw_text": "1.0. 2本标准适用于新建、既有及维     筑玻璃幕墙工",
+      "clean_text": "1.0. 2本标准适用于新建、既有及维     筑玻璃幕墙工",
+      "text_sha256": "b9f67de554e54bb39cff3521cc288c3dd60b9aca3b7f6f9ff55160ce89002691",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.0.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "下玉划并工程质量检验队友  标准外,尚应符合国",
+      "raw_text": "1.0.3 下玉划并工程质量检验队友  标准外，尚应符合国\n家现行有关标准的规定。 ”= 人小-\n作” 人公\n攻)       _， 治\n中\n于",
+      "clean_text": "1.0.3 下玉划并工程质量检验队友  标准外,尚应符合国\n家现行有关标准的规定。 ”= 人小-\n作” 人公\n攻)       _, 治\n中\n于",
+      "text_sha256": "0784d53d863f6538f6264527937bc4907f42330877ed42f2dcf8dff403e0cd42",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "新建及维修改造的玻璃幕墙工程林料现场的检验,应将",
+      "raw_text": "2.1.1 新建及维修改造的玻璃幕墙工程林料现场的检验，应将\n同一厂家生产的同一型号、规格、批号的柳料作为一个检验批，\n每批应随机抽取 3%%且不得少于 5 件人区有玻璃幕墙检验批最小\n样本容量应按现行国家标准《建筑结物检测技术标准》GB/T\n50344 的规定执行;检验记录应按检标准附录 A 执行。",
+      "clean_text": "2.1.1 新建及维修改造的玻璃幕墙工程林料现场的检验,应将\n同一厂家生产的同一型号、规格、批号的柳料作为一个检验批,\n每批应随机抽取 3%%且不得少于 5 件人区有玻璃幕墙检验批最小\n样本容量应按现行国家标准《建筑结物检测技术标准》GB/T\n50344 的规定执行;检验记录应按检标准附录 A 执行。",
+      "text_sha256": "13c758cf52603e0e950d9cf05127c30aba9aa5b8e20c97385ddae74ef715e73d",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "appendix",
+          "target": "A"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "玻璃幕墙工程中所用的材料除应符合本标准的规定外,",
+      "raw_text": "2.1.2 玻璃幕墙工程中所用的材料除应符合本标准的规定外，\n尚应符合工程设计要求及国家现行有关产品标准的规定。",
+      "clean_text": "2.1.2 玻璃幕墙工程中所用的材料除应符合本标准的规定外,\n尚应符合工程设计要求及国家现行有关产品标准的规定。",
+      "text_sha256": "19cd22c2ca756ad4ae93832a9e994f8c516c5e6f86171b18e8cfecad509737cd",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.2",
+      "heading": "玻璃莫卉党程使用的铝合金型烤MAap进行壁厚、膜厚、",
+      "raw_text": "2.2.1 玻璃莫卉党程使用的铝合金型烤MAap进行壁厚、膜厚、\n硬度和表面质量的检验。",
+      "clean_text": "2.2.1 玻璃莫卉党程使用的铝合金型烤MAap进行壁厚、膜厚、\n硬度和表面质量的检验。",
+      "text_sha256": "5629ce790d0d8127f59632023bb7a71da863c3f69c1b0e33e63f7919f27f0424",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.2",
+      "heading": "用玉横梁、立柱等不需弹人性装配的铝合金型材,其截面",
+      "raw_text": "2. 2. 2用玉横梁、立柱等不需弹人性装配的铝合金型材，其截面\n浴受 加位壁厚应满足设计要求及国家现行标准《铝合金建筑型\n材》GB/T 5237.1~GB/T 5237.6 及《玻璃幕墙工程技术规范》\nJGJ 102 的规定。",
+      "clean_text": "2. 2. 2用玉横梁、立柱等不需弹人性装配的铝合金型材,其截面\n浴受 加位壁厚应满足设计要求及国家现行标准《铝合金建筑型\n材》GB/T 5237.1~GB/T 5237.6 及《玻璃幕墙工程技术规范》\nJGJ 102 的规定。",
+      "text_sha256": "6339ced2cbc8c9c4177dfb63d02cc914b7bc1329e360de9b4b31ba11dc2b892c",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.2",
+      "heading": "壁厚的检验,应采用精度为 0.02mm 的游标卡尺或精度",
+      "raw_text": "2.2.3 壁厚的检验，应采用精度为 0.02mm 的游标卡尺或精度\n为 0. 1mm 的金属测厚仪在杆件同一截面的不同部位测量，测点\n不应少于5 个，并取最小值。",
+      "clean_text": "2.2.3 壁厚的检验,应采用精度为 0.02mm 的游标卡尺或精度\n为 0. 1mm 的金属测厚仪在杆件同一截面的不同部位测量,测点\n不应少于5 个,并取最小值。",
+      "text_sha256": "f4b45fa27569ced2c8062f8dce61d8a78b758943f2d9282da466d630d493747c",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.2",
+      "heading": "铝合金型材膜厚的检验应采用精度为 0. 5pm 的膜厚检测",
+      "raw_text": "2.2.4 铝合金型材膜厚的检验应采用精度为 0. 5pm 的膜厚检测\n仪检测。每个杆件在装饰面不同部位的测点不应少寺5 个，同一\n测点应测量 5 次，取其平均值，修约至整数。铝合金型材膜厚的\n检验应符合现行行业标准《玻璃幕墙工程技术规范》JGJ 102 的\n规定并满足设计要求。",
+      "clean_text": "2.2.4 铝合金型材膜厚的检验应采用精度为 0. 5pm 的膜厚检测\n仪检测。每个杆件在装饰面不同部位的测点不应少寺5 个,同一\n测点应测量 5 次,取其平均值,修约至整数。铝合金型材膜厚的\n检验应符合现行行业标准《玻璃幕墙工程技术规范》JGJ 102 的\n规定并满足设计要求。",
+      "text_sha256": "7e83bcdbe8d4afeb6bfefa481f78147f00da9819102146857ec0c3ef34a02193",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.2.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.2",
+      "heading": "玻璃幕墙工程所使用铝合金型材的击氏硬度应使用韦氏",
+      "raw_text": "2.2.5 玻璃幕墙工程所使用铝合金型材的击氏硬度应使用韦氏\n2\n硬度计进行检验，检验指标应符合现行国家标准《铝合金建筑型\n材》GB/T 5237. 1~GB/T 5237.6 的规定。",
+      "clean_text": "2.2.5 玻璃幕墙工程所使用铝合金型材的击氏硬度应使用韦氏\n2\n硬度计进行检验,检验指标应符合现行国家标准《铝合金建筑型\n材》GB/T 5237. 1~GB/T 5237.6 的规定。",
+      "text_sha256": "0587ec21577cae7dc13df509bde1237c4da630c917034a722958a2f07f34309b",
+      "page_from": 8,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": null
+        },
+        {
+          "page": 9,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.2.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.2",
+      "heading": "硬度的检验,应采用志氏硬度计测量型材表面硬钨wy 型",
+      "raw_text": "2.2.6 硬度的检验，应采用志氏硬度计测量型材表面硬钨wy 型\n材表面的涂层应清除干净，测点不应少于 3 个，并应以采少于 3\n点的测量值取平均值，修约至 0. 5 个单位值。",
+      "clean_text": "2.2.6 硬度的检验,应采用志氏硬度计测量型材表面硬钨wy 型\n材表面的涂层应清除干净,测点不应少于 3 个,并应以采少于 3\n点的测量值取平均值,修约至 0. 5 个单位值。",
+      "text_sha256": "d62a79eb4b3641e9e58c1a7f34cf434719957caadc8666b959e2f501a487e630",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.2.7",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.2",
+      "heading": "铝合金型材外观质量应符合国家现行标准及铝合金建筑",
+      "raw_text": "2.2.7 铝合金型材外观质量应符合国家现行标准及铝合金建筑\n型材》GB/T 5237.1~GB/T 5237. 6 及《玻入划铺和工程技术规\n范》JGJ 102 的规定。",
+      "clean_text": "2.2.7 铝合金型材外观质量应符合国家现行标准及铝合金建筑\n型材》GB/T 5237.1~GB/T 5237. 6 及《玻入划铺和工程技术规\n范》JGJ 102 的规定。",
+      "text_sha256": "bd3da61814a287d37339b438735d38b1ccabc023cfbd8228ccd3fb8006a6b848",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.2.8",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.2",
+      "heading": "铝合金型材外观质量的检验人双束在 壬然散射光条件下观",
+      "raw_text": "2.2.8 铝合金型材外观质量的检验人双束在 壬然散射光条件下观\n察检查。",
+      "clean_text": "2.2.8 铝合金型材外观质量的检验人双束在 壬然散射光条件下观\n察检查。",
+      "text_sha256": "5a5fbbf312263e52400b057b054d2d9e7f86c7d2a4d2e5d3c8f0b068426795f4",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.3",
+      "heading": "玻璃幕墙工程柄用的钢材,应进行膜厚和表面质量的",
+      "raw_text": "2.3.1 玻璃幕墙工程柄用的钢材，应进行膜厚和表面质量的\n检验。",
+      "clean_text": "2.3.1 玻璃幕墙工程柄用的钢材,应进行膜厚和表面质量的\n检验。",
+      "text_sha256": "8d8e2bb732f1a87b394a985028c313a3f14acb77e06ac6da652c8cf78f2716bc",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.3",
+      "heading": "钢材表面处观质量、膜厚应符合现行行由标准《玻璃幕",
+      "raw_text": "2.3.2 钢材表面处观质量、膜厚应符合现行行由标准《玻璃幕\n墙工程技术规范和KJGJ 102 的规定并满足设计要求。",
+      "clean_text": "2.3.2 钢材表面处观质量、膜厚应符合现行行由标准《玻璃幕\n墙工程技术规范和KJGJ 102 的规定并满足设计要求。",
+      "text_sha256": "237fdf559eaec325bc16ce3c9ae51cbe6d6db26a0d2d35fa6ebca179e7f95f26",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.3",
+      "heading": "钢材表面膜厚的检验方法应按本标准第 2. 2.4 条执行。",
+      "raw_text": "2.3.3 钢材表面膜厚的检验方法应按本标准第 2. 2.4 条执行。\n2.3.4， 钢材的表面不得有裂纹气泡》 结姜、泛锈、夹杂和\n折释。\n2.3.S$4Z 钢材表面外观质量的检验，应在自然散射光条件下观察\n检查。",
+      "clean_text": "2.3.3 钢材表面膜厚的检验方法应按本标准第 2. 2.4 条执行。\n2.3.4, 钢材的表面不得有裂纹气泡》 结姜、泛锈、夹杂和\n折释。\n2.3.S$4Z 钢材表面外观质量的检验,应在自然散射光条件下观察\n检查。",
+      "text_sha256": "dd606f057965df8d5d126f8777496e447653c81df9db0f2f7bce96a837f7dc1d",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.4.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.4",
+      "heading": "玻璃幕墙工程使用的玻璃,应进行种类、外观质量、边",
+      "raw_text": "2.4.1 玻璃幕墙工程使用的玻璃，应进行种类、外观质量、边\n部加工质量、厚度、边长和应力的检验。",
+      "clean_text": "2.4.1 玻璃幕墙工程使用的玻璃,应进行种类、外观质量、边\n部加工质量、厚度、边长和应力的检验。",
+      "text_sha256": "bce9c5ba1e8286b905ef6d64f71cc2a1b79567b1014ac0763698c454c601d292",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.4.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.4",
+      "heading": "玻璃厚度的允许偏差,应符合表 2. 4. 2 的规定。",
+      "raw_text": "2.4.2 玻璃厚度的允许偏差，应符合表 2. 4. 2 的规定。",
+      "clean_text": "2.4.2 玻璃厚度的允许偏差,应符合表 2. 4. 2 的规定。",
+      "text_sha256": "8c1415e66d0022cde2fbd32bb4adbea8780f0cb24c8fa37f67e5cd42278bf1f1",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "2"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.4.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.4",
+      "heading": "玻璃厚度检验,应采用下列方法:",
+      "raw_text": "2.4.3 玻璃厚度检验，应采用下列方法:\n1 玻璃安装或组装前，可用精度为 0.02mm 的游标卡尺测\n量被检玻璃每边的中点，测量结果取平均值，修约到小数点后\n二位。\n3\n表 2.4.2 玻璃厚度允许偏差 mm)\nER和\n玻璃厚度\n               干法夹层玻璃的厚度偏差东应大\n于构成夹层玻珊的原片厚苦允许偏\n2  D<17 时，士1. 0 | 差和中间层村各插信让偏差总和。\n 十0.3 |17过D一22 时，士1. 5| 中间层议喇放小书3m 时，不考虑\n       D>22 时，士2.0 | 中间层的厚虚依差，中间层总厚度\n               大于或等全2mnm 时，其厚度允许偏\n              差为SS0. 2mm\n注: 中空玻璃的公称厚度 也为玻璃原几公称厚度与中空腔厚度之和。\n2 对已安装的幕墙琉璃6可用精度为 0. Im的玻璃测厚\n仪在被检玻璃上随机取44 点进行检测 ，取平均值y 修约至小数点\n后一位。",
+      "clean_text": "2.4.3 玻璃厚度检验,应采用下列方法:\n1 玻璃安装或组装前,可用精度为 0.02mm 的游标卡尺测\n量被检玻璃每边的中点,测量结果取平均值,修约到小数点后\n二位。\n3\n表 2.4.2 玻璃厚度允许偏差 mm)\nER和\n玻璃厚度\n               干法夹层玻璃的厚度偏差东应大\n于构成夹层玻珊的原片厚苦允许偏\n2  D<17 时,士1. 0 | 差和中间层村各插信让偏差总和。\n 十0.3 |17过D一22 时,士1. 5| 中间层议喇放小书3m 时,不考虑\n       D>22 时,士2.0 | 中间层的厚虚依差,中间层总厚度\n               大于或等全2mnm 时,其厚度允许偏\n              差为SS0. 2mm\n注: 中空玻璃的公称厚度 也为玻璃原几公称厚度与中空腔厚度之和。\n2 对已安装的幕墙琉璃6可用精度为 0. Im的玻璃测厚\n仪在被检玻璃上随机取44 点进行检测 ,取平均值y 修约至小数点\n后一位。",
+      "text_sha256": "86d955846c779ee12cf4bc0ae22d6d17ccaae3429fe86562b92daa4a38486ff2",
+      "page_from": 9,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": null
+        },
+        {
+          "page": 10,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "2.4.2"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.4.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.4",
+      "heading": "玻璃的如于精度应符合现行行业未谁《玻璃幕墙工程技",
+      "raw_text": "2.4.4 玻璃的如于精度应符合现行行业未谁《玻璃幕墙工程技\n术规范》洒GJ/102\\的规定并满足设计要求$",
+      "clean_text": "2.4.4 玻璃的如于精度应符合现行行业未谁《玻璃幕墙工程技\n术规范》洒GJ/102\\的规定并满足设计要求$",
+      "text_sha256": "0ee260cff9a33042152155fd6cec6d3acfd259d52f22950d22fadc17a5edc44b",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.4.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.4",
+      "heading": "“热弯玻璃的尺寸允许偏差许疗现行行业标准《热弯玻",
+      "raw_text": "2.4.5 “热弯玻璃的尺寸允许偏差许疗现行行业标准《热弯玻\n璃XyJCXT 915 的有关规定。\n2. 4s6 7 全玻幕墙的玻璃加工质量检测应按下列方法进行:\n1 目测玻璃边缘细磨及边缘抛光磨边情况，用精度为\n0. 5mm 的钢直斥测量倒棱宽度，均应符合现行行业标准《建筑\n门窗幕墙用钢化玻璃》JGVT 455 的规定。\n2 采用铬孔安装时，孔边缘应进行倒角处理，并不应出现\n衣边和裂口 。",
+      "clean_text": "2.4.5 “热弯玻璃的尺寸允许偏差许疗现行行业标准《热弯玻\n璃XyJCXT 915 的有关规定。\n2. 4s6 7 全玻幕墙的玻璃加工质量检测应按下列方法进行:\n1 目测玻璃边缘细磨及边缘抛光磨边情况,用精度为\n0. 5mm 的钢直斥测量倒棱宽度,均应符合现行行业标准《建筑\n门窗幕墙用钢化玻璃》JGVT 455 的规定。\n2 采用铬孔安装时,孔边缘应进行倒角处理,并不应出现\n衣边和裂口 。",
+      "text_sha256": "2919e4c5def1df2ac4437804c72cf250a217e3dd74e829ccd8e53d1778d40387",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.4.7",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.4",
+      "heading": "点支承玻璃幕墙的玻璃加工质量检测应按下列方法进行:",
+      "raw_text": "2.4.7 点支承玻璃幕墙的玻璃加工质量检测应按下列方法进行:\n1 点支撑玻璃幕墙的玻璃加工厚度和孔位置允许偏差应使\n用精度为 0. 02mm 的游标卡尺进行测量，应符合现行行业标准\n《建筑门窗幕墙用钢化玻璃》JG/T 455 的规定并满足设计要求。\n2 ”中空玻璃开孔后，应目测开孔处是否采用多道密封措施。\n4",
+      "clean_text": "2.4.7 点支承玻璃幕墙的玻璃加工质量检测应按下列方法进行:\n1 点支撑玻璃幕墙的玻璃加工厚度和孔位置允许偏差应使\n用精度为 0. 02mm 的游标卡尺进行测量,应符合现行行业标准\n《建筑门窗幕墙用钢化玻璃》JG/T 455 的规定并满足设计要求。\n2 ”中空玻璃开孔后,应目测开孔处是否采用多道密封措施。\n4",
+      "text_sha256": "a18fc72f5101c0c19a4a719518d48894cdf8f9cee67d4cb2cb210f805e4f4022",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.4.8",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.4",
+      "heading": "框支承玻璃幕墙面板厚度应使用精度为 0.02mm 的游标",
+      "raw_text": "2.4.8 框支承玻璃幕墙面板厚度应使用精度为 0.02mm 的游标\n卡尺进行测量，面板厚度应满足设计要求。",
+      "clean_text": "2.4.8 框支承玻璃幕墙面板厚度应使用精度为 0.02mm 的游标\n卡尺进行测量,面板厚度应满足设计要求。",
+      "text_sha256": "b9dc44e9554eb8d01288196a917e736d1fbb707c9c5ab6fa251846f6c9e40b84",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.4.9",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.4",
+      "heading": "玻璃边长的检验,应在玻璃安装或组装以前,用精度 为",
+      "raw_text": "2.4.9 玻璃边长的检验，应在玻璃安装或组装以前，用精度 为\nlmm 的钢卷尺沿玻璃周边测量，取最大偏差值。",
+      "clean_text": "2.4.9 玻璃边长的检验,应在玻璃安装或组装以前,用精度 为\nlmm 的钢卷尺沿玻璃周边测量,取最大偏差值。",
+      "text_sha256": "2ee548acaf04e638c99025c59094e3fcd125581c31a1cff914ee35ef37e87116",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.4.10",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.4",
+      "heading": "玻璃外观质量的检验,应在良好的自然光或散射光照条",
+      "raw_text": "2.4.10 玻璃外观质量的检验，应在良好的自然光或散射光照条\n件下，距玻璃正面约 600mnm 处，观察被检玻璃表面六 缺陷尺寸\n应采用精度为 0. lmm 的读数显微镜测量。有小璃外观质量应符合\n现行行业标准《玻璃幕墙工程技术规范》VGJCLO2 的规定并满足\n设计要求。",
+      "clean_text": "2.4.10 玻璃外观质量的检验,应在良好的自然光或散射光照条\n件下,距玻璃正面约 600mnm 处,观察被检玻璃表面六 缺陷尺寸\n应采用精度为 0. lmm 的读数显微镜测量。有小璃外观质量应符合\n现行行业标准《玻璃幕墙工程技术规范》VGJCLO2 的规定并满足\n设计要求。",
+      "text_sha256": "b1086192fbac81cabe730b315ab3ba09585bb500982713f718e20e0f5cfa4934",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.4.11",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.4",
+      "heading": "玻璃应力的检验,应符合下列规定:",
+      "raw_text": "2.4.11 玻璃应力的检验，应符合下列规定:\n1 幕墙玻璃的种类应满忠渴计要求。\n2 用于幕墙的钢化玻璃和半钢化玻璃的表面应力应符合\n表 2.4. 11的规定。\n表 2.4.11 幕墙的钢化玻璃和半钢化玻璃的表面戌力 cMCMPa)",
+      "clean_text": "2.4.11 玻璃应力的检验,应符合下列规定:\n1 幕墙玻璃的种类应满忠渴计要求。\n2 用于幕墙的钢化玻璃和半钢化玻璃的表面应力应符合\n表 2.4. 11的规定。\n表 2.4.11 幕墙的钢化玻璃和半钢化玻璃的表面戌力 cMCMPa)",
+      "text_sha256": "a0e21298ba8f58ebca90d477e3cb4e99fdd25231f34b4bac2d4b21e8de490fbf",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "2.4"
+        },
+        {
+          "type": "table",
+          "target": "2.4.11"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.4.12",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.4",
+      "heading": "“了玻狂应力的检验,应采用下列方法:",
+      "raw_text": "2.4. 12 “了玻狂应力的检验，应采用下列方法:\nIC应用偏振片确定玻璃是否经钢化处理。\n27 应用表面应力检测仪测量玻璃表面应力，可按现行行业\n标准《建筑门窗、幕墙中空玻璃性能现场检测方法》JGVT 454\n进行表面应力现场检验。",
+      "clean_text": "2.4. 12 “了玻狂应力的检验,应采用下列方法:\nIC应用偏振片确定玻璃是否经钢化处理。\n27 应用表面应力检测仪测量玻璃表面应力,可按现行行业\n标准《建筑门窗、幕墙中空玻璃性能现场检测方法》JGVT 454\n进行表面应力现场检验。",
+      "text_sha256": "8aad5b18e31c200403c0d1adff31081eca96573ea8ef95597a5cd55f76311c48",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.4.13",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.4",
+      "heading": "幕墙玻璃边部加工质量的检验,应采用观察和手试的方",
+      "raw_text": "2.4.13 幕墙玻璃边部加工质量的检验，应采用观察和手试的方\n法检查机械磨边精度、倒棱及倒角情况，其倒棱宽度不应小于\nlmm，并应进行三边细磨或三边抛光，其他加工质量应符合国\n家现行有关标准的规定并满足设计要求。",
+      "clean_text": "2.4.13 幕墙玻璃边部加工质量的检验,应采用观察和手试的方\n法检查机械磨边精度、倒棱及倒角情况,其倒棱宽度不应小于\nlmm,并应进行三边细磨或三边抛光,其他加工质量应符合国\n家现行有关标准的规定并满足设计要求。",
+      "text_sha256": "b6c24e97cec89089eb1a936bd4d051dfa748e6b34ba8a7f76c21da90c3e2fcaa",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.4.14",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.4",
+      "heading": "中空玻璃质量的检验,应采用下列方法:",
+      "raw_text": "2.4.14 中空玻璃质量的检验，应采用下列方法:\n1 在玻璃安装或组装前，应以精度为 lmm 的直尺或精度\n为 0.05mm 的游标卡尺在被检玻璃的周边各取两点，测量玻璃\n及空气隔层的厚度和胶层厚度，并应分别取平均值。中空玻璃气\nDD\n体层厚度应符合现行行业标准《玻璃幕墙工程技术规范》JGj\n102 的规定并满足设计要求。\n2 应以精度为 lmm 的钢卷尺测量中空玻璃两对菠线长\n度差。\n3 应观察玻璃的外观及打胶质量情况。",
+      "clean_text": "2.4.14 中空玻璃质量的检验,应采用下列方法:\n1 在玻璃安装或组装前,应以精度为 lmm 的直尺或精度\n为 0.05mm 的游标卡尺在被检玻璃的周边各取两点,测量玻璃\n及空气隔层的厚度和胶层厚度,并应分别取平均值。中空玻璃气\nDD\n体层厚度应符合现行行业标准《玻璃幕墙工程技术规范》JGj\n102 的规定并满足设计要求。\n2 应以精度为 lmm 的钢卷尺测量中空玻璃两对菠线长\n度差。\n3 应观察玻璃的外观及打胶质量情况。",
+      "text_sha256": "7f2584eaeac1c8e8778c6ea98e6bb5dd3b8ce40dfb6d92b7e40c35a2fd83f216",
+      "page_from": 11,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": null
+        },
+        {
+          "page": 12,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.4.15",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.4",
+      "heading": "中空玻璃质量的检验,应符合下列规定4",
+      "raw_text": "2.4.15 中空玻璃质量的检验，应符合下列规定4\n1 玻璃厚度及空气隔层的厚度应符合国家现符有关标准的\n规定并满足设计要求。\n2 和形中空玻璃对角线之关ARNN炎于对角线平均长度\n的0.2%。\n3 胶层应双道密封，外道密封胶胶层宽度不应小于 5mm，\n并应满足设计要求。内道密封应采用丁基密封胶，了和攻胶层宽度\n不应小于 3mm。半隐框和人聊框荐墙的中空玻璃的外道密封胶应\n采用硅酮结构胶密封4 打胶应均匀、饱满、无空耻。\n4 中空玻璃的内表面不应有妨碍透视的?弛迹双胶粘剂飞溅\n现象。",
+      "clean_text": "2.4.15 中空玻璃质量的检验,应符合下列规定4\n1 玻璃厚度及空气隔层的厚度应符合国家现符有关标准的\n规定并满足设计要求。\n2 和形中空玻璃对角线之关ARNN炎于对角线平均长度\n的0.2%。\n3 胶层应双道密封,外道密封胶胶层宽度不应小于 5mm,\n并应满足设计要求。内道密封应采用丁基密封胶,了和攻胶层宽度\n不应小于 3mm。半隐框和人聊框荐墙的中空玻璃的外道密封胶应\n采用硅酮结构胶密封4 打胶应均匀、饱满、无空耻。\n4 中空玻璃的内表面不应有妨碍透视的?弛迹双胶粘剂飞溅\n现象。",
+      "text_sha256": "235f0d4932ce082137d179183193f8095f0d26bdb995e9c72617398f9194dadb",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.4.16",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.4",
+      "heading": "有允璃的光学及热工性能检验应按现行国家标准《建筑用",
+      "raw_text": "2. 4. 16 有允璃的光学及热工性能检验应按现行国家标准《建筑用\n节能玻璃纶毕肥热工参数现场测量换术条件与计算方法》GB/工\n3626忆换行。",
+      "clean_text": "2. 4. 16 有允璃的光学及热工性能检验应按现行国家标准《建筑用\n节能玻璃纶毕肥热工参数现场测量换术条件与计算方法》GB/工\n3626忆换行。",
+      "text_sha256": "89364c04c455bd8935427270a7a44ae341abf5de26fb857fa9b631eaf1c2240b",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.5.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.5",
+      "heading": "检验硅酮结构胶应采用下列方法:",
+      "raw_text": "2.$.2 检验硅酮结构胶应采用下列方法:\n1 应目测硅酮结构胶切开面的颜色和注胶密实度。\n2 应用精度为 0.02mnm 的游标卡尺对硅酮结构胶的特结宽\n度、厚度进行测量，检测时应对检测单元各边进行测量过每边应\n至少选取 3 个测点并取平均值，测量结果应满足设计要求h\n3 未完成安装的玻璃板块，硅酮结构胶粘结性能现场检验\n应按本标准附录也执行。\n4 已完成安装的玻璃板块，硅酮结构胶粘结性能现场检验\n应按现行行业标准《玻璃幕墙粘结苛此性检测评估技术标准》\nJGJ/T 413 的规定执行。\nSs 硅酮结构胶与附件的相容性可采用目测法，应检查接触\n部位是否存在颜色变化情况<",
+      "clean_text": "2.$.2 检验硅酮结构胶应采用下列方法:\n1 应目测硅酮结构胶切开面的颜色和注胶密实度。\n2 应用精度为 0.02mnm 的游标卡尺对硅酮结构胶的特结宽\n度、厚度进行测量,检测时应对检测单元各边进行测量过每边应\n至少选取 3 个测点并取平均值,测量结果应满足设计要求h\n3 未完成安装的玻璃板块,硅酮结构胶粘结性能现场检验\n应按本标准附录也执行。\n4 已完成安装的玻璃板块,硅酮结构胶粘结性能现场检验\n应按现行行业标准《玻璃幕墙粘结苛此性检测评估技术标准》\nJGJ/T 413 的规定执行。\nSs 硅酮结构胶与附件的相容性可采用目测法,应检查接触\n部位是否存在颜色变化情况<",
+      "text_sha256": "63f02c8b7e0db193bd3d46455644c5fbc25382ddb5de0fe7f34c2c7b1a3cebc6",
+      "page_from": 13,
+      "page_to": 13,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.5.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.5",
+      "heading": "玻璃幕墙用硅酮密封胶应对其外观质量、4主胶詹态及尺",
+      "raw_text": "2.5.3 玻璃幕墙用硅酮密封胶应对其外观质量、4主胶詹态及尺\n才进行现场检验，检验伺符合下列规定，\n1 密封胶表面应光滑，不得有裂缝现象4 *接占处厚度和颜\n色应一致。\n2 注腕应人饱满、平整、密实、无颖隙)\n3/ 密封胶粘结宽度、厚度应符合现行行业标准《玻璃幕墙\n卫程技杀规范》JGJ 102 的规定并满嘴设计要求。\n& 7 密封胶的各项性能尚应符合现行国家标准《硅酮和改性\n硅酮建筑密封胶》GB/T 14683 的规定。",
+      "clean_text": "2.5.3 玻璃幕墙用硅酮密封胶应对其外观质量、4主胶詹态及尺\n才进行现场检验,检验伺符合下列规定,\n1 密封胶表面应光滑,不得有裂缝现象4 *接占处厚度和颜\n色应一致。\n2 注腕应人饱满、平整、密实、无颖隙)\n3/ 密封胶粘结宽度、厚度应符合现行行业标准《玻璃幕墙\n卫程技杀规范》JGJ 102 的规定并满嘴设计要求。\n& 7 密封胶的各项性能尚应符合现行国家标准《硅酮和改性\n硅酮建筑密封胶》GB/T 14683 的规定。",
+      "text_sha256": "1ddad3f54fbaf840d1b5b6a65233503910bb68f5ba9e6a71bdeeef3c7fc23f21",
+      "page_from": 13,
+      "page_to": 13,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.5.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.5",
+      "heading": "检验硅酮密封胶,应采用观察检查、切割检查的方法,",
+      "raw_text": "2.5.4 检验硅酮密封胶，应采用观察检查、切割检查的方法，\n并应按本标准第 2. 5. 2 条的方法测量密封胶的宽度和厚度。\n2.5$.5 其他密封材料及衬垫材料的检验，应符合下列规定:\n1 应采用有弹性、耐老化的密封材料;橡胶密封条不应有\n硬化龟裂现象。\n2 密封胶条的性能应符合现行国家标准《建筑门窗、幕墙\n用密封胶条》GB/T 24498 的规定。\n3 衬垫材料与硅酮结构胶、密封胶应相容。\n4 双面胶带的粘结性能应满足设计要求。\n7",
+      "clean_text": "2.5.4 检验硅酮密封胶,应采用观察检查、切割检查的方法,\n并应按本标准第 2. 5. 2 条的方法测量密封胶的宽度和厚度。\n2.5$.5 其他密封材料及衬垫材料的检验,应符合下列规定:\n1 应采用有弹性、耐老化的密封材料;橡胶密封条不应有\n硬化龟裂现象。\n2 密封胶条的性能应符合现行国家标准《建筑门窗、幕墙\n用密封胶条》GB/T 24498 的规定。\n3 衬垫材料与硅酮结构胶、密封胶应相容。\n4 双面胶带的粘结性能应满足设计要求。\n7",
+      "text_sha256": "6c3f9eebfe367bce7297a38c81d6243337fd38603ccb884271e71cb40480c777",
+      "page_from": 13,
+      "page_to": 13,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.5.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.5",
+      "heading": "检验其他密封材料及衬垫材料,应采用观察检查的方法;",
+      "raw_text": "2.5.6 检验其他密封材料及衬垫材料，应采用观察检查的方法;\n密封材料的延伸性应以手工拉伸的方法进行检验。",
+      "clean_text": "2.5.6 检验其他密封材料及衬垫材料,应采用观察检查的方法;\n密封材料的延伸性应以手工拉伸的方法进行检验。",
+      "text_sha256": "50e80563ebaef32469adc19138cd9af4f000aa7eaf899ef0015b3b75cd34439b",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.6.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "五金件外观的检验,应符合下列规定:",
+      "raw_text": "2.6.1 五金件外观的检验，应符合下列规定:\n1 玻璃幕墙中与铝合金型材接触的五金件应有洲几不锈钢材\n或铝制品，否则应加设绝缘垫片或采取其他防腐伺措施。\n2 除不锈钢外，其他钢材应进行表面热混镀锌或其他满足\n设计要求的防腐处理。",
+      "clean_text": "2.6.1 五金件外观的检验,应符合下列规定:\n1 玻璃幕墙中与铝合金型材接触的五金件应有洲几不锈钢材\n或铝制品,否则应加设绝缘垫片或采取其他防腐伺措施。\n2 除不锈钢外,其他钢材应进行表面热混镀锌或其他满足\n设计要求的防腐处理。",
+      "text_sha256": "26e3eddbacefc8b0df2a1ad1eef629d4b1747668c25c3cfe3dbb9e2cbcfcac78",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.6.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "五金件外观的检验,应采用观察检查的方法。",
+      "raw_text": "2.6.2 五金件外观的检验，应采用观察检查的方法。",
+      "clean_text": "2.6.2 五金件外观的检验,应采用观察检查的方法。",
+      "text_sha256": "3b064aa95fd73369aa5da1c1610567f0cefbf9b1bddbb5f00d0acd9ae65e71ac",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.6.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "转接件、连接件的检验,尿符合下列规定:",
+      "raw_text": "2.6.3 转接件、连接件的检验,尿符合下列规定:\n1 转接件、连接件处观应平整，不得有有裂纹、和妃刺、四坑、\n变形等缺陷。\n2 ，当和采用碳素钢时，表面应作热浸镀锌或其他满足设计要\n求的防腐处理。\n3 转接件关连接件的壁厚不得有人侦差。",
+      "clean_text": "2.6.3 转接件、连接件的检验,尿符合下列规定:\n1 转接件、连接件处观应平整,不得有有裂纹、和妃刺、四坑、\n变形等缺陷。\n2 ,当和采用碳素钢时,表面应作热浸镀锌或其他满足设计要\n求的防腐处理。\n3 转接件关连接件的壁厚不得有人侦差。",
+      "text_sha256": "b0189d45eb8679317bcbf3c27b79269cca8c47ca6636ebb2bb25e1fb3cef3647",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.6.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "转接件\" 连接件的检验,应淋用下列方法:",
+      "raw_text": "2.6.4 转接件\" 连接件的检验，应淋用下列方法:\n1 应观察检查转接件、连接件的外观质量。\n2闪应用精度为 Imm 的钢直尺测量构造凡寸,用精度为\n0. 05imot 的游标卡斥测量壁厚。",
+      "clean_text": "2.6.4 转接件\" 连接件的检验,应淋用下列方法:\n1 应观察检查转接件、连接件的外观质量。\n2闪应用精度为 Imm 的钢直尺测量构造凡寸,用精度为\n0. 05imot 的游标卡斥测量壁厚。",
+      "text_sha256": "71e6d36bd25122597a55b3ea4f74d84caf5819de1fb7b54bc2bed38774eed5bd",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.6.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "紧固件的检验,应符合下列规定:",
+      "raw_text": "2.6.5 紧固件的检验，应符合下列规定:\n1 紧固件宜采用不锈钢六角螺栓，不锈钢六角螺栓应带有\n弹簧垫圈。当未采用弹簧垫圈时，应有防松脱措施。主要受力杆\n件不应采用自攻螺钉连接。\n2 ，锦钉可采用不锈钢锦钉或抽芯铝钾钉，作为结构受力的\n锦钉应进行受力验算，构件之间的受力连接不得采用抽芯销\n锦钉。",
+      "clean_text": "2.6.5 紧固件的检验,应符合下列规定:\n1 紧固件宜采用不锈钢六角螺栓,不锈钢六角螺栓应带有\n弹簧垫圈。当未采用弹簧垫圈时,应有防松脱措施。主要受力杆\n件不应采用自攻螺钉连接。\n2 ,锦钉可采用不锈钢锦钉或抽芯铝钾钉,作为结构受力的\n锦钉应进行受力验算,构件之间的受力连接不得采用抽芯销\n锦钉。",
+      "text_sha256": "96e6c9ef192fc9cce4040a509ced54271d800ac65eaa34f90b33d3bf2576b46e",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.6.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "应采用观察检查的方法,检验紧固件的使用。",
+      "raw_text": "2.6.6 应采用观察检查的方法，检验紧固件的使用。",
+      "clean_text": "2.6.6 应采用观察检查的方法,检验紧固件的使用。",
+      "text_sha256": "933995b455bd90284d4c516668e50b8846dce1403954ab3a60d294f8384694ce",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.6.7",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "门窗五金件的检验应符合下列规定 :",
+      "raw_text": "2.6.7 门窗五金件的检验应符合下列规定 :\n1 门窗五金件的外观质量应符合现行国家标准《建筑门窗\n8\n五金件“通用要求》GB/T 32223 的规定并满足设计要求。\n2门窗五金件的力学性能应符合现行国家相关标准的规定\n并满足设计要求。",
+      "clean_text": "2.6.7 门窗五金件的检验应符合下列规定 :\n1 门窗五金件的外观质量应符合现行国家标准《建筑门窗\n8\n五金件“通用要求》GB/T 32223 的规定并满足设计要求。\n2门窗五金件的力学性能应符合现行国家相关标准的规定\n并满足设计要求。",
+      "text_sha256": "43a964ddde48cdc86f3b1d291d87b385455377da2f1d7fea13034a4a0e6ba9f7",
+      "page_from": 14,
+      "page_to": 15,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": null
+        },
+        {
+          "page": 15,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.6.8",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "检验门窗五金件,应采用下列方法:",
+      "raw_text": "2.6.8 检验门窗五金件，应采用下列方法:\n1 应用磁铁检查门窗五金件的材质。\n2 应采用观察检查和手动试验的方法，检验份窗五金件的\n外观质量和活动性能。",
+      "clean_text": "2.6.8 检验门窗五金件,应采用下列方法:\n1 应用磁铁检查门窗五金件的材质。\n2 应采用观察检查和手动试验的方法,检验份窗五金件的\n外观质量和活动性能。",
+      "text_sha256": "3ad073bfc74c08ffed6ecbde6b325c3d26e957e4a3fd5fbeae0490f47feff038",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.7.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "铅合金型材的检验,应提供下列资料:",
+      "raw_text": "2.7.1 铅合金型材的检验，应提供下列资料:\n1 型材产品合格证。\n2 ”型材力学性能检验报告 。",
+      "clean_text": "2.7.1 铅合金型材的检验,应提供下列资料:\n1 型材产品合格证。\n2 ”型材力学性能检验报告 。",
+      "text_sha256": "b890385c81f38d9afec0bad7b5346e7dcb00bdb8f2a82a4c06f204be071d0e96",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.7.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "钢材的检验,应提供下列资料:",
+      "raw_text": "2.7.2 钢材的检验，应提供下列资料:\n1 钢材产品合格证。\n2钢材力学性能检验报告。",
+      "clean_text": "2.7.2 钢材的检验,应提供下列资料:\n1 钢材产品合格证。\n2钢材力学性能检验报告。",
+      "text_sha256": "524e2fa5b5a86b542852448bb75abd27a866b425f30dfe7eb78f65864586314a",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.7.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "玻璃的检验 应提供下列资料:",
+      "raw_text": "2.7.3 玻璃的检验 应提供下列资料:\n1 玻璃产品合格证、检验报告$\n2人阴光控制镀膜玻璃、低辐射镀腊玻璃应有光学性能检验\n报告。\n3Y 进口玻璃应有国家商检部门的商检证。",
+      "clean_text": "2.7.3 玻璃的检验 应提供下列资料:\n1 玻璃产品合格证、检验报告$\n2人阴光控制镀膜玻璃、低辐射镀腊玻璃应有光学性能检验\n报告。\n3Y 进口玻璃应有国家商检部门的商检证。",
+      "text_sha256": "edef270fc7a4a243086df6856ebbe6592e498c9a80e3994fb2348d026bf5dbae",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.7.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "硅酮结构胶及密封材料的检验,应提供下列资料;",
+      "raw_text": "2.7.4 硅酮结构胶及密封材料的检验，应提供下列资料;\n1 硅酮胶结构剥离试验记录。\n2 每批硅酮结构胶的质量保证书和产品合格证。\n3 硅酮结构胶、密封胶与实际工程用基材的相容性检验\n报告。\n4 密封材料及衬垫材料产品合格让。",
+      "clean_text": "2.7.4 硅酮结构胶及密封材料的检验,应提供下列资料;\n1 硅酮胶结构剥离试验记录。\n2 每批硅酮结构胶的质量保证书和产品合格证。\n3 硅酮结构胶、密封胶与实际工程用基材的相容性检验\n报告。\n4 密封材料及衬垫材料产品合格让。",
+      "text_sha256": "60af9d918ac3c033d33f517b838cf21c25b5a379d6eb268a0c0e159077a8e2fb",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.7.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "五金件及其他配件的检验,应提供下列资料:",
+      "raw_text": "2.7.5 五金件及其他配件的检验，应提供下列资料:\n1 钢材产品合格证。\n2 ， 连接件产品合格证。\n3 镀锌或其他防腐工艺处理质量证书。\n9\n4 螺栓、螺母、门窗五金件各自产品合格证、检验报告。\ns 门窗配件产品合格证。\n6 钾钉力学性能检验报告。         -你\n7\n了和铭\nMA了\n给\nAN\n人\n地\n放       从\n“攻)       ,治\nNS\nV%y          ，\n了0\n3.1 一般规定",
+      "clean_text": "2.7.5 五金件及其他配件的检验,应提供下列资料:\n1 钢材产品合格证。\n2 , 连接件产品合格证。\n3 镀锌或其他防腐工艺处理质量证书。\n9\n4 螺栓、螺母、门窗五金件各自产品合格证、检验报告。\ns 门窗配件产品合格证。\n6 钾钉力学性能检验报告。         -你\n7\n了和铭\nMA了\n给\nAN\n人\n地\n放       从\n“攻)       ,治\nNS\nV%y          ,\n了0\n3.1 一般规定",
+      "text_sha256": "b07475f737ecd1dfe69e74cb09b3de3fef3b12fcf944b4e677cb68b38e76ad3b",
+      "page_from": 15,
+      "page_to": 17,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": null
+        },
+        {
+          "page": 16,
+          "bbox": null
+        },
+        {
+          "page": 17,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "玻璃幕墙工程防火构造应按防火分区总数抽查 5%,并",
+      "raw_text": "3.1.1 玻璃幕墙工程防火构造应按防火分区总数抽查 5%，并\n不得少于3 处。",
+      "clean_text": "3.1.1 玻璃幕墙工程防火构造应按防火分区总数抽查 5%,并\n不得少于3 处。",
+      "text_sha256": "4a283c965ec695329fea5b7f72e3ff373d926dd944743c85ac69e15694555b10",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "玻璃幕墙工程的防火构造的检测除应符合本标准规定外,",
+      "raw_text": "3.1.2 玻璃幕墙工程的防火构造的检测除应符合本标准规定外，\n尚应符合现行国家标准《建筑恋计防火规范》GB 50016 和《建\n筑内部装修设计防火规范》G召 50222*的规定。\n342 检验项目",
+      "clean_text": "3.1.2 玻璃幕墙工程的防火构造的检测除应符合本标准规定外,\n尚应符合现行国家标准《建筑恋计防火规范》GB 50016 和《建\n筑内部装修设计防火规范》G召 50222*的规定。\n342 检验项目",
+      "text_sha256": "0b63853678b540d606f1cabc5fdc5c4fcddbb2340a3811740b356c159757fa6b",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "幕墙防火构造的检验,应符合下列规定",
+      "raw_text": "3.2.1 幕墙防火构造的检验，应符合下列规定\n1 幕墙与楼板、墙、柱之间应按设计要浅设置横向、坚向\n连续的防火隔晰&\n2 ”无窗档增的玻璃人幕墙，应在每层楼板处板外沿设置耐火\n极限不供村1]芋、高度不低于 1. 2守-的不燃烧实体墙或防火玻璃\n墙兴 当宝内设置自动喷水灭火系统时，该部分墙体的高度不应小\n于 0sS。\n3 同一玻璃板块不宜跨越两个防火分区。",
+      "clean_text": "3.2.1 幕墙防火构造的检验,应符合下列规定\n1 幕墙与楼板、墙、柱之间应按设计要浅设置横向、坚向\n连续的防火隔晰&\n2 ”无窗档增的玻璃人幕墙,应在每层楼板处板外沿设置耐火\n极限不供村1]芋、高度不低于 1. 2守-的不燃烧实体墙或防火玻璃\n墙兴 当宝内设置自动喷水灭火系统时,该部分墙体的高度不应小\n于 0sS。\n3 同一玻璃板块不宜跨越两个防火分区。",
+      "text_sha256": "79d0c82b881b3d8907c059e226ca8f5e20a9e3352154265dc458a136b9a4704f",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "检验幕墙防火构造,应在幕墙与楼板、墙、柱、楼梯间",
+      "raw_text": "3.2.2 检验幕墙防火构造，应在幕墙与楼板、墙、柱、楼梯间\n隔断处，采用观察的方法进行。",
+      "clean_text": "3.2.2 检验幕墙防火构造,应在幕墙与楼板、墙、柱、楼梯间\n隔断处,采用观察的方法进行。",
+      "text_sha256": "31706f45490d9aff70848a8f1ed9b255f4e264a60dbaf10026aecd83dc000695",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "幕墙防火节点的检验,应符合下列规定:",
+      "raw_text": "3.2.3 幕墙防火节点的检验，应符合下列规定:\n1 防火节点构造应符合现行国家标准《建筑设计防火规范》\nGB 50016 和《建筑内部装修设计防火规范》GB 50222 的规定并\n满足设计要求。\n2 防火材料的种类、耐火等级应符合现行国家标准《建筑\n设计防火规范》GB 50016 和《建筑内部装修设计防火规范》GB\n50222 的规定。\n71\n3 防火材料应安装牢固、无遗漏，并应严密无颖队。\n4 镀锌钢衬板不得与铝合金型材直接接触，衬板安装固定\n后，应进行密封处理。\ns 防火层与幕墙和主体结构间的缝隙必须用防火密封材料",
+      "clean_text": "3.2.3 幕墙防火节点的检验,应符合下列规定:\n1 防火节点构造应符合现行国家标准《建筑设计防火规范》\nGB 50016 和《建筑内部装修设计防火规范》GB 50222 的规定并\n满足设计要求。\n2 防火材料的种类、耐火等级应符合现行国家标准《建筑\n设计防火规范》GB 50016 和《建筑内部装修设计防火规范》GB\n50222 的规定。\n71\n3 防火材料应安装牢固、无遗漏,并应严密无颖队。\n4 镀锌钢衬板不得与铝合金型材直接接触,衬板安装固定\n后,应进行密封处理。\ns 防火层与幕墙和主体结构间的缝隙必须用防火密封材料",
+      "text_sha256": "14001d7e5e1a050aff90c5135eb2b3ee49670407ee06aa3d94c30ce6e02acb94",
+      "page_from": 17,
+      "page_to": 18,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": null
+        },
+        {
+          "page": 18,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "检验幕墙防火节点,应在幕墙与楼板&描柱、楼梯间",
+      "raw_text": "3.2.4 检验幕墙防火节点，应在幕墙与楼板&描柱、楼梯间\n隔断处，采用观察、触摸的方法进行。",
+      "clean_text": "3.2.4 检验幕墙防火节点,应在幕墙与楼板&描柱、楼梯间\n隔断处,采用观察、触摸的方法进行。",
+      "text_sha256": "62aece27ac071fda5a7cc0e7673449719b33945b1c79ae494c22e18319e9b370",
+      "page_from": 18,
+      "page_to": 18,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 18,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "防火材料铺设的检验,应符合下列规定4",
+      "raw_text": "3.2.5 防火材料铺设的检验，应符合下列规定4\n1 防火材料的种类、材质、耐火等级和铺设厚度，应满足\n设计要求。\n2 ，承托板厚度、承托板之间及承托板与幕墙结构、窗槛墙\n或防火裙墙之间的缝陈填充>应符合设计的规定。\n3 防火材料铺设应饱满2的义、无遗漏，厚度威清足设计\n要求。\n4 防火材料不得与幕墙玻璃直接接触, 4防火材料朝玻璃面\n处宜采用装饰林笠履盖。",
+      "clean_text": "3.2.5 防火材料铺设的检验,应符合下列规定4\n1 防火材料的种类、材质、耐火等级和铺设厚度,应满足\n设计要求。\n2 ,承托板厚度、承托板之间及承托板与幕墙结构、窗槛墙\n或防火裙墙之间的缝陈填充>应符合设计的规定。\n3 防火材料铺设应饱满2的义、无遗漏,厚度威清足设计\n要求。\n4 防火材料不得与幕墙玻璃直接接触, 4防火材料朝玻璃面\n处宜采用装饰林笠履盖。",
+      "text_sha256": "1b2f5eb5e4642728a0b3635532736567ebf206ae3c3b4008f2059ddc6f16153c",
+      "page_from": 18,
+      "page_to": 18,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 18,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.6",
+      "heading": "检难防火材料的铺设,应在故墙与楼板和主体结构之间",
+      "raw_text": "3.2.6 检难防火材料的铺设，应在故墙与楼板和主体结构之间\n用观察和和甬换方法进行，并采用精麻肖 3mm 的钢直斥和精度为\n0302mpa 的游标卡斥测量。",
+      "clean_text": "3.2.6 检难防火材料的铺设,应在故墙与楼板和主体结构之间\n用观察和和甬换方法进行,并采用精麻肖 3mm 的钢直斥和精度为\n0302mpa 的游标卡斥测量。",
+      "text_sha256": "910f98c461966ca1716dc038e98aa58a35a1aec5fdaf218b4e5d6a6b6c2fb457",
+      "page_from": 18,
+      "page_to": 18,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 18,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "检验防火构造,应提供下列资料:",
+      "raw_text": "3.3.1 检验防火构造，应提供下列资料:\n1 设计文件、图纸资料。\n2 防火材料产品合格证、材料燃烧性能检验报告。\n3 防火构造节点隐蔽工程检查记录。\n阴\n4 防备检验\n4.1 一般规定",
+      "clean_text": "3.3.1 检验防火构造,应提供下列资料:\n1 设计文件、图纸资料。\n2 防火材料产品合格证、材料燃烧性能检验报告。\n3 防火构造节点隐蔽工程检查记录。\n阴\n4 防备检验\n4.1 一般规定",
+      "text_sha256": "8e609ad9348db25dc5e27dd368b4dd27d18b0b74f73b4c75c5cab4eebaaad80a",
+      "page_from": 18,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 18,
+          "bbox": null
+        },
+        {
+          "page": 19,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "玻璃幕墙工程防雷措施的检验抽样及应符合下列规定,",
+      "raw_text": "4.1.1 玻璃幕墙工程防雷措施的检验抽样及应符合下列规定，\n1 有均压环的楼层数少于或等于3 展时4 /应全数检查; 多\n于 3 层时，抽查不得少于 3 层，对有交响堵盖顶的必须检查，每\n层抽查不应少于 3 处。\n2 无均压环的楼层抽查耻得少手 2 层，每层抽查不应少于\n3 处。",
+      "clean_text": "4.1.1 玻璃幕墙工程防雷措施的检验抽样及应符合下列规定,\n1 有均压环的楼层数少于或等于3 展时4 /应全数检查; 多\n于 3 层时,抽查不得少于 3 层,对有交响堵盖顶的必须检查,每\n层抽查不应少于 3 处。\n2 无均压环的楼层抽查耻得少手 2 层,每层抽查不应少于\n3 处。",
+      "text_sha256": "401726752488e01b1aa2e6ff29aec9e4a50964ccdb30de4e05543aff2014842b",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "幕墙防雷除应执行本标准的规定外,尚应符合现行国家",
+      "raw_text": "4.1.2 幕墙防雷除应执行本标准的规定外，尚应符合现行国家\n标准《建筑物防雷设计痢范》GB 50057、《建筑物防雷工程施工\n与质量验收规范》.CB 50601 及《民用建筑帅气设计标准》GB\n51348 的规定%\n4.2 检验/项\\目\n425 TIX 玻璃幕墙金属框架连接的检验，应符合下列规定，\n2Z 幕墙所有人金属框架应互相连接，形成导电通路。\n2 连接材料的材质、截面尺寸、连接长度应满足设计要求。\n3 连接接触面应紧密可靠，不松动。",
+      "clean_text": "4.1.2 幕墙防雷除应执行本标准的规定外,尚应符合现行国家\n标准《建筑物防雷设计痢范》GB 50057、《建筑物防雷工程施工\n与质量验收规范》.CB 50601 及《民用建筑帅气设计标准》GB\n51348 的规定%\n4.2 检验/项\\目\n425 TIX 玻璃幕墙金属框架连接的检验,应符合下列规定,\n2Z 幕墙所有人金属框架应互相连接,形成导电通路。\n2 连接材料的材质、截面尺寸、连接长度应满足设计要求。\n3 连接接触面应紧密可靠,不松动。",
+      "text_sha256": "82f526ffa1a512fb9144f9101679b4cf6c8bb2164b2c94e734db93d338f89a86",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "检验玻璃幕墙金属框架的连接,应采用下列方法,",
+      "raw_text": "4.2.2 检验玻璃幕墙金属框架的连接，应采用下列方法，\n1 用接地电阻仪或兆欧表测量检查。\n2 ， 观察、手动试验，并用精度为 lmm 的钢卷尺、精度为\n0.02mm 的游标卡尺测量。",
+      "clean_text": "4.2.2 检验玻璃幕墙金属框架的连接,应采用下列方法,\n1 用接地电阻仪或兆欧表测量检查。\n2 , 观察、手动试验,并用精度为 lmm 的钢卷尺、精度为\n0.02mm 的游标卡尺测量。",
+      "text_sha256": "e5c26747fccef7bdafc82115c2f7073d8d15b03963e7e7bd99c5a57467518479",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "玻璃幕墙与主体结构防雷装置连接的检验,应符合下列",
+      "raw_text": "4.2.3 玻璃幕墙与主体结构防雷装置连接的检验，应符合下列\n规定:\n1 连接材质、截面尺寸和连接方式应满足设计要求。\n2 幕墙金属框架与主体结构防雷装置的连接应紧密可靠，\n13\n应采用焊接或机械连接，形成导电通路。连接点水平间距不应大\n于防雷引下线的间距，垂直间距不应大于均压环的间距。\n3 女儿墙压顶黑板宜与女儿墙部位幕墙框架连接，人扫沙雯\n部位幕墙框架与防雷装置的连接节点宜明露，其连接应满忠设计\n要求。",
+      "clean_text": "4.2.3 玻璃幕墙与主体结构防雷装置连接的检验,应符合下列\n规定:\n1 连接材质、截面尺寸和连接方式应满足设计要求。\n2 幕墙金属框架与主体结构防雷装置的连接应紧密可靠,\n13\n应采用焊接或机械连接,形成导电通路。连接点水平间距不应大\n于防雷引下线的间距,垂直间距不应大于均压环的间距。\n3 女儿墙压顶黑板宜与女儿墙部位幕墙框架连接,人扫沙雯\n部位幕墙框架与防雷装置的连接节点宜明露,其连接应满忠设计\n要求。",
+      "text_sha256": "df3014c384c88eb8fd4aa6042a6dabb2c0230ec4da45f37e7be00a951d2f6386",
+      "page_from": 19,
+      "page_to": 20,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": null
+        },
+        {
+          "page": 20,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "检验玻璃幕墙与主体结构防雷装置的连核应在幕墙杠",
+      "raw_text": "4.2.4 检验玻璃幕墙与主体结构防雷装置的连核应在幕墙杠\n架与主体结构防雷装置连接部位，采用接地电阻仪或兆欧表测量\n和观察检查 。\n4.3 质量保证资料",
+      "clean_text": "4.2.4 检验玻璃幕墙与主体结构防雷装置的连核应在幕墙杠\n架与主体结构防雷装置连接部位,采用接地电阻仪或兆欧表测量\n和观察检查 。\n4.3 质量保证资料",
+      "text_sha256": "9427e6f8b58ea1857274ac3bb06cbad584ae3be18b068de4f1d47b9bf77c7775",
+      "page_from": 20,
+      "page_to": 20,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 20,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "防雷检验,应提供下列资料|:",
+      "raw_text": "4.3.1 防雷检验，应提供下列资料|:\n1 设计图纸资料。\n2 防雷装置连接测试记录\n3 隐蔽工程检查记录。\n14\nS 证点与连接检验\ns.1 一般规定",
+      "clean_text": "4.3.1 防雷检验,应提供下列资料|:\n1 设计图纸资料。\n2 防雷装置连接测试记录\n3 隐蔽工程检查记录。\n14\nS 证点与连接检验\ns.1 一般规定",
+      "text_sha256": "da10a4dee2d084ebcd1bfc31cb9b2eb9c225fc4445633affe41eb068c8c26e64",
+      "page_from": 20,
+      "page_to": 21,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 20,
+          "bbox": null
+        },
+        {
+          "page": 21,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "节点的检验抽样,应符合下列规定",
+      "raw_text": "S.1.1 节点的检验抽样，应符合下列规定\n1 新建及维修改造的玻璃幕墙工程祭每幅幕墙应按各类节\n点总数的 5%%抽样检验，且每类节点不永光于 3 个;锚栓外观检\n查应按 5汶抽样检验，且每种锚栓疏得多于 10 套，锚栓力学性\n能试验应按 5000 个为一个检验批筷不足 5000 个按一个检验批计\n算，每批抽检 3 根。\n2 既有玻璃幕墙工程\\A检验批最小样本容量应按现行国家\n标准《建筑结构检测技林标准》GB/T 50344 的规定执行。\n3 节点连接质量除应符合本标准的规冠外2 尚应符合工程\n设计要求及现行符业标准《玻璃幕墙工程技术规范》JGJ 102 和\n《混凝土结构后销固技术规程》JGJ NM 的规定。",
+      "clean_text": "S.1.1 节点的检验抽样,应符合下列规定\n1 新建及维修改造的玻璃幕墙工程祭每幅幕墙应按各类节\n点总数的 5%%抽样检验,且每类节点不永光于 3 个;锚栓外观检\n查应按 5汶抽样检验,且每种锚栓疏得多于 10 套,锚栓力学性\n能试验应按 5000 个为一个检验批筷不足 5000 个按一个检验批计\n算,每批抽检 3 根。\n2 既有玻璃幕墙工程\\A检验批最小样本容量应按现行国家\n标准《建筑结构检测技林标准》GB/T 50344 的规定执行。\n3 节点连接质量除应符合本标准的规冠外2 尚应符合工程\n设计要求及现行符业标准《玻璃幕墙工程技术规范》JGJ 102 和\n《混凝土结构后销固技术规程》JGJ NM 的规定。",
+      "text_sha256": "cd9402291e7e17b801980cdd378fa4966b2d544770c8cb40e8cd4d7e51d3c4e2",
+      "page_from": 21,
+      "page_to": 21,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 21,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "/幕琅王程连接检验前,委托方应提供下列资料:",
+      "raw_text": "Ss.1.2/幕琅王程连接检验前，委托方应提供下列资料:\nTD 幕墙工程主体建筑、结构竣开图纸。\n24 幕墙工程竣工图纸及相关资料文件。\n3 幕墙各项性能检测报告文件。\n4 需要的其他资料。\ns.2 检验项目",
+      "clean_text": "Ss.1.2/幕琅王程连接检验前,委托方应提供下列资料:\nTD 幕墙工程主体建筑、结构竣开图纸。\n24 幕墙工程竣工图纸及相关资料文件。\n3 幕墙各项性能检测报告文件。\n4 需要的其他资料。\ns.2 检验项目",
+      "text_sha256": "99718792dba6deab3ce22aec1268371cdf47fdfb429641d4efe812ecaca8ddce",
+      "page_from": 21,
+      "page_to": 21,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 21,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "幕墙连接件的检验,应符合下列规定:",
+      "raw_text": "s.2.1 幕墙连接件的检验，应符合下列规定:\n1 连接件、绝缘片、紧固件的规格、数量应符合现行行业\n标准《玻璃幕墙工程技术规范》JGJ 102 的规定并满足设计\n2 连接件应安装牢固。螺栓应有防松脱措施。\n3 连接件的可调节构造应用螺栓牢固连接，并有防滑动措\n15\n施。角码调节范围应满足使用要求。\n4 连接件与埋件之间的位置偏差使用钢板或型钢焊接调整\n时，构造形式与焊颖应满足设计要求。\ns 埋件、连接件表面防腐层应完整、不破损。",
+      "clean_text": "s.2.1 幕墙连接件的检验,应符合下列规定:\n1 连接件、绝缘片、紧固件的规格、数量应符合现行行业\n标准《玻璃幕墙工程技术规范》JGJ 102 的规定并满足设计\n2 连接件应安装牢固。螺栓应有防松脱措施。\n3 连接件的可调节构造应用螺栓牢固连接,并有防滑动措\n15\n施。角码调节范围应满足使用要求。\n4 连接件与埋件之间的位置偏差使用钢板或型钢焊接调整\n时,构造形式与焊颖应满足设计要求。\ns 埋件、连接件表面防腐层应完整、不破损。",
+      "text_sha256": "267a2b3cbd8c7a0103c3c309a1cc557046c71d5f0a1a3772c25839608192efc3",
+      "page_from": 21,
+      "page_to": 22,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 21,
+          "bbox": null
+        },
+        {
+          "page": 22,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "检验幕墙连接件,应在幕墙与主体结构连接节点处观察,",
+      "raw_text": "5.2.2 检验幕墙连接件，应在幕墙与主体结构连接节点处观察，\n手动检查，并应采用精度为 Imm 的钢直太和烛缝量规测量。幕\n墙预埋件与主体结构的连接质量现场检验应掏本标准附录 C\n执行。",
+      "clean_text": "5.2.2 检验幕墙连接件,应在幕墙与主体结构连接节点处观察,\n手动检查,并应采用精度为 Imm 的钢直太和烛缝量规测量。幕\n墙预埋件与主体结构的连接质量现场检验应掏本标准附录 C\n执行。",
+      "text_sha256": "ad52d9010cedf1fd32dd2a2a3a2566ca133b70fa09a6dfa8337da7537020b7e4",
+      "page_from": 22,
+      "page_to": 22,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 22,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "appendix",
+          "target": "C"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "锚栓连接的检验,应符合下列规定:",
+      "raw_text": "S.2.3 锚栓连接的检验，应符合下列规定:\n1 使用锚栓进行锚固连接时，“销栓的类型、规格、数量、\n布置位置和锚固深度应符合现行衍业标准《混凝土结构后锚固技\n术规程》JGJ 145 的规定并满足迹计要求。\n2 锚栓的埋设应牢固SNX可靠，不得露套管。",
+      "clean_text": "S.2.3 锚栓连接的检验,应符合下列规定:\n1 使用锚栓进行锚固连接时,“销栓的类型、规格、数量、\n布置位置和锚固深度应符合现行衍业标准《混凝土结构后锚固技\n术规程》JGJ 145 的规定并满足迹计要求。\n2 锚栓的埋设应牢固SNX可靠,不得露套管。",
+      "text_sha256": "271a54d15b134762233263a66740037f5aee6b25087ea08ac52b8a453a7aab34",
+      "page_from": 22,
+      "page_to": 22,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 22,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "锚栓连接的检验,应采用下列方法:",
+      "raw_text": "5.2.4 锚栓连接的检验，应采用下列方法:\n1 用精度泵大于售量程 2%的锚栓拉拔仪精度为 0.01mm\n的位移计和记录仪检验锚栓的锚固性能\n2 ”观察检查锚栓埋设的外观质晤、 用精度为 0.05mm 的深\n度尺测量锚固深度。\nS4255兴幕墙顶部连接的检验，应符合下列规定:\n&Y 女儿墙压顶坡度正确，音板安装牢固，不松动、不渗漏、\n无空除。女儿墙内侧罩板深度不应小于 150mm，晶板与女儿墙\n之间的缝除应使用密封胶密封。\n2 密封胶注胶应严密平顺，粘结牢固，不渗漏，不污染相\n邻表面。\n5s.2.6 检验幕墙顶部的连接时，应在幕墙项部和女儿墙压顶部\n位手动和观察检查。设计有要求时，可进行淋水试验。",
+      "clean_text": "5.2.4 锚栓连接的检验,应采用下列方法:\n1 用精度泵大于售量程 2%的锚栓拉拔仪精度为 0.01mm\n的位移计和记录仪检验锚栓的锚固性能\n2 ”观察检查锚栓埋设的外观质晤、 用精度为 0.05mm 的深\n度尺测量锚固深度。\nS4255兴幕墙顶部连接的检验,应符合下列规定:\n&Y 女儿墙压顶坡度正确,音板安装牢固,不松动、不渗漏、\n无空除。女儿墙内侧罩板深度不应小于 150mm,晶板与女儿墙\n之间的缝除应使用密封胶密封。\n2 密封胶注胶应严密平顺,粘结牢固,不渗漏,不污染相\n邻表面。\n5s.2.6 检验幕墙顶部的连接时,应在幕墙项部和女儿墙压顶部\n位手动和观察检查。设计有要求时,可进行淋水试验。",
+      "text_sha256": "bd0d5c02f937ca962a4c60c5ef0ec8db65b8b531cc447f1c4f07bb91145423cf",
+      "page_from": 22,
+      "page_to": 22,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 22,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.7",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "幕墙底部连接的检验,应符合下列规定:",
+      "raw_text": "s.2.7 幕墙底部连接的检验，应符合下列规定:\n1 镀锌钢材的连接件不得直接接触铝合金立柱。\n2 立柱、底部横梁及幕墙板块与主体结构之间应有伸缩空\n陈。空隙宽度应符合现行行业标准《玻璃幕墙工程技术规范》\n106\nJGJ 102 的规定并满足设计要求，应用弹性密封材料伦填，不得\n用水泥砂浆或其他硬质材料能填。\n3 密封胶应平顺严密、粘结牢固。",
+      "clean_text": "s.2.7 幕墙底部连接的检验,应符合下列规定:\n1 镀锌钢材的连接件不得直接接触铝合金立柱。\n2 立柱、底部横梁及幕墙板块与主体结构之间应有伸缩空\n陈。空隙宽度应符合现行行业标准《玻璃幕墙工程技术规范》\n106\nJGJ 102 的规定并满足设计要求,应用弹性密封材料伦填,不得\n用水泥砂浆或其他硬质材料能填。\n3 密封胶应平顺严密、粘结牢固。",
+      "text_sha256": "130048c501e34eb6745cb32b239357a7e775ae5edb638fbb610bcd8dfc404be9",
+      "page_from": 22,
+      "page_to": 23,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 22,
+          "bbox": null
+        },
+        {
+          "page": 23,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.8",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "检验幕墙底部连接,应在幕墙底部采用精度方dinm 的",
+      "raw_text": "s.2.8 检验幕墙底部连接,应在幕墙底部采用精度方dinm 的\n钢直尺测量和观察检查。",
+      "clean_text": "s.2.8 检验幕墙底部连接,应在幕墙底部采用精度方dinm 的\n钢直尺测量和观察检查。",
+      "text_sha256": "e22e143caea48d391366b968982eb2890cd3ee2013a361776da5d352e7d5d409",
+      "page_from": 23,
+      "page_to": 23,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 23,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.9",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "立柱连接的检验,应符合下列规定:",
+      "raw_text": "S.2.9 立柱连接的检验，应符合下列规定:\n1 插世材质、规格应符合现行行业标准\"人《玻璃幕墙工程技\n术规范》JGJ 102 的规定并满足设计要求》\n2 搬芯插入上下立柱的长度应满趾设计要求。\n3 上下两立柱间的空辽不应小15mm，且应满足设计\n要求。\n4 立柱与主体结构应腔用合理的连接方式，上端宜为固定\n贸接，下端宜为可上下活动的连接。",
+      "clean_text": "S.2.9 立柱连接的检验,应符合下列规定:\n1 插世材质、规格应符合现行行业标准\"人《玻璃幕墙工程技\n术规范》JGJ 102 的规定并满足设计要求》\n2 搬芯插入上下立柱的长度应满趾设计要求。\n3 上下两立柱间的空辽不应小15mm,且应满足设计\n要求。\n4 立柱与主体结构应腔用合理的连接方式,上端宜为固定\n贸接,下端宜为可上下活动的连接。",
+      "text_sha256": "fa83bbc0d4eff332dc4a22deb5da1491d4ac6f8281646166afdd13f888e5165a",
+      "page_from": 23,
+      "page_to": 23,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 23,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.10",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "”检验立柱连接》 应在立柱连接处观察检查 ,放应采用精",
+      "raw_text": "S$. 2. 10 ”检验立柱连接》 应在立柱连接处观察检查 ，放应采用精\n度为 0.02mm 的游标书凡和精度为 Imm 的钢埋及测量。",
+      "clean_text": "S$. 2. 10 ”检验立柱连接》 应在立柱连接处观察检查 ,放应采用精\n度为 0.02mm 的游标书凡和精度为 Imm 的钢埋及测量。",
+      "text_sha256": "f7a2cb82348df5b599a2c0ceb35b8bff044ddf9b1a0cb96c5b612dcbaf00f2bf",
+      "page_from": 23,
+      "page_to": 23,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 23,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.11",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "横梁SG村连接节点的检验,应条人痊计列规定:",
+      "raw_text": "5.2.11 横梁SG村连接节点的检验,应条人痊计列规定:\n1 连接件。 螺钉及螺栓的规格SS种类\\、数量应符合现行行\n业标准《彼斑奢墙工程技术规范克JGJ=102 的规定并满足设计要\n慌。 螺钉A 螺栓应有防松脱的措施，且同一连接处不应少于\n2 个;\n2 ， 横梁、立柱连接应牢固不松动，采用螺栓连接时可设置\n弹性垫片或预留 Imm一2mm 间院。\n3 与铝合金型材接触的螺钉、螺栓及金属配件应采用不锈\n钢或铝制品。",
+      "clean_text": "5.2.11 横梁SG村连接节点的检验,应条人痊计列规定:\n1 连接件。 螺钉及螺栓的规格SS种类\\、数量应符合现行行\n业标准《彼斑奢墙工程技术规范克JGJ=102 的规定并满足设计要\n慌。 螺钉A 螺栓应有防松脱的措施,且同一连接处不应少于\n2 个;\n2 , 横梁、立柱连接应牢固不松动,采用螺栓连接时可设置\n弹性垫片或预留 Imm一2mm 间院。\n3 与铝合金型材接触的螺钉、螺栓及金属配件应采用不锈\n钢或铝制品。",
+      "text_sha256": "bc05ee69040fa77b139cf6bdb9f1419bd877aa79adcfc5b428ccad26053079f7",
+      "page_from": 23,
+      "page_to": 23,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 23,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.12",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "”检验横梁、立柱连接节点,应在横梁、立柱节点处观察",
+      "raw_text": "5. 2. 12 ”检验横梁、立柱连接节点，应在横梁、立柱节点处观察\n和手动检查，并应采用精度为 lmm 的钢直斥和精度为 0.02mm 的\n塞尺测量。",
+      "clean_text": "5. 2. 12 ”检验横梁、立柱连接节点,应在横梁、立柱节点处观察\n和手动检查,并应采用精度为 lmm 的钢直斥和精度为 0.02mm 的\n塞尺测量。",
+      "text_sha256": "abcbaba5740653fc122f5a1dc8475719afe4647bd6d5632fe2f186ac382bc0e7",
+      "page_from": 23,
+      "page_to": 23,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 23,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.13",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "”变形颖节点连接的检验,应符合下列规定:",
+      "raw_text": "s.2.13 ”变形颖节点连接的检验，应符合下列规定:\n1 变形颖构造施工处理应满足设计要求。\n2 单面平整、宽罕一致，无凹首和变形。\n了7\n3 变形缝置面与两侧幕墙结合处不得渗漏。",
+      "clean_text": "s.2.13 ”变形颖节点连接的检验,应符合下列规定:\n1 变形颖构造施工处理应满足设计要求。\n2 单面平整、宽罕一致,无凹首和变形。\n了7\n3 变形缝置面与两侧幕墙结合处不得渗漏。",
+      "text_sha256": "7427768da874b951f2f82de4e725f9e1b78f7cdf3833dd8ee97106c7ea9f357c",
+      "page_from": 23,
+      "page_to": 24,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 23,
+          "bbox": null
+        },
+        {
+          "page": 24,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.14",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "检验变形颖节点连接,应在变形颖处观察检查,并应采",
+      "raw_text": "S$.2. 14 检验变形颖节点连接，应在变形颖处观察检查，并应采\n用淋水试验检查其渗漏情况。",
+      "clean_text": "S$.2. 14 检验变形颖节点连接,应在变形颖处观察检查,并应采\n用淋水试验检查其渗漏情况。",
+      "text_sha256": "0123760e27e3b30e4b87650e614971e3cc5a1776679da664ee8acbc593f6eea8",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.15",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "幕墙内排水构造的检验,应符合下列规定:",
+      "raw_text": "s.2.15 幕墙内排水构造的检验，应符合下列规定:\n1 排水孔、槽应畅通不堵塞，接颖严密，设置应满足设计\n要求。\n2 排水管及附件应与水平构件预留秘连接于密，与内衬板\n出水孔连接处应设橡胶密封圈。",
+      "clean_text": "s.2.15 幕墙内排水构造的检验,应符合下列规定:\n1 排水孔、槽应畅通不堵塞,接颖严密,设置应满足设计\n要求。\n2 排水管及附件应与水平构件预留秘连接于密,与内衬板\n出水孔连接处应设橡胶密封圈。",
+      "text_sha256": "e5b82def07165c856265cbb19e814879e2ae56d0548e45cfe25d38841c7ee865",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.16",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "检验幕墙内排水构造,应在;设团内排水的部位观察",
+      "raw_text": "5.2.16 检验幕墙内排水构造，应在;设团内排水的部位观察\n检查。",
+      "clean_text": "5.2.16 检验幕墙内排水构造,应在;设团内排水的部位观察\n检查。",
+      "text_sha256": "57ae6ec665de6275b4cd99cf9b7624c223d5c4ae85239b5193e3f9473a1cfbf8",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.17",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "”全玻幕墙玻璃与吊光旧连接的检验,应符合下列规定,",
+      "raw_text": "S$.2.17 ”全玻幕墙玻璃与吊光旧连接的检验，应符合下列规定，\n1 吊夹具和衬垫材料的规格 色泽和外观应符合相关标准\n的规定并满足设计要求。\n2 吊夹具应安闭率固,位置准确。\n3 夹具不得与玻璃直接接触。\n4 夹具衬帮材料与玻璃应平整结合、/紧密牢固。",
+      "clean_text": "S$.2.17 ”全玻幕墙玻璃与吊光旧连接的检验,应符合下列规定,\n1 吊夹具和衬垫材料的规格 色泽和外观应符合相关标准\n的规定并满足设计要求。\n2 吊夹具应安闭率固,位置准确。\n3 夹具不得与玻璃直接接触。\n4 夹具衬帮材料与玻璃应平整结合、/紧密牢固。",
+      "text_sha256": "a0b14de681bb100339f9786ec9d61ce25dc013af1347b13af1870cb45762fa6f",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.18",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "25榨验全玻幕墙玻璃与吊夹县连接* ,应在玻璃的吊夹具处",
+      "raw_text": "S.2. 18 25榨验全玻幕墙玻璃与吊夹县连接* ,应在玻璃的吊夹具处\n观察检查k 并应对夹具进行力学性能检验。\n5J2CI 拉杆、拉索结构节点的检验，应符合下列规定:\n2 所有杆〈索) 受力状态应满足设计要求。\n2 焊接节点焊缝应饱满、平整光滑。\n3 节点应牢固，不得松动。紧固件应有防松脱措施。",
+      "clean_text": "S.2. 18 25榨验全玻幕墙玻璃与吊夹县连接* ,应在玻璃的吊夹具处\n观察检查k 并应对夹具进行力学性能检验。\n5J2CI 拉杆、拉索结构节点的检验,应符合下列规定:\n2 所有杆〈索) 受力状态应满足设计要求。\n2 焊接节点焊缝应饱满、平整光滑。\n3 节点应牢固,不得松动。紧固件应有防松脱措施。",
+      "text_sha256": "f8f5cc8e8e2e88ef3013af6625c66cfc3218ddde544f882f06722122a6ea81b4",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.20",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "检验拉杆〈索) 结构节点,应在幕墙索杆部位观察检",
+      "raw_text": "S.2.20 检验拉杆〈索) 结构节点，应在幕墙索杆部位观察检\n查，并应采用应力测定仪对索杆的应力进行测试。",
+      "clean_text": "S.2.20 检验拉杆〈索) 结构节点,应在幕墙索杆部位观察检\n查,并应采用应力测定仪对索杆的应力进行测试。",
+      "text_sha256": "3ab6ac97886ca60c43e1ed63160f69a82b644f41a6a465720dcd0aea484784c8",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.21",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "点支承装置的检验,应符合下列规定:",
+      "raw_text": "S.2.21 点支承装置的检验，应符合下列规定:\n1 点支承装置和衬垫材料的规格、色泽和外观应符合设计\n和标准要求。\n2 点支承装置不得与玻璃直接接触，衬垫材料的面积不应\n小于点支承装置与玻璃的结合面。\n3 点支承装置应安装牢固、配合严密。\n18",
+      "clean_text": "S.2.21 点支承装置的检验,应符合下列规定:\n1 点支承装置和衬垫材料的规格、色泽和外观应符合设计\n和标准要求。\n2 点支承装置不得与玻璃直接接触,衬垫材料的面积不应\n小于点支承装置与玻璃的结合面。\n3 点支承装置应安装牢固、配合严密。\n18",
+      "text_sha256": "cec1adcf3b167c6088fd3d5e4bd22a3ea2eb22a3d7bde2e7d30d11babdcf414d",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.22",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "”检验点支承装置,应在点支承装置处观察检查。",
+      "raw_text": "S. 2. 22 ”检验点支承装置，应在点支承装置处观察检查。",
+      "clean_text": "S. 2. 22 ”检验点支承装置,应在点支承装置处观察检查。",
+      "text_sha256": "ad936da6f66932de1a5681e1bf9bed89d25b397fce94d16ac25936fa184d1c43",
+      "page_from": 25,
+      "page_to": 25,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 25,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.23",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "”框支承玻璃幕墙中空玻璃内、外片尺寸不同时,内A& 外",
+      "raw_text": "S$. 2. 23 ”框支承玻璃幕墙中空玻璃内、外片尺寸不同时，内A& 外\n片长度差应满足设计要求。\ns.3 质量保证资料",
+      "clean_text": "S$. 2. 23 ”框支承玻璃幕墙中空玻璃内、外片尺寸不同时,内A& 外\n片长度差应满足设计要求。\ns.3 质量保证资料",
+      "text_sha256": "1b7bcc32868e3559ff10cedc01f375a30a1d671dda7880b4ef50d46b8cdca7af",
+      "page_from": 25,
+      "page_to": 25,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 25,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "节点连接的检验,应提供下列资料:",
+      "raw_text": "S.3.1 节点连接的检验，应提供下列资料:\n1 设计图纸资料。\n2 隐蔽工程检查验收记录。\n3 锚栓拉拔检验报告。\n4 点支承玻璃幕墙拉杆〈索), 现场预拉力检验报告。\nS$ 点文承玻璃幕墙的点支承闭置力学性能检验报告。\n19\n6 安装质量检验\n6.1 一般规定",
+      "clean_text": "S.3.1 节点连接的检验,应提供下列资料:\n1 设计图纸资料。\n2 隐蔽工程检查验收记录。\n3 锚栓拉拔检验报告。\n4 点支承玻璃幕墙拉杆〈索), 现场预拉力检验报告。\nS$ 点文承玻璃幕墙的点支承闭置力学性能检验报告。\n19\n6 安装质量检验\n6.1 一般规定",
+      "text_sha256": "144403634c385bcbf39266e2302dda4e3f31c46a8ceed9d8120faab61d9a54cc",
+      "page_from": 25,
+      "page_to": 26,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 25,
+          "bbox": null
+        },
+        {
+          "page": 26,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "幕墙所用的构件,应经检验合格后广可安装人",
+      "raw_text": "6.1.1 幕墙所用的构件，应经检验合格后广可安装人",
+      "clean_text": "6.1.1 幕墙所用的构件,应经检验合格后广可安装人",
+      "text_sha256": "bc84a47e3d25731dbcd83d44b9bc81f57c2143b1b06f07e8be452a13f600ccd6",
+      "page_from": 26,
+      "page_to": 26,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 26,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "玻璃幕墙安装,应提交工程所采用的玻璃幕墙产品的气",
+      "raw_text": "6.1.2 玻璃幕墙安装，应提交工程所采用的玻璃幕墙产品的气\n密性能、水密性能和抗风压性能的检验报告 还应根据设计的要\n求，提交包括幕墙层间变形性能A、热子性能等检验报告。",
+      "clean_text": "6.1.2 玻璃幕墙安装,应提交工程所采用的玻璃幕墙产品的气\n密性能、水密性能和抗风压性能的检验报告 还应根据设计的要\n求,提交包括幕墙层间变形性能A、热子性能等检验报告。",
+      "text_sha256": "fe0ee306578d5717119876764f32624154625b199484938d7f6584bf495fdf05",
+      "page_from": 26,
+      "page_to": 26,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 26,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "安装质量检验的抽样全应符合下列规定:",
+      "raw_text": "6.1.3 安装质量检验的抽样全应符合下列规定:\n1 每幅幕墙均应按肿同分格各抽查 5为，且总数不得少于\n10 个。\n2 坚向构件或拼缝、横向构件或拼缝各抽查 3 ，且不应\n少于 3 根; 开启部位应按种类各抽查 5名 yy 屿每过种类不应少于\n3栏。\n6.2 检验/项\\目\n6325TIX 玻璃幕墙外观质量的检验，应符合下列规定:\nRY 玻璃的种类、规格与色彩应满足设计要求，整幅幕墙玻\n璃颜色应基本均匀，无明显色差，反射色差不应大于 3CIELAB\n色差单位;镀膜玻璃色差值不应大于 2. 5CIELAB 色差单位; 有\n变色要求的幕墙的颜色透射指数不应低于 80; 玻璃不应有本\n碱、发毒和镀膜脱落等现象，其表面质量应符合表 6. 2. 1-1 的\n规定。\n2 钢化玻璃表面不得有爆边、有裂纹、缺角。\n3 ”镀膜玻璃膜面应无明显变色、脱落现象。\n4 采用离线法工艺的中空玻璃或真空玻璃的镀膜面应朝向\n中空气体层或真空层。\nS 型材表面应清洁，无明显控伤、划伤，铝合金型材及玻\n20\n璃表面不应有铝层、毛刺、油斑、脱膜及其他污垢，并应符合\n表 6. 2. 1-2的规定。\n6 型材的色彩应满足设计要求并应均匀 。\n7 幕墙隐蔽节点的遮封装修应整齐美观。\n表 6.2.1-1 每平方米玻璃表面质量要求\n表 6.2.1-2 一个分格铝合金料素面质量指标",
+      "clean_text": "6.1.3 安装质量检验的抽样全应符合下列规定:\n1 每幅幕墙均应按肿同分格各抽查 5为,且总数不得少于\n10 个。\n2 坚向构件或拼缝、横向构件或拼缝各抽查 3 ,且不应\n少于 3 根; 开启部位应按种类各抽查 5名 yy 屿每过种类不应少于\n3栏。\n6.2 检验/项\\目\n6325TIX 玻璃幕墙外观质量的检验,应符合下列规定:\nRY 玻璃的种类、规格与色彩应满足设计要求,整幅幕墙玻\n璃颜色应基本均匀,无明显色差,反射色差不应大于 3CIELAB\n色差单位;镀膜玻璃色差值不应大于 2. 5CIELAB 色差单位; 有\n变色要求的幕墙的颜色透射指数不应低于 80; 玻璃不应有本\n碱、发毒和镀膜脱落等现象,其表面质量应符合表 6. 2. 1-1 的\n规定。\n2 钢化玻璃表面不得有爆边、有裂纹、缺角。\n3 ”镀膜玻璃膜面应无明显变色、脱落现象。\n4 采用离线法工艺的中空玻璃或真空玻璃的镀膜面应朝向\n中空气体层或真空层。\nS 型材表面应清洁,无明显控伤、划伤,铝合金型材及玻\n20\n璃表面不应有铝层、毛刺、油斑、脱膜及其他污垢,并应符合\n表 6. 2. 1-2的规定。\n6 型材的色彩应满足设计要求并应均匀 。\n7 幕墙隐蔽节点的遮封装修应整齐美观。\n表 6.2.1-1 每平方米玻璃表面质量要求\n表 6.2.1-2 一个分格铝合金料素面质量指标",
+      "text_sha256": "da7a374a9d4322082c9d019896ad571742bee0261d09a2de641b6cceb2540552",
+      "page_from": 26,
+      "page_to": 27,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 26,
+          "bbox": null
+        },
+        {
+          "page": 27,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "6"
+        },
+        {
+          "type": "table",
+          "target": "6.2.1-1"
+        },
+        {
+          "type": "table",
+          "target": "6.2.1-2"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "检验玻璃幕墙的外观质量,应有用下列方法:",
+      "raw_text": "6.2.2 检验玻璃幕墙的外观质量，应有用下列方法:\n1 泪良好的自然光或散射光鸭条件下，距幕墙 600mm 处\n观察表面质量，宜用精度 0. lmm 的读数显微镜观测玻璃、型材\n的探伤4 划痕。\n2 ”对镀膜玻璃膜面，应用膜面鉴别仪判断膜面朝向。\n3 ”检查玻璃颜色，宜按现行国家标准《建筑玻璃颜色及色\n差的测量方法》GB/T 36142 执行。",
+      "clean_text": "6.2.2 检验玻璃幕墙的外观质量,应有用下列方法:\n1 泪良好的自然光或散射光鸭条件下,距幕墙 600mm 处\n观察表面质量,宜用精度 0. lmm 的读数显微镜观测玻璃、型材\n的探伤4 划痕。\n2 ”对镀膜玻璃膜面,应用膜面鉴别仪判断膜面朝向。\n3 ”检查玻璃颜色,宜按现行国家标准《建筑玻璃颜色及色\n差的测量方法》GB/T 36142 执行。",
+      "text_sha256": "f6ca841af2806acc4e3b6472cb44192a919d01466e75998fda51e81c38f3e466",
+      "page_from": 27,
+      "page_to": 27,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 27,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "埋件和连接件安装质量的检验,应符合下列规定:",
+      "raw_text": "6.2.3 埋件和连接件安装质量的检验，应符合下列规定:\n1 幕墙坦件和连接件的数量、埋设方法及防腐处理应满足\n2 ，埋件的标高偏差应符合现行行业标准《玻璃幕墙工程技\n术规范》JGJ 102 的规定并满足设计要求。",
+      "clean_text": "6.2.3 埋件和连接件安装质量的检验,应符合下列规定:\n1 幕墙坦件和连接件的数量、埋设方法及防腐处理应满足\n2 ,埋件的标高偏差应符合现行行业标准《玻璃幕墙工程技\n术规范》JGJ 102 的规定并满足设计要求。",
+      "text_sha256": "8c3c2ece5426f3081a799f1039ba78ef8783a41271a4bf0a34ee0f8543dd5aa0",
+      "page_from": 27,
+      "page_to": 27,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 27,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "检验埋件和连接件的安装质量,应采用下列方法:",
+      "raw_text": "6.2.4 检验埋件和连接件的安装质量，应采用下列方法:\n1 与设计图纸核对，也可打开连接部位进行检验。\n21\n2 在抽检部位用水平仪测量标高及水平位置。\n3 用精度为 lmm 的钢直尺或钢卷尺测量埋件的尺寸。",
+      "clean_text": "6.2.4 检验埋件和连接件的安装质量,应采用下列方法:\n1 与设计图纸核对,也可打开连接部位进行检验。\n21\n2 在抽检部位用水平仪测量标高及水平位置。\n3 用精度为 lmm 的钢直尺或钢卷尺测量埋件的尺寸。",
+      "text_sha256": "a2bfe3736b12e788ba6e5bf5cc5667e96a15d5d5c728a5e49478ba76d280fa9b",
+      "page_from": 27,
+      "page_to": 28,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 27,
+          "bbox": null
+        },
+        {
+          "page": 28,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "幕墙竖向和横向构件的组装允许偏差、幕墙组装就位后",
+      "raw_text": "6.2.5 幕墙竖向和横向构件的组装允许偏差、幕墙组装就位后\n人允许偏差及检验方法应符合现行国家标准《建筑幕墙闪CB/工\n21086 的规定并满足设计要求。\n6. 2.6，明框玻璃幕墙安装质量的检验，应符会下列规定，\n1 玻璃与构件槽口的配合尺寸应符合现行得业慰准《玻璃\n幕墙工程技术规范》JGJ 102 的规定并满足疫许要求。\n2 每块玻璃下部应设不少于两块压模成型的毛丁橡胶支承\n垫块，垫块的宽度应与模口宽度相同sl的块的长度和宽度尺寸应\n符合现行行业标准《玻璃幕墙工程技术规范》JGJ 102 的规定并\n满足设计要求。\n3 密封胶条镶伐应单整yy密实、无变色，密封胶移长度宜\n比边框内槽口长 1.5久分2.0%，其断口应留在四角》拼角处应\n粘结牢固。\n4 不得采用目政螺钉固定承受水平谷载的玻璃压条。压条\n的固定方式W固定点数量应满足设计要求s",
+      "clean_text": "6.2.5 幕墙竖向和横向构件的组装允许偏差、幕墙组装就位后\n人允许偏差及检验方法应符合现行国家标准《建筑幕墙闪CB/工\n21086 的规定并满足设计要求。\n6. 2.6,明框玻璃幕墙安装质量的检验,应符会下列规定,\n1 玻璃与构件槽口的配合尺寸应符合现行得业慰准《玻璃\n幕墙工程技术规范》JGJ 102 的规定并满足疫许要求。\n2 每块玻璃下部应设不少于两块压模成型的毛丁橡胶支承\n垫块,垫块的宽度应与模口宽度相同sl的块的长度和宽度尺寸应\n符合现行行业标准《玻璃幕墙工程技术规范》JGJ 102 的规定并\n满足设计要求。\n3 密封胶条镶伐应单整yy密实、无变色,密封胶移长度宜\n比边框内槽口长 1.5久分2.0%,其断口应留在四角》拼角处应\n粘结牢固。\n4 不得采用目政螺钉固定承受水平谷载的玻璃压条。压条\n的固定方式W固定点数量应满足设计要求s",
+      "text_sha256": "167f25bb57973350baca5f67ad10f1db7f7118aef333a5f39311ef3a1854381f",
+      "page_from": 28,
+      "page_to": 28,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 28,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.7",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "/ 检验明框玻璃幕墙的安装质量; \"尿采用观察检查、检查",
+      "raw_text": "6. 2.7/ 检验明框玻璃幕墙的安装质量; \"尿采用观察检查、检查\n施生记录和质量保证资料的方法，也可采用精度为 lmm 的钢直\n尺或精度为 0. 5mm 的游标卡尺测量垫块长度和玻璃庶人量。",
+      "clean_text": "6. 2.7/ 检验明框玻璃幕墙的安装质量; \"尿采用观察检查、检查\n施生记录和质量保证资料的方法,也可采用精度为 lmm 的钢直\n尺或精度为 0. 5mm 的游标卡尺测量垫块长度和玻璃庶人量。",
+      "text_sha256": "3eac08f6531a22c078c7b2a3e7b7699cea819136c6924b3b72fea364255c551b",
+      "page_from": 28,
+      "page_to": 28,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 28,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.8",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "明框玻璃带墙拼颖质量的检验,应符合下列规定:",
+      "raw_text": "6.2.8 明框玻璃带墙拼颖质量的检验，应符合下列规定:\n1 金属装饰压板应满足设计要求，表面应平整，色彩应一\n致，不得有变形、波纹和四凸不平，接颖应均匀严密，截面受力\n部分的厚度不应小于 2. 0mm，且不宜小于压板宽度的 1/35。\n2 ，框支承幕墙玻璃之间的拼接胶颖的宽度应满足设计要求。\n硅酮建筑密封胶的施工厚度不应小寺 3.5mm，较深的密封槽口\n底部可采用聚乙烯发泡材料填塞。\n3 ”明框拼颖外露框料或压板应横平竖直、线条通顺，并应\n满足设计要求。\n4 当压板有防水要求时，防水构造应满足设计要求; 排水\n22\n孔的形状、位置、数量应满足设计要求，且排水通畅。",
+      "clean_text": "6.2.8 明框玻璃带墙拼颖质量的检验,应符合下列规定:\n1 金属装饰压板应满足设计要求,表面应平整,色彩应一\n致,不得有变形、波纹和四凸不平,接颖应均匀严密,截面受力\n部分的厚度不应小于 2. 0mm,且不宜小于压板宽度的 1/35。\n2 ,框支承幕墙玻璃之间的拼接胶颖的宽度应满足设计要求。\n硅酮建筑密封胶的施工厚度不应小寺 3.5mm,较深的密封槽口\n底部可采用聚乙烯发泡材料填塞。\n3 ”明框拼颖外露框料或压板应横平竖直、线条通顺,并应\n满足设计要求。\n4 当压板有防水要求时,防水构造应满足设计要求; 排水\n22\n孔的形状、位置、数量应满足设计要求,且排水通畅。",
+      "text_sha256": "dc55a551938f6ca9f51e94f37744c5d9f97af9678604def629185bff0b3d49d4",
+      "page_from": 28,
+      "page_to": 29,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 28,
+          "bbox": null
+        },
+        {
+          "page": 29,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.9",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "检验明框玻璃幕墙拼缝质量时,应与设计图纸核对乃 观",
+      "raw_text": "6.2.9 检验明框玻璃幕墙拼缝质量时，应与设计图纸核对乃 观\n察检查，也可打开检查。",
+      "clean_text": "6.2.9 检验明框玻璃幕墙拼缝质量时,应与设计图纸核对乃 观\n察检查,也可打开检查。",
+      "text_sha256": "f78134e5123cc4df9556cab057973c165e8917c2876a2afb453f9bc8db96c09f",
+      "page_from": 29,
+      "page_to": 29,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 29,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.10",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "隐框玻璃幕墙组件安装质量的检验,应符合下列规定:",
+      "raw_text": "6.2. 10 隐框玻璃幕墙组件安装质量的检验，应符合下列规定:\n1 玻璃板块组件应安装牢固，固定点距离应满足设计要求\n且不宜大于 300mm，不得采用自攻螺钉固定玻璃板块\n2 结构胶的剥离试验应符合本标准第汉人6. T涤的规定。",
+      "clean_text": "6.2. 10 隐框玻璃幕墙组件安装质量的检验,应符合下列规定:\n1 玻璃板块组件应安装牢固,固定点距离应满足设计要求\n且不宜大于 300mm,不得采用自攻螺钉固定玻璃板块\n2 结构胶的剥离试验应符合本标准第汉人6. T涤的规定。",
+      "text_sha256": "d53dda9f14b556e213a28b20aedcf1ecc910763be08ddaf40a53665478391831",
+      "page_from": 29,
+      "page_to": 29,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 29,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.11",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "“检验隐框玻璃幕墙组件的安效质量,应在隐杠玻璃与杠",
+      "raw_text": "6. 2. 11 “检验隐框玻璃幕墙组件的安效质量，应在隐杠玻璃与杠\n架连接处采用 2m 靠尺测量平面度,，腔用精度为 0.05mm 的深度\n尺测量接颖高低差，采用精度为 Imm 的钢直尺测量托板厚度。",
+      "clean_text": "6. 2. 11 “检验隐框玻璃幕墙组件的安效质量,应在隐杠玻璃与杠\n架连接处采用 2m 靠尺测量平面度,,腔用精度为 0.05mm 的深度\n尺测量接颖高低差,采用精度为 Imm 的钢直尺测量托板厚度。",
+      "text_sha256": "9a06aecfb2a8c765ec655661892f5df3d0f83a62ec2849a6fae3fbaad18e0650",
+      "page_from": 29,
+      "page_to": 29,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 29,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.12",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "”全玻幕墙、点支承玻璃幕墙安装质量的检验,应符合下",
+      "raw_text": "6. 2. 12 ”全玻幕墙、点支承玻璃幕墙安装质量的检验，应符合下\n列规定:\n1 全玻幕墙玻璃与主体结构连接处应衣人安装槽口内，玻\n璃与模口的配合尺寸应符合现行行业标准《玻璃幕墙工程技术规\n范》JGJ 102 的规定并满足设计要求。\n2 全玻幕墙玻璃与槽口间的空际应有支承垫块和定位热块，\n其材质、规格、数量和位置应符合国家现行相关标准的规定并满\n足设计要求。不得用硬性材料填充固定。\n3 全玻幕墙玻璃肋的宽度、厚度应满足设计要求，硅酮结\n构密封胶的宽度、厚度应满足设计要求，并应笠填平顺、密实、\n23\n无气泡、不渗漏。\n4 全玻幕墙单片玻璃高度超过现行行业标准《玻璃幕墙工\n程技术规范》JGJ 102 规定的限值时，应使用吊夹或采用操广承\n方式使玻璃悬挂。\n5 点支承玻璃幕墙应使用钢化玻璃，不得使用普通平板玻\n璃。玻璃开孔的中心位置距边缘距离应符合现行行业标准《玻璃\n幕墙工程技术规范》JGJ 102 的规定并满足设计要求4\n6 点支承玻璃幕墙支承结构构件、爪座的安装允许偏差应\n符合现行行业标准《玻璃幕墙工程技术规范》JGJ 102 的规定并\n满足设计要求。\n7 点支承玻璃幕墙玻璃面板合的接颖宽度不应小于 10mm，\n有密封要求时应采用硅酮建筑密封胶舱缝。",
+      "clean_text": "6. 2. 12 ”全玻幕墙、点支承玻璃幕墙安装质量的检验,应符合下\n列规定:\n1 全玻幕墙玻璃与主体结构连接处应衣人安装槽口内,玻\n璃与模口的配合尺寸应符合现行行业标准《玻璃幕墙工程技术规\n范》JGJ 102 的规定并满足设计要求。\n2 全玻幕墙玻璃与槽口间的空际应有支承垫块和定位热块,\n其材质、规格、数量和位置应符合国家现行相关标准的规定并满\n足设计要求。不得用硬性材料填充固定。\n3 全玻幕墙玻璃肋的宽度、厚度应满足设计要求,硅酮结\n构密封胶的宽度、厚度应满足设计要求,并应笠填平顺、密实、\n23\n无气泡、不渗漏。\n4 全玻幕墙单片玻璃高度超过现行行业标准《玻璃幕墙工\n程技术规范》JGJ 102 规定的限值时,应使用吊夹或采用操广承\n方式使玻璃悬挂。\n5 点支承玻璃幕墙应使用钢化玻璃,不得使用普通平板玻\n璃。玻璃开孔的中心位置距边缘距离应符合现行行业标准《玻璃\n幕墙工程技术规范》JGJ 102 的规定并满足设计要求4\n6 点支承玻璃幕墙支承结构构件、爪座的安装允许偏差应\n符合现行行业标准《玻璃幕墙工程技术规范》JGJ 102 的规定并\n满足设计要求。\n7 点支承玻璃幕墙玻璃面板合的接颖宽度不应小于 10mm,\n有密封要求时应采用硅酮建筑密封胶舱缝。",
+      "text_sha256": "10498c95040060dd356856542c7ac30f0a1333534a7404baa38501292063521b",
+      "page_from": 29,
+      "page_to": 30,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 29,
+          "bbox": null
+        },
+        {
+          "page": 30,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.13",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "检验全玻幕墙、号支承玻璃幕墙的安装质量闪坟采用下",
+      "raw_text": "6.2.13 检验全玻幕墙、号支承玻璃幕墙的安装质量闪坟采用下\n列方法:\n1 用表面乌力检测仪检查玻璃应力。\n2 与设计图纸核对，检查质量保证资料。\n3 用水平仪、经纬仪检查高度偏差。\n4 用精度为 lmm 的钢直斥或钢卷尺检查矿寸偏差。\n62 亚玻璃幕墙与周边密封质量的检验，应符合下列规定:\n&Y 玻璃幕墙四周与主体结构之间的缝除，应采用防火保温\n材料严密填塞，水泥砂浆不得与铝合金型材直接接触，不得采用\n干硬性材料填塞。内外表面应采用密封胶连续封团，接颖应严密\n不渗漏，密封胶不应污染周围相邻表面。\n2 幕墙转角、上下、侧边、封口及与周边墙体的连接构造\n应牢固并满足密封防水要求，外表应整齐美观。\n3 右墙玻璃与室内装饰物之间的间附应满足设计要求。",
+      "clean_text": "6.2.13 检验全玻幕墙、号支承玻璃幕墙的安装质量闪坟采用下\n列方法:\n1 用表面乌力检测仪检查玻璃应力。\n2 与设计图纸核对,检查质量保证资料。\n3 用水平仪、经纬仪检查高度偏差。\n4 用精度为 lmm 的钢直斥或钢卷尺检查矿寸偏差。\n62 亚玻璃幕墙与周边密封质量的检验,应符合下列规定:\n&Y 玻璃幕墙四周与主体结构之间的缝除,应采用防火保温\n材料严密填塞,水泥砂浆不得与铝合金型材直接接触,不得采用\n干硬性材料填塞。内外表面应采用密封胶连续封团,接颖应严密\n不渗漏,密封胶不应污染周围相邻表面。\n2 幕墙转角、上下、侧边、封口及与周边墙体的连接构造\n应牢固并满足密封防水要求,外表应整齐美观。\n3 右墙玻璃与室内装饰物之间的间附应满足设计要求。",
+      "text_sha256": "3daff3f64a45cca2b197d65ffab82ee988be1f3d6baf3f166e3f1626cebb33ff",
+      "page_from": 30,
+      "page_to": 30,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 30,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.15",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "检验玻璃幕墙与周边密封质量时,应核对设计图纸,观",
+      "raw_text": "6.2.15 检验玻璃幕墙与周边密封质量时，应核对设计图纸，观\n察检查，并用精度为 Imm 的钢直尺测量，也可按本标准附录 D\n的方法进行淋水试验。",
+      "clean_text": "6.2.15 检验玻璃幕墙与周边密封质量时,应核对设计图纸,观\n察检查,并用精度为 Imm 的钢直尺测量,也可按本标准附录 D\n的方法进行淋水试验。",
+      "text_sha256": "88aa289e7ad0f55518061b10fb9fbd0252a9f2c047be37dde00b259548c43b4d",
+      "page_from": 30,
+      "page_to": 30,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 30,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "appendix",
+          "target": "D"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.16",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "开启部位安装质量的检验,应符合下列规定:",
+      "raw_text": "6.2.16 开启部位安装质量的检验，应符合下列规定:\n24\n1 开启窗、外开门应固定牢固，附件齐全，安装位置正确;\n窗、门框固定螺钉的间距应符合现行行业标准《玻璃幕墙工程技\n术规范》JGJ 102 的规定并满足设计要求。\n2 窗、门扇应开启灵活，端正美观，开启方向。莉度应满\n足设计的要求; 窗、门扇关闭应严密，间隙均匀,关闭后四周密\n封条均应处于压缩状态。密封条接头应完好、整齐4\n3 窗、门框的所有型材拼终和螺钉孔牢广丰候胶密封，外\n表整齐美观。除不锈钢材料外，所有附件和冉定件应作防腐\n处理。\n4 窗肩与框搭接宽度差不应大于lpaimn。\ns 开启肩单户面积、开启扇于启方式应满足设计要求。",
+      "clean_text": "6.2.16 开启部位安装质量的检验,应符合下列规定:\n24\n1 开启窗、外开门应固定牢固,附件齐全,安装位置正确;\n窗、门框固定螺钉的间距应符合现行行业标准《玻璃幕墙工程技\n术规范》JGJ 102 的规定并满足设计要求。\n2 窗、门扇应开启灵活,端正美观,开启方向。莉度应满\n足设计的要求; 窗、门扇关闭应严密,间隙均匀,关闭后四周密\n封条均应处于压缩状态。密封条接头应完好、整齐4\n3 窗、门框的所有型材拼终和螺钉孔牢广丰候胶密封,外\n表整齐美观。除不锈钢材料外,所有附件和冉定件应作防腐\n处理。\n4 窗肩与框搭接宽度差不应大于lpaimn。\ns 开启肩单户面积、开启扇于启方式应满足设计要求。",
+      "text_sha256": "424230c2af4f3c996c326eb2952bb9c58027b29d6a258868fc98280416fc44ee",
+      "page_from": 30,
+      "page_to": 31,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 30,
+          "bbox": null
+        },
+        {
+          "page": 31,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.17",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "检验开启部位安装质量时; 应与设计图纸核对,观察检",
+      "raw_text": "6.2.17 检验开启部位安装质量时; 应与设计图纸核对，观察检\n查，并用精度为 Imm 的钢直尽测量。",
+      "clean_text": "6.2.17 检验开启部位安装质量时; 应与设计图纸核对,观察检\n查,并用精度为 Imm 的钢直尽测量。",
+      "text_sha256": "317551453564b14165f7ca7001052de860525a979ff5de50f2aa17c6e7d8376f",
+      "page_from": 31,
+      "page_to": 31,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 31,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.18",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "玻璃幕墙气密A 水密、抗风压、层间变形性能的实验室",
+      "raw_text": "6.2.18 玻璃幕墙气密A 水密、抗风压、层间变形性能的实验室\n检验应按现行国家标准/建筑幕墙气密、水密愉抗风压性能检测\n方法》GB/T15223人和《建筑幕墙层直变形性能分级及检测方\n法》GB生/18250 的规定执行。玻璃车墙气密、水密、抗风压、\n层间变形性能的现场检验宜按照术标准附录下 的规定执行。\n625 TI 玻璃幕墙保温、隔热构造安装质量的检验，应符合下列\n规定s\n1 幕墙安装内衬板时，内衬板四周宜套装弹性橡胶密封条，\n内衬板应与构件接缝严密。\n2 玻璃幕墙内的保温材料宜具有防潮性能，其热阻应符合\n幕墙热工设计的要求。保温材料与面板内表面的间隙应满足设计\n要求，且宜设置透气孔。在严寒、寒冷和夏热冬冷地区，保温层\n靠近室内的一侧应设置完整、密封的隔汽层，千透保温层、隔汽\n层的支承连接部位应采取密封措施。",
+      "clean_text": "6.2.18 玻璃幕墙气密A 水密、抗风压、层间变形性能的实验室\n检验应按现行国家标准/建筑幕墙气密、水密愉抗风压性能检测\n方法》GB/T15223人和《建筑幕墙层直变形性能分级及检测方\n法》GB生/18250 的规定执行。玻璃车墙气密、水密、抗风压、\n层间变形性能的现场检验宜按照术标准附录下 的规定执行。\n625 TI 玻璃幕墙保温、隔热构造安装质量的检验,应符合下列\n规定s\n1 幕墙安装内衬板时,内衬板四周宜套装弹性橡胶密封条,\n内衬板应与构件接缝严密。\n2 玻璃幕墙内的保温材料宜具有防潮性能,其热阻应符合\n幕墙热工设计的要求。保温材料与面板内表面的间隙应满足设计\n要求,且宜设置透气孔。在严寒、寒冷和夏热冬冷地区,保温层\n靠近室内的一侧应设置完整、密封的隔汽层,千透保温层、隔汽\n层的支承连接部位应采取密封措施。",
+      "text_sha256": "9d8de000deb8dc883758af68a2623f2ef26793482af374ed7293d4747b30ffe4",
+      "page_from": 31,
+      "page_to": 31,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 31,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.20",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "检验玻璃幕墙保温、隔热构造的安装质量,应采取观察",
+      "raw_text": "6.2. 20 检验玻璃幕墙保温、隔热构造的安装质量，应采取观察\n检查的方法，并应与设计图纸核对，检查施工记录，也可打开\n检查。\n25\n6.3 ”质量保证资料",
+      "clean_text": "6.2. 20 检验玻璃幕墙保温、隔热构造的安装质量,应采取观察\n检查的方法,并应与设计图纸核对,检查施工记录,也可打开\n检查。\n25\n6.3 ”质量保证资料",
+      "text_sha256": "f2dc0ca73edd4696d0e20c2aca9b9118407e1f3777f979cf3f70cc3e0cbdae8a",
+      "page_from": 31,
+      "page_to": 32,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 31,
+          "bbox": null
+        },
+        {
+          "page": 32,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "焉璃幕墙工程的安装,应提供下列资料;    你",
+      "raw_text": "6.3.1 焉璃幕墙工程的安装，应提供下列资料;    你\n1 玻璃幕墙的设计文件。          一\n2玻璃幕墙的气密性能、水密性能和抗风压 认黄只报\n告及设计要求的其他性能的检验报告     2\n3 荐二组件出厂质量合格证书， 2",
+      "clean_text": "6.3.1 焉璃幕墙工程的安装,应提供下列资料;    你\n1 玻璃幕墙的设计文件。          一\n2玻璃幕墙的气密性能、水密性能和抗风压 认黄只报\n告及设计要求的其他性能的检验报告     2\n3 荐二组件出厂质量合格证书, 2",
+      "text_sha256": "06f019638087cd0e48729d71e075710eebaae3aa2f0b35803a0475df2ea27a1a",
+      "page_from": 32,
+      "page_to": 32,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 32,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "B.0.1",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录B",
+      "heading": "硅酮结构胶粘结情况现场检验应符痊和下列规定:",
+      "raw_text": "B. 0.1 硅酮结构胶粘结情况现场检验应符痊和下列规定:\n1 垂直于胶条做一个切割面，由该般剂面治基材面切出两\n个长度约 50mm 的垂直切割面，并以大于90 方向手拉硅酮结构\n胶块，观察剥离面破坏情况〈图也:004信\n7\n= 用\nSEE\n图BAOL 硅酮结构胶粘结情况现场检验示意\n2观察检查打胶质量，用精度水 Jam 的钢直尺测量胶的\n厚度和宽度。\nB. 0:2Y 硅酮结构胶拉伸粘结强度和粘结破坏面积的现场检测应\n符合下列规定:\n1 选定幕墙玻璃单元板块，拆印并置于平整地面处。副框\n应进行垂直于玻璃面板方向的切割，切割长度工应为 〈50士5)\nmm，切割深度应确保切断硅酮结构胶但不破坏玻璃面板\n《图 B. 0. 2) 玻璃板块的一个边最多可取一处进行切割，每个玻\n璃板块最多可取 3 个位置进行切割。\n2 用精度为 0. 5mm 的游标卡义测量并记录硅酮结构胶的\n宽度、厚度和切割长度，测量时应分别取不同位置测量 2 次，分\n别求平均值，作为硅酮结构胶宽度、厚度和长度的实测值。\n3 将拉拔仪通过夹具或强力胶与副框连接牢固，且拉拔仪\n28\n站\n”上            ”HH\n(a) 试件                               (b) 加载孙意\n图 B.0.2 拉伸粘结强度现场检测试件\n1一玻璃，2一结构胶; 3一铝附框;旺一4撤权\n的精度不应大于 IN，并应配有拉允及售移的记录装置。\n4 使用拉拔仪对被切割开的副答拉伸加载，拉伸速度宜为\n(一6) mmy/min，记录结构胶破坏时的状态和最大的拉力值 (P)。\ns 硅酮结构胶发生粘结面破坏时，采用精度为?hmm 的透\n明网格统计姑离粘结破坏面积<\n6 ，硅酮结构胶发册内聚性破坏时，其拉利和粘结强度应按下\n式计算:\nasi 一 一于                    (B. 0. 2)\n式电;oKCG和守末结构胶拉介粘名席 XMPa)，\n局二”拉拔仪测得最大拉力休'CN);\n了上一一切割长度 (mmy) ;\n隶一一硅酮结构胶的宽度 (mm) 。\n7 取3 个试件检测结果的平均值，作为该被测单元板块的\n硅酮结构胶拉伸粘结强度的检测值。\n8 实验完成后，采用强度及弹性模量高于被检试样的硅酮\n结构胶复原，同时在被切割部位补装长度大于 100mm 的压板。\n9 对新建及维修改造的玻璃幕墙工程，检测得到的硅酮结\n构胶拉伸粘结强度和粘结破坏面积应符合现行国家标准《建筑用\n硅酮结构密封胶》GB 16776 的规定。对既有玻璃幕墙，检测结\n果的评价应按现行行业标准《玻璃幕墙粘结可靠性检测评估技术\n标准》JGJ/T 413 的规定执行。\n29",
+      "clean_text": "B. 0.1 硅酮结构胶粘结情况现场检验应符痊和下列规定:\n1 垂直于胶条做一个切割面,由该般剂面治基材面切出两\n个长度约 50mm 的垂直切割面,并以大于90 方向手拉硅酮结构\n胶块,观察剥离面破坏情况〈图也:004信\n7\n= 用\nSEE\n图BAOL 硅酮结构胶粘结情况现场检验示意\n2观察检查打胶质量,用精度水 Jam 的钢直尺测量胶的\n厚度和宽度。\nB. 0:2Y 硅酮结构胶拉伸粘结强度和粘结破坏面积的现场检测应\n符合下列规定:\n1 选定幕墙玻璃单元板块,拆印并置于平整地面处。副框\n应进行垂直于玻璃面板方向的切割,切割长度工应为 〈50士5)\nmm,切割深度应确保切断硅酮结构胶但不破坏玻璃面板\n《图 B. 0. 2) 玻璃板块的一个边最多可取一处进行切割,每个玻\n璃板块最多可取 3 个位置进行切割。\n2 用精度为 0. 5mm 的游标卡义测量并记录硅酮结构胶的\n宽度、厚度和切割长度,测量时应分别取不同位置测量 2 次,分\n别求平均值,作为硅酮结构胶宽度、厚度和长度的实测值。\n3 将拉拔仪通过夹具或强力胶与副框连接牢固,且拉拔仪\n28\n站\n”上            ”HH\n(a) 试件                               (b) 加载孙意\n图 B.0.2 拉伸粘结强度现场检测试件\n1一玻璃,2一结构胶; 3一铝附框;旺一4撤权\n的精度不应大于 IN,并应配有拉允及售移的记录装置。\n4 使用拉拔仪对被切割开的副答拉伸加载,拉伸速度宜为\n(一6) mmy/min,记录结构胶破坏时的状态和最大的拉力值 (P)。\ns 硅酮结构胶发生粘结面破坏时,采用精度为?hmm 的透\n明网格统计姑离粘结破坏面积<\n6 ,硅酮结构胶发册内聚性破坏时,其拉利和粘结强度应按下\n式计算:\nasi 一 一于                    (B. 0. 2)\n式电;oKCG和守末结构胶拉介粘名席 XMPa),\n局二”拉拔仪测得最大拉力休'CN);\n了上一一切割长度 (mmy) ;\n隶一一硅酮结构胶的宽度 (mm) 。\n7 取3 个试件检测结果的平均值,作为该被测单元板块的\n硅酮结构胶拉伸粘结强度的检测值。\n8 实验完成后,采用强度及弹性模量高于被检试样的硅酮\n结构胶复原,同时在被切割部位补装长度大于 100mm 的压板。\n9 对新建及维修改造的玻璃幕墙工程,检测得到的硅酮结\n构胶拉伸粘结强度和粘结破坏面积应符合现行国家标准《建筑用\n硅酮结构密封胶》GB 16776 的规定。对既有玻璃幕墙,检测结\n果的评价应按现行行业标准《玻璃幕墙粘结可靠性检测评估技术\n标准》JGJ/T 413 的规定执行。\n29",
+      "text_sha256": "94b449b4892b1bc69566e94c2a611587878c42baba02a0b36719c289d126e2b8",
+      "page_from": 34,
+      "page_to": 35,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 34,
+          "bbox": null
+        },
+        {
+          "page": 35,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "C.0.1",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录B",
+      "heading": "检测数量应符合下列规定:",
+      "raw_text": "C.0.1 检测数量应符合下列规定:\n1 同规格、同型号、同受力模式、同装配天款的埋件及其\n与幕墙系统的连接作为一个检测单元，每企熔测单元不应少于3\n个样品。\n2 现场检测时可采取随机抽样的方式进行抽样，或相关各\n方均认可的样件组成检测单元进衍愉测 。\n3 由于样件的特殊性既不能痊工程实际位置处检测，也无\n法在实验室内进行检测时个按工程的技术要求模拟相应数量、\n相同装配关系的样件在县备测试条件的地方展开检测",
+      "clean_text": "C.0.1 检测数量应符合下列规定:\n1 同规格、同型号、同受力模式、同装配天款的埋件及其\n与幕墙系统的连接作为一个检测单元,每企熔测单元不应少于3\n个样品。\n2 现场检测时可采取随机抽样的方式进行抽样,或相关各\n方均认可的样件组成检测单元进衍愉测 。\n3 由于样件的特殊性既不能痊工程实际位置处检测,也无\n法在实验室内进行检测时个按工程的技术要求模拟相应数量、\n相同装配关系的样件在县备测试条件的地方展开检测",
+      "text_sha256": "264b2b469c25907009cdcc16d2f95c161335bc55b5fb8b1ee6f046c15dfbe6b1",
+      "page_from": 36,
+      "page_to": 36,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 36,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "C.0.2",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录B",
+      "heading": "检测设备及辅助工装应符合下列规定6",
+      "raw_text": "C. 0.2 检测设备及辅助工装应符合下列规定6\n1 应提供满嘴设计要求的加荷设备, /精度为 IN。\n2 5有精度达到试验要求的心移测量装置，精度为\n0. 1mm。\n3兴 应根据幕墙安装的实际情况制作相应的工装，工装不得\n将谷载或作用传递到样件上，同时工装应具备相应的强度，能够\n满足测试要求。\n4 工装应配合加和荷设备按照设计要求的方向、大小，同时\n或分步加载 〈图 C. 0. 2) 。\nS 加载过程中，位移测量装置应按设计要求进行采集。\n6加载作用点应模拟建筑幕墙的实际受力情况。",
+      "clean_text": "C. 0.2 检测设备及辅助工装应符合下列规定6\n1 应提供满嘴设计要求的加荷设备, /精度为 IN。\n2 5有精度达到试验要求的心移测量装置,精度为\n0. 1mm。\n3兴 应根据幕墙安装的实际情况制作相应的工装,工装不得\n将谷载或作用传递到样件上,同时工装应具备相应的强度,能够\n满足测试要求。\n4 工装应配合加和荷设备按照设计要求的方向、大小,同时\n或分步加载 〈图 C. 0. 2) 。\nS 加载过程中,位移测量装置应按设计要求进行采集。\n6加载作用点应模拟建筑幕墙的实际受力情况。",
+      "text_sha256": "4feb0ae69d71ccb73bb7eab168cae01cc915e35ca27be79f8a9a73d8ac76130b",
+      "page_from": 36,
+      "page_to": 36,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 36,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "C.0.3",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录B",
+      "heading": "检测及数据记录应符合下询规定:",
+      "raw_text": "C.0.3 检测及数据记录应符合下询规定:\n1 应按检测方案加载并采集。连续加载，分别记录垂直方\n向和水平方向实际施加荷载数值是否达到设计值，在施加荷载过\n程中随时观察被测埋件的位移量及混凝土楼板有无开裂、损坏情\n况，观察连接件是否有滑脱现象。\n30\n1\n2\n|\n人平坦示意        二计意\n图 C. 0.2 ”幕墙预坦系统     示意\n1一竖向作用力; 2   用力\n2 和]居和庙了\n力值、水平方向实际施加少入、丝直方向位移量、水平方向位移\n量以及被测埋件的破坏\n有 汉\nVy%yr      下\n31",
+      "clean_text": "C.0.3 检测及数据记录应符合下询规定:\n1 应按检测方案加载并采集。连续加载,分别记录垂直方\n向和水平方向实际施加荷载数值是否达到设计值,在施加荷载过\n程中随时观察被测埋件的位移量及混凝土楼板有无开裂、损坏情\n况,观察连接件是否有滑脱现象。\n30\n1\n2\n|\n人平坦示意        二计意\n图 C. 0.2 ”幕墙预坦系统     示意\n1一竖向作用力; 2   用力\n2 和]居和庙了\n力值、水平方向实际施加少入、丝直方向位移量、水平方向位移\n量以及被测埋件的破坏\n有 汉\nVy%yr      下\n31",
+      "text_sha256": "acb5546e98b5a16eb4d82affbf2be6895f23c1a8b967768705a2303b84ccb393",
+      "page_from": 36,
+      "page_to": 37,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 36,
+          "bbox": null
+        },
+        {
+          "page": 37,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "D.0.1",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录D",
+      "heading": "将幕墙淋水试验装置安装在被检幕墙的外表,喷水水",
+      "raw_text": "D.0.1 将幕墙淋水试验装置安装在被检幕墙的外表，喷水水\n嘴离幕墙的距离不应小于 530mm，并应在被检幕赌表面形成连\n续水幕。每一检验区域喷淋面积应为 1800nmf准1800mm，喷水\n量不应小于 4L/ min) ，喷淋时间应持续5min，在室内应观",
+      "clean_text": "D.0.1 将幕墙淋水试验装置安装在被检幕墙的外表,喷水水\n嘴离幕墙的距离不应小于 530mm,并应在被检幕赌表面形成连\n续水幕。每一检验区域喷淋面积应为 1800nmf准1800mm,喷水\n量不应小于 4L/ min) ,喷淋时间应持续5min,在室内应观",
+      "text_sha256": "a71adc34a7009e694457f5baa44fa788e005be25c8a2524b1e5a852336938e20",
+      "page_from": 38,
+      "page_to": 38,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 38,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "D.0.2",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录D",
+      "heading": "幕墙淋水试验装置 《图石0,.2) 在 1800mm X1800mm",
+      "raw_text": "D.0.2 幕墙淋水试验装置 《图石0,.2) 在 1800mm X1800mm\n范围内，单个喷嘴喷淋直径应为浊60mm，四个喷嘴喷淋面积应\n为 3.53m2 ，淋水总量不应yj于44L/min。\n呈\n[二一全\n表    >\n表   一     4\n[十寺\n吕\nS\n吕\n日\n图 D. 0.2 幕墙淋水试验装置示意\n1一悬挂链: 2一喷嘴;3一框架;4一撑杆;5一试件",
+      "clean_text": "D.0.2 幕墙淋水试验装置 《图石0,.2) 在 1800mm X1800mm\n范围内,单个喷嘴喷淋直径应为浊60mm,四个喷嘴喷淋面积应\n为 3.53m2 ,淋水总量不应yj于44L/min。\n呈\n[二一全\n表    >\n表   一     4\n[十寺\n吕\nS\n吕\n日\n图 D. 0.2 幕墙淋水试验装置示意\n1一悬挂链: 2一喷嘴;3一框架;4一撑杆;5一试件",
+      "text_sha256": "f850a5d4b3b744ae5ef9d96c526d1d13a3c993ed879515f309b085994452d1c7",
+      "page_from": 38,
+      "page_to": 38,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 38,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "D.0.3",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录D",
+      "heading": "喷嘴应安装在框架上,框架应用撑杆与被测幕墙连接,",
+      "raw_text": "D.0.3 喷嘴应安装在框架上，框架应用撑杆与被测幕墙连接，\n水管应与喷嘴连接，并引至水源。当水压不够时，应采用增压和泵\n增压。水流量的监测可采用转子流量计或压力表两种形式。\n32",
+      "clean_text": "D.0.3 喷嘴应安装在框架上,框架应用撑杆与被测幕墙连接,\n水管应与喷嘴连接,并引至水源。当水压不够时,应采用增压和泵\n增压。水流量的监测可采用转子流量计或压力表两种形式。\n32",
+      "text_sha256": "f510ff5ddedfa9ee8bbf392263c61f622cd87f40f81405e5c44c2f23a74942f2",
+      "page_from": 38,
+      "page_to": 38,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 38,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "E.0.1",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录D",
+      "heading": "检验试件及要求应符合下列规定:",
+      "raw_text": "E.0.1 检验试件及要求应符合下列规定:\n1 幕墙及连接部位安装完毕达到正常使用状态4\n2 检验试件应选取幕墙组件的拼颖不多局3 条，单元式幕\n墙十字拼颖不少于 1 处，并应包含地人完整的单元板块。当玻璃\n幕墙有开启鹿时，检验试件应包含至少六外开启扇。检验试件应\n选取最不利的部位进行，但不家选取已出现安全问题的部位。对\n已经出现问题的既有幕墙芝应选取和握问题部位结构相己或近似的\n正稼部位。\n3 检测环境条件应记录外窗室内外的大气压及温度。当温\n度、风速、降雨等环境条件影响检测结果时,4认排除和干扰因素后\n继续检测 ，并在报告中注明。\n4 现场检测前应对被检幕墙因检测司能造成的整体安全性\n影响进行评估4\n5兴检测过程中应采取必要的安全措施。\nEE. 0.2V 检测原理及装置应符合下列规定:\n1 现场利用密封板、静压箱支撑系统和幕墙试件形成静压\n箱，通过供风系统从静压箱抽风或向静压箱吹风，在检测对象两\n侧形成正压差或负压差。静压箱应引出测量孔测量压差，并在管\n路上安装流量测量装置测量空气渗透量，幕墙外侧布置适量喷嘴\n进行水密试验，在适当位置安装位移传感器测量杆件变形。将幕\n墙与结构连接的部位转换到可三维变形的检测装置上(图E.0.2)\n2 静压箱宜在幕墙工程的室内侧， 对于位置较低的检测部\n位，也可在室外侧。\n3 静压箱采用组合方式或者现场一次性搭建，项压箱支撑\n系统的龙骨和密封板应有足够的刚度，与幕墙试件的连接应有足\n33\n10\n1\n7\n11     |\n12         2 pp 有\n-500   ANN Ge\n15\n14       |\n图下0.2 硅博物理四性现场检测示意\n1一苯压箱，2呈和间号口挡版，3一空气流量计， 如人力撑制半\n置，5一供隐设备y 8一差压计;7一位移计;8一试伴;9一层间\n位移去纺人SNs昌人 10 洒水装置，11忆彩动支架 12一轴流\n风榴; 13一风管: 14一移动机构仿蕊入水流量计\n够的强度g 罗医墙试件各连接处应密封展好。\nC 当所选幕墙试件大于一层时\\ 应保证上下相邻两层楼板\n处民好通风。当楼板连接处上下层通风不畅时，应采取专门的通\n风措施。\nS 静压箱上宜留有可开启和封闭的出入口，方便人员进出。\n宜留有观察孔，方便观察水密渗漏情况和抗风压损坏情况。静压\n箱内部应有框架或杆件用于安装位移计支座，安装位移计支座的\n框架或杆件在加压过程中不应有变形。\n6 层间位移性能检测应选择在层间位置布设三维检测装置，\n通过转接件将幕墙荷载完全转移至三维检测装置上，待测区域幕\n墙立柱应与下层立柱连接完全脱离。",
+      "clean_text": "E.0.1 检验试件及要求应符合下列规定:\n1 幕墙及连接部位安装完毕达到正常使用状态4\n2 检验试件应选取幕墙组件的拼颖不多局3 条,单元式幕\n墙十字拼颖不少于 1 处,并应包含地人完整的单元板块。当玻璃\n幕墙有开启鹿时,检验试件应包含至少六外开启扇。检验试件应\n选取最不利的部位进行,但不家选取已出现安全问题的部位。对\n已经出现问题的既有幕墙芝应选取和握问题部位结构相己或近似的\n正稼部位。\n3 检测环境条件应记录外窗室内外的大气压及温度。当温\n度、风速、降雨等环境条件影响检测结果时,4认排除和干扰因素后\n继续检测 ,并在报告中注明。\n4 现场检测前应对被检幕墙因检测司能造成的整体安全性\n影响进行评估4\n5兴检测过程中应采取必要的安全措施。\nEE. 0.2V 检测原理及装置应符合下列规定:\n1 现场利用密封板、静压箱支撑系统和幕墙试件形成静压\n箱,通过供风系统从静压箱抽风或向静压箱吹风,在检测对象两\n侧形成正压差或负压差。静压箱应引出测量孔测量压差,并在管\n路上安装流量测量装置测量空气渗透量,幕墙外侧布置适量喷嘴\n进行水密试验,在适当位置安装位移传感器测量杆件变形。将幕\n墙与结构连接的部位转换到可三维变形的检测装置上(图E.0.2)\n2 静压箱宜在幕墙工程的室内侧, 对于位置较低的检测部\n位,也可在室外侧。\n3 静压箱采用组合方式或者现场一次性搭建,项压箱支撑\n系统的龙骨和密封板应有足够的刚度,与幕墙试件的连接应有足\n33\n10\n1\n7\n11     |\n12         2 pp 有\n-500   ANN Ge\n15\n14       |\n图下0.2 硅博物理四性现场检测示意\n1一苯压箱,2呈和间号口挡版,3一空气流量计, 如人力撑制半\n置,5一供隐设备y 8一差压计;7一位移计;8一试伴;9一层间\n位移去纺人SNs昌人 10 洒水装置,11忆彩动支架 12一轴流\n风榴; 13一风管: 14一移动机构仿蕊入水流量计\n够的强度g 罗医墙试件各连接处应密封展好。\nC 当所选幕墙试件大于一层时\\ 应保证上下相邻两层楼板\n处民好通风。当楼板连接处上下层通风不畅时,应采取专门的通\n风措施。\nS 静压箱上宜留有可开启和封闭的出入口,方便人员进出。\n宜留有观察孔,方便观察水密渗漏情况和抗风压损坏情况。静压\n箱内部应有框架或杆件用于安装位移计支座,安装位移计支座的\n框架或杆件在加压过程中不应有变形。\n6 层间位移性能检测应选择在层间位置布设三维检测装置,\n通过转接件将幕墙荷载完全转移至三维检测装置上,待测区域幕\n墙立柱应与下层立柱连接完全脱离。",
+      "text_sha256": "f363f5a4c895cc0da0765ac2e9458bd7e5376e8fc1a3c149a9e2a7c65ec2a9f7",
+      "page_from": 39,
+      "page_to": 40,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 39,
+          "bbox": null
+        },
+        {
+          "page": 40,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "E.0.3",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录D",
+      "heading": "检测过程应符合下列规定:",
+      "raw_text": "E.0.3 检测过程应符合下列规定:\n1 检测顺序宜按照气密、抗风压变形 P1、水密、动态水\n了4\n密、抗风压反复受压 P2、安全检测 P3 、层间位移的顺序进行。\n2 和气密、水密、抗风压性能检测应按现行国家标准《建筑\n幕墙气密、水密、抗风压性能检测方法》GB/T 15227 的规定\n执行。\n3 气密检测前，应将试件所有部位密封，预先测试新搭建\n箱体的附加空气渗透量。箱体的附加空气渗透量不应高于试件总\n渗透量的 20%，或者不高于同等面积同等级别问墙试件所允许\n最大总渗透量的 20%，当附加空气渗透量达允到此指标时，应\n查找漏风部位，并采取密封措施。查找漏风部位时，可采用烟雾\n弹配合检查 。\n4 气密检测前，在箱体适当孝位安装气密校准板，进行一\n次气密校准试验，确保设备各部分处于允许的精度范围内。\ns 水密检测中对于处表面平整的隐框或者全玻璃等幕墙试\n件，喷淋可仅在上侧忠水,在幕墙试件外面形成均匀连续水膜。\n对于外表面不平整的幕雯试件，应对整个面进生喷谭。\n6 抗风压检测中安全检测为可选项目S 当进行完安全检测\n后，应于新进行一次气密和水密检测S并根据检测结果对幕墙试\n件进行必要和收复或更换。\n7光 动态风压作用下水密性能检测应按现行国家标准《建筑\n幕增动态风压作用下水密性能检测方法》GB/T 29907 的规定执\n行，宜采用轴流风机法进行试验。接近地面的部位也可采用螺旋\n奖风机法进行试验，采用螺旋桨试验时应采取必要的安全措施。\n8 层间位移性能检测应按现行国家标准《建筑幕墙层间变\n形性能分级及检测方法》GB/T 18250 进行。现场完成层间位移\n试验后，应对幕墙结构和连接部位进行安全评估，达不到使用要\n求的应进行修复或者更换。\n35",
+      "clean_text": "E.0.3 检测过程应符合下列规定:\n1 检测顺序宜按照气密、抗风压变形 P1、水密、动态水\n了4\n密、抗风压反复受压 P2、安全检测 P3 、层间位移的顺序进行。\n2 和气密、水密、抗风压性能检测应按现行国家标准《建筑\n幕墙气密、水密、抗风压性能检测方法》GB/T 15227 的规定\n执行。\n3 气密检测前,应将试件所有部位密封,预先测试新搭建\n箱体的附加空气渗透量。箱体的附加空气渗透量不应高于试件总\n渗透量的 20%,或者不高于同等面积同等级别问墙试件所允许\n最大总渗透量的 20%,当附加空气渗透量达允到此指标时,应\n查找漏风部位,并采取密封措施。查找漏风部位时,可采用烟雾\n弹配合检查 。\n4 气密检测前,在箱体适当孝位安装气密校准板,进行一\n次气密校准试验,确保设备各部分处于允许的精度范围内。\ns 水密检测中对于处表面平整的隐框或者全玻璃等幕墙试\n件,喷淋可仅在上侧忠水,在幕墙试件外面形成均匀连续水膜。\n对于外表面不平整的幕雯试件,应对整个面进生喷谭。\n6 抗风压检测中安全检测为可选项目S 当进行完安全检测\n后,应于新进行一次气密和水密检测S并根据检测结果对幕墙试\n件进行必要和收复或更换。\n7光 动态风压作用下水密性能检测应按现行国家标准《建筑\n幕增动态风压作用下水密性能检测方法》GB/T 29907 的规定执\n行,宜采用轴流风机法进行试验。接近地面的部位也可采用螺旋\n奖风机法进行试验,采用螺旋桨试验时应采取必要的安全措施。\n8 层间位移性能检测应按现行国家标准《建筑幕墙层间变\n形性能分级及检测方法》GB/T 18250 进行。现场完成层间位移\n试验后,应对幕墙结构和连接部位进行安全评估,达不到使用要\n求的应进行修复或者更换。\n35",
+      "text_sha256": "bf6c9efd13752de64aea55909602b95940e568e5cff1d7ceb1fb54c57236082a",
+      "page_from": 40,
+      "page_to": 41,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 40,
+          "bbox": null
+        },
+        {
+          "page": 41,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    }
+  ],
+  "tables": [],
+  "terms": [
+    {
+      "clause_no": "2.1.1",
+      "term": "新建及维修改造的玻璃幕墙工程林料现场的检验,应将",
+      "definition": "2.1.1 新建及维修改造的玻璃幕墙工程林料现场的检验,应将\n同一厂家生产的同一型号、规格、批号的柳料作为一个检验批,\n每批应随机抽取 3%%且不得少于 5 件人区有玻璃幕墙检验批最小\n样本容量应按现行国家标准《建筑结物检测技术标准》GB/T\n50344 的规定执行;检验记录应按检标准附录 A 执行。",
+      "page_from": 8
+    },
+    {
+      "clause_no": "2.1.2",
+      "term": "玻璃幕墙工程中所用的材料除应符合本标准的规定外,",
+      "definition": "2.1.2 玻璃幕墙工程中所用的材料除应符合本标准的规定外,\n尚应符合工程设计要求及国家现行有关产品标准的规定。",
+      "page_from": 8
+    }
+  ],
+  "referenced_standards": [],
+  "formulas": [
+    {
+      "clause_no": "5.2.11",
+      "part": "正文",
+      "raw_text": "业标准《彼斑奢墙工程技术规范克JGJ=102 的规定并满足设计要",
+      "latex_candidate": "业标准《彼斑奢墙工程技术规范克JGJ=102 的规定并满足设计要",
+      "page": 23,
+      "bbox": null
+    }
+  ],
+  "toc": {
+    "pages": [
+      3
+    ],
+    "entries": [
+      {
+        "level": "section",
+        "id": "2.5",
+        "title": "硅酮结构胶及密封材糙CN",
+        "book_page": 6,
+        "physical_page": 3
+      },
+      {
+        "level": "section",
+        "id": "3.3",
+        "title": "/ 质量称证资料",
+        "book_page": 12,
+        "physical_page": 3
+      }
+    ]
+  },
+  "preamble": [
+    {
+      "part": "正文",
+      "page": 12,
+      "text": "2.5S.1 玻璃幕墙用硅酮结构胶应对外观质量、注胶状态及尺寸、"
+    },
+    {
+      "part": "正文",
+      "page": 12,
+      "text": "粘结性、相容性进行现场检验,检验应符合下列规定:"
+    },
+    {
+      "part": "正文",
+      "page": 12,
+      "text": "1 硅酮结构胶切开的截面应颜色均匀,注胶应饱满、密实。"
+    },
+    {
+      "part": "正文",
+      "page": 12,
+      "text": "2 ,硅酮结构胶的粘结宽度和厚度应符合现行行业标准《玻"
+    },
+    {
+      "part": "正文",
+      "page": 12,
+      "text": "璃幕墙工程技术规范》JGJ 102 的规定并满足设计要求。"
+    },
+    {
+      "part": "正文",
+      "page": 12,
+      "text": "3 硅酮结构胶的粘结性和相容性应符合现行国家标准《建"
+    },
+    {
+      "part": "正文",
+      "page": 12,
+      "text": "筑用硅酮结构密封胶》GB 16776 的规定。"
+    },
+    {
+      "part": "正文",
+      "page": 12,
+      "text": "4 ,硅酮结构胶的邵氏硬度、标准状态拉伸粘结性能应在使"
+    },
+    {
+      "part": "正文",
+      "page": 12,
+      "text": "用前进行复验。"
+    },
+    {
+      "part": "正文",
+      "page": 12,
+      "text": "6"
+    },
+    {
+      "part": "正文",
+      "page": 29,
+      "text": "2. 5mm,相邻两玻璃之间的接缝高低差不应大于 1mm。"
+    },
+    {
+      "part": "正文",
+      "page": 29,
+      "text": "4 隐框、半隐框幕墙的胶缝必须有用硅酮结构密封胶,全"
+    },
+    {
+      "part": "正文",
+      "page": 29,
+      "text": "玻幕墙的粘接胶颖厚度不应小于6aip。"
+    },
+    {
+      "part": "正文",
+      "page": 29,
+      "text": "Ss 隐框玻璃板块下部应设置文承玻璃的托条, /帮条长度不"
+    },
+    {
+      "part": "正文",
+      "page": 29,
+      "text": "应小于 100mm 、厚度不应小于2mm,托条上宜设置衬热。中空"
+    },
+    {
+      "part": "正文",
+      "page": 29,
+      "text": "玻璃的托条应能托住外认-玻璃。"
+    },
+    {
+      "part": "正文",
+      "page": 29,
+      "text": "6 隐框、学隐框幕墙中空玻璃的二道密震用硅酮结构密封"
+    },
+    {
+      "part": "正文",
+      "page": 29,
+      "text": "胶应能承受外侧面板传递的荷载和作用 三道窗封胶颖的有效粘"
+    },
+    {
+      "part": "正文",
+      "page": 29,
+      "text": "结宽度大满足设计要求。"
+    },
+    {
+      "part": "正文",
+      "page": 32,
+      "text": "2"
+    },
+    {
+      "part": "正文",
+      "page": 32,
+      "text": "七      并"
+    },
+    {
+      "part": "正文",
+      "page": 32,
+      "text": "Vy%yr"
+    },
+    {
+      "part": "正文",
+      "page": 32,
+      "text": "26"
+    },
+    {
+      "part": "正文",
+      "page": 33,
+      "text": "表A 玻璃幕墙工程质量检验记录表"
+    },
+    {
+      "part": "正文",
+      "page": 33,
+      "text": "EEC25ETTS国国"
+    },
+    {
+      "part": "正文",
+      "page": 33,
+      "text": "ITSSSNSIETTS因困"
+    },
+    {
+      "part": "正文",
+      "page": 33,
+      "text": "IISEETTI 天天"
+    },
+    {
+      "part": "正文",
+      "page": 33,
+      "text": "人| 各宝和na FE"
+    },
+    {
+      "part": "正文",
+      "page": 33,
+      "text": "TY"
+    },
+    {
+      "part": "正文",
+      "page": 33,
+      "text": "于"
+    },
+    {
+      "part": "正文",
+      "page": 33,
+      "text": "ER了面下面面国国"
+    },
+    {
+      "part": "正文",
+      "page": 33,
+      "text": "一SR"
+    },
+    {
+      "part": "正文",
+      "page": 33,
+      "text": "有2而面面面硬国"
+    },
+    {
+      "part": "正文",
+      "page": 33,
+      "text": "有REIES司面面硬面古国"
+    },
+    {
+      "part": "正文",
+      "page": 33,
+      "text": "有SR到面硬面面硬国"
+    },
+    {
+      "part": "正文",
+      "page": 33,
+      "text": "PT"
+    },
+    {
+      "part": "正文",
+      "page": 33,
+      "text": "一"
+    },
+    {
+      "part": "正文",
+      "page": 33,
+      "text": "ER本硬硬面硬国本"
+    },
+    {
+      "part": "正文",
+      "page": 33,
+      "text": "校核:                                                  记录:                                    检验 :"
+    },
+    {
+      "part": "正文",
+      "page": 33,
+      "text": "沁光"
+    }
+  ],
+  "partial_revision": null
+}

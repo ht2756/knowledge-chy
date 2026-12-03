@@ -1,0 +1,617 @@
+{
+  "edition_id": "GB 50205-2001",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.3.2 → 4.3.4 跳号（缺 1 条）",
+      "part": "附录",
+      "clause_no": "4.3.4",
+      "page": 93,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.3.2 → 7.3.4 跳号（缺 1 条）",
+      "part": "附录",
+      "clause_no": "7.3.4",
+      "page": 97,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.3.5 → 10.3.7 跳号（缺 1 条）",
+      "part": "附录",
+      "clause_no": "10.3.7",
+      "page": 100,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "11.3.7 → 11.3.10 跳号（缺 2 条）",
+      "part": "附录",
+      "clause_no": "11.3.10",
+      "page": 101,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "11.3.9 → 11.3.11 跳号（缺 1 条）",
+      "part": "附录",
+      "clause_no": "11.3.11",
+      "page": 101,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "11.3.5 → 11.3.7 跳号（缺 1 条）",
+      "part": "附录",
+      "clause_no": "11.3.7",
+      "page": 101,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "12.2.2 → 12.2.4 跳号（缺 1 条）",
+      "part": "附录",
+      "clause_no": "12.2.4",
+      "page": 102,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "12.3.3 → 12.3.5 跳号（缺 1 条）",
+      "part": "附录",
+      "clause_no": "12.3.5",
+      "page": 102,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.5.2 → 4.5.4 跳号（缺 1 条）",
+      "part": "附录",
+      "clause_no": "4.5.4",
+      "page": 102,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.6.2 → 4.6.4 跳号（缺 1 条）",
+      "part": "附录",
+      "clause_no": "4.6.4",
+      "page": 102,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "13.2.3 → 13.2.5 跳号（缺 1 条）",
+      "part": "附录",
+      "clause_no": "13.2.5",
+      "page": 103,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "13.3.1 → 13.3.3 跳号（缺 1 条）",
+      "part": "附录",
+      "clause_no": "13.3.3",
+      "page": 103,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.9.1 → 4.9.3 跳号（缺 1 条）",
+      "part": "附录",
+      "clause_no": "4.9.3",
+      "page": 104,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "3.0.2 → 3.0.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "3.0.4",
+      "page": 113,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.2.2 → 4.2.5 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "4.2.5",
+      "page": 117,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.3.2 → 4.3.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "4.3.4",
+      "page": 117,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.4.1 → 4.4.4 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "4.4.4",
+      "page": 117,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.2.7 → 5.2.10 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "5.2.10",
+      "page": 121,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.2.1 → 6.2.5 跳号（缺 3 条）",
+      "part": "条文说明",
+      "clause_no": "6.2.5",
+      "page": 122,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.3.4 → 6.3.7 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "6.3.7",
+      "page": 122,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.3.1 → 7.3.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "7.3.3",
+      "page": 124,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.5.2 → 7.5.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "7.5.4",
+      "page": 125,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.6.1 → 7.6.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "7.6.3",
+      "page": 125,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.2.1 → 10.2.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "10.2.3",
+      "page": 128,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.3.9 → 10.3.12 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "10.3.12",
+      "page": 128,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.3.2 → 10.3.5 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "10.3.5",
+      "page": 128,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.3.5 → 10.3.9 跳号（缺 3 条）",
+      "part": "条文说明",
+      "clause_no": "10.3.9",
+      "page": 128,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "13.2.2 → 13.2.5 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "13.2.5",
+      "page": 131,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "14.2.1 → 14.2.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "14.2.3",
+      "page": 132,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_out_of_order",
+      "severity": "warn",
+      "detail": "4.3.4 → 4.3.3 条号未递增",
+      "part": "附录",
+      "clause_no": "4.3.3",
+      "page": 94,
+      "suggested_action": "核对是否跨页/OCR 导致条号错位",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_out_of_order",
+      "severity": "warn",
+      "detail": "11.3.14 → 11.3.6 条号未递增",
+      "part": "附录",
+      "clause_no": "11.3.6",
+      "page": 101,
+      "suggested_action": "核对是否跨页/OCR 导致条号错位",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_out_of_order",
+      "severity": "warn",
+      "detail": "11.3.10 → 11.3.9 条号未递增",
+      "part": "附录",
+      "clause_no": "11.3.9",
+      "page": 101,
+      "suggested_action": "核对是否跨页/OCR 导致条号错位",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_out_of_order",
+      "severity": "warn",
+      "detail": "12.3.4 → 12.3.2 条号未递增",
+      "part": "附录",
+      "clause_no": "12.3.2",
+      "page": 102,
+      "suggested_action": "核对是否跨页/OCR 导致条号错位",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_out_of_order",
+      "severity": "warn",
+      "detail": "4.6.4 → 4.6.3 条号未递增",
+      "part": "附录",
+      "clause_no": "4.6.3",
+      "page": 102,
+      "suggested_action": "核对是否跨页/OCR 导致条号错位",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_out_of_order",
+      "severity": "warn",
+      "detail": "13.2.5 → 13.2.4 条号未递增",
+      "part": "附录",
+      "clause_no": "13.2.4",
+      "page": 103,
+      "suggested_action": "核对是否跨页/OCR 导致条号错位",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_out_of_order",
+      "severity": "warn",
+      "detail": "4.9.3 → 4.9.2 条号未递增",
+      "part": "附录",
+      "clause_no": "4.9.2",
+      "page": 105,
+      "suggested_action": "核对是否跨页/OCR 导致条号错位",
+      "source": "check"
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "B.0.5 文本层存在 OCR 污染字符：~",
+      "part": "附录",
+      "clause_no": "B.0.5",
+      "page": 68,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "11.3.14 正文行首出现独立条号「10.3.11」，疑似吞条",
+      "part": "正文",
+      "clause_no": "11.3.14",
+      "page": 51,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "12.3.4 正文行首出现独立条号「10.3.3」，疑似吞条",
+      "part": "附录",
+      "clause_no": "12.3.4",
+      "page": 90,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "G.0.1 正文行首出现独立条号「4.4.2」，疑似吞条",
+      "part": "附录",
+      "clause_no": "G.0.1",
+      "page": 90,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "G.0.1 正文行首出现独立条号「5.2.6」，疑似吞条",
+      "part": "附录",
+      "clause_no": "G.0.1",
+      "page": 90,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "G.0.1 正文行首出现独立条号「5.2.9」，疑似吞条",
+      "part": "附录",
+      "clause_no": "G.0.1",
+      "page": 90,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "H.0.1 正文行首出现独立条号「14.3.6」，疑似吞条",
+      "part": "附录",
+      "clause_no": "H.0.1",
+      "page": 91,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 54 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 54,
+      "suggested_action": "补录表号或确认是否续表",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 54 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 54,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 54,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 81 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 81,
+      "suggested_action": "补录表号或确认是否续表",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 81 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 81,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 81,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 54,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 81,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "appendix G 标题不一致：目录「钢结构工程有关安全及功能的检验和见证检测项目」/ 正文「钢结构工程有关安全及功能的检验和见证检测项」",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 7.3.1：按续行并入原条（第 28 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "7.3.1",
+      "page": 28,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 7.3.2：按续行并入原条（第 28 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "7.3.2",
+      "page": 28,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "附录重复条号 4.3.1：按续行并入原条（第 93 页起），未新建条文",
+      "part": "附录",
+      "clause_no": "4.3.1",
+      "page": 94,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "附录重复条号 4.3.2：按续行并入原条（第 93 页起），未新建条文",
+      "part": "附录",
+      "clause_no": "4.3.2",
+      "page": 94,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "附录重复条号 4.4.1：按续行并入原条（第 95 页起），未新建条文",
+      "part": "附录",
+      "clause_no": "4.4.1",
+      "page": 96,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "附录重复条号 7.2.1：按续行并入原条（第 97 页起），未新建条文",
+      "part": "附录",
+      "clause_no": "7.2.1",
+      "page": 97,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "附录重复条号 12.3.4：按续行并入原条（第 90 页起），未新建条文",
+      "part": "附录",
+      "clause_no": "12.3.4",
+      "page": 102,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "附录重复条号 12.3.2：按续行并入原条（第 102 页起），未新建条文",
+      "part": "附录",
+      "clause_no": "12.3.2",
+      "page": 103,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "附录重复条号 4.9.3：按续行并入原条（第 104 页起），未新建条文",
+      "part": "附录",
+      "clause_no": "4.9.3",
+      "page": 105,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    }
+  ]
+}

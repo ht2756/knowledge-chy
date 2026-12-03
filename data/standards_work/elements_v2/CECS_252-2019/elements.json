@@ -1,0 +1,3162 @@
+{
+  "metadata": {
+    "edition_id": "CECS 252-2019",
+    "standard_code": "CECS 252-2019",
+    "name_zh": "火灾后工程结构鉴定标准",
+    "version": "2019",
+    "status": "current",
+    "source_pdf": "data/standards/pdfs/T_CECS 252-2019_火灾后工程结构鉴定标准.pdf",
+    "source_pdf_sha256": "16f40933f31a7cf44078639dfc84a978689115b093f9ce90df98de1072931ce4",
+    "page_count": 130,
+    "doc_type": "engineering_standard",
+    "extractor_version": "v2.0.0",
+    "ocr_engine_version": "tesseract 5.5.2",
+    "publish_date": null,
+    "implement_date": null,
+    "part_boundaries": {
+      "body_start_page": 11,
+      "explanation_start_page": null,
+      "explanation_source": null,
+      "drafting_note_start_page": null,
+      "explanation_body_start_page": null
+    },
+    "toc_pages": [
+      7,
+      9
+    ]
+  },
+  "chapters": [
+    {
+      "level": "chapter",
+      "id": "2",
+      "title": "术语和符号",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 12,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "2.1",
+      "title": "术 语",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 12,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "2.2",
+      "title": "符 号",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 13,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "3",
+      "title": "基本规定",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 16,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "3.1",
+      "title": "鉴定程序和工作内容",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 16,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "3.2",
+      "title": "鉴定评级标准",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 18,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "4",
+      "title": "调查和检测",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 20,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "4.1",
+      "title": "火作用调查与分析",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 20,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "4.2",
+      "title": "结构构件现状检测",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 23,
+      "synthetic_id": false
+    }
+  ],
+  "appendices": [
+    {
+      "level": "appendix",
+      "id": "A",
+      "title": "混凝土构件表面特征与温度的关系",
+      "part": "附录",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 38,
+      "synthetic_id": false,
+      "normative": null
+    },
+    {
+      "level": "appendix",
+      "id": "B",
+      "title": "第见材料变态温度、燃点",
+      "part": "附录",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 39,
+      "synthetic_id": false,
+      "normative": null
+    },
+    {
+      "level": "appendix",
+      "id": "C",
+      "title": "砌块材料表面特征与温度的关系",
+      "part": "附录",
+      "toc_page": null,
+      "toc_physical_page": 7,
+      "body_page": 41,
+      "synthetic_id": false,
+      "normative": null
+    },
+    {
+      "level": "appendix",
+      "id": "D",
+      "title": "混凝土构件在标准升温",
+      "part": "附录",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 42,
+      "synthetic_id": false,
+      "normative": null
+    },
+    {
+      "level": "appendix",
+      "id": "G",
+      "title": "火灾后钢筋混凝土的力学性能",
+      "part": "附录",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 68,
+      "synthetic_id": false,
+      "normative": null
+    }
+  ],
+  "clauses": [
+    {
+      "clause_no": "1.0.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "为规范工程结构火灾后的检测鉴定工作,为火灾后工程",
+      "raw_text": "1.0.1 为规范工程结构火灾后的检测鉴定工作，为火灾后工程\n结构的处理决策提供技术依据，做到技术先进、安全适用、科学\n合理，制定本标准。",
+      "clean_text": "1.0.1 为规范工程结构火灾后的检测鉴定工作,为火灾后工程\n结构的处理决策提供技术依据,做到技术先进、安全适用、科学\n合理,制定本标准。",
+      "text_sha256": "5ed6d4053d4d1854fc5a7b5d4992ae4eaf32627cae8e778ba092380d2b3eab98",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.0.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "”本标准适用于混凝土结构、钢结构、砌体结构、木结构",
+      "raw_text": "1. 0.2 ”本标准适用于混凝土结构、钢结构、砌体结构、木结构\n和钢-混组合结构等工程结构构件火灾后的检测鉴定。",
+      "clean_text": "1. 0.2 ”本标准适用于混凝土结构、钢结构、砌体结构、木结构\n和钢-混组合结构等工程结构构件火灾后的检测鉴定。",
+      "text_sha256": "831ab5f13b286790dc2579c2e6645685289ce2e301cf2da3a0462ac61b70852b",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.0.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "”本标准以火灾后工程结构构件的安全性鉴定为主。火灾",
+      "raw_text": "1.0.3 ”本标准以火灾后工程结构构件的安全性鉴定为主。火灾\n后工程结构整体可靠性鉴定还应依据国家现行有关标准进行。",
+      "clean_text": "1.0.3 ”本标准以火灾后工程结构构件的安全性鉴定为主。火灾\n后工程结构整体可靠性鉴定还应依据国家现行有关标准进行。",
+      "text_sha256": "3af3eaf66fc72ed6597deb52d8e60b39103ebd3bb803da47c9d2d08098e54794",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.0.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "火灾后工程结构鉴定工作,应委托具有鉴定能力的相应",
+      "raw_text": "1.0.4 火灾后工程结构鉴定工作，应委托具有鉴定能力的相应\n专业机构承担。",
+      "clean_text": "1.0.4 火灾后工程结构鉴定工作,应委托具有鉴定能力的相应\n专业机构承担。",
+      "text_sha256": "2b64e00875c4a301b01c08b26d54bf46a517789e8b658630fd9e2ae2f7bb6865",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.0.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "火灾后工程结构鉴定除应执行本标准外,尚应符合国家",
+      "raw_text": "  1.0.5 火灾后工程结构鉴定除应执行本标准外，尚应符合国家\n现行有关标准的规定。\n，                                                                                                              。 ] 。",
+      "clean_text": "  1.0.5 火灾后工程结构鉴定除应执行本标准外,尚应符合国家\n现行有关标准的规定。\n,                                                                                                              。 ] 。",
+      "text_sha256": "19cc427827d035935eaaf8f12437c61d771e5603e77e041f7d614db81d1a65a2",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "火灾后工程结构鉴定 structural appraisal after fire",
+      "raw_text": "     2.1.1 火灾后工程结构鉴定 structural appraisal after fire\n为评估火灾后工程结构可靠性而进行的检测鉴定工作。",
+      "clean_text": "     2.1.1 火灾后工程结构鉴定 structural appraisal after fire\n为评估火灾后工程结构可靠性而进行的检测鉴定工作。",
+      "text_sha256": "df94b0d68bb8eace2ad229e5eadb70be1c3fc4d8be4adbc8e387e7ed2bde4e62",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "火场残留物 debris in scene of fire",
+      "raw_text": "2.1.2 火场残留物 debris in scene of fire\n火灾后现场残存的物品。",
+      "clean_text": "2.1.2 火场残留物 debris in scene of fire\n火灾后现场残存的物品。",
+      "text_sha256": "a4a71b8f0ae6a46022475c92503cbb0fab34bdbc22e2f421d65bd1b6c05f41b3",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "火灾谷载密度 fire load density",
+      "raw_text": "2.1.3 火灾谷载密度 fire load density\n              火场单位面积可燃物的燃烧总热值。",
+      "clean_text": "2.1.3 火灾谷载密度 fire load density\n              火场单位面积可燃物的燃烧总热值。",
+      "text_sha256": "b598c23a4f2c1048147e8a347d6f9869706fe26e0708674b9f10360044545607",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "火场温度过程” temperature-time process",
+      "raw_text": "2.1.4 火场温度过程” temperature-time process\n火灾场所从开始燃烧、发展、猛烈燃烧、减弱、熄灭到恢复\n稼温全过程温度与时间关系的历程。",
+      "clean_text": "2.1.4 火场温度过程” temperature-time process\n火灾场所从开始燃烧、发展、猛烈燃烧、减弱、熄灭到恢复\n稼温全过程温度与时间关系的历程。",
+      "text_sha256": "f6e91ac739cd9dc97f6a2e93156425cc47b33eda13339c62c5d0010239759a4a",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "结构构件过火温度分析 _ temperature analysis of structural component during fire",
+      "raw_text": "2.1.$ 结构构件过火温度分析 _ temperature analysis of structural component during fire\n根据构件和防火层表面受热作用、构件材料热工性能确定构\n件表面、内部温度的分布状况。",
+      "clean_text": "2.1.$ 结构构件过火温度分析 _ temperature analysis of structural component during fire\n根据构件和防火层表面受热作用、构件材料热工性能确定构\n件表面、内部温度的分布状况。",
+      "text_sha256": "cd8eadac53a3fc1fa00f7f5a16a3e91ff06f8f638bb76c53c5177d82ca9642f6",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "当量标准升温时间 equivalent standard temperature",
+      "raw_text": "2.1.6 当量标准升温时间 equivalent standard temperature\nfise time\n采用国际标准《Fire-resistance tssts一Elements of building\nconstruction一Part1:，， General requirements》ISO 834-1 标准升\n温曲线进行标准火灾试验达到火灾作用最高温度时所对应的升温\n时间。",
+      "clean_text": "2.1.6 当量标准升温时间 equivalent standard temperature\nfise time\n采用国际标准《Fire-resistance tssts一Elements of building\nconstruction一Part1:,, General requirements》ISO 834-1 标准升\n温曲线进行标准火灾试验达到火灾作用最高温度时所对应的升温\n时间。",
+      "text_sha256": "d3113a48239e5452138dd8cbb6eb4a4619b44811a42f5433cfb8e600b544673d",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.7",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "重要构件 important component",
+      "raw_text": "2.1.7 重要构件 important component\n自身失效将导致其他构件失效，并危及承重结构系统安全的\n构件。",
+      "clean_text": "2.1.7 重要构件 important component\n自身失效将导致其他构件失效,并危及承重结构系统安全的\n构件。",
+      "text_sha256": "90b2e7776fce80ed30e84b166319c05396950e5489dcc4b40ef3b8f3386840a5",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.1.8",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.1",
+      "heading": "次要构件 secondary component",
+      "raw_text": "2.1.8 次要构件 secondary component\n。2 。\n自身失效为孤立事件，不会直接导致其他构件失效的构件。",
+      "clean_text": "2.1.8 次要构件 secondary component\n。2 。\n自身失效为孤立事件,不会直接导致其他构件失效的构件。",
+      "text_sha256": "03c4a897cfd798e1d1ba6570a0868b1e19c591dd0cd9805e4b8d3dd7202c2559",
+      "page_from": 12,
+      "page_to": 13,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": null
+        },
+        {
+          "page": 13,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.2",
+      "heading": "结构性能及作用效应:",
+      "raw_text": "2.2.1 结构性能及作用效应:\nP 一一常温下预应力钢丝、钢绞线弹性模量;\n广 一一常温下砖抗压强度平均值;\n户 一一常温下砂浆抗压强度平均值;\n万 一一火灾后无筋砖砌体抗压强度平均值;\n三一一火灾后砌体抗压强度设计值;\n帮 太、凡一一火灾后砌体抗拉、抗索、抗剪强度设\n计值;\njn、ja、放an一一火灾后砌体抗拉、抗弯、抗前强度平\n均值;\n瓦。 一一可燃物的燃烧热值;\nM 一一实际烧掉的可人燃物质量;\n六一一火灾后砌体结构轴心受压构件的轴向力设\n计值;\nPP 一一常温下高强度螺栓的预拉力;\n居 一一高温冷却后高强度螺栓的预拉力;\nQ 一一可燃物总热值;\n4r 一一房间火灾荷载密度;\n下 一一结构或构件的抗力;\nS 一一结构或构件的作用效应;\n工一一火场温度;\nTa 一一砌体结构构件距迎火面 & (mm) 处的\n温度;\nT、 一一构件表面曾达到的最高温度;\n一一升温时间;\n上 一一当量标准升温时间;\n。3 。\n8、[8] 一一砌体结构构件的高厚比、允许高厚比;\nse' 一一钢绞线轴向应变绝对值、偏轴应变绝\n对值;\n民 一一火灾后预应力钢绞线剩余应力;\nwo 一一火灾后受弯构件实际挠度;\n[w] 一一受弯构件的挠度限值。",
+      "clean_text": "2.2.1 结构性能及作用效应:\nP 一一常温下预应力钢丝、钢绞线弹性模量;\n广 一一常温下砖抗压强度平均值;\n户 一一常温下砂浆抗压强度平均值;\n万 一一火灾后无筋砖砌体抗压强度平均值;\n三一一火灾后砌体抗压强度设计值;\n帮 太、凡一一火灾后砌体抗拉、抗索、抗剪强度设\n计值;\njn、ja、放an一一火灾后砌体抗拉、抗弯、抗前强度平\n均值;\n瓦。 一一可燃物的燃烧热值;\nM 一一实际烧掉的可人燃物质量;\n六一一火灾后砌体结构轴心受压构件的轴向力设\n计值;\nPP 一一常温下高强度螺栓的预拉力;\n居 一一高温冷却后高强度螺栓的预拉力;\nQ 一一可燃物总热值;\n4r 一一房间火灾荷载密度;\n下 一一结构或构件的抗力;\nS 一一结构或构件的作用效应;\n工一一火场温度;\nTa 一一砌体结构构件距迎火面 & (mm) 处的\n温度;\nT、 一一构件表面曾达到的最高温度;\n一一升温时间;\n上 一一当量标准升温时间;\n。3 。\n8、[8] 一一砌体结构构件的高厚比、允许高厚比;\nse' 一一钢绞线轴向应变绝对值、偏轴应变绝\n对值;\n民 一一火灾后预应力钢绞线剩余应力;\nwo 一一火灾后受弯构件实际挠度;\n[w] 一一受弯构件的挠度限值。",
+      "text_sha256": "c1f335e85effbbc67d33a0f43f133c9ad6228d6cded43876f5d92b646ab17cfe",
+      "page_from": 13,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": null
+        },
+        {
+          "page": 14,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.2",
+      "heading": "几何参数:",
+      "raw_text": "2.2.2 几何参数:\nA 一一截面面积;\nAi 一一房间所有内表面积;\nA。 一一房间通风口面积;\n2. 一一构件截面宽度;\ne 一一轴向力的偏心距;\n五 一一混凝土实心板板厚;\n五, 一一通风口高度;\n一一矩形截面的轴向力偏心方向的边长;\n0 一一构件的计算跨度;\n1. 一一柱的计算长度;\n~ 一一混凝土圆形截面构件半径。",
+      "clean_text": "2.2.2 几何参数:\nA 一一截面面积;\nAi 一一房间所有内表面积;\nA。 一一房间通风口面积;\n2. 一一构件截面宽度;\ne 一一轴向力的偏心距;\n五 一一混凝土实心板板厚;\n五, 一一通风口高度;\n一一矩形截面的轴向力偏心方向的边长;\n0 一一构件的计算跨度;\n1. 一一柱的计算长度;\n~ 一一混凝土圆形截面构件半径。",
+      "text_sha256": "e4f1666be06db76121fe5136d0aecfb0269c21413e21299d203be23d7fdc78b5",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.2",
+      "heading": "计算系数:",
+      "raw_text": "2.2.3 计算系数:\nCu 一一火灾后砖抗压强度折减系数;\n  Cu -一一火灾后砂浆抗压强度折减系数;\n下 一一计算房间的通风系数;\n有 一一块体形状、尺寸、砌筑方法等因素的影啊\n      系数;\n忆 一一砂浆强度不同对砌体抗压强度的影响\n系数;\nls、一一计算系数;\nA 一一高强螺栓预拉力调整系数;\nua 一一与砂浆强度有关的计算人参数;\ne。 4 。\n 一一结构重要性系数;\n8 一一火灾后砌体结构轴心受压构件的纵向弯曲\n系数。",
+      "clean_text": "2.2.3 计算系数:\nCu 一一火灾后砖抗压强度折减系数;\n  Cu -一一火灾后砂浆抗压强度折减系数;\n下 一一计算房间的通风系数;\n有 一一块体形状、尺寸、砌筑方法等因素的影啊\n      系数;\n忆 一一砂浆强度不同对砌体抗压强度的影响\n系数;\nls、一一计算系数;\nA 一一高强螺栓预拉力调整系数;\nua 一一与砂浆强度有关的计算人参数;\ne。 4 。\n 一一结构重要性系数;\n8 一一火灾后砌体结构轴心受压构件的纵向弯曲\n系数。",
+      "text_sha256": "cc60779201467eaec7c5a5476f16cee242467f97bb17eb25308ac82c1fac9e2b",
+      "page_from": 14,
+      "page_to": 15,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": null
+        },
+        {
+          "page": 15,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2.2",
+      "heading": "鉴定评级,",
+      "raw_text": "2.2.4 鉴定评级，\nI .II 、开、W一一火灾后结构构件的初步鉴定评定等级\na、b、c、d--一火灾后结构构件的详细鉴定评定等级。\n       e。 D 。",
+      "clean_text": "2.2.4 鉴定评级,\nI .II 、开、W一一火灾后结构构件的初步鉴定评定等级\na、b、c、d--一火灾后结构构件的详细鉴定评定等级。\n       e。 D 。",
+      "text_sha256": "3fbed453a97ba2a63d58cf7663b3c7a2d4863884612313d5faaf01d52120013c",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "工程结构发生火灾后应对结构进行检测鉴定,现场检测",
+      "raw_text": "3.1.1 工程结构发生火灾后应对结构进行检测鉴定，现场检测\n应保证检测工作安全。",
+      "clean_text": "3.1.1 工程结构发生火灾后应对结构进行检测鉴定,现场检测\n应保证检测工作安全。",
+      "text_sha256": "9333183ab87e50d0fa749d99843bdcf6447fd6df11f3d41e93899d0649abec72",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "火灾后工程结构鉴定对象应为工程结构整体或相对独立",
+      "raw_text": "3.1.2 火灾后工程结构鉴定对象应为工程结构整体或相对独立\n的结构单元。",
+      "clean_text": "3.1.2 火灾后工程结构鉴定对象应为工程结构整体或相对独立\n的结构单元。",
+      "text_sha256": "9bd097258bb3c3a4836af43875954a4dd5278c4cbaf5224d2700a024abf74162",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "火灾后工程结构鉴定应分为初步鉴定和详细鉴定两阶段。",
+      "raw_text": "3.1.3 火灾后工程结构鉴定应分为初步鉴定和详细鉴定两阶段。\n 初步鉴定应以构件的宏观检查评估为主，详细鉴定应以安全性分\n析为主。",
+      "clean_text": "3.1.3 火灾后工程结构鉴定应分为初步鉴定和详细鉴定两阶段。\n 初步鉴定应以构件的宏观检查评估为主,详细鉴定应以安全性分\n析为主。",
+      "text_sha256": "dabbada1b717c05f52cfc38b7ad56538a98d8220bf8bbfb1ea0f3a2d66b0d129",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "火灾后工程结构鉴定,宣按规定的鉴定流程 〈岁 3. 1. 4)",
+      "raw_text": "3.1.4 火灾后工程结构鉴定，宣按规定的鉴定流程 〈岁 3. 1. 4)\n进行，并应符合下列规定:\n明确鉴定目的、范围、内容\n           初步调查\n初步鉴定\n@ 火作用调查\ne@ 结构现状调查与检查\ne@ 初步鉴定评级\n详细鉴定\n@ 火作用分析\ne@ 结构构件专项检测分析         补充检测\ne@ 结构分析与构件校核\ne@ 详细鉴定评级\n编制鉴定报告\n图 3.1.4 火灾后工程结构鉴定流程图\n1 当仅需鉴定火灾影响范围及程度时，可仅做初步鉴定。\n2 当需要对火灾后工程结构的安全性或可靠性进行评估时，\n应进行详细鉴定。",
+      "clean_text": "3.1.4 火灾后工程结构鉴定,宣按规定的鉴定流程 〈岁 3. 1. 4)\n进行,并应符合下列规定:\n明确鉴定目的、范围、内容\n           初步调查\n初步鉴定\n@ 火作用调查\ne@ 结构现状调查与检查\ne@ 初步鉴定评级\n详细鉴定\n@ 火作用分析\ne@ 结构构件专项检测分析         补充检测\ne@ 结构分析与构件校核\ne@ 详细鉴定评级\n编制鉴定报告\n图 3.1.4 火灾后工程结构鉴定流程图\n1 当仅需鉴定火灾影响范围及程度时,可仅做初步鉴定。\n2 当需要对火灾后工程结构的安全性或可靠性进行评估时,\n应进行详细鉴定。",
+      "text_sha256": "e5304f1d01f0be5d6b6f5d156e1ecbe5b47accc987d49622ff17dbddcab12d4f",
+      "page_from": 16,
+      "page_to": 17,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": null
+        },
+        {
+          "page": 17,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "初步调查应包括下列工作内容:",
+      "raw_text": "3.1.5 初步调查应包括下列工作内容:\n1 查阅图纸资料，包括结构设计和竣工资料，调查结构使\n用及改造历史、实际使用状况。\n2 了解火灾过程及火灾影响区域，查阅火灾报告等资料。\n3 现场勘查了解火场残留物状况、荷载变化情况。\n4 观察结构损伤情况，判断主体结构及附属物的整体牢固\n性、出现垮塌的风险性。\nS 制定鉴定方案。",
+      "clean_text": "3.1.5 初步调查应包括下列工作内容:\n1 查阅图纸资料,包括结构设计和竣工资料,调查结构使\n用及改造历史、实际使用状况。\n2 了解火灾过程及火灾影响区域,查阅火灾报告等资料。\n3 现场勘查了解火场残留物状况、荷载变化情况。\n4 观察结构损伤情况,判断主体结构及附属物的整体牢固\n性、出现垮塌的风险性。\nS 制定鉴定方案。",
+      "text_sha256": "3d35fdc612c1e6170c70f99b9c85a728a185dc1862c6ad6c81bea66babe1cff7",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "鉴定方案宜包括下列内容:",
+      "raw_text": "3.1.6 鉴定方案宜包括下列内容:\n1 工程概况。\n2 检测鉴定的目的、依据和范围。\n   3 调查与检测的工作内容、方法和设备。\n4 分析与校核内容。\n$ 现场检测相关安全保障措施。",
+      "clean_text": "3.1.6 鉴定方案宜包括下列内容:\n1 工程概况。\n2 检测鉴定的目的、依据和范围。\n   3 调查与检测的工作内容、方法和设备。\n4 分析与校核内容。\n$ 现场检测相关安全保障措施。",
+      "text_sha256": "0b5dab53dbcb11d7443e00a127688c4a8943a14c3bf99030e5a061d80f7cc1e8",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.7",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "初步鉴定应符合下列规定:",
+      "raw_text": "3.1.7 初步鉴定应符合下列规定:\n1 火作用调查应初步判断结构所受的温度范围和作用时间，\n包括调查火灾过程、火场残留物状况及火灾影响区域等。\n2 结构现状调查与检查应调查结构构件受火灾的损伤程度，\n包括烧灼及温度损伤状态和特征等。\n3 初步鉴定评级应根据结构构件损伤特征进行结构构件的\n初步鉴定评级，对于不需要进行详细鉴定的结构，可根据初步鉴\n定结果直接编制鉴定报告。",
+      "clean_text": "3.1.7 初步鉴定应符合下列规定:\n1 火作用调查应初步判断结构所受的温度范围和作用时间,\n包括调查火灾过程、火场残留物状况及火灾影响区域等。\n2 结构现状调查与检查应调查结构构件受火灾的损伤程度,\n包括烧灼及温度损伤状态和特征等。\n3 初步鉴定评级应根据结构构件损伤特征进行结构构件的\n初步鉴定评级,对于不需要进行详细鉴定的结构,可根据初步鉴\n定结果直接编制鉴定报告。",
+      "text_sha256": "81d8c6abefb4cf835a58c191f05983121549039be949576486190ca1ea40ff84",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.8",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "详细鉴定应符合下列规定:",
+      "raw_text": "3.1.8 详细鉴定应符合下列规定:\n1 火作用分析应根据火作用调查与检测结果，进行结构构\n件过火温度分析。结构构件过火温度分析应包括推定火灾温度过\n程及温度分布，推新火灾对结构的作用温度及分布范围，判断构\ne。 7 。\n件受火温度。\n2 结构构件专项检测分析应根据详细鉴定的需要，对受火\n与未受火结构构件的材质性能、结构变形、节点连接、结构构件\n承载能力等进行专项检测分析。\n3 ”结构分析与构件校核应根据受火结构材质特性、几何参\n数、受力特征和调查与检测结果，进行结构分析计算和构件  攻\n校核。\n4 详细鉴定评级应根据受火后结构分析计算和构件校核分\n析结果，按国家现行有关标准规定进行结构整体的安全性鉴定评\n级或可靠性鉴定评级。",
+      "clean_text": "3.1.8 详细鉴定应符合下列规定:\n1 火作用分析应根据火作用调查与检测结果,进行结构构\n件过火温度分析。结构构件过火温度分析应包括推定火灾温度过\n程及温度分布,推新火灾对结构的作用温度及分布范围,判断构\ne。 7 。\n件受火温度。\n2 结构构件专项检测分析应根据详细鉴定的需要,对受火\n与未受火结构构件的材质性能、结构变形、节点连接、结构构件\n承载能力等进行专项检测分析。\n3 ”结构分析与构件校核应根据受火结构材质特性、几何参\n数、受力特征和调查与检测结果,进行结构分析计算和构件  攻\n校核。\n4 详细鉴定评级应根据受火后结构分析计算和构件校核分\n析结果,按国家现行有关标准规定进行结构整体的安全性鉴定评\n级或可靠性鉴定评级。",
+      "text_sha256": "e4d89efeda279fe4599826af7a927b8b1d857059db01426f01f715398ab222e7",
+      "page_from": 17,
+      "page_to": 18,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": null
+        },
+        {
+          "page": 18,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.9",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "在火灾后工程结构鉴定过程中,当发现调查检测资料不",
+      "raw_text": "3.1.9 在火灾后工程结构鉴定过程中，当发现调查检测资料不\n足或不准确时，应进行补充调查检测 。",
+      "clean_text": "3.1.9 在火灾后工程结构鉴定过程中,当发现调查检测资料不\n足或不准确时,应进行补充调查检测 。",
+      "text_sha256": "30ce46348d5c921fa0ac81740a1f2a0def46b577b798a202cd9d15c36e3e2560",
+      "page_from": 18,
+      "page_to": 18,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 18,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.10",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "火灾后工程结构鉴定工作完成后应提出鉴定报告。",
+      "raw_text": "3.1.10 火灾后工程结构鉴定工作完成后应提出鉴定报告。",
+      "clean_text": "3.1.10 火灾后工程结构鉴定工作完成后应提出鉴定报告。",
+      "text_sha256": "37c718a2d6fdedd389676d967adad75abe3341036ba2452ca3e028f334224cf8",
+      "page_from": 18,
+      "page_to": 18,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 18,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.2",
+      "heading": "火灾后工程结构构件的初步鉴定评级,应根据构件的烧",
+      "raw_text": "3.2.1 火灾后工程结构构件的初步鉴定评级，应根据构件的烧\n灼损伤程度按表 3. 2. 1 的规定评定。\n表3.2.1 构件的初步鉴定评级标准\n              烧灼损伤程度                    应对措施\n未遭受虐灼作用，未发现火灾及高温造成的损   、\n 伤，构件材料、性能及安全状况未受到火灾影响\n轻微烧灼，未发现火灾及高温造成的损伤，构 | ”可不采取措施或仅采\n件材料、性能及安全状况受火灾影响不大    取提高耐久性的措施\n立采  是高耐久性马\n轻度烧灼，构件材料及性能受到轻度影响，火 站和攻和\n灾尚不明显影响构件安全       E\n    措施\n中度嵌灼，构件材料及性能受到明显影响，火 | ”应采取加固或局部更\n灾明显影响构件安全      换措施\n】 8 】\n续表3.2.1\n           烧灼损伤程度                 应对措施\n     应立即进行安全防护，\n| 严重瞩灼或破坏，结构合塌或构件塌落，结构 并采取彻诺丰四\n次     台已  =  或  宫 AN   ，    结 和安           “    、\n构件承载能力丧失或大部分丧失，危及结构安全 二让共的",
+      "clean_text": "3.2.1 火灾后工程结构构件的初步鉴定评级,应根据构件的烧\n灼损伤程度按表 3. 2. 1 的规定评定。\n表3.2.1 构件的初步鉴定评级标准\n              烧灼损伤程度                    应对措施\n未遭受虐灼作用,未发现火灾及高温造成的损   、\n 伤,构件材料、性能及安全状况未受到火灾影响\n轻微烧灼,未发现火灾及高温造成的损伤,构 | ”可不采取措施或仅采\n件材料、性能及安全状况受火灾影响不大    取提高耐久性的措施\n立采  是高耐久性马\n轻度烧灼,构件材料及性能受到轻度影响,火 站和攻和\n灾尚不明显影响构件安全       E\n    措施\n中度嵌灼,构件材料及性能受到明显影响,火 | ”应采取加固或局部更\n灾明显影响构件安全      换措施\n】 8 】\n续表3.2.1\n           烧灼损伤程度                 应对措施\n     应立即进行安全防护,\n| 严重瞩灼或破坏,结构合塌或构件塌落,结构 并采取彻诺丰四\n次     台已  =  或  宫 AN   ,    结 和安           “    、\n构件承载能力丧失或大部分丧失,危及结构安全 二让共的",
+      "text_sha256": "8c3c0dd855360c3012d4794e2b90b4a47f89ee5baec9d0555536e85b1baa084c",
+      "page_from": 18,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 18,
+          "bbox": null
+        },
+        {
+          "page": 19,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "3"
+        },
+        {
+          "type": "table",
+          "target": "3.2.1"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.2",
+      "heading": "火灾后工程结构构件的详细鉴定评级,应根据检测、分",
+      "raw_text": "3. 2.2 火灾后工程结构构件的详细鉴定评级，应根据检测、分\n析和校核结果，按表 3. 2. 2 的规定评定。\n         表 3.2.2，构件的详细鉴定评定标准\n未受到火灾影响且符合国家现行标准安全性要\n四 求，安全，可正常使用                   个作采取措施\n受火灾影响，或略低于国家现行标准安全性要\n“    TVT7 N 当措\n加 求，不影响安全，可正常使用                 下下和过当措施\n符合国家现行标准安全性要求，影响安\n。 | 。 不将合国家现行标准安全性要求，影响安全和和  Rd\n正常使用\n极不符合国家现行标准安全性要求，严重影响| ”应立即加固、和更换或\n安全                     拆除\n。9 。",
+      "clean_text": "3. 2.2 火灾后工程结构构件的详细鉴定评级,应根据检测、分\n析和校核结果,按表 3. 2. 2 的规定评定。\n         表 3.2.2,构件的详细鉴定评定标准\n未受到火灾影响且符合国家现行标准安全性要\n四 求,安全,可正常使用                   个作采取措施\n受火灾影响,或略低于国家现行标准安全性要\n“    TVT7 N 当措\n加 求,不影响安全,可正常使用                 下下和过当措施\n符合国家现行标准安全性要求,影响安\n。 | 。 不将合国家现行标准安全性要求,影响安全和和  Rd\n正常使用\n极不符合国家现行标准安全性要求,严重影响| ”应立即加固、和更换或\n安全                     拆除\n。9 。",
+      "text_sha256": "7b8c1b4c77cc80ea1be38db0ff2d6c76686aa6a6950f4df47c020bd44897efa1",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "3"
+        },
+        {
+          "type": "table",
+          "target": "3.2.2"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.1",
+      "heading": "火作用调查与分析,宜包括火作用调查、火场温度分布",
+      "raw_text": "4.1.1 火作用调查与分析，宜包括火作用调查、火场温度分布\n推断、构件表面温度及结构内部温度推断。\n4.1.2，火作用调查应包括下列内容:\n1 火灾过程调查,包括起火时间、部位、草延路径，燃烧\n特点和持续时间，灭火过程及措施等。\n2 火灾荷载调查，包括可燃物种类、特性、数量、分布等。\n3 火场环境调查，包括消防措施、燃烧环境、通风条件，\n受火墙体及楼盖的热传导特性等。\n4 火场残留物状况调查，包括火场残留物种类及烧损状况等。\n5 火灾影响区域调查与确定，应根据火灾过程、现场残留\n物状况及结构外观烧损状况综合判定。",
+      "clean_text": "4.1.1 火作用调查与分析,宜包括火作用调查、火场温度分布\n推断、构件表面温度及结构内部温度推断。\n4.1.2,火作用调查应包括下列内容:\n1 火灾过程调查,包括起火时间、部位、草延路径,燃烧\n特点和持续时间,灭火过程及措施等。\n2 火灾荷载调查,包括可燃物种类、特性、数量、分布等。\n3 火场环境调查,包括消防措施、燃烧环境、通风条件,\n受火墙体及楼盖的热传导特性等。\n4 火场残留物状况调查,包括火场残留物种类及烧损状况等。\n5 火灾影响区域调查与确定,应根据火灾过程、现场残留\n物状况及结构外观烧损状况综合判定。",
+      "text_sha256": "1be60ac418927e6892bbe6ccdaeaa67cbba9819fedd8fba752f1c649458c5657",
+      "page_from": 20,
+      "page_to": 20,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 20,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.1",
+      "heading": "火场温度分布推断,应根据火灾调查、结构表观状况、",
+      "raw_text": "4.1.3 火场温度分布推断，应根据火灾调查、结构表观状况、\n火灾荷载及火场残留物状况、火灾燃烧时间、通风条件、灭火过\n程等综合分析推断。",
+      "clean_text": "4.1.3 火场温度分布推断,应根据火灾调查、结构表观状况、\n火灾荷载及火场残留物状况、火灾燃烧时间、通风条件、灭火过\n程等综合分析推断。",
+      "text_sha256": "6e33bd359ae622b77f6abb4a3be4726f129ea6f2a29b1fed70d9c22b21d37599",
+      "page_from": 20,
+      "page_to": 20,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 20,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.1",
+      "heading": "结构构件表面温度及作用范围推断可按下列规定的方法",
+      "raw_text": "4.1.4 结构构件表面温度及作用范围推断可按下列规定的方法\n进行:\n1 受火灾影响的混凝土构件表面曾经达到的最高温度及作\n用范围，可按本标准附录 A 推断。\n2 受火灾影响的钢构件表面曾经达到的最高温度及作用范\n围，可按本标准附录 B. 0. 3 条推断。\n3 受火灾影响的砌体构件表面曾经达到的最高温度及作用\n。 荡围，可按本标准附录 C 推断。\n4 受火灾影响的木构件表面曾经达到的最高温度及作用范\n。 10 。\n围，可根据木材表面颜色和谈化情况推断。\n5 爸件表面曾经达到的最高温度及作用范围可根据火场残留\n物分布、烧损状况等，可按本标准附录 B. 0. 1、B. 0. 2 条推断。",
+      "clean_text": "4.1.4 结构构件表面温度及作用范围推断可按下列规定的方法\n进行:\n1 受火灾影响的混凝土构件表面曾经达到的最高温度及作\n用范围,可按本标准附录 A 推断。\n2 受火灾影响的钢构件表面曾经达到的最高温度及作用范\n围,可按本标准附录 B. 0. 3 条推断。\n3 受火灾影响的砌体构件表面曾经达到的最高温度及作用\n。 荡围,可按本标准附录 C 推断。\n4 受火灾影响的木构件表面曾经达到的最高温度及作用范\n。 10 。\n围,可根据木材表面颜色和谈化情况推断。\n5 爸件表面曾经达到的最高温度及作用范围可根据火场残留\n物分布、烧损状况等,可按本标准附录 B. 0. 1、B. 0. 2 条推断。",
+      "text_sha256": "47a2eb8a50cbbf61b9d9ace240b3e7d26be284839b60d38df8ebc15ce7f776b0",
+      "page_from": 20,
+      "page_to": 21,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 20,
+          "bbox": null
+        },
+        {
+          "page": 21,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "appendix",
+          "target": "A"
+        },
+        {
+          "type": "appendix",
+          "target": "B"
+        },
+        {
+          "type": "appendix",
+          "target": "C"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.1.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.1",
+      "heading": "结构构件内部温度推定可按下列规定执行",
+      "raw_text": "4.1.5 结构构件内部温度推定可按下列规定执行\n1 混凝土结构构件截面历经最高温度场，可根据当量标准\n升温时间 (*) 按本标准附录 D 推断。当量标准升温时间 〈z )\n可按下列规定取值:\n1) 当发生过又燃时，当量标准升温时间 (六) 可按本标\n准附录王推断。\n2) 当未曾发生育燃时，当量标准升温时间 (#) 可根据\n构件表面曾经达到的最高温度按下式推断;\n大 一 exp (了/204)               (4. 1.5)\n式中: 下一一构件表面曾达到的最高温度 〈'C ) 。\n3) 对于直接受火的钢筋混凝土楼板，当量标准升温时间\nG#) 可根据标准耐火试验中混凝土构件的外观特征按\n表 4. 1. 5-1 进行推断。\n表 4.1.5-1 标准耐火试验中混凝土构件的外观特征与\n当量标准升温时间的关系\n升温时间                SS\n浅灰白, | 有少许细|\n站\n浅灰白, | “有较多细| 表面朴松，杰\n本辣号\n有较多细\n         本   表面起鼓，棱\n20全 |863~90| 和生生 下| 全人有 角处轻度脱落, | 无 | 沉闷\n且       作 重 页    ，\n国阳    部分石子石灰化\n           。1]11 。\n，           续表4. 1. 5-1\n贯穿裂缝 | ”表面起鼓，棱\n贯穿裂缝   表面起吉，楼\n白色      增多      棱角处露筋\n白色      增多      棱角处严重露筋 | 露筋\n2 火灾后发生爆裂的混凝土结构构件截面历经最高温度场\n可按下列规定进行推断:\n1) 火灾后发生爆型的混凝土，可根据常温下混凝土强度\n等级按表 4. 1.5-2 判断混凝土表面爆裂临界温度，混\n凝土表面爆裂临界温度应为混凝土发生首次爆裂时对\n”应的温度。\n2) 由表汪1.5-2 确定混凝土爆裂临界温度后，可由实际\n火灾升温曲线计算确定混凝土发生爆裂的时刻。当缺\n乏实际火灾升温曲线时，也可按本标准附录 D 的曲线\n图推断混凝土发生爆裂的时刻。\n3) 以混凝土发生爆裂的时刻为分界线，爆裂前，可按全\n截面计算温度场， 爆裂后，可按爆裂后的剩余截面计\n算温度场。\n，           表4.1.5-2 混凝土爆裂临界温度〈'己)\n7\ne@ 12 e\n 续表4.1.5-2            ，\n3 火灾后混凝土结构构件截面历经最高温度场，也可根据\n混凝土材料微观分析结果按本标准附录下推断。\n4 结构构件截面历经最高温度场，可根据火场温度过程、\n构件受火状况及构件材料特性按热传导规律推呆。",
+      "clean_text": "4.1.5 结构构件内部温度推定可按下列规定执行\n1 混凝土结构构件截面历经最高温度场,可根据当量标准\n升温时间 (*) 按本标准附录 D 推断。当量标准升温时间 〈z )\n可按下列规定取值:\n1) 当发生过又燃时,当量标准升温时间 (六) 可按本标\n准附录王推断。\n2) 当未曾发生育燃时,当量标准升温时间 (#) 可根据\n构件表面曾经达到的最高温度按下式推断;\n大 一 exp (了/204)               (4. 1.5)\n式中: 下一一构件表面曾达到的最高温度 〈'C ) 。\n3) 对于直接受火的钢筋混凝土楼板,当量标准升温时间\nG#) 可根据标准耐火试验中混凝土构件的外观特征按\n表 4. 1. 5-1 进行推断。\n表 4.1.5-1 标准耐火试验中混凝土构件的外观特征与\n当量标准升温时间的关系\n升温时间                SS\n浅灰白, | 有少许细|\n站\n浅灰白, | “有较多细| 表面朴松,杰\n本辣号\n有较多细\n         本   表面起鼓,棱\n20全 |863~90| 和生生 下| 全人有 角处轻度脱落, | 无 | 沉闷\n且       作 重 页    ,\n国阳    部分石子石灰化\n           。1]11 。\n,           续表4. 1. 5-1\n贯穿裂缝 | ”表面起鼓,棱\n贯穿裂缝   表面起吉,楼\n白色      增多      棱角处露筋\n白色      增多      棱角处严重露筋 | 露筋\n2 火灾后发生爆裂的混凝土结构构件截面历经最高温度场\n可按下列规定进行推断:\n1) 火灾后发生爆型的混凝土,可根据常温下混凝土强度\n等级按表 4. 1.5-2 判断混凝土表面爆裂临界温度,混\n凝土表面爆裂临界温度应为混凝土发生首次爆裂时对\n”应的温度。\n2) 由表汪1.5-2 确定混凝土爆裂临界温度后,可由实际\n火灾升温曲线计算确定混凝土发生爆裂的时刻。当缺\n乏实际火灾升温曲线时,也可按本标准附录 D 的曲线\n图推断混凝土发生爆裂的时刻。\n3) 以混凝土发生爆裂的时刻为分界线,爆裂前,可按全\n截面计算温度场, 爆裂后,可按爆裂后的剩余截面计\n算温度场。\n,           表4.1.5-2 混凝土爆裂临界温度〈'己)\n7\ne@ 12 e\n 续表4.1.5-2            ,\n3 火灾后混凝土结构构件截面历经最高温度场,也可根据\n混凝土材料微观分析结果按本标准附录下推断。\n4 结构构件截面历经最高温度场,可根据火场温度过程、\n构件受火状况及构件材料特性按热传导规律推呆。",
+      "text_sha256": "ba659fe43fc1863fd1a5b5d5d3401d2cca2d76f3692f9ea174cf24e6d6c7f2cc",
+      "page_from": 21,
+      "page_to": 23,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 21,
+          "bbox": null
+        },
+        {
+          "page": 22,
+          "bbox": null
+        },
+        {
+          "page": 23,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "4"
+        },
+        {
+          "type": "table",
+          "target": "4.1.5-1"
+        },
+        {
+          "type": "table",
+          "target": "4.1.5-2"
+        },
+        {
+          "type": "appendix",
+          "target": "D"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "结构构件现状检测应包括下列内容:",
+      "raw_text": "4.2.1 结构构件现状检测应包括下列内容:\n1 烧灼损伤状况检查。\n2 温度作用损伤检查。\n3 结构材料性能检测 。",
+      "clean_text": "4.2.1 结构构件现状检测应包括下列内容:\n1 烧灼损伤状况检查。\n2 温度作用损伤检查。\n3 结构材料性能检测 。",
+      "text_sha256": "bcf01de296ce6bb2007250fed7e9b6e61427f94492cacca6829aac5dc835019f",
+      "page_from": 23,
+      "page_to": 23,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 23,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "结构构件烧灼损伤状况检查应符合下列规定:",
+      "raw_text": "4.2.2 结构构件烧灼损伤状况检查应符合下列规定:\n1工 对直接暴露于火焰或高温烟气的结构构件，应全数检查\n烧灼损伤部位。\n2 ”对于次要构件或连接可采用外观目测、锤击回声、探针、\n”“开控探槽 〈孔) 、超声等方法检查。\n.                                                                   。 13 。\n3 ”对于重要构件或连接，宣通过材料微观分析按本标准附\n录下判断。",
+      "clean_text": "4.2.2 结构构件烧灼损伤状况检查应符合下列规定:\n1工 对直接暴露于火焰或高温烟气的结构构件,应全数检查\n烧灼损伤部位。\n2 ”对于次要构件或连接可采用外观目测、锤击回声、探针、\n”“开控探槽 〈孔) 、超声等方法检查。\n.                                                                   。 13 。\n3 ”对于重要构件或连接,宣通过材料微观分析按本标准附\n录下判断。",
+      "text_sha256": "59f9f46c44c2bbf8dfc2c9520b65f5cd0ef0544c122e377416996314f2d04495",
+      "page_from": 23,
+      "page_to": 24,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 23,
+          "bbox": null
+        },
+        {
+          "page": 24,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "结构构件温度作用损伤检查应符合下列规定:",
+      "raw_text": "4.2.3 结构构件温度作用损伤检查应符合下列规定:\n1 对承受温度应力作用的结构构件及连接节点，应检查结\n构构件及连接节点的变形、裂损状况。\n2 ”对于不便观察或仅通过观察难以发现问题的结构构件，\n可辅以温度应力分析判断。",
+      "clean_text": "4.2.3 结构构件温度作用损伤检查应符合下列规定:\n1 对承受温度应力作用的结构构件及连接节点,应检查结\n构构件及连接节点的变形、裂损状况。\n2 ”对于不便观察或仅通过观察难以发现问题的结构构件,\n可辅以温度应力分析判断。",
+      "text_sha256": "4eabdee00dcbfd65b1c3480527d12bc2d200073a1241146dfdf3fdf09b226bf1",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "结构材料性能检测应符合下列规定;",
+      "raw_text": "4.2.4 结构材料性能检测应符合下列规定;\n1 火灾后结构材料的性能可能发生明显改变时，应通过抽\n样检验或模拟试验确定材料性能指标。\n2 ”对于烧灼程度特征明显，材料性能对结构性能影响敏感\n程度较低，且火灾前材料性能明确，可根据温度场推定结构材料\n的性能指标，并宜通过取样检验修正。",
+      "clean_text": "4.2.4 结构材料性能检测应符合下列规定;\n1 火灾后结构材料的性能可能发生明显改变时,应通过抽\n样检验或模拟试验确定材料性能指标。\n2 ”对于烧灼程度特征明显,材料性能对结构性能影响敏感\n程度较低,且火灾前材料性能明确,可根据温度场推定结构材料\n的性能指标,并宜通过取样检验修正。",
+      "text_sha256": "ab655d4642e5ce901dc7005e46eba43477ef77e8eb208d65fbf16c2c267f382e",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.2.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "结构构件现状检测内容应包括表 4. 2. 5 规定的内容。",
+      "raw_text": "4.2.5 结构构件现状检测内容应包括表 4. 2. 5 规定的内容。\n表 4. 2.5 ”结构构件现状检测内容\n个构构件  钢筋与混凝土粘结状况、变形、混凝土及钢筋材料性能等。预应力\n混凝土结构构件检测还包括预应力锚具和预应力筋历经温度等\n构件    损伤情况、材料性能等\n构件     外观损伤情况、构件裂缝情况、结构变形、材料性能等\n构件    形、剩余有效截面尺寸等\n   结构构件  钢之间的连接情况等\nse 14 e       ，                       _\n$ 火灾后结构分析与构件校核 ，",
+      "clean_text": "4.2.5 结构构件现状检测内容应包括表 4. 2. 5 规定的内容。\n表 4. 2.5 ”结构构件现状检测内容\n个构构件  钢筋与混凝土粘结状况、变形、混凝土及钢筋材料性能等。预应力\n混凝土结构构件检测还包括预应力锚具和预应力筋历经温度等\n构件    损伤情况、材料性能等\n构件     外观损伤情况、构件裂缝情况、结构变形、材料性能等\n构件    形、剩余有效截面尺寸等\n   结构构件  钢之间的连接情况等\nse 14 e       ,                       _\n$ 火灾后结构分析与构件校核 ,",
+      "text_sha256": "0273392545333c7a787c426551762a140c8030d5628a47e9d02e85fca3e55637",
+      "page_from": 24,
+      "page_to": 25,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": null
+        },
+        {
+          "page": 25,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "4"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.0.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后的结构分析与构件校核方法应符合国家现行设计",
+      "raw_text": " s.0.1 火灾后的结构分析与构件校核方法应符合国家现行设计\n标准的规定。",
+      "clean_text": " s.0.1 火灾后的结构分析与构件校核方法应符合国家现行设计\n标准的规定。",
+      "text_sha256": "c413668077e2a6251ab7bda37187f039870210dc2aa25e9731bbe4f6fa4520a4",
+      "page_from": 25,
+      "page_to": 25,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 25,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.0.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "结构分析与构件校核所采用的计算模型应符合火灾后结",
+      "raw_text": "S$.0.2 结构分析与构件校核所采用的计算模型应符合火灾后结\n构的实际受力和构造状况。",
+      "clean_text": "S$.0.2 结构分析与构件校核所采用的计算模型应符合火灾后结\n构的实际受力和构造状况。",
+      "text_sha256": "b51a72b74d9c7616144a67b5ba7122df20093975d55f5f5fb6d594444551c663",
+      "page_from": 25,
+      "page_to": 25,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 25,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.0.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后结构分析计算模型应计人下列火灾作用对结构受",
+      "raw_text": "$.0.3 火灾后结构分析计算模型应计人下列火灾作用对结构受\n力性能的不利影响:\n  1 构件的局部屈曲或扭曲对结构承载力和刚度产生的不利\n影响。\n2 焊缝连接的残余应力、高强螺栓应力损失、螺栓或钾钉\n松动、连接板变形等对节点连接约束的不利影响。\n3 结构几何形状变化、结构位移、构件的变形等对结构刚\n度产生的不利影响。",
+      "clean_text": "$.0.3 火灾后结构分析计算模型应计人下列火灾作用对结构受\n力性能的不利影响:\n  1 构件的局部屈曲或扭曲对结构承载力和刚度产生的不利\n影响。\n2 焊缝连接的残余应力、高强螺栓应力损失、螺栓或钾钉\n松动、连接板变形等对节点连接约束的不利影响。\n3 结构几何形状变化、结构位移、构件的变形等对结构刚\n度产生的不利影响。",
+      "text_sha256": "4fe3382e20ea087e9b479f2c7ec0bcca3033d96bd40c946134d572e4f88553ec",
+      "page_from": 25,
+      "page_to": 25,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 25,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.0.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后结构分析可根据结构概念和结构鉴定的需要对计",
+      "raw_text": "$.0.4 火灾后结构分析可根据结构概念和结构鉴定的需要对计\n算模型进行合理的简化，并可按下列规定执行:\n1 局部火灾未造成整体结构明显变位、损伤及裂颖时，可\n仅计算局部作用。\n2 支座没有明显变位的板、梁、框架等连续结构可不计人\n支座变位的影响。",
+      "clean_text": "$.0.4 火灾后结构分析可根据结构概念和结构鉴定的需要对计\n算模型进行合理的简化,并可按下列规定执行:\n1 局部火灾未造成整体结构明显变位、损伤及裂颖时,可\n仅计算局部作用。\n2 支座没有明显变位的板、梁、框架等连续结构可不计人\n支座变位的影响。",
+      "text_sha256": "2dcc16e1e530f8750dbaa0c26df89827eafe51dbc8e05f5d4c428022c0170088",
+      "page_from": 25,
+      "page_to": 25,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 25,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.0.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "结构上的作用取值应符合下列规定:",
+      "raw_text": "s$.0.5 结构上的作用取值应符合下列规定:\n1 符合国家现行标准《建筑结构和荷载规范》GB 50009、\n《公路桥涵设计通用规范》JTG D60 有关规定取值者，应按标准\n选用。\n2 结构上的作用与国家现行标准《建筑结构荷载规范》GB\n50009、《公路桥涵设计通用规范》JTG D60 规定取值偏差较大\n，              。15 。\n者，应按实际情况确定。\n3 国家现行标准《建筑结构人符载规范》GB 50009、《公路\n桥涵设计通用规范》JTG D60 未作规定或按实际情况难以直接\n选用时，可根据现行国家标准《工程结构可靠性设计统一标准》\nGB 50153 的有关规定确定。",
+      "clean_text": "s$.0.5 结构上的作用取值应符合下列规定:\n1 符合国家现行标准《建筑结构和荷载规范》GB 50009、\n《公路桥涵设计通用规范》JTG D60 有关规定取值者,应按标准\n选用。\n2 结构上的作用与国家现行标准《建筑结构荷载规范》GB\n50009、《公路桥涵设计通用规范》JTG D60 规定取值偏差较大\n,              。15 。\n者,应按实际情况确定。\n3 国家现行标准《建筑结构人符载规范》GB 50009、《公路\n桥涵设计通用规范》JTG D60 未作规定或按实际情况难以直接\n选用时,可根据现行国家标准《工程结构可靠性设计统一标准》\nGB 50153 的有关规定确定。",
+      "text_sha256": "22614de42b25f238292410e51d8d2804cc2cefc69aed2b7e77b0db750533f7b2",
+      "page_from": 25,
+      "page_to": 26,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 25,
+          "bbox": null
+        },
+        {
+          "page": 26,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.0.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "结构上作用效应的分项系数和组合系数,应按国家现行",
+      "raw_text": "S.0.6 结构上作用效应的分项系数和组合系数，应按国家现行\n标准《建筑结构荷载规范》GB 50009、《公路桥涵设计通用规\n范》JTG D60 的有关规定确定。",
+      "clean_text": "S.0.6 结构上作用效应的分项系数和组合系数,应按国家现行\n标准《建筑结构荷载规范》GB 50009、《公路桥涵设计通用规\n范》JTG D60 的有关规定确定。",
+      "text_sha256": "c86d76186bc4209aec4a4fbd564a4a3b85cc076e56e3f91b31aa00e34503687e",
+      "page_from": 26,
+      "page_to": 26,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 26,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.0.7",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后的结构构件材料性能,应根据火灾后结构构件残",
+      "raw_text": "$.0.7 火灾后的结构构件材料性能，应根据火灾后结构构件残\n余状态的材料力学性能实测值或根据构件截面温度场按本标准第\n6 章的规定取值。",
+      "clean_text": "$.0.7 火灾后的结构构件材料性能,应根据火灾后结构构件残\n余状态的材料力学性能实测值或根据构件截面温度场按本标准第\n6 章的规定取值。",
+      "text_sha256": "9a0eb29eb40325b916411b1c23175003794bc1b13e7d01a887ce17b4a82d4512",
+      "page_from": 26,
+      "page_to": 26,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 26,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.0.8",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后结构或构件的几何参数应取实测值,并应计人火",
+      "raw_text": "S$.0.8 火灾后结构或构件的几何参数应取实测值，并应计人火\n灾后结构实际的变形、偏差以及裂颖、损伤等影响。\n5$.0.9 火灾后构件的校核，应计人火灾作用对结构材料性能、\n结构受力性能的不利影响，按国家现行有关标准的规定进行计算\n分析。\n5$. 0. 10 ”对于烧灼严重、变形明显等损伤严重的结构构件，当需\n要判断火灾过程中温度应力对结构造成的潜在损伤时，火灾后结\n构构件的校核应采用更精确的计算模型进行分析。",
+      "clean_text": "S$.0.8 火灾后结构或构件的几何参数应取实测值,并应计人火\n灾后结构实际的变形、偏差以及裂颖、损伤等影响。\n5$.0.9 火灾后构件的校核,应计人火灾作用对结构材料性能、\n结构受力性能的不利影响,按国家现行有关标准的规定进行计算\n分析。\n5$. 0. 10 ”对于烧灼严重、变形明显等损伤严重的结构构件,当需\n要判断火灾过程中温度应力对结构造成的潜在损伤时,火灾后结\n构构件的校核应采用更精确的计算模型进行分析。",
+      "text_sha256": "e87bd18dc8402144e1d9469b2eaae4141ef439e57ed9257408b8be5696d1bc27",
+      "page_from": 26,
+      "page_to": 26,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 26,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.0.11",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "对于特殊的重要结构构件,火灾后结构构件的抗力宜通",
+      "raw_text": "$.0. 11 对于特殊的重要结构构件，火灾后结构构件的抗力宜通\n过试验检验分析确定。\ne。 16 。                             ，\n6 ”火灾后结构构件鉴定评级\n    6.1 一般规定",
+      "clean_text": "$.0. 11 对于特殊的重要结构构件,火灾后结构构件的抗力宜通\n过试验检验分析确定。\ne。 16 。                             ,\n6 ”火灾后结构构件鉴定评级\n    6.1 一般规定",
+      "text_sha256": "f82abdbb6faed01ce5ec85d35ff278b301db9bdc26112ed676ad2829e235383a",
+      "page_from": 26,
+      "page_to": 27,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 26,
+          "bbox": null
+        },
+        {
+          "page": 27,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后结构构件的初步鉴定评级应按本标准第 6. 2 节一",
+      "raw_text": "6.1.1 火灾后结构构件的初步鉴定评级应按本标准第 6. 2 节一\n第 6. 6 节中规定的项目评定，并取其中最严重等级作为结构构件\n的初步鉴定等级。",
+      "clean_text": "6.1.1 火灾后结构构件的初步鉴定评级应按本标准第 6. 2 节一\n第 6. 6 节中规定的项目评定,并取其中最严重等级作为结构构件\n的初步鉴定等级。",
+      "text_sha256": "805880c37cddc6a40da2f571449de3385ffccb2a1293e67a19a990041dc00f7c",
+      "page_from": 27,
+      "page_to": 27,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 27,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后结构构件的初步鉴定评级应符合下列规定:",
+      "raw_text": "6.1.2 火灾后结构构件的初步鉴定评级应符合下列规定:\n1 构件未遭受烧灼作用，未发现火灾及高温造成的损伤，\n构件材料、性能及安全状况未受到火灾影响，构件初步鉴定等级\n应评为工级。\n2 混凝土结构构件和磺体结构构件火灾后严重破坏，难以\n加固修复，需要拆除或更换，构件初步鉴定等级应评为术级。\n3 钢结构构件火灾后出现下列情况时，初步鉴定等级应评\n为到级:\n1) 严重烧灼损坏、出现过大的整体变形、严重残余变形、\n开裂或断裂、局部屈曲、扭曲或部分焊缝撕裂导致承\n载力丧失或大部分丧失。\n2) 火灾后钢结构连接大面积损坏、焊缝严重开裂、螺栓\n烧损或断裂脱落。\n4 木结构构件火灾后严重破坏，出现连接板开裂、螺栓断\n裂、变形损伤严重等情况，需要拆除或更换，构件初步鉴定等级\n应评为人级。",
+      "clean_text": "6.1.2 火灾后结构构件的初步鉴定评级应符合下列规定:\n1 构件未遭受烧灼作用,未发现火灾及高温造成的损伤,\n构件材料、性能及安全状况未受到火灾影响,构件初步鉴定等级\n应评为工级。\n2 混凝土结构构件和磺体结构构件火灾后严重破坏,难以\n加固修复,需要拆除或更换,构件初步鉴定等级应评为术级。\n3 钢结构构件火灾后出现下列情况时,初步鉴定等级应评\n为到级:\n1) 严重烧灼损坏、出现过大的整体变形、严重残余变形、\n开裂或断裂、局部屈曲、扭曲或部分焊缝撕裂导致承\n载力丧失或大部分丧失。\n2) 火灾后钢结构连接大面积损坏、焊缝严重开裂、螺栓\n烧损或断裂脱落。\n4 木结构构件火灾后严重破坏,出现连接板开裂、螺栓断\n裂、变形损伤严重等情况,需要拆除或更换,构件初步鉴定等级\n应评为人级。",
+      "text_sha256": "6acea33a3db2df1be78ecc6e497bf29f770b03b53c4fb5f10db3658a6956cd96",
+      "page_from": 27,
+      "page_to": 27,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 27,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "对初步鉴定等级为榴级的结构构件,详细鉴定应直接评",
+      "raw_text": "6.1.3 对初步鉴定等级为榴级的结构构件，详细鉴定应直接评\n为qd级。",
+      "clean_text": "6.1.3 对初步鉴定等级为榴级的结构构件,详细鉴定应直接评\n为qd级。",
+      "text_sha256": "222957400489936ba7782815ebd42cc60c92864ad23799b08a258511f54d98a0",
+      "page_from": 27,
+      "page_to": 27,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 27,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.1.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后结构构件详细鉴定应按承载能力、构造连接两个",
+      "raw_text": "6.1.4 火灾后结构构件详细鉴定应按承载能力、构造连接两个\n项目分别评定等级，并应计入火灾后材料的实际性能和结构构造\n。17 。\n以及火灾造成的变形和损伤的不利影响，取其中较低等级作为构\n件的详细鉴定等级。\n第 6.1.4条一第 6.1.6条的规定。\n。26 。\n7 鉴定报告",
+      "clean_text": "6.1.4 火灾后结构构件详细鉴定应按承载能力、构造连接两个\n项目分别评定等级,并应计入火灾后材料的实际性能和结构构造\n。17 。\n以及火灾造成的变形和损伤的不利影响,取其中较低等级作为构\n件的详细鉴定等级。\n第 6.1.4条一第 6.1.6条的规定。\n。26 。\n7 鉴定报告",
+      "text_sha256": "c058d04c2f62a78c3cdd28601b167cf84162444578718248b8ecf18094dcb104",
+      "page_from": 27,
+      "page_to": 37,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 27,
+          "bbox": null
+        },
+        {
+          "page": 28,
+          "bbox": null
+        },
+        {
+          "page": 36,
+          "bbox": null
+        },
+        {
+          "page": 37,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "clause",
+          "target": "6.1.4"
+        },
+        {
+          "type": "clause",
+          "target": "6.1.6"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.1.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后结构构件承载能力、构造连接评级除应按本标准",
+      "raw_text": "6.1.$ 火灾后结构构件承载能力、构造连接评级除应按本标准\n第 6. 2 节一第 6. 6 节中规定的项目评定外，还应计和人火灾对结构\n的不利影响，根据工程结构的类型，按现行国家标准《工业建筑\n可靠性鉴定标准》GB 50144、《民用建筑可靠性鉴定标准》GB\n50292、《工程结构可靠性设计统一标准》GB 50153 的规定进行。",
+      "clean_text": "6.1.$ 火灾后结构构件承载能力、构造连接评级除应按本标准\n第 6. 2 节一第 6. 6 节中规定的项目评定外,还应计和人火灾对结构\n的不利影响,根据工程结构的类型,按现行国家标准《工业建筑\n可靠性鉴定标准》GB 50144、《民用建筑可靠性鉴定标准》GB\n50292、《工程结构可靠性设计统一标准》GB 50153 的规定进行。",
+      "text_sha256": "53982ae4af0c8dce0bd83144af78b25b71b3e6df25d7e3ff99ec251e9188196e",
+      "page_from": 28,
+      "page_to": 28,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 28,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.1.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后结构整体的可靠性或安全性鉴定,应计人火灾对",
+      "raw_text": "6.1.6 火灾后结构整体的可靠性或安全性鉴定，应计人火灾对\n结构整体牢固性的不利影啊。\n6.2 混凝土结构构件",
+      "clean_text": "6.1.6 火灾后结构整体的可靠性或安全性鉴定,应计人火灾对\n结构整体牢固性的不利影啊。\n6.2 混凝土结构构件",
+      "text_sha256": "ddb2f4c7f0762360f5838b6a70887e6a838c9c6bd725094f43aac6e4a6fdc589",
+      "page_from": 28,
+      "page_to": 28,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 28,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后混凝土结构构件的初步鉴定评级应按表 6. 2.1",
+      "raw_text": "6.2.1 火灾后混凝土结构构件的初步鉴定评级应按表 6. 2.1\n和本标准第 6. 1. 2 条的规定进行，并应按各项所评定的损伤等\n级中的最严重级别作为构件初步鉴定等级。对于截面单边长度\n或直径不大于 400mam 的钢筋混凝土柱，火灾后初步鉴定评级\n    表 6.2.1 火灾后混凝土结构构件初步鉴定评级标准\n               各损伤等级状态特征\nTEST\n混凝土颜色   基本未变或\n光全分                                              旨   1\n裂颖\n声音响亮，   声音较响或较问,|\n多击反应“| 。 混凝土表面 | 混凝土表面留下较明 We\n不留下痕迹“| 显痕迹         |\n。 18 。                                                          .\n                      续表 6. 2.1\n各损伤等级状态特征\n                       多于 5 处或单处面\nR      卜，上且每\n实心板    无    人人全0 积大于 0. 01m2? ，或穿\n站   透或全面脱落\n元，扳中沾贡处有， 销固区有， 信条 和\n肋形板   无    3    .| 通，脱落面积大于\n但脱落面积不大于 | 30% ，或穿过路中\n       20%且不在跨中\n混凝土\n脱落                      跨中和锚固区单排\n本     元     下表面局部脱落或 | 钢筋保护层脱落，或\n少量局部露盘    多排钢筋大面积深度\n烧伤\n  局部混凝土脱落。 | 。 大部分混凝土脱落\n脱落面积不大于| ”最大块脱落面积大\n墙           无         0. 25m2 ，  且为表面  于 0. 25m2 ，或大面积\n           剥落        剥落\n有露筋，露筋长度 | “大面积露筋，露筋 |\n板          无         不大于板跨的 20%，| 长度大于板跨的 20%\n且销固区未露筋 ”| 或锚固区露盘\n受力钢角外露长度 | ，”受力钢筋外露长度\n不大于梁计算跨度的 | 大于梁计算跨度的\n梁     无    30%，单排钢筋不多 | 30%%或单排钢筋多于 1\n受力钢             于1 根，多排筋不多 | 根，多排 钢筋多于\n筋露筋                     于2根           2 根\n轻微露筋，不多于| ”露筋多于 1 根，或\n柱     无    1 根，露筋长度不大 | 露筋长度大于柱高或\n于柱高或层高的 20% | 层高的 20%%\n有露筋，露筋长度 | ”大面积露筋，露盘\n墙     无    不大于墙高的 10%% | 长度大于墙高的 102%%，\n    且锚固区未露筋 ”| 或锚固区露盘\n。19 。\n各损伤等级状态特征\n一| “寺久浊此土近表 | 友时冯9 天上 | 封锁混谋土近表面\n预应力错具“| 面历经最高温度不| “一 “一人|历经最高温度超过\n，     -          200C，但不超过     。\n超过 200C                  ，                         250C\n250C\n1 路中为控制| 1 跨中为控制截\n截面时, 混凝土表| 面时，混凝土表面历| 1 跨中为控制截面\n面历经最高温度不| 经最高温度超过|时， 混凝土表面历经\n超过 200\"C ;             2007C 不超过 300C; | 最高温度超过 300\"C ;\n2 支座为控制| 2 支座为控制截| 2 支座为控制截面| -\n闫应力篇“| 截面时，混凝土表 | 面时，混凝土表面历 | 时，混凝土表面历经\n四         面历经最高温度不 | 经最高温度超过| 最高温度超过 150C\n超过 100\"C ;         100C、不超过 150?C ;     3 当既有跨中截面\n  3 当既有跨中| 3 当既有跨中截 | 又有支座截面时，取\n截面又有支座截面 | 面又有支座截面时, | 两者较严重的进行评\n时，取两者较严重 | 取两者较严重的进行 | 级\n的进行评级    评级\n注, 1 混凝土楼板、屋面板包含混凝土及预应力混凝土楼板、屋面板，\n2 ”梁包括钢筋混凝土粱、预应力混凝土梁;\n3 ”8为层间位移, 刀为层高或柱高。",
+      "clean_text": "6.2.1 火灾后混凝土结构构件的初步鉴定评级应按表 6. 2.1\n和本标准第 6. 1. 2 条的规定进行,并应按各项所评定的损伤等\n级中的最严重级别作为构件初步鉴定等级。对于截面单边长度\n或直径不大于 400mam 的钢筋混凝土柱,火灾后初步鉴定评级\n    表 6.2.1 火灾后混凝土结构构件初步鉴定评级标准\n               各损伤等级状态特征\nTEST\n混凝土颜色   基本未变或\n光全分                                              旨   1\n裂颖\n声音响亮,   声音较响或较问,|\n多击反应“| 。 混凝土表面 | 混凝土表面留下较明 We\n不留下痕迹“| 显痕迹         |\n。 18 。                                                          .\n                      续表 6. 2.1\n各损伤等级状态特征\n                       多于 5 处或单处面\nR      卜,上且每\n实心板    无    人人全0 积大于 0. 01m2? ,或穿\n站   透或全面脱落\n元,扳中沾贡处有, 销固区有, 信条 和\n肋形板   无    3    .| 通,脱落面积大于\n但脱落面积不大于 | 30% ,或穿过路中\n       20%且不在跨中\n混凝土\n脱落                      跨中和锚固区单排\n本     元     下表面局部脱落或 | 钢筋保护层脱落,或\n少量局部露盘    多排钢筋大面积深度\n烧伤\n  局部混凝土脱落。 | 。 大部分混凝土脱落\n脱落面积不大于| ”最大块脱落面积大\n墙           无         0. 25m2 ,  且为表面  于 0. 25m2 ,或大面积\n           剥落        剥落\n有露筋,露筋长度 | “大面积露筋,露筋 |\n板          无         不大于板跨的 20%,| 长度大于板跨的 20%\n且销固区未露筋 ”| 或锚固区露盘\n受力钢角外露长度 | ,”受力钢筋外露长度\n不大于梁计算跨度的 | 大于梁计算跨度的\n梁     无    30%,单排钢筋不多 | 30%%或单排钢筋多于 1\n受力钢             于1 根,多排筋不多 | 根,多排 钢筋多于\n筋露筋                     于2根           2 根\n轻微露筋,不多于| ”露筋多于 1 根,或\n柱     无    1 根,露筋长度不大 | 露筋长度大于柱高或\n于柱高或层高的 20% | 层高的 20%%\n有露筋,露筋长度 | ”大面积露筋,露盘\n墙     无    不大于墙高的 10%% | 长度大于墙高的 102%%,\n    且锚固区未露筋 ”| 或锚固区露盘\n。19 。\n各损伤等级状态特征\n一| “寺久浊此土近表 | 友时冯9 天上 | 封锁混谋土近表面\n预应力错具“| 面历经最高温度不| “一 “一人|历经最高温度超过\n,     -          200C,但不超过     。\n超过 200C                  ,                         250C\n250C\n1 路中为控制| 1 跨中为控制截\n截面时, 混凝土表| 面时,混凝土表面历| 1 跨中为控制截面\n面历经最高温度不| 经最高温度超过|时, 混凝土表面历经\n超过 200\"C ;             2007C 不超过 300C; | 最高温度超过 300\"C ;\n2 支座为控制| 2 支座为控制截| 2 支座为控制截面| -\n闫应力篇“| 截面时,混凝土表 | 面时,混凝土表面历 | 时,混凝土表面历经\n四         面历经最高温度不 | 经最高温度超过| 最高温度超过 150C\n超过 100\"C ;         100C、不超过 150?C ;     3 当既有跨中截面\n  3 当既有跨中| 3 当既有跨中截 | 又有支座截面时,取\n截面又有支座截面 | 面又有支座截面时, | 两者较严重的进行评\n时,取两者较严重 | 取两者较严重的进行 | 级\n的进行评级    评级\n注, 1 混凝土楼板、屋面板包含混凝土及预应力混凝土楼板、屋面板,\n2 ”梁包括钢筋混凝土粱、预应力混凝土梁;\n3 ”8为层间位移, 刀为层高或柱高。",
+      "text_sha256": "1d90b2c4471beaf9de16e28e783a33a5b20af41dbaedbd38f73fb5fd1f712be5",
+      "page_from": 28,
+      "page_to": 30,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 28,
+          "bbox": null
+        },
+        {
+          "page": 29,
+          "bbox": null
+        },
+        {
+          "page": 30,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "6"
+        },
+        {
+          "type": "table",
+          "target": "6.2.1"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后混凝土结构构件的详细鉴定评级应符合下列规定,",
+      "raw_text": "6.2.2 火灾后混凝土结构构件的详细鉴定评级应符合下列规定，\n1 火灾后混凝土和钢筋力学性能宜通过钻取混凝土芯样、\n截取钢筋试样检验，也可按本标准附录 G 判定。\n2 火灾后钢筋与混凝土弹性模量、钢筋与混凝土粘结强度、\n预应力钢筋剩余应力及剩余强度指标也可根据构件截面温度场按\n本标准附录 G 判定。\n3 混凝土结构构件火灾后截面历经温度场应根据构件的截\n面形式、材料热性能、构件表面最高温度和火灾持续时间确定。\n。20 。\n混凝土柱、梁、板的火灾后截面历经温度场可按本标准附录 D\n判定。\n4 火灾后混凝土结构构件的详细鉴定评级应按本标准第\n6.1.4条一第 6.1.6 条的规定进行，评定为b级的重要构件宜采\n取加固处理措施。\n6.3 钢结构构件\n6.2.2和条、第 6. 3. 2 条规定外，还应计人组合结构连接性能的降\n低对结构构件的不利影啊。\n2 火灾后钢-混组合结构构件的详细鉴定评级应符合本标准",
+      "clean_text": "6.2.2 火灾后混凝土结构构件的详细鉴定评级应符合下列规定,\n1 火灾后混凝土和钢筋力学性能宜通过钻取混凝土芯样、\n截取钢筋试样检验,也可按本标准附录 G 判定。\n2 火灾后钢筋与混凝土弹性模量、钢筋与混凝土粘结强度、\n预应力钢筋剩余应力及剩余强度指标也可根据构件截面温度场按\n本标准附录 G 判定。\n3 混凝土结构构件火灾后截面历经温度场应根据构件的截\n面形式、材料热性能、构件表面最高温度和火灾持续时间确定。\n。20 。\n混凝土柱、梁、板的火灾后截面历经温度场可按本标准附录 D\n判定。\n4 火灾后混凝土结构构件的详细鉴定评级应按本标准第\n6.1.4条一第 6.1.6 条的规定进行,评定为b级的重要构件宜采\n取加固处理措施。\n6.3 钢结构构件\n6.2.2和条、第 6. 3. 2 条规定外,还应计人组合结构连接性能的降\n低对结构构件的不利影啊。\n2 火灾后钢-混组合结构构件的详细鉴定评级应符合本标准",
+      "text_sha256": "ae4883327b21a2038e552117aa67a0f0c7b64f8ed9403f66ba78b94ea0b1135b",
+      "page_from": 30,
+      "page_to": 36,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 30,
+          "bbox": null
+        },
+        {
+          "page": 31,
+          "bbox": null
+        },
+        {
+          "page": 36,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "clause",
+          "target": "6.1.4"
+        },
+        {
+          "type": "clause",
+          "target": "6.1.6"
+        },
+        {
+          "type": "appendix",
+          "target": "G"
+        },
+        {
+          "type": "appendix",
+          "target": "D"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后钢结构构件的初步鉴定评级应按表 6. 3. 1 和本标",
+      "raw_text": "6.3.1 火灾后钢结构构件的初步鉴定评级应按表 6. 3. 1 和本标\n准第 6.1. 2 条的规定进行，并应按各项所评定的损伤等级中的最\n严重级别作为构件初步鉴定等级。\n表 6.3.1 火灾后钢结构构件的初步鉴定评级标准\n                      各损伤等级状态特征\n详    大         加\n基本完\n汪汪   人  防腐涂装完好; 防 | ”防腐涂装碳化; 防火\n本     ”人| 火涂装或防火保护层 | 涂装或防火保护层局部\n防火保护层。| 层有细微裂纹 | 元现介元有攻    各\n且无脱落 |\n-           主要受力截面有局部\n        有局部残余变形、| 屈曲或扭曲，对承载力\n|        轻度局部届曲或扭 | 有一定影响; 非主要受\n局部变形     志   曲，对承载力无明显 | 力截面有明显局部届曲\n影响       或扭曲，局部残余变形\n    对承载力有一定影响\n未见明显变\n人  未见明显变形, 且| 可见明显变形，但变\n全准《售结构 | 变形不大于现行国家 | 形不大于现行国家标准\n整体变形  设 计 标准 ) | 标准 《钢结构设计标 | (钢结构设计标准》GB\n人   准》GB 50017 规定 | 50017 规定的变形允许值\n57， | 的变形多许值 | 的2信\n   定的变形允许\n值\n]  21  】\n续表 6. 3. 1\nrm\n连接板                      ，      主要受力节点板有一\n中\n连接 | 与撕裂         肋有较明显的变形\n移及恋形      无        个别连接螺栓松动 | 受拉区连接板之间脱开，\n断裂                           个别焊缝撕裂\n注,， 对于格构式钢构件，还应按本表对绥板、缀条与格构分肢之间的焊缝连接、\n螺栓连接进行评级。",
+      "clean_text": "6.3.1 火灾后钢结构构件的初步鉴定评级应按表 6. 3. 1 和本标\n准第 6.1. 2 条的规定进行,并应按各项所评定的损伤等级中的最\n严重级别作为构件初步鉴定等级。\n表 6.3.1 火灾后钢结构构件的初步鉴定评级标准\n                      各损伤等级状态特征\n详    大         加\n基本完\n汪汪   人  防腐涂装完好; 防 | ”防腐涂装碳化; 防火\n本     ”人| 火涂装或防火保护层 | 涂装或防火保护层局部\n防火保护层。| 层有细微裂纹 | 元现介元有攻    各\n且无脱落 |\n-           主要受力截面有局部\n        有局部残余变形、| 屈曲或扭曲,对承载力\n|        轻度局部届曲或扭 | 有一定影响; 非主要受\n局部变形     志   曲,对承载力无明显 | 力截面有明显局部届曲\n影响       或扭曲,局部残余变形\n    对承载力有一定影响\n未见明显变\n人  未见明显变形, 且| 可见明显变形,但变\n全准《售结构 | 变形不大于现行国家 | 形不大于现行国家标准\n整体变形  设 计 标准 ) | 标准 《钢结构设计标 | (钢结构设计标准》GB\n人   准》GB 50017 规定 | 50017 规定的变形允许值\n57, | 的变形多许值 | 的2信\n   定的变形允许\n值\n]  21  】\n续表 6. 3. 1\nrm\n连接板                      ,      主要受力节点板有一\n中\n连接 | 与撕裂         肋有较明显的变形\n移及恋形      无        个别连接螺栓松动 | 受拉区连接板之间脱开,\n断裂                           个别焊缝撕裂\n注,, 对于格构式钢构件,还应按本表对绥板、缀条与格构分肢之间的焊缝连接、\n螺栓连接进行评级。",
+      "text_sha256": "bd0c9fadc68bc491a920ed09bf3f611a394e113696ba5ea2dcd425ad54e4ac6c",
+      "page_from": 31,
+      "page_to": 32,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 31,
+          "bbox": null
+        },
+        {
+          "page": 32,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "6"
+        },
+        {
+          "type": "table",
+          "target": "6.3.1"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后钢结构构件的详细鉴定评级应符合下列规定:",
+      "raw_text": "6.3.2 火灾后钢结构构件的详细鉴定评级应符合下列规定:\n1 火灾后钢结构受火钢材力学性能指标宜现场取样检验，\n检验的力学性能指标应包括届服强度和极限强度、延伸率、冲击\n韧性和弹性模量。现场取样应避开构件的主要受力位置和截面最\n大应力处，并对取样部位进行补强。\n2 ”对特殊重要结构取样受限时，受火构件的材料强度与冲\n击韧性，可通过同种钢材加温冷却试验确定。钢材试样的升降温\n过程应与构件在火灾中所经历的升降温过程相同，并且冷却方式\n应能反映实际火灾中的情况。\n3 ”当能确定钢结构构件表面温度时，高温过火冷却后结构\n钢的屈服强度，高强度螺栓、焊颖的强度折减系数可按本标准附\n录 甘 确定。\n4 火灾后钢结构构件的详细鉴定评级应按本标准第 6.1.4\n 条~第 6.1.6 条的规定进行，并应计和人火灾对材料强度、连接和\n构件变形的影响。\n5 ”对于无冲击韧性要求的钢构件，可按承载力评定等级。\n对于有冲击韧性要求的钢构件，当构件受火后材料的冲击韧性不\ne。 DID 。\n满足原设计要求，且冲击韧性等级相差一级时，构件承载能力应\n评为<级; 当其冲击韧性等级相差两级或两级以上时，构件的承\n载能力评定应评为4级。评定为b级的重要构件宜采取加固处理\n措施。\n      6.4 砌体结构构件",
+      "clean_text": "6.3.2 火灾后钢结构构件的详细鉴定评级应符合下列规定:\n1 火灾后钢结构受火钢材力学性能指标宜现场取样检验,\n检验的力学性能指标应包括届服强度和极限强度、延伸率、冲击\n韧性和弹性模量。现场取样应避开构件的主要受力位置和截面最\n大应力处,并对取样部位进行补强。\n2 ”对特殊重要结构取样受限时,受火构件的材料强度与冲\n击韧性,可通过同种钢材加温冷却试验确定。钢材试样的升降温\n过程应与构件在火灾中所经历的升降温过程相同,并且冷却方式\n应能反映实际火灾中的情况。\n3 ”当能确定钢结构构件表面温度时,高温过火冷却后结构\n钢的屈服强度,高强度螺栓、焊颖的强度折减系数可按本标准附\n录 甘 确定。\n4 火灾后钢结构构件的详细鉴定评级应按本标准第 6.1.4\n 条~第 6.1.6 条的规定进行,并应计和人火灾对材料强度、连接和\n构件变形的影响。\n5 ”对于无冲击韧性要求的钢构件,可按承载力评定等级。\n对于有冲击韧性要求的钢构件,当构件受火后材料的冲击韧性不\ne。 DID 。\n满足原设计要求,且冲击韧性等级相差一级时,构件承载能力应\n评为<级; 当其冲击韧性等级相差两级或两级以上时,构件的承\n载能力评定应评为4级。评定为b级的重要构件宜采取加固处理\n措施。\n      6.4 砌体结构构件",
+      "text_sha256": "e3f8b13af8073c94d88de03b9b9072b34326b454501775f5365b2297cf59bc29",
+      "page_from": 32,
+      "page_to": 33,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 32,
+          "bbox": null
+        },
+        {
+          "page": 33,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "clause",
+          "target": "6.1.4"
+        },
+        {
+          "type": "clause",
+          "target": "6.1.6"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.4.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后砌体结构构件的初步鉴定评级可按表 6. 4. 1 和本",
+      "raw_text": "6.4.1 火灾后砌体结构构件的初步鉴定评级可按表 6. 4. 1 和本\n标准第 6. 1. 2 条的规定进行，并应按各项所评定损伤等级中的最\n严重级别作为构件初步鉴定等级。对于独立砖柱或截面面积小于\n0. 3m 的构件，火灾后鉴定评级宜从严。\n表 6.4.1 火灾后砌体结构构件初步鉴定评级标准\n               各损伤等级状态特征\n抹灰层有局部脱\n， | “抹灰层有局部脱 | 落或脱落部位砂浆\n0  显烧伤     块材表面尚未开裂\n无裂颖，略有灼         有列锋，最大宽\n、壁              痕显示\n裂妖|    无弄骏，略有灼 | 无裂妈，有灼烧|\n无裂颖，略有灼          裂颖贯通 3 层块\n、辟柱才                个别|二    烈颖\n裂颖         &颖，无灼烧\n本   独立柱   元委夭， 7入 | 个别蕊材有裂颖 | ，有届名贯通块村\n痕迹\n注， 表中适用于砖砌体结构，砌块砌体可按本标准第 6. 2. 1 条评级，",
+      "clean_text": "6.4.1 火灾后砌体结构构件的初步鉴定评级可按表 6. 4. 1 和本\n标准第 6. 1. 2 条的规定进行,并应按各项所评定损伤等级中的最\n严重级别作为构件初步鉴定等级。对于独立砖柱或截面面积小于\n0. 3m 的构件,火灾后鉴定评级宜从严。\n表 6.4.1 火灾后砌体结构构件初步鉴定评级标准\n               各损伤等级状态特征\n抹灰层有局部脱\n, | “抹灰层有局部脱 | 落或脱落部位砂浆\n0  显烧伤     块材表面尚未开裂\n无裂颖,略有灼         有列锋,最大宽\n、壁              痕显示\n裂妖|    无弄骏,略有灼 | 无裂妈,有灼烧|\n无裂颖,略有灼          裂颖贯通 3 层块\n、辟柱才                个别|二    烈颖\n裂颖         &颖,无灼烧\n本   独立柱   元委夭, 7入 | 个别蕊材有裂颖 | ,有届名贯通块村\n痕迹\n注, 表中适用于砖砌体结构,砌块砌体可按本标准第 6. 2. 1 条评级,",
+      "text_sha256": "0388c447b6cb336e9891e397215dfc4b5eb470c0357dbac9fd32621e9b3b4c83",
+      "page_from": 33,
+      "page_to": 33,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 33,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "6"
+        },
+        {
+          "type": "table",
+          "target": "6.4.1"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.4.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后砌体结构构件的详细鉴定评级应符合下列规定,",
+      "raw_text": "6.4.2 火灾后砌体结构构件的详细鉴定评级应符合下列规定，\n1 火灾后砌体块材和砂浆强度宜现场取样检验。\n。23 。\n2 当现场取样有困难时，火灾后砌体块材和砂浆强度也可\n按现行国家标准《砌体工程现场检测技术标准》GB/T 50315 或\n《非烧结砖砌体现场检测技术规程》JGJ/]T 371 的有关规定进行\n现场检测 。\n3 火灾后砖砌体块材和砂浆强度可根据构件表面温度按本\n标准附录丁推定。当根据温度场推定火灾后材料力学性能指标\n时，宣采用抽样试验进行修正。\n4 火灾后砖砌体的轴心抗压、抗拉、抗弯与抗剪强度及承\n载力的计算可按本标准附录丁进行;， 也可根据推定的砌体抗压强\n度按现行国家标准《砌体结构设计规范》GB 50003 的有关规定\n计算。\n  $ 火灾后砌体结构墙、柱的允许高厚比 L8] 应按现行国家\n标准《砌体结构设计规范》GB 50003 的有关规定取值，砂浆强\n度等级应以火灾后的评定等级为准。\n6 火灾后砌体结构构件的详细鉴定评级应按本标准第\n6.1.4条~第 6.1.6条的规定进行, 评定为b级的重要构件宜采\n取加固处理措施。\n6.5S 木结构构件",
+      "clean_text": "6.4.2 火灾后砌体结构构件的详细鉴定评级应符合下列规定,\n1 火灾后砌体块材和砂浆强度宜现场取样检验。\n。23 。\n2 当现场取样有困难时,火灾后砌体块材和砂浆强度也可\n按现行国家标准《砌体工程现场检测技术标准》GB/T 50315 或\n《非烧结砖砌体现场检测技术规程》JGJ/]T 371 的有关规定进行\n现场检测 。\n3 火灾后砖砌体块材和砂浆强度可根据构件表面温度按本\n标准附录丁推定。当根据温度场推定火灾后材料力学性能指标\n时,宣采用抽样试验进行修正。\n4 火灾后砖砌体的轴心抗压、抗拉、抗弯与抗剪强度及承\n载力的计算可按本标准附录丁进行;, 也可根据推定的砌体抗压强\n度按现行国家标准《砌体结构设计规范》GB 50003 的有关规定\n计算。\n  $ 火灾后砌体结构墙、柱的允许高厚比 L8] 应按现行国家\n标准《砌体结构设计规范》GB 50003 的有关规定取值,砂浆强\n度等级应以火灾后的评定等级为准。\n6 火灾后砌体结构构件的详细鉴定评级应按本标准第\n6.1.4条~第 6.1.6条的规定进行, 评定为b级的重要构件宜采\n取加固处理措施。\n6.5S 木结构构件",
+      "text_sha256": "20149cac4dfbc3da00c4f97ad17661ee9a70a663c02ca50b8e9ce389319d5099",
+      "page_from": 33,
+      "page_to": 34,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 33,
+          "bbox": null
+        },
+        {
+          "page": 34,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "clause",
+          "target": "6.1.4"
+        },
+        {
+          "type": "clause",
+          "target": "6.1.6"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.5.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后木结构构件的初步鉴定评级应按表 6. 5. 1 和本标",
+      "raw_text": "6.5.1 火灾后木结构构件的初步鉴定评级应按表 6. 5. 1 和本标\n准第 6. 1. 2 条的规定进行，并应按各项所评定损伤等级中的最严\n重级别作为构件初步鉴定等级。\n表 6.5$.1 火灾后木结构构件的初步鉴定评级标准\n构件表面局部碳| 构件表面碳化，\n四更  。 基本无损伤，构\n本\n显影响      影响\n。24 。\n            续表 6. 5. 1                        .\n本\n防火涂装或防火| ”防火涂装或防火\n防火保护层   基本完好无损 “| 保护层开裂但无脱 | 保护层局部范围脱\n落      落\n           轻度残余变形，\n连接板残余                 。 | 主要受力节点板\n上\n动      移",
+      "clean_text": "6.5.1 火灾后木结构构件的初步鉴定评级应按表 6. 5. 1 和本标\n准第 6. 1. 2 条的规定进行,并应按各项所评定损伤等级中的最严\n重级别作为构件初步鉴定等级。\n表 6.5$.1 火灾后木结构构件的初步鉴定评级标准\n构件表面局部碳| 构件表面碳化,\n四更  。 基本无损伤,构\n本\n显影响      影响\n。24 。\n            续表 6. 5. 1                        .\n本\n防火涂装或防火| ”防火涂装或防火\n防火保护层   基本完好无损 “| 保护层开裂但无脱 | 保护层局部范围脱\n落      落\n           轻度残余变形,\n连接板残余                 。 | 主要受力节点板\n上\n动      移",
+      "text_sha256": "22dd8006f9e344ad9802b574bde7facab36bfc91423e6219a288fd3eefc5d968",
+      "page_from": 34,
+      "page_to": 35,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 34,
+          "bbox": null
+        },
+        {
+          "page": 35,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "6"
+        },
+        {
+          "type": "table",
+          "target": "6.5"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.5.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后木结构构件的详细鉴定评级应符合下列规定,",
+      "raw_text": "6.$.2 火灾后木结构构件的详细鉴定评级应符合下列规定，\n1 火灾后木结构构件承载力可根据量测评除碳化层后的剩\n余有效截面尺寸计算。\n2 对于高温后水冷却的木结构构件剩余有效截面的材料性\n能指标尚应进行调整，各种木材的横纹承压强度设计值和弹性模\n量以及落叶松木材的抗弯强度设计值宜降低 10外。当采取其他\n冷却方式时，剩余有效截面的材料性能指标可根据受火前的结构\n材料性能确定。\n3 火灾后木结构构件的详细鉴定评级应按本标准第 6. 1.4\n条一第 6. 1.6 条的规定进行，评定为b级的重要构件宜采取加国\n处理措施。\n6.6 钢-混组合结构构件",
+      "clean_text": "6.$.2 火灾后木结构构件的详细鉴定评级应符合下列规定,\n1 火灾后木结构构件承载力可根据量测评除碳化层后的剩\n余有效截面尺寸计算。\n2 对于高温后水冷却的木结构构件剩余有效截面的材料性\n能指标尚应进行调整,各种木材的横纹承压强度设计值和弹性模\n量以及落叶松木材的抗弯强度设计值宜降低 10外。当采取其他\n冷却方式时,剩余有效截面的材料性能指标可根据受火前的结构\n材料性能确定。\n3 火灾后木结构构件的详细鉴定评级应按本标准第 6. 1.4\n条一第 6. 1.6 条的规定进行,评定为b级的重要构件宜采取加国\n处理措施。\n6.6 钢-混组合结构构件",
+      "text_sha256": "f70e055ceaddaf7c41364298c2a502f8ad3f07a38e2b1fbaca8df8bf47d7262f",
+      "page_from": 35,
+      "page_to": 35,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 35,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.6.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后钢-混组合结构构件的初步鉴定评级应符合下列",
+      "raw_text": "6.6.1 火灾后钢-混组合结构构件的初步鉴定评级应符合下列\n规定:\n1 妆钢-混组合结构构件中钢结构和混凝土结构都外露时，\n应按本标准第 6.2.1条、第 6. 3.1条及表 6. 6. 1 进行鉴定评级，\n。 25 。\n应取其中最严重等级作为初步鉴定等级。\n2 当钢-混组合结构构件中混凝土内置钢构件时，应按本标\n准第 6. 2. 1 条及表 6. 6. 1 进行鉴定评级。\n3 ”当钢-混组合结构构件中钢结构内置混凝土时，应按本标\n准第 6. 3. 1 条及表 6. 6. 1 进行鉴定评级。\n表 6.6.1 火灾后钢-混组合结构连接件的初步鉴定评级标准",
+      "clean_text": "6.6.1 火灾后钢-混组合结构构件的初步鉴定评级应符合下列\n规定:\n1 妆钢-混组合结构构件中钢结构和混凝土结构都外露时,\n应按本标准第 6.2.1条、第 6. 3.1条及表 6. 6. 1 进行鉴定评级,\n。 25 。\n应取其中最严重等级作为初步鉴定等级。\n2 当钢-混组合结构构件中混凝土内置钢构件时,应按本标\n准第 6. 2. 1 条及表 6. 6. 1 进行鉴定评级。\n3 ”当钢-混组合结构构件中钢结构内置混凝土时,应按本标\n准第 6. 3. 1 条及表 6. 6. 1 进行鉴定评级。\n表 6.6.1 火灾后钢-混组合结构连接件的初步鉴定评级标准",
+      "text_sha256": "ba701d39ba09f809907fd03b40bbea7cd0c399f3c5ff757ac52282f725563584",
+      "page_from": 35,
+      "page_to": 36,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 35,
+          "bbox": null
+        },
+        {
+          "page": 36,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "clause",
+          "target": "6.2.1"
+        },
+        {
+          "type": "table",
+          "target": "6"
+        },
+        {
+          "type": "table",
+          "target": "6.6.1"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.6.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "火灾后钢-混组合结构构件的详细鉴定评级应符合下列",
+      "raw_text": "6.6.2 火灾后钢-混组合结构构件的详细鉴定评级应符合下列\n规定:\n1 火灾后钢-混组合结构构件承载能力除应符合本标准第",
+      "clean_text": "6.6.2 火灾后钢-混组合结构构件的详细鉴定评级应符合下列\n规定:\n1 火灾后钢-混组合结构构件承载能力除应符合本标准第",
+      "text_sha256": "9a42f3622ebbef42cbf87abacbc45d2be900ada57c865acda72da532defa4f74",
+      "page_from": 36,
+      "page_to": 36,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 36,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.0.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "鉴定报告宜包括下列内容:",
+      "raw_text": "7.0.1 鉴定报告宜包括下列内容:\n1 工程概况，包括工程结构概况和火灾概况。\n2 鉴定的目的、范围、内容、依据以及检测方法。\n3 调查、检测与分析结果，包括火灾作用和火灾影响的调\n查检测分析结果。\n4 评定等级。\nS$ 结论与建议。\n6 附件。",
+      "clean_text": "7.0.1 鉴定报告宜包括下列内容:\n1 工程概况,包括工程结构概况和火灾概况。\n2 鉴定的目的、范围、内容、依据以及检测方法。\n3 调查、检测与分析结果,包括火灾作用和火灾影响的调\n查检测分析结果。\n4 评定等级。\nS$ 结论与建议。\n6 附件。",
+      "text_sha256": "d0b3407ad080c356e64972f01a9ad1216b599cf01dc9e7b80c45264777b3b7b5",
+      "page_from": 37,
+      "page_to": 37,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 37,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.0.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4.2",
+      "heading": "鉴定报告编写应符合下列规定:",
+      "raw_text": "7.0.2 鉴定报告编写应符合下列规定:\n1 鉴定报告中应明确鉴定结论，指明被鉴定结构构件的最\n终评定等级或评定结果。\n2 鉴定报告中应明确处理对象，对初步鉴定评为,级、亚\n级和玉级构件及详细鉴定评为 c级或 4 级构件的数量、所处位置\n应作出详细说明，并提出处理建议。\n  。27 。\n局  Y               -二 信    忆       YY",
+      "clean_text": "7.0.2 鉴定报告编写应符合下列规定:\n1 鉴定报告中应明确鉴定结论,指明被鉴定结构构件的最\n终评定等级或评定结果。\n2 鉴定报告中应明确处理对象,对初步鉴定评为,级、亚\n级和玉级构件及详细鉴定评为 c级或 4 级构件的数量、所处位置\n应作出详细说明,并提出处理建议。\n  。27 。\n局  Y               -二 信    忆       YY",
+      "text_sha256": "c6e75e364f6b736054b96a79ea4a690a39e2fd3c5295927caf712d97fee4821c",
+      "page_from": 37,
+      "page_to": 38,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 37,
+          "bbox": null
+        },
+        {
+          "page": 38,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "B.0.1",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录B",
+      "heading": "玻璃、金属材料、塑料的变态温度可按表 B. 0. 1 取值。",
+      "raw_text": "B. 0.1 玻璃、金属材料、塑料的变态温度可按表 B. 0. 1 取值。\n 表也0.1 玻璃、金属材料、塑料的变态温度\n本\n            的\n模制玻璃  残璃装饰物            边角变圆        750\nAS      软化或粘着\n|      、      、二\n小                                         四    7\n四         铅管子、著电池、玩\n  错固件、镜锌材料        有滴状物形成\n         机械部件、门窗及本\n铅及其合金 | 件、支架、装饰材料、厨 | 。。 有泣状物形成     50 |\n房用具\n金属 银 “| ”装饰物、餐具、银币 |锐边变圆，有滴状物形成| 950 |\n人  门拉手、锁、小五金等|锐边变圆，有滴状物形成| 950 |\n  窗框、装饰物       锁边变加，有沉状物形成| 1000 |\n  电线、钢币         方角变圆，有滴状物形成| 1100 |\n管子、暖气片、                        1100一\n                  钛铁           是       暖气片、机器支          下注状物形成               00\n座等                                 1200\n低碳钢“| 管子、家具、支架等        扭曲变形\n|汪 | 聂乙                           一\n                             。 29 。\n续表 B.0.1\n塑料 所化塑料  配管          软化    150一290",
+      "clean_text": "B. 0.1 玻璃、金属材料、塑料的变态温度可按表 B. 0. 1 取值。\n 表也0.1 玻璃、金属材料、塑料的变态温度\n本\n            的\n模制玻璃  残璃装饰物            边角变圆        750\nAS      软化或粘着\n|      、      、二\n小                                         四    7\n四         铅管子、著电池、玩\n  错固件、镜锌材料        有滴状物形成\n         机械部件、门窗及本\n铅及其合金 | 件、支架、装饰材料、厨 | 。。 有泣状物形成     50 |\n房用具\n金属 银 “| ”装饰物、餐具、银币 |锐边变圆,有滴状物形成| 950 |\n人  门拉手、锁、小五金等|锐边变圆,有滴状物形成| 950 |\n  窗框、装饰物       锁边变加,有沉状物形成| 1000 |\n  电线、钢币         方角变圆,有滴状物形成| 1100 |\n管子、暖气片、                        1100一\n                  钛铁           是       暖气片、机器支          下注状物形成               00\n座等                                 1200\n低碳钢“| 管子、家具、支架等        扭曲变形\n|汪 | 聂乙                           一\n                             。 29 。\n续表 B.0.1\n塑料 所化塑料  配管          软化    150一290",
+      "text_sha256": "9f6c13bbb13bc370970907c26c5906c8a73ad182ff22602f90f69ad1b8033ca9",
+      "page_from": 39,
+      "page_to": 40,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 39,
+          "bbox": null
+        },
+        {
+          "page": 40,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "B.0.2",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录B",
+      "heading": "部分材料燃点温度可按表 B. 0. 2 取值。",
+      "raw_text": "B.0.2 部分材料燃点温度可按表 B. 0. 2 取值。\n表 B.0.2 部分材料燃点温度\nHH 7",
+      "clean_text": "B.0.2 部分材料燃点温度可按表 B. 0. 2 取值。\n表 B.0.2 部分材料燃点温度\nHH 7",
+      "text_sha256": "753e1713ae78809ce64764437c19cfde69766575b00cdb56eeb90627c10e55c6",
+      "page_from": 40,
+      "page_to": 40,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 40,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "B.0.3",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录B",
+      "heading": "钢结构构件过火时的构件表面最高温度可根据表面油漆",
+      "raw_text": "B. 0. 3 钢结构构件过火时的构件表面最高温度可根据表面油漆\n烧损状况按表 B. 0. 3 推呆。\n表 B.0.3 钢结构构件过火时的构件表面最高温度\n烧损状况            构件表面最高温度\nET\n。 30 。\n少、      下 人    忆       、",
+      "clean_text": "B. 0. 3 钢结构构件过火时的构件表面最高温度可根据表面油漆\n烧损状况按表 B. 0. 3 推呆。\n表 B.0.3 钢结构构件过火时的构件表面最高温度\n烧损状况            构件表面最高温度\nET\n。 30 。\n少、      下 人    忆       、",
+      "text_sha256": "83f6c94cd04032bce2c4af1af12538135c123b77e2a3d6fc4635772bfd1ad9d5",
+      "page_from": 40,
+      "page_to": 41,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 40,
+          "bbox": null
+        },
+        {
+          "page": 41,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "D.0.1",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录D",
+      "heading": "单面受火混凝土实心板截面历经的最高温度场,可按标",
+      "raw_text": "D.0.1 单面受火混凝土实心板截面历经的最高温度场，可按标\n准升温条件下的截面温度场曲线 〈图 D. 0. 1) 进行推断。\n1000\n   |   | | 一一60min\nTANSSSR 一 70min\n一    NS    | | 一一90min\n岳“00 AR AIAA\n\"0 0 2030 4 5 6 70 80\n至受火面距离 (mm)\n(a) 板厚五=80mm\n图 D.0.1 单面受火混凝土实心板在标准升温\n条件下的截面温度场曲线〈一)\n。32 。                          、\n1000       |     |     |      !     |     |     |     |     |\n象愉   |   |   |   |   |  一x一60min\n售 “300   NSNSNN -esomin\n设 400 AR SRKRENRTNARRCT\n  1  N     小、十 1  1  1  1\n一30 NSS\n1  1  1  1 十一--\n00  10  20  30  40  S0  60 70  80  90 100\n至受火面距离 (mm)\n人(b)板厚瑟=100mm\n   1000  |  |  |  |  |  ;  |  |  |  |  |\nAR NS 一|一90min|\n中TSRRNSNNER\n00 I]0 20 30 40 5$0 60 770 80 90 100 110 120\n至受火面距离 mm )\n(c)板厚刀=120mm\n图D.0.1 单面受火混凝土实心板在标准升温\n条件下的截面温度场曲线 〈二)\n         。33 。\n1000  |  !  |  |  |  |  |  ;  |\n800 上一作30min|-\n入、 SN 一一60min\n|     |  |   有  |  |  |  |  |  |\n|   1   1     ，\"“洲w、\n.100 AR\n10 10一20 30 40 50 6060 70 8 90 100 TI0 120\n至受火面距离 (mmy)\n(d) 板厚媚=150mm\n1000   1  1  1  1  1  1  1\n本 |   1   1  1  |  1  :       -\n生\\ !   1   1   1   |   4   1\n800 上上-浴N一30min|-\n1  1  1  1     \\“洲、人  1\n00一10 20一30405060 70 80 590 100 Ti0 120\n至受火面距离 (mm)\n(e)板厚瓦=200mm\n图D.0.1 单面受火混凝土实心板在标准升温\n条件下的截面温度场曲线〈三)\n注, 1 图中温度值是厚为 10mm 板层中点处的温度 〈C);\n2 至受火表面的距离包括构件表面抹灰厚度 (mm) ;\n3 t为当量标准升温时间 (min) 。\n全 34 全",
+      "clean_text": "D.0.1 单面受火混凝土实心板截面历经的最高温度场,可按标\n准升温条件下的截面温度场曲线 〈图 D. 0. 1) 进行推断。\n1000\n   |   | | 一一60min\nTANSSSR 一 70min\n一    NS    | | 一一90min\n岳“00 AR AIAA\n\"0 0 2030 4 5 6 70 80\n至受火面距离 (mm)\n(a) 板厚五=80mm\n图 D.0.1 单面受火混凝土实心板在标准升温\n条件下的截面温度场曲线〈一)\n。32 。                          、\n1000       |     |     |      !     |     |     |     |     |\n象愉   |   |   |   |   |  一x一60min\n售 “300   NSNSNN -esomin\n设 400 AR SRKRENRTNARRCT\n  1  N     小、十 1  1  1  1\n一30 NSS\n1  1  1  1 十一--\n00  10  20  30  40  S0  60 70  80  90 100\n至受火面距离 (mm)\n人(b)板厚瑟=100mm\n   1000  |  |  |  |  |  ;  |  |  |  |  |\nAR NS 一|一90min|\n中TSRRNSNNER\n00 I]0 20 30 40 5$0 60 770 80 90 100 110 120\n至受火面距离 mm )\n(c)板厚刀=120mm\n图D.0.1 单面受火混凝土实心板在标准升温\n条件下的截面温度场曲线 〈二)\n         。33 。\n1000  |  !  |  |  |  |  |  ;  |\n800 上一作30min|-\n入、 SN 一一60min\n|     |  |   有  |  |  |  |  |  |\n|   1   1     ,\"“洲w、\n.100 AR\n10 10一20 30 40 50 6060 70 8 90 100 TI0 120\n至受火面距离 (mmy)\n(d) 板厚媚=150mm\n1000   1  1  1  1  1  1  1\n本 |   1   1  1  |  1  :       -\n生\\ !   1   1   1   |   4   1\n800 上上-浴N一30min|-\n1  1  1  1     \\“洲、人  1\n00一10 20一30405060 70 80 590 100 Ti0 120\n至受火面距离 (mm)\n(e)板厚瓦=200mm\n图D.0.1 单面受火混凝土实心板在标准升温\n条件下的截面温度场曲线〈三)\n注, 1 图中温度值是厚为 10mm 板层中点处的温度 〈C);\n2 至受火表面的距离包括构件表面抹灰厚度 (mm) ;\n3 t为当量标准升温时间 (min) 。\n全 34 全",
+      "text_sha256": "6b9f1266ff3cacec63718044b47a01bcce619546689285601447019706c87a2a",
+      "page_from": 42,
+      "page_to": 44,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 42,
+          "bbox": null
+        },
+        {
+          "page": 43,
+          "bbox": null
+        },
+        {
+          "page": 44,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "D.0.2",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录D",
+      "heading": "周边受火混凝土圆形柱截面历经的最高温度场,可按标",
+      "raw_text": "D. 0.2 周边受火混凝土圆形柱截面历经的最高温度场，可按标\n准升温条件下的截面温度场曲线 〈图 D. 0. 2) 进行推断。\n1000  站\n700 [FSNNNNL -60min 上\n加   SSSS-- omin\n二500 上RS SS 一一100min|-\n   NS 一nomm\n是400 [NARRSNSNAREC 全于一Domj\n让 上 二 了    1 力、|      和 二 上\n         00 0 20 30 40 5 60 70 5050 100110120130140150\n至受火面距离 (mm)\n(a) 7r=1S0mm\n1000  1 1 1 1 1 1 1 | 1， 1 1 : -\n器 400站TINNNRSSNRSSSSTT 一一一一120mia-\n对 AAS FF\n|  1  |  1  1   1  Dai  1  1  ，\n00 10 20 30 40 5$0 60 70 80 90 100110120130140 1S$0 160 170\n至受火面距离 (mm)\n- (b) 7 =170mm\n图 D. 0.2 ”周边受火混凝土圆形柱在标准升温\n条件下的截面温度场曲线 〈一)\n                                     。 35 。\nRNNS SS人oo\n| NANNNNNNNAN 人一110min\n汉  NAN\n0  1 1  | 1 1  | 1 1  | 1 | 1\n0 10 ?0 30 40 5$0. 60 70 80 90 100 110 120 130 140 1S0\n至受火面距离 (mmy)\n(c)7=200mm\n1000    人\nP 500 上-AR RN 一9一100min上|--\n可   AN SSR_ | | -aomin\nNARAANRRNNRSRCL\n0  |  |  1  |  1  |  1  |  1  |  1  |\n0 10 20 30 40 5$0 60 70 80 90 100 110 120 130 140\n至受火面距离 (mm )\n(d)7=220mm\n图 D. 0.2 ”周边受火混凝土圆形柱在标准升温\n条件下的截面温度场曲线 〈二)\n。36 。                         -\n1000  1 1 | | ! 1 1 1 | : 4 !\nNA PT70min\nRN SSSSR 一一120min 上\n中 AN\n00 1I10 20 30 40 5$0 60 70 80 90 100 110 120 130 140 150\n至受火面距离 (mm)\n(e)r =250mm\n1000站”TI\nNINNNRN 一一60min\n00 1I10 20 30 40 5S$0 60 70 80 90 100 110 120 130 140 15S0\n至受火面距离 (mm )\n-   (7 =270mm\n图 D. 0. 2， 周边受火混凝土圆形柱在标准升温\n条件下的截面温度场曲线 〈三)\n外 37 外\n1000  1  1  1  1  1  1  1  1  1  1  1\n二    NANSNNSNS忆生生\n贡  人      NA      min\n00 1]10 20 30 40 5$0 60 70 80 90 100 110 120 130 140\n至受火面距离 (mm)\n(g) 7 =300mm\n1000  | AZ | | NS |\n2 350 [TANNSSS NS 一一100min |-\n过   ANNNNSNNNSANR |mlomin\n0 0 10 20 30 40 5S0 60 70 80 90 100 110 120 130 140 150     -\n至受火面距离 mm)\n(hz7=320mm\n图 D. 0.2 周边受火混凝土圆形柱在标准升温\n条件下的截面温度场曲线 〈四)\n。38 。\n1000  i  f  f  1  f  1\nNAN 40min\nTANANNENR一一一下100min上\n中   RSSS aomin\n400 AN\nAASSNSAEEE\nUNRANNNARN\n200 上上-上 SS RAR\n0 ERRRSESESSEC\n\"0 l]0 20 30 40 30 60 70 80 90 100 110 120 130 140 150\n至受火面距离 (mm)\n(D 7=350mm\n图 D.0.2 ”周边受火混凝土圆形柱在标准升温\n条件下的截面温度场曲线 (五)\n注，1 图中温度值是层厚为 10mm 的圆环中点处的温度 〈C );\n     2 至受火表面的距离包括构件表面抹灰厚度 mm);\n3 t为当量标准升温时间 《min) 。",
+      "clean_text": "D. 0.2 周边受火混凝土圆形柱截面历经的最高温度场,可按标\n准升温条件下的截面温度场曲线 〈图 D. 0. 2) 进行推断。\n1000  站\n700 [FSNNNNL -60min 上\n加   SSSS-- omin\n二500 上RS SS 一一100min|-\n   NS 一nomm\n是400 [NARRSNSNAREC 全于一Domj\n让 上 二 了    1 力、|      和 二 上\n         00 0 20 30 40 5 60 70 5050 100110120130140150\n至受火面距离 (mm)\n(a) 7r=1S0mm\n1000  1 1 1 1 1 1 1 | 1, 1 1 : -\n器 400站TINNNRSSNRSSSSTT 一一一一120mia-\n对 AAS FF\n|  1  |  1  1   1  Dai  1  1  ,\n00 10 20 30 40 5$0 60 70 80 90 100110120130140 1S$0 160 170\n至受火面距离 (mm)\n- (b) 7 =170mm\n图 D. 0.2 ”周边受火混凝土圆形柱在标准升温\n条件下的截面温度场曲线 〈一)\n                                     。 35 。\nRNNS SS人oo\n| NANNNNNNNAN 人一110min\n汉  NAN\n0  1 1  | 1 1  | 1 1  | 1 | 1\n0 10 ?0 30 40 5$0. 60 70 80 90 100 110 120 130 140 1S0\n至受火面距离 (mmy)\n(c)7=200mm\n1000    人\nP 500 上-AR RN 一9一100min上|--\n可   AN SSR_ | | -aomin\nNARAANRRNNRSRCL\n0  |  |  1  |  1  |  1  |  1  |  1  |\n0 10 20 30 40 5$0 60 70 80 90 100 110 120 130 140\n至受火面距离 (mm )\n(d)7=220mm\n图 D. 0.2 ”周边受火混凝土圆形柱在标准升温\n条件下的截面温度场曲线 〈二)\n。36 。                         -\n1000  1 1 | | ! 1 1 1 | : 4 !\nNA PT70min\nRN SSSSR 一一120min 上\n中 AN\n00 1I10 20 30 40 5$0 60 70 80 90 100 110 120 130 140 150\n至受火面距离 (mm)\n(e)r =250mm\n1000站”TI\nNINNNRN 一一60min\n00 1I10 20 30 40 5S$0 60 70 80 90 100 110 120 130 140 15S0\n至受火面距离 (mm )\n-   (7 =270mm\n图 D. 0. 2, 周边受火混凝土圆形柱在标准升温\n条件下的截面温度场曲线 〈三)\n外 37 外\n1000  1  1  1  1  1  1  1  1  1  1  1\n二    NANSNNSNS忆生生\n贡  人      NA      min\n00 1]10 20 30 40 5$0 60 70 80 90 100 110 120 130 140\n至受火面距离 (mm)\n(g) 7 =300mm\n1000  | AZ | | NS |\n2 350 [TANNSSS NS 一一100min |-\n过   ANNNNSNNNSANR |mlomin\n0 0 10 20 30 40 5S0 60 70 80 90 100 110 120 130 140 150     -\n至受火面距离 mm)\n(hz7=320mm\n图 D. 0.2 周边受火混凝土圆形柱在标准升温\n条件下的截面温度场曲线 〈四)\n。38 。\n1000  i  f  f  1  f  1\nNAN 40min\nTANANNENR一一一下100min上\n中   RSSS aomin\n400 AN\nAASSNSAEEE\nUNRANNNARN\n200 上上-上 SS RAR\n0 ERRRSESESSEC\n\"0 l]0 20 30 40 30 60 70 80 90 100 110 120 130 140 150\n至受火面距离 (mm)\n(D 7=350mm\n图 D.0.2 ”周边受火混凝土圆形柱在标准升温\n条件下的截面温度场曲线 (五)\n注,1 图中温度值是层厚为 10mm 的圆环中点处的温度 〈C );\n     2 至受火表面的距离包括构件表面抹灰厚度 mm);\n3 t为当量标准升温时间 《min) 。",
+      "text_sha256": "eddda72620abb6897a5db6823115a76603bf5a47b55da3773e855402317b885a",
+      "page_from": 45,
+      "page_to": 49,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 45,
+          "bbox": null
+        },
+        {
+          "page": 46,
+          "bbox": null
+        },
+        {
+          "page": 47,
+          "bbox": null
+        },
+        {
+          "page": 48,
+          "bbox": null
+        },
+        {
+          "page": 49,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "D.0.3",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录D",
+      "heading": "三面受火梁或四面受火柱混凝土矩形截面构件截面历经",
+      "raw_text": "D.0.3 三面受火梁或四面受火柱混凝土矩形截面构件截面历经\n的最高温度场，可按下列规定执行:\n1 截面宽度 2. 为 200mm 的徐形截面历经的最高温度场，\n可按标准升温条件下的截面温度场曲线 〈图 D. 0. 3-1) 进行\n@ 39 @\n200     ，    |    ，    ，        200     ，    ，    ，\n-ww  1 WOD  1    4            oo  公   全   1  2          .\n己|刀| 己|    |           己|己|王 | 己:\n180 上十-十-二-十--忆-十寺本     180 上十-十二上-十--计-二十-二-\n欠|宇| 羡|纪|    |              己| 站| 叫    |\n己|己| 马|己    |              2 己| 己    |\n由   |           办|全|全1 |\n己|己二己 |   |         己|己|己 下 吕\no | 全      |   |            |由 也   1\n名|有| 总  |   |           | 号|   己   |\n100 上十-二计-上AR    和 100 上上-二-村让AS\n    |    |              了|    |\n80 上二二AN-200      30 上二\n~     1                 Co   : 个         ，\n3 \\吕 N3oo             ss 13 和 2、\n办1   Sn |             IO\n己 下马、 |    “00-_                 1    | “0O、\n40 上上沁ATANN    40 上-AAS CT _\n    1500-                  > |     7200\n600-        KKO0_  一600 -\n20 上-AN 700     20 上-Sr\n1     0          ，     | 0一 一\n0 20 40 .60 80 100       0 20 40 60 80 100\nIm                          In\n(a) 大=60min                                   (b) 上=70min\n200    ，         200\n全     1    风    1             冯 | 了全   愉    站\n| |二|和| 生，            = 2 2 2\n180   -二-和 -二 __-        180 上HH--十-- 和 下 人\n|   由;    内            妆 | 人   内  内\n   己 | 己    | 己、            S和| 己| 己   | 己\n120 下-村-十二-NA       120 上-十-十-二-村人AN\n   100 上下-二-卡-十-3    100 |目-十-寺-十--汪>\n80 上-十-二   :80上|-寺-二-飞-A\n己   仆   ;    四   妆| 己   2\n   2 \\、: 2 300~            = SN AQ\n700\n20 Ne一  ，.    20 NS一一\n9    1                    7    :\n,| 人 一                ?0 0-\n0 ， 20 40 60 80 100      do 0 4060 80 10\nInpna  ，                        Im\n(c)t=80min                                                 (d) 上=90min\n图 D. 0. 3-1 和截面宽度 %.为 200mm 的气形截面在标准升温\n条件下的截面温度场曲线 〈一)\n。40 。\n200         1   200\n180 上-于填-于-和180 |二于了\n\\   全    t    上           \\e  |   1    1\n60  人 -十飞---- 0      60   竣则和 二 ----- -rr\nOo :      1 CN    :      1      1\n    -700-\n20 | -SS 700二一    20 上-Cg\nNo 800- 07  0\n1 70一000:              ，    !\n0    一一一     0\n0   20   40   60   80 100     0   20 .40   60   80 100\nmm                        mm .\n(e) 上=100min                                               (上=110min\n200 [ET AT\n140 上二-二 AN\n     | ，   -700 -\n00   20   40   60   80 100\nmm\n(g) 上=120min\n”图D.0.3-1 截面宽度 &%为 200mm 的矩形截面在标准升温\n条件下的截面温度场曲线 〈二)\n。41 。\n忌  《区    、          |           一>\n2 和截面宽度 六为 240mm 的矩形截面历经的最高温度场，可\n按标准升温条件下的截面温度场曲线 〈图 D. 0. 3-2) 进行推断。\n200         一一一一         20mrTnprorrr\n180 上 马| 呈. 国二二   180 上上. -号 |\n160 |号十十十-吕- -| 本     160 上.刀二|-: -| |\n140 上十量|二二一下 ao上HH二- 人\n120 上二-兄直二-有--    120 上上- 受十-二-和 各\n   中 100 上号十二-二-号-和 本    中 100 上上 刀二十-是号一NS\n80 上-十己马-NSS       80 上十-二  SN和 和\nVAN 220          aa AN NO\n60上上上号NAN     60 上上-上 己.- 人 二\n4 80一，          wo\n|        6         四   |\n100一2040一60 8 TO    0 20 40 .60 80 100 120\nIn                    Ia\n(a) 上=60min                   (b) 上=70min\n200   |     200   |   ;   ，\n180 |. -|  180 上-- 着才大让 有\n上|全上     |   |          |全人   |\n160 上-马目受--马-- 本  160 到呈| 半 | 名\n140 上-|-寺- 二   140 上上-二十-填--二-上\n120 上-二-号二二呈AN 1120上-二号直--- SR\n和 100 上 号十-号二-号-ASS 100  -多 号 NA\n40 人-sd 700一00、 Sr   40[LINNANNNR\n|   一   |            S00700   600_\n0 0  |  |  |\n0 20 40 .60 8 10120 00一20 有 60 8 1007120\n，                   Im\n(c) k=80min                    (d)上=90min\n图 D. 0. 3-2 ”和截面宽度 &为 240mm 的矩形截面在标准升温\n         条件下的截面温度场曲线 〈一)\n要 42 [\n     200           -TI       200     |\n180 恒| 晤|证-量。晤 | 。 aao 上十量|时寺二一二\n只        |   |   |            乌| 仑:        加\n160有-纪| 呈|-吾- 本   160  号|全二\n140 | | 二 加风 -4 -4 罗      140   马 上-EL 县-4\noo |;    公    |               包     |     |     [\n上100 |多纪 二NANL_  让 100 ||-: 上语 SN 和 <\n              1    |   权\n80呈二上有-、 EN      so 上| NU、\n600、 500.           2NWNWO\nNU    20 上\n\"0 20 和 0080 100120     0 2 40 0 80 100 120\n(e) 上=100min                                                         人二110min\n160 上|-马: |\n120 上4 -:呈. 己:洁- -二 己 -3 4 办\n|全了史  woo、\n80 上二一上 和  <\n60 上.--必之- AN\n音 |，    |   600、_\n0     1    3    7\n0  20 ”40  60 80 100 120\nmm\n(g)上=120min\n“图 D. 0. 3-2 截面宽度双为 240mm 的矩形截面在标准升温\n     条件下的截面温度场曲线 〈二)\n。43 。\n3 ”截面宽度尺为 280mm 的矩形截面历经的最高温度场，可\n一 vv   忆                  局                              Y  A一十个- |\n按标准升温条件下的截面温度场曲线 〈图 D. 0. 3-3) 进行推其。\n200      -一一一     200\n140上下十于二NU40H| ET下秆-| L\n120上|下|二AN oh二- NA\n| 呈    AS       2AWNW YY\n| 0\n“站吉  3 二NU    PT  AS 0\n由上Ni | 人300    乙   0\n色，  人0   让   Li- 60\n2人AU AR一60二一-一    NREC 000T\nSR人 AN 00\n2D_、 800一一一     0至 | 0\n\"0 2 0 6 8 100120 1    0 20 40 60 80 100 120 140\nIn                      Im\n(a) te=60min                    (b) te=70min\n册目目 本   | 2 3   二   1\n140由-|和和   140肌二.嘿嘿\n|  |   二   | 00      |   |\n120上十闲二120直妥十填-一上NN\n册 于趟未飞所二 站 一    呈00 | 全 人\n   “| -十- 民 NS        50于-\nCC  0         NO Un\n20H 700    20|[-AUs 一700-\n所“人一一500        人80一一一\n0 ，      0      -900- 一?00一一\n0 20 40 60 80 100 120 140   0 20 40 60 80 100 120 140\nIm                     mm\n(c)te。=80min                       (dt =90min\n图 D. 0. 3-3 ”截面宽度 %.为 280mm 的矩形截面在标准升温\n条件下的截面温度场曲线 〈一)\n者 44 二\n200\n180|相|二二       SS\n140上-十十十- AGE 14oH寺下\n120|片-十-寺十一生120[末|\nNA         IANA on\noO 0   60|二二AAS\nsa Na      3有 \\ oo\n40[TXANTAR    40|-愉AN\n300-   ao\n0L_ 1 2一-一      0L_ 一\n0 20 40 60 80 100 120 140 0 2 40 60 80 100 120140\ntm                    In\n(e) 上=100min                       ( #=110min\n200   站     一一一一\n   1  忆  1\nsl| |    号\n3 31 AN\n120 了二二二 本二\nDR |   |   N   1\n虽100上-下所AN\n尼 二  1  必AR   1\nNA 00\n60上上-人\n2 co\n40| -AT\n个一-700.\n一 900一 一\n0 20 40 60 80 100 120 140\n.        Imm\n                       (2g) 大=120min   .\n图 D. 0. 3-3 ”截面宽度 久为 280mnm 的矩形截面在标准升温\n条件下的截面温度场曲线 〈二)\n。 45 。\n4 截面宽度尺为 320mm 的抢形截面历经的最高温度场，可\n一 VP             尽   局  A必一  了\n按标准升温条件下的截面温度场曲线 〈图 D. 0. 3-4) 进行推膝。\n200\n        200\n180 上-王十后二        |由\n用|人| 二| 号 ;2  PS\n140上|二十十- -二 40H二| -|\n120上十十二十下一三于过一二120上平上量-中且Ne\n引| 3 吕 及     引吧| 衬\\、\n    UDP :      !                        N\n6了AAS 0   60 3s12N2Na0\n2         攻  总 SU\n40 上上-全 0   10L2 AU 400-一一\nANZ700 一600一一        G     0一一-600\n0      +一一-800一一     -800一一\n0    40     80    120    160 00    40    80    120 160\nIan                          II\n(a) 大=60min                       (b) 大=70min\n180有4 2 2l2    |          |\n办|们|全| 局       180上二于让衬二-二一本\nSBE|己     号|呈| |\n| 于TFT  国汪          160| 弛|呈呈|呈\n内      凡基         140呈-十二十二\n时 8 号1 包   4\nsssalsA\\    回国相世短\n虽100[ 于-人一 NS    呈100|| 呈| 二-县-、 CASCC一\n.| 它  它    1 On、            |全、     |     :\n| 工NiI2_7OL 全一   有EAIEAN\n本                 让00\n用医Am       己 多 NN 一\nARC      4由500\n区 00   |\n20heNsr一700-一一一    20[A RE700 0\n四800一一一一300             包、有0一一一一00\n0      一     0    ~ oo00L\n0    40    80    120   160     0    40    80    120   160\n(c) 大=80maln                         (d) 大=90min\n图 D. 0. 3-4 ”截面宽度 关为 320mm 的矩形截面在标准升温\n条件下的截面温度场曲线〈一)\n。 460 。\n200       ，          200       5\nv  ch    WUD |       ]                                 1\n司作和人二                2 己\\，包\n| |了| 吕人SN     120||才于二下一人ANN\n上目自   \\、 如       吧| 有   NE全2\n80|十二AN    2一人人一一\n，       攻/     |                 刀\\    0\n60 中 AAS | 6有 CT   _\ng\\ Se    名2 \\ 人oo\n       -600_                    2    |       -600\n1   0一 000      -一;90一\n0              40              80            120         160               0              40              80            120          160\nIf    -                           In\n(e) 1te=100min                     (te=110min\n200\n己|    它       ，    己\n乙己 |     忆       |    20\n 100上宁下上 所 f 和 SN es\n       So\n             80寺二- 忆 全 本\n己     0\n40[站An LS\nCD   i       |\n     1       | 900:\n0      40      80     120     160\nIm\n(8) !。=120min\n图 D. 0. 3-4 截面宽度 %.为 320mm 的矩形截面在标准升温\n条件下的截面温度场曲线〈二)\n全 47 生\n      本     >                                三\n$ 截面宽度 为 360mnm 的矩形截面历经的最高温度场，可\n按标准升温条件下的截面温度场曲线 〈图 D, 0. 3-5) 进行推源。\n                                 200     |    ，\n200---            2\n党| |    | 局    |        180F王十|寺直人\n180呈-二           己|包| 它      |\n| 它”   |          己| 王 | 己   |   |   |\n2全| 己|      |          160上十 二 和\n160H 下时寺|         |呈|己 |    ;\n了| | 电   |   |           己| 二| 己 |   |   |\n宅| | |    |    2        120F守下站-\n愉    二     人     |                    己   4    2\n虽100 | 呈| 呈. SN   虽o0   下 人   本\n芝|     1     1              己    |    |\n8o[|_ | 己\\ 人 局 _    80 [证CA Lo一\n60[怀- NT         No    | 一 300\n20     \\、J人-60035000        20    600\n5一70一               500- 一800   一-\n0                   1              0              1         |\n0 30 60 90 120 150 180     0 30 60 90 120 150 180\ninim                               Im\n(a) 大 =60min                        (b) # =70min\n乙| |         |\n140| | 号| 己 有 140[和|. |\n中100 上|吓人 加 -.」 =100|十二二一 攻 cs\n忆Nt       中       2 2 NAN <00-\n80上十- 下上下200 80[广FT SR\n2            SN NToo-\n60上|十怀A-、 SS    60站TS\n40[ Sa 40人00一\n     001               ;    “600\n00一一600一         20[ 700 -700C\n20 AN 国 00-_  EN人人本有二9      ee AAA  rm    ， as\nmm一-800空800         几    80一一500\n0      1     ，     了     )                           -\n0 30 6 90 10 10 10 0 30 60 9 120 150 184\nIm                               nm\n(c) 上= 80min                       “(d) A =90min\n图 D. 0. 3-5 ”截面宽度 六为 360mm 的矩形截面在标准升温\n条件下的截面温度场曲线 〈一)\n。48 。\n200 到    200 相   下一\n180H介二 二        180[ 二 加 --- 下 ee\n-~    ~ 1 Cn     1          4                吕               3     :\n宝安   |     它    |             己| 它   己     己\n1十 全] 二  己   |    2  妈| 外馈|   |   |\n140-示十 本    140H二十- 一二-0\n中o0 -|. Re: Cs   虽100 酸 二 LN se\n仑   乌  |    |    <         2  尼:    200\n己|   |   |  00      己| 1   ，   MD   |\n60上-上SCSS4010     60上ES\n    ;              Oo  7)    ;\n    00_;， 600           2    一600\n20| 500. 700=-70Q       201 NI00 -一一一\n      0    |    ;    |    |        0    ~ 900    |\n0 30 .60 90 4120 150 180    0 30 .60 90 120 150 180\nmm                        mm\n(e) 上=100min                      人 上=110min\n200    和\n交        |     一\no | 安  卫   忆  |\n160上二十于-十一下-一\n己| 包 1 包|   OO\n四                      140上十十直下\n120半二-二\n80HF直TAO一\n中NAo\n  和  -600一\n20上-一cg -00一一一一一一\noo 0 一一一一500一\n0     | 0一900一一    |\n:0 30 .60 9%0 120 1 180\nIm\n(2 大=120min\n图 D. 0. 3-5 ”截面宽度 %为 360mm 的矩形截面在标准升温\n条件下的截面温度场曲线〈二)\n要 49 [\n6 截面宽度 六为 400mm 的和矩形截面历经的最高温度场，可\n一 Vs    忆                  六            A                   YY  _A一  |\n按标准升温条件下的截面温度场曲线 〈图 D. 0. 3-6) 进行推断。\n2mTTTT 站       200r一rr一一\n18叶-|二马十二号 180HH -训- 二\na引       机而珊遇二晤机关风再       2   |\n120  | 二 己名 名-有| Do有-号\n80 -吉2. RS  S 80 -马| 号 CNAC\n40|飞PS400一沾400F一二-一    40 AAASS00Oad400 =\n0      30      100     150 20 “0      50      100     150 200\nIn                                mm\n(a) kt=60min                         (b) 上=70min\n200        -一本一       200FTTr       rm\n180|-十|号革叱-填呈-180H寺十十- SN ee\n140[一人号- 二 人   140 刍全| | 沁- 机\n| |全也PITO             lw\nallwNANN             | 吕3oo oo ，\n80人-2 名- CSCTe00二-200一  上 80上-十- 二 Co\n60 上 RNNSOTR      60| 二受人心 SN 0一\nNANU 人400 400               N\\\\500.， ”00- 一一\n20[NS700-一一一 700   20 00   700\n|            -800一一800\n0      30      100     150 200    50      50      100     150 200\nIm                                mm\n(9 c 80min                          (d) k=90min\n图 D. 0. 3-6 ”截面宽度 %为 400mm 的抑形截面在标准升温\n条件下的截面温度场曲线 〈一)\n委 50 全\n160 呈 号| 机      160 号品十王-马NS\n140H-二- 怪 本各下二于于仆生生和汪汪生生和         140上十号六号-一 ES\n中00 介必Na 本     100FPOTAAAGC  ] 500\nNUNAN_Yo aolgsANN和NO _\n8oH |全、 AD     80 STATS 100\nNU 400    NU 个-50\n20|NU 00700-一-0一      20[a 0\n0 下一一一一一一      0    50   100   150 200\n0   S0   100   1S0  200            mm     .\nfm\n(e) 上=100min                                 (人 上=110min\n200六[TTTT    TV\n160上-上三二-号 人\n120上|  | 人 LN 人\nNA AN5S0_\n20上、 Ni 700-一70一一一-一           ，\n             0    S0   100   1S0   200\nIm\n，                (8) 上=120min\n图 D. 0. 3-6 ”截面宽度 六为 400mm 的矩形截面在标准升温\n条件下的截面温度场曲线〈二)\n7 截面宽度交大于 400mm，受火侧面高度大于 200mm 的\n情况下，可按本标准图 D. 0. 3-6 推断温度值，但需把对称轴边上\n的数值重复外推，直至所研究的宽度为止。\n 注, 1 图D.0.3-1一图 D.0.3-6 中给出受火侧面高度 200mm 范围内\n对称轴一侧的温度场;\n2 图中温度值是边长 20mm 的正方形中心处的温度 〈C)，z为当量\n标准升温时间 (min) ，确定界面温度时应包括构件表面抹灰厚度 mm)。\n。 52 。                   四\n附录刁 常见可燃物发生受燃情况下\n当量标准升温时间的确定",
+      "clean_text": "D.0.3 三面受火梁或四面受火柱混凝土矩形截面构件截面历经\n的最高温度场,可按下列规定执行:\n1 截面宽度 2. 为 200mm 的徐形截面历经的最高温度场,\n可按标准升温条件下的截面温度场曲线 〈图 D. 0. 3-1) 进行\n@ 39 @\n200     ,    |    ,    ,        200     ,    ,    ,\n-ww  1 WOD  1    4            oo  公   全   1  2          .\n己|刀| 己|    |           己|己|王 | 己:\n180 上十-十-二-十--忆-十寺本     180 上十-十二上-十--计-二十-二-\n欠|宇| 羡|纪|    |              己| 站| 叫    |\n己|己| 马|己    |              2 己| 己    |\n由   |           办|全|全1 |\n己|己二己 |   |         己|己|己 下 吕\no | 全      |   |            |由 也   1\n名|有| 总  |   |           | 号|   己   |\n100 上十-二计-上AR    和 100 上上-二-村让AS\n    |    |              了|    |\n80 上二二AN-200      30 上二\n~     1                 Co   : 个         ,\n3 \\吕 N3oo             ss 13 和 2、\n办1   Sn |             IO\n己 下马、 |    “00-_                 1    | “0O、\n40 上上沁ATANN    40 上-AAS CT _\n    1500-                  > |     7200\n600-        KKO0_  一600 -\n20 上-AN 700     20 上-Sr\n1     0          ,     | 0一 一\n0 20 40 .60 80 100       0 20 40 60 80 100\nIm                          In\n(a) 大=60min                                   (b) 上=70min\n200    ,         200\n全     1    风    1             冯 | 了全   愉    站\n| |二|和| 生,            = 2 2 2\n180   -二-和 -二 __-        180 上HH--十-- 和 下 人\n|   由;    内            妆 | 人   内  内\n   己 | 己    | 己、            S和| 己| 己   | 己\n120 下-村-十二-NA       120 上-十-十-二-村人AN\n   100 上下-二-卡-十-3    100 |目-十-寺-十--汪>\n80 上-十-二   :80上|-寺-二-飞-A\n己   仆   ;    四   妆| 己   2\n   2 \\、: 2 300~            = SN AQ\n700\n20 Ne一  ,.    20 NS一一\n9    1                    7    :\n,| 人 一                ?0 0-\n0 , 20 40 60 80 100      do 0 4060 80 10\nInpna  ,                        Im\n(c)t=80min                                                 (d) 上=90min\n图 D. 0. 3-1 和截面宽度 %.为 200mm 的气形截面在标准升温\n条件下的截面温度场曲线 〈一)\n。40 。\n200         1   200\n180 上-于填-于-和180 |二于了\n\\   全    t    上           \\e  |   1    1\n60  人 -十飞---- 0      60   竣则和 二 ----- -rr\nOo :      1 CN    :      1      1\n    -700-\n20 | -SS 700二一    20 上-Cg\nNo 800- 07  0\n1 70一000:              ,    !\n0    一一一     0\n0   20   40   60   80 100     0   20 .40   60   80 100\nmm                        mm .\n(e) 上=100min                                               (上=110min\n200 [ET AT\n140 上二-二 AN\n     | ,   -700 -\n00   20   40   60   80 100\nmm\n(g) 上=120min\n”图D.0.3-1 截面宽度 &%为 200mm 的矩形截面在标准升温\n条件下的截面温度场曲线 〈二)\n。41 。\n忌  《区    、          |           一>\n2 和截面宽度 六为 240mm 的矩形截面历经的最高温度场,可\n按标准升温条件下的截面温度场曲线 〈图 D. 0. 3-2) 进行推断。\n200         一一一一         20mrTnprorrr\n180 上 马| 呈. 国二二   180 上上. -号 |\n160 |号十十十-吕- -| 本     160 上.刀二|-: -| |\n140 上十量|二二一下 ao上HH二- 人\n120 上二-兄直二-有--    120 上上- 受十-二-和 各\n   中 100 上号十二-二-号-和 本    中 100 上上 刀二十-是号一NS\n80 上-十己马-NSS       80 上十-二  SN和 和\nVAN 220          aa AN NO\n60上上上号NAN     60 上上-上 己.- 人 二\n4 80一,          wo\n|        6         四   |\n100一2040一60 8 TO    0 20 40 .60 80 100 120\nIn                    Ia\n(a) 上=60min                   (b) 上=70min\n200   |     200   |   ;   ,\n180 |. -|  180 上-- 着才大让 有\n上|全上     |   |          |全人   |\n160 上-马目受--马-- 本  160 到呈| 半 | 名\n140 上-|-寺- 二   140 上上-二十-填--二-上\n120 上-二-号二二呈AN 1120上-二号直--- SR\n和 100 上 号十-号二-号-ASS 100  -多 号 NA\n40 人-sd 700一00、 Sr   40[LINNANNNR\n|   一   |            S00700   600_\n0 0  |  |  |\n0 20 40 .60 8 10120 00一20 有 60 8 1007120\n,                   Im\n(c) k=80min                    (d)上=90min\n图 D. 0. 3-2 ”和截面宽度 &为 240mm 的矩形截面在标准升温\n         条件下的截面温度场曲线 〈一)\n要 42 [\n     200           -TI       200     |\n180 恒| 晤|证-量。晤 | 。 aao 上十量|时寺二一二\n只        |   |   |            乌| 仑:        加\n160有-纪| 呈|-吾- 本   160  号|全二\n140 | | 二 加风 -4 -4 罗      140   马 上-EL 县-4\noo |;    公    |               包     |     |     [\n上100 |多纪 二NANL_  让 100 ||-: 上语 SN 和 <\n              1    |   权\n80呈二上有-、 EN      so 上| NU、\n600、 500.           2NWNWO\nNU    20 上\n\"0 20 和 0080 100120     0 2 40 0 80 100 120\n(e) 上=100min                                                         人二110min\n160 上|-马: |\n120 上4 -:呈. 己:洁- -二 己 -3 4 办\n|全了史  woo、\n80 上二一上 和  <\n60 上.--必之- AN\n音 |,    |   600、_\n0     1    3    7\n0  20 ”40  60 80 100 120\nmm\n(g)上=120min\n“图 D. 0. 3-2 截面宽度双为 240mm 的矩形截面在标准升温\n     条件下的截面温度场曲线 〈二)\n。43 。\n3 ”截面宽度尺为 280mm 的矩形截面历经的最高温度场,可\n一 vv   忆                  局                              Y  A一十个- |\n按标准升温条件下的截面温度场曲线 〈图 D. 0. 3-3) 进行推其。\n200      -一一一     200\n140上下十于二NU40H| ET下秆-| L\n120上|下|二AN oh二- NA\n| 呈    AS       2AWNW YY\n| 0\n“站吉  3 二NU    PT  AS 0\n由上Ni | 人300    乙   0\n色,  人0   让   Li- 60\n2人AU AR一60二一-一    NREC 000T\nSR人 AN 00\n2D_、 800一一一     0至 | 0\n\"0 2 0 6 8 100120 1    0 20 40 60 80 100 120 140\nIn                      Im\n(a) te=60min                    (b) te=70min\n册目目 本   | 2 3   二   1\n140由-|和和   140肌二.嘿嘿\n|  |   二   | 00      |   |\n120上十闲二120直妥十填-一上NN\n册 于趟未飞所二 站 一    呈00 | 全 人\n   “| -十- 民 NS        50于-\nCC  0         NO Un\n20H 700    20|[-AUs 一700-\n所“人一一500        人80一一一\n0 ,      0      -900- 一?00一一\n0 20 40 60 80 100 120 140   0 20 40 60 80 100 120 140\nIm                     mm\n(c)te。=80min                       (dt =90min\n图 D. 0. 3-3 ”截面宽度 %.为 280mm 的矩形截面在标准升温\n条件下的截面温度场曲线 〈一)\n者 44 二\n200\n180|相|二二       SS\n140上-十十十- AGE 14oH寺下\n120|片-十-寺十一生120[末|\nNA         IANA on\noO 0   60|二二AAS\nsa Na      3有 \\ oo\n40[TXANTAR    40|-愉AN\n300-   ao\n0L_ 1 2一-一      0L_ 一\n0 20 40 60 80 100 120 140 0 2 40 60 80 100 120140\ntm                    In\n(e) 上=100min                       ( #=110min\n200   站     一一一一\n   1  忆  1\nsl| |    号\n3 31 AN\n120 了二二二 本二\nDR |   |   N   1\n虽100上-下所AN\n尼 二  1  必AR   1\nNA 00\n60上上-人\n2 co\n40| -AT\n个一-700.\n一 900一 一\n0 20 40 60 80 100 120 140\n.        Imm\n                       (2g) 大=120min   .\n图 D. 0. 3-3 ”截面宽度 久为 280mnm 的矩形截面在标准升温\n条件下的截面温度场曲线 〈二)\n。 45 。\n4 截面宽度尺为 320mm 的抢形截面历经的最高温度场,可\n一 VP             尽   局  A必一  了\n按标准升温条件下的截面温度场曲线 〈图 D. 0. 3-4) 进行推膝。\n200\n        200\n180 上-王十后二        |由\n用|人| 二| 号 ;2  PS\n140上|二十十- -二 40H二| -|\n120上十十二十下一三于过一二120上平上量-中且Ne\n引| 3 吕 及     引吧| 衬\\、\n    UDP :      !                        N\n6了AAS 0   60 3s12N2Na0\n2         攻  总 SU\n40 上上-全 0   10L2 AU 400-一一\nANZ700 一600一一        G     0一一-600\n0      +一一-800一一     -800一一\n0    40     80    120    160 00    40    80    120 160\nIan                          II\n(a) 大=60min                       (b) 大=70min\n180有4 2 2l2    |          |\n办|们|全| 局       180上二于让衬二-二一本\nSBE|己     号|呈| |\n| 于TFT  国汪          160| 弛|呈呈|呈\n内      凡基         140呈-十二十二\n时 8 号1 包   4\nsssalsA\\    回国相世短\n虽100[ 于-人一 NS    呈100|| 呈| 二-县-、 CASCC一\n.| 它  它    1 On、            |全、     |     :\n| 工NiI2_7OL 全一   有EAIEAN\n本                 让00\n用医Am       己 多 NN 一\nARC      4由500\n区 00   |\n20heNsr一700-一一一    20[A RE700 0\n四800一一一一300             包、有0一一一一00\n0      一     0    ~ oo00L\n0    40    80    120   160     0    40    80    120   160\n(c) 大=80maln                         (d) 大=90min\n图 D. 0. 3-4 ”截面宽度 关为 320mm 的矩形截面在标准升温\n条件下的截面温度场曲线〈一)\n。 460 。\n200       ,          200       5\nv  ch    WUD |       ]                                 1\n司作和人二                2 己\\,包\n| |了| 吕人SN     120||才于二下一人ANN\n上目自   \\、 如       吧| 有   NE全2\n80|十二AN    2一人人一一\n,       攻/     |                 刀\\    0\n60 中 AAS | 6有 CT   _\ng\\ Se    名2 \\ 人oo\n       -600_                    2    |       -600\n1   0一 000      -一;90一\n0              40              80            120         160               0              40              80            120          160\nIf    -                           In\n(e) 1te=100min                     (te=110min\n200\n己|    它       ,    己\n乙己 |     忆       |    20\n 100上宁下上 所 f 和 SN es\n       So\n             80寺二- 忆 全 本\n己     0\n40[站An LS\nCD   i       |\n     1       | 900:\n0      40      80     120     160\nIm\n(8) !。=120min\n图 D. 0. 3-4 截面宽度 %.为 320mm 的矩形截面在标准升温\n条件下的截面温度场曲线〈二)\n全 47 生\n      本     >                                三\n$ 截面宽度 为 360mnm 的矩形截面历经的最高温度场,可\n按标准升温条件下的截面温度场曲线 〈图 D, 0. 3-5) 进行推源。\n                                 200     |    ,\n200---            2\n党| |    | 局    |        180F王十|寺直人\n180呈-二           己|包| 它      |\n| 它”   |          己| 王 | 己   |   |   |\n2全| 己|      |          160上十 二 和\n160H 下时寺|         |呈|己 |    ;\n了| | 电   |   |           己| 二| 己 |   |   |\n宅| | |    |    2        120F守下站-\n愉    二     人     |                    己   4    2\n虽100 | 呈| 呈. SN   虽o0   下 人   本\n芝|     1     1              己    |    |\n8o[|_ | 己\\ 人 局 _    80 [证CA Lo一\n60[怀- NT         No    | 一 300\n20     \\、J人-60035000        20    600\n5一70一               500- 一800   一-\n0                   1              0              1         |\n0 30 60 90 120 150 180     0 30 60 90 120 150 180\ninim                               Im\n(a) 大 =60min                        (b) # =70min\n乙| |         |\n140| | 号| 己 有 140[和|. |\n中100 上|吓人 加 -.」 =100|十二二一 攻 cs\n忆Nt       中       2 2 NAN <00-\n80上十- 下上下200 80[广FT SR\n2            SN NToo-\n60上|十怀A-、 SS    60站TS\n40[ Sa 40人00一\n     001               ;    “600\n00一一600一         20[ 700 -700C\n20 AN 国 00-_  EN人人本有二9      ee AAA  rm    , as\nmm一-800空800         几    80一一500\n0      1     ,     了     )                           -\n0 30 6 90 10 10 10 0 30 60 9 120 150 184\nIm                               nm\n(c) 上= 80min                       “(d) A =90min\n图 D. 0. 3-5 ”截面宽度 六为 360mm 的矩形截面在标准升温\n条件下的截面温度场曲线 〈一)\n。48 。\n200 到    200 相   下一\n180H介二 二        180[ 二 加 --- 下 ee\n-~    ~ 1 Cn     1          4                吕               3     :\n宝安   |     它    |             己| 它   己     己\n1十 全] 二  己   |    2  妈| 外馈|   |   |\n140-示十 本    140H二十- 一二-0\n中o0 -|. Re: Cs   虽100 酸 二 LN se\n仑   乌  |    |    <         2  尼:    200\n己|   |   |  00      己| 1   ,   MD   |\n60上-上SCSS4010     60上ES\n    ;              Oo  7)    ;\n    00_;, 600           2    一600\n20| 500. 700=-70Q       201 NI00 -一一一\n      0    |    ;    |    |        0    ~ 900    |\n0 30 .60 90 4120 150 180    0 30 .60 90 120 150 180\nmm                        mm\n(e) 上=100min                      人 上=110min\n200    和\n交        |     一\no | 安  卫   忆  |\n160上二十于-十一下-一\n己| 包 1 包|   OO\n四                      140上十十直下\n120半二-二\n80HF直TAO一\n中NAo\n  和  -600一\n20上-一cg -00一一一一一一\noo 0 一一一一500一\n0     | 0一900一一    |\n:0 30 .60 9%0 120 1 180\nIm\n(2 大=120min\n图 D. 0. 3-5 ”截面宽度 %为 360mm 的矩形截面在标准升温\n条件下的截面温度场曲线〈二)\n要 49 [\n6 截面宽度 六为 400mm 的和矩形截面历经的最高温度场,可\n一 Vs    忆                  六            A                   YY  _A一  |\n按标准升温条件下的截面温度场曲线 〈图 D. 0. 3-6) 进行推断。\n2mTTTT 站       200r一rr一一\n18叶-|二马十二号 180HH -训- 二\na引       机而珊遇二晤机关风再       2   |\n120  | 二 己名 名-有| Do有-号\n80 -吉2. RS  S 80 -马| 号 CNAC\n40|飞PS400一沾400F一二-一    40 AAASS00Oad400 =\n0      30      100     150 20 “0      50      100     150 200\nIn                                mm\n(a) kt=60min                         (b) 上=70min\n200        -一本一       200FTTr       rm\n180|-十|号革叱-填呈-180H寺十十- SN ee\n140[一人号- 二 人   140 刍全| | 沁- 机\n| |全也PITO             lw\nallwNANN             | 吕3oo oo ,\n80人-2 名- CSCTe00二-200一  上 80上-十- 二 Co\n60 上 RNNSOTR      60| 二受人心 SN 0一\nNANU 人400 400               N\\\\500., ”00- 一一\n20[NS700-一一一 700   20 00   700\n|            -800一一800\n0      30      100     150 200    50      50      100     150 200\nIm                                mm\n(9 c 80min                          (d) k=90min\n图 D. 0. 3-6 ”截面宽度 %为 400mm 的抑形截面在标准升温\n条件下的截面温度场曲线 〈一)\n委 50 全\n160 呈 号| 机      160 号品十王-马NS\n140H-二- 怪 本各下二于于仆生生和汪汪生生和         140上十号六号-一 ES\n中00 介必Na 本     100FPOTAAAGC  ] 500\nNUNAN_Yo aolgsANN和NO _\n8oH |全、 AD     80 STATS 100\nNU 400    NU 个-50\n20|NU 00700-一-0一      20[a 0\n0 下一一一一一一      0    50   100   150 200\n0   S0   100   1S0  200            mm     .\nfm\n(e) 上=100min                                 (人 上=110min\n200六[TTTT    TV\n160上-上三二-号 人\n120上|  | 人 LN 人\nNA AN5S0_\n20上、 Ni 700-一70一一一-一           ,\n             0    S0   100   1S0   200\nIm\n,                (8) 上=120min\n图 D. 0. 3-6 ”截面宽度 六为 400mm 的矩形截面在标准升温\n条件下的截面温度场曲线〈二)\n7 截面宽度交大于 400mm,受火侧面高度大于 200mm 的\n情况下,可按本标准图 D. 0. 3-6 推断温度值,但需把对称轴边上\n的数值重复外推,直至所研究的宽度为止。\n 注, 1 图D.0.3-1一图 D.0.3-6 中给出受火侧面高度 200mm 范围内\n对称轴一侧的温度场;\n2 图中温度值是边长 20mm 的正方形中心处的温度 〈C),z为当量\n标准升温时间 (min) ,确定界面温度时应包括构件表面抹灰厚度 mm)。\n。 52 。                   四\n附录刁 常见可燃物发生受燃情况下\n当量标准升温时间的确定",
+      "text_sha256": "77209177dc091e747566731d9d0c26eede65d13541528af384b1da8536bfe750",
+      "page_from": 49,
+      "page_to": 63,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 49,
+          "bbox": null
+        },
+        {
+          "page": 50,
+          "bbox": null
+        },
+        {
+          "page": 51,
+          "bbox": null
+        },
+        {
+          "page": 52,
+          "bbox": null
+        },
+        {
+          "page": 53,
+          "bbox": null
+        },
+        {
+          "page": 54,
+          "bbox": null
+        },
+        {
+          "page": 55,
+          "bbox": null
+        },
+        {
+          "page": 56,
+          "bbox": null
+        },
+        {
+          "page": 57,
+          "bbox": null
+        },
+        {
+          "page": 58,
+          "bbox": null
+        },
+        {
+          "page": 59,
+          "bbox": null
+        },
+        {
+          "page": 60,
+          "bbox": null
+        },
+        {
+          "page": 61,
+          "bbox": null
+        },
+        {
+          "page": 62,
+          "bbox": null
+        },
+        {
+          "page": 63,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "E.0.1",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录D",
+      "heading": "调查确定着火房间烧掉的可燃物的种类和数量后,可按",
+      "raw_text": "E. 0.1 调查确定着火房间烧掉的可燃物的种类和数量后，可按\n下式计算室内实耗可燃物总热值 (Q):\nQ王过Mi万。                    (E. 0. 1)\n式中:，M:一一实际烧掉的第 ; 种可燃物质量 (kg);\n瑟。一一第 ; 种可燃物的燃烧热值 C(MJ/kg)，按表上.0.1\n取值。\n表了.0.1 可燃物的燃烧热值 (MJ/kg)\n全 | 3 | 合世机 | 18 | 。 素所本 | 23 |\n、                            e。 D3 。",
+      "clean_text": "E. 0.1 调查确定着火房间烧掉的可燃物的种类和数量后,可按\n下式计算室内实耗可燃物总热值 (Q):\nQ王过Mi万。                    (E. 0. 1)\n式中:,M:一一实际烧掉的第 ; 种可燃物质量 (kg);\n瑟。一一第 ; 种可燃物的燃烧热值 C(MJ/kg),按表上.0.1\n取值。\n表了.0.1 可燃物的燃烧热值 (MJ/kg)\n全 | 3 | 合世机 | 18 | 。 素所本 | 23 |\n、                            e。 D3 。",
+      "text_sha256": "01f03cd0e3a8fef98c2395c34b33ed3d33b0af552ffdc6db99990f4a7f24d3a8",
+      "page_from": 63,
+      "page_to": 63,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 63,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "E.0.2",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录D",
+      "heading": "房间火灾荷载密度可按下式计算",
+      "raw_text": "E. 0.2 房间火灾荷载密度可按下式计算\n四            drT 一 如            (CE. 0. 2)\n式中: ar 一一房间火灾荷载密度 〈(MJ/nm2 ) ;\nAr 一一房间所有内表面积 〈包括通风口) (m2 ) 。",
+      "clean_text": "E. 0.2 房间火灾荷载密度可按下式计算\n四            drT 一 如            (CE. 0. 2)\n式中: ar 一一房间火灾荷载密度 〈(MJ/nm2 ) ;\nAr 一一房间所有内表面积 〈包括通风口) (m2 ) 。",
+      "text_sha256": "6208646286b78fe924b7db25047d7bb2cedf5471a098ec5a306f51587fc68259",
+      "page_from": 64,
+      "page_to": 64,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 64,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "E.0.3",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录D",
+      "heading": "房间的通风系数可按下式计算",
+      "raw_text": "E.0.3 房间的通风系数可按下式计算\nFF一0.53人人         CE. 0.3)\n式中: 下一一计算房间的通风系数 (ml ) ;\n4,一一房间通风口面积 〈m2 ) ;\n瑟,一一通风口高度 (my) 。\n了ER.0.4 稼见可燃物发生又燃情况下的当量标准升温时间可按表\nER. 0. 4 确定。\n表了.0.4 当量标准升温时间 上(min)\nEAIESECEESOCC\nEEC 回国回四本\nETIEIIEIETEEE辐国加四加\nETE固回回四回回面\nEECTEIEIEIEIEIOIOEGIO\nRE回国困加四四站\nEECOEICIEIEICIEIEIGIEI\nET 困回国丁四\n。54 。\n续表. 0. 4\nISSNEESSESEESSE\n国生轿国天本国下加百\nEECOIIEIEII辐回回面盏\n国王加ETE国回国加四加加\n国王3因四四四国四加于加回回\nETIEIOEGE国国四四四加\n加到30国国加II故国本四四四可\nETETIE辐回回四加\n四面面王四固古本四加\nEN四加回回四四\n国正国困四轩四四面加\nET辐加国四四四加\n国有2国国国国四四四加四区可\n天国四大国王王加回回\n天四国古国四王四加加加\n一\n一\n0 闫辣面王硬四硬因加\n有四国国加\n症状关四国四因四男四四\n有国王国王辐四\nPERIIEIEIEIEGIOIOIGIIEIGEII\n。55 。\n附录下”火灾后混凝土材料的微观分析",
+      "clean_text": "E.0.3 房间的通风系数可按下式计算\nFF一0.53人人         CE. 0.3)\n式中: 下一一计算房间的通风系数 (ml ) ;\n4,一一房间通风口面积 〈m2 ) ;\n瑟,一一通风口高度 (my) 。\n了ER.0.4 稼见可燃物发生又燃情况下的当量标准升温时间可按表\nER. 0. 4 确定。\n表了.0.4 当量标准升温时间 上(min)\nEAIESECEESOCC\nEEC 回国回四本\nETIEIIEIETEEE辐国加四加\nETE固回回四回回面\nEECTEIEIEIEIEIOIOEGIO\nRE回国困加四四站\nEECOEICIEIEICIEIEIGIEI\nET 困回国丁四\n。54 。\n续表. 0. 4\nISSNEESSESEESSE\n国生轿国天本国下加百\nEECOIIEIEII辐回回面盏\n国王加ETE国回国加四加加\n国王3因四四四国四加于加回回\nETIEIOEGE国国四四四加\n加到30国国加II故国本四四四可\nETETIE辐回回四加\n四面面王四固古本四加\nEN四加回回四四\n国正国困四轩四四面加\nET辐加国四四四加\n国有2国国国国四四四加四区可\n天国四大国王王加回回\n天四国古国四王四加加加\n一\n一\n0 闫辣面王硬四硬因加\n有四国国加\n症状关四国四因四男四四\n有国王国王辐四\nPERIIEIEIEIEGIOIOIGIIEIGEII\n。55 。\n附录下”火灾后混凝土材料的微观分析",
+      "text_sha256": "4c69f6170ee9c503c9f71826c71ab6b407c15c9f215e559cb275950b5a40d525",
+      "page_from": 64,
+      "page_to": 66,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 64,
+          "bbox": null
+        },
+        {
+          "page": 65,
+          "bbox": null
+        },
+        {
+          "page": 66,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "F.0.1",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录D",
+      "heading": "火灾后混凝土结构构件截面内部的历经最高温度可根据",
+      "raw_text": "F. 0.1 火灾后混凝土结构构件截面内部的历经最高温度可根据\n火灾后混凝土材料X衍射的特征温度确定，按表 下. 0. 1 推定。\n      表忆0.1 X衍射分析\n           水化物基本正常\n水泥水化产物水化铝酸三钙脱水 “CA(aq) ->CIATnH2O\n水泥水化产物氢氧化钙脱水   Ca(OH)>一CaO十HzO        580\n或砂石中 w石英发生变相      aoSiODz一B-SiOs>                   570\n骨料中白云石分解     CaMg(COs )?一CaCOs 十MgO十CO> 个        720一740\n骨料中方解石及水泥石碳化生成物分解   CaCOs一CaO十 CO 下     900",
+      "clean_text": "F. 0.1 火灾后混凝土结构构件截面内部的历经最高温度可根据\n火灾后混凝土材料X衍射的特征温度确定,按表 下. 0. 1 推定。\n      表忆0.1 X衍射分析\n           水化物基本正常\n水泥水化产物水化铝酸三钙脱水 “CA(aq) ->CIATnH2O\n水泥水化产物氢氧化钙脱水   Ca(OH)>一CaO十HzO        580\n或砂石中 w石英发生变相      aoSiODz一B-SiOs>                   570\n骨料中白云石分解     CaMg(COs )?一CaCOs 十MgO十CO> 个        720一740\n骨料中方解石及水泥石碳化生成物分解   CaCOs一CaO十 CO 下     900",
+      "text_sha256": "1e6e978c3f9eb8e6b5b956204a21f9c80a547fc1a23aa01c87460ae8c002fb95",
+      "page_from": 66,
+      "page_to": 66,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 66,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "F.0.2",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录D",
+      "heading": "”火灾后混凝土结构构件截面内部的历经最高温度也可根",
+      "raw_text": "F. 0.2 ”火灾后混凝土结构构件截面内部的历经最高温度也可根\n据火灾后混凝土材料电镜分析结果的特征温度确定，按表 F. 0. 2\n表玉0.2 电镜分析\n混凝土各骨料物相基本完整，水泥浆体较密实，连续性好\n钙胡石分解完毕，少量水化物开始脱水，水泥浆体内部有微  0 al\n裂纹\n石英晶体完整，水泥浆体中水化产物氨氧化钙脱水，浆体开始   -0 ac\n发现酥松，但仍较紧密，连续性好，和氢氧化钙晶型缺损、有裂纹\n水泥浆体已脱水，收缩成为酥松体，氢氧化钙脱水、分解，并   0\n有少量氧化钙(CaO)生成，而吸收空气中水分产生膨胀\n。56 。\n续表下. 0. 2\n收空气中水分、内部结构破坏\n[CO\n.                                 。 5D7 。\n/>     2 时        >A二会",
+      "clean_text": "F. 0.2 ”火灾后混凝土结构构件截面内部的历经最高温度也可根\n据火灾后混凝土材料电镜分析结果的特征温度确定,按表 F. 0. 2\n表玉0.2 电镜分析\n混凝土各骨料物相基本完整,水泥浆体较密实,连续性好\n钙胡石分解完毕,少量水化物开始脱水,水泥浆体内部有微  0 al\n裂纹\n石英晶体完整,水泥浆体中水化产物氨氧化钙脱水,浆体开始   -0 ac\n发现酥松,但仍较紧密,连续性好,和氢氧化钙晶型缺损、有裂纹\n水泥浆体已脱水,收缩成为酥松体,氢氧化钙脱水、分解,并   0\n有少量氧化钙(CaO)生成,而吸收空气中水分产生膨胀\n。56 。\n续表下. 0. 2\n收空气中水分、内部结构破坏\n[CO\n.                                 。 5D7 。\n/>     2 时        >A二会",
+      "text_sha256": "ed087913ecf261fa4de1f2beadaf560b6b331054390080f452742c705e9e5221",
+      "page_from": 66,
+      "page_to": 68,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 66,
+          "bbox": null
+        },
+        {
+          "page": 67,
+          "bbox": null
+        },
+        {
+          "page": 68,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "G.0.1",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录G",
+      "heading": "普通混凝土和高强混凝土高温自然和涛水冷却后的抗压",
+      "raw_text": "G.0.1 普通混凝土和高强混凝土高温自然和涛水冷却后的抗压\n强度折减系数可按表 G. 0. 1-1 和表 G. 0. 1-2 确定。\n表 G. 0.1-1 混凝土高温自然冷却后的抗压强度折减系数\n构件表面最高温度 〈'C)     高强混凝土\nmo\nTo\nmo\nmo\nDAT oo\n注，当温度在两者之间时，采用线性插入法进行内揪。\n表 G. 0.1-2 混凝土高温浇水冷却后的抗压强度折减系数\n构件表面最高温度“〈C )\nrm oo\nmm\n注，当温度在两者之间时，采用线性插入法进行内揪。\n二 D8 二",
+      "clean_text": "G.0.1 普通混凝土和高强混凝土高温自然和涛水冷却后的抗压\n强度折减系数可按表 G. 0. 1-1 和表 G. 0. 1-2 确定。\n表 G. 0.1-1 混凝土高温自然冷却后的抗压强度折减系数\n构件表面最高温度 〈'C)     高强混凝土\nmo\nTo\nmo\nmo\nDAT oo\n注,当温度在两者之间时,采用线性插入法进行内揪。\n表 G. 0.1-2 混凝土高温浇水冷却后的抗压强度折减系数\n构件表面最高温度“〈C )\nrm oo\nmm\n注,当温度在两者之间时,采用线性插入法进行内揪。\n二 D8 二",
+      "text_sha256": "9c4b0e7507ba4483baaae37d0960faa3c50ed692925b598d368e02573e564c74",
+      "page_from": 68,
+      "page_to": 68,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 68,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "G.0.2",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录G",
+      "heading": "“HPB235 钢筋、HRB335 钢筋和 HRB400 钢筋高温冷却",
+      "raw_text": "G. 0.2 “HPB235 钢筋、HRB335 钢筋和 HRB400 钢筋高温冷却\n后的屈服强度折减系数可按表 G. 0. 2 确定。\n。 表 G.0.2 ”钢筋高温冷却后的届服强度折减系数\n一\nET\nET\n注，当温度在两者之间时，采用线性插入法进行内揪。",
+      "clean_text": "G. 0.2 “HPB235 钢筋、HRB335 钢筋和 HRB400 钢筋高温冷却\n后的屈服强度折减系数可按表 G. 0. 2 确定。\n。 表 G.0.2 ”钢筋高温冷却后的届服强度折减系数\n一\nET\nET\n注,当温度在两者之间时,采用线性插入法进行内揪。",
+      "text_sha256": "a3839601025f7552c20c430457e97b7585592f05c4147949783310ba97114df5",
+      "page_from": 69,
+      "page_to": 69,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 69,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "G.0.3",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录G",
+      "heading": "”高温自然冷却后混凝土弹性模量、钢筋与混凝土粘结强",
+      "raw_text": "G.0.3 ”高温自然冷却后混凝土弹性模量、钢筋与混凝土粘结强\n度折减系数可分别按表 G. 0. 3-1 和表 G. 0. 3-2 确定。\n表 G. 0.3-1 高温自然冷却后混凝土弹性模量折减系数\nPT |\n注，当温度在两者之间时，采用线性插入法进行内搬。\n.59 。\n表 G. 0.3-2 高温自然冷却后混凝土与钢筋粘结强度折减系数\n构件表面最高      HRB400 钢筋\nEEC\n生生民生和\nEEC\nEEC和于工生\n注，当温度在两者之间时，采用线性插入法进行内插。",
+      "clean_text": "G.0.3 ”高温自然冷却后混凝土弹性模量、钢筋与混凝土粘结强\n度折减系数可分别按表 G. 0. 3-1 和表 G. 0. 3-2 确定。\n表 G. 0.3-1 高温自然冷却后混凝土弹性模量折减系数\nPT |\n注,当温度在两者之间时,采用线性插入法进行内搬。\n.59 。\n表 G. 0.3-2 高温自然冷却后混凝土与钢筋粘结强度折减系数\n构件表面最高      HRB400 钢筋\nEEC\n生生民生和\nEEC\nEEC和于工生\n注,当温度在两者之间时,采用线性插入法进行内插。",
+      "text_sha256": "4ef0d5c6cc6f1d3ee14a39b1592da115a8ccacc68aa28b5056ebfbc43e885bdc",
+      "page_from": 69,
+      "page_to": 70,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 69,
+          "bbox": null
+        },
+        {
+          "page": 70,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "G.0.4",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录G",
+      "heading": "火灾后预应力钢绞线剩余应力 cx。 可采用钢绞线偏轴应",
+      "raw_text": "G. 0.4 火灾后预应力钢绞线剩余应力 cx。 可采用钢绞线偏轴应\n变放松法测量。对火灾后预应力钢绞线，剔除钢绞线周边混凝\n土，驱露出 1 根钢绞线，将应变片沿外表面钢丝方向粘贴。切断\n粘贴应变片的钢绞线，钢绞线释放应力，测量其偏轴应变绝对值\ns ，s' 乘以1.1，转化为轴向应变绝对值 s。火灾后预应力钢丝、\n钢绞线弹性模量 已 与常温相同，则 c。 可按下式计算\nou 一忆e一1.1PEie'              (G. 0.4)\n式中: cx 一一火灾后预应力钢绞线剩余应力;\ns 一一钢绞线偏轴应变绝对值;\ns 一一轴向应变绝对值;\n顾, 一一常温下预应力钢丝、钢绞线弹性模量，按现行国\n家标准《混凝土结构设计规范》GB 50010 的有关\n规定取值。",
+      "clean_text": "G. 0.4 火灾后预应力钢绞线剩余应力 cx。 可采用钢绞线偏轴应\n变放松法测量。对火灾后预应力钢绞线,剔除钢绞线周边混凝\n土,驱露出 1 根钢绞线,将应变片沿外表面钢丝方向粘贴。切断\n粘贴应变片的钢绞线,钢绞线释放应力,测量其偏轴应变绝对值\ns ,s' 乘以1.1,转化为轴向应变绝对值 s。火灾后预应力钢丝、\n钢绞线弹性模量 已 与常温相同,则 c。 可按下式计算\nou 一忆e一1.1PEie'              (G. 0.4)\n式中: cx 一一火灾后预应力钢绞线剩余应力;\ns 一一钢绞线偏轴应变绝对值;\ns 一一轴向应变绝对值;\n顾, 一一常温下预应力钢丝、钢绞线弹性模量,按现行国\n家标准《混凝土结构设计规范》GB 50010 的有关\n规定取值。",
+      "text_sha256": "697526c3940ac0e8fdac08629467335a9760fe57897e8ddf131236f06b186a35",
+      "page_from": 70,
+      "page_to": 70,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 70,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "G.0.5",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录G",
+      "heading": "1570 级、1720 级、1860 级、1920 级预应力钢丝、钢人",
+      "raw_text": "G.0.5 1570 级、1720 级、1860 级、1920 级预应力钢丝、钢人\n线高温后的强度折减系数可按表 G. 0. 5 确定。\n    ee 60 e\n表 G.0.5 高温后预应力钢丝、钢绞线强度折减系数\nET\n。 01 。\n附录 百 火灾后钢结构钢材、高强度\n螺栓及焊颖的力学性能",
+      "clean_text": "G.0.5 1570 级、1720 级、1860 级、1920 级预应力钢丝、钢人\n线高温后的强度折减系数可按表 G. 0. 5 确定。\n    ee 60 e\n表 G.0.5 高温后预应力钢丝、钢绞线强度折减系数\nET\n。 01 。\n附录 百 火灾后钢结构钢材、高强度\n螺栓及焊颖的力学性能",
+      "text_sha256": "80d8e7218244254622faa7f009ab73369595a680961280dfc02f6a19e9d4e87b",
+      "page_from": 70,
+      "page_to": 72,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 70,
+          "bbox": null
+        },
+        {
+          "page": 71,
+          "bbox": null
+        },
+        {
+          "page": 72,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "H.0.1",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录G",
+      "heading": "结构钢高温冷却后的屈服强度折减系数可按表 H.0.1",
+      "raw_text": "H.0.1 结构钢高温冷却后的屈服强度折减系数可按表 H.0.1\n确定。\n       表 H.0.1 结构钢高温冷却后的屈服强度折减系数\nDC\n|\n|\n|\n0",
+      "clean_text": "H.0.1 结构钢高温冷却后的屈服强度折减系数可按表 H.0.1\n确定。\n       表 H.0.1 结构钢高温冷却后的屈服强度折减系数\nDC\n|\n|\n|\n0",
+      "text_sha256": "2c97b0a9d7cc08d971996f8129dfeeaad9840480bb0a639b67429ddb96f5b9e0",
+      "page_from": 72,
+      "page_to": 72,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 72,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "H.0.2",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录G",
+      "heading": "高强度螺栓高温冷却后的屈服强度折减系数可按表",
+      "raw_text": "H.0.2 高强度螺栓高温冷却后的屈服强度折减系数可按表\nHH. 0. 2 确定。\n表了.0.2 高强度螺栓高温冷却后的屈服强度折减系数\n。62 。\n续表 H. 0. 2\nEX",
+      "clean_text": "H.0.2 高强度螺栓高温冷却后的屈服强度折减系数可按表\nHH. 0. 2 确定。\n表了.0.2 高强度螺栓高温冷却后的屈服强度折减系数\n。62 。\n续表 H. 0. 2\nEX",
+      "text_sha256": "327d106159892100fd568a60f1cd497a3a6f7fa40b91d4c80b6305c72570600a",
+      "page_from": 72,
+      "page_to": 73,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 72,
+          "bbox": null
+        },
+        {
+          "page": 73,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "H.0.3",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录G",
+      "heading": "”对接焊颖、正面角焊颖、侧面角焊缝高温冷却后的强度",
+      "raw_text": "H. 0.3 ”对接焊颖、正面角焊颖、侧面角焊缝高温冷却后的强度\n折减系数可按表 五. 0. 3 确定。\n             表 H.0.3 焊缝高温冷却后的强度折减系数\n加\n症2\nRE二加汪7生各\nET\n 下0.4 高温冷却后高强度螺栓的预拉力可按下式计算:\nPT 一 ApPu                   (H. 0. 4)\n式中: Pr 一一高温冷却后高强度螺栓的预拉力;\n。 03 。\nPu 一一常温下高强度螺栓的预拉力，按现行国家标准\n《钢结构设计标准》GB 50017 的有关规定取值;\nAp 一一折减系数，按表 H. 0.4 确定。\n表H.0.4 高温冷却后高强度螺栓预拉力的折减系数\nDR\nem\n。64 。\n附录本 火灾后砌体强度及承载\n能力的计算方法\n本0.1 火灾后砖砌体抗压强度平均值可按下式计算:\n请一丰(Cu万)\"(1十0.07Coe 记)R2    (J. 0. 1)\n式中: 广 一一火灾后无筋砖砌体抗压强度平均值;\n广 一一常温下砖抗压强度平均值;\n户 一一常温下砂浆抗压强度平均值;\na 一一与砂浆强度有关的计算参数;\nAi 一一不同类型彻体的块体形状、尺寸、杰筑方法等因\n素的影响系数;\n&az 一一砂浆强度不同对磺体抗压强度的影响系数;\nCu 一一火灾后砖抗压强度折减系数，根据实测值或墙体，\n表面受火温度按表 J. 0. 1-1 推定;\nCe 一一火灾后砂浆抗压强度折减系数，根据实测值或砂\n浆内部受火温度按表 本. 0. 1-2 推定。\n对于烧结普通砖、烧结多孔砖、茸压灰砂砖、蒸压粉煤灰\n砖, we一0.5, Ai 一0.78, 当户<<1MPa 时，久一0.6十0.4户，其\n他情况为 1; 其他类型的砌体，人参数按现行国家标准《砌体结构\n设计规范》GB 50003 的有关规定取值。\n表丁0.1-1 火灾后 240mm 砖砌体中砂浆和黏土红砖抗压强度折减系数\n。 65 。\n                           续表本. 0. 1-1\n注: 表中的温度指受火构件表面最高温度。\n表汪0.12 砂浆受火作用后的强度折减系数\n加本CT有2有有\nES\n加2二加天生\n人\nCo\n注: 1 中间可以插值，浇水冷却情况，表中系数宜乘 0. 83 的折减系数;\n2 ”表中的温度指受火砂浆内部温度。",
+      "clean_text": "H. 0.3 ”对接焊颖、正面角焊颖、侧面角焊缝高温冷却后的强度\n折减系数可按表 五. 0. 3 确定。\n             表 H.0.3 焊缝高温冷却后的强度折减系数\n加\n症2\nRE二加汪7生各\nET\n 下0.4 高温冷却后高强度螺栓的预拉力可按下式计算:\nPT 一 ApPu                   (H. 0. 4)\n式中: Pr 一一高温冷却后高强度螺栓的预拉力;\n。 03 。\nPu 一一常温下高强度螺栓的预拉力,按现行国家标准\n《钢结构设计标准》GB 50017 的有关规定取值;\nAp 一一折减系数,按表 H. 0.4 确定。\n表H.0.4 高温冷却后高强度螺栓预拉力的折减系数\nDR\nem\n。64 。\n附录本 火灾后砌体强度及承载\n能力的计算方法\n本0.1 火灾后砖砌体抗压强度平均值可按下式计算:\n请一丰(Cu万)\"(1十0.07Coe 记)R2    (J. 0. 1)\n式中: 广 一一火灾后无筋砖砌体抗压强度平均值;\n广 一一常温下砖抗压强度平均值;\n户 一一常温下砂浆抗压强度平均值;\na 一一与砂浆强度有关的计算参数;\nAi 一一不同类型彻体的块体形状、尺寸、杰筑方法等因\n素的影响系数;\n&az 一一砂浆强度不同对磺体抗压强度的影响系数;\nCu 一一火灾后砖抗压强度折减系数,根据实测值或墙体,\n表面受火温度按表 J. 0. 1-1 推定;\nCe 一一火灾后砂浆抗压强度折减系数,根据实测值或砂\n浆内部受火温度按表 本. 0. 1-2 推定。\n对于烧结普通砖、烧结多孔砖、茸压灰砂砖、蒸压粉煤灰\n砖, we一0.5, Ai 一0.78, 当户<<1MPa 时,久一0.6十0.4户,其\n他情况为 1; 其他类型的砌体,人参数按现行国家标准《砌体结构\n设计规范》GB 50003 的有关规定取值。\n表丁0.1-1 火灾后 240mm 砖砌体中砂浆和黏土红砖抗压强度折减系数\n。 65 。\n                           续表本. 0. 1-1\n注: 表中的温度指受火构件表面最高温度。\n表汪0.12 砂浆受火作用后的强度折减系数\n加本CT有2有有\nES\n加2二加天生\n人\nCo\n注: 1 中间可以插值,浇水冷却情况,表中系数宜乘 0. 83 的折减系数;\n2 ”表中的温度指受火砂浆内部温度。",
+      "text_sha256": "72d260d35fda3d6cd7f952a92e1b6f597498e35df7da951f6d265fe98315da53",
+      "page_from": 73,
+      "page_to": 76,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 73,
+          "bbox": null
+        },
+        {
+          "page": 74,
+          "bbox": null
+        },
+        {
+          "page": 75,
+          "bbox": null
+        },
+        {
+          "page": 76,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "J.0.2",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录G",
+      "heading": "火灾后砖砌体结构抗压强度设计值可按下式计算",
+      "raw_text": "J.0.2 火灾后砖砌体结构抗压强度设计值可按下式计算\n广一0.45广               (J. 0. 2)\n式中: 广 一一火灾后砌体的抗压强度设计值。火灾后砌体的抗压\n强度设计值的调整系数 %. 按现行国家标准《砌体\n结构设计规范》GB 50003 的有关规定取值。",
+      "clean_text": "J.0.2 火灾后砖砌体结构抗压强度设计值可按下式计算\n广一0.45广               (J. 0. 2)\n式中: 广 一一火灾后砌体的抗压强度设计值。火灾后砌体的抗压\n强度设计值的调整系数 %. 按现行国家标准《砌体\n结构设计规范》GB 50003 的有关规定取值。",
+      "text_sha256": "c9e2e2aebbe15596ee79d4a4edf19828a8fa58637a041073857a7ef48aa2fc1f",
+      "page_from": 76,
+      "page_to": 76,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 76,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "J.0.3",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录G",
+      "heading": "火灾后砌体的抗拉强度平均值可按下式计算",
+      "raw_text": "J.0.3 火灾后砌体的抗拉强度平均值可按下式计算\n|                  太一忆 VCe方              (J. 0. 3)\n。 66 。\n式中: fa 一一火灾后砌体轴心抗拉强度平均值;\nls 一一系数，对于烧结普通砖、烧结多孔砖砌体取\n0. 141，其他情况按现行国家标准《砌体结构设\n计规范》GB 50003 的有关规定取值。",
+      "clean_text": "J.0.3 火灾后砌体的抗拉强度平均值可按下式计算\n|                  太一忆 VCe方              (J. 0. 3)\n。 66 。\n式中: fa 一一火灾后砌体轴心抗拉强度平均值;\nls 一一系数,对于烧结普通砖、烧结多孔砖砌体取\n0. 141,其他情况按现行国家标准《砌体结构设\n计规范》GB 50003 的有关规定取值。",
+      "text_sha256": "fdaede4679854d408df9ec170d4b04386dd5a2df23650acea5dc235368da8e42",
+      "page_from": 76,
+      "page_to": 77,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 76,
+          "bbox": null
+        },
+        {
+          "page": 77,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "J.0.4",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录G",
+      "heading": "火灾后砌体弯曲抗拉强度平均值可按下式计算:",
+      "raw_text": "J.0.4 火灾后砌体弯曲抗拉强度平均值可按下式计算:\n太一 VCe户      (J. 0. 4)\n  式中: ju 一一火灾后砌体弯曲抗拉强度平均值;\nAu 一一系数，对于烧结普通砖、烧结多孔砖砌体，取\n0. 250 (沿齿颖)、0. 125 〈沿通颖)，其他情况\n按现行国家标准《砌体结构设计规范》GB\n50003 的有关规定取值。",
+      "clean_text": "J.0.4 火灾后砌体弯曲抗拉强度平均值可按下式计算:\n太一 VCe户      (J. 0. 4)\n  式中: ju 一一火灾后砌体弯曲抗拉强度平均值;\nAu 一一系数,对于烧结普通砖、烧结多孔砖砌体,取\n0. 250 (沿齿颖)、0. 125 〈沿通颖),其他情况\n按现行国家标准《砌体结构设计规范》GB\n50003 的有关规定取值。",
+      "text_sha256": "56f5a19ed810c31809c5a66b2fe0fd5034204e304d6c8320989ed4bdf344efe4",
+      "page_from": 77,
+      "page_to": 77,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 77,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "J.0.5",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录G",
+      "heading": "火灾后砌体抗剪强度平均值可按下式计算:",
+      "raw_text": "J.0.5 火灾后砌体抗剪强度平均值可按下式计算:\n三。 一 5 VCe户                (J. 0.5)\n式中: 人一一火灾后砌体抗剪强度平均值;\nAs 一一系数，对于烧结普通砖、烧结多孔砖砌体取\n0. 125，其他情况按现行国家标准《硝体结构设\n计规范》GB 50003 的有关规定取值。",
+      "clean_text": "J.0.5 火灾后砌体抗剪强度平均值可按下式计算:\n三。 一 5 VCe户                (J. 0.5)\n式中: 人一一火灾后砌体抗剪强度平均值;\nAs 一一系数,对于烧结普通砖、烧结多孔砖砌体取\n0. 125,其他情况按现行国家标准《硝体结构设\n计规范》GB 50003 的有关规定取值。",
+      "text_sha256": "43b105cb14d843c8dc851feba2549325f5895d87f9d421ab51b1423efbc8a897",
+      "page_from": 77,
+      "page_to": 77,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 77,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "J.0.6",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录G",
+      "heading": "火灾后砌体的抗拉、抗膏、抗剪强度的设计值可按下列",
+      "raw_text": "J.0.6 火灾后砌体的抗拉、抗膏、抗剪强度的设计值可按下列\n规定执行:\n1 抗拉强度设计值可按下式计算:\n太一0.42广。(J. 0. 6-1)\n  2 弯曲抗拉强度设计值可按下式计算:\n太一0.42A      (J. 0.6-2)\n3 抗剪强度设计值可按下式计算 :\n万一0.42户。(J. 0. 6-3)",
+      "clean_text": "J.0.6 火灾后砌体的抗拉、抗膏、抗剪强度的设计值可按下列\n规定执行:\n1 抗拉强度设计值可按下式计算:\n太一0.42广。(J. 0. 6-1)\n  2 弯曲抗拉强度设计值可按下式计算:\n太一0.42A      (J. 0.6-2)\n3 抗剪强度设计值可按下式计算 :\n万一0.42户。(J. 0. 6-3)",
+      "text_sha256": "93275cfad205f7800e3a453079d40ca2afaab750475a0a90e35fa21558b99979",
+      "page_from": 77,
+      "page_to": 77,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 77,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    },
+    {
+      "clause_no": "J.0.7",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录G",
+      "heading": "火灾后砌体结构构件受压承载能力可按下列公式计算:",
+      "raw_text": "J.0.7 火灾后砌体结构构件受压承载能力可按下列公式计算:\n        NE用opIAF     (JJ. 0.7-1)\n                                                               。67 。\nrr = -一            (J. 0.7-2)\n1是+A/|\n式中: N 一一火灾后砌体结构轴心受压构件的轴向力设计值;\n5一一火灾后砌体结构轴心受压构件的纵向弯曲系数;\n“ 一一与砂浆强度有关的系数，当砂浆强度等级大于 M5\n时取 0.0015; 当砂浆强度等级为 M2.5 时取\n0. 002; 当砂浆强度等级为零时取 0. 009; 火灾后\n砂浆的强度等级，根据实测强度或火灾温度推定。\n械0.8 火灾后砌体结构构件其他承载能力计算，应按推定的火\n灾后砌体强度和现行国家标准《砌体结构设计规范》GB 50003\n的有关规定计算。\n。68 。          .",
+      "clean_text": "J.0.7 火灾后砌体结构构件受压承载能力可按下列公式计算:\n        NE用opIAF     (JJ. 0.7-1)\n                                                               。67 。\nrr = -一            (J. 0.7-2)\n1是+A/|\n式中: N 一一火灾后砌体结构轴心受压构件的轴向力设计值;\n5一一火灾后砌体结构轴心受压构件的纵向弯曲系数;\n“ 一一与砂浆强度有关的系数,当砂浆强度等级大于 M5\n时取 0.0015; 当砂浆强度等级为 M2.5 时取\n0. 002; 当砂浆强度等级为零时取 0. 009; 火灾后\n砂浆的强度等级,根据实测强度或火灾温度推定。\n械0.8 火灾后砌体结构构件其他承载能力计算,应按推定的火\n灾后砌体强度和现行国家标准《砌体结构设计规范》GB 50003\n的有关规定计算。\n。68 。          .",
+      "text_sha256": "364c47b8ccec0eb3b9fee116b8ce67e6c3a7aa6de3e64c98cbbf0244bb2eb2df",
+      "page_from": 77,
+      "page_to": 78,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 77,
+          "bbox": null
+        },
+        {
+          "page": 78,
+          "bbox": null
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "ocr",
+      "needs_review": true
+    }
+  ],
+  "tables": [],
+  "terms": [
+    {
+      "clause_no": "2.1.1",
+      "term": "火灾后工程结构鉴定",
+      "definition": "     2.1.1 火灾后工程结构鉴定 structural appraisal after fire\n为评估火灾后工程结构可靠性而进行的检测鉴定工作。",
+      "page_from": 12
+    },
+    {
+      "clause_no": "2.1.2",
+      "term": "火场残留物",
+      "definition": "2.1.2 火场残留物 debris in scene of fire\n火灾后现场残存的物品。",
+      "page_from": 12
+    },
+    {
+      "clause_no": "2.1.3",
+      "term": "火灾谷载密度",
+      "definition": "2.1.3 火灾谷载密度 fire load density\n              火场单位面积可燃物的燃烧总热值。",
+      "page_from": 12
+    },
+    {
+      "clause_no": "2.1.4",
+      "term": "火场温度过程”",
+      "definition": "2.1.4 火场温度过程” temperature-time process\n火灾场所从开始燃烧、发展、猛烈燃烧、减弱、熄灭到恢复\n稼温全过程温度与时间关系的历程。",
+      "page_from": 12
+    },
+    {
+      "clause_no": "2.1.5",
+      "term": "结构构件过火温度分析",
+      "definition": "2.1.$ 结构构件过火温度分析 _ temperature analysis of structural component during fire\n根据构件和防火层表面受热作用、构件材料热工性能确定构\n件表面、内部温度的分布状况。",
+      "page_from": 12
+    },
+    {
+      "clause_no": "2.1.6",
+      "term": "当量标准升温时间",
+      "definition": "2.1.6 当量标准升温时间 equivalent standard temperature\nfise time\n采用国际标准《Fire-resistance tssts一Elements of building\nconstruction一Part1:,, General requirements》ISO 834-1 标准升\n温曲线进行标准火灾试验达到火灾作用最高温度时所对应的升温\n时间。",
+      "page_from": 12
+    },
+    {
+      "clause_no": "2.1.7",
+      "term": "重要构件",
+      "definition": "2.1.7 重要构件 important component\n自身失效将导致其他构件失效,并危及承重结构系统安全的\n构件。",
+      "page_from": 12
+    },
+    {
+      "clause_no": "2.1.8",
+      "term": "次要构件",
+      "definition": "2.1.8 次要构件 secondary component\n。2 。\n自身失效为孤立事件,不会直接导致其他构件失效的构件。",
+      "page_from": 12
+    }
+  ],
+  "referenced_standards": [
+    {
+      "code": "GB 50005-2017",
+      "name": "木结构设计标准",
+      "first_page": 108
+    },
+    {
+      "code": "GB 50010-2010",
+      "name": "混凝土结构设计规范",
+      "first_page": 100
+    },
+    {
+      "code": "GB 50144-2019",
+      "name": "工 业建筑可靠性鉴定标准",
+      "first_page": 104
+    },
+    {
+      "code": "GB 50292-2015",
+      "name": "民用建筑可靠性鉴定标准",
+      "first_page": 104
+    }
+  ],
+  "formulas": [
+    {
+      "clause_no": "D.0.2",
+      "part": "附录",
+      "raw_text": "(a) 7r=1S0mm",
+      "latex_candidate": "(a) 7r=1S0mm",
+      "page": 45,
+      "bbox": null
+    },
+    {
+      "clause_no": "D.0.2",
+      "part": "附录",
+      "raw_text": "(e)r =250mm",
+      "latex_candidate": "(e)r =250mm",
+      "page": 47,
+      "bbox": null
+    },
+    {
+      "clause_no": "D.0.3",
+      "part": "附录",
+      "raw_text": "(c)t=80min                                                 (d) 上=90min",
+      "latex_candidate": "(c)t=80min                                                 (d) 上=90min",
+      "page": 50,
+      "bbox": null
+    },
+    {
+      "clause_no": "D.0.3",
+      "part": "附录",
+      "raw_text": "(c) k=80min                    (d)上=90min",
+      "latex_candidate": "(c) k=80min                    (d)上=90min",
+      "page": 52,
+      "bbox": null
+    },
+    {
+      "clause_no": "D.0.3",
+      "part": "附录",
+      "raw_text": "(a) te=60min                    (b) te=70min",
+      "latex_candidate": "(a) te=60min                    (b) te=70min",
+      "page": 54,
+      "bbox": null
+    },
+    {
+      "clause_no": "D.0.3",
+      "part": "附录",
+      "raw_text": "(c)te。=80min                       (dt =90min",
+      "latex_candidate": "(c)te。=80min                       (dt =90min",
+      "page": 54,
+      "bbox": null
+    },
+    {
+      "clause_no": "D.0.3",
+      "part": "附录",
+      "raw_text": "(e) 1te=100min                     (te=110min",
+      "latex_candidate": "(e) 1te=100min                     (te=110min",
+      "page": 57,
+      "bbox": null
+    },
+    {
+      "clause_no": "D.0.3",
+      "part": "附录",
+      "raw_text": "(c) 上= 80min                       “(d) A =90min",
+      "latex_candidate": "(c) 上= 80min                       “(d) A =90min",
+      "page": 58,
+      "bbox": null
+    },
+    {
+      "clause_no": "D.0.3",
+      "part": "附录",
+      "raw_text": "(a) kt=60min                         (b) 上=70min",
+      "latex_candidate": "(a) kt=60min                         (b) 上=70min",
+      "page": 60,
+      "bbox": null
+    },
+    {
+      "clause_no": "D.0.3",
+      "part": "附录",
+      "raw_text": "(9 c 80min                          (d) k=90min",
+      "latex_candidate": "(9 c 80min                          (d) k=90min",
+      "page": 60,
+      "bbox": null
+    }
+  ],
+  "toc": {
+    "pages": [
+      7,
+      9
+    ],
+    "entries": [
+      {
+        "level": "appendix",
+        "id": "C",
+        "title": "砌块材料表面特征与温度的关系 pe (3) 附录 D 混凝土构件在标准升温条件下温度场曲线, 。(32)",
+        "book_page": null,
+        "physical_page": 7
+      }
+    ]
+  },
+  "preamble": [
+    {
+      "part": "正文",
+      "page": 38,
+      "text": "表A 混凝土构件表面特征与温度的关系"
+    },
+    {
+      "part": "正文",
+      "page": 38,
+      "text": "构件表面最高          加"
+    },
+    {
+      "part": "正文",
+      "page": 38,
+      "text": "灰青,近观                声音响亮,表"
+    },
+    {
+      "part": "正文",
+      "page": 38,
+      "text": "<<300                  无         无"
+    },
+    {
+      "part": "正文",
+      "page": 38,
+      "text": ":00 _500 “| 浅灰,略显 | 局部粉刷导   微强名    绞响亮, 表面"
+    },
+    {
+      "part": "正文",
+      "page": 38,
+      "text": "粉红     剥落:         留下较明显痕迹"
+    },
+    {
+      "part": "正文",
+      "page": 38,
+      "text": "声音较冰,混"
+    },
+    {
+      "part": "正文",
+      "page": 38,
+      "text": "浅攻  》     昌 ] 汐"
+    },
+    {
+      "part": "正文",
+      "page": 38,
+      "text": "| 5oo-7o0  人  人 角部出现裂颖 | 凝土粉碎和脱落,"
+    },
+    {
+      "part": "正文",
+      "page": 38,
+      "text": "s                 留下痕迹"
+    },
+    {
+      "part": "正文",
+      "page": 38,
+      "text": "大面积          声音发间,混"
+    },
+    {
+      "part": "正文",
+      "page": 38,
+      "text": "700一800      ,显浅和             . 较多裂终"
+    },
+    {
+      "part": "正文",
+      "page": 38,
+      "text": "酥松、大面积         声音发是,混"
+    },
+    {
+      "part": "正文",
+      "page": 38,
+      "text": "800      浅黄               贯穿裂乡"
+    },
+    {
+      "part": "正文",
+      "page": 38,
+      "text": "重 28 】"
+    },
+    {
+      "part": "正文",
+      "page": 39,
+      "text": "四      ALey      V   去   局       j  、"
+    },
+    {
+      "part": "正文",
+      "page": 41,
+      "text": "表C 砌块材料表面特征与温度的关系"
+    },
+    {
+      "part": "正文",
+      "page": 41,
+      "text": "构件表              外观特征"
+    },
+    {
+      "part": "正文",
+      "page": 41,
+      "text": "Ce 混凝土江块和巷 水泥砂浆抹面 | “石灰砂浆抹面"
+    },
+    {
+      "part": "正文",
+      "page": 41,
+      "text": "粉红见                         .出现乡     四才   工尽,"
+    },
+    {
+      "part": "正文",
+      "page": 41,
+      "text": "720 800 粉红见 | 出现   不恋  出现表面 政现色  出现细 | 初现灰 | 薄层煤"
+    },
+    {
+      "part": "正文",
+      "page": 41,
+      "text": "灰白 | 裂色       细裂颖       小裂缝 | 黄色 | 烟分层"
+    },
+    {
+      "part": "正文",
+      "page": 41,
+      "text": "出现许       表面要丝      出现 |      出现"
+    },
+    {
+      "part": "正文",
+      "page": 41,
+      "text": "必狂浊      表面裂颖       裂缝        裂颖"
+    },
+    {
+      "part": "正文",
+      "page": 41,
+      "text": "850一900| 浅黄色 | 多、颖| 不变    “| 浅灰色   ”| 浅黄色"
+    },
+    {
+      "part": "正文",
+      "page": 41,
+      "text": "增多        增多        增多"
+    },
+    {
+      "part": "正文",
+      "page": 41,
+      "text": "扩大"
+    },
+    {
+      "part": "正文",
+      "page": 41,
+      "text": "贯通 | 颜色 |表面裂颖     表面"
+    },
+    {
+      "part": "正文",
+      "page": 41,
+      "text": "900一980| 浅黄                 浅计        浅才     总"
+    },
+    {
+      "part": "正文",
+      "page": 41,
+      "text": "人ae| 起| 下区aaa| 站 |axe| m"
+    },
+    {
+      "part": "正文",
+      "page": 41,
+      "text": "贯通裂 | 颜色 | 严重        表面"
+    },
+    {
+      "part": "正文",
+      "page": 41,
+      "text": "80                                   则"
+    },
+    {
+      "part": "正文",
+      "page": 41,
+      "text": "。31 。"
+    },
+    {
+      "part": "正文",
+      "page": 42,
+      "text": "条件下温度场明线"
+    }
+  ],
+  "partial_revision": null
+}

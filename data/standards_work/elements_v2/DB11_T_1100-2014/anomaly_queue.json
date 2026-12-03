@@ -1,0 +1,186 @@
+{
+  "edition_id": "DB11/T 1100-2014",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 3.1「附属绿地规划布局」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 3.2「附属绿地内现状植物保护」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 3.3「附属绿地竖向设计」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 3.4「附属绿地内的园路及铺装场地设计」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 3.5「附属绿地种植设计」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 3.6「附属绿地园林设施设计」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 5.1「行政办公用地附属绿地」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 5.2「文化设施用地附属绿地」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 5.3「教育科研用地附属绿地」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 5.4「体育用地附属绿地」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 9,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 5.5「医疗卫生用地附属绿地」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 9,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 5.6「社会福利设施用地附属绿地」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 9,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 6.1「商业、商务、娱乐康体设施用地附属绿地」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 6.2「公用设施商业网点用地及其他服务设施附属绿地」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 10.1「供应设施用地附属绿地」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 11,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 10.2「环境设施用地附属绿地」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 11,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 9.2「交通枢纽用地、交通场站用地附属绿地」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 11,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 10.3「安全设施用地附属绿地」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    }
+  ]
+}

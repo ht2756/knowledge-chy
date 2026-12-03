@@ -1,0 +1,27 @@
+{
+  "edition_id": "GB 50096-2011",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "8.4.1 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "8.4.1",
+      "page": 17,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "toc_missing",
+      "severity": "warn",
+      "detail": "未解析到目录条目，无法做目录与正文对账",
+      "part": "",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "确认目次页是否有可识别文本层或补 OCR",
+      "source": "extract"
+    }
+  ]
+}

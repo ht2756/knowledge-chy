@@ -1,0 +1,123 @@
+{
+  "edition_id": "DB11/T 1446-2017",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "toc_body_mismatch",
+      "severity": "error",
+      "detail": "目录有「appendix D 超声回弹综合法北京地区泵送混凝土测区混凝土强度换算表(浇筑侧面)」，正文未解析到对应条目",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "error",
+      "detail": "目录有「appendix E 超声回弹综合法北京地区泵送混凝土测区混凝土强度换算表(浇筑底面)」，正文未解析到对应条目",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "error",
+      "detail": "目录有「appendix F 超声回弹综合法北京地区泵送混凝土测区混凝土强度换算表(浇筑表面)」，正文未解析到对应条目",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.0.1 → 7.0.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "7.0.3",
+      "page": 61,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "3.2.2 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "3.2.2",
+      "page": 11,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "3.2.3 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "3.2.3",
+      "page": 11,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "3.2.5 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "3.2.5",
+      "page": 11,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "6.0.2 文本层存在 OCR 污染字符：~、~",
+      "part": "正文",
+      "clause_no": "6.0.2",
+      "page": 17,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "6.0.1 文本层存在 OCR 污染字符：~",
+      "part": "条文说明",
+      "clause_no": "6.0.1",
+      "page": 60,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "6.0.2 文本层存在 OCR 污染字符：~、~",
+      "part": "条文说明",
+      "clause_no": "6.0.2",
+      "page": 61,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "7.0.1 文本层存在 OCR 污染字符：~",
+      "part": "条文说明",
+      "clause_no": "7.0.1",
+      "page": 61,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    }
+  ]
+}

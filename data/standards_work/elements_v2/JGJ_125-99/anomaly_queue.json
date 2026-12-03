@@ -1,0 +1,36 @@
+{
+  "edition_id": "JGJ 125-99",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "structure_error",
+      "severity": "error",
+      "detail": "零条文：结构拆分未产出任何条文/块",
+      "part": "",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "检查 doc_type 路由与正文起始页，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "doc_type_low_confidence",
+      "severity": "warn",
+      "detail": "文档类型路由证据不足，按 engineering_standard 解析：无明确路由证据，默认按工程标准解析",
+      "part": "",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "用 --doc-type 显式指定后重跑",
+      "source": "extract"
+    },
+    {
+      "type": "toc_missing",
+      "severity": "warn",
+      "detail": "未解析到目录条目，无法做目录与正文对账",
+      "part": "",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "确认目次页是否有可识别文本层或补 OCR",
+      "source": "extract"
+    }
+  ]
+}

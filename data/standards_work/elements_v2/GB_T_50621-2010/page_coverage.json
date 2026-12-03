@@ -1,0 +1,3071 @@
+{
+  "edition_id": "GB/T 50621-2010",
+  "page_count": 98,
+  "page_profiles": [
+    {
+      "physical_page": 1,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 147,
+      "unique_chars": 78,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "中华人民共和国国家标准\n@ 固\nG B ／T\n5 0 6 2 1\n—\n2 0 10\n钢结构现场检测技术标准\nT e c h n ic a l s ta n d a r d f．\n0 r in\n— s ite\nte s tin g\n0 f s te e l s tl-Llc tu r e\n2 O 10\n—\n0 8\n—\n18\n发布\n，\n2 O 1 l\n一\n0 6\n—\n0 1\n实施\n辜淼耠景篆裟喜愁詈\n联厶发布\n中华人民共和国国家质量监督检验检疫总局\n职\n口\n仪\n’\nwww.weboos.com",
+      "clean_text": "中华人民共和国国家标准\n@ 固\nG B /T\n5 0 6 2 1\n2 0 10\n钢结构现场检测技术标准\nT e c h n ic a l s ta n d a r d f.\n0 r in\n— s ite\nte s tin g\n0 f s te e l s tl-Llc tu r e\n2 O 10\n0 8\n18 发布\n,\n2 O 1 l\n0 6\n0 1\n实施\n辜淼耠景篆裟喜愁詈\n联厶发布\n中华人民共和国国家质量监督检验检疫总局\n职\n口\n仪\n’",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 2,
+      "role": "cover",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 160,
+      "unique_chars": 76,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "中华人民共和国国家标准\n钢结构现场检测技术标准\n，I\n’b c h n ic a l s ta Ild a rd I．\n0 r in\n- s ite\nte s tin g 0|\n’ s te e l s tr u c tu r e\nG B ／T\n5 o I62 l\n一2 O 1O\n主编部门\n：中华人民共和国住房和城乡建设部\n批准部门：中华人民共和国住房和城乡建设部\n施行日期：2\n0\n1\n1\n年\n6\n月\n1\n日\n中国建筑工业出版社\n2 O 10\n北\nwww.weboos.com",
+      "clean_text": "中华人民共和国国家标准\n钢结构现场检测技术标准\n,I\n’b c h n ic a l s ta Ild a rd I.\n0 r in\n- s ite\nte s tin g 0|\n’ s te e l s tr u c tu r e\nG B /T\n5 o I62 l\n一2 O 1O\n主编部门\n:中华人民共和国住房和城乡建设部\n批准部门:中华人民共和国住房和城乡建设部\n施行日期:2\n0\n1\n1 年\n6 月\n1 日\n中国建筑工业出版社\n2 O 10\n北",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 3,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 150,
+      "unique_chars": 78,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "中华人民共和国住房和城乡建设部\n公\n告\n第7 3 8 号\n关于发布国家标准\n《钢结构现场检测技术标准》的公告\n现批准《钢结构现场检测技术标准》为国家标准\n，编号为\nG B ／T\n5O 6 2 1\n—\n2 0 1 0\n，自2 O 1 1 年6 月1 日起实施\n。\n本标准由我部标准定额研究所组织中国建筑工业出版社出版\n发行\n。\n中华人民共和国住房和城乡建设部\n2 O 10 年8 月1 8\nwww.weboos.com",
+      "clean_text": "中华人民共和国住房和城乡建设部\n公\n告\n第7 3 8 号\n关于发布国家标准\n《钢结构现场检测技术标准》的公告\n现批准《钢结构现场检测技术标准》为国家标准\n,编号为\nG B /T\n5O 6 2 1\n2 0 1 0\n,自2 O 1 1 年6 月1 日起实施\n本标准由我部标准定额研究所组织中国建筑工业出版社出版\n发行\n中华人民共和国住房和城乡建设部\n2 O 10 年8 月1 8",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 4,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 516,
+      "unique_chars": 227,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "前\n言\n根据原建设部《关于印发\n(二o o 四年工程建设国家标准制\n订\n、修订计划> 的通知》(建标[2 O 0 4] 第6 7 号) 的要求\n，由中\n国建筑科学研究院会同有关单位共同编制完成的\n。\n本标准在编制过程中\n，编制组经广泛调查研究\n，认真总结实\n践经验\n，参考有关国际标准和国外先进标准\n，并在广泛征求意见\n的基础上\n，最后经审查定稿\n。\n本标准共分1 4 章和4 个附录\n，主要技术内容包括\n：总则\n、\n术语和符号\n、基本规定\n、外观质量检测\n、表面质量的磁粉检测\n、\n表面质量的渗透检测\n、内部缺陷的超声波检测\n、高强度螺栓终拧\n扭矩检测\n、变形检测\n、钢材厚度检测\n、钢材品种检测\n、防腐涂层\n厚度检测\n、防火涂层厚度检测\n、钢结构动力特性检测\n。\n本标准由住房和城乡建设部负责管理\n，由中国建筑科学研究\n院负责具体技术内容的解释\n。执行过程中如有意见或建议\n，请寄\n送中国建筑科学研究院(地址\n：北京市北三环东路3 O 号\n，邮编\n：\n1O O 0 1 3 ；E ．_m\na n\n：\ns t a n d a r d s @\nc a b r ．c o m\n．c n\n)\n。\n本标准主编\n，\n单位\n：中国建筑科学研究院\n本标准参编单位：上海市建筑科学研究院(集团) 有限\n公司\n深圳市太科检验有限公司\n中冶建筑研究总院有限公司\n安徽省建筑科学研究设计院\n上海材料研究所\n广东省建筑科学研究院\n北京市机械施工有限公司\n国家建筑工程质量监督检验中\nwww.weboos.com",
+      "clean_text": "前\n言\n根据原建设部《关于印发\n(二o o 四年工程建设国家标准制\n订\n、修订计划> 的通知》(建标[2 O 0 4] 第6 7 号) 的要求\n,由中\n国建筑科学研究院会同有关单位共同编制完成的\n本标准在编制过程中\n,编制组经广泛调查研究\n,认真总结实\n践经验\n,参考有关国际标准和国外先进标准\n,并在广泛征求意见\n的基础上\n,最后经审查定稿\n本标准共分1 4 章和4 个附录\n,主要技术内容包括\n:总则\n术语和符号\n、基本规定\n、外观质量检测\n、表面质量的磁粉检测\n表面质量的渗透检测\n、内部缺陷的超声波检测\n、高强度螺栓终拧\n扭矩检测\n、变形检测\n、钢材厚度检测\n、钢材品种检测\n、防腐涂层\n厚度检测\n、防火涂层厚度检测\n、钢结构动力特性检测\n本标准由住房和城乡建设部负责管理\n,由中国建筑科学研究\n院负责具体技术内容的解释\n。执行过程中如有意见或建议\n,请寄\n送中国建筑科学研究院(地址\n:北京市北三环东路3 O 号\n,邮编\n:\n1O O 0 1 3 ;E ._m\na n\n:\ns t a n d a r d s @\nc a b r .c o m\n.c n\n)\n本标准主编\n,\n单位\n:中国建筑科学研究院\n本标准参编单位:上海市建筑科学研究院(集团) 有限\n公司\n深圳市太科检验有限公司\n中冶建筑研究总院有限公司\n安徽省建筑科学研究设计院\n上海材料研究所\n广东省建筑科学研究院\n北京市机械施工有限公司\n国家建筑工程质量监督检验中",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 5,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 83,
+      "unique_chars": 65,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "本标准主要起草人员\n：\n本标准主要审查人员：\n袁海军\n项炳泉\n任胜谦\n许\n君\n贺明玄\n郁银泉\n王明贵\n尹\n荣\n陶\n里\n徐教字\n周明华\n朱\n丹\n陈友泉\n冷小克\n段向胜\n邓\n浩\n柴\n昶\n张宣关\n周\n安\n段\n斌\n施天敏\n王久明\n高小旺\n林松\nwww.weboos.com",
+      "clean_text": "本标准主要起草人员\n:\n本标准主要审查人员:\n袁海军\n项炳泉\n任胜谦\n许\n君\n贺明玄\n郁银泉\n王明贵\n尹\n荣\n陶\n里\n徐教字\n周明华\n朱\n丹\n陈友泉\n冷小克\n段向胜\n邓\n浩\n柴\n昶\n张宣关\n周\n安\n段\n斌\n施天敏\n王久明\n高小旺\n林松",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 6,
+      "role": "toc",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 242,
+      "unique_chars": 87,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "目\n次\n1\n总则\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1\n2\n术语和符号\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n2\n2\n．1\n术{看\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n2\n2\n．2\n符号\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3\n3\n基本规定\n”\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n．\n5\n3\n．1\n钢结构检测的分类\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n5\n3\n．2\n检测工作程序与基本要求\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n5\n3\n．3\n无损检测方法的选用\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n7\n3\n．4\n抽样比例及合格判定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n8\n3\n．5\n检测设备和检测人员\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n9\n3\n．6\n检测报告\n“\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n．\n1O\n4\n外观质量检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 1\n4\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 1\n4\n．2\n辅助工具\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 1\n4\n．3\n外观质量\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 1\n5\n表面质量的磁粉检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 3\n5\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 3\n5\n．2\n设备与器材\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\nl 3\n5\n．3\n检测步骤\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 5\n5\n．4\n检测结果的评价\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 6\n6\n表面质量的渗透检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 7\n6\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 7\n6\n．2\n试剂与器材\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 7\n6\n．3\n检测步骤\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n18\n6\n．4\n检测结果的评价\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\nl 9\nwww.weboos.com",
+      "clean_text": "目\n次\n1 总则\n1\n2 术语和符号\n2\n2 .1\n术{看\n2\n2 .2\n符号\n3\n3 基本规定\n”\n.\n5\n3 .1\n钢结构检测的分类\n5\n3 .2\n检测工作程序与基本要求\n5\n3 .3\n无损检测方法的选用\n7\n3 .4\n抽样比例及合格判定\n8\n3 .5\n检测设备和检测人员\n9\n3 .6\n检测报告\n“\n.\n1O\n4 外观质量检测\n1 1\n4 .1\n般规定\n1 1\n4 .2\n辅助工具\n1 1\n4 .3\n外观质量\n1 1\n5 表面质量的磁粉检测\n1 3\n5 .1\n般规定\n1 3\n5 .2\n设备与器材\nl 3\n5 .3\n检测步骤\n1 5\n5 .4\n检测结果的评价\n1 6\n6 表面质量的渗透检测\n1 7\n.1\n般规定\n1 7\n.2\n试剂与器材\n1 7\n.3\n检测步骤\n.4\n检测结果的评价\nl 9",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 7,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 309,
+      "unique_chars": 69,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 7,
+      "bbox": null,
+      "raw_text": "7\n内部缺陷的超声波检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n2 1\n7\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n2 1\n7\n．2\n设备与器材\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n2 2\n7\n．3\n检测步骤\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n2 5\n7\n．4\n检测结果的评价\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n2 8\n8\n高强度螺栓终拧扭矩检测\n⋯\n⋯\n⋯\n⋯\n“\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n·\n3 O\n8\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 0\n8\n．2\n检测设备\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 O\n8\n．3\n检测技术\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 0\n8\n．4\n检测结果的评价\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 1\n9\n变形检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 2\n9\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 2\n9\n．2\n检测设备\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 2\n9\n．3\n检测技术\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 2\n9\n．4\n检测结果的评价\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 3\n1O\n钢材厚度检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 4\nlO\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 4\n1O\n．2\n检测设备\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 4\n10\n．3\n检测步骤\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n一\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n·\n3 4\n1O\n．4\n检测结果的评价\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 5\n1 1\n钢材品种检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 6\n1】\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 6\nl1\n．2\n钢材取样与分析\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 6\nH\n．3\n钢材品种的判别\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 6\n12\n防腐涂层厚度检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 8\nl2\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 8\n12\n．2\n检测设备\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 8\nl2\n．3\n检测步骤\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 8\n12\n．4\n检测结果的评价\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 9\n1 3\n防火涂层厚度检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n4 0\nwww.weboos.com",
+      "clean_text": "内部缺陷的超声波检测\n2 1\n7 .1\n般规定\n2 1\n7 .2\n设备与器材\n2 2\n7 .3\n检测步骤\n2 5\n7 .4\n检测结果的评价\n2 8\n8 高强度螺栓终拧扭矩检测\n“\n·\n3 O\n8 .1\n般规定\n3 0\n8 .2\n检测设备\n3 O\n8 .3\n检测技术\n3 0\n8 .4\n检测结果的评价\n3 1\n9 变形检测\n3 2\n9 .1\n般规定\n3 2\n9 .2\n检测设备\n3 2\n9 .3\n检测技术\n3 2\n9 .4\n检测结果的评价\n3 3\n1O\n钢材厚度检测\n3 4\nlO\n.1\n般规定\n3 4\n1O\n.2\n检测设备\n3 4\n10 .3\n检测步骤\n·\n3 4\n1O\n.4\n检测结果的评价\n3 5\n1 1\n钢材品种检测\n3 6\n1】\n.1\n般规定\n3 6\nl1\n.2\n钢材取样与分析\n3 6\nH\n.3\n钢材品种的判别\n3 6\n12 防腐涂层厚度检测\n3 8\nl2\n.1\n般规定\n3 8\n.2\n检测设备\n3 8\nl2\n.3\n检测步骤\n3 8\n.4\n检测结果的评价\n3 9\n1 3\n防火涂层厚度检测\n4 0",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 8,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 174,
+      "unique_chars": 72,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 13,
+      "bbox": null,
+      "raw_text": "13\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n4 O\n13\n．2\n检测量具\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n4 1\n13\n．3\n检测步骤\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n4 1\n13\n．4\n检测结果的评价\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n4 l\n14\n钢结构动力特性检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n一\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n·\n4 2\n14\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n4 2\n14\n．2\n检测设备\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n4 2\nl4\n．3\n检测技术\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n4 2\n14\n．4\n检测数据分析\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n4 3\n附录A\n磁粉检测记录\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n4 4\n附录B\n渗透检测记录\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n4 5\n附录C\nT 形接头\n、角接接头的超声波检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n4 6\n附录D\n超声波检测记录\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n4 8\n本标准用词说明\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n4 9\n引用标准名录\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n5 O\n附：条文说明\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n5\nwww.weboos.com",
+      "clean_text": "13 .1\n般规定\n4 O\n13 .2\n检测量具\n4 1\n13 .3\n检测步骤\n4 1\n13 .4\n检测结果的评价\n4 l\n14 钢结构动力特性检测\n·\n4 2\n14 .1\n般规定\n4 2\n14 .2\n检测设备\n4 2\nl4\n.3\n检测技术\n4 2\n14 .4\n检测数据分析\n4 3\n附录A 磁粉检测记录\n4 4\n附录B 渗透检测记录\n4 5\n附录C T 形接头\n、角接接头的超声波检测\n4 6\n附录D 超声波检测记录\n4 8\n本标准用词说明\n4 9\n引用标准名录\n5 O\n附:条文说明",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 9,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 681,
+      "unique_chars": 62,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 1,
+      "bbox": null,
+      "raw_text": "C 0 n t e n t s\n1\nG e n e r a 1 P r o v is io n s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n】\n2\nT\ne r m\ns\na n d S y m\nb o lS\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n：\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n．．\n2\n2\n．1\nT e m\nls\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n“\n?\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n2\n2\n．2\nS y m\nb 0 ls\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3\n3\nB a s ic R e q u ir e m\ne n t s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n5\n3\n．1\nC la s s Ific a ti0 n\nf0 r 1 'e s tin g\no f s te e l S tr u c t u r e\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n5\n3\n．2\nP r 0 c e d u r e s\no f T e s tin g\na n d B a s ic R eq u ir e m\ne n t s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n5\n3\n．3\nS eIe c ti0 n\n0 f N o n d e s t r u c t iv e T es t in g\nM\ne t hod\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n7\n3\n．4\nS e le c tiV e ，I\n、e s t in g R a tio S c a Ie\na n d A c c e p ta n c e Ju d g e m\ne n t\n⋯\n⋯\n⋯\n8\n3\n．5\nD ete c t iD n 【)ev ic e s\na nd T es te r s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n9\n3\n．6\nT e s t R e p o r t\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 O\n4\nT\ne s tin g\no f A p p a r e n t Q u a lity\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 1\n4\n．1\nG e n e r a l R e q u ir e m\ne n t s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 1\n4\n．2\nA\nu 如lia r y In s t r u m\ne n t\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 1\n4\n．3\nA p p a r e n t Q u a lit y\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 1\n5\nM\na g n e tic P a rtic le T e s tin g fo r S u r fa c e Q u a lity\n⋯\n⋯\n⋯\n⋯\n⋯\n1 3\n5\n．1\n＆\nn e r a l R e q u ir e m\ne n ts\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 3\n5\n．2\nE q\nu ip m\ne n t s\na nd F ac |litie s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 3\n5\n．3\nT e s tin g P r 0 c e s s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\nl5\n5\n．4\nE v a lu a tio n\n0 f T es t R e s u lts\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 6\n6\nP e n e t r a n t T e s t in g fo r S u r fa ．\nc e Q\nu a lity\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 7\n6\n．1\n＆\nn e r a I R e q u ir e m\ne n t s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 7\n6\n．2\nR e a g e n t a n d F ac ilitie s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 7\n6\n．3\nT e s tin g\nP r0 c e s s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 8\n6\n．4\nE v a lu a tio n\n0 f T e s t R e s u lts\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\nl 9\nwww.weboos.com",
+      "clean_text": "C 0 n t e n t s\n1 G e n e r a 1 P r o v is io n s\n】\n2 T\ne r m\ns\na n d S y m\nb o lS\n:\n..\n2\n2 .1\nT e m\nls\n“\n?\n2\n2 .2\nS y m\nb 0 ls\n3\n3 B a s ic R e q u ir e m\ne n t s\n5\n3 .1\nC la s s Ific a ti0 n\nf0 r 1 'e s tin g\no f s te e l S tr u c t u r e\n5\n3 .2\nP r 0 c e d u r e s\no f T e s tin g\na n d B a s ic R eq u ir e m\ne n t s\n5\n3 .3\nS eIe c ti0 n\n0 f N o n d e s t r u c t iv e T es t in g\nM\ne t hod\n7\n3 .4\nS e le c tiV e ,I\n、e s t in g R a tio S c a Ie\na n d A c c e p ta n c e Ju d g e m\ne n t\n8\n3 .5\nD ete c t iD n 【)ev ic e s\na nd T es te r s\n9\n3 .6\nT e s t R e p o r t\n1 O\n4 T\ne s tin g\no f A p p a r e n t Q u a lity\n1 1\n4 .1\nG e n e r a l R e q u ir e m\ne n t s\n1 1\n4 .2\nA\nu 如lia r y In s t r u m\ne n t\n1 1\n4 .3\nA p p a r e n t Q u a lit y\n1 1\n5 M\na g n e tic P a rtic le T e s tin g fo r S u r fa c e Q u a lity\n1 3\n5 .1\n&\nn e r a l R e q u ir e m\ne n ts\n1 3\n5 .2\nE q\nu ip m\ne n t s\na nd F ac |litie s\n1 3\n5 .3\nT e s tin g P r 0 c e s s\nl5\n5 .4\nE v a lu a tio n\n0 f T es t R e s u lts\n1 6\n6 P e n e t r a n t T e s t in g fo r S u r fa .\nc e Q\nu a lity\n1 7\n.1\n&\nn e r a I R e q u ir e m\ne n t s\n1 7\n.2\nR e a g e n t a n d F ac ilitie s\n1 7\n.3\nT e s tin g\nP r0 c e s s\n1 8\n.4\nE v a lu a tio n\n0 f T e s t R e s u lts\nl 9",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 10,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 822,
+      "unique_chars": 56,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 7,
+      "bbox": null,
+      "raw_text": "7\nU ltr a s o n ic T\ne s tin g fo r In t e r n a l D\ne fe c t s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n2 1\nZ\n．1\nG e n e r a l R e q u ir e m\ne n t s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n2 1\n7\n．2\nE q u ip m\ne n t s\na n d F a c ilitie s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n2 2\n7\n．3\nT e s t in g P r O c e s s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n2 5\n7\n．4\nE V a lu a tio n\no f T\ne s t R e s u lts\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n2 8\n8\nE v e n t u a lly T o r q u e T e s tin g fo r H ig h S t r e n g th B o lts\n⋯\n⋯\n3 O\n8\n．1\nG e n e r a r\n’R e q u ir e m\ne n ts\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n30\n8\n．2\nT e s t in g E q u ip m\ne n ts\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\nm\n30\n8\n．3\nT e s tin g T e c h n iq u e\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n30\n8\n．4\nE v a lu a tio n\no f T e s t R e s u lts\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 1\n9\nD e fo m\na tio n\nT\ne s t in g\n⋯\n⋯\n⋯\n· 。\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n一\n⋯\n⋯\n⋯\n·\n3 2\n9\n．1\nG\ne n e r a l R eq u ir 锄\ne n t s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 2\n9\n．2\n1 ’\ne s tin g E q u ip m\ne n ts\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 2\n9\n．3\nT\ne s t in g T e c h n iq u e\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 2\n9\n．4\nE v a lu a tio n\no f T e s t R e s u lts\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 3\n1 O\nT h ic k n e s s T\ne s tin g\nf0 r S t e e 1 P r o d u c t s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 4\n1O\n．1\nG e n e r a l R e q u ir e m\ne n t s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 4\n1O\n．2\nT e s t in g E q u ip m\ne n t s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 4\n1O\n．3\nT e s tin g P r 0 c e s s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 4\n10\n．4\nE v a lu a tio n\no f T e s t R e s u lts\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 5\n1 1\nT e s t\no f S t e e l T y p e\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 6\nl 1\n．1\n(k\nn e r a l R e q u ir e m\ne n ts\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 6\n1 1\n．2\nS am\np lin g\na nd A\nn a ly s is\no f S te e l P r O d u c ts\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 6\n11\n．3\nD iffe r e n tia te\n0 f S te e l T y1)e\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 6\n12\nT h ic k n e s s T\ne s tin g fo r A\nn tic o r r o s iv e C o a t in g\n⋯\n⋯\n⋯\n⋯\n3 8\n12\n．1\nG e n e r a I R e a u ir e m\ne n ts\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 8\n12\n．2\nT e s tin g E q u ip m\ne n ts\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 8\n12\n．3\nT e s tin g\nP r O c e s s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 8\n12\n．4\nE v a 1u a tio n\no f T e s t R e s u lts\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n3 9\n1 3\nT h ic k n e s s T\ne s t in g fo r F ir e p r o t e c t i0 n\nL a y e r\n⋯\n⋯\n⋯\n⋯\n⋯\n4 0\n1\nwww.weboos.com",
+      "clean_text": "U ltr a s o n ic T\ne s tin g fo r In t e r n a l D\ne fe c t s\n2 1\nZ\n.1\nG e n e r a l R e q u ir e m\ne n t s\n2 1\n7 .2\nE q u ip m\ne n t s\na n d F a c ilitie s\n2 2\n7 .3\nT e s t in g P r O c e s s\n2 5\n7 .4\nE V a lu a tio n\no f T\ne s t R e s u lts\n2 8\n8 E v e n t u a lly T o r q u e T e s tin g fo r H ig h S t r e n g th B o lts\n3 O\n8 .1\nG e n e r a r\n’R e q u ir e m\ne n ts\n30\n8 .2\nT e s t in g E q u ip m\ne n ts\n30\n8 .3\nT e s tin g T e c h n iq u e\n30\n8 .4\nE v a lu a tio n\no f T e s t R e s u lts\n3 1\n9 D e fo m\na tio n\nT\ne s t in g\n· 。\n·\n3 2\n9 .1\nG\ne n e r a l R eq u ir 锄\ne n t s\n3 2\n9 .2\n1 ’\ne s tin g E q u ip m\ne n ts\n3 2\n9 .3\nT\ne s t in g T e c h n iq u e\n3 2\n9 .4\nE v a lu a tio n\no f T e s t R e s u lts\n3 3\n1 O\nT h ic k n e s s T\ne s tin g\nf0 r S t e e 1 P r o d u c t s\n3 4\n1O\n.1\nG e n e r a l R e q u ir e m\ne n t s\n3 4\n1O\n.2\nT e s t in g E q u ip m\ne n t s\n3 4\n1O\n.3\nT e s tin g P r 0 c e s s\n3 4\n10 .4\nE v a lu a tio n\no f T e s t R e s u lts\n3 5\n1 1\nT e s t\no f S t e e l T y p e\n3 6\nl 1\n.1\n(k\nn e r a l R e q u ir e m\ne n ts\n3 6\n1 1\n.2\nS am\np lin g\na nd A\nn a ly s is\no f S te e l P r O d u c ts\n3 6\n11 .3\nD iffe r e n tia te\n0 f S te e l T y1)e\n3 6\n12 T h ic k n e s s T\ne s tin g fo r A\nn tic o r r o s iv e C o a t in g\n3 8\n12 .1\nG e n e r a I R e a u ir e m\ne n ts\n3 8\n12 .2\nT e s tin g E q u ip m\ne n ts\n3 8\n.3\nT e s tin g\nP r O c e s s\n3 8\n.4\nE v a 1u a tio n\no f T e s t R e s u lts\n3 9\n1 3\nT h ic k n e s s T\ne s t in g fo r F ir e p r o t e c t i0 n\nL a y e r\n4 0",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 11,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 478,
+      "unique_chars": 59,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "1 3\n．1\nG\ne n e r a l R e q u ir e m\ne n t s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n13\n．2\nM\ne a s u r e m\ne n t D e v ic e\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\nl3\n．3\nT e s tin g P rO c e s s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n13\n．4\nE v a lu a t io n\n0 f T\ne s t R e s u lts\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n14\nD v m\nm\nic C h a r a c t e r is tic s T\ne s t\no f S te e I S t r u c t u r e\n⋯\n⋯\n⋯\n14\n．1\nG e n e r a l R e q u ir e m\ne n t s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n14\n。2\nT e s t in g E q u ip m\ne n t s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\nl4\n．3\nT e s t in g T e c h niq u e\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n14\n．4\nA\nm\nly s is\nO f T _e s t I_)a ta\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\nA p p e n dix\nA\nM\na g n e tic P a r tic 1e T e s t in g R e p o r t\n⋯\n⋯\n⋯\n⋯\n⋯\nA p p e n d ix\nB\nP e n e t r a n t T\ne s tin g R e p o r t\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\nA p p e n d ix C\nU Itr a s 0 n ic D\ne t e c tio n\no f T y p e T J\nu n c tio n\na n d C o r n e r Jo in t\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\nA p p e n d ix\nD\nU ltr a s o n ic T\ne s tin g R e p o r t\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\nE x p 1a n a tio n\no f W\no r d in g\nin\nT h is S t a n d a r d\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\nL is t o f Q\nu 0 t e d S t a n d a r d s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\nA dditio n\n：E x p la n a tio n\no f P r o v is io n s\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n∞蛆蛆蛆铊心北北娼姐蛎\n∞鸲的的\nwww.weboos.com",
+      "clean_text": "1 3\n.1\nG\ne n e r a l R e q u ir e m\ne n t s\n13 .2\nM\ne a s u r e m\ne n t D e v ic e\nl3\n.3\nT e s tin g P rO c e s s\n13 .4\nE v a lu a t io n\n0 f T\ne s t R e s u lts\n14 D v m\nic C h a r a c t e r is tic s T\ne s t\no f S te e I S t r u c t u r e\n14 .1\nG e n e r a l R e q u ir e m\ne n t s\n14 。2\nT e s t in g E q u ip m\ne n t s\nl4\n.3\nT e s t in g T e c h niq u e\n14 .4\nA\nly s is\nO f T _e s t I_)a ta\nA p p e n dix\nA\nM\na g n e tic P a r tic 1e T e s t in g R e p o r t\nA p p e n d ix\nB\nP e n e t r a n t T\ne s tin g R e p o r t\nA p p e n d ix C\nU Itr a s 0 n ic D\ne t e c tio n\no f T y p e T J\nu n c tio n\na n d C o r n e r Jo in t\nA p p e n d ix\nD\nU ltr a s o n ic T\ne s tin g R e p o r t\nE x p 1a n a tio n\no f W\no r d in g\nin\nT h is S t a n d a r d\nL is t o f Q\nu 0 t e d S t a n d a r d s\nA dditio n\n:E x p la n a tio n\no f P r o v is io n s\n∞蛆蛆蛆铊心北北娼姐蛎\n∞鸲的的",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 12,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 140,
+      "unique_chars": 74,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 1,
+      "bbox": null,
+      "raw_text": "1\n总\n1 ．O\n．1\n为了在钢结构现场检测中\n，做到安全适用\n、数据准确\n、\n确保质量\n、便于操作\n，制定本标准\n。\n1 ．0\n．2\n本标准适用于钢结构中有关连接\n、变形\n、钢材厚度\n、钢\n材品种\n、涂装厚度\n、动力特性等的现场检测及检测结果的评价\n。\n1 ．0\n．3\n钢结构现场检测除应符合本标准的规定外\n，尚应符合国\n家现行有关标准的规定\nwww.weboos.com",
+      "clean_text": "1 总\n1 .O .1\n为了在钢结构现场检测中\n,做到安全适用\n、数据准确\n确保质量\n、便于操作\n,制定本标准\n1 .0 .2\n本标准适用于钢结构中有关连接\n、变形\n、钢材厚度\n、钢\n材品种\n、涂装厚度\n、动力特性等的现场检测及检测结果的评价\n1 .0 .3\n钢结构现场检测除应符合本标准的规定外\n,尚应符合国\n家现行有关标准的规定",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "suspected_clause_number_pollution:1 .O .1",
+        "spaced_clause_number:1 .0 .2",
+        "spaced_clause_number:1 .0 .3"
+      ]
+    },
+    {
+      "physical_page": 13,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 489,
+      "unique_chars": 152,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 2,
+      "bbox": null,
+      "raw_text": "2\n术语和符号\n2\n．1\n术\n语\n2\n．1 ．1\n现场检测\nin _ s it e\nt e s tin g\n对钢结构实体实施的原位检查\n、测量和检验等工作\n。\n2\n．1 ．2\n目视检测\nv is u a l te s tin g\n用人的肉眼或借助低倍放大镜，对材料表面进行直接观察的\n检测方法\n。\n2\n．1 ．3\n无损检测\nn o n d e s t r u c tiv e\nt e s tin g\n对材料或工件实施的\n一\n种不损害其使用性能或用途的检测\n方法\n。\n2\n．1 ．4\n磁粉检测\nm\na g n e tic p a r tic le te s tin g\n利用缺陷处漏磁场与磁粉的相互作用\n，显示铁磁性材料表面\n和近表面缺陷的无损检测方法\n。\n2\n．1 ．5\n渗透检测\np e n e t r a n t t e s tin g\n利用毛细管作用原理检测材料表面开口性缺陷的无损检测\n方法\n。\n2\n．1 ．6\n超声波检测\nu lt r a s o n ic\nte s tin g\n利用超声波在介质中遇到界面产生反射的性质及其在传播时\n产生衰减的规律\n，来检测缺陷的无损检测方法\n。\n2\n．1 ．7\n射线检测\nr a d io g r a phic\nt e s tin g\n利用被检工件对透入射线的不同吸收来检测缺陷的无损检测\n方法\n。\n2\n．1 ．8\n线型缺陷\nlin e a r d e fe c t s\n．\n缺陷的长度与宽度之比大于3\n。\n2\n．1 ．9\n圆型缺陷\nc ir c u la r d e fe c t s\n缺陷的长度与宽度之比小于或等于3\n。\nwww.weboos.com",
+      "clean_text": "2 术语和符号\n2 .1\n术\n语\n2 .1 .1\n现场检测\nin _ s it e\nt e s tin g\n对钢结构实体实施的原位检查\n、测量和检验等工作\n2 .1 .2\n目视检测\nv is u a l te s tin g\n用人的肉眼或借助低倍放大镜,对材料表面进行直接观察的\n检测方法\n2 .1 .3\n无损检测\nn o n d e s t r u c tiv e\nt e s tin g\n对材料或工件实施的\n种不损害其使用性能或用途的检测\n方法\n2 .1 .4\n磁粉检测\na g n e tic p a r tic le te s tin g\n利用缺陷处漏磁场与磁粉的相互作用\n,显示铁磁性材料表面\n和近表面缺陷的无损检测方法\n2 .1 .5\n渗透检测\np e n e t r a n t t e s tin g\n利用毛细管作用原理检测材料表面开口性缺陷的无损检测\n方法\n2 .1 .6\n超声波检测\nu lt r a s o n ic\nte s tin g\n利用超声波在介质中遇到界面产生反射的性质及其在传播时\n产生衰减的规律\n,来检测缺陷的无损检测方法\n2 .1 .7\n射线检测\nr a d io g r a phic\nt e s tin g\n利用被检工件对透入射线的不同吸收来检测缺陷的无损检测\n方法\n.1 .8\n线型缺陷\nlin e a r d e fe c t s\n.\n缺陷的长度与宽度之比大于3\n.1 .9\n圆型缺陷\nc ir c u la r d e fe c t s\n缺陷的长度与宽度之比小于或等于3",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:2 .1 .1",
+        "spaced_clause_number:2 .1 .2",
+        "spaced_clause_number:2 .1 .3",
+        "spaced_clause_number:2 .1 .4",
+        "spaced_clause_number:2 .1 .5",
+        "spaced_clause_number:2 .1 .6",
+        "spaced_clause_number:2 .1 .7"
+      ]
+    },
+    {
+      "physical_page": 14,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 445,
+      "unique_chars": 152,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 2,
+      "bbox": null,
+      "raw_text": "2\n．1 ．10\n焊缝缺陷\nw\ne ld d e fe c t s\n焊缝中的裂纹\n、未焊透\n、未熔合\n、夹渣\n、气孔等\n。\n2\n．1 ．1 l\n焊缝裂纹\nw\ne ld\nc r a c k\n焊缝中原子结合遭到破坏\n，而导致在新界面上产生缝隙\n。\n2\n．1 ．1 2\n未焊透\nla c k\no f p e n e t r a tio n\n母材金属未熔化，焊接金属未进人母材金属内而导致接头根\n部的缺陷\n。\n2\n．1 - 13\n未熔合\nla c k\no f fu s io n\n焊接金属与母材金属之间或焊接金属之间未熔化结合在\n一\n起\n的缺陷\n。\n2\n．1 ．14\n焊缝夹渣\nw\ne ld\ns la g in c lu s io n\n焊接后残留在焊缝中的熔渣\n、金属氧化物夹杂等\n。\n2\n．1 ．15\n平面型缺陷\np la n a r d e fe c t s\n两维尺寸的缺陷，例如\n，裂纹\n、未熔合以及钢板的分层\n、层\n状撕裂等\n。\n2\n．1 ．16\n体积型缺陷\nv o lu m\ne d e fe c t s\n三维尺寸的缺陷\n，例如\n，气孔\n、夹渣\n、夹杂等\n。\n2\n．2\n符\n号\n2\n．2\n．1\n几何参数\np\n一\n斜探头的折射角；\nK\n—\n—\n斜探头的斜率(即ta n p\n；\nL\n—\n—\n线型缺陷的显示长度；\nd\n—\n—\n圆型缺陷的主轴长度；\n6\n一\n试块或焊缝宽度；\nD\n。\n—\n—\n声源有效直径；\n△L\n—\n—\n缺陷指示长度；\nS\n—\n—\n声程；\n艿\n一\n母材或被测物的厚度；\nW\n—\n—\n探头接触面宽度；\n．\nwww.weboos.com",
+      "clean_text": ".1 .10\n焊缝缺陷\nw\ne ld d e fe c t s\n焊缝中的裂纹\n、未焊透\n、未熔合\n、夹渣\n、气孔等\n2 .1 .1 l\n焊缝裂纹\nw\ne ld\nc r a c k\n焊缝中原子结合遭到破坏\n,而导致在新界面上产生缝隙\n2 .1 .1 2\n未焊透\nla c k\no f p e n e t r a tio n\n母材金属未熔化,焊接金属未进人母材金属内而导致接头根\n部的缺陷\n2 .1 - 13\n未熔合\nla c k\no f fu s io n\n焊接金属与母材金属之间或焊接金属之间未熔化结合在\n起\n的缺陷\n2 .1 .14\n焊缝夹渣\nw\ne ld\ns la g in c lu s io n\n焊接后残留在焊缝中的熔渣\n、金属氧化物夹杂等\n2 .1 .15\n平面型缺陷\np la n a r d e fe c t s\n两维尺寸的缺陷,例如\n,裂纹\n、未熔合以及钢板的分层\n、层\n状撕裂等\n2 .1 .16\n体积型缺陷\nv o lu m\ne d e fe c t s\n三维尺寸的缺陷\n,例如\n,气孔\n、夹渣\n、夹杂等\n2 .2\n符\n号\n2 .2\n.1\n几何参数\np\n斜探头的折射角;\nK\n斜探头的斜率(即ta n p\n;\nL\n线型缺陷的显示长度;\nd\n圆型缺陷的主轴长度;\n6 试块或焊缝宽度;\nD\n声源有效直径;\n△L\n缺陷指示长度;\nS\n声程;\n艿\n母材或被测物的厚度;\nW\n探头接触面宽度;\n.",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:2 .1 .1 l",
+        "spaced_clause_number:2 .1 .1 2",
+        "spaced_clause_number:2 .1 .14",
+        "spaced_clause_number:2 .1 .15",
+        "spaced_clause_number:2 .1 .16"
+      ]
+    },
+    {
+      "physical_page": 15,
+      "role": "body",
+      "extraction": "hybrid",
+      "readable": "ocr_suspect",
+      "char_count": 21,
+      "unique_chars": 18,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "A\n—\n—\n波长\n。\n2\n．2\n．2\n力学参数\nt\n—\n—\n施工终拧扭矩值\nwww.weboos.com\n和",
+      "clean_text": "A\n波长\n2 .2\n.2\n力学参数\nt\n施工终拧扭矩值\n和",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 16,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 470,
+      "unique_chars": 155,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 3,
+      "bbox": null,
+      "raw_text": "3\n基本规定\n3\n．1\n钢结构检测的分类\n3\n．1．1\n钢结构的检测可分为在建钢结构的检测和既有钢结构的\n检测\n。\n3\n．1．2\n当遇到下列情况之\n一\n时\n，应按在建钢结构进行检测\n：\n1\n在钢结构材料检查或施工验收过程中需了解质量状况；\n2\n对施工质量或材料质量有怀疑或争议；\n3\n对工程事故\n，需要通过检测\n，分析事故的原因以及对结\n构可靠性的影响\n。\n3\n．1．3\n当遇到下列情况之\n一\n时\n，应按既有钢结构进行检测\n：\nl\n钢结构安全鉴定；\n2\n钢结构抗震鉴定；\n3\n钢结构大修前的可靠性鉴定；\n4\n建筑改变用途\n、改造\n、加层或扩建前的鉴定；\n5\n受到灾害\n、环境侵蚀等影响的鉴定；\n6\n对既有钢结构的可靠性有怀疑或争议\n。\n3\n．1 ．4\n钢结构的现场检测应为钢结构质量的评定或钢结构性能\n的鉴定提供真实\n、可靠\n、有效的检测数据和检测结论\n。\n3\n．2\n检测工作程序与基本要求\n3\n．2\n．1\n钢结构检测工作的程序\n，宜按图3\n．2\n．1 的框图进行\n。\n3\n．2\n．2\n现场调查宜包括下列工作内容\n：\nl\n收集被检测钢结构的设计图纸\n、设计文件\n、设计变更\n、\n施工记录\n、施工验收和工程地质勘察报告等资料；\n2\n调查被检测钢结构现状\n，环境条件\n，使用期间是否已进\n行过检测或维修加固情况以及用途与荷载等变更情况\nwww.weboos.com",
+      "clean_text": "3 基本规定\n3 .1\n钢结构检测的分类\n3 .1.1\n钢结构的检测可分为在建钢结构的检测和既有钢结构的\n检测\n3 .1.2\n当遇到下列情况之\n时\n,应按在建钢结构进行检测\n:\n1 在钢结构材料检查或施工验收过程中需了解质量状况;\n2 对施工质量或材料质量有怀疑或争议;\n3 对工程事故\n,需要通过检测\n,分析事故的原因以及对结\n构可靠性的影响\n3 .1.3\n当遇到下列情况之\n时\n,应按既有钢结构进行检测\n:\nl\n钢结构安全鉴定;\n2 钢结构抗震鉴定;\n3 钢结构大修前的可靠性鉴定;\n4 建筑改变用途\n、改造\n、加层或扩建前的鉴定;\n5 受到灾害\n、环境侵蚀等影响的鉴定;\n6 对既有钢结构的可靠性有怀疑或争议\n3 .1 .4\n钢结构的现场检测应为钢结构质量的评定或钢结构性能\n的鉴定提供真实\n、可靠\n、有效的检测数据和检测结论\n3 .2\n检测工作程序与基本要求\n3 .2\n.1\n钢结构检测工作的程序\n,宜按图3\n.2\n.1 的框图进行\n3 .2\n.2\n现场调查宜包括下列工作内容\n:\nl\n收集被检测钢结构的设计图纸\n、设计文件\n、设计变更\n施工记录\n、施工验收和工程地质勘察报告等资料;\n调查被检测钢结构现状\n,环境条件\n,使用期间是否已进\n行过检测或维修加固情况以及用途与荷载等变更情况",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:3 .1.1",
+        "spaced_clause_number:3 .1.2",
+        "spaced_clause_number:3 .1.3",
+        "spaced_clause_number:3 .1 .4"
+      ]
+    },
+    {
+      "physical_page": 17,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 194,
+      "unique_chars": 100,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "图3\n．2\n．1\n检测工作程序框图\n3\n向有关人员进行调查；\n4\n进\n一\n步明确委托方的检测目的和具体要求\n。\n3\n．2\n．3\n检测项目应根据现场调查情况确定\n，并应制定相应的检\n测方案\n。检测方案宜包括下列主要内容\n：\nl\n概况\n，主要包括设计依据\n、结构形式\n、建筑面积\n、总层\n数\n，设计\n、施工及监理单位\n，建造年代等\n；\n2\n检测目的或委托方的检测要求；\n3\n检测依据\n，主要包括检测所依据的标准及有关的技术资\n料等；\n4\n检测项目和选用的检测方法以及检测的数量\nwww.weboos.com",
+      "clean_text": "图3\n.2\n.1\n检测工作程序框图\n3 向有关人员进行调查;\n4 进\n步明确委托方的检测目的和具体要求\n3 .2\n.3\n检测项目应根据现场调查情况确定\n,并应制定相应的检\n测方案\n。检测方案宜包括下列主要内容\n:\nl\n概况\n,主要包括设计依据\n、结构形式\n、建筑面积\n、总层\n数\n,设计\n、施工及监理单位\n,建造年代等\n;\n检测目的或委托方的检测要求;\n检测依据\n,主要包括检测所依据的标准及有关的技术资\n料等;\n检测项目和选用的检测方法以及检测的数量",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 18,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 556,
+      "unique_chars": 203,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 5,
+      "bbox": null,
+      "raw_text": "5\n检测人员和仪器设备情况；\n6\n检测工作进度计划；\n7\n所需要委托方与检测单位的配合工作；\n8\n检测中的安全措施；\n9\n检测中的环保措施\n。\n3\n．2\n．4\n检测的原始记录\n，应记录在专用记录纸上；记录数据应\n准确\n、字迹清晰\n、信息完整\n，不得追记\n、涂改\n，如有笔误\n，应进\n行杠改\n，并应由修改人签署姓名及日期\n。当采用自动记录时\n，应\n符合有关要求\n。原始记录应由检验及审核人员签字\n。\n3\n．2\n．5\n当发现检测数据数量不足或检测数据出现异常情况时\n，\n应进行补充检测\n。\n3\n．3\n无损检测方法的选用\n3\n．3\n．1\n钢结构焊缝常用的无损检测可采用磁粉检测\n、渗透检测\n、\n超声波检测和射线检测\n。\n3\n．3\n．2\n钢结构的无损检测宜根据无损检测方法的适用范围以及\n建筑结构状况和现场条件按表3\n．3\n．2 选择\n。\n表3\n．3\n．2\n无损检测方法的选用\n序号\n检测方法\n适用范围\n1\n磁粉检测\n铁磁性材料表面和近表面缺陷的检测\n2\n渗透检测\n表面开口性缺陷的检测\n3\n超声波检测\n内部缺陷的检测\n，主要用于平面型缺陷的检测\n4\n射线检测\n内部缺陷的检测\n，主要用于体积型缺陷的检测\n3\n．3\n．3\n当钢结构中焊缝采用磁粉检测\n、渗透检测\n、超声波检测\n和射线检测时\n，应经目视检测合格且焊缝冷却到环境温度后进\n行\n。对于低合金结构钢等有延迟裂纹倾向的焊缝应在2 4 h 后进行\n检测\n。\n3\n．3\n．4\n当采用射线检测钢结构内部缺陷时\n，在检测现场周边区\n域应采取相应的防护措施\n。射线检测可按现行国家标准《金属熔\nwww.weboos.com",
+      "clean_text": "检测人员和仪器设备情况;\n检测工作进度计划;\n7 所需要委托方与检测单位的配合工作;\n8 检测中的安全措施;\n9 检测中的环保措施\n3 .2\n.4\n检测的原始记录\n,应记录在专用记录纸上;记录数据应\n准确\n、字迹清晰\n、信息完整\n,不得追记\n、涂改\n,如有笔误\n,应进\n行杠改\n,并应由修改人签署姓名及日期\n。当采用自动记录时\n,应\n符合有关要求\n。原始记录应由检验及审核人员签字\n3 .2\n.5\n当发现检测数据数量不足或检测数据出现异常情况时\n,\n应进行补充检测\n3 .3\n无损检测方法的选用\n3 .3\n.1\n钢结构焊缝常用的无损检测可采用磁粉检测\n、渗透检测\n超声波检测和射线检测\n3 .3\n.2\n钢结构的无损检测宜根据无损检测方法的适用范围以及\n建筑结构状况和现场条件按表3\n.3\n.2 选择\n表3\n.3\n.2\n无损检测方法的选用\n序号\n检测方法\n适用范围\n1 磁粉检测\n铁磁性材料表面和近表面缺陷的检测\n2 渗透检测\n表面开口性缺陷的检测\n3 超声波检测\n内部缺陷的检测\n,主要用于平面型缺陷的检测\n4 射线检测\n内部缺陷的检测\n,主要用于体积型缺陷的检测\n3 .3\n.3\n当钢结构中焊缝采用磁粉检测\n、渗透检测\n、超声波检测\n和射线检测时\n,应经目视检测合格且焊缝冷却到环境温度后进\n行\n。对于低合金结构钢等有延迟裂纹倾向的焊缝应在2 4 h 后进行\n检测\n.3\n.4\n当采用射线检测钢结构内部缺陷时\n,在检测现场周边区\n域应采取相应的防护措施\n。射线检测可按现行国家标准《金属熔",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 19,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 556,
+      "unique_chars": 157,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "化焊焊接接头射线照相》G B ／T\n3 3 2 3 的有关规定执行\n。\n3\n．4\n抽样比例及合格判定\n3\n．4\n．1\n钢结构现场检测可采用全数检测或抽样检测\n。\n当抽样检\n测时\n，宜采用随机抽样或约定抽样方法\n。\n3\n．4\n．2\n当遇到下列情况之\n一\n时\n，宜采用全数检测\n：\nl\n外观缺陷或表面损伤的检查；\n2\n受检范围较小或构件数量较少；\n3\n构件质量状况差异较大；\n4\n灾害发生后对结构受损情况的识别；\n5\n委托方要求进行全数检测\n。\n3\n．4\n．3\n在建钢结构按检验批检测时\n，其抽样检测的比例及合格\n判定应符合现行国家标准\n《钢结构工程施工质量验收规范》\nG B 50 2 0 5 的规定\n。\n3\n．4\n．4\n既有钢结构计数抽样检测时\n，其每批抽样检测的最小样\n本容量不应小于表3\n．4\n．4 的限定值\n。\n表3\n．4\n．4\n既有钢结构抽样检测的最小样本容量\n检验批\n的容量\n最小样本容量\n检验批\n的容量\n最小样本容量\nA\nB\nC\nA\nB\nC\n3 ～\n8\n9 ～\n1 5\n1 6\n～\n2 5\n2 6\n～\n5 0\n5 1 ～\n9 O\n9 1\n～\n1 5 O\n2\n2\n3\n5\n5\n8\n2\n3\n5\n8\n1 3\n2 O\n3\n5\n．\n8\n1 3\n2 0\n3 2\n15 1\n～\n2 8O\n2 8 1\n～\n5 0 0\n5 O 1 ～\n1 2 O O\n1 2 O 1\n～\n3 2 O 0\n3 2 O l ～\n1 O 0 O 0\n13\n2 O\n3 2\n5 O\n8 O\n—\n—\n—\n—\n3 2\n5 O\n8 O\n1 2 5\n2 O O\n—\n—\n—\nr\n5 O\n8 O\n1 2 5\n2 O O\n3 1 5\n一\n—\n_\n—\n—\n注：l\n表中A\n、\nB\n、\nC 为检测类别\n，检测类别A 适用于\n一\n般施工质量的检测\n，检\n测类别B 适用于结构质量或性能魄捡测\n，检测类圳【\n’ 适用于结构质量或性\n能的严格检测或复检；\n2\n无特别说明时\n，样本为构件\n。\nwww.weboos.com",
+      "clean_text": "化焊焊接接头射线照相》G B /T\n3 3 2 3 的有关规定执行\n3 .4\n抽样比例及合格判定\n3 .4\n.1\n钢结构现场检测可采用全数检测或抽样检测\n当抽样检\n测时\n,宜采用随机抽样或约定抽样方法\n3 .4\n.2\n当遇到下列情况之\n时\n,宜采用全数检测\n:\nl\n外观缺陷或表面损伤的检查;\n2 受检范围较小或构件数量较少;\n3 构件质量状况差异较大;\n4 灾害发生后对结构受损情况的识别;\n5 委托方要求进行全数检测\n3 .4\n.3\n在建钢结构按检验批检测时\n,其抽样检测的比例及合格\n判定应符合现行国家标准\n《钢结构工程施工质量验收规范》\nG B 50 2 0 5 的规定\n3 .4\n.4\n既有钢结构计数抽样检测时\n,其每批抽样检测的最小样\n本容量不应小于表3\n.4\n.4 的限定值\n表3\n.4\n.4\n既有钢结构抽样检测的最小样本容量\n检验批\n的容量\n最小样本容量\n检验批\n的容量\n最小样本容量\nA\nB\nC\nA\nB\nC\n3 ~\n8\n9 ~\n1 5\n1 6\n~\n2 5\n2 6\n~\n5 0\n5 1 ~\n9 O\n9 1\n~\n1 5 O\n2\n2\n3\n5\n5 1 3\n8 2 O\n2\n3\n5\n8 1 3\n3 15 1\n5 .\n8 5 O 1 ~\n2 0\n3 2\n~\n2 8O\n2 8 1\n~\n5 0 0\n1 2 O O\n1 2 O 1\n~\n3 2 O 0\n3 2 O l ~\n1 O 0 O 0\n13 3 2\n2 O\n3 2\n5 O\n8 O\n5 O\n8 O\n1 2 5\n2 O O\nr\n5 O\n8 O\n1 2 5\n2 O O\n3 1 5\n_\n注:l\n表中A\nB\nC 为检测类别\n,检测类别A 适用于\n般施工质量的检测\n,检\n测类别B 适用于结构质量或性能魄捡测\n,检测类圳【\n’ 适用于结构质量或性\n能的严格检测或复检;\n无特别说明时\n,样本为构件",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 20,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 441,
+      "unique_chars": 121,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 3,
+      "bbox": null,
+      "raw_text": "3\n．4\n．5\n既有钢结构计数抽样检测时\n，根据检验批中的不合格数\n，\n判断检验批是否合格\n。检验批的合格判定\n，应符合下列规定\n：\nl\n计数抽样检测的对象为主控项目时\n，应按表3\n．4\n．5\n—\n1\n判定；\n2\n计数抽样检测的对象为\n一\n般项目时\n，应按表3\n．4\n．5\n—\n2\n判定\n。\n表3\n．4\n．5\n— 1\n主控项目的判定\n样本\n容量\n合格\n判定数\n不合格\n判定数\n样本\n容量\n合格\n判定数\n不合格\n判定数\n2\n～\n5\n8\n～\n13\n2O\n3 2\n50\n0\n1\n2\n3\n5\n1\n2\n3\n4\n6\n8 O\n1 2 5\n2 O O\n>\n3 1 5\nJ _\nJ\nL\n7\n1 O\n1 4\n2 1\n_ —\n—\n9\n1 1\n15\n2 2\n—\n—\n表3\n．4\n．5\n— 2\n一\n般项目的判定\n样本\n容量\n合格\n判定数\n不合格\n判定数\n样本\n容量\n合格\n判定数\n不合格\n判定数\n2\n～\n5\n8\n1 3\n2 0\n1\n2\n3\n5\n2\n3\n4\n6\n3 2\n5 O\n8 O\n≥1 2 5\n7\n10\n1 4\n2 1\n9\n1 1\n1 5\n2 2\n3\n．5\n检测设备和检测人员\n3\n．5\n．1\n钢结构检测所用的仪器\n、设备和量具应有产品合格证\n、\n计量检定机构出具的有效期内的检定(校准) 证书\n，仪器设备的\n精度应满足检测项目的要求\n。检测所用检测试剂应标明生产日期\n和有效期\n，并应具有产品合格证和使用说明书\n。\n3\n．5\n．2\n检测人员应经过培训取得上岗资格；从事钢结构无损检\n’\nwww.weboos.com",
+      "clean_text": ".4\n.5\n既有钢结构计数抽样检测时\n,根据检验批中的不合格数\n,\n判断检验批是否合格\n。检验批的合格判定\n,应符合下列规定\n:\nl\n计数抽样检测的对象为主控项目时\n,应按表3\n.4\n.5\n1\n判定;\n2 计数抽样检测的对象为\n般项目时\n,应按表3\n.4\n.5\n2\n判定\n表3\n.4\n.5\n— 1\n主控项目的判定\n样本\n容量\n合格\n判定数\n不合格\n判定数\n样本\n容量\n合格\n判定数\n不合格\n判定数\n2 ~\n5\n8 ~\n13\n2O\n3 2\n50\n0\n1\n2\n3\n5\n1\n2\n3\n4 >\n6\n8 O\n1 2 5\n2 O O\n3 1 5\nJ _\nJ\nL\n7\n1 O\n1 4\n2 1\n_ —\n9\n1 1\n15\n2 2\n表3\n.4\n.5\n— 2\n般项目的判定\n样本\n容量\n合格\n判定数\n不合格\n判定数\n样本\n容量\n合格\n判定数\n不合格\n判定数\n2 ~\n5\n8\n1 3\n2 0\n1\n2\n3\n5\n2\n3\n4\n6 ≥1 2 5\n3 2\n5 O\n8 O\n7\n10\n1 4\n2 1\n9\n1 1\n1 5\n2 2\n3 .5\n检测设备和检测人员\n3 .5\n.1\n钢结构检测所用的仪器\n、设备和量具应有产品合格证\n计量检定机构出具的有效期内的检定(校准) 证书\n,仪器设备的\n精度应满足检测项目的要求\n。检测所用检测试剂应标明生产日期\n和有效期\n,并应具有产品合格证和使用说明书\n.5\n.2\n检测人员应经过培训取得上岗资格;从事钢结构无损检\n’",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 21,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 550,
+      "unique_chars": 217,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "测的人员应按现行国家标准《无损检测\n人员资格鉴定与认证》\nG B ／T\n9 4 4 5 进行相应级别的培训\n、考核\n，并持有相应考核机构\n颁发的资格证书\n。\n3\n．5\n．3\n取得不同无损检测方法的各技术等级人员不得从事与该\n方法和技术等级以外的无损检测工作\n。\n3\n．5\n．4\n从事射线检测的人员上岗前应进行辐射安全知识的培训\n，\n并应取得放射工作人员证\n。\n3\n．5\n．5\n从事钢结构无损检测的人员\n，视力应满足下列要求\n：\n1\n每年应检查\n一\n次视力\n，无论是否经过矫正\n，在不小于\n3 0 O m\nm\n距离处\n，\n一\n只眼睛或两只眼睛的近视力应能读出T im\ne s\nN\ne w\nR o m\na n 4\n．5 ：\n2\n从事磁粉\n、渗透检测的人员\n，不得有色盲\n。\n3\n．5\n．6\n现场检测工作应由两名或两名以上检测人员承担\n。\n3\n．6\n检测报告\n3\n．6\n．1\n检测报告应对所检测的项目作出是否符合设计文件要求\n或相应验收规范的规定\n。既有钢结构性能的检测报告应给出所检\n项目的检测结论\n，并应为钢结构的鉴定提供可靠的依据\n。\n3\n。6\n．2\n检测报告应包括下列内容\n：\nl\n委托单位名称；\n2\n建筑工程概况\n，包括工程名称\n、结构类型\n、规模\n、施工\n日期及现状等；\n3\n建设单位\n、设计单位\n、施工单位及监理单位名称；\n4\n检测原因\n、检测目的\n，以往检测情况概述；\n5\n检测项目\n、检测方法及依据的标准；\n6\n抽样方案及数量；\n7\n检测日期\n，报告完成日期；\n8\n检测项目中的主要分类检测数据和汇总结果\n，检测结论；\n9\n主检\n、审核和批准人员的签名\nwww.weboos.com",
+      "clean_text": "测的人员应按现行国家标准《无损检测\n人员资格鉴定与认证》\nG B /T\n9 4 4 5 进行相应级别的培训\n、考核\n,并持有相应考核机构\n颁发的资格证书\n3 .5\n.3\n取得不同无损检测方法的各技术等级人员不得从事与该\n方法和技术等级以外的无损检测工作\n3 .5\n.4\n从事射线检测的人员上岗前应进行辐射安全知识的培训\n,\n并应取得放射工作人员证\n3 .5\n.5\n从事钢结构无损检测的人员\n,视力应满足下列要求\n:\n1 每年应检查\n次视力\n,无论是否经过矫正\n,在不小于\n3 0 O m\n距离处\n,\n只眼睛或两只眼睛的近视力应能读出T im\ne s\nN\ne w\nR o m\na n 4\n.5 :\n2 从事磁粉\n、渗透检测的人员\n,不得有色盲\n3 .5\n.6\n现场检测工作应由两名或两名以上检测人员承担\n3 .6\n检测报告\n3 .6\n.1\n检测报告应对所检测的项目作出是否符合设计文件要求\n或相应验收规范的规定\n。既有钢结构性能的检测报告应给出所检\n项目的检测结论\n,并应为钢结构的鉴定提供可靠的依据\n3 。6\n.2\n检测报告应包括下列内容\n:\nl\n委托单位名称;\n2 建筑工程概况\n,包括工程名称\n、结构类型\n、规模\n、施工\n日期及现状等;\n3 建设单位\n、设计单位\n、施工单位及监理单位名称;\n4 检测原因\n、检测目的\n,以往检测情况概述;\n5 检测项目\n、检测方法及依据的标准;\n抽样方案及数量;\n检测日期\n,报告完成日期;\n检测项目中的主要分类检测数据和汇总结果\n,检测结论;\n主检\n、审核和批准人员的签名",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 22,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 512,
+      "unique_chars": 187,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 4,
+      "bbox": null,
+      "raw_text": "4\n外观质量检测\n4\n．1\n一\n般规定\n4\n．1 ．1\n本章适用于钢结构现场外观质量的检测\n。\n4\n．1 ．2\n直接目视检测时\n，眼睛与被检工件表面的距离不得大于\n6 0 0 m\nm\n，视线与被检工件表面所成的夹角不得小于3 0\n。\n，并宜从\n多个角度对工件进行观察\n。\n4\n．1 ．3\n被测工件表面的照明亮度不宜低于1 6 0 lx\n；当对细小缺\n陷进行鉴别时\n，照明亮度不得低于54 0 lx\n。\n4\n．2\n辅助工\n具\n4\n．2\n．1\n对细小缺陷进行鉴别时\n，可使用2 倍\n～\n6 倍的放大镜\n。\n4\n．2\n．2\n对焊缝的外形尺寸可用焊缝检验尺进行测量\n。\n4\n．3\n外观质量\n4\n．3\n．1\n钢材表面不应有裂纹\n、折叠\n、夹层\n，钢材端边或断口处\n不应有分层\n、夹渣等缺陷\n。\n4\n．3\n．2\n当钢材的表面有锈蚀\n、麻点或划伤等缺陷时\n，其深度不\n得大于该钢材厚度负偏差值的1／2\n。\n4\n．3\n．3\n焊缝外观质量的目视检测应在焊缝清理完毕后进行\n，焊\n缝及焊缝附近区域不得有焊渣及飞溅物\n。焊缝焊后目视检测的内\n容应包括焊缝外观质量\n、焊缝尺寸\n，其外观质量及尺寸允许偏差\n应符合现行国家标准《钢结构工程施工质量验收规范》\nG B 5O 2 O 5 的有关规定\n。\n4\n．3\n．4\n高强度螺栓连接副终拧后\n，螺栓丝扣外露应为2 扣\n～\n3\n扣\n，其中允许有10 9／6的螺栓丝扣外露1 扣或4 扣；扭剪型高强\n度螺栓连接副终拧后\n，未拧掉梅花头的螺栓数不宜多于该节点总\n7\nwww.weboos.com",
+      "clean_text": "4 外观质量检测\n4 .1\n般规定\n4 .1 .1\n本章适用于钢结构现场外观质量的检测\n4 .1 .2\n直接目视检测时\n,眼睛与被检工件表面的距离不得大于\n6 0 0 m\n,视线与被检工件表面所成的夹角不得小于3 0\n,并宜从\n多个角度对工件进行观察\n4 .1 .3\n被测工件表面的照明亮度不宜低于1 6 0 lx\n;当对细小缺\n陷进行鉴别时\n,照明亮度不得低于54 0 lx\n4 .2\n辅助工\n具\n4 .2\n.1\n对细小缺陷进行鉴别时\n,可使用2 倍\n~\n6 倍的放大镜\n4 .2\n.2\n对焊缝的外形尺寸可用焊缝检验尺进行测量\n4 .3\n外观质量\n4 .3\n.1\n钢材表面不应有裂纹\n、折叠\n、夹层\n,钢材端边或断口处\n不应有分层\n、夹渣等缺陷\n4 .3\n.2\n当钢材的表面有锈蚀\n、麻点或划伤等缺陷时\n,其深度不\n得大于该钢材厚度负偏差值的1/2\n4 .3\n.3\n焊缝外观质量的目视检测应在焊缝清理完毕后进行\n,焊\n缝及焊缝附近区域不得有焊渣及飞溅物\n。焊缝焊后目视检测的内\n容应包括焊缝外观质量\n、焊缝尺寸\n,其外观质量及尺寸允许偏差\n应符合现行国家标准《钢结构工程施工质量验收规范》\nG B 5O 2 O 5 的有关规定\n.3\n.4\n高强度螺栓连接副终拧后\n,螺栓丝扣外露应为2 扣\n~\n扣\n,其中允许有10 9/6的螺栓丝扣外露1 扣或4 扣;扭剪型高强\n度螺栓连接副终拧后\n,未拧掉梅花头的螺栓数不宜多于该节点总",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:4 .1 .1",
+        "spaced_clause_number:4 .1 .2",
+        "spaced_clause_number:4 .1 .3"
+      ]
+    },
+    {
+      "physical_page": 23,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 114,
+      "unique_chars": 69,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "螺栓数的5 ％\n。\n4\n．3\n．5\n涂层不应有漏涂\n，表面不应存在脱皮\n、泛锈\n、龟裂和起\n泡等缺陷\n，不应出现裂缝\n，涂层应均匀\n、无明显皱皮\n、流坠\n、乳\n突\n、针眼和气泡等\n，涂层与钢基材之间和各涂层之间应粘结牢\n固\n，无空鼓\n、脱层\n、明显凹陷\n、粉化松散和浮浆等缺陷\nwww.weboos.com",
+      "clean_text": "螺栓数的5 %\n4 .3\n.5\n涂层不应有漏涂\n,表面不应存在脱皮\n、泛锈\n、龟裂和起\n泡等缺陷\n,不应出现裂缝\n,涂层应均匀\n、无明显皱皮\n、流坠\n、乳\n突\n、针眼和气泡等\n,涂层与钢基材之间和各涂层之间应粘结牢\n固\n,无空鼓\n、脱层\n、明显凹陷\n、粉化松散和浮浆等缺陷",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 24,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 550,
+      "unique_chars": 209,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 5,
+      "bbox": null,
+      "raw_text": "5\n表面质量的磁粉检测\n5\n．1\n一\n般规定\n5\n．1 ．1\n本章适用于铁磁性材料熔化焊焊缝表面或近表面缺陷的\n检测\n。\n5\n．1．2\n钢结构铁磁性原材料的表面或近表面缺陷\n，可按照本章\n的规定进行检测\n。\n5\n．2\n设备与器材\n5\n．2\n．1\n磁粉探伤装置应根据被测工件的形状\n、尺寸和表面状态\n选择，并应满足检测灵敏度的要求\n。\n5\n．2\n．2\n对于磁轭法检测装置\n，当极间距离为1 5 0 m\nm\n、磁极与试\n件表面间隙为0\n．5 m\nm\n时\n，其交流电磁轭提升力应大于4 5 N\n，直\n流电磁轭提升力应大于1 7 7 N\n。\n5\n．2\n．3\n对接管子和其他特殊试件焊缝的检测可采用线圈法\n、平\n行电缆法等\n。对于铸钢件可采用通过支杆直接通电的触头法\n，触\n头间距宜为7 5 m\nm\n～\n2 0 O m\nm\n。\n5\n．2\n．4\n磁悬液施加装置应能均匀地喷洒磁悬液到试件上\n。磁粉\n探伤仪的其他装置应符合现行国家标准《无损检测\n磁粉检测\n第3 部分\n：设备》G B ／T\n1 5 8 2 2\n．3 的有关规定\n。\n5\n．2\n．5\n磁粉检测中的磁悬液可选用油剂或水剂作为载液\n。常用\n的油剂可选用无味煤油\n、变压器油\n、煤油与变压器油的混合液；\n常用的水剂可选用含有润滑剂\n、防锈剂\n、消泡剂等的水溶液\n。\n5\n．2\n．6\n在配制磁悬液时\n，应先将磁粉或磁膏用少量载液调成均\n匀状\n，再在连续搅拌中缓慢加入所需载液\n，应使磁粉均匀弥散在\n载液中\n，直至磁粉和载液达到规定比例\n。磁悬液的检验应按现行\n国家标准《无损检测\n磁粉检测\n第2 部分\n：检测介质》G B ／\nwww.weboos.com",
+      "clean_text": "5 表面质量的磁粉检测\n5 .1\n般规定\n5 .1 .1\n本章适用于铁磁性材料熔化焊焊缝表面或近表面缺陷的\n检测\n5 .1.2\n钢结构铁磁性原材料的表面或近表面缺陷\n,可按照本章\n的规定进行检测\n5 .2\n设备与器材\n5 .2\n.1\n磁粉探伤装置应根据被测工件的形状\n、尺寸和表面状态\n选择,并应满足检测灵敏度的要求\n5 .2\n.2\n对于磁轭法检测装置\n,当极间距离为1 5 0 m\n、磁极与试\n件表面间隙为0\n.5 m\n时\n,其交流电磁轭提升力应大于4 5 N\n,直\n流电磁轭提升力应大于1 7 7 N\n5 .2\n.3\n对接管子和其他特殊试件焊缝的检测可采用线圈法\n、平\n行电缆法等\n。对于铸钢件可采用通过支杆直接通电的触头法\n,触\n头间距宜为7 5 m\n~\n2 0 O m\n5 .2\n.4\n磁悬液施加装置应能均匀地喷洒磁悬液到试件上\n。磁粉\n探伤仪的其他装置应符合现行国家标准《无损检测\n磁粉检测\n第3 部分\n:设备》G B /T\n1 5 8 2 2\n.3 的有关规定\n5 .2\n.5\n磁粉检测中的磁悬液可选用油剂或水剂作为载液\n。常用\n的油剂可选用无味煤油\n、变压器油\n、煤油与变压器油的混合液;\n常用的水剂可选用含有润滑剂\n、防锈剂\n、消泡剂等的水溶液\n.2\n.6\n在配制磁悬液时\n,应先将磁粉或磁膏用少量载液调成均\n匀状\n,再在连续搅拌中缓慢加入所需载液\n,应使磁粉均匀弥散在\n载液中\n,直至磁粉和载液达到规定比例\n。磁悬液的检验应按现行\n国家标准《无损检测\n磁粉检测\n第2 部分\n:检测介质》G B /",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:5 .1 .1",
+        "spaced_clause_number:5 .1.2"
+      ]
+    },
+    {
+      "physical_page": 25,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 431,
+      "unique_chars": 135,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "1 5 8 2 2\n．2 规定的方法进行\n。\n5\n．2\n．7\n对用非荧光磁粉配置的磁悬液\n，磁粉配制浓度宜为\nl0 g ／L\n～\n2 5 g ／I\n。；对用荧光磁粉配置的磁悬液\n，磁粉配制浓度宜\n为1 g ／L\n～\n2 g ／L\n。\n5\n．2\n．8\n用荧光磁悬液检测时\n，应采用黑光灯照射装置\n。当照射\n距离试件表面为3 8 O m\nm\n时\n，测定紫外线辐射强度不应小于\n10 W ／\nm\n。。\n5\n．2\n．9\n检查磁粉探伤装置\n、磁悬液的综合性能及检定被检区域\n内磁场的分布规律等可用灵敏度试片进行测试\n。\nL\n—\n0\n图5\n．2\n．1O\nA\n型灵敏度\n试片的尺寸(H 1m )\n5\n．2\n．10\nA 型灵敏度试片应采\n用10 0 肛n 1 厚的软磁材料制成；\n型号有1 号\n，2 号\n，3 号三种\n，\n其人工槽深度应分别为l 5 弘m\n、\n3 0 弘m\n和6 O 肛m\n，\nA\n型灵敏度\n试片的几何尺寸应符合图\n5\n．2\n．1O 的规定\n。\n5\n．2\n．1 l\n当磁粉检测中使用A\n型灵敏度试片有困难时\n，可用\n与A 型材质和灵敏度相同的C\n型灵敏度试片代替\n。\nC 型灵敏\n度试片厚度应为5 O 弘m\n，人工槽深度应为1 5 p m\n，其几何尺寸应\n符合图5\n．2\n．1 l 的规定\n。\n分割线\n图5\n．2\n．1 1\nC 型灵敏度试片的尺寸\n(n 1In\nwww.weboos.com",
+      "clean_text": "1 5 8 2 2\n.2 规定的方法进行\n.2\n.7\n对用非荧光磁粉配置的磁悬液\n,磁粉配制浓度宜为\nl0 g /L\n~\n2 5 g /I\n。;对用荧光磁粉配置的磁悬液\n,磁粉配制浓度宜\n为1 g /L\n~\n2 g /L\n5 .2\n.8\n用荧光磁悬液检测时\n,应采用黑光灯照射装置\n。当照射\n距离试件表面为3 8 O m\n时\n,测定紫外线辐射强度不应小于\n10 W /\n。。\n5 .2\n.9\n检查磁粉探伤装置\n、磁悬液的综合性能及检定被检区域\n内磁场的分布规律等可用灵敏度试片进行测试\nL\n0\n图5\n.2\n.1O\nA\n型灵敏度\n试片的尺寸(H 1m )\n5 .2\n.10\nA 型灵敏度试片应采\n用10 0 肛n 1 厚的软磁材料制成;\n型号有1 号\n,2 号\n,3 号三种\n,\n其人工槽深度应分别为l 5 弘m\n3 0 弘m\n和6 O 肛m\n,\nA\n型灵敏度\n试片的几何尺寸应符合图\n5 .2\n.1O 的规定\n5 .2\n.1 l\n当磁粉检测中使用A\n型灵敏度试片有困难时\n,可用\n与A 型材质和灵敏度相同的C\n型灵敏度试片代替\nC 型灵敏\n度试片厚度应为5 O 弘m\n,人工槽深度应为1 5 p m\n,其几何尺寸应\n符合图5\n.2\n.1 l 的规定\n分割线\n图5\n.2\n.1 1\nC 型灵敏度试片的尺寸\n(n 1In",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 26,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 545,
+      "unique_chars": 198,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 5,
+      "bbox": null,
+      "raw_text": "5\n．2\n．12\n在连续磁化法中使用的灵敏度试片\n，应将刻有人工槽的\n一\n侧与被检试件表面紧贴\n。可在灵敏度试片边缘用胶带粘贴\n，但\n胶带不得覆盖试片上的人工槽\n。\n5\n．3\n检测步骤\n5\n．3\n．1\n磁粉检测应按照预处理\n、磁化\n、施加磁悬液\n、磁痕观察\n与记录\n、后处理等步骤进行\n。\n5\n．3\n．2\n预处理应符合下列要求\n：\n1\n应对试件探伤面进行清理\n，清除检测区域内试件上的附\n着物(油漆\n、油脂\n、涂料\n、焊接飞浅\n、氧化皮等) ；在对焊缝进\n行磁粉检测时\n，清理区域应由焊缝向两侧母材方向各延伸2 0 m\nm\n的范围；\n2\n根据工件表面的状况\n、试件使用要求\n，选用油剂载液或\n水剂载液；\n3\n根据现场条件\n、灵敏度要求\n，确定用非荧光磁粉或荧光\n磁粉；\n4\n根据被测试件的形状\n、尺寸选定磁化方法\n。\n5\n．3\n．3\n磁化应符合下列规定\n：\nl\n磁化时\n，磁场方向宜与探测的缺陷方向垂直\n，与探伤面\n平行；\n。\n2\n当无法确定缺陷方向或有多个方向的缺陷时\n，应采用旋\n转磁场或采用两次不同方向的磁化方法\n。采用两次不同方向的磁\n化时\n，两次磁化方向间应垂直；\n3\n检测时\n，应先放置灵敏度试片在试件表面\n，检验磁场强\n度和方向以及操作方法是否正确；\n4\n用磁轭检测时\n，应有覆盖区\n，磁轭每次移动的覆盖部分\n应在10 m\nm\n～\n2 0 m\nm\n之间；\n5\n用触头法检测时\n，每次磁化的长度宜为7 5 m\nm\n～\n2 0 0 m\nm\n；\n检测过程中，应保持触头端干净\n，触头与被检表面接触应良好\n，\n电极下宜采用衬垫；\n7\nwww.weboos.com",
+      "clean_text": ".2\n.12\n在连续磁化法中使用的灵敏度试片\n,应将刻有人工槽的\n侧与被检试件表面紧贴\n。可在灵敏度试片边缘用胶带粘贴\n,但\n胶带不得覆盖试片上的人工槽\n5 .3\n检测步骤\n5 .3\n.1\n磁粉检测应按照预处理\n、磁化\n、施加磁悬液\n、磁痕观察\n与记录\n、后处理等步骤进行\n5 .3\n.2\n预处理应符合下列要求\n:\n1 应对试件探伤面进行清理\n,清除检测区域内试件上的附\n着物(油漆\n、油脂\n、涂料\n、焊接飞浅\n、氧化皮等) ;在对焊缝进\n行磁粉检测时\n,清理区域应由焊缝向两侧母材方向各延伸2 0 m\n的范围;\n2 根据工件表面的状况\n、试件使用要求\n,选用油剂载液或\n水剂载液;\n3 根据现场条件\n、灵敏度要求\n,确定用非荧光磁粉或荧光\n磁粉;\n4 根据被测试件的形状\n、尺寸选定磁化方法\n5 .3\n.3\n磁化应符合下列规定\n:\nl\n磁化时\n,磁场方向宜与探测的缺陷方向垂直\n,与探伤面\n平行;\n2 当无法确定缺陷方向或有多个方向的缺陷时\n,应采用旋\n转磁场或采用两次不同方向的磁化方法\n。采用两次不同方向的磁\n化时\n,两次磁化方向间应垂直;\n3 检测时\n,应先放置灵敏度试片在试件表面\n,检验磁场强\n度和方向以及操作方法是否正确;\n4 用磁轭检测时\n,应有覆盖区\n,磁轭每次移动的覆盖部分\n应在10 m\n~\n2 0 m\n之间;\n用触头法检测时\n,每次磁化的长度宜为7 5 m\n~\n2 0 0 m\n;\n检测过程中,应保持触头端干净\n,触头与被检表面接触应良好\n,\n电极下宜采用衬垫;",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 27,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 529,
+      "unique_chars": 187,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 6,
+      "bbox": null,
+      "raw_text": "6\n探伤装置在被检部位放稳后方可接通电源\n，移去时应先\n断开电源\n。\n5\n．3\n．4\n在施加磁悬液时\n，可先喷洒\n一\n遍磁悬液使被测部位表面\n湿润\n，在磁化时再次喷洒磁悬液\n。磁悬液宜喷洒在行进方向的前\n方\n，磁化应\n一\n直持续到磁粉施加完成为止\n，形成的磁痕不应被流\n动的液体所破坏\n。\n5\n．3\n．5\n磁痕观察与记录应按下列要求进行\n：\n1\n磁痕的观察应在磁悬液施加形成磁痕后立即进行；\n2\n采用非荧光磁粉时\n，应在能清楚识别磁痕的自然光或灯\n光下进行观察\n(观察面亮度应大于5 0 0 lx ) ；采用荧光磁粉时\n，\n应使用符合本标准第5\n．2\n．8 条规定的黑光灯装置\n，并应在能识别\n荧光磁痕的亮度下进行观察\n(观察面亮度应小于2 0 lx ) ；\n3\n应对磁痕进行分析判断\n，区分缺陷磁痕和非缺陷磁痕；\n4\n可采用照相\n、绘图等方法记录缺陷的磁痕\n。\n5\n．3\n．6\n检测完成后\n，应按下列要求进行后处理\n：\n1\n被测试件因剩磁而影响使用时\n，应及时进行退磁；\n2\n对被测部位表面应清除磁粉\n，并清洗干净\n，必要时应进\n行防锈处理\n。\n5\n．4\n检测结果的评价\n5\n．4\n．1\n磁粉检测可允许有线型缺陷和圆型缺陷存在\n。\n当缺陷磁\n痕为裂纹缺陷时\n，应直接评定为不合格\n。\n5\n．4\n．2\n评定为不合格时\n，应对其进行返修\n，返修后应进行复检\n。\n返修复检部位应在检测报告的检测结果中标明\n。\n5\n．4\n．3\n检测后应填写检测记录\n。所填写内容宜符合本标准附录\nA\n的规定\nwww.weboos.com",
+      "clean_text": "探伤装置在被检部位放稳后方可接通电源\n,移去时应先\n断开电源\n5 .3\n.4\n在施加磁悬液时\n,可先喷洒\n遍磁悬液使被测部位表面\n湿润\n,在磁化时再次喷洒磁悬液\n。磁悬液宜喷洒在行进方向的前\n方\n,磁化应\n直持续到磁粉施加完成为止\n,形成的磁痕不应被流\n动的液体所破坏\n5 .3\n.5\n磁痕观察与记录应按下列要求进行\n:\n1 磁痕的观察应在磁悬液施加形成磁痕后立即进行;\n2 采用非荧光磁粉时\n,应在能清楚识别磁痕的自然光或灯\n光下进行观察\n(观察面亮度应大于5 0 0 lx ) ;采用荧光磁粉时\n,\n应使用符合本标准第5\n.2\n.8 条规定的黑光灯装置\n,并应在能识别\n荧光磁痕的亮度下进行观察\n(观察面亮度应小于2 0 lx ) ;\n3 应对磁痕进行分析判断\n,区分缺陷磁痕和非缺陷磁痕;\n4 可采用照相\n、绘图等方法记录缺陷的磁痕\n5 .3\n.6\n检测完成后\n,应按下列要求进行后处理\n:\n1 被测试件因剩磁而影响使用时\n,应及时进行退磁;\n2 对被测部位表面应清除磁粉\n,并清洗干净\n,必要时应进\n行防锈处理\n5 .4\n检测结果的评价\n5 .4\n.1\n磁粉检测可允许有线型缺陷和圆型缺陷存在\n当缺陷磁\n痕为裂纹缺陷时\n,应直接评定为不合格\n.4\n.2\n评定为不合格时\n,应对其进行返修\n,返修后应进行复检\n返修复检部位应在检测报告的检测结果中标明\n.4\n.3\n检测后应填写检测记录\n。所填写内容宜符合本标准附录\nA\n的规定",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 28,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 549,
+      "unique_chars": 170,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 6,
+      "bbox": null,
+      "raw_text": "6\n表面质量的渗透检测\n6\n．1\n一\n般规定\n6 ．1．1\n本章适用于钢结构焊缝表面开口性缺陷的检测\n。\n6\n．1 ．2\n钢结构原材料表面开口性缺陷的检i贝4可按本章的规定\n进行\n。\n6\n．1．3\n渗透检测的环境及被检测部位的温度宜在1O ℃\n～\n5 O ℃范\n围内\n。当温度低于10 ℃或高于5O ℃时\n，应按现行行业标准《承\n压设备无损检测\n第5 部分\n：渗透检测》JB ／T\n4 7 3 O\n．5 的规定进\n行灵敏度的对比试验\n。\n6\n．2\n试剂与器材\n6\n．2\n．1\n渗透剂\n、清洗剂\n、显像剂等渗透检测剂的质量应符合现\n行行业标准《无损检测\n渗透检测用材料》JB ／T\n7 5 2 3 的有关规\n定\n。并宜采用成品套装喷罐式渗透检测剂\n。采用喷罐式渗透检测\n剂时\n，其喷罐表面不得有锈蚀\n，喷罐不得出现泄漏\n。应使用同\n一\n厂家生产的同\n一\n系列配套渗透检测剂\n，不得将不同种类的检测剂\n混合使用\n。\n6\n．2\n．2\n现场检测宜采用非荧光着色渗透检测\n，渗透剂可采用喷\n罐式的水洗型或溶剂去除型\n，显像剂可采用快干式的湿显像剂\n。\n6\n．2\n．3\n渗透检测应配备铝合金试块\n(A 型对比试块) 和不锈钢\n镀铬试块\n(B 型灵敏度试块)\n，其技术要求应符合现行行业标准\n《无损检测\n渗透检测用试块》JB ／T\n60 6 4 的有关规定\n。\n6\n．2\n．4\n试块的选用应符合下列规定\n：\n1\n当进行不同渗透检测剂的灵敏度对比试验\n、\n同种渗透检\n测剂在不同环境温度条件下的灵敏度对比试验时\n，应选用铝合金\n试块(A 型对比试块) ；\n7\nwww.weboos.com",
+      "clean_text": "6 表面质量的渗透检测\n6 .1\n般规定\n6 .1.1 本章适用于钢结构焊缝表面开口性缺陷的检测\n6 .1 .2\n钢结构原材料表面开口性缺陷的检i贝4可按本章的规定\n进行\n6 .1.3\n渗透检测的环境及被检测部位的温度宜在1O °C\n~\n5 O °C范\n围内\n。当温度低于10 °C或高于5O °C时\n,应按现行行业标准《承\n压设备无损检测\n第5 部分\n:渗透检测》JB /T\n4 7 3 O\n.5 的规定进\n行灵敏度的对比试验\n6 .2\n试剂与器材\n6 .2\n.1\n渗透剂\n、清洗剂\n、显像剂等渗透检测剂的质量应符合现\n行行业标准《无损检测\n渗透检测用材料》JB /T\n7 5 2 3 的有关规\n定\n。并宜采用成品套装喷罐式渗透检测剂\n。采用喷罐式渗透检测\n剂时\n,其喷罐表面不得有锈蚀\n,喷罐不得出现泄漏\n。应使用同\n厂家生产的同\n系列配套渗透检测剂\n,不得将不同种类的检测剂\n混合使用\n6 .2\n.2\n现场检测宜采用非荧光着色渗透检测\n,渗透剂可采用喷\n罐式的水洗型或溶剂去除型\n,显像剂可采用快干式的湿显像剂\n6 .2\n.3\n渗透检测应配备铝合金试块\n(A 型对比试块) 和不锈钢\n镀铬试块\n(B 型灵敏度试块)\n,其技术要求应符合现行行业标准\n《无损检测\n渗透检测用试块》JB /T\n60 6 4 的有关规定\n6 .2\n.4\n试块的选用应符合下列规定\n:\n当进行不同渗透检测剂的灵敏度对比试验\n同种渗透检\n测剂在不同环境温度条件下的灵敏度对比试验时\n,应选用铝合金\n试块(A 型对比试块) ;",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:6 .1.1 本章适用于钢结构焊缝表面开口性缺陷的检测",
+        "spaced_clause_number:6 .1 .2",
+        "spaced_clause_number:6 .1.3"
+      ]
+    },
+    {
+      "physical_page": 29,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 559,
+      "unique_chars": 150,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 2,
+      "bbox": null,
+      "raw_text": "2\n当检验渗透检测剂系统灵敏度是否满足要求及操作工艺\n正确性时\n，应选用不锈钢镀铬试块\n(B 型灵敏度试块)\n。\n6\n．2\n．5\n试块灵敏度的分级应符合下列规定\n：\n1\n当采用不同灵敏度的渗透检测剂系统进行渗透检测时\n，\n不锈钢镀铬试块(B 型灵敏度试块) 上可显示的裂纹区号应符合\n表6\n．2\n．5\n—\n1 的规定\n；\n表6\n．2\n．5\n- l\n不同灵敏度等级下显示的裂纹区号\n检测系统的灵敏度\n显示的裂纹区号\n检测系统的灵敏度\n显示的裂纹区号\n低\n2\n～\n3\n高\n4\n～\n5\n中\n3\n～\n4\n2\n不锈钢镀铬试块\n(B 型灵敏度试块) 裂纹区的长径显示\n尺寸应符合表6\n．2\n．5\n—\n2 的规定\n。\n表6\n．2\n．5\n— 2\n不锈钢镀铬试块裂纹区的长径显示尺寸\nI\n裂纹区号\n1\n2\n3\n4\n5\n裂纹长径(Ⅱlm )\n5\n．5\n～\n6\n．5\n3\n．7\n～\n4\n．5\n2\n．7\n～\n3\n．5\n1．6\n～\n2\n．4\n【\nO\n．8\n～\nl I 6\n6\n．2\n．6\n检测灵敏度等级的选择应符合下列规定\n：\nl\n焊缝及热影响区应采用\n“ 中灵敏度\n” 检测\n，使其在不锈\n钢镀铬试块\n(B 型灵敏度试块) 中可清晰显示\n“ 3\n～\n4\n’’ 号裂纹；\n2\n焊缝母材机加工坡口\n、不锈钢工件应采用\n“ 高灵敏度\n’’\n检测\n，使其在不锈钢镀铬试块(B 型灵敏度试块) 中可清晰显示\n“ 4\n～\n5\n” 号裂纹\n。\n6\n．3\n检测步骤\n6\n· 3\n· l\n渗透检测应按照预处理\n、施加渗透剂\n、去除多余渗透剂\n、\n干燥\n、施加显像剂\n、观察与记录\n、后处理等步骤进行\n。\n6\n．3\n．2\n预处理应符合下列规定\n：\nl\n对检测面上的铁锈\n、氧化皮\n、焊接飞溅物\n、油污以及涂\nJ\nwww.weboos.com",
+      "clean_text": "当检验渗透检测剂系统灵敏度是否满足要求及操作工艺\n正确性时\n,应选用不锈钢镀铬试块\n(B 型灵敏度试块)\n6 .2\n.5\n试块灵敏度的分级应符合下列规定\n:\n1 当采用不同灵敏度的渗透检测剂系统进行渗透检测时\n,\n不锈钢镀铬试块(B 型灵敏度试块) 上可显示的裂纹区号应符合\n表6\n.2\n.5\n1 的规定\n;\n表6\n.2\n.5\n- l\n不同灵敏度等级下显示的裂纹区号\n检测系统的灵敏度\n显示的裂纹区号\n检测系统的灵敏度\n显示的裂纹区号\n低\n2 ~\n3\n高\n4 ~\n5\n中\n3 ~\n4\n2 不锈钢镀铬试块\n(B 型灵敏度试块) 裂纹区的长径显示\n尺寸应符合表6\n.2\n.5\n2 的规定\n表6\n.2\n.5\n— 2\n不锈钢镀铬试块裂纹区的长径显示尺寸\nI\n裂纹区号\n1\n2\n3\n4\n5\n裂纹长径(IIlm )\n5 .5\n~\n6 .5\n3 .7\n~\n4 .5\n2 .7\n~\n3 .5\n1.6 ~\n2 .4\n【\nO\n.8\n~\nl I 6\n6 .2\n.6\n检测灵敏度等级的选择应符合下列规定\n:\nl\n焊缝及热影响区应采用\n“ 中灵敏度\n” 检测\n,使其在不锈\n钢镀铬试块\n(B 型灵敏度试块) 中可清晰显示\n“ 3\n~\n4\n’’ 号裂纹;\n2 焊缝母材机加工坡口\n、不锈钢工件应采用\n“ 高灵敏度\n’’\n检测\n,使其在不锈钢镀铬试块(B 型灵敏度试块) 中可清晰显示\n“ 4\n~\n5\n” 号裂纹\n6 .3\n检测步骤\n6 · 3\n· l\n渗透检测应按照预处理\n、施加渗透剂\n、去除多余渗透剂\n干燥\n、施加显像剂\n、观察与记录\n、后处理等步骤进行\n.3\n.2\n预处理应符合下列规定\n:\nl\n对检测面上的铁锈\n、氧化皮\n、焊接飞溅物\n、油污以及涂\nJ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 30,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 637,
+      "unique_chars": 221,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "料应进行清理\n。应清理从检测部位边缘向外扩展3 O m\nm\n的范围；\n机加工检测面的表面粗糙度\n(R\n) 不宜大于1 2\n．5 p m\n，非机械加\n工面的粗糙度不得影响检测结果；\n2\n对清理完毕的检测面应进行清洗；检测面应充分干燥后\n，\n方可施加渗透剂\n。\n6\n．3\n．3\n施加渗透剂时\n，可采用喷涂\n、刷涂等方法\n，使被检测部\n位完全被渗透剂所覆盖\n。在环境及工件温度为lO ℃\n～\n5 O ℃的条\n件下\n，保持湿润状态不应少于1 O m\nim\n6\n．3\n．4\n去除多余渗透剂时\n，可先用无绒洁净布进行擦拭\n。在擦\n除检测面上大部分多余的渗透剂后\n，再用蘸有清洗剂的纸巾或布\n在检测面上朝\n一\n个方向擦洗\n，直至将检测面上残留渗透剂全部\n擦净\n。\n6\n．3\n．5\n清洗处理后的检测面\n，经自然干燥或用布\n、纸擦干或用\n压缩空气吹干\n。干燥时间宜控制在5 m\nin\n～\n10 m\nin 之间\n。\n6\n．3\n．6\n宜使用喷罐型的快干湿式显像剂进行显像\n。使用前应\n充分摇动\n，喷嘴宜控制在距检测面3 O O m\nm\n～\n4 O O m\nm\n处进行喷\n涂\n，喷涂方向宜与被检测面成3 0\n。～\n4 0\n。的夹角\n，喷涂应薄而均\n匀\n，不应在同\n一\n处多次喷涂\n，不得将湿式显像剂倾倒至被检\n面上\n。\n6\n．3\n．7\n迹痕观察与记录应按下列要求进行\n：\n1\n施加显像剂后宜停留7 m\nin\n～\n3 O m\nin 后\n，方可在光线充足\n的条件下观察迹痕显示情况；\n2\n当检测面较大时\n，可分区域检测；\n3\n对细小迹痕\n，可用5 倍\n～\n10 倍放大镜进行观察\n；\n4\n缺陷的迹痕可采用照相\n、绘图\n、粘贴等方法记录\n。\n6\n．3\n．8\n检测完成后\n，应将检测面清理干净\n。\n6\n．4\n检测结果的评价\n6\n．4\n．1\n渗透检测可允许有线型缺陷和圆型缺陷存在\n。当缺陷迹\n痕为裂纹缺陷时\n，应直接评定为不合格\n。\nj\nwww.weboos.com",
+      "clean_text": "料应进行清理\n。应清理从检测部位边缘向外扩展3 O m\n的范围;\n机加工检测面的表面粗糙度\n(R\n) 不宜大于1 2\n.5 p m\n,非机械加\n工面的粗糙度不得影响检测结果;\n2 对清理完毕的检测面应进行清洗;检测面应充分干燥后\n,\n方可施加渗透剂\n6 .3\n.3\n施加渗透剂时\n,可采用喷涂\n、刷涂等方法\n,使被检测部\n位完全被渗透剂所覆盖\n。在环境及工件温度为lO °C\n~\n5 O °C的条\n件下\n,保持湿润状态不应少于1 O m\nim\n6 .3\n.4\n去除多余渗透剂时\n,可先用无绒洁净布进行擦拭\n。在擦\n除检测面上大部分多余的渗透剂后\n,再用蘸有清洗剂的纸巾或布\n在检测面上朝\n个方向擦洗\n,直至将检测面上残留渗透剂全部\n擦净\n6 .3\n.5\n清洗处理后的检测面\n,经自然干燥或用布\n、纸擦干或用\n压缩空气吹干\n。干燥时间宜控制在5 m\nin\n~\n10 m\nin 之间\n6 .3\n.6\n宜使用喷罐型的快干湿式显像剂进行显像\n。使用前应\n充分摇动\n,喷嘴宜控制在距检测面3 O O m\n~\n4 O O m\n处进行喷\n涂\n,喷涂方向宜与被检测面成3 0\n。~\n4 0\n。的夹角\n,喷涂应薄而均\n匀\n,不应在同\n处多次喷涂\n,不得将湿式显像剂倾倒至被检\n面上\n6 .3\n.7\n迹痕观察与记录应按下列要求进行\n:\n1 施加显像剂后宜停留7 m\nin\n~\n3 O m\nin 后\n,方可在光线充足\n的条件下观察迹痕显示情况;\n2 当检测面较大时\n,可分区域检测;\n3 对细小迹痕\n,可用5 倍\n~\n10 倍放大镜进行观察\n;\n4 缺陷的迹痕可采用照相\n、绘图\n、粘贴等方法记录\n6 .3\n.8\n检测完成后\n,应将检测面清理干净\n.4\n检测结果的评价\n.4\n.1\n渗透检测可允许有线型缺陷和圆型缺陷存在\n。当缺陷迹\n痕为裂纹缺陷时\n,应直接评定为不合格\nj",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 31,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 82,
+      "unique_chars": 50,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 6,
+      "bbox": null,
+      "raw_text": "6\n．4\n．2\n评定为不合格时\n，应对其进行返修\n。返修后应进行复检\n。\n返修复检部位应在检测报告的检测结果中标明\n。\n6\n．4\n．3\n检测后应填写检测记录\n。所填写内容宜符合本标准附录\nB 的规定\nwww.weboos.com",
+      "clean_text": "6 .4\n.2\n评定为不合格时\n,应对其进行返修\n。返修后应进行复检\n返修复检部位应在检测报告的检测结果中标明\n6 .4\n.3\n检测后应填写检测记录\n。所填写内容宜符合本标准附录\nB 的规定",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 32,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 580,
+      "unique_chars": 191,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 7,
+      "bbox": null,
+      "raw_text": "7\n内部缺陷的超声波检测\n7\n．1\n一\n般规定\n7\n．1 ．1\n本章适用于母材厚度不小于8 m\nm\n、\n曲率半径不小于\n1 6 0 m\nm\n的碳素结构钢和低合金高强度结构钢对接全熔透焊缝\n，\n使用A 型脉冲反射法手工超声波的质量检测\n。对于母材壁厚为\n4 m\nm\n～\n8 m\nm\n、曲率半径为6 0 m\nm\n～\n1 6 0 m\nm\n的钢管对接焊缝与相\n贯节点焊缝应按照现行行业标准《钢结构超声波探伤及质量分级\n法》JG ／T\n2 o 3 的有关规定执行\n。\n7\n．1 ．2\n探伤人员应了解工件的材质\n、结构\n、曲率\n、厚度\n、焊接\n方法\n、焊缝种类\n、坡口形式\n、焊缝余高及背面衬垫\n、沟槽等实际\n情况\n。\n7\n．1 ．3\n根据质量要求\n，检验等级可按下列规定划分为A\n、\nB\n、\nC\n三级\n：\nl\nA 级检验\n：采用\n一\n种角度探头在焊缝的单面单侧进行检\n验\n，只对允许扫查到的焊缝截面进行探测\n。\n一\n般可不要求作横向\n缺陷的检验\n。母材厚度大于5 O m\nm\n时\n，不得采用A 级检验\n。\n2\nB 级检验\n：宜采用\n一\n种角度探头在焊缝的单面双侧进行\n检验\n，对整个焊缝截面进行探测\n。母材厚度大于1 O 0 m\nm\n时\n，应\n采用双面双侧检验；当受构件的几何条件限制时\n，可在焊缝的双\n面单侧采用两种角度的探头进行探伤\n；条件允许时要求作横向缺\n陷的检验\n。\n3\nC 级检验\n：至少应采用两种角度探头在焊缝的单面双侧\n进行检验\n，且应同时作两个扫查方向和两种探头角度的横向缺陷\n检验\n。母材厚度大于1 0 0 m\nm\n时\n，宜采用双面双侧检验\n。\n7\n．1 ．4\n钢结构焊缝质量的超声波探伤检验等级应根据工件的材\n质\n、结构\n、焊接方法\n、受力状态选择\n，当结构设计和施工上无特\n、\n2\nwww.weboos.com",
+      "clean_text": "7 内部缺陷的超声波检测\n7 .1\n般规定\n7 .1 .1\n本章适用于母材厚度不小于8 m\n曲率半径不小于\n1 6 0 m\n的碳素结构钢和低合金高强度结构钢对接全熔透焊缝\n,\n使用A 型脉冲反射法手工超声波的质量检测\n。对于母材壁厚为\n4 m\n~\n8 m\n、曲率半径为6 0 m\n~\n1 6 0 m\n的钢管对接焊缝与相\n贯节点焊缝应按照现行行业标准《钢结构超声波探伤及质量分级\n法》JG /T\n2 o 3 的有关规定执行\n7 .1 .2\n探伤人员应了解工件的材质\n、结构\n、曲率\n、厚度\n、焊接\n方法\n、焊缝种类\n、坡口形式\n、焊缝余高及背面衬垫\n、沟槽等实际\n情况\n7 .1 .3\n根据质量要求\n,检验等级可按下列规定划分为A\nB\nC\n三级\n:\nl\nA 级检验\n:采用\n种角度探头在焊缝的单面单侧进行检\n验\n,只对允许扫查到的焊缝截面进行探测\n般可不要求作横向\n缺陷的检验\n。母材厚度大于5 O m\n时\n,不得采用A 级检验\n2 B 级检验\n:宜采用\n种角度探头在焊缝的单面双侧进行\n检验\n,对整个焊缝截面进行探测\n。母材厚度大于1 O 0 m\n时\n,应\n采用双面双侧检验;当受构件的几何条件限制时\n,可在焊缝的双\n面单侧采用两种角度的探头进行探伤\n;条件允许时要求作横向缺\n陷的检验\n3 C 级检验\n:至少应采用两种角度探头在焊缝的单面双侧\n进行检验\n,且应同时作两个扫查方向和两种探头角度的横向缺陷\n检验\n。母材厚度大于1 0 0 m\n时\n,宜采用双面双侧检验\n.1 .4\n钢结构焊缝质量的超声波探伤检验等级应根据工件的材\n质\n、结构\n、焊接方法\n、受力状态选择\n,当结构设计和施工上无特",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:7 .1 .1",
+        "spaced_clause_number:7 .1 .2",
+        "spaced_clause_number:7 .1 .3"
+      ]
+    },
+    {
+      "physical_page": 33,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 495,
+      "unique_chars": 191,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "别规定时\n，钢结构焊缝质量的超声波探伤检验等级宜选用B 级\n。\n7\n．1 I 5\n钢结构中T 形接头\n、角接接头的超声波检测\n，除用平板\n焊缝中提供的各种方法外\n，尚应考虑到各种缺陷的可能性\n，在选\n择探伤面和探头时\n，宜使声束垂直于该焊缝中的主要缺陷\n。在对\nT 形接头\n、角接接头进行超声波检测时\n，探伤面和探头的选择应\n符合本标准附录D 的规定\n。\n7\n．2\n设备与器材\n7\n．2\n．1\n模拟式和数字式的A 型脉冲反射式超声仪的主要技术指\n标应符合表7\n．2\n．1 的规定\n。\n表7\n．2\n．1\nA 型脉冲反射式超声仪的主要技术指标\n仪器部件\n项\n目\n技术指标\n超声仪主机\n工作频率\n2 M\nH\nz\n～\n5 M\nH\nz\n水平线性\n≤l ％\n垂直线性\n≤5 ％\n衰减器或增益器总调节量\n≥8 O d B\n衰减器或增益器每档步进量\n≤2 d B\n衰减器或增益器任意1 2 d B 内误差\n≤± 1 d B\n探头\n声束轴线水平偏离角\n≤2\n。\n折射角偏差\n≤2\n。\n前沿偏差\n≤1m\nm\n超声仪主机与\n探头的系统\n在达到所需最大检测声程时，\n其有效灵敏度余量\n≥lO d B\n远场分辨率\n直探头：≥3 O d B\n斜探头：≥6 d B\n7\n．2\n．2\n超声仪\n、探头及系统性能的检查应按现行行业标准《无损检\n测\nA 型脉冲反射式超声检测系统工作性能测试方法》JB ／T\n9 2 1 4\n规定的方法测试，其周期检查项目及时间应符合表7\n．2\n．2 的\n规定\nwww.weboos.com",
+      "clean_text": "别规定时\n,钢结构焊缝质量的超声波探伤检验等级宜选用B 级\n.1 I 5\n钢结构中T 形接头\n、角接接头的超声波检测\n,除用平板\n焊缝中提供的各种方法外\n,尚应考虑到各种缺陷的可能性\n,在选\n择探伤面和探头时\n,宜使声束垂直于该焊缝中的主要缺陷\n。在对\nT 形接头\n、角接接头进行超声波检测时\n,探伤面和探头的选择应\n符合本标准附录D 的规定\n7 .2\n设备与器材\n7 .2\n.1\n模拟式和数字式的A 型脉冲反射式超声仪的主要技术指\n标应符合表7\n.2\n.1 的规定\n表7\n.2\n.1\nA 型脉冲反射式超声仪的主要技术指标\n仪器部件\n项\n目\n技术指标\n超声仪主机\n工作频率\n2 M\nH\nz\n~\n5 M\nH\nz\n水平线性\n≤l %\n垂直线性\n≤5 %\n衰减器或增益器总调节量\n≥8 O d B\n衰减器或增益器每档步进量\n≤2 d B\n衰减器或增益器任意1 2 d B 内误差\n≤± 1 d B\n探头\n声束轴线水平偏离角\n≤2\n折射角偏差\n≤2\n前沿偏差\n≤1m\n超声仪主机与\n探头的系统\n在达到所需最大检测声程时,\n其有效灵敏度余量\n≥lO d B\n远场分辨率\n直探头:≥3 O d B\n斜探头:≥6 d B\n.2\n.2\n超声仪\n、探头及系统性能的检查应按现行行业标准《无损检\n测\nA 型脉冲反射式超声检测系统工作性能测试方法》JB /T\n9 2 1 4\n规定的方法测试,其周期检查项目及时间应符合表7\n.2\n.2 的\n规定",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 34,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 522,
+      "unique_chars": 160,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "表7\n．2\n．2\n超声仪\n、探头及系统性能的周期检查项目及时间\n检查项目\n检查时间\n前沿距离\n折射角或K 值\n偏离角\n开始使用及每隔5 个工作日\n灵敏度余量\n分辨率\n开始使用\n、修理后及每隔1 个月\n超声仪的水平线性\n超声仪的垂直线性\n开始使用\n、修理后及每隔3 个月\n7\n．2\n．3\n探头的选择应符合下列规定\n：\n1\n纵波直探头的晶片直径宜在10 m\nm\n～\n2 0 m\nm\n范围内\n，频\n率宜为1．O M\nH\nz\n～\n5\n．0 M\nH\nz\n。\n2\n横波斜探头应选用在钢中的折射角为4 5\n。、\n6 0\n。、\n7 0\n。或K\n值为l IO\n、\n1 ．5\n、\n2\n．0\n、\n2\n．5\n、\n3\n．O 的横波斜探头\n，其频率宜为\n2\n．0 M\nH\nz\n～\n5\n．0 M\nH\nz\n。\n3\n纵波双晶探头两晶片之间的声绝缘应良好\n，且晶片的面\n积不应小于1 5 0 m m 2\n。\n4\n探伤面与斜探头的折射角卢(或K 值) 应根据材料厚度\n、\n焊缝坡口形式等因素选择\n，检测不同板厚所用探头角度宜按表\n7\n．2\n．3 采用\n。\n表7\n．2\n．3\n不同板厚所用探头角度\n板厚占\n(m\nm\n)\n检验等级\n探伤法\n推荐的折射角卢(K 值)\nA 级\nB 级\nC 级\n8\n～\n2 5\n单面\n单侧\n单面双侧\n或双面单侧\n直射法及\n一\n次反射法\n7 O 。\n(K 2\n．5 )\n2 5\n～\n5 0\n7 O\n。或6 0\n。\n(K 2\n．5 或K 2\n．O )\n5O\n～\n1O O\n直射法\n4 5 。和6 0\n。并用或4 5\n。和7 0\n。并用\n(K 1\n．O 和K 2\n．O 并用或\nK 1．0 和K 2\n．5 并用)\n>\n1O O\n双面双侧\n4 5 。和6 O\n。并用\n(K 1．O 和K 2\n．O 并用\nwww.weboos.com",
+      "clean_text": "表7\n.2\n.2\n超声仪\n、探头及系统性能的周期检查项目及时间\n检查项目\n检查时间\n前沿距离\n折射角或K 值\n偏离角\n开始使用及每隔5 个工作日\n灵敏度余量\n分辨率\n开始使用\n、修理后及每隔1 个月\n超声仪的水平线性\n超声仪的垂直线性\n开始使用\n、修理后及每隔3 个月\n7 .2\n.3\n探头的选择应符合下列规定\n:\n1 纵波直探头的晶片直径宜在10 m\n~\n2 0 m\n范围内\n,频\n率宜为1.O M\nH\nz\n~\n5 .0 M\nH\nz\n2 横波斜探头应选用在钢中的折射角为4 5\n。、\n6 0\n。、\n7 0\n。或K\n值为l IO\n1 .5\n2 .0\n2 .5\n3 .O 的横波斜探头\n,其频率宜为\n2 .0 M\nH\nz\n~\n5 .0 M\nH\nz\n3 纵波双晶探头两晶片之间的声绝缘应良好\n,且晶片的面\n积不应小于1 5 0 m m 2\n4 探伤面与斜探头的折射角卢(或K 值) 应根据材料厚度\n焊缝坡口形式等因素选择\n,检测不同板厚所用探头角度宜按表\n7 .2\n.3 采用\n表7\n.2\n.3\n不同板厚所用探头角度\n板厚占\n(m\n)\n检验等级\n探伤法\n推荐的折射角卢(K 值)\nA 级\nB 级\nC 级\n8 ~\n2 5\n单面\n单侧\n单面双侧\n或双面单侧\n直射法及\n次反射法\n7 O 。\n(K 2\n.5 )\n2 5\n~\n5 0\n7 O\n。或6 0\n(K 2\n.5 或K 2\n.O )\n5O\n~\n1O O\n直射法\n4 5 。和6 0\n。并用或4 5\n。和7 0\n。并用\n(K 1\n.O 和K 2\n.O 并用或\nK 1.0 和K 2\n.5 并用)\n>\n1O O\n双面双侧\n4 5 。和6 O\n。并用\n(K 1.O 和K 2\n.O 并用",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 35,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 221,
+      "unique_chars": 107,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 7,
+      "bbox": null,
+      "raw_text": "7\n．2\n．4\n标准试块的形状和尺寸应与图7\n．2\n．4 相符\n。标准试块的\n制作技术要求应符合现行行业标准《无损检测\n超声检测用试\n块》JB ／T\n8 4 2 8 的有关规定\n。\nl 1O\n‘\n9 5\nf\nl\n昌I\n》\nI\n舻飞\n艘\n啪\n’魍\n。\n测\n／J\n飞\n＼＼渊\n／J\n崦\n3 5\n劣\n母1 5\n·\n厂\n- 剿\n；\n／\n’\nK 】O\n置\n5\n啦f\nl\n1 0 5\nl\nI\n14 O\n2 O O\n有机玻璃\n注：尺寸误差不大于± O 0 5 m\nm\n。\n图7\n．2\n．4\n标准试块的形状和尺寸(m\nm )\n7\n．2\n．5\n对比试块的形状和尺寸应与图7\n．2\n．5 相符\n。对比试块应\n采用与被检测材料相同或声学特性相近的钢材制成\nwww.weboos.com",
+      "clean_text": ".2\n.4\n标准试块的形状和尺寸应与图7\n.2\n.4 相符\n。标准试块的\n制作技术要求应符合现行行业标准《无损检测\n超声检测用试\n块》JB /T\n8 4 2 8 的有关规定\nl 1O\n‘\n9 5\nf\nl\n昌I\n》\nI\n舻飞\n艘\n啪\n’魍\n测\n/J\n飞\n\\\\渊\n/J\n崦\n3 5\n劣\n母1 5\n·\n厂\n- 剿\n;\n/\n’\nK 】O\n置\n5\n啦f\nl\n1 0 5\nl\nI\n14 O\n2 O O\n有机玻璃\n注:尺寸误差不大于± O 0 5 m\n图7\n.2\n.4\n标准试块的形状和尺寸(m\nm )\n.2\n.5\n对比试块的形状和尺寸应与图7\n.2\n.5 相符\n。对比试块应\n采用与被检测材料相同或声学特性相近的钢材制成",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 36,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 282,
+      "unique_chars": 154,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "代号\n适用板厚6\n对\n比试\n块\nR B\n．1\n8\n～2 5\nI\n。\n3 0 0\nI\n闼\n削\n- _ ／\n。\n2 }\nI\n2\n一\n妒\nI\nI\ni\nⅢ刚\nI\nl\nR B\n．2\n8\n～】0 O\n3 0 O\nI\n5 0\n皇L\n甜\n5二妙\n制墨l\n2 『\n厂l\nm\n拼\n：|l\n§：\n导l\nl\nI\nR B\n．3\n8\n～15O\n3 50\nI\n。＆\n上亚\nc)矧\no 。\nI\n8二坚／\n。18 Id\n’j\n．\nC\n卜\n一\nJ妻\n霉l\n注：l 尺寸公差±0 lm\nm\n：\n2 各边垂直度不大于O 1；\n3 表面粗糙度不大于6 3 u m\n；\n4 标准孔与加工面的平行度不大于O O 5\n。\n图7\n．2\n．5\n对比试块的形状和尺寸(玎lH 1)\n7\n．3\n检测步骤\n7\n．3\n．1\n检测前\n，应对超声仪的主要技术指标\n(如斜探头人射点\n、\n斜率K 值或角度) 进行检查确认；应根据所测工件的尺寸调整\n仪器时基线\n，并应绘制距离\n一\n波幅(D A C ) 曲线\nwww.weboos.com",
+      "clean_text": "代号\n适用板厚6\n对\n比试\n块\nR B\n.1\n8 ~2 5\nI\n3 0 0\nI\n闼\n削\n- _ /\n2 }\nI\n2 妒\nI\nI\ni\nIII刚\nI\nl\nR B\n.2\n8 ~】0 O\n3 0 O\nI\n5 0\n皇L\n甜\n5二妙\n制墨l\n2 『\n厂l\n拼\n:|l\n§:\n导l\nl\nI\nR B\n.3\n8 ~15O\n3 50\nI\n。&\n上亚\nc)矧\no 。\nI\n8二坚/\n。18 Id\n’j\n.\nC\n卜\nJ妻\n霉l\n注:l 尺寸公差±0 lm\n:\n2 各边垂直度不大于O 1;\n3 表面粗糙度不大于6 3 u m\n;\n4 标准孔与加工面的平行度不大于O O 5\n图7\n.2\n.5\n对比试块的形状和尺寸(玎lH 1)\n.3\n检测步骤\n.3\n.1\n检测前\n,应对超声仪的主要技术指标\n(如斜探头人射点\n斜率K 值或角度) 进行检查确认;应根据所测工件的尺寸调整\n仪器时基线\n,并应绘制距离\n波幅(D A C ) 曲线",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 37,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 431,
+      "unique_chars": 150,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "7.3.2 上距离-波幅 (DAC) 曲线应由选用的仪器、探头系统在对\n比试块上的实测数据绘制而成。当探伤面曲率半径 尺 小于等于\nW2/4 时，距离-波幅 (DAC) 曲线的绘制应在曲面对比试据上\n进行。上离-波幅 〈(DAC) 曲线的绘制应符合下列要求:\n\n1 绘制成的距离-波幅曲线 〈图 7.3.2) 应由评定线 EL、\n定量线 SL 和判废线 RL 组成。评定线与定量线之间 〈包括评定\n线) 的区域规定为工区，和定量线与判废线之间〈包括定量线) 的\n区域规定为了区，判废线及其以上区域规定为亚区。\n\n    SS\n权    SS (RDL)\n       定量线 (SL)\n     评定线 (EL)\n    距离 (mmy)\n图7.3.2 此离-波幅曲线示意图\n\n2 不同检验等级所对应的灵敏度要求应符合表 7. 3. 2 的规\n定。表中的 DAC 应以 名 横通孔作为标准反射体绘制距离-波幅\n曲线 〈即 DAC 曲线) 。在满足被检工件最大测试厚度的整个范\n围内绘制的距离-波幅曲线在探伤仪荧光屏上的高度不得低于满\n刻度的 20昕。\n\n表7.3.2 上距离-波幅曲线的灵敏度\n用本\n8一50      8一300      8一300\n离-波幅曲线\n26\n",
+      "clean_text": "7.3.2 上距离-波幅 (DAC) 曲线应由选用的仪器、探头系统在对\n比试块上的实测数据绘制而成。当探伤面曲率半径 尺 小于等于\nW2/4 时,距离-波幅 (DAC) 曲线的绘制应在曲面对比试据上\n进行。上离-波幅 〈(DAC) 曲线的绘制应符合下列要求:\n1 绘制成的距离-波幅曲线 〈图 7.3.2) 应由评定线 EL、\n定量线 SL 和判废线 RL 组成。评定线与定量线之间 〈包括评定\n线) 的区域规定为工区,和定量线与判废线之间〈包括定量线) 的\n区域规定为了区,判废线及其以上区域规定为亚区。\n    SS\n权    SS (RDL)\n       定量线 (SL)\n     评定线 (EL)\n    距离 (mmy)\n图7.3.2 此离-波幅曲线示意图\n2 不同检验等级所对应的灵敏度要求应符合表 7. 3. 2 的规\n定。表中的 DAC 应以 名 横通孔作为标准反射体绘制距离-波幅\n曲线 〈即 DAC 曲线) 。在满足被检工件最大测试厚度的整个范\n围内绘制的距离-波幅曲线在探伤仪荧光屏上的高度不得低于满\n刻度的 20昕。\n表7.3.2 上距离-波幅曲线的灵敏度\n用本\n8一50      8一300      8一300\n离-波幅曲线\n26",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 38,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 636,
+      "unique_chars": 226,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 7,
+      "bbox": null,
+      "raw_text": "7\n．3\n．3\n超声波检测应包括探测面的修整\n、涂抹耦合剂\n、探伤作\n业\n、缺陷的评定等步骤\n。\n7\n．3\n．4\n检测前应对探测面进行修整或打磨\n，清除焊接飞溅\n、油\n垢及其他杂质\n，表面粗糙度不应超过6\n．3 弘m\n。\n当采用\n一\n次反射\n或串列式扫查检测时\n，\n一\n侧修整或打磨区域宽度应大于2\n．5 K d ；\n当采用直射检测时\n，\n一\n侧修整或打磨区域宽度应大于1 ．5 K 艿\n。\n7\n．3\n．5\n应根据工件的不同厚度选择仪器时基线水平\n、\n深度或\n声程的调节\n。当探伤面为平面或曲率半径R 大于w\n。／4 时\n，可\n在对比试块上进行时基线的调节；当探伤面曲率半径R 小于\n等于W\n。／4 时\n，探头楔块应磨成与工件曲面相吻合的形状\n，反\n射体的布置可参照对比试块确定\n，\n试块宽度应按下式进行\n计算：\n6 ≥2 鸠／D\n。\n(7\n．3\n．5 )\n式中\n：厶\n一\n试块宽度\n(m\nm ) ；\nA\n—\n—\n波长\n(m\nm\n) ；\nS\n—\n—\n声程\n(m\nm ) ；\nD\n。\n—\n—\n声源有效直径\n(m\nm\n)\n。\n7\n．3\n．6\n当受检工件的表面耦合损失及材质衰减与试块不同时\n，\n宜考虑表面补偿或材质补偿\n。\n7\n．3\n．7\n耦合剂应具有良好透声性和适宜流动性\n，不应对材料和\n人体有损伤作用\n，同时应便于检测后清理\n。当工件处于水平面上\n检测时\n，宜选用液体类耦合剂；当工件处于竖立面检测时\n，宜选\n用糊状类耦合剂\n。\n7\n．3\n．8\n探伤灵敏度不应低于评定线灵敏度\n。扫查速度不应大\n于1 5 O m\nm ／\ns\n，相邻两次探头移动区域应保持有探头宽度1 0 ％\n的重叠\n。在查找缺陷时；扫查方式可选用锯齿形扫查\n、斜平行\n扫查和平行扫查\n。为确定缺陷的位置\n、方向\n、形状\n、\n观察缺陷\n动态波形\n，可采用前后\n、左右\n、转角\n、\n环绕等四种探头扫查\n方式\n。\n7\n．3\n．9\n对所有反射波幅超过定量线的缺陷\n，均应确定其位置\n、\n2\nwww.weboos.com",
+      "clean_text": ".3\n.3\n超声波检测应包括探测面的修整\n、涂抹耦合剂\n、探伤作\n业\n、缺陷的评定等步骤\n7 .3\n.4\n检测前应对探测面进行修整或打磨\n,清除焊接飞溅\n、油\n垢及其他杂质\n,表面粗糙度不应超过6\n.3 弘m\n当采用\n次反射\n或串列式扫查检测时\n,\n侧修整或打磨区域宽度应大于2\n.5 K d ;\n当采用直射检测时\n,\n侧修整或打磨区域宽度应大于1 .5 K 艿\n7 .3\n.5\n应根据工件的不同厚度选择仪器时基线水平\n深度或\n声程的调节\n。当探伤面为平面或曲率半径R 大于w\n。/4 时\n,可\n在对比试块上进行时基线的调节;当探伤面曲率半径R 小于\n等于W\n。/4 时\n,探头楔块应磨成与工件曲面相吻合的形状\n,反\n射体的布置可参照对比试块确定\n,\n试块宽度应按下式进行\n计算:\n6 ≥2 鸠/D\n(7\n.3\n.5 )\n式中\n:厶\n试块宽度\n(m\nm ) ;\nA\n波长\n(m\n) ;\nS\n声程\n(m\nm ) ;\nD\n声源有效直径\n(m\n)\n7 .3\n.6\n当受检工件的表面耦合损失及材质衰减与试块不同时\n,\n宜考虑表面补偿或材质补偿\n7 .3\n.7\n耦合剂应具有良好透声性和适宜流动性\n,不应对材料和\n人体有损伤作用\n,同时应便于检测后清理\n。当工件处于水平面上\n检测时\n,宜选用液体类耦合剂;当工件处于竖立面检测时\n,宜选\n用糊状类耦合剂\n7 .3\n.8\n探伤灵敏度不应低于评定线灵敏度\n。扫查速度不应大\n于1 5 O m\nm /\ns\n,相邻两次探头移动区域应保持有探头宽度1 0 %\n的重叠\n。在查找缺陷时;扫查方式可选用锯齿形扫查\n、斜平行\n扫查和平行扫查\n。为确定缺陷的位置\n、方向\n、形状\n观察缺陷\n动态波形\n,可采用前后\n、左右\n、转角\n环绕等四种探头扫查\n方式\n.3\n.9\n对所有反射波幅超过定量线的缺陷\n,均应确定其位置",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 39,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 480,
+      "unique_chars": 172,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 2,
+      "bbox": null,
+      "raw_text": "最大反射波幅所在区域和缺陷指示长度\n。缺陷指示长度的测定可\n采用以下两种方法\n：\nl\n当缺陷反射波只有\n一\n个高点时\n，宜用降低6 d B 相对灵敏\n度法测定其长度；\n2\n当缺陷反射波有多个高点时\n，则宜以缺陷两端反射波极\n大值之处的波高降低6 d B 之间探头的移动距离\n，作为缺陷的指\n示长度(图7\n．3\n．9 )\n。\n图7\n．3\n．9\n端点峰值测长法\n3\n当缺陷反射波在工区未达到定量线时\n，如探伤者认为有\n必要记录时\n，可将探头左右移动\n，使缺陷反射波幅降低到评定\n线\n，以此测定缺陷的指示长度\n。\n7\n．3\n．1 O\n在确定缺陷类型时\n，可将探头对准缺陷作平动和转动扫\n查\n，观察波形的相应变化\n，并可结合操作者的工程经验作出\n判断\n。\n7\n．4\n检测结果的评价\n7\n．4\n．1\n最大反射波幅位于D A C 曲线Ⅱ区的非危险性缺陷\n，其\n指示长度小于】O m\nm\n时\n，可按5 m\nm\n计\n。\n7\n．4\n．2\n在检测范围内\n，相邻两个缺陷间距不大于8 m\nm\n时\n，两\n个缺陷指示长度之和作为单个缺陷的指示长度；相邻两个缺陷间\n距大于8 m\nm\n时\n，两个缺陷分别计算各自指示长度\n。\n7\n．4\n．3\n最大反射波幅位于Ⅱ区的非危险性缺陷\n，可根据缺陷指\n示长度△L 进行评级\n。不同检验等级\n，不同焊缝质量评定等级的\n缺陷指示长度限值应符合表7\n．4\n．3 的规定\n。\n2\nwww.weboos.com",
+      "clean_text": "最大反射波幅所在区域和缺陷指示长度\n。缺陷指示长度的测定可\n采用以下两种方法\n:\nl\n当缺陷反射波只有\n个高点时\n,宜用降低6 d B 相对灵敏\n度法测定其长度;\n2 当缺陷反射波有多个高点时\n,则宜以缺陷两端反射波极\n大值之处的波高降低6 d B 之间探头的移动距离\n,作为缺陷的指\n示长度(图7\n.3\n.9 )\n图7\n.3\n.9\n端点峰值测长法\n3 当缺陷反射波在工区未达到定量线时\n,如探伤者认为有\n必要记录时\n,可将探头左右移动\n,使缺陷反射波幅降低到评定\n线\n,以此测定缺陷的指示长度\n7 .3\n.1 O\n在确定缺陷类型时\n,可将探头对准缺陷作平动和转动扫\n查\n,观察波形的相应变化\n,并可结合操作者的工程经验作出\n判断\n7 .4\n检测结果的评价\n7 .4\n.1\n最大反射波幅位于D A C 曲线II区的非危险性缺陷\n,其\n指示长度小于】O m\n时\n,可按5 m\n计\n7 .4\n.2\n在检测范围内\n,相邻两个缺陷间距不大于8 m\n时\n,两\n个缺陷指示长度之和作为单个缺陷的指示长度;相邻两个缺陷间\n距大于8 m\n时\n,两个缺陷分别计算各自指示长度\n.4\n.3\n最大反射波幅位于II区的非危险性缺陷\n,可根据缺陷指\n示长度△L 进行评级\n。不同检验等级\n,不同焊缝质量评定等级的\n缺陷指示长度限值应符合表7\n.4\n.3 的规定",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 40,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 442,
+      "unique_chars": 148,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "表7\n．4\n．3\n焊缝质量评定等级的缺陷指示长度限值(n 曲)\n弋≮＼\n检验等级\n埝\n坪2 等级\n、＼＼＼\nA 级\nB 级\nC 级\n8\n～\n5 O\n8\n～\n3 0 o\n8\n～\n3 【)(】\nI\n2影3\n，最小1 2\n彤3\n，最小1 O\n，最大3 O\n影3\n，最小1 O\n，最大2 0\nⅡ\n3 影4\n，最小1 2\n2影3\n，最小1 2\n，最大5O\n彰2\n，最小1O\n，最大3 0\nⅢ\n占，最小2 0\n3∥4\n，最小1 6\n，最大7 5\n2∥3\n，最小1 2\n，最大5o\nⅣ\n超过Ⅲ级者\n注：焊缝两侧母材厚度d 不同时\n，取较薄侧母材厚度\n。\n7\n．4\n．4\n最大反射波幅不超过评定线\n(未达到I 区) 的缺陷应评\n为I 级\n。\n7\n．4\n．5\n最大反射波幅超过评定线\n，但低于定量线的非裂纹类缺\n陷应评为I 级\n。\n7\n．4\n．6\n最大反射波幅超过评定线的缺陷\n，检测人员判定为裂纹\n等危害性缺陷时\n，无论其波幅和尺寸如何均应评定为Ⅳ级\n。\n7\n．4\n．7\n除了非危险性的点状缺陷外\n，最大反射波幅位于Ⅲ区的\n缺陷\n，无论其指示长度如何\n，均应评定为Ⅳ级\n。\n7\n．4\n．8\n不合格的缺陷应进行返修\n，返修部位及热影响区应重新\n进行检测与评定\n。\n7\n．4\n．9\n检测后应填写检测记录\n。所填写内容宜符合本标准附录\nD 的规定\nwww.weboos.com",
+      "clean_text": "表7\n.4\n.3\n焊缝质量评定等级的缺陷指示长度限值(n 曲)\n弋≮\\\n检验等级\n埝\n坪2 等级\n、\\\\\\\nA 级\nB 级\nC 级\n8 ~\n5 O\n8 ~\n3 0 o\n8 ~\n3 【)(】\nI\n2影3\n,最小1 2\n彤3\n,最小1 O\n,最大3 O\n影3\n,最小1 O\n,最大2 0\nII\n3 影4\n,最小1 2\n2影3\n,最小1 2\n,最大5O\n彰2\n,最小1O\n,最大3 0\nIII\n占,最小2 0\n3∥4\n,最小1 6\n,最大7 5\n2∥3\n,最小1 2\n,最大5o\nIV\n超过III级者\n注:焊缝两侧母材厚度d 不同时\n,取较薄侧母材厚度\n7 .4\n.4\n最大反射波幅不超过评定线\n(未达到I 区) 的缺陷应评\n为I 级\n7 .4\n.5\n最大反射波幅超过评定线\n,但低于定量线的非裂纹类缺\n陷应评为I 级\n7 .4\n.6\n最大反射波幅超过评定线的缺陷\n,检测人员判定为裂纹\n等危害性缺陷时\n,无论其波幅和尺寸如何均应评定为IV级\n7 .4\n.7\n除了非危险性的点状缺陷外\n,最大反射波幅位于III区的\n缺陷\n,无论其指示长度如何\n,均应评定为IV级\n7 .4\n.8\n不合格的缺陷应进行返修\n,返修部位及热影响区应重新\n进行检测与评定\n.4\n.9\n检测后应填写检测记录\n。所填写内容宜符合本标准附录\nD 的规定",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 41,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 489,
+      "unique_chars": 168,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 8,
+      "bbox": null,
+      "raw_text": "8\n高强度螺栓终拧扭矩检测\n8\n．1\n一\n般规定\n8\n．1 ．1\n本章适合于钢结构高强度螺栓连接副终拧扭矩(以下简\n称高强度螺栓终拧扭矩) 的检测\n。\n8\n．1 ．2\n检测人员在检测前\n，应了解工程使用的高强度螺栓的型\n号\n、规格\n、扭矩施加方式\n。\n8\n．1 ．3\n对高强度螺栓终拧扭矩的施工质量检测\n，应在终拧1 h 之\n后\n、\n4 8 h 之内完成\n。\n．\n8\n．2\n检测设备\n8\n．2\n．1\n扭矩扳手示值相对误差的绝对值不得大于测试扭矩值的\n3 ％\n。扭矩扳手宜具有峰值保持功能\n。\n8\n．2\n．2\n扭矩扳手的最大量程应根据高强度螺栓的型号\n、规格进\n行选择\n。\n工作值宜控制在被选用扳手的量限值2 O 9／6\n～\n8 O 9／6范\n围内\n。\n8\n．3\n检测技术\n8\n．3\n．1\n在对高强度螺栓的终拧扭矩进行检测前\n，应清除螺栓及\n周边涂层\n。螺栓表面有锈蚀时\n，应进行除锈处理\n。\n8\n．3\n．2\n对高强度螺栓终拧扭矩的检测\n，应经外观检查或小锤敲\n击检查合格后进行\n。\n8\n．3\n．3\n高强度螺栓终拧扭矩检测时\n，先在螺尾端头和螺母相对\n位置画线\n，然后将螺母拧松60\n。，再用扭矩扳手重新拧紧60\n。～\n6 2 。，此时的扭矩值应作为高强度螺栓终拧扭矩的实测值\n。\n8\n．3\n．4\n检测时\n，施加的作用力应位于扭矩扳手手柄尾端\n，用力\n应均匀\n、缓慢\n。除有专用配套的加长柄或套管外\n，不得在尾部加\n3\nwww.weboos.com",
+      "clean_text": "8 高强度螺栓终拧扭矩检测\n8 .1\n般规定\n8 .1 .1\n本章适合于钢结构高强度螺栓连接副终拧扭矩(以下简\n称高强度螺栓终拧扭矩) 的检测\n8 .1 .2\n检测人员在检测前\n,应了解工程使用的高强度螺栓的型\n号\n、规格\n、扭矩施加方式\n8 .1 .3\n对高强度螺栓终拧扭矩的施工质量检测\n,应在终拧1 h 之\n后\n4 8 h 之内完成\n.\n8 .2\n检测设备\n8 .2\n.1\n扭矩扳手示值相对误差的绝对值不得大于测试扭矩值的\n3 %\n。扭矩扳手宜具有峰值保持功能\n8 .2\n.2\n扭矩扳手的最大量程应根据高强度螺栓的型号\n、规格进\n行选择\n工作值宜控制在被选用扳手的量限值2 O 9/6\n~\n8 O 9/6范\n围内\n8 .3\n检测技术\n8 .3\n.1\n在对高强度螺栓的终拧扭矩进行检测前\n,应清除螺栓及\n周边涂层\n。螺栓表面有锈蚀时\n,应进行除锈处理\n8 .3\n.2\n对高强度螺栓终拧扭矩的检测\n,应经外观检查或小锤敲\n击检查合格后进行\n8 .3\n.3\n高强度螺栓终拧扭矩检测时\n,先在螺尾端头和螺母相对\n位置画线\n,然后将螺母拧松60\n。,再用扭矩扳手重新拧紧60\n。~\n6 2 。,此时的扭矩值应作为高强度螺栓终拧扭矩的实测值\n.3\n.4\n检测时\n,施加的作用力应位于扭矩扳手手柄尾端\n,用力\n应均匀\n、缓慢\n。除有专用配套的加长柄或套管外\n,不得在尾部加",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:8 .1 .1",
+        "spaced_clause_number:8 .1 .2",
+        "spaced_clause_number:8 .1 .3"
+      ]
+    },
+    {
+      "physical_page": 42,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 165,
+      "unique_chars": 96,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "长柄或套管的情况下\n，测定高强度螺栓终拧扭矩\n。\n8\n．3\n．5\n扭矩扳手经使用后\n，应擦拭干净放人盒内\n。\n8\n．3\n．6\n长期不用的扭矩扳手\n，在使用前应先预加载3 次\n，使内\n部工作机构被润滑油均匀润滑\n。\n8\n．4\n检测结果的评价\n8\n．4\n．1\n高强度螺栓终拧扭矩的实测值宜在O\n．9 L\n～\n1 ．1 T c 范\n围内\n。\n8\n．4\n．2\n小锤敲击检查发现有松动的高强度螺栓\n，应直接判定其\n终拧扭矩不合格\nwww.weboos.com",
+      "clean_text": "长柄或套管的情况下\n,测定高强度螺栓终拧扭矩\n8 .3\n.5\n扭矩扳手经使用后\n,应擦拭干净放人盒内\n8 .3\n.6\n长期不用的扭矩扳手\n,在使用前应先预加载3 次\n,使内\n部工作机构被润滑油均匀润滑\n8 .4\n检测结果的评价\n8 .4\n.1\n高强度螺栓终拧扭矩的实测值宜在O\n.9 L\n~\n1 .1 T c 范\n围内\n8 .4\n.2\n小锤敲击检查发现有松动的高强度螺栓\n,应直接判定其\n终拧扭矩不合格",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 43,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 436,
+      "unique_chars": 163,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 9,
+      "bbox": null,
+      "raw_text": "9\n变形检测\n9\n．1\n一\n般规定\n9\n．1 ．1\n本章适用于钢结构或构件变形检测\n。\n9\n．1 ．2\n变形检测可分为结构整体垂直度\n、整体平面弯曲以及构\n件垂直度\n、弯曲变形\n、跨中挠度等项目\n。\n9\n．1 ．3\n在对钢结构或构件变形进行检测前\n，宜先清除饰面层；\n当构件各测试点饰面层厚度接近\n，且不明显影响评定结果\n，可不\n清除饰面层\n。\n9\n．2\n检测设备\n9\n．2\n．1\n钢结构或构件变形的测量可采用水准仪\n、经纬仪\n、激光\n垂准仪或全站仪等仪器\n。\n9\n．2\n．2\n用于钢结构或构件变形的测量仪器及其精度宜符合现行\n行业标准《建筑变形测量规范》JG J 8 的有关规定\n，变形测量级\n别可按三级考虑\n。\n9\n．3\n检测技术\n9\n．3\n．1\n应以设置辅助基准线的方法\n，测量结构或构件的变形；\n对变截面构件和有预起拱的结构或构件\n，尚应考虑其初始位置的\n影响\n。\n9\n．3\n．2\n测量尺寸不大于6 m\n的钢构件变形\n，可用拉线\n、吊线锤\n的方法\n，并应符合下列规定\n：\nl\n测量构件弯曲变形时\n，从构件两端拉紧\n一\n根细钢丝或细\n线\n，然后测量跨中位置构件与拉线之间的距离\n，该数值即是构件\n的变形\n。\n2\n测量构件的垂直度时\n，从构件上端吊\n一\n线锤直至构件下\n3\nwww.weboos.com",
+      "clean_text": "9 变形检测\n9 .1\n般规定\n9 .1 .1\n本章适用于钢结构或构件变形检测\n9 .1 .2\n变形检测可分为结构整体垂直度\n、整体平面弯曲以及构\n件垂直度\n、弯曲变形\n、跨中挠度等项目\n9 .1 .3\n在对钢结构或构件变形进行检测前\n,宜先清除饰面层;\n当构件各测试点饰面层厚度接近\n,且不明显影响评定结果\n,可不\n清除饰面层\n9 .2\n检测设备\n9 .2\n.1\n钢结构或构件变形的测量可采用水准仪\n、经纬仪\n、激光\n垂准仪或全站仪等仪器\n9 .2\n.2\n用于钢结构或构件变形的测量仪器及其精度宜符合现行\n行业标准《建筑变形测量规范》JG J 8 的有关规定\n,变形测量级\n别可按三级考虑\n9 .3\n检测技术\n9 .3\n.1\n应以设置辅助基准线的方法\n,测量结构或构件的变形;\n对变截面构件和有预起拱的结构或构件\n,尚应考虑其初始位置的\n影响\n9 .3\n.2\n测量尺寸不大于6 m\n的钢构件变形\n,可用拉线\n、吊线锤\n的方法\n,并应符合下列规定\n:\nl\n测量构件弯曲变形时\n,从构件两端拉紧\n根细钢丝或细\n线\n,然后测量跨中位置构件与拉线之间的距离\n,该数值即是构件\n的变形\n测量构件的垂直度时\n,从构件上端吊\n线锤直至构件下",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:9 .1 .1",
+        "spaced_clause_number:9 .1 .2",
+        "spaced_clause_number:9 .1 .3"
+      ]
+    },
+    {
+      "physical_page": 44,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 672,
+      "unique_chars": 212,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "端\n，当线锤处于静止状态后\n，测量吊锤中心与构件下端的距离\n，\n该数值即是构件的顶端侧向水平位移\n。\n9\n．3\n．3\n测量跨度大于6 m\n的钢构件挠度\n，宜采用全站仪或水准\n仪\n，并按下列方法进行检测\n：\nl\n钢构件挠度观测点应沿构件的轴线或边线布设\n，每\n一\n构\n件不得少于3 点\n；\n2\n将全站仪或水准仪测得的两端和跨中的读数相比较\n，可\n求得构件的跨中挠度；\n．\n3\n钢网架结构总拼完成及屋面工程完成后的挠度值检测\n，\n对跨度2 4 m\n及以下钢网架结构测量下弦中央\n一\n点\n；对跨度2 4 m\n以上钢网架结构测量下弦中央\n一\n点及各向下弦跨度的四等分点\na\n9\n．3\n．4\n尺寸大于6 m\n的钢构件垂直度\n、侧向弯曲矢高以及钢结\n构整体垂直度与整体平面弯曲宜采用全站仪或经纬仪检测\n。可用\n计算测点间的相对位置差的方法来计算垂直度或弯曲度\n，也可采\n用通过仪器引出基准线，放置量尺直接读取数值的方法\n。\n9\n．3\n．5\n当测量结构或构件垂直度时\n，仪器应架设在与倾斜方向成\n正交的方向线上\n，且宜距被测目标(1\n～\n2 ) 倍目标高度的位置\n。\n9\n．3\n．6\n钢构件\n、钢结构安装主体垂直度检测\n，应i贝0量钢构件\n、\n钢结构安装主体顶部相对于底部的水平位移与高差\n，并分别计算\n垂直度及倾斜方向\n。\n9\n．3\n．7\n当用全站仪检测\n，且现场光线不佳\n、起灰尘\n、有振动时\n，\n应用其他仪器对全站仪的测量结果进行对比判断\n。\n9\n．4\n检测结果的评价\n9\n．4\n．1\n在建钢结构或构件变形应符合设计要求和现行国家标准\n《钢结构工程施工质量验收规范》G B\n5 0 2 O 5 及\n《钢结构设计规\n范》G B 5 0 0 1 7 等的有关规定\n。\n9\n．4\n．2\n既有钢结构或构件变形应符合现行国家标准《民用建筑可\n靠性鉴定标准》(强50 292\n、《工业建筑可靠性鉴定标准》G B 50 144等\n的有关规定\nwww.weboos.com",
+      "clean_text": "端\n,当线锤处于静止状态后\n,测量吊锤中心与构件下端的距离\n,\n该数值即是构件的顶端侧向水平位移\n9 .3\n.3\n测量跨度大于6 m\n的钢构件挠度\n,宜采用全站仪或水准\n仪\n,并按下列方法进行检测\n:\nl\n钢构件挠度观测点应沿构件的轴线或边线布设\n,每\n构\n件不得少于3 点\n;\n2 将全站仪或水准仪测得的两端和跨中的读数相比较\n,可\n求得构件的跨中挠度;\n.\n3 钢网架结构总拼完成及屋面工程完成后的挠度值检测\n,\n对跨度2 4 m\n及以下钢网架结构测量下弦中央\n点\n;对跨度2 4 m\n以上钢网架结构测量下弦中央\n点及各向下弦跨度的四等分点\na\n9 .3\n.4\n尺寸大于6 m\n的钢构件垂直度\n、侧向弯曲矢高以及钢结\n构整体垂直度与整体平面弯曲宜采用全站仪或经纬仪检测\n。可用\n计算测点间的相对位置差的方法来计算垂直度或弯曲度\n,也可采\n用通过仪器引出基准线,放置量尺直接读取数值的方法\n9 .3\n.5\n当测量结构或构件垂直度时\n,仪器应架设在与倾斜方向成\n正交的方向线上\n,且宜距被测目标(1\n~\n2 ) 倍目标高度的位置\n9 .3\n.6\n钢构件\n、钢结构安装主体垂直度检测\n,应i贝0量钢构件\n钢结构安装主体顶部相对于底部的水平位移与高差\n,并分别计算\n垂直度及倾斜方向\n9 .3\n.7\n当用全站仪检测\n,且现场光线不佳\n、起灰尘\n、有振动时\n,\n应用其他仪器对全站仪的测量结果进行对比判断\n9 .4\n检测结果的评价\n9 .4\n.1\n在建钢结构或构件变形应符合设计要求和现行国家标准\n《钢结构工程施工质量验收规范》G B\n5 0 2 O 5 及\n《钢结构设计规\n范》G B 5 0 0 1 7 等的有关规定\n.4\n.2\n既有钢结构或构件变形应符合现行国家标准《民用建筑可\n靠性鉴定标准》(强50 292\n、《工业建筑可靠性鉴定标准》G B 50 144等\n的有关规定",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 45,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 436,
+      "unique_chars": 163,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 10,
+      "bbox": null,
+      "raw_text": "10\n钢材厚度检测\n1 O\n．1\n·\n般规定\nl 0\n．1 ．1\n本章适用于超声波原理测量钢结构构件的厚度\n。\nl O\n．1 ．2\n钢材的厚度应在构件的3 个不同部位进行测量\n，取3 处\n测试值的平均值作为钢材厚度的代表值\n。\nlO\n．1 ．3\n对于受腐蚀后的构件厚度\n，应将腐蚀层除净\n、露出金属\n光泽后再进行测量\n。\n1 0\n．2\n检测设备\nlO\n．2\n．1\n超声测厚仪的主要技术指标应符合表1O\n．2\n．1 的规定\n。\n表lO\n．2\n．1\n超声测厚仪的主要技术指标\n项\n目\n技\n术\n指\n标\n显示最小单位\nO\n．1 m\nm\n工作频率\n5 M\nH\nz\n测量范围\n板材：1 _ 2 m\nm\n～\n2 O 0 m\nm\n管材下限\n：忱O × 3\n测量误差\n±\n(影1 O 0 +\nO\n．1 )\nm\n丌l ，d 为被测构件的厚度\n灵敏度\n能检出距探测面8 O n 1n 1 ，直径2 m\nm\n的平底孔\nl 0\n．2\n．2\n超声测厚仪应随机配有校准用的标准块\n。\n10\n．3\n检测步骤\nlO\n．3\n．1\n在对钢结构钢材厚度进行检测前\n，应清除表面油漆层\n、\n氧化皮\n、锈蚀等\n，并打磨至露出金属光泽\n。\n1 O\n．3\n．2\n检测前应预设声速\n，并应用随机标准块对仪器进行校\n准\n，经校准后方可进行测试\n。\n1 O\n．3\n．3\n将耦合剂涂于被测处\n，耦合剂可用机油\n、化学浆糊等\n。\n．?\nwww.weboos.com",
+      "clean_text": "10 钢材厚度检测\n1 O\n.1\n·\n般规定\nl 0\n.1 .1\n本章适用于超声波原理测量钢结构构件的厚度\nl O\n.1 .2\n钢材的厚度应在构件的3 个不同部位进行测量\n,取3 处\n测试值的平均值作为钢材厚度的代表值\nlO\n.1 .3\n对于受腐蚀后的构件厚度\n,应将腐蚀层除净\n、露出金属\n光泽后再进行测量\n1 0\n.2\n检测设备\nlO\n.2\n.1\n超声测厚仪的主要技术指标应符合表1O\n.2\n.1 的规定\n表lO\n.2\n.1\n超声测厚仪的主要技术指标\n项\n目\n技\n术\n指\n标\n显示最小单位\nO\n.1 m\n工作频率\n5 M\nH\nz\n测量范围\n板材:1 _ 2 m\n~\n2 O 0 m\n管材下限\n:忱O × 3\n测量误差\n±\n(影1 O 0 +\nO\n.1 )\n丌l ,d 为被测构件的厚度\n灵敏度\n能检出距探测面8 O n 1n 1 ,直径2 m\n的平底孔\nl 0\n.2\n.2\n超声测厚仪应随机配有校准用的标准块\n10 .3\n检测步骤\nlO\n.3\n.1\n在对钢结构钢材厚度进行检测前\n,应清除表面油漆层\n氧化皮\n、锈蚀等\n,并打磨至露出金属光泽\n1 O\n.3\n.2\n检测前应预设声速\n,并应用随机标准块对仪器进行校\n准\n,经校准后方可进行测试\n1 O\n.3\n.3\n将耦合剂涂于被测处\n,耦合剂可用机油\n、化学浆糊等\n.?",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 46,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 224,
+      "unique_chars": 126,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "在测量小直径管壁厚度或工件表面较粗糙时\n，可选用粘度较大的\n甘油\n。\n1O\n．3\n．4\n将探头与被测构件耦合即可测量\n，接触耦合时间宜保持\nl s\n～\n2 s\n。在同\n一\n位置宜将探头转过90\n。后作二次测量\n，取二次的\n平均值作为该部位的代表值\n。在测量管材壁厚时\n，宜使探头中间\n的隔声层与管子轴线平行\n。\n1 0\n．3\n．5\n测厚仪使用完毕后\n，应擦去探头及仪器上的耦合剂和污\n垢\n，保持仪器的清洁\n。\n1 0\n．4\n检测结果的评价\nl0\n．4\n．1\n钢材的厚度偏差应以设计图纸规定的尺寸为基准进行计\n算；并应符合相应产品标准的规定\n。\nwww.weboos.com",
+      "clean_text": "在测量小直径管壁厚度或工件表面较粗糙时\n,可选用粘度较大的\n甘油\n1O\n.3\n.4\n将探头与被测构件耦合即可测量\n,接触耦合时间宜保持\nl s\n~\n2 s\n。在同\n位置宜将探头转过90\n。后作二次测量\n,取二次的\n平均值作为该部位的代表值\n。在测量管材壁厚时\n,宜使探头中间\n的隔声层与管子轴线平行\n1 0\n.3\n.5\n测厚仪使用完毕后\n,应擦去探头及仪器上的耦合剂和污\n垢\n,保持仪器的清洁\n1 0\n.4\n检测结果的评价\nl0\n.4\n.1\n钢材的厚度偏差应以设计图纸规定的尺寸为基准进行计\n算;并应符合相应产品标准的规定",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 47,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 521,
+      "unique_chars": 204,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 3,
+      "bbox": null,
+      "raw_text": "1 1\n钢材品种检测\n1 1\n．1\n·\n般规定\n1 1\n．L\n1\n本章适用于采用化学成分分析方法判断国产结构钢钢材\n的品种\n。\nl 1\n．2\n钢材取样与分析\n1 1\n．2\n．1\n取样所用工具\n、机械\n、容器等应预先进行清洗\n。\nl 1\n．2\n．2\n钢材取样时\n，应避开钢结构在制作\n、安装过程中有可能\n受切割火焰\n、焊接等热影响的部位\n。\n1 1\n．2\n．3\n在取样部位可用钢锉打磨构件表面\n，除去表面油漆\n、锈\n斑\n，直至露出金属光泽\n。\n1 1\n．2\n．4\n屑状试样宜采用电钻钻取\n。同\n一\n构件钢材宜选取3 个不同\n部位进行取样，每个部位的试样重量不宜少于5g\n。取样过程中应避\n免过热而引起屑状试样发蓝\n、发黑的现象\n，也不得使用水\n、油或其\n他滑油剂\n。取样时\n，宜去掉钢材表面1一\n以内的浅层试样\n。\nl 1\n．2\n．5\n宜采用化学分析法测定试样中C\n、\nM\nn\n、\nS i\n、\nS\n、\nP 五元\n素的含量\n。对于低合金高强度结构钢\n，必要时\n，可进\n一\n步测定试\n样中V\n、\nN b\n、\nT i 三元素的含量\n。\n1 1\n．2\n．6\n采用化学分析法测定钢材中C\n、\nM\nn\n、\nS i\n、\nS\n、\nP\n、\nV\n、\nN b\n、\nT i等元素的含量时\n，其操作与测定应符合现行国家标准\n《钢铁\n总碳硫含量的测定\n高频感应炉燃烧后红外吸收法\n(常\n规方法) 》G B ／T\n2 0 1 2 3 和《钢铁及合金化学分析方法》G B ／T\n2 2 3 中相应元素化学分析方法的有关规定\n。\nl 1\n．3\n钢材品种的判别\nl 1\n．3\n．1\n钢材的品种应根据钢材中C\n、\nM\nn\n、\nS i\n、\nS\n、\nP 五元素或\n3\nwww.weboos.com",
+      "clean_text": "1 1\n钢材品种检测\n1 1\n.1\n·\n般规定\n1 1\n.L\n1 本章适用于采用化学成分分析方法判断国产结构钢钢材\n的品种\nl 1\n.2\n钢材取样与分析\n1 1\n.2\n.1\n取样所用工具\n、机械\n、容器等应预先进行清洗\nl 1\n.2\n.2\n钢材取样时\n,应避开钢结构在制作\n、安装过程中有可能\n受切割火焰\n、焊接等热影响的部位\n1 1\n.2\n.3\n在取样部位可用钢锉打磨构件表面\n,除去表面油漆\n、锈\n斑\n,直至露出金属光泽\n1 1\n.2\n.4\n屑状试样宜采用电钻钻取\n。同\n构件钢材宜选取3 个不同\n部位进行取样,每个部位的试样重量不宜少于5g\n。取样过程中应避\n免过热而引起屑状试样发蓝\n、发黑的现象\n,也不得使用水\n、油或其\n他滑油剂\n。取样时\n,宜去掉钢材表面1一\n以内的浅层试样\nl 1\n.2\n.5\n宜采用化学分析法测定试样中C\nM\nn\nS i\nS\nP 五元\n素的含量\n。对于低合金高强度结构钢\n,必要时\n,可进\n步测定试\n样中V\nN b\nT i 三元素的含量\n1 1\n.2\n.6\n采用化学分析法测定钢材中C\nM\nn\nS i\nS\nP\nV\nN b\nT i等元素的含量时\n,其操作与测定应符合现行国家标准\n《钢铁\n总碳硫含量的测定\n高频感应炉燃烧后红外吸收法\n(常\n规方法) 》G B /T\n2 0 1 2 3 和《钢铁及合金化学分析方法》G B /T\n2 2 3 中相应元素化学分析方法的有关规定\nl 1\n.3\n钢材品种的判别\nl 1\n.3\n.1\n钢材的品种应根据钢材中C\nM\nn\nS i\nS\nP 五元素或",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 48,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 72,
+      "unique_chars": 54,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "C\n、\nM\nn\n、\nS i\n、\nS\n、\nP\n、\nV\n、\nN b\n、\nT i八元素的含量\n，对照现行国家标\n准《碳素结构钢》G B／T\n7oO\n、\n《低合金高强度结构钢》G B ／T\n1 5 9 1\n中的化学成分含量进行判别\nwww.weboos.com",
+      "clean_text": "C\nM\nn\nS i\nS\nP\nV\nN b\nT i八元素的含量\n,对照现行国家标\n准《碳素结构钢》G B/T\n7oO\n《低合金高强度结构钢》G B /T\n1 5 9 1\n中的化学成分含量进行判别",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 49,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 513,
+      "unique_chars": 173,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 3,
+      "bbox": null,
+      "raw_text": "1 2\n防腐涂层厚度检测\n1 2\n．1\n一\n般规定\n12\n．1．1\n本章适用于钢结构防腐涂层厚度的检测\n。\n12\n．1 ．2\n防腐涂层厚度的检测应在涂层干燥后进行\n。检测时构件\n的表面不应有结露\n。\n12\n．1．3\n同\n一\n构件应检测5 处\n，每处应检测3 个相距5 O m\nm\n的测\n点\n。测点部位的涂层应与钢材附着良好\n。\n1 2\n．1．4\n使用涂层测厚仪检测时\n，应避免电磁干扰\n。\n12\n．1 ．5\n防腐涂层厚度检测\n，应经外观检查合格后进行\n。\n1 2\n．2\n检测设备\n12\n．2\n．1\n涂层测厚仪的最大量程不应小于12 o O 弘m\n，最小分辨率\n不应大于2 弘m\n，示值相对误差不应大于3 9／6\n。\nl2\n．2\n．2\n测试构件的曲率半径应符合仪器的使用要求\n。在弯曲试\n件的表面上测量时\n，应考虑其对测试准确度的影响\n。\nl2\n．3\n检测步骤\n12\n．3\n．1\n确定的检测位置应有代表性\n，在检测区域内分布宜均\n匀\n。检测前应清除测试点表面的防火涂层\n、灰尘\n、油污等\n。\n12\n．3\n．2\n检测前对仪器应进行校准\n。校准宜采用二点校准\n，经校\n准后方可测试\n。\n1 2\n．3\n．3\n应使用与被测构件基体金属具有相同性质的标准片对仪\n器进行校准\n，也可用待涂覆构件进行校准\n。检测期间关机再开机\n后\n，应对仪器重新校准\n。\nl 2\n．3\n．4\n测试时\n，测点距构件边缘或内转角处的距离不宜小于\n2 O m\nm\n。探头与测点表面应垂直接触\n，接触时间宜保持1 s\n～\n2 s\n，\n3\nwww.weboos.com",
+      "clean_text": "1 2\n防腐涂层厚度检测\n1 2\n.1\n般规定\n12 .1.1\n本章适用于钢结构防腐涂层厚度的检测\n12 .1 .2\n防腐涂层厚度的检测应在涂层干燥后进行\n。检测时构件\n的表面不应有结露\n12 .1.3\n同\n构件应检测5 处\n,每处应检测3 个相距5 O m\n的测\n点\n。测点部位的涂层应与钢材附着良好\n1 2\n.1.4\n使用涂层测厚仪检测时\n,应避免电磁干扰\n12 .1 .5\n防腐涂层厚度检测\n,应经外观检查合格后进行\n1 2\n.2\n检测设备\n12 .2\n.1\n涂层测厚仪的最大量程不应小于12 o O 弘m\n,最小分辨率\n不应大于2 弘m\n,示值相对误差不应大于3 9/6\nl2\n.2\n.2\n测试构件的曲率半径应符合仪器的使用要求\n。在弯曲试\n件的表面上测量时\n,应考虑其对测试准确度的影响\nl2\n.3\n检测步骤\n12 .3\n.1\n确定的检测位置应有代表性\n,在检测区域内分布宜均\n匀\n。检测前应清除测试点表面的防火涂层\n、灰尘\n、油污等\n12 .3\n.2\n检测前对仪器应进行校准\n。校准宜采用二点校准\n,经校\n准后方可测试\n1 2\n.3\n.3\n应使用与被测构件基体金属具有相同性质的标准片对仪\n器进行校准\n,也可用待涂覆构件进行校准\n。检测期间关机再开机\n后\n,应对仪器重新校准\nl 2\n.3\n.4\n测试时\n,测点距构件边缘或内转角处的距离不宜小于\n2 O m\n。探头与测点表面应垂直接触\n,接触时间宜保持1 s\n~\n2 s\n,",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:12 .1.1",
+        "spaced_clause_number:12 .1 .2",
+        "spaced_clause_number:12 .1.3",
+        "spaced_clause_number:12 .1 .5"
+      ]
+    },
+    {
+      "physical_page": 50,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 152,
+      "unique_chars": 75,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "读取仪器显示的测量值\n，对测量值应进行打印或记录\n。\n1 2\n．4\n检测结果的评价\nl 2\n．4\n．1\n每处3 个测点的涂层厚度平均值不应小于设计厚度的\n8 5 ％\n，同\n一\n构件上1 5 个测点的涂层厚度平均值不应小于设计\n厚度\n。\n．\n1 2\n．4\n．2\n当设计对涂层厚度无要求时\n，涂层干漆膜总厚度\n：室外\n应为1 5 O 弘m\n，室内应为1 2 5 弘m\n，其允许偏差应为\n一\n2 5 弘m\nwww.weboos.com",
+      "clean_text": "读取仪器显示的测量值\n,对测量值应进行打印或记录\n1 2\n.4\n检测结果的评价\nl 2\n.4\n.1\n每处3 个测点的涂层厚度平均值不应小于设计厚度的\n8 5 %\n,同\n构件上1 5 个测点的涂层厚度平均值不应小于设计\n厚度\n.\n1 2\n.4\n.2\n当设计对涂层厚度无要求时\n,涂层干漆膜总厚度\n:室外\n应为1 5 O 弘m\n,室内应为1 2 5 弘m\n,其允许偏差应为\n2 5 弘m",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 51,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 232,
+      "unique_chars": 93,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 13,
+      "bbox": null,
+      "raw_text": "13\n防火涂层厚度检测\nl3\n．1\n一\n般\n规定\nl3\n．1 ．1\n本章适用于钢结构厚型防火涂层厚度检测\n。\n13\n．1 ．2\n防火涂层厚度的检测应在涂层干燥后进行\n。\nl3\n．1 ．3\n楼板和墙体的防火涂层厚度检测\n，可选两相邻纵\n、横轴\n线相交的面积为\n一\n个构件\n，在其对角线上\n，按每米长度选1 个测\n点\n，每个构件不应少于5 个测点\n。\nl 3\n．1 ．4\n梁\n、柱构件的防火涂层厚度检测\n，在构件长度内每隔\n3 m\n取\n一\n个截面\n，且每个构件不应少于2 个截面\n。对梁\n、柱构件\n的检测截面宜按图I 3\n．1\n．4 所示布置测点\n。\n嚣\n一\n囱\nI\n工字梁\n钢管\n角钢\n削玛\n．】\n．1\n测点示意\nwww.weboos.com",
+      "clean_text": "13 防火涂层厚度检测\nl3\n.1\n般\n规定\nl3\n.1 .1\n本章适用于钢结构厚型防火涂层厚度检测\n13 .1 .2\n防火涂层厚度的检测应在涂层干燥后进行\nl3\n.1 .3\n楼板和墙体的防火涂层厚度检测\n,可选两相邻纵\n、横轴\n线相交的面积为\n个构件\n,在其对角线上\n,按每米长度选1 个测\n点\n,每个构件不应少于5 个测点\nl 3\n.1 .4\n梁\n、柱构件的防火涂层厚度检测\n,在构件长度内每隔\n3 m\n取\n个截面\n,且每个构件不应少于2 个截面\n。对梁\n、柱构件\n的检测截面宜按图I 3\n.1\n.4 所示布置测点\n嚣\n囱\nI\n工字梁\n钢管\n角钢\n削玛\n.】\n.1\n测点示意",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:13 .1 .2"
+      ]
+    },
+    {
+      "physical_page": 52,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 343,
+      "unique_chars": 135,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 13,
+      "bbox": null,
+      "raw_text": "13\n．1 ．5\n防火涂层厚度检测\n，应经外观检查合格后进行\n。\n1 3\n．2\n检测量具\n13\n．2\n．1\n对防火涂层的厚度可采用探针和卡尺进行检测\n，用于检\n测的卡尺尾部应有可外伸的窄片\n。测量设备的量程应大于被测的\n防火涂层厚度\n。\nl3\n．2\n．2\n检测设备的分辨率不应低于0\n．5 m\nm\n。\n13\n．3\n检测步骤\n13\n．3\n．1\n检测前应清除测试点表面的灰尘\n、附着物等\n，并应避开\n构件的连接部位\n。\n13\n．3\n．2\n在测点处\n，应将仪器的探针或窄片垂直插入防火涂层直\n至钢材防腐涂层表面\n，并记录标尺读数\n，测试值应精确\n到0\n．5 m\nm\n。\n13\n．3\n．3\n当探针不易插人防火涂层内部时\n，可采取防火涂层局部\n剥除的方法进行检测\n。剥除面积不宜大于1 5 m\nm\n× 1 5 m\nm\n。\n13\n．4\n检测结果的评价\n13\n．4\n．1\n同\n一\n截面上各测点厚度的平均值不应小于设计厚度的\n8 5 9／6\n，构件上所有测点厚度的平均值不应小于设计厚度\nwww.weboos.com",
+      "clean_text": "13 .1 .5\n防火涂层厚度检测\n,应经外观检查合格后进行\n1 3\n.2\n检测量具\n13 .2\n.1\n对防火涂层的厚度可采用探针和卡尺进行检测\n,用于检\n测的卡尺尾部应有可外伸的窄片\n。测量设备的量程应大于被测的\n防火涂层厚度\nl3\n.2\n.2\n检测设备的分辨率不应低于0\n.5 m\n13 .3\n检测步骤\n13 .3\n.1\n检测前应清除测试点表面的灰尘\n、附着物等\n,并应避开\n构件的连接部位\n13 .3\n.2\n在测点处\n,应将仪器的探针或窄片垂直插入防火涂层直\n至钢材防腐涂层表面\n,并记录标尺读数\n,测试值应精确\n到0\n.5 m\n13 .3\n.3\n当探针不易插人防火涂层内部时\n,可采取防火涂层局部\n剥除的方法进行检测\n。剥除面积不宜大于1 5 m\n× 1 5 m\n13 .4\n检测结果的评价\n.4\n.1\n同\n截面上各测点厚度的平均值不应小于设计厚度的\n8 5 9/6\n,构件上所有测点厚度的平均值不应小于设计厚度",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:13 .1 .5"
+      ]
+    },
+    {
+      "physical_page": 53,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 485,
+      "unique_chars": 174,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 4,
+      "bbox": null,
+      "raw_text": "1 4\n钢结构动力特性检测\n1 4\n．1\n·\n般规定\nl 4\n．1 ．1\n本章适用于钢结构动力特性的检测\n。通过测试结构动力\n输入处和响应处的应变\n、位移\n、速度或加速度等时程信号\n，可获\n取结构的自振频率\n、模态振型\n、阻尼等结构动力性能参数\n。\n14\n．1 ．2\n符合下列情况之\n一\n的钢结构\n，宜对结构动力特性进行\n检测：\n1\n需要进行抗震\n、抗风\n、\n工作环境或其他激励下的动力响\n应计算的结构；\n2\n需要通过动力参数进行结构损伤识别和故障诊断的结构；\n3\n在某种动力作用下\n，局部动力响应过大的结构\n。\nl 4\n．2\n检测设备\nl 4\n．2\n．1\n应根据被测参数选择合适的位移计\n、速度计\n、加速度计\n和应变计\n，被测频率应落在传感器的频率响应范围内\n。\n1 4\n．2\n．2\n检测前应根据预估被测参数的最大幅值\n，选择合适的传\n感器和动态信号测试仪的量程范围\n，并应提高输出信号的信\n噪比\n。\nl 4\n．2\n．3\n动态信号测试仪应具备低通滤波\n，低通滤波截止频率应\n小于采样频率的0\n．4 倍\n，并应防止信号发生频率混淆\n。\n1 4\n．2\n．4\n动态信号测试系统的精度\n、分辨率\n、线性度\n、时漂等参\n数应符合国家现行有关标准的要求\n。\nl 4\n．3\n检测技术\n1 4\n．3 j 1\n检测前应根据检测f】的制定检测方案\n，必要时应进行计\n算\n。根据方案准备适合的信号测试系统\n。\n4\nwww.weboos.com",
+      "clean_text": "1 4\n钢结构动力特性检测\n1 4\n.1\n·\n般规定\nl 4\n.1 .1\n本章适用于钢结构动力特性的检测\n。通过测试结构动力\n输入处和响应处的应变\n、位移\n、速度或加速度等时程信号\n,可获\n取结构的自振频率\n、模态振型\n、阻尼等结构动力性能参数\n14 .1 .2\n符合下列情况之\n的钢结构\n,宜对结构动力特性进行\n检测:\n1 需要进行抗震\n、抗风\n工作环境或其他激励下的动力响\n应计算的结构;\n2 需要通过动力参数进行结构损伤识别和故障诊断的结构;\n3 在某种动力作用下\n,局部动力响应过大的结构\nl 4\n.2\n检测设备\nl 4\n.2\n.1\n应根据被测参数选择合适的位移计\n、速度计\n、加速度计\n和应变计\n,被测频率应落在传感器的频率响应范围内\n1 4\n.2\n.2\n检测前应根据预估被测参数的最大幅值\n,选择合适的传\n感器和动态信号测试仪的量程范围\n,并应提高输出信号的信\n噪比\nl 4\n.2\n.3\n动态信号测试仪应具备低通滤波\n,低通滤波截止频率应\n小于采样频率的0\n.4 倍\n,并应防止信号发生频率混淆\n1 4\n.2\n.4\n动态信号测试系统的精度\n、分辨率\n、线性度\n、时漂等参\n数应符合国家现行有关标准的要求\nl 4\n.3\n检测技术\n1 4\n.3 j 1\n检测前应根据检测f】的制定检测方案\n,必要时应进行计\n算\n。根据方案准备适合的信号测试系统",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:14 .1 .2"
+      ]
+    },
+    {
+      "physical_page": 54,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 519,
+      "unique_chars": 186,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 14,
+      "bbox": null,
+      "raw_text": "14\n．3\n．2\n结构动力特性检测可采用环境随机振动激励法\n。对于仅\n需获得结构基本模态的\n，可采用初始位移法\n、重物撞击法等方\n法\n，如结构模态密集或结构特别重要且条件许可时\n，可采用稳态\n正弦激振方法或频率扫描法\n。对于大型复杂结构宜采用多点激励\n法\n。对于单点激励法测试结果\n，必要时可采用多点激励法进行\n校核\n。\n14\n．3\n．3\n根据振动频率\n，确定动态信号测试仪采样间隔和采样时\n长；采样频率应满足采样定理的基本要求\n。\n1 4\n．3\n．4\n确定传感器的安装方式\n，安装谐振频率要远高于测试\n频率\n。\n14\n．3\n．5\n传感器安装位置宜避开振型节点和反节点处\n。\nl4\n．3\n．6\n结构动力特性测试作业时\n，应保证不产生对结构性能有\n明显影响的损伤\n，也应避免环境对测试系统的干扰\n。\nl 4\n．4\n检测数据分析\n14\n．4\n．1\n数据处理前\n，应对记录的信号进行零点漂移\n、波形和信\n号起始相位的检验\n。\n14\n．4\n．2\n对记录的信号可进行截断\n、去直流\n、积分\n、微分和数字\n滤波等信号预处理\n。\nl4\n．4\n．3\n根据激励方式和结构特点\n，可选择时域\n、频域方法或小\n波分析等信号处理方法\n。\nl4\n．4\n．4\n采用频域方法进行数据处理时\n，宜根据信号类型选择不\n同的窗函数处理\n。\n14\n．4\n．5\n检测数据处理后\n，应根据需要提供所测结构的自振频\n率\n、阻尼比和振型以及动力反应最大幅值\n、时程曲线\n、频谱曲线\n等分析结果\nwww.weboos.com",
+      "clean_text": ".3\n.2\n结构动力特性检测可采用环境随机振动激励法\n。对于仅\n需获得结构基本模态的\n,可采用初始位移法\n、重物撞击法等方\n法\n,如结构模态密集或结构特别重要且条件许可时\n,可采用稳态\n正弦激振方法或频率扫描法\n。对于大型复杂结构宜采用多点激励\n法\n。对于单点激励法测试结果\n,必要时可采用多点激励法进行\n校核\n14 .3\n.3\n根据振动频率\n,确定动态信号测试仪采样间隔和采样时\n长;采样频率应满足采样定理的基本要求\n1 4\n.3\n.4\n确定传感器的安装方式\n,安装谐振频率要远高于测试\n频率\n14 .3\n.5\n传感器安装位置宜避开振型节点和反节点处\nl4\n.3\n.6\n结构动力特性测试作业时\n,应保证不产生对结构性能有\n明显影响的损伤\n,也应避免环境对测试系统的干扰\nl 4\n.4\n检测数据分析\n14 .4\n.1\n数据处理前\n,应对记录的信号进行零点漂移\n、波形和信\n号起始相位的检验\n14 .4\n.2\n对记录的信号可进行截断\n、去直流\n、积分\n、微分和数字\n滤波等信号预处理\nl4\n.4\n.3\n根据激励方式和结构特点\n,可选择时域\n、频域方法或小\n波分析等信号处理方法\nl4\n.4\n.4\n采用频域方法进行数据处理时\n,宜根据信号类型选择不\n同的窗函数处理\n.4\n.5\n检测数据处理后\n,应根据需要提供所测结构的自振频\n率\n、阻尼比和振型以及动力反应最大幅值\n、时程曲线\n、频谱曲线\n等分析结果",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 55,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 176,
+      "unique_chars": 98,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 4,
+      "bbox": null,
+      "raw_text": "附录A\n磁粉检测记录\n表A\n钢结构磁粉检测记录\n工程名称\n委托单位\n检测设备\n设备型号\n设备编号\n检定日期\n熔焊方法\n规格／材质\n设计等级\n检测数量\n检测依据\n检测日期\n磁粉检测\n条件\n磁粉种类\n磁粉记录\n(草图或照片)\n磁化方法\n磁化时间\n磁场方向\n磁场电流\n磁极间距\n磁悬液施加方法\n磁悬液浓度\n退磁情况\n试片规格\n灵敏度\n磁痕评定\n构件类型\n轴线\n焊缝位置\n缺陷性质\n、尺寸\n、数量\n、部位\n返修情况\n检验员\nM T\n级\n审核人\nM T\n级\n4\nwww.weboos.com",
+      "clean_text": "附录A 磁粉检测记录\n表A\n钢结构磁粉检测记录\n工程名称\n委托单位\n检测设备\n设备型号\n设备编号\n检定日期\n熔焊方法\n规格/材质\n设计等级\n检测数量\n检测依据\n检测日期\n磁粉检测\n条件\n磁粉种类\n磁粉记录\n(草图或照片)\n磁化方法\n磁化时间\n磁场方向\n磁场电流\n磁极间距\n磁悬液施加方法\n磁悬液浓度\n退磁情况\n试片规格\n灵敏度\n磁痕评定\n构件类型\n轴线\n焊缝位置\n缺陷性质\n、尺寸\n、数量\n、部位\n返修情况\n检验员\nM T\n级\n审核人\nM T\n级",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 56,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 153,
+      "unique_chars": 94,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 4,
+      "bbox": null,
+      "raw_text": "附录B\n渗透检测记录\n表B\n钢结构渗透检测记录\n工程名称\n委托单位\n渗透温度\n规格／材质\n熔焊方法\n表面状态\n设计等级\n检测数量\n检测依据\n检测日期\n渗透检测\n条件\n渗透剂型号\n渗透记录(草图或照片)\n清洗剂型号\n显像剂型号\n渗透时间\n显像时间\n观察时间\n试块规格\n迹痕评定\n构件类型\n轴线\n’焊缝位置\n缺陷性质\n、尺寸\n、数量\n、部位\n返修情况\n检验员\nP T\n—\n—\n级\n审核人\nP T\n—\n—\n级\n4\nwww.weboos.com",
+      "clean_text": "附录B 渗透检测记录\n表B\n钢结构渗透检测记录\n工程名称\n委托单位\n渗透温度\n规格/材质\n熔焊方法\n表面状态\n设计等级\n检测数量\n检测依据\n检测日期\n渗透检测\n条件\n渗透剂型号\n渗透记录(草图或照片)\n清洗剂型号\n显像剂型号\n渗透时间\n显像时间\n观察时间\n试块规格\n迹痕评定\n构件类型\n轴线\n’焊缝位置\n缺陷性质\n、尺寸\n、数量\n、部位\n返修情况\n检验员\nP T\n级\n审核人\nP T\n级",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 57,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 338,
+      "unique_chars": 105,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "附录C\nT 形接头\n、角接接头的超声波检测\nc\n．0\n．1\nT 形接头的超声波检测\n，探伤面和探头的选择应符合下\n列要求：\n1\n采用K 1 探头在腹板\n一\n侧作直射法和\n一\n次反射法探测焊\n缝及腹板侧热影响区的裂纹\n，如图C\n．0\n．1\n—\n1 所示\n。\n2\n为探测腹板及翼板间未焊透或冀板侧焊缝下层状撕裂等\n缺陷\n，可采用直探头或斜探头在翼板外侧探测\n，也可在翼板内侧\n用K 1 探头作\n一\n次反射法探测\n，如图C\n．0\n．1\n—\n2 所示\n。\n图C\nO\n．1\n—\n1\n探测焊缝与腹板侧热\n影响区的裂纹\n图C\n．O\n．卜2\n探测腹板与翼板间\n未焊透或翼板侧焊缝下层状撕裂\n3\nT 形接头检测应根据腹板厚度选择探头角度\n，探头选择\n应符合表c\n．0\n．1 的规定\n。\n表c\n0\n．1\n不同腹板厚度选用的探头角度\n腹板厚度\n(m\nm )\n探头折射角\n(K 值)\n<\n2 5\n7O 。(K 2\n．5 )\n2 5\n～\n5 O\n6 O\n。(K 2\n．5 或K 2\n．O )\n>\n50\n45 。(K 1 或K 1．5\nwww.weboos.com",
+      "clean_text": "附录C T 形接头\n、角接接头的超声波检测\nc\n.0\n.1\nT 形接头的超声波检测\n,探伤面和探头的选择应符合下\n列要求:\n1 采用K 1 探头在腹板\n侧作直射法和\n次反射法探测焊\n缝及腹板侧热影响区的裂纹\n,如图C\n.0\n.1\n1 所示\n2 为探测腹板及翼板间未焊透或冀板侧焊缝下层状撕裂等\n缺陷\n,可采用直探头或斜探头在翼板外侧探测\n,也可在翼板内侧\n用K 1 探头作\n次反射法探测\n,如图C\n.0\n.1\n2 所示\n图C\nO\n.1\n1 探测焊缝与腹板侧热\n影响区的裂纹\n图C\n.O\n.卜2\n探测腹板与翼板间\n未焊透或翼板侧焊缝下层状撕裂\n3 T 形接头检测应根据腹板厚度选择探头角度\n,探头选择\n应符合表c\n.0\n.1 的规定\n表c\n0 .1\n不同腹板厚度选用的探头角度\n腹板厚度\n(m\nm )\n探头折射角\n(K 值)\n<\n2 5\n7O 。(K 2\n.5 )\n2 5\n~\n5 O\n6 O\n。(K 2\n.5 或K 2\n.O )\n>\n45 。(K 1 或K 1.5",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 58,
+      "role": "appendix",
+      "extraction": "hybrid",
+      "readable": "ocr_suspect",
+      "char_count": 59,
+      "unique_chars": 30,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "c\n．0\n．2\n角接接头的超声波检测\n，探伤面和探头的选择应符合图\nC\n．O\n．2 和表C\n．O\n．1 的要求\n。\n图C\n．O\n．2\n角接接头的超声波检\nwww.weboos.com\n",
+      "clean_text": "c\n.0\n.2\n角接接头的超声波检测\n,探伤面和探头的选择应符合图\nC\n.O\n.2 和表C\n.O\n.1 的要求\n图C\n.O\n.2\n角接接头的超声波检",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 59,
+      "role": "appendix",
+      "extraction": "hybrid",
+      "readable": "ocr_suspect",
+      "char_count": 135,
+      "unique_chars": 72,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 4,
+      "bbox": null,
+      "raw_text": "附录D\n超声波检测记录\n表D\n钢结构超声波检测记录\n4\nwww.weboos.com\n有\nET\nesl al |\nwml la\n 对接平颖O。 对接环颖O。 角接纵继〇了形焊缝〇 管接口颖〇\n 牌直〇， 斜角〇， 单探头O。 双探头O。串列探头〇\nCO Rd | | 册\nae | am\nTe\nRb人| | | | | |\n果及返 一二下一一\n加 和\n检验员 | UT 级| 惠术人| ouT 及",
+      "clean_text": "附录D 超声波检测记录\n表D\n钢结构超声波检测记录\n有\nET\nesl al |\nwml la\n 对接平颖O。 对接环颖O。 角接纵继〇了形焊缝〇 管接口颖〇\n 牌直〇, 斜角〇, 单探头O。 双探头O。串列探头〇\nCO Rd | | 册\nae | am\nTe\nRb人| | | | | |\n果及返 一二下一一\n加 和\n检验员 | UT 级| 惠术人| ouT 及",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 60,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 235,
+      "unique_chars": 91,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 1,
+      "bbox": null,
+      "raw_text": "本标准用词说明\n1\n为了便于在执行本标准条文时区别对待\n，对要求严格程\n度不同的用词说明如下：\n1 ) 表示很严格\n，非这样做不可的用词\n：\n正面词采用\n“ 必须\n” ；反面词采用\n“ 严禁\n”\n。\n2 ) 表示严格\n，在正常情况下均应这样做的用词\n：\n正面词采用\n“应\n” ；反面词采用\n“ 不应\n” 或\n“ 不得\n”\n。\n3 ) 表示允许稍有选择\n，在条件许可时首先这样做的用词\n：\n正面词采用\n“ 宜\n” ；反面词采用\n“ 不宜\n” 。\n4 ) 表示有选择\n，在\n一\n定条件下可以这样做的\n，采用\n“\n可\n”\n。\n2\n条文中指明应按其他有关标准\n、规范执行时\n，写法为\n：\n“\n应符合\n⋯\n⋯\n的规定\n” 或\n“ 应按\n⋯\n⋯执行\n”\nwww.weboos.com",
+      "clean_text": "本标准用词说明\n1 为了便于在执行本标准条文时区别对待\n,对要求严格程\n度不同的用词说明如下:\n1 ) 表示很严格\n,非这样做不可的用词\n:\n正面词采用\n“ 必须\n” ;反面词采用\n“ 严禁\n”\n2 ) 表示严格\n,在正常情况下均应这样做的用词\n:\n正面词采用\n“应\n” ;反面词采用\n“ 不应\n” 或\n“ 不得\n”\n3 ) 表示允许稍有选择\n,在条件许可时首先这样做的用词\n:\n正面词采用\n“ 宜\n” ;反面词采用\n“ 不宜\n” 。\n4 ) 表示有选择\n,在\n定条件下可以这样做的\n,采用\n“\n可\n”\n条文中指明应按其他有关标准\n、规范执行时\n,写法为\n:\n“\n应符合\n的规定\n” 或\n“ 应按\n⋯执行\n”",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 61,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 471,
+      "unique_chars": 136,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "引用标准名录\nl\n《钢结构设计规范》G B 5O 0 1 7\n2\n《工业建筑可靠性鉴定标准》G B\n5 0 1 4 4\n3\n《钢结构工程施工质量验收规范》G B 5O 2 O 5\n4\n《民用建筑可靠性鉴定标准》G B\n5 O 2 9 2\n5\n《钢铁及合金化学分析方法》G B ／T\n2 2 3\n6\n《碳素结构钢》G B ／T\n7 O O\n7\n《低合金高强度结构钢》G B ／T\n1 5 9 1\n8\n《金属熔化焊焊接接头射线照相》G B ／T\n3 3 2 3\n9\n《无损检测\n人员资格鉴定与认证》G B ／T\n9 4 4 5\nl 0\n《无损检测\n磁粉检测\n第2 部分\n：检测介质》G B ／T\n1 5 8 2 2\n．2\n1 1\n《无损检测\n磁粉检测\n第3 部分\n：设备》G B ／T\n15822\n．3\n1 2\n《钢铁\n总碳硫含量的测定\n高频感应炉燃烧后红外吸\n收法\n(常规方法) 》G B ／T\n20 12 3\nl3\n《建筑变形测量规范》JG I 8\nl4\n《钢结构超声波探伤及质量分级法》JG ／T\n2 0 3\nl5\n《承压设备无损检测\n第5 部分\n：渗透检测》JB ／T\n4 7 3 O\n．5\n16\n《无损检测\n渗透检测用试块》JB ／T\n6 O 6 4\n17\n《无损检测\n渗透检测用材料》JB ／T\n7 5 2 3\nl 8\n《无损检测\n超声检测用试块》JB ／T\n8 4 2 8\nl 9\n《无损检测\nA\n型脉冲反射式超声检测系统工作性能\n测试方法》JB ／T\n9 2 1\nwww.weboos.com",
+      "clean_text": "引用标准名录\nl\n《钢结构设计规范》G B 5O 0 1 7\n2 《工业建筑可靠性鉴定标准》G B\n5 0 1 4 4\n3 《钢结构工程施工质量验收规范》G B 5O 2 O 5\n4 《民用建筑可靠性鉴定标准》G B\n5 O 2 9 2\n5 《钢铁及合金化学分析方法》G B /T\n2 2 3\n6 《碳素结构钢》G B /T\n7 O O\n7 《低合金高强度结构钢》G B /T\n1 5 9 1\n8 《金属熔化焊焊接接头射线照相》G B /T\n3 3 2 3\n9 《无损检测\n人员资格鉴定与认证》G B /T\n9 4 4 5\nl 0\n《无损检测\n磁粉检测\n第2 部分\n:检测介质》G B /T\n1 5 8 2 2\n.2\n1 1\n《无损检测\n磁粉检测\n第3 部分\n:设备》G B /T\n15822\n.3\n1 2\n《钢铁\n总碳硫含量的测定\n高频感应炉燃烧后红外吸\n收法\n(常规方法) 》G B /T\n20 12 3\nl3\n《建筑变形测量规范》JG I 8\nl4\n《钢结构超声波探伤及质量分级法》JG /T\n2 0 3\nl5\n《承压设备无损检测\n第5 部分\n:渗透检测》JB /T\n4 7 3 O\n.5\n16 《无损检测\n渗透检测用试块》JB /T\n6 O 6 4\n《无损检测\n渗透检测用材料》JB /T\n7 5 2 3\nl 8\n《无损检测\n超声检测用试块》JB /T\n8 4 2 8\nl 9\n《无损检测\nA\n型脉冲反射式超声检测系统工作性能\n测试方法》JB /T\n9 2 1",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 62,
+      "role": "appendix",
+      "extraction": "hybrid",
+      "readable": "ocr_suspect",
+      "char_count": 52,
+      "unique_chars": 34,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "中华人民共和国国家标准\n钢结构现场检测技术标准\nG B ／T\n5 O 6 2 1\n—\n2 O 1O\n条文说\nwww.weboos.com\nGB/T S0621 - 2010",
+      "clean_text": "中华人民共和国国家标准\n钢结构现场检测技术标准\nG B /T\n5 O 6 2 1\n2 O 1O\n条文说\nGB/T S0621 - 2010",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 63,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 224,
+      "unique_chars": 133,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "制定说明\n《钢结构现场检测技术标准》G B ／T\n50 6 2 l\n一\n2 0 10 经住房和\n城乡建设部2 O 】0 年8 月1 8 日以第7 3 8 号公告批准\n、发布\n。\n为便于广大建设\n、监理\n、设计\n、施工\n、房屋业主和市政基础\n设计管理部门有关人员在使用本标准时\n，能正确理解和执行条文\n规定\n。\n《钢结构现场检测技术标准》编制组按章\n、节\n、条顺序编\n制了本标准的条文说明\n，对条文规定的目的\n、依据以及执行中需\n注意的有关事项进行了说明\n。但是\n，本条文说明不具备与标准正\n文同等的法律效力\n，仅供使用者作为理解和把握标准参考\nwww.weboos.com",
+      "clean_text": "制定说明\n《钢结构现场检测技术标准》G B /T\n50 6 2 l\n2 0 10 经住房和\n城乡建设部2 O 】0 年8 月1 8 日以第7 3 8 号公告批准\n、发布\n为便于广大建设\n、监理\n、设计\n、施工\n、房屋业主和市政基础\n设计管理部门有关人员在使用本标准时\n,能正确理解和执行条文\n规定\n《钢结构现场检测技术标准》编制组按章\n、节\n、条顺序编\n制了本标准的条文说明\n,对条文规定的目的\n、依据以及执行中需\n注意的有关事项进行了说明\n。但是\n,本条文说明不具备与标准正\n文同等的法律效力\n,仅供使用者作为理解和把握标准参考",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 64,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 249,
+      "unique_chars": 91,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 5,
+      "bbox": null,
+      "raw_text": "目\n次\n1\n总则\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n5 6\n2\n术语和符号\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n5 8\n2\n．1\n术{吾\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n5 8\n2\n．2\n符号\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n-- ．．5 8\n3\n基本规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n5 9\n3\n．1\n钢结构检测的分类\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n5 9\n3\n．2\n检测工作程序与基本要求\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n5 9\n3\n．3\n无损检测方法的选用\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n6 0\n3\n．4\n抽样比例及合格判定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n6 1\n3\n．5\n检测设备和检测人员\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n6 2\n4\n外观质量检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n6 3\n4\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n6 3\n4\n．2\n辅助工具\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n6 3\n5\n表面质量的磁粉检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n6 4\n5\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n6 4\n5\n．2\n设备与器材\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n6 4\n5\n．3\n检测步骤\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n6 6\n5\n．4\n检测结果的评价\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n6 7\n6\n表面质量的渗透检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n6 8\n6\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n6 8\n6\n．2\n试剂与器材\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n6 8\n6\n．3\n检测步骤\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n6 9\n6\n．4\n检测结果的评价\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n6 9\n7\n内部缺陷的超声波检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\nw\n⋯\n⋯\n⋯\n⋯\n⋯\n70\n5\nwww.weboos.com",
+      "clean_text": "目\n次\n1 总则\n5 6\n2 术语和符号\n5 8\n2 .1\n术{吾\n5 8\n2 .2\n符号\n-- ..5 8\n3 基本规定\n5 9\n3 .1\n钢结构检测的分类\n5 9\n3 .2\n检测工作程序与基本要求\n5 9\n3 .3\n无损检测方法的选用\n6 0\n3 .4\n抽样比例及合格判定\n6 1\n3 .5\n检测设备和检测人员\n6 2\n4 外观质量检测\n6 3\n4 .1\n般规定\n6 3\n4 .2\n辅助工具\n6 3\n5 表面质量的磁粉检测\n6 4\n5 .1\n般规定\n6 4\n5 .2\n设备与器材\n6 4\n5 .3\n检测步骤\n6 6\n5 .4\n检测结果的评价\n6 7\n6 表面质量的渗透检测\n6 8\n6 .1\n般规定\n6 8\n6 .2\n试剂与器材\n6 8\n.3\n检测步骤\n6 9\n.4\n检测结果的评价\n6 9\n内部缺陷的超声波检测\nw",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 65,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 258,
+      "unique_chars": 79,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 7,
+      "bbox": null,
+      "raw_text": "7\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n7\n．3\n检测步骤\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n7\n．4\n检测结果的评价\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n8\n高强度螺栓终拧扭矩检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n8\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n8\n．2\n检测设备\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n8\n．3\n检测技术\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n9\n变形检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n9\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n9\n．2\n检测设备\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n9\n．3\n检测技术\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n9\n．4\n检测结果的评价\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n10\n钢材厚度检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n10\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1O\n．2\n检测设备\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1O\n．3\n检测步骤\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 1\n钢材品种检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 1\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 1\n．2\n钢材取样与分析\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\nl 1\n．3\n钢材品种的判别\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 2\n防腐涂层厚度检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 2\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n12\n．2\n检测设备\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n12\n．3\n检测步骤\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 3\n防火涂层厚度检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 3\n．1\n一\n般规定\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 3\n．2\n检测量具\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 3\n．3\n检测步骤\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n1 4\n钢结构动力特性检测\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n⋯\n5 4\n加\n加n\n他码M\n似硒\n％弼硒丌鸺褐\n鸺褐\n硇伯伯∞趴\n趴\nwww.weboos.com",
+      "clean_text": ".1\n般规定\n7 .3\n检测步骤\n7 .4\n检测结果的评价\n8 高强度螺栓终拧扭矩检测\n8 .1\n般规定\n8 .2\n检测设备\n8 .3\n检测技术\n9 变形检测\n9 .1\n般规定\n9 .2\n检测设备\n9 .3\n检测技术\n9 .4\n检测结果的评价\n10 钢材厚度检测\n10 .1\n般规定\n1O\n.2\n检测设备\n1O\n.3\n检测步骤\n1 1\n钢材品种检测\n1 1\n.1\n般规定\n1 1\n.2\n钢材取样与分析\nl 1\n.3\n钢材品种的判别\n1 2\n防腐涂层厚度检测\n1 2\n.1\n般规定\n12 .2\n检测设备\n12 .3\n检测步骤\n1 3\n防火涂层厚度检测\n1 3\n.1\n般规定\n1 3\n.2\n检测量具\n1 3\n.3\n检测步骤\n1 4\n钢结构动力特性检测\n5 4\n加\n加n\n他码M\n似硒\n%弼硒丌鸺褐\n鸺褐\n硇伯伯∞趴\n趴",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 66,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 48,
+      "unique_chars": 28,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 14,
+      "bbox": null,
+      "raw_text": "14\n．1\n14\n．2\nl 4\n．3\n14\n．4\n5 5\n5\n5\n5\n7\n8\n8\n8\n8\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n■\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n●\n_ r\n一\n¨\n¨\n杪\n．\n．\n．\n}；\n定\n备\n术\n据\n规\n设\n技\n数\n般\n测\n测\n测\n一检\n检\nwww.weboos.com",
+      "clean_text": ".1\n.2\nl 4\n.3\n14 .4\n5 5\n5\n5\n5\n7\n8\n8\n8\n8\n■\n_ r\n ̈\n ̈\n杪\n.\n.\n.\n};\n定\n备\n术\n据\n规\n设\n技\n数\n般\n测\n测\n测\n一检\n检",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 67,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 618,
+      "unique_chars": 222,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 1,
+      "bbox": null,
+      "raw_text": "1\n凸\nl\nJ 匕、\n1 -O\n．1\n近些年来\n，钢结构工程发展较快\n，钢结构占建筑工程中\n的份额越来越大，目前已经制订了\n一\n些钢结构材料强度及构件质\n量的检测标准\n，但是\n，尚无\n一\n本\n，既适用于工程现场检测\n，又有\n具体可操作性的钢结构技术标准\n。\n因此\n，需要制定\n一\n本钢结构现\n场检测技术标准\n，为钢结构工程质量的评定和既有钢结构性能的\n鉴定提供技术保障\n。\n另外\n，虽然金属无损检测方面\n，有现行行业标准《承压设备\n无损检测》JB ／T\n4 7 3 O\n．1\n～\n4 7 3 O\n．6\n、\n《无损检测\n焊缝磁粉检测》\nJB ／T\n60 6 1 等\n，但基本上是针对机械\n、船舶\n、承压设备等行业\n。\n而建筑钢结构相对于这些行业而言\n，其质量等级要求较低\n，也无\n密闭性的要求\n，显然不能依据现行其他行业的标准对建筑钢结构\n进行检测\n。\n1 ．O\n．2\n钢结构检测内容很多\n，具体检测内容可按现行国家标准\n《建筑结构检测技术标准》G B ／T\n5 0 3 4 4 的相关要求执行\n，考虑\n到现行国家标准《建筑结构检测技术标准》G B ／T\n50 3 4 4 中缺少\n相应检测方法和操作过程\n，本标准从钢结构的特点出发\n，解决钢\n结构检测中常用的\n、重要的有关检测方法和操作过程\n(表1 )\n。\n表l\n钢结构中的主要问题与本标准各章节的对应关系\n钢结构的特点\n与钢结构特点相对应的现实\n拟解决的问题\n各章节的对应关系\n工业化程度高\n工厂制造\n、\n工地安装\n连接质量\n第4\n～\n8 章\n钢材强度高\n构件尺寸较小\n弯曲失稳\n钢材品种\n整体动力特性\n第9 章\n第l l 章\n第14 章\n容易锈蚀\n锈蚀后截面减小\n喷涂防腐材料\n锈蚀后的厚度\n防腐涂层厚度\n第\n1O 章\n第12 章\n耐火性较差\n喷涂防火材料\n防火涂层厚度\n第13\nwww.weboos.com",
+      "clean_text": "1 凸\nl\nJ 匕、\n1 -O\n.1\n近些年来\n,钢结构工程发展较快\n,钢结构占建筑工程中\n的份额越来越大,目前已经制订了\n些钢结构材料强度及构件质\n量的检测标准\n,但是\n,尚无\n本\n,既适用于工程现场检测\n,又有\n具体可操作性的钢结构技术标准\n因此\n,需要制定\n本钢结构现\n场检测技术标准\n,为钢结构工程质量的评定和既有钢结构性能的\n鉴定提供技术保障\n另外\n,虽然金属无损检测方面\n,有现行行业标准《承压设备\n无损检测》JB /T\n4 7 3 O\n.1\n~\n4 7 3 O\n.6\n《无损检测\n焊缝磁粉检测》\nJB /T\n60 6 1 等\n,但基本上是针对机械\n、船舶\n、承压设备等行业\n而建筑钢结构相对于这些行业而言\n,其质量等级要求较低\n,也无\n密闭性的要求\n,显然不能依据现行其他行业的标准对建筑钢结构\n进行检测\n1 .O .2\n钢结构检测内容很多\n,具体检测内容可按现行国家标准\n《建筑结构检测技术标准》G B /T\n5 0 3 4 4 的相关要求执行\n,考虑\n到现行国家标准《建筑结构检测技术标准》G B /T\n50 3 4 4 中缺少\n相应检测方法和操作过程\n,本标准从钢结构的特点出发\n,解决钢\n结构检测中常用的\n、重要的有关检测方法和操作过程\n(表1 )\n表l\n钢结构中的主要问题与本标准各章节的对应关系\n钢结构的特点\n与钢结构特点相对应的现实\n拟解决的问题\n各章节的对应关系\n工业化程度高\n工厂制造\n工地安装\n连接质量\n第4\n~\n8 章\n钢材强度高\n构件尺寸较小\n弯曲失稳\n钢材品种\n整体动力特性\n第9 章\n第l l 章\n第14 章\n容易锈蚀\n锈蚀后截面减小\n喷涂防腐材料\n锈蚀后的厚度\n防腐涂层厚度\n第\n1O 章\n第12 章\n耐火性较差\n喷涂防火材料\n防火涂层厚度\n第13",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "suspected_clause_number_pollution:1 .O .2"
+      ]
+    },
+    {
+      "physical_page": 68,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 485,
+      "unique_chars": 186,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "因此\n，本标准适用于钢结构中有关连接\n、变形\n、钢材厚度\n、\n钢材品种\n、涂装厚度\n、动力特性等方面质量的现场检测及相应检\n测结果的评价\n。鉴于钢网架\n一\n般采用无缝钢管制作而成\n，其钢管\n焊接缺陷的超声波检测有其自身的特点\n，本标准第7 章\n“\n一\n般规\n定\n” 中强调\n，对于母材壁厚为4 m\nm\n～\n8 m\nm\n、曲率半径为6 O m\nm\n～\n1 60 m\nm\n的钢管对接焊缝与相贯节点焊缝应按照现行行业标准\n《钢结构超声波探伤及质量分级法》JG ／T\n2 O 3 执行\n。\n本标准中所列方法是在工程现场可完成的\n，且检测时或检测\n后不会对钢结构的安全产生不利影响\n。本标准中所涉及的检测项\n目\n，并非指现场检测需对各项目均做检测\n。对\n一\n个具体工程而\n言\n，应根据具体情况而定\n。\n1 ．0\n．3\n本条规定在钢结构的检测工作中\n，除执行本标准的规定\n外\n，尚应执行国家现行的有关标准\n、规范的规定\n。这些现行的国\n家有关标准\n、规范主要是《建筑工程施工质量验收统\n一\n标准》\nG B 50 3 O 0\n、\n《钢结构工程施工质量验收规范》G B 5O 2 0 5\n、\n《建筑\n结构检测技术标准》G B ／T\n5 O 3 4 4\n、\n《民用建筑可靠性鉴定标准》\n(诏5O 2 9 2\n、\n《工业建筑可靠性鉴定标准》G B\n5 O 1 4 4\n、\n《建筑抗震\n鉴定标准》G B 5O 0 2 3 以及相应的钢结构材料强度检测标准等\nwww.weboos.com",
+      "clean_text": "因此\n,本标准适用于钢结构中有关连接\n、变形\n、钢材厚度\n钢材品种\n、涂装厚度\n、动力特性等方面质量的现场检测及相应检\n测结果的评价\n。鉴于钢网架\n般采用无缝钢管制作而成\n,其钢管\n焊接缺陷的超声波检测有其自身的特点\n,本标准第7 章\n“\n般规\n定\n” 中强调\n,对于母材壁厚为4 m\n~\n8 m\n、曲率半径为6 O m\n~\n1 60 m\n的钢管对接焊缝与相贯节点焊缝应按照现行行业标准\n《钢结构超声波探伤及质量分级法》JG /T\n2 O 3 执行\n本标准中所列方法是在工程现场可完成的\n,且检测时或检测\n后不会对钢结构的安全产生不利影响\n。本标准中所涉及的检测项\n目\n,并非指现场检测需对各项目均做检测\n。对\n个具体工程而\n言\n,应根据具体情况而定\n1 .0 .3\n本条规定在钢结构的检测工作中\n,除执行本标准的规定\n外\n,尚应执行国家现行的有关标准\n、规范的规定\n。这些现行的国\n家有关标准\n、规范主要是《建筑工程施工质量验收统\n标准》\nG B 50 3 O 0\n《钢结构工程施工质量验收规范》G B 5O 2 0 5\n《建筑\n结构检测技术标准》G B /T\n5 O 3 4 4\n《民用建筑可靠性鉴定标准》\n(诏5O 2 9 2\n《工业建筑可靠性鉴定标准》G B\n5 O 1 4 4\n《建筑抗震\n鉴定标准》G B 5O 0 2 3 以及相应的钢结构材料强度检测标准等",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:1 .0 .3"
+      ]
+    },
+    {
+      "physical_page": 69,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 310,
+      "unique_chars": 126,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 2,
+      "bbox": null,
+      "raw_text": "2\n术语和符号\n2\n．1\n术\n语\n本标准给出了有关钢结构检测方面的专用术语\n，这些术语仅\n从本标准的角度赋予其涵义\n，但涵义不\n一\n定是术语的定义\n。同时\n还分别给出了相应的推荐性英文术语\n，该英文术语不\n一\n定是国际\n上的标准术语\n，仅供参考\n。\n对工程建设而言\n，通常所说的无损检测是指在检测过程中\n，\n对结构的既有性能没有影响的检测\n。但在其他行业(如机械\n、特\n种设备\n、船泊等) 中\n，无损检测这\n一\n术语有其特定的含义\n，\n一\n般\n来说\n，是指磁粉检测\n、渗透检测\n、超声波检测\n、射线检测等方\n法\n。为保证与其他行业在术语上的\n一\n致性\n，因此\n，本标准中所说\n的无损检测专指磁粉检测\n、渗透检测\n、超声波检测\n、射线检测等\n方法\n，而非工程建设中所说的广义上的无损检测\n。\n2\n．2\n符\n号\n本标准给出的符号都是本标准各章节中所引用的\nwww.weboos.com",
+      "clean_text": "2 术语和符号\n2 .1\n术\n语\n本标准给出了有关钢结构检测方面的专用术语\n,这些术语仅\n从本标准的角度赋予其涵义\n,但涵义不\n定是术语的定义\n。同时\n还分别给出了相应的推荐性英文术语\n,该英文术语不\n定是国际\n上的标准术语\n,仅供参考\n对工程建设而言\n,通常所说的无损检测是指在检测过程中\n,\n对结构的既有性能没有影响的检测\n。但在其他行业(如机械\n、特\n种设备\n、船泊等) 中\n,无损检测这\n术语有其特定的含义\n,\n般\n来说\n,是指磁粉检测\n、渗透检测\n、超声波检测\n、射线检测等方\n法\n。为保证与其他行业在术语上的\n致性\n,因此\n,本标准中所说\n的无损检测专指磁粉检测\n、渗透检测\n、超声波检测\n、射线检测等\n方法\n,而非工程建设中所说的广义上的无损检测\n.2\n符\n号\n本标准给出的符号都是本标准各章节中所引用的",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 70,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 589,
+      "unique_chars": 205,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 3,
+      "bbox": null,
+      "raw_text": "3\n基本规定\n3\n．1\n钢结构检测的分类\n3\n．1．2\n一\n般情况下\n，钢结构工程的施工质量验收应按现行国家\n标准《建筑工程施工质量验收统\n一\n标准》G B\n5 O 3 O O 和《钢结构\n工程施工质量验收规范》G B 50 2 O 5 进行验收\n。\n3\n．1 ．3\n本条规定了既有钢结构应按本标准进行检测的情况\n。\n既\n有钢结构在使用过程中\n，不仅需要经常性的管理与维护\n，而且\n还需要进行必要的检测\n、检查与维修\n，才能全面完成设计所预\n期的功能\n。有的既有钢结构或因设计\n、施工\n、使用不当而需要\n加固\n，因用途变更而需要改造\n，因当地抗震设防烈度改变而需\n要抗震鉴定或因受到灾害\n、\n环境侵蚀影响需要鉴定等等；还有\n些钢结构\n，虽然使用多年\n，但影响其可靠性的根本问题还是施\n工质量问题\n。对于这些既有钢结构应进行结构性能的鉴定\n。要\n做好这些鉴定工作\n，经常需要对有关连接\n、变形\n、钢材厚度\n、\n涂装厚度\n、钢材强度\n、结构动力特性等进行检测\n，以便了解既\n有钢结构的可靠性等方面的实际情况\n，为鉴定提供真实\n、\n可靠\n和有效的依据\n。\n3\n．2\n检测工作程序与基本要求\n3\n．2\n．1\n本条阐述了钢结构检测的流程和几个主要阶段\n。程序框\n图中所描述的\n一\n般钢结构检测从接受委托到出具检测报告的各个\n阶段\n。对于特殊情况的检测\n，则应根据钢结构检测的目的确定其\n检测程序框图和相应的内容\n。\n3\n．2\n．2\n检测工作中的现场调查和有关资料的调查是非常重要的\n。\n了解结构的状况和收集有关资料，不仅有利于较好地制定检测方\n案，而且有助于确定检测的内容和重点\n。现场调查主要是了解\nwww.weboos.com",
+      "clean_text": "3 基本规定\n3 .1\n钢结构检测的分类\n3 .1.2\n般情况下\n,钢结构工程的施工质量验收应按现行国家\n标准《建筑工程施工质量验收统\n标准》G B\n5 O 3 O O 和《钢结构\n工程施工质量验收规范》G B 50 2 O 5 进行验收\n3 .1 .3\n本条规定了既有钢结构应按本标准进行检测的情况\n既\n有钢结构在使用过程中\n,不仅需要经常性的管理与维护\n,而且\n还需要进行必要的检测\n、检查与维修\n,才能全面完成设计所预\n期的功能\n。有的既有钢结构或因设计\n、施工\n、使用不当而需要\n加固\n,因用途变更而需要改造\n,因当地抗震设防烈度改变而需\n要抗震鉴定或因受到灾害\n环境侵蚀影响需要鉴定等等;还有\n些钢结构\n,虽然使用多年\n,但影响其可靠性的根本问题还是施\n工质量问题\n。对于这些既有钢结构应进行结构性能的鉴定\n。要\n做好这些鉴定工作\n,经常需要对有关连接\n、变形\n、钢材厚度\n涂装厚度\n、钢材强度\n、结构动力特性等进行检测\n,以便了解既\n有钢结构的可靠性等方面的实际情况\n,为鉴定提供真实\n可靠\n和有效的依据\n3 .2\n检测工作程序与基本要求\n3 .2\n.1\n本条阐述了钢结构检测的流程和几个主要阶段\n。程序框\n图中所描述的\n般钢结构检测从接受委托到出具检测报告的各个\n阶段\n。对于特殊情况的检测\n,则应根据钢结构检测的目的确定其\n检测程序框图和相应的内容\n.2\n.2\n检测工作中的现场调查和有关资料的调查是非常重要的\n了解结构的状况和收集有关资料,不仅有利于较好地制定检测方\n案,而且有助于确定检测的内容和重点\n。现场调查主要是了解",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:3 .1.2",
+        "spaced_clause_number:3 .1 .3"
+      ]
+    },
+    {
+      "physical_page": 71,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 701,
+      "unique_chars": 268,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "检测钢结构的现状缺陷或使用期间的加固维修\n，以及用途和荷载\n等变更情况\n，同时应与委托方探讨确定检测的目的\n、\n内容和\n重点\n。\n有关的资料主要是指钢结构的设计图\n、设计变更\n、施工记录\n和验收资料\n、加固图和维修记录等\n。当缺乏有关资料时\n，应向有\n关人员进行调查\n。\n当建筑结构受到灾害或邻近工程施工的影响\n时\n，尚应调查钢结构受到损伤前的情况\n。\n3\n．2\n．3\n钢结构的检测方案应根据检测的目的\n、钢结构现状的调\n查结果来制定\n，宜包括概况\n、检测的目的\n、检测依据\n、检测项\n目\n、选用的检测方法和检测数量等以及所需要的配合\n、安全和环\n保措施等\n。\n3\n．2\n．4\n本条规定了现场检测原始记录的要求\n，这些要求是根据\n原始记录的重要性和为了规范检测人员的行为而提出的\n。\n3\n．3\n无损检测方法的选用\n3\n．3\n．3\n本条规定主要为防止不做目视检测\n，直接对钢结构焊缝\n进行无损检测\n。有些焊缝有可能存在严重的错边\n、弧坑\n，但无损\n检测未发现焊缝超标的缺陷\n，实际上由于错边过大\n、弧坑过深已\n严重影响构件的承载力\n，仅做无损检测也就失去了意义\n。\n在焊接过程中\n、焊缝冷却过程及以后的相当长的\n一\n段时间可\n能产生裂纹\n。普通碳素钢产生延迟裂纹的可能性很小\n，在焊缝冷\n却到环境温度后即可进行外观检查\n。对于低合金结构钢等有延迟\n裂纹倾向的焊缝\n，尚应满足焊接2 4 h 后这\n一\n时限的要求\n。\n3\n．3\n．4\n本标准中之所以未将射线检测单列\n一\n章\n，详细阐述射线\n检测的内容\n，主要原因有\n：\n1 ) 大多结构形式不适合贴X 光片\n，\n无法透照；2 ) 设备笨重\n，高空作业难度大\n、不安全；3 ) 设安全\n区影响太大，在施工现场难以保证\n。\n另外\n，编制组制作了对接焊试件\n，进\n一\n步验证超声检测与\n射线检测对缺陷的敏感程度\n。用2 块3 O 0 m\nm\n× 1 10 m\nm\n× 1 1 m\nm\n的Q 2 3 5 钢板制作成对接焊试件\n，在焊缝处人为制作深2 m\nm\n、\n6 f\nwww.weboos.com",
+      "clean_text": "检测钢结构的现状缺陷或使用期间的加固维修\n,以及用途和荷载\n等变更情况\n,同时应与委托方探讨确定检测的目的\n内容和\n重点\n有关的资料主要是指钢结构的设计图\n、设计变更\n、施工记录\n和验收资料\n、加固图和维修记录等\n。当缺乏有关资料时\n,应向有\n关人员进行调查\n当建筑结构受到灾害或邻近工程施工的影响\n时\n,尚应调查钢结构受到损伤前的情况\n3 .2\n.3\n钢结构的检测方案应根据检测的目的\n、钢结构现状的调\n查结果来制定\n,宜包括概况\n、检测的目的\n、检测依据\n、检测项\n目\n、选用的检测方法和检测数量等以及所需要的配合\n、安全和环\n保措施等\n3 .2\n.4\n本条规定了现场检测原始记录的要求\n,这些要求是根据\n原始记录的重要性和为了规范检测人员的行为而提出的\n3 .3\n无损检测方法的选用\n3 .3\n.3\n本条规定主要为防止不做目视检测\n,直接对钢结构焊缝\n进行无损检测\n。有些焊缝有可能存在严重的错边\n、弧坑\n,但无损\n检测未发现焊缝超标的缺陷\n,实际上由于错边过大\n、弧坑过深已\n严重影响构件的承载力\n,仅做无损检测也就失去了意义\n在焊接过程中\n、焊缝冷却过程及以后的相当长的\n段时间可\n能产生裂纹\n。普通碳素钢产生延迟裂纹的可能性很小\n,在焊缝冷\n却到环境温度后即可进行外观检查\n。对于低合金结构钢等有延迟\n裂纹倾向的焊缝\n,尚应满足焊接2 4 h 后这\n时限的要求\n3 .3\n.4\n本标准中之所以未将射线检测单列\n章\n,详细阐述射线\n检测的内容\n,主要原因有\n:\n1 ) 大多结构形式不适合贴X 光片\n,\n无法透照;2 ) 设备笨重\n,高空作业难度大\n、不安全;3 ) 设安全\n区影响太大,在施工现场难以保证\n另外\n,编制组制作了对接焊试件\n,进\n步验证超声检测与\n射线检测对缺陷的敏感程度\n。用2 块3 O 0 m\n× 1 10 m\n× 1 1 m\n的Q 2 3 5 钢板制作成对接焊试件\n,在焊缝处人为制作深2 m\n6 f",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 72,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 704,
+      "unique_chars": 213,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 6,
+      "bbox": null,
+      "raw_text": "直径1 ．5 m\nm\n的圆孔和长3 O m\nm\n的未熔合缺陷\n。\n超声检测对未\n熔合缺陷较敏感\n，对圆孔反射不明显；而射线检测能清晰显示\n圆孑L\n，而对未熔合缺陷不敏感\n。\n因此\n，射线检测主要适合于体\n积型缺陷的检测\n，而对平面型缺陷\n(如裂纹\n、未熔合等) 不敏\n感\n。在钢结构中确有必要进行射线检测时\n，可按照现行国家标\n准《金属熔化焊焊接接头射线照相》G B ／T\n3 3 2 3 的要求进行\n检测\n。\n3\n．4\n抽样比例及合格判定\n3\n．4\n．2\n本条提出了采用全数检测方式的适用情况\n。全数检测并\n不意味对整个工程的全部构件\n(区域) 进行检测\n，也可以是对应\n于检验批内的全部构件\n(区域)\n。\n3\n．4\n．4\n本条引自现行国家标准\n《建筑结构检测技术标准》\nG B ／T\n5 0 3 4 4 中的第3\n．3\n．1 3 条\n，规定了钢结构按检验批检测时\n抽样的最小样本容量\n，其目的是要保证抽样检测结果具有代表\n性\n。最小样本容量不是最佳的样本容量\n，实际检测时可根据具体\n情况和相应技术规程的规定确定样本容量\n，但样本容量不应少于\n表3\n．4\n．4 的限定量\n。\n3\n．4\n．5\n本条引自现行国家标准\n《建筑结构检测技术标准》\nG B ／T\n5 O 34 4\n—\n2 O 0 4 中的第3\n．3\n．14 条\n。\n以表3\n．4\n．5\n—\n2 为例说明使\n用方法\n。当为\n一\n般项目抽样时\n，样本容量为2 0\n，在2 0 个试样中\n有5 个或5 个以下的试样被判为不合格时\n，检测批可判为合格；\n当2 0 个试样中有6 个或6 个以上的试样被判为不合格时则该检\n测批可判为不合格\n。\n一\n般项目的允许不合格率为1 O ％\n，主控项目的允许不合格\n率为5 ％\n。主控项目和\n一\n般项目应按相应工程施工质量验收规范\n确定\n。对于本标准而言\n，磁粉检测\n、渗透检测\n、超声波检测\n、高\n强度螺栓终拧扭矩检测\n、\n防腐涂层厚度检测\n、\n防火涂层厚度检\n测\n、钢材强度检测等属于主控项目的内容\n，外观质量的目视检\n测\n、钢材厚度检测属于\n一\n般项目的内容\n。\n6\nwww.weboos.com",
+      "clean_text": "直径1 .5 m\n的圆孔和长3 O m\n的未熔合缺陷\n超声检测对未\n熔合缺陷较敏感\n,对圆孔反射不明显;而射线检测能清晰显示\n圆孑L\n,而对未熔合缺陷不敏感\n因此\n,射线检测主要适合于体\n积型缺陷的检测\n,而对平面型缺陷\n(如裂纹\n、未熔合等) 不敏\n感\n。在钢结构中确有必要进行射线检测时\n,可按照现行国家标\n准《金属熔化焊焊接接头射线照相》G B /T\n3 3 2 3 的要求进行\n检测\n3 .4\n抽样比例及合格判定\n3 .4\n.2\n本条提出了采用全数检测方式的适用情况\n。全数检测并\n不意味对整个工程的全部构件\n(区域) 进行检测\n,也可以是对应\n于检验批内的全部构件\n(区域)\n3 .4\n.4\n本条引自现行国家标准\n《建筑结构检测技术标准》\nG B /T\n5 0 3 4 4 中的第3\n.3\n.1 3 条\n,规定了钢结构按检验批检测时\n抽样的最小样本容量\n,其目的是要保证抽样检测结果具有代表\n性\n。最小样本容量不是最佳的样本容量\n,实际检测时可根据具体\n情况和相应技术规程的规定确定样本容量\n,但样本容量不应少于\n表3\n.4\n.4 的限定量\n3 .4\n.5\n本条引自现行国家标准\n《建筑结构检测技术标准》\nG B /T\n5 O 34 4\n2 O 0 4 中的第3\n.3\n.14 条\n以表3\n.4\n.5\n2 为例说明使\n用方法\n。当为\n般项目抽样时\n,样本容量为2 0\n,在2 0 个试样中\n有5 个或5 个以下的试样被判为不合格时\n,检测批可判为合格;\n当2 0 个试样中有6 个或6 个以上的试样被判为不合格时则该检\n测批可判为不合格\n般项目的允许不合格率为1 O %\n,主控项目的允许不合格\n率为5 %\n。主控项目和\n般项目应按相应工程施工质量验收规范\n确定\n。对于本标准而言\n,磁粉检测\n、渗透检测\n、超声波检测\n、高\n强度螺栓终拧扭矩检测\n防腐涂层厚度检测\n防火涂层厚度检\n测\n、钢材强度检测等属于主控项目的内容\n,外观质量的目视检\n测\n、钢材厚度检测属于\n般项目的内容",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 73,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 414,
+      "unique_chars": 142,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 3,
+      "bbox": null,
+      "raw_text": "3\n。5\n检测设备和检测人员\n3\n．5\n．2\n、\n3\n．5\n．3\n对实施钢结构检测的人员提出了资格方面的\n要求\n。\n常用的钢结构的无损检测方法有超声波检测\n(U T )\n、射线\n检测(R T )\n、磁粉检测\n(M T )\n、渗透检测\n(P T )\n。在各种方法\n中\n，对检测人员分为三个等级\n：\nI 级\n(初级)\n、\nⅡ级\n( 中级)\n、\nⅢ\n级\n(高级)\n。\n以机械工程学会超声波检测培训为例\n，各等级的差别如下\n：\nl\n工级\n(初级)\n—\n—\n报考人需接受4 0 小时的培训\n，通过理\n论考试\n、实际操作考试；工级持证人员能进行检测\n，但不能编写\n检测报告\n，不能对检测结果作评定\n。\n2\nⅡ级\n(中级)\n—\n—\n报考人需接受1 2 O 小时的培训\n，通过\n理论考试\n、实际操作考试\n；Ⅱ级持证人员既能进行检测\n，又能编\n写检测报告\n。\n3\nⅢ级\n(高级)\n—\n—\n要求报考人已取得Ⅱ级证\n，再接受4 O\n小时的培训\n，通过理论\n(含专门技术\n、通用技术) 考试\n、编制工\n艺考试；Ⅲ级持证人员能检测\n、编写检测报告\n，可对技术问题作\n解释\n。\n3\n．5\n．5\n从事钢结构无损检测的人员\n，由于无损检测的方法不同\n，\n其人员的视力要求是不\n一\n样的\nwww.weboos.com",
+      "clean_text": "3 。5\n检测设备和检测人员\n3 .5\n.2\n3 .5\n.3\n对实施钢结构检测的人员提出了资格方面的\n要求\n常用的钢结构的无损检测方法有超声波检测\n(U T )\n、射线\n检测(R T )\n、磁粉检测\n(M T )\n、渗透检测\n(P T )\n。在各种方法\n中\n,对检测人员分为三个等级\n:\nI 级\n(初级)\nII级\n( 中级)\nIII\n级\n(高级)\n以机械工程学会超声波检测培训为例\n,各等级的差别如下\n:\nl\n工级\n(初级)\n报考人需接受4 0 小时的培训\n,通过理\n论考试\n、实际操作考试;工级持证人员能进行检测\n,但不能编写\n检测报告\n,不能对检测结果作评定\n2 II级\n(中级)\n报考人需接受1 2 O 小时的培训\n,通过\n理论考试\n、实际操作考试\n;II级持证人员既能进行检测\n,又能编\n写检测报告\n3 III级\n(高级)\n要求报考人已取得II级证\n,再接受4 O\n小时的培训\n,通过理论\n(含专门技术\n、通用技术) 考试\n、编制工\n艺考试;III级持证人员能检测\n、编写检测报告\n,可对技术问题作\n解释\n.5\n.5\n从事钢结构无损检测的人员\n,由于无损检测的方法不同\n,\n其人员的视力要求是不\n样的",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 74,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 208,
+      "unique_chars": 100,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 4,
+      "bbox": null,
+      "raw_text": "4\n外观质量检测\n4\n．1\n一\n般规定\n4\n．1 ．2\n、\n4\n．1 ．3\n在对钢结构进行目视检测时\n，除了检测人员应具\n备正常的视力外\n，保证适当的视角及足够的照明是必不可少的\n。\n必要时，可使用辅助灯光照明\n。\n4\n．2\n辅助工\n具\n4\n．2\n．1\n放大镜的放大倍数愈大\n，其焦距愈小\n，在现场目视检测\n时\n，过小焦距不宜于观察\n，因此\n，放大镜的放大倍数不宜过大\n。\n4\n．2\n．2\n焊缝检验尺由主尺\n、多用尺和高度标尺构成\n，可用于测\n量焊接母材的坡口角度\n、间隙\n、错位及焊缝高度\n、焊缝宽度和角\n焊缝高度\nwww.weboos.com",
+      "clean_text": "4 外观质量检测\n4 .1\n般规定\n4 .1 .2\n4 .1 .3\n在对钢结构进行目视检测时\n,除了检测人员应具\n备正常的视力外\n,保证适当的视角及足够的照明是必不可少的\n必要时,可使用辅助灯光照明\n4 .2\n辅助工\n具\n4 .2\n.1\n放大镜的放大倍数愈大\n,其焦距愈小\n,在现场目视检测\n时\n,过小焦距不宜于观察\n,因此\n,放大镜的放大倍数不宜过大\n4 .2\n.2\n焊缝检验尺由主尺\n、多用尺和高度标尺构成\n,可用于测\n量焊接母材的坡口角度\n、间隙\n、错位及焊缝高度\n、焊缝宽度和角\n焊缝高度",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:4 .1 .2",
+        "spaced_clause_number:4 .1 .3"
+      ]
+    },
+    {
+      "physical_page": 75,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 569,
+      "unique_chars": 215,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 5,
+      "bbox": null,
+      "raw_text": "5\n表面质量的磁粉检测\n5\n．1\n·\n般规定\n5\n．1 ．1\n本条规定的铁磁性材料是指碳素结构钢\n、低合金结构钢\n、\n沉淀硬化钢和电工钢等\n，而铝\n、镁\n、铜\n、钛及其合金和奥氏体不\n锈钢，以及用奥氏体钢焊条焊接的焊缝都不能用磁粉检测\n。熔焊\n焊缝的内部缺陷不能用磁粉检测\n。\n磁粉检测又分干法和湿法两种\n，通常干法检测所用的磁粉颗\n粒较大，所以检测灵敏度较低\n。湿法流动性好\n，可采用比干法更\n加细的磁粉\n，使磁粉更易于被微小的漏磁场所吸附\n，因此湿法比\n干法的检测灵敏度高\n。\n因此\n，钢结构中磁粉检测采用湿法\n。\n5\n．1 ．2\n原材料的表面和近表面缺陷检测可以按照本章规定的\n一\n些基本原则来实施\n。\n5\n．2\n设备与器材\n5\n．2\n．1\n根据探伤构件的形状\n、\n尺寸\n、焊缝形式\n，选择方便\n、快\n捷\n、有利于缺陷检出的磁化方式\n，磁化方法有磁轭法\n、线圈法\n、\n平行电缆法或触头法等\n。\n5\n．2\n．2\n磁轭探伤设备需进行计量检定\n，提升力的检定结果必须\n达到规定要求以上方可使用\n。磁轭的磁极间距不能太大\n，太大不\n能有效磁化构件\n，影响探伤结果\n。\n5\n．2\n．3\n小的管子\n、轴类等对接焊缝可用通电线圈进行磁化\n，但\n应注意构件的长度与直径之比值\n，该比值越小越难磁化\n。大的管\n类构件可用缠绕电缆的方法\n，用表面绝缘的通电电缆紧贴构件绕\n成线圈\n，被检区域应在线圈范围内\n。检测较长的角焊缝可用单根\n绝缘通电电缆沿焊缝平行放置\n，返回电缆应尽量远离检测区域\n。\n用两支杆触头按\n一\n定间距直接通电进行磁化的方法\n，既方便又灵\n6\nwww.weboos.com",
+      "clean_text": "5 表面质量的磁粉检测\n5 .1\n·\n般规定\n5 .1 .1\n本条规定的铁磁性材料是指碳素结构钢\n、低合金结构钢\n沉淀硬化钢和电工钢等\n,而铝\n、镁\n、铜\n、钛及其合金和奥氏体不\n锈钢,以及用奥氏体钢焊条焊接的焊缝都不能用磁粉检测\n。熔焊\n焊缝的内部缺陷不能用磁粉检测\n磁粉检测又分干法和湿法两种\n,通常干法检测所用的磁粉颗\n粒较大,所以检测灵敏度较低\n。湿法流动性好\n,可采用比干法更\n加细的磁粉\n,使磁粉更易于被微小的漏磁场所吸附\n,因此湿法比\n干法的检测灵敏度高\n因此\n,钢结构中磁粉检测采用湿法\n5 .1 .2\n原材料的表面和近表面缺陷检测可以按照本章规定的\n些基本原则来实施\n5 .2\n设备与器材\n5 .2\n.1\n根据探伤构件的形状\n尺寸\n、焊缝形式\n,选择方便\n、快\n捷\n、有利于缺陷检出的磁化方式\n,磁化方法有磁轭法\n、线圈法\n平行电缆法或触头法等\n5 .2\n.2\n磁轭探伤设备需进行计量检定\n,提升力的检定结果必须\n达到规定要求以上方可使用\n。磁轭的磁极间距不能太大\n,太大不\n能有效磁化构件\n,影响探伤结果\n5 .2\n.3\n小的管子\n、轴类等对接焊缝可用通电线圈进行磁化\n,但\n应注意构件的长度与直径之比值\n,该比值越小越难磁化\n。大的管\n类构件可用缠绕电缆的方法\n,用表面绝缘的通电电缆紧贴构件绕\n成线圈\n,被检区域应在线圈范围内\n。检测较长的角焊缝可用单根\n绝缘通电电缆沿焊缝平行放置\n,返回电缆应尽量远离检测区域\n用两支杆触头按\n定间距直接通电进行磁化的方法\n,既方便又灵",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:5 .1 .1",
+        "spaced_clause_number:5 .1 .2"
+      ]
+    },
+    {
+      "physical_page": 76,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 719,
+      "unique_chars": 265,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 6,
+      "bbox": null,
+      "raw_text": "活\n，但应注意触头间距离\n。间距过小\n，电极附近磁化电流密度过\n大\n，易产生非相关磁痕；间距过大\n，磁场变弱\n，需加大磁化电\n流，易烧灼探测构件表面\n，所以\n，\n一\n般此方法常用于铸钢件\n探伤\n。\n5\n．2\n．4\n目前在钢结构磁粉检测中\n，磁化设备种类较多\n，但其磁\n化性能必须符合现行国家标准《无损检测\n磁粉检测\n第3 部\n分：设备》G B ／T\n1 5 8 2 2\n．3 的规定\n。\n5\n．2\n．5\n钢结构工程中较多采用水做载液\n，可降低成本\n，又无火\n险隐患\n，检测后焊缝表面易于作防腐\n、防锈处理\n。\n5\n．2\n．6\n磁悬液喷洒装置其喷嘴喷出的液体要均匀\n，喷洒时需控\n制液流大小\n，避免高速液流冲刷掉已形成的缺陷显示\n。\n5\n．2\n．7\n磁悬液的浓度直接影响其检验的灵敏度\n。浓度过低\n，易\n引起小缺陷漏检\n，浓度过高会干扰缺陷的显示\n，所以应控制磁悬\n液的配置浓度\n。\n5\n．2\n．8\n用荧光磁粉或荧光磁悬液时\n，检测应在暗区进行\n，暗区\n的白光照度应小于2 O lx\n。\n5\n．2\n．10\n、\n5\n．2\n．1 l\n灵敏度试片是磁粉探伤时必备的工具\n，用来检\n查探伤设备\n、磁粉\n、磁悬液的综合使用性能\n，以及人员操作方式\n是否适当\n。常用的有A\n型\n、\nC 型灵敏度试片和磁场指示器等\n。\n不同型号的三种A\n型灵敏度试片\n，其分数值越小的试片\n，所需\n要的有效磁场强度越大\n，其检测灵敏度就越高\n。\nA 型灵敏度试片上的圆形和十字形人工槽可以确定有效磁\n场的方向\n。在狭窄部位探伤\n，当放置A 型灵敏度试片有困难时\n，\n可用尺寸较小的C 型灵敏度试片\n。\nC 型灵敏度试片使用时可沿分\n割线切成5 m\nm\n× 1 O m\nm\n的小片\n。\n在试片上看到与人工刻槽相对应的磁痕显示\n，但并不代表实\n际能检测缺陷的大小\n。灵敏度试片的磁痕显示只代表在某磁场作\n用下\n，试片中人工缺陷处的漏磁场达到了探伤灵敏度要求\n。\n5\n．2\n．12\n在使用A\n型灵敏度试片时\n，人工槽\n一\n侧应向内\n，向外\n一\n侧应是没有开口槽的\n，正确磁化和喷洒磁粉后\n，试片上会出现\n6\nwww.weboos.com",
+      "clean_text": "活\n,但应注意触头间距离\n。间距过小\n,电极附近磁化电流密度过\n大\n,易产生非相关磁痕;间距过大\n,磁场变弱\n,需加大磁化电\n流,易烧灼探测构件表面\n,所以\n,\n般此方法常用于铸钢件\n探伤\n5 .2\n.4\n目前在钢结构磁粉检测中\n,磁化设备种类较多\n,但其磁\n化性能必须符合现行国家标准《无损检测\n磁粉检测\n第3 部\n分:设备》G B /T\n1 5 8 2 2\n.3 的规定\n5 .2\n.5\n钢结构工程中较多采用水做载液\n,可降低成本\n,又无火\n险隐患\n,检测后焊缝表面易于作防腐\n、防锈处理\n5 .2\n.6\n磁悬液喷洒装置其喷嘴喷出的液体要均匀\n,喷洒时需控\n制液流大小\n,避免高速液流冲刷掉已形成的缺陷显示\n5 .2\n.7\n磁悬液的浓度直接影响其检验的灵敏度\n。浓度过低\n,易\n引起小缺陷漏检\n,浓度过高会干扰缺陷的显示\n,所以应控制磁悬\n液的配置浓度\n5 .2\n.8\n用荧光磁粉或荧光磁悬液时\n,检测应在暗区进行\n,暗区\n的白光照度应小于2 O lx\n5 .2\n.10\n5 .2\n.1 l\n灵敏度试片是磁粉探伤时必备的工具\n,用来检\n查探伤设备\n、磁粉\n、磁悬液的综合使用性能\n,以及人员操作方式\n是否适当\n。常用的有A\n型\nC 型灵敏度试片和磁场指示器等\n不同型号的三种A\n型灵敏度试片\n,其分数值越小的试片\n,所需\n要的有效磁场强度越大\n,其检测灵敏度就越高\nA 型灵敏度试片上的圆形和十字形人工槽可以确定有效磁\n场的方向\n。在狭窄部位探伤\n,当放置A 型灵敏度试片有困难时\n,\n可用尺寸较小的C 型灵敏度试片\nC 型灵敏度试片使用时可沿分\n割线切成5 m\n× 1 O m\n的小片\n在试片上看到与人工刻槽相对应的磁痕显示\n,但并不代表实\n际能检测缺陷的大小\n。灵敏度试片的磁痕显示只代表在某磁场作\n用下\n,试片中人工缺陷处的漏磁场达到了探伤灵敏度要求\n.2\n.12\n在使用A\n型灵敏度试片时\n,人工槽\n侧应向内\n,向外\n侧应是没有开口槽的\n,正确磁化和喷洒磁粉后\n,试片上会出现",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 77,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 609,
+      "unique_chars": 239,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "十字和圆形磁痕显示\n。\n5\n．3\n检测步骤\n5\n．3\n．1\n焊缝磁粉探伤应等焊缝冷却到环境温度后进行\n，低合金\n结构钢焊缝必须在焊后2 4 h 后才可以探伤\n。磁粉检测的步骤应按\n先后工序\n。\n5\n．3\n．2\n焊缝磁粉探伤的检测面宽度应包括焊缝及热影响区域\n，\n焊缝及向母材两侧各延伸2 O m\nm\n。应除去焊缝及热影响区表面的\n杂物\n、油漆层\n，不然会影响探伤结果\n。\n5\n．3\n．3\n磁化及磁粉施加要求\n：\n1\n磁场方向应垂直于探测的缺陷方向\n，这样有利于缺陷的\n检出\n。\n2\n旋转磁场可用交叉磁轭仪\n，它可产生椭圆形旋转磁场\n，\n检测各方向上的缺陷\n，只需\n一\n次磁化探伤；而用磁轭检测时\n，就\n必须在焊缝走向上要呈+\n4 5\n。和\n一\n4 5\n。的方向分别进行磁化\n。\n3\n在探测前\n，应将灵敏度试片粘贴在焊缝边上先进行试片\n检验\n，试片磁痕显示正确后\n，方可进行探伤检测\n。\n4\n用磁轭检测时\n，磁轭每次移动应有重叠区域\n，以防缺陷\n漏检\n。在检测中\n，应避免交叉磁轭的四个磁极与探测构件表面间\n产生空隙\n，空隙会降低磁化效果\n。\n5\n用触头法检测时\n，应尽量减少触点的过热\n，以防烧伤检\n测面\n。在电接触部位可加垫铅板或铜丝编织带作成的圆盘\n，不可\n用锌作为衬垫\n。衬垫和编织物厚度应均匀\n。\n5\n．3\n．4\n焊缝表面较粗糙时\n，不利于小缺陷的检出\n，可用砂纸或\n局部打磨来改善表面状况\n。\n5\n．3\n．5\n可借助2 倍\n～\n1 O 倍的放大镜对磁痕进行观察\n，在观察中\n应区分缺陷磁痕和伪缺陷磁痕\n，有疑义的磁痕显示应采用其他有\n效方法进行验证\n。\n5\n．3\n．6\n一\n般而言\n，建筑钢结构焊缝上的剩磁很低\n，无需退磁\n。\n如有特殊要求必须退磁的，可用交变磁场进行退磁\nwww.weboos.com",
+      "clean_text": "十字和圆形磁痕显示\n5 .3\n检测步骤\n5 .3\n.1\n焊缝磁粉探伤应等焊缝冷却到环境温度后进行\n,低合金\n结构钢焊缝必须在焊后2 4 h 后才可以探伤\n。磁粉检测的步骤应按\n先后工序\n5 .3\n.2\n焊缝磁粉探伤的检测面宽度应包括焊缝及热影响区域\n,\n焊缝及向母材两侧各延伸2 O m\n。应除去焊缝及热影响区表面的\n杂物\n、油漆层\n,不然会影响探伤结果\n5 .3\n.3\n磁化及磁粉施加要求\n:\n1 磁场方向应垂直于探测的缺陷方向\n,这样有利于缺陷的\n检出\n2 旋转磁场可用交叉磁轭仪\n,它可产生椭圆形旋转磁场\n,\n检测各方向上的缺陷\n,只需\n次磁化探伤;而用磁轭检测时\n,就\n必须在焊缝走向上要呈+\n4 5\n。和\n4 5\n。的方向分别进行磁化\n3 在探测前\n,应将灵敏度试片粘贴在焊缝边上先进行试片\n检验\n,试片磁痕显示正确后\n,方可进行探伤检测\n4 用磁轭检测时\n,磁轭每次移动应有重叠区域\n,以防缺陷\n漏检\n。在检测中\n,应避免交叉磁轭的四个磁极与探测构件表面间\n产生空隙\n,空隙会降低磁化效果\n5 用触头法检测时\n,应尽量减少触点的过热\n,以防烧伤检\n测面\n。在电接触部位可加垫铅板或铜丝编织带作成的圆盘\n,不可\n用锌作为衬垫\n。衬垫和编织物厚度应均匀\n5 .3\n.4\n焊缝表面较粗糙时\n,不利于小缺陷的检出\n,可用砂纸或\n局部打磨来改善表面状况\n5 .3\n.5\n可借助2 倍\n~\n1 O 倍的放大镜对磁痕进行观察\n,在观察中\n应区分缺陷磁痕和伪缺陷磁痕\n,有疑义的磁痕显示应采用其他有\n效方法进行验证\n.3\n.6\n般而言\n,建筑钢结构焊缝上的剩磁很低\n,无需退磁\n如有特殊要求必须退磁的,可用交变磁场进行退磁",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 78,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 173,
+      "unique_chars": 108,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 5,
+      "bbox": null,
+      "raw_text": "5\n．4\n检测结果的评价\n5\n．4\n．1\n缺陷的磁痕显示可有多种形态\n，按长宽比分为线型磁痕\n和圆型磁痕\n。裂纹是危险性缺陷\n，在焊缝中不允许存在\n。\n5\n。4\n．2\n对不合格缺陷进行打磨去除\n，对返修后的区域进行复检\n时\n，应采用相同的磁粉检验方法和质量评定标准\n。返修复检的部\n位应在检测报告中标明\n，以便对其进行核查\n。\n5\n．4\n．3\n检测记录是整个探伤过程的重要环节\n，应在记录中填写\n主要的信息\nwww.weboos.com",
+      "clean_text": "5 .4\n检测结果的评价\n5 .4\n.1\n缺陷的磁痕显示可有多种形态\n,按长宽比分为线型磁痕\n和圆型磁痕\n。裂纹是危险性缺陷\n,在焊缝中不允许存在\n5 。4\n.2\n对不合格缺陷进行打磨去除\n,对返修后的区域进行复检\n时\n,应采用相同的磁粉检验方法和质量评定标准\n。返修复检的部\n位应在检测报告中标明\n,以便对其进行核查\n5 .4\n.3\n检测记录是整个探伤过程的重要环节\n,应在记录中填写\n主要的信息",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 79,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 573,
+      "unique_chars": 230,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 6,
+      "bbox": null,
+      "raw_text": "6\n表面质量的渗透检测\n6\n．1\n·\n般规定\n6\n．1 - l\n本条规定该检测方法用于金属材料表面开口性缺陷的检\n测\n。检测灵敏度随工件表面光洁度的提高而增高\n。该方法不仅用\n于钢铁材料也用于各种不锈钢材料和有色金属材料\n。在钢结构工\n程中主要用于角焊缝\n、磁粉探伤有困难或效果不佳的焊缝\n，例如\n对接双面焊焊缝清根检测\n、焊缝坡口母材分层检测等\n。\n6\n．2\n试剂与器材\n6\n．2\n．1\n渗透剂\n、\n‘\n清洗剂\n、显像剂等应对被检焊缝及母材无腐蚀\n作用\n，而且应便于携带和现场的使用\n。当检测含镍合金材料时\n，\n检测剂中的硫含量不应超过残留物重量的1 9／6；当检测奥氏体不\n锈钢或钛合金材料时\n，检测剂中的氯和氟含量之和不应超过残留\n物重量的1 9／6\n。\n6\n．2\n．2\n对于建筑钢结构的焊缝而言\n，\n一\n般情况下不选择荧光渗\n透剂\n，通常选择溶剂去除型非荧光渗透剂\n，采用喷涂方式\n。当采\n用喷罐套装检测剂时\n一\n定要注意有效期\n，超过有效期的检测剂不\n可继续使用\n。\n6\n．2\n．3\nA\n型铝合金试块主要用于检测剂的性能测试；B 型不锈\n钢镀铬试块则用于根据被检工件和设计要求\n，确定检测灵敏度的\n级别时使用\n。\nA\n型铝合金试块在其表面上\n，应分别具有宽度不\n大于3肛m\n、\n3 弘m\n～\n5 弘m\n和大于5 弘m\n等三类尺寸的非规则分布的\n开口裂纹\n，且每块试块上有不大于3 弘m\n的裂纹不得少于两条\n。\n6\n．2\n．5\n各种试块使用后必须彻底清洗\n，清洗干净后将其放人丙\n酮或乙醇溶液中浸泡3 O m in\n，晾干或吹干后\n，将试块放置在干燥\n处保存\nwww.weboos.com",
+      "clean_text": "6 表面质量的渗透检测\n6 .1\n·\n般规定\n6 .1 - l\n本条规定该检测方法用于金属材料表面开口性缺陷的检\n测\n。检测灵敏度随工件表面光洁度的提高而增高\n。该方法不仅用\n于钢铁材料也用于各种不锈钢材料和有色金属材料\n。在钢结构工\n程中主要用于角焊缝\n、磁粉探伤有困难或效果不佳的焊缝\n,例如\n对接双面焊焊缝清根检测\n、焊缝坡口母材分层检测等\n6 .2\n试剂与器材\n6 .2\n.1\n渗透剂\n‘\n清洗剂\n、显像剂等应对被检焊缝及母材无腐蚀\n作用\n,而且应便于携带和现场的使用\n。当检测含镍合金材料时\n,\n检测剂中的硫含量不应超过残留物重量的1 9/6;当检测奥氏体不\n锈钢或钛合金材料时\n,检测剂中的氯和氟含量之和不应超过残留\n物重量的1 9/6\n6 .2\n.2\n对于建筑钢结构的焊缝而言\n,\n般情况下不选择荧光渗\n透剂\n,通常选择溶剂去除型非荧光渗透剂\n,采用喷涂方式\n。当采\n用喷罐套装检测剂时\n定要注意有效期\n,超过有效期的检测剂不\n可继续使用\n6 .2\n.3\nA\n型铝合金试块主要用于检测剂的性能测试;B 型不锈\n钢镀铬试块则用于根据被检工件和设计要求\n,确定检测灵敏度的\n级别时使用\nA\n型铝合金试块在其表面上\n,应分别具有宽度不\n大于3肛m\n3 弘m\n~\n5 弘m\n和大于5 弘m\n等三类尺寸的非规则分布的\n开口裂纹\n,且每块试块上有不大于3 弘m\n的裂纹不得少于两条\n.2\n.5\n各种试块使用后必须彻底清洗\n,清洗干净后将其放人丙\n酮或乙醇溶液中浸泡3 O m in\n,晾干或吹干后\n,将试块放置在干燥\n处保存",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 80,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 446,
+      "unique_chars": 187,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 6,
+      "bbox": null,
+      "raw_text": "6\n．3\n检测步骤\n6\n．3\n．1\n、\n6\n．3\n．2\n渗透检测过程中工件表面的处理很重要\n，工件表\n面光洁度越高\n，检测灵敏度也越高\n。通常采用机械打磨或钢丝刷\n清理工件表面\n，再用清洗溶剂将清理面擦洗干净\n。不允许用喷\n砂\n、喷丸等可能堵塞表面开口性缺陷的清理方法\n。当焊接的焊道\n或其他表面不规则形状影响检测时\n，应将其打磨平整\n。清洗时\n，\n可采用溶剂\n、洗涤剂或喷罐套装的清洗剂\n。清洗后的工件表面\n，\n经自然挥发或用适当的强风使其充分干燥\n。\n6\n．3\n．4\n多余渗透剂清洗是渗透检测中的重要环节\n，清洗不足会\n使本底反差减小\n，无法辨别缺陷迹痕\n，过度清洗又会将缺陷中的\n渗透剂清洗掉\n，使缺陷迹痕难以显现\n，达不到检测目的\n。通常采\n用擦洗的方式清除多余渗透剂\n，不可用冲洗或泡洗的方式进行\n清除\n。\n6\n．4\n检测结果的评价\n6\n．4\n．1\n缺陷的迹痕显示可有多种形态\n，按长宽比分为线型迹痕\n和圆型迹痕\n。裂纹是危险性缺陷\n，在焊缝中不允许存在\n。\n6\n．4\n．2\n对不合格缺陷进行打磨去除\n，对返修后的区域进行复检\n时，应采用相同的渗透检验方法和灵敏度等级\n。返修复检的部位\n应在检测报告中标明\n，以便对其进行核查\nwww.weboos.com",
+      "clean_text": "6 .3\n检测步骤\n6 .3\n.1\n6 .3\n.2\n渗透检测过程中工件表面的处理很重要\n,工件表\n面光洁度越高\n,检测灵敏度也越高\n。通常采用机械打磨或钢丝刷\n清理工件表面\n,再用清洗溶剂将清理面擦洗干净\n。不允许用喷\n砂\n、喷丸等可能堵塞表面开口性缺陷的清理方法\n。当焊接的焊道\n或其他表面不规则形状影响检测时\n,应将其打磨平整\n。清洗时\n,\n可采用溶剂\n、洗涤剂或喷罐套装的清洗剂\n。清洗后的工件表面\n,\n经自然挥发或用适当的强风使其充分干燥\n6 .3\n.4\n多余渗透剂清洗是渗透检测中的重要环节\n,清洗不足会\n使本底反差减小\n,无法辨别缺陷迹痕\n,过度清洗又会将缺陷中的\n渗透剂清洗掉\n,使缺陷迹痕难以显现\n,达不到检测目的\n。通常采\n用擦洗的方式清除多余渗透剂\n,不可用冲洗或泡洗的方式进行\n清除\n6 .4\n检测结果的评价\n6 .4\n.1\n缺陷的迹痕显示可有多种形态\n,按长宽比分为线型迹痕\n和圆型迹痕\n。裂纹是危险性缺陷\n,在焊缝中不允许存在\n.4\n.2\n对不合格缺陷进行打磨去除\n,对返修后的区域进行复检\n时,应采用相同的渗透检验方法和灵敏度等级\n。返修复检的部位\n应在检测报告中标明\n,以便对其进行核查",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 81,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 537,
+      "unique_chars": 204,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 7,
+      "bbox": null,
+      "raw_text": "7\n内部缺陷的超声波检测\n7\n．1\n一\n般规定\n7\n．1 ．1\n用超声波检测缺陷时\n，对于板厚小于8 m\nm\n的焊缝\n，难\n以对缺陷进行精确定位\n，因此\n，本章提出了对不同板厚\n、不同曲\n率半径的构件进行检测\n，应满足不同的要求\n。对壁厚为4 m\nm\n～\n8 m\nm\n管\n、球节点焊缝等曲率半径较小的构件焊缝进行超声波检\n测\n，应按现行行业标准《钢结构超声波探伤及质量分级法》JG ／\nT\n2 0 3 执行\n，这本标准中对探头\n、标准试块\n、\nT 形焊接接头距离\n一\n波幅曲线的灵敏度及缺陷定量等均有专门的要求\n。\n7\n．1 ．3\n检验工作的难度系数按A\n、\nB\n、\nC 顺序逐渐增高\n。\n7\n．1 ．5\nT 形焊接接头是钢结构中的常见焊接形式\n，直探头从端\n面对焊缝进行探伤易发现焊接质量缺陷\n，因此\n，除按\n一\n般要求进\n行检测外\n，宜用直探头从端面对焊缝质量进行超声波探伤\n。\n7\n．3\n检测步骤\n7\n．3\n．8\n探伤灵敏度确定时\n，在扫查横向缺陷时应在本标准表\n7\n．3\n．2 的基础上提高6 d B\n。\n7\n．3\n．1 O\n判断缺陷的性质\n，是对钢结构质量评估的重要\n一\n环\n。常\n见缺陷类型的反射波特性见表2\n。\n表2\n常见缺陷类型的反射波特性\n缺陷类型\n反射波特性\n备\n注\n裂缝\n一\n般呈线状或面状\n，反射明显\n。探头平行移动时\n，反射\n波不会很快消失；探头转动时\n，多峰波的最大值交替错动\n危险性缺陷\n未焊透\n表面较规则\n，反射明显\n。沿焊缝方向移动探头时\n，反射\n波较稳定；在焊缝两侧扫查时\n，得到的反射波大致相同\n危险性缺\nwww.weboos.com",
+      "clean_text": "7 内部缺陷的超声波检测\n7 .1\n般规定\n7 .1 .1\n用超声波检测缺陷时\n,对于板厚小于8 m\n的焊缝\n,难\n以对缺陷进行精确定位\n,因此\n,本章提出了对不同板厚\n、不同曲\n率半径的构件进行检测\n,应满足不同的要求\n。对壁厚为4 m\n~\n8 m\n管\n、球节点焊缝等曲率半径较小的构件焊缝进行超声波检\n测\n,应按现行行业标准《钢结构超声波探伤及质量分级法》JG /\nT\n2 0 3 执行\n,这本标准中对探头\n、标准试块\nT 形焊接接头距离\n波幅曲线的灵敏度及缺陷定量等均有专门的要求\n7 .1 .3\n检验工作的难度系数按A\nB\nC 顺序逐渐增高\n7 .1 .5\nT 形焊接接头是钢结构中的常见焊接形式\n,直探头从端\n面对焊缝进行探伤易发现焊接质量缺陷\n,因此\n,除按\n般要求进\n行检测外\n,宜用直探头从端面对焊缝质量进行超声波探伤\n7 .3\n检测步骤\n7 .3\n.8\n探伤灵敏度确定时\n,在扫查横向缺陷时应在本标准表\n7 .3\n.2 的基础上提高6 d B\n7 .3\n.1 O\n判断缺陷的性质\n,是对钢结构质量评估的重要\n环\n。常\n见缺陷类型的反射波特性见表2\n表2\n常见缺陷类型的反射波特性\n缺陷类型\n反射波特性\n备\n注\n裂缝\n般呈线状或面状\n,反射明显\n。探头平行移动时\n,反射\n波不会很快消失;探头转动时\n,多峰波的最大值交替错动\n危险性缺陷\n未焊透\n表面较规则\n,反射明显\n。沿焊缝方向移动探头时\n,反射\n波较稳定;在焊缝两侧扫查时\n,得到的反射波大致相同\n危险性缺",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:7 .1 .1",
+        "spaced_clause_number:7 .1 .3",
+        "spaced_clause_number:7 .1 .5"
+      ]
+    },
+    {
+      "physical_page": 82,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 595,
+      "unique_chars": 166,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 1,
+      "bbox": null,
+      "raw_text": "续表2\n缺陷类型\n反射波特性\n备\n注\n未熔合\n从不同方向绕缺陷探测时\n，反射波高度变化显著\n。垂直\n于焊缝方向探动时，反射波较高\n危险性缺陷\n夹渣\n属于体积型缺陷\n，反射不明显\n。从不同方向绕缺陷探测\n时，反射波高度变化不明显\n，反射波较低\n非危险性\n缺陷\n气孔\n属于体积型缺陷\n。从不同方向绕缺陷探测时\n，反射波高\n度变化不明显\n非危险性\n缺陷\n7\n．4\n检测结果的评价\n7\n．4\n．3\n对最大反射波幅位于Ⅱ区的非危险性缺陷\n，应根据缺陷\n指示长度△L 来评定缺陷等级\n。在工程检测中\n，经常出现理解不\n准确或误判的情况\n，以下举例说明缺陷指示长度限值的计算\n。如\n某焊缝评定采用B 级检验\n、板厚1O m\nm\n、\nⅡ评定等级\n，计算出\n2影3 为7 m\nm\n，但此值小于最小值(1 2 m\nm\n)\n，因此\n，其缺陷指示\n长度限值为1 2 m\nm\n；如某焊缝评定采用B\n级检验\n、板厚为\n9O m\nm\n、\nⅡ评定等级\n，计算出2影3 为6 0 m\nm\n，但此值大于最大值\n(5 O m\nm )\n，因此\n，其缺陷指示长度限值为5 0 m\nm\n。在质量评级时\n，\n应先根据板厚计算限值\n，然后比较大小\n，最后确定评定用的缺陷\n长度限值\n。也就是说\n，对于薄板是以最小值控制\n，对于厚板是以\n最大值控制\n。为便于检测人员查阅\n，根据表7\n．4\n．3 的要求\n，计算\n出部分不同板厚时的缺陷长度限值(表3 )\n。\n表3\n缺陷指示长度限值\n(H lm )\n’ 弋≮＼\n检验等级\n板■怼\nA 级\nB 级\nC 级\nI\nⅡ\nⅢ\nI\nⅡ\nⅢ\nI\nⅡ\nⅢ\n8\n～\n1 5\n1 2\n1 2\n2 O\n10\n1 2\n1 6\n1O\n1 O\n1 2\n2 0\n1 3\n1 5\n2 O\n1 O\n1 3\n1 6\n1O\n1 O\n1 3\n2 5\n1 7\n1 9\n2 5\n10\n1 7\n1 9\n1O\n1 2\n1\nwww.weboos.com",
+      "clean_text": "续表2\n缺陷类型\n反射波特性\n备\n注\n未熔合\n从不同方向绕缺陷探测时\n,反射波高度变化显著\n。垂直\n于焊缝方向探动时,反射波较高\n危险性缺陷\n夹渣\n属于体积型缺陷\n,反射不明显\n。从不同方向绕缺陷探测\n时,反射波高度变化不明显\n,反射波较低\n非危险性\n缺陷\n气孔\n属于体积型缺陷\n。从不同方向绕缺陷探测时\n,反射波高\n度变化不明显\n非危险性\n缺陷\n7 .4\n检测结果的评价\n7 .4\n.3\n对最大反射波幅位于II区的非危险性缺陷\n,应根据缺陷\n指示长度△L 来评定缺陷等级\n。在工程检测中\n,经常出现理解不\n准确或误判的情况\n,以下举例说明缺陷指示长度限值的计算\n。如\n某焊缝评定采用B 级检验\n、板厚1O m\nII评定等级\n,计算出\n2影3 为7 m\n,但此值小于最小值(1 2 m\n)\n,因此\n,其缺陷指示\n长度限值为1 2 m\n;如某焊缝评定采用B\n级检验\n、板厚为\n9O m\nII评定等级\n,计算出2影3 为6 0 m\n,但此值大于最大值\n(5 O m\nm )\n,因此\n,其缺陷指示长度限值为5 0 m\n。在质量评级时\n,\n应先根据板厚计算限值\n,然后比较大小\n,最后确定评定用的缺陷\n长度限值\n。也就是说\n,对于薄板是以最小值控制\n,对于厚板是以\n最大值控制\n。为便于检测人员查阅\n,根据表7\n.4\n.3 的要求\n,计算\n出部分不同板厚时的缺陷长度限值(表3 )\n表3\n缺陷指示长度限值\n(H lm )\n’ 弋≮\\\n检验等级\n板■怼\nA 级\nB 级\nC 级\nI\nII\nIII\nI\nII\nIII\nI\nII\nIII\n~\n1 5\n1 2\n1 2\n2 O\n1 2\n1 6\n1O\n1 O\n1 2\n2 0\n1 3\n1 5\n2 O\n1 O\n1 3\n1 6\n1O\n1 O\n1 3\n2 5\n1 7\n1 9\n2 5\n1 7\n1 9\n1O\n1 2",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 83,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 283,
+      "unique_chars": 30,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 7,
+      "bbox": null,
+      "raw_text": "续表3\n弋≮≤＼检验等级\n板j弋\nA 级\nB 级\nC 级\n工\nⅡ\nⅢ\nI\nⅡ\nⅢ\nI\nⅡ\nⅢ\n3 O\n2 O\n2 2\n3 O\n1 O\n2 0\n2 2\n1 O\nl 5\n2 0\n3 5\n2 3\n2 6\n3 5\n1 2\n2 3\n2 6\nl 2\n1 8\n2 3\n4 O\n2 7\n3 O\n4 O\n1 3\n2 7\n3 O\n13\n2 O\n2 7\n4 5\n3 O\n3 4\n4 5\n1 5\n3 O\n3 4\n1 5\n2 3\n3 O\n5 O\n3 3\n3 8\n5 O\n1 7\n3 3\n3 8\n1 7\n2 5\n3 3\n5 5\n1 8\n3 7\n4 1\nl8\n2 8\n3 7\n6 0\n2 0\n4 O\n4 5\n2 O\n3 O\n4 0\n6 5\n2 2\n4 3\n4 9\n2 O\n3 O\n4 3\n7 O\n2 3\n4 7\n5 2\n2 O\n3 O\n4 7\n7 5\n2 5\n5 0\n5 6\n2 O\n3 O\n5 O\n8 O\n2 7\n5 O\n6 O\n2 0\n3 O\n5 O\n8 5\n2 8\n5 0\n6 4\n2 O\n3 O\n5 O\n9 O\n3 O\n5 0\n6 7\n2O\n3 O\n5 O\n9 5\n3 O\n5 O\n7 1\n2 O\n3 O\n5 O\n1 0 0 ～\n3 O O\n3 O\n5 O\n7 5\n2 O\n3 O\n5 O\n7\nwww.weboos.com",
+      "clean_text": "续表3\n弋≮≤\\检验等级\n板j弋\nA 级\nB 级\nC 级\n工\nII\nIII\nI\nII\nIII\nI\nII\nIII\n3 O\n2 O\n2 2\n3 O\n1 O\n2 0\n2 2\n1 O\nl 5\n2 0\n3 5\n2 3\n2 6\n3 5\n1 2\n2 3\n2 6\nl 2\n1 8\n2 3\n4 O\n2 7\n3 O\n4 O\n1 3\n2 7\n3 O\n13 2 O\n2 7\n4 5\n3 O\n3 4\n4 5\n1 5\n3 O\n3 4\n1 5\n2 3\n3 O\n5 O\n3 3\n3 8\n5 O\n1 7\n3 3\n3 8\n1 7\n2 5\n3 3\n5 5\n1 8\n3 7\n4 1\nl8\n2 8\n3 7\n6 0\n2 0\n4 O\n4 5\n2 O\n3 O\n4 0\n6 5\n2 2\n4 3\n4 9\n2 O\n3 O\n4 3\n7 O\n2 3\n4 7\n5 2\n2 O\n3 O\n4 7\n7 5\n2 5\n5 0\n5 6\n2 O\n3 O\n5 O\n8 O\n2 7\n5 O\n6 O\n2 0\n3 O\n5 O\n8 5\n2 8\n5 0\n6 4\n2 O\n3 O\n5 O\n9 O\n3 O\n5 0\n6 7\n2O\n3 O\n5 O\n9 5\n3 O\n5 O\n7 1\n2 O\n3 O\n5 O\n1 0 0 ~\n3 O O\n3 O\n5 O\n7 5\n2 O\n3 O\n5 O",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 84,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 400,
+      "unique_chars": 141,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "     8 ”高强度螺栓终拧扭矩检测\n          8.1 一般规定\n8.1.1 高强度螺栓连接副分大六角头高强度螺栓连接副和扭剪\n型高强度螺栓连接副。大六角头高强度螺栓连接副形式包括一个\n螺栓、一个螺母和两个垫圈 (图1)，扭前型高强度螺栓连接副\n形式包括一个螺栓、一个螺母和一个肆圈 (图 2) 。\n虹栓 拖圈  曼母\n二-一二|\n-二村从-\n全      国芭\n图1 大六角头高强度螺栓连接副\n螺栓 垫圈 螺母\n    国 一全 E\n-十瑟了洁国-\n验\n图2 扭剪型高强度螺栓连接副\n四    由于扭剪型高强度螺栓尾部带有梅花头，尾部梅花头被拧掉\n者视同其终拧扭矩达到质量要求，一般不需对其终拧扭矩进行检\n测，所以，本章所述的高强度螺栓终拧扭矩是针对高强度大六角\n头螺栓而言的。当扭剪型高强度螺栓尾部梅花头未被拧掉时，应\n按本章要求对其进行检测 。\n8.1.3 现行国家标准《钢结构工程施工质量验收规范》GB 50205\n规定高强螺栓终拧 1h 后，48h 内应进行终拧扫拒检查\n为了解高强度螺栓轴力、扭矩随时间而变化的规律，本标准\n                       |\n",
+      "clean_text": "     8 ”高强度螺栓终拧扭矩检测\n          8.1 一般规定\n8.1.1 高强度螺栓连接副分大六角头高强度螺栓连接副和扭剪\n型高强度螺栓连接副。大六角头高强度螺栓连接副形式包括一个\n螺栓、一个螺母和两个垫圈 (图1),扭前型高强度螺栓连接副\n形式包括一个螺栓、一个螺母和一个肆圈 (图 2) 。\n虹栓 拖圈  曼母\n二-一二|\n-二村从-\n全      国芭\n图1 大六角头高强度螺栓连接副\n螺栓 垫圈 螺母\n    国 一全 E\n-十瑟了洁国-\n验\n图2 扭剪型高强度螺栓连接副\n四    由于扭剪型高强度螺栓尾部带有梅花头,尾部梅花头被拧掉\n者视同其终拧扭矩达到质量要求,一般不需对其终拧扭矩进行检\n测,所以,本章所述的高强度螺栓终拧扭矩是针对高强度大六角\n头螺栓而言的。当扭剪型高强度螺栓尾部梅花头未被拧掉时,应\n按本章要求对其进行检测 。\n8.1.3 现行国家标准《钢结构工程施工质量验收规范》GB 50205\n规定高强螺栓终拧 1h 后,48h 内应进行终拧扫拒检查\n为了解高强度螺栓轴力、扭矩随时间而变化的规律,本标准\n                       |",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 85,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 563,
+      "unique_chars": 189,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "参编单位上海市建筑科学研究院制作了大六角头高强度螺栓试件\n进行试验\n。螺栓规格为M\n2 0\n，初始扭矩值为3 8 8 N\n·\nm\n，经历不\n同的时间段后\n，测量其轴力\n、扭矩\n，高强度螺栓轴力\n、扭矩随时\n间而变化见表4\n。\n表4\n高强度螺栓轴力\n、扭矩随时『司而变化\n经历的时间(h )\n轴力值\n(kN )\n扭矩值\n(N\n·\nm )\n变化率\nO\n1 6 0\n．2\n3 8 8\n．O\n1\n】5 7\n．2\n3 8 O\n．7\n1 ．8 7 ％\n2\n1 5 7\n．O\n3 8 O\n．3\n2\n．O O ％\n3\n1 5 6\n．8\n3 7 9\n．8\n2\n．1 2 ％\n2 4\n1 5 6\n．0\n3 7 7\n．8\n2\n．6 2 ％\n48\n1 5 5\n．6\n3 7 6\n．9\n2\n．8 7 ％\n1 2 O\n1 5 5\n．6\n3 7 6\n．9\n2\n。8 7 ％\nl4 4\n1 5 5\n．6\n3 7 6\n．9\n2\n．8 7 ％\n从表4 可知\n，高强度螺栓扭矩在lh 内变化最大\n，在4 8 h 内\n已趋于稳定\n。本试验进\n一\n步验证了现行国家标准《钢结构工程施\n工质量验收规范》G B 5O 2 O 5 中规定的\n“ 扭矩检验应在终拧1h 之\n后\n、\n4 8 h 之内完成\n”\n，是比较合理的\n。\n8\n．2\n检测设备\n8\n．2\n．1\n为防止扭矩扳手出现过大的误差\n，在使用前\n，可采用挂\n配重的方法\n，对扭矩扳手进行使用前的自校\n。\n8\n．3\n检测技术\n8\n．3\n．2\n可用小锤\n(0\n．3 k g ) 敲击的方法对高强度大六角头螺栓\n进行普查\n。敲击检查时\n，\n一\n手扶螺栓\n(或螺母)\n，另\n一\n手敲击\n，\n要求螺母\n(或螺栓头) 不俯移\n、不松动\n，锤声清脆\n。\n8\n．3\n．3\n为了解高强度螺栓扭矩与拧紧角度的关系\n，编制组制作\n了M 20\n、\nM 2 4 两种规格的大六角头高强度螺栓试件各3 个进\nwww.weboos.com",
+      "clean_text": "参编单位上海市建筑科学研究院制作了大六角头高强度螺栓试件\n进行试验\n。螺栓规格为M\n2 0\n,初始扭矩值为3 8 8 N\n·\n,经历不\n同的时间段后\n,测量其轴力\n、扭矩\n,高强度螺栓轴力\n、扭矩随时\n间而变化见表4\n表4\n高强度螺栓轴力\n、扭矩随时『司而变化\n经历的时间(h )\n轴力值\n(kN )\n扭矩值\n(N\n·\nm )\n变化率\nO\n1 6 0\n.2\n3 8 8\n.O\n1\n】5 7\n.2\n3 8 O\n.7\n1 .8 7 %\n2\n1 5 7\n.O\n3 8 O\n.3\n2\n.O O %\n3\n1 5 6\n.8\n3 7 9\n.8\n2\n.1 2 %\n2 4\n1 5 6\n.0\n3 7 7\n.8\n2\n.6 2 %\n48\n1 5 5\n.6\n3 7 6\n.9\n2\n.8 7 %\n1 2 O\n1 5 5\n.6\n3 7 6\n.9\n2\n。8 7 %\nl4 4\n1 5 5\n.6\n3 7 6\n.9\n2\n.8 7 %\n从表4 可知\n,高强度螺栓扭矩在lh 内变化最大\n,在4 8 h 内\n已趋于稳定\n。本试验进\n步验证了现行国家标准《钢结构工程施\n工质量验收规范》G B 5O 2 O 5 中规定的\n“ 扭矩检验应在终拧1h 之\n后\n4 8 h 之内完成\n”\n,是比较合理的\n8 .2\n检测设备\n8 .2\n.1\n为防止扭矩扳手出现过大的误差\n,在使用前\n,可采用挂\n配重的方法\n,对扭矩扳手进行使用前的自校\n8 .3\n检测技术\n8 .3\n.2\n可用小锤\n(0\n.3 k g ) 敲击的方法对高强度大六角头螺栓\n进行普查\n。敲击检查时\n,\n手扶螺栓\n(或螺母)\n,另\n手敲击\n,\n要求螺母\n(或螺栓头) 不俯移\n、不松动\n,锤声清脆\n.3\n.3\n为了解高强度螺栓扭矩与拧紧角度的关系\n,编制组制作\n了M 20\nM 2 4 两种规格的大六角头高强度螺栓试件各3 个进",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 86,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 518,
+      "unique_chars": 178,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "试验\n。将各高强度螺栓拧到终拧扭矩值后\n，在螺尾端头和螺母相\n对位置画线\n。为便于控制转角大小\n，在连接板上沿螺母的6 个平\n面向外划出延长线\n。然后将螺母拧松6 0\n。，再用扭矩扳手重新拧\n紧至6 O\n。、\n6 3\n。、\n6 6\n。时\n，测定高强度螺栓的扭矩值\n，同\n一\n规格螺\n栓的扭矩平均值的变化趋势见图3\n。\n’\n图3\n拧紧角度与扭矩平均值的关系\n(后3 个点拧紧角度分别为6 O\n。、\n6 3\n。、\n6 6\n。)\n从图中可知\n，如果采用\n“ 将螺母拧松6 O\n。\n，再用扭矩扳手将\n螺母拧回原位\n(重新拧紧6 O\n。)\n”\n的方法\n，检测高强度螺栓扭矩\n值\n，其结果将降低4 9／6\n～\n1 O 9／5\n。如果\n“ 将螺母拧松6 0\n。\n，再用扭\n矩扳手重新拧紧6 3\n” ’ 后\n，再检测高强度螺栓扭矩值\n，其结果将\n偏高4 ％左右\n，因此\n，在检测高强度螺栓终拧扭矩时\n，\n“ 将螺母\n拧松6 O\n。，再用扭矩扳手重新拧紧6 0\n。～\n6 2\n” ’ 比较合理\n。\n螺尾端头和螺母上的线重合时为6 0\n。转角\n，为较准确地定出\n2 。旋转角\n，可先划出扭矩扳手手柄\n一\n侧在连接板的投影线\n，再距\n螺栓中心6 0 0 m\nm\n处\n，在连接板上顺时针方向向前2 1 m\nm\n定出\n一\n点\n，由该点与螺栓中心相连而成的线\n，\n即为旋转2\n。后手柄指定\n一\n侧在连接板的投影线\n。\n‘\n8\n．3\n．4\n检测时\n，应根据检测人员的具体情况调整操作姿势\n，防\n止操作失效时人员跌倒\n。扳手手柄上宜施加拉力而不是推力\nwww.weboos.com",
+      "clean_text": "试验\n。将各高强度螺栓拧到终拧扭矩值后\n,在螺尾端头和螺母相\n对位置画线\n。为便于控制转角大小\n,在连接板上沿螺母的6 个平\n面向外划出延长线\n。然后将螺母拧松6 0\n。,再用扭矩扳手重新拧\n紧至6 O\n。、\n6 3\n。、\n6 6\n。时\n,测定高强度螺栓的扭矩值\n,同\n规格螺\n栓的扭矩平均值的变化趋势见图3\n’\n图3\n拧紧角度与扭矩平均值的关系\n(后3 个点拧紧角度分别为6 O\n。、\n6 3\n。、\n6 6\n。)\n从图中可知\n,如果采用\n“ 将螺母拧松6 O\n,再用扭矩扳手将\n螺母拧回原位\n(重新拧紧6 O\n。)\n”\n的方法\n,检测高强度螺栓扭矩\n值\n,其结果将降低4 9/6\n~\n1 O 9/5\n。如果\n“ 将螺母拧松6 0\n,再用扭\n矩扳手重新拧紧6 3\n” ’ 后\n,再检测高强度螺栓扭矩值\n,其结果将\n偏高4 %左右\n,因此\n,在检测高强度螺栓终拧扭矩时\n,\n“ 将螺母\n拧松6 O\n。,再用扭矩扳手重新拧紧6 0\n。~\n6 2\n” ’ 比较合理\n螺尾端头和螺母上的线重合时为6 0\n。转角\n,为较准确地定出\n2 。旋转角\n,可先划出扭矩扳手手柄\n侧在连接板的投影线\n,再距\n螺栓中心6 0 0 m\n处\n,在连接板上顺时针方向向前2 1 m\n定出\n点\n,由该点与螺栓中心相连而成的线\n,\n即为旋转2\n。后手柄指定\n侧在连接板的投影线\n‘\n.3\n.4\n检测时\n,应根据检测人员的具体情况调整操作姿势\n,防\n止操作失效时人员跌倒\n。扳手手柄上宜施加拉力而不是推力",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 87,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 433,
+      "unique_chars": 145,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 9,
+      "bbox": null,
+      "raw_text": "9\n变形检测\n9\n．1\n一\n般规定\n9\n．1 ．1\n本条提出了钢结构变形大致包括结构整体变形和构件\n变形\n。\n9\n．1 ．2\n本条提出了钢结构变形的检测项目\n。造成钢结构变形的\n原因有重力荷载\n、地基沉降\n、火灾\n、地震影响\n、外因损伤\n、构件\n加工和安装偏差等\n，根据变形的原因和检测目的\n，确定变形检测\n项目\n。\n9\n．2\n检测设备\n9\n．2\n．1\n本条规定了变形检测所用的仪器\n。\n9\n．2\n．2\n本条规定了变形检测的仪器要求\n。\n9\n．3\n检测技术\n9\n．3\n．1\n本条阐述变形检测的基本原理\n。\n9\n．3\n．2\n在构件尺寸不大于6 m\n时\n，检测精度能够满足评定要求\n的情况下\n，可采用拉线\n、吊线锤等简易方法检测\n。\nl\n本条提出了用拉线的方法检测构件的弯曲和挠度\n。\n2\n本条提出了用吊线锤的方法检测构件的垂直度\n。\n9\n．3\n．3\n对于跨度较大的构件\n，挠度检测可采用精度较高的仪器\n。\nl\n本条对测点布置作出了规定\n。\n2\n规定了构件跨中挠度的测量和计算方法\n。\n3\n针对钢网架和整体屋面工程\n，提出挠度检测的具体方法\n和要求\n。\n9\n．3\n．4\n规定了大尺寸构件的垂直度和竖向弯曲的检测方法\n。\n9\n．3\n．5\n为保证测量精度和准确性\n，结构或构件的倾斜方向应与\n7\nwww.weboos.com",
+      "clean_text": "9 变形检测\n9 .1\n般规定\n9 .1 .1\n本条提出了钢结构变形大致包括结构整体变形和构件\n变形\n9 .1 .2\n本条提出了钢结构变形的检测项目\n。造成钢结构变形的\n原因有重力荷载\n、地基沉降\n、火灾\n、地震影响\n、外因损伤\n、构件\n加工和安装偏差等\n,根据变形的原因和检测目的\n,确定变形检测\n项目\n9 .2\n检测设备\n9 .2\n.1\n本条规定了变形检测所用的仪器\n9 .2\n.2\n本条规定了变形检测的仪器要求\n9 .3\n检测技术\n9 .3\n.1\n本条阐述变形检测的基本原理\n9 .3\n.2\n在构件尺寸不大于6 m\n时\n,检测精度能够满足评定要求\n的情况下\n,可采用拉线\n、吊线锤等简易方法检测\nl\n本条提出了用拉线的方法检测构件的弯曲和挠度\n2 本条提出了用吊线锤的方法检测构件的垂直度\n9 .3\n.3\n对于跨度较大的构件\n,挠度检测可采用精度较高的仪器\nl\n本条对测点布置作出了规定\n2 规定了构件跨中挠度的测量和计算方法\n3 针对钢网架和整体屋面工程\n,提出挠度检测的具体方法\n和要求\n.3\n.4\n规定了大尺寸构件的垂直度和竖向弯曲的检测方法\n.3\n.5\n为保证测量精度和准确性\n,结构或构件的倾斜方向应与",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:9 .1 .1",
+        "spaced_clause_number:9 .1 .2"
+      ]
+    },
+    {
+      "physical_page": 88,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 146,
+      "unique_chars": 92,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "检测仪器的视线垂直\n。\n9\n．3\n．7\n全站仪受现场环境条件的影响较大\n，现场光线不佳\n、起\n灰尘\n、有振动时\n，均影响全站仪的测量结果\n。\n9\n．4\n检测结果的评价\n9\n．4\n．2\n对既有建筑的整体垂直度进行检测时\n，如发现个别测点\n超过规范要求\n，宜进\n一\n步查明其是否由外饰面不平或结构施工时\n超标引起的\n。避免因外饰面不\n一\n致而引起对结果的误判\nwww.weboos.com",
+      "clean_text": "检测仪器的视线垂直\n9 .3\n.7\n全站仪受现场环境条件的影响较大\n,现场光线不佳\n、起\n灰尘\n、有振动时\n,均影响全站仪的测量结果\n9 .4\n检测结果的评价\n9 .4\n.2\n对既有建筑的整体垂直度进行检测时\n,如发现个别测点\n超过规范要求\n,宜进\n步查明其是否由外饰面不平或结构施工时\n超标引起的\n。避免因外饰面不\n致而引起对结果的误判",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 89,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 507,
+      "unique_chars": 175,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 7,
+      "bbox": null,
+      "raw_text": "1 0\n钢材厚度检测\nl O\n．1\n一\n般规定\n1 O\n．1 ．1\n当在构件横截面或外侧无法用游标卡尺直接测量厚度\n时\n，可采用超声波原理测量钢结构构件的厚度\n。\n由于耦合不良\n、\n探头磨损等因素\n，超声测厚仪的测量误差往往比直接用游标卡尺\n的大\n，在构件横截面或外侧可用游标卡尺测量的情况下\n，宜采用\n游标卡尺测量\n。\n1 O\n．1 ．2\n本条规定厚度检测时测点布置要求\n。对于钢网架\n、桁架\n杆件\n，为尽量避免小直径管壁厚度检测时的误差\n，宜增加测点\n。\nl O\n．1 ．3\n本条着重提出了对受腐蚀构件的表面处理要求\n。\nl0\n．2\n检测设备\nl 0\n．2\n．1\n本条规定了检测钢材厚度时使用的超声测厚仪应符合的\n主要技术指标\n。\nl 0\n．2\n．2\n本条提出了随机附带校准用试块的要求\n。\nl0\n．3\n检测步骤\nl0\n．3\n．1\n本条提出了在对钢材厚度进行测量前的表面处理要求\n，\n以减小测量误差\n。打磨宜采用砂纸或钢丝刷或抛光片等方法\n，不\n宜采用手提砂轮打磨\n，砂轮打磨易损伤钢材本体\n。\nl 0\n．3\n．2\n本条提出了测量前仪器的准备工作\n。\nl0\n．3\n．3\n本条提出了不同测量对象时耦合剂的选用\n。对于小直径\n管壁或工件表面较粗糙时\n，由于探头与工件表面间空隙较大\n，为\n保证有良好的耦合效果，宜选用粘度较大的甘油作耦合剂\n。\n1O\n．3\n．4\n在同\n一\n位置将探头转过9 O\n。后作二次测量\n，是为了减小\n测量误差\n。\n7\nwww.weboos.com",
+      "clean_text": "1 0\n钢材厚度检测\nl O\n.1\n般规定\n1 O\n.1 .1\n当在构件横截面或外侧无法用游标卡尺直接测量厚度\n时\n,可采用超声波原理测量钢结构构件的厚度\n由于耦合不良\n探头磨损等因素\n,超声测厚仪的测量误差往往比直接用游标卡尺\n的大\n,在构件横截面或外侧可用游标卡尺测量的情况下\n,宜采用\n游标卡尺测量\n1 O\n.1 .2\n本条规定厚度检测时测点布置要求\n。对于钢网架\n、桁架\n杆件\n,为尽量避免小直径管壁厚度检测时的误差\n,宜增加测点\nl O\n.1 .3\n本条着重提出了对受腐蚀构件的表面处理要求\nl0\n.2\n检测设备\nl 0\n.2\n.1\n本条规定了检测钢材厚度时使用的超声测厚仪应符合的\n主要技术指标\nl 0\n.2\n.2\n本条提出了随机附带校准用试块的要求\nl0\n.3\n检测步骤\nl0\n.3\n.1\n本条提出了在对钢材厚度进行测量前的表面处理要求\n,\n以减小测量误差\n。打磨宜采用砂纸或钢丝刷或抛光片等方法\n,不\n宜采用手提砂轮打磨\n,砂轮打磨易损伤钢材本体\nl 0\n.3\n.2\n本条提出了测量前仪器的准备工作\nl0\n.3\n.3\n本条提出了不同测量对象时耦合剂的选用\n。对于小直径\n管壁或工件表面较粗糙时\n,由于探头与工件表面间空隙较大\n,为\n保证有良好的耦合效果,宜选用粘度较大的甘油作耦合剂\n1O\n.3\n.4\n在同\n位置将探头转过9 O\n。后作二次测量\n,是为了减小\n测量误差",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 90,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 579,
+      "unique_chars": 207,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "1 1\n钢材品种检测\n1 1\n．1\n一\n般规定\nl 1\n．1 ．1\n在既有钢结构中\n，经常由于原始资料丢失\n，需要了解钢\n材的强度\n。通常情况下\n，钢材的强度宜选用现场截取钢材试样的\n方法进行检测\n，但从钢结构中取样后\n。会影响结构承载力\n，因\n此，本章针对这种情况\n，提出用化学成分分析方法判断钢材的品\n种\n，确定钢材品种后\n，由鉴定人员再依据钢材的品种来定出相应\n的钢材设计强度\n。考虑到进口钢材与国产钢材的化学成分有\n一\n定\n差异\n，因此\n，本方法适用于对国产钢材的品种进行判定\n。\nl 1\n．2\n钢材取样与分析\nl 1\n．2\n．1\n对取样所用工具\n、机械\n、容器等进行清洗是为了防止取\n样用具不清洁而影响钢材中化学元素含量测定的准确度\n。\nl 1\n．2\n．2\n当钢材受切割火焰\n、焊接等的热影响\n，有可能会引起钢\n材中元素含量的变化\n。\nl 1\n．2\n．3\n在取样部位上的表面油漆\n、锈斑\n，会影响钢材化学成分\n的测定结果\n，在取样前可用钢锉打磨构件表面\n，直至露出金属\n光泽\n。\nl 1\n．2\n．4\n同\n一\n构件宜选取3 个不同部位进行取样\n，是为了防止钢\n材材质不均匀而影响检测结果\n。在对钢材进行化学成分的测定\n时\n，屑状试样不宜过少\n。取样过程中屑状试样会因温度过高而引\n起发蓝\n、发黑的现象\n，而过高的温度同样有可能引起钢材中元素\n含量的变化\n。在取样时\n，使用水\n、油或其他滑油剂\n，会影响化学\n成分的含量\n。去掉钢材表面1 m\nm\n以内的浅层试样\n，是为了避免\n试样受表层脱碳层\n、\n’\n渗碳层的影响\n。\n．\n1 1\n．2\n．5\n钢材中C\n、\nM\nn\n、\nS i\n、\nS\n、\nP 是\n一\n般常规化学分析中需\nwww.weboos.com",
+      "clean_text": "1 1\n钢材品种检测\n1 1\n.1\n般规定\nl 1\n.1 .1\n在既有钢结构中\n,经常由于原始资料丢失\n,需要了解钢\n材的强度\n。通常情况下\n,钢材的强度宜选用现场截取钢材试样的\n方法进行检测\n,但从钢结构中取样后\n。会影响结构承载力\n,因\n此,本章针对这种情况\n,提出用化学成分分析方法判断钢材的品\n种\n,确定钢材品种后\n,由鉴定人员再依据钢材的品种来定出相应\n的钢材设计强度\n。考虑到进口钢材与国产钢材的化学成分有\n定\n差异\n,因此\n,本方法适用于对国产钢材的品种进行判定\nl 1\n.2\n钢材取样与分析\nl 1\n.2\n.1\n对取样所用工具\n、机械\n、容器等进行清洗是为了防止取\n样用具不清洁而影响钢材中化学元素含量测定的准确度\nl 1\n.2\n.2\n当钢材受切割火焰\n、焊接等的热影响\n,有可能会引起钢\n材中元素含量的变化\nl 1\n.2\n.3\n在取样部位上的表面油漆\n、锈斑\n,会影响钢材化学成分\n的测定结果\n,在取样前可用钢锉打磨构件表面\n,直至露出金属\n光泽\nl 1\n.2\n.4\n同\n构件宜选取3 个不同部位进行取样\n,是为了防止钢\n材材质不均匀而影响检测结果\n。在对钢材进行化学成分的测定\n时\n,屑状试样不宜过少\n。取样过程中屑状试样会因温度过高而引\n起发蓝\n、发黑的现象\n,而过高的温度同样有可能引起钢材中元素\n含量的变化\n。在取样时\n,使用水\n、油或其他滑油剂\n,会影响化学\n成分的含量\n。去掉钢材表面1 m\n以内的浅层试样\n,是为了避免\n试样受表层脱碳层\n’\n渗碳层的影响\n.\n1 1\n.2\n.5\n钢材中C\nM\nn\nS i\nS\nP 是\n般常规化学分析中需",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 91,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 466,
+      "unique_chars": 147,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "定的五元素\n。对于低合金高强度结构钢\n，有时需要测定试样中\nV\n、\nN b\n、\nT i 三元素的含量\n。\nl 1\n．3\n钢材品种的判别\nl l\n· 3\n· l\n从现行国家标准《碳素结构钢》G B ／T\n7 O 0\n、\n《低合金高\n强度结构钢》G B ／T\n15 9 1 中所规定的M\nn 元素含量来看\n，碳素结\n构钢与低合金高强度结构钢两者的M\nn 元素含量有较大差别\n，因\n此\n，可根据M\nn 元素含量较容易区分是碳素结构钢\n，还是低合金\n高强度结构钢\n。\n当M\nn 元素含量为O\n．3 0 ％\n～\nO\n．8 0 ％时\n，可判断\n该钢材属于碳素结构钢；当M\nn 元素含量为1 ．O 0 ％\n～\n1 ．7 0 ％时\n，\n可判断该钢材属于低合金高强度结构钢\n。\n根据现行国家标准《钢结构设计规范》G B\n5 0 0 1 7\n，碳素结\n构钢主要是指Q 2 3 5 钢\n，低合金高强度结构钢主要有Q 3 4 5 钢\n、\nQ 3 9 0 钢和Q 4 2 O 钢\n。当然\n，仅从钢材中C\n、\nM\nn\n、\nS i\n、\ns\n、\nP 五\n元素含量的大小\n，难以准确判断属于低合金高强度结构钢中的何\n种钢\n，对于既有钢结构中使用的早期钢材\n，根据国内\n、外相关资\n料\n，钢材的抗拉强度与钢材的化学元素含量间存在\n一\n定的相关性\n(crb\n一\n2 8 5 +\n7 C +\n2 S i+\n0\n．0 6 M\nn +\n7\n．5 P\n，以0\n．O 1 ％计)\n，可从该式\n进\n一\n步大致了解钢材的强度范围\nwww.weboos.com",
+      "clean_text": "定的五元素\n。对于低合金高强度结构钢\n,有时需要测定试样中\nV\nN b\nT i 三元素的含量\nl 1\n.3\n钢材品种的判别\nl l\n· 3\n· l\n从现行国家标准《碳素结构钢》G B /T\n7 O 0\n《低合金高\n强度结构钢》G B /T\n15 9 1 中所规定的M\nn 元素含量来看\n,碳素结\n构钢与低合金高强度结构钢两者的M\nn 元素含量有较大差别\n,因\n此\n,可根据M\nn 元素含量较容易区分是碳素结构钢\n,还是低合金\n高强度结构钢\n当M\nn 元素含量为O\n.3 0 %\n~\nO\n.8 0 %时\n,可判断\n该钢材属于碳素结构钢;当M\nn 元素含量为1 .O 0 %\n~\n1 .7 0 %时\n,\n可判断该钢材属于低合金高强度结构钢\n根据现行国家标准《钢结构设计规范》G B\n5 0 0 1 7\n,碳素结\n构钢主要是指Q 2 3 5 钢\n,低合金高强度结构钢主要有Q 3 4 5 钢\nQ 3 9 0 钢和Q 4 2 O 钢\n。当然\n,仅从钢材中C\nM\nn\nS i\ns\nP 五\n元素含量的大小\n,难以准确判断属于低合金高强度结构钢中的何\n种钢\n,对于既有钢结构中使用的早期钢材\n,根据国内\n、外相关资\n料\n,钢材的抗拉强度与钢材的化学元素含量间存在\n定的相关性\n(crb\n2 8 5 +\n7 C +\n2 S i+\n.0 6 M\nn +\n.5 P\n,以0\n.O 1 %计)\n,可从该式\n进\n步大致了解钢材的强度范围",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 92,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 421,
+      "unique_chars": 157,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "防腐涂层厚度检测\n1 2\n．1\n一\n般规定\n1 2\n．1 - 1\n目前钢结构防腐涂层以油漆类材料为主\n，\n一\n些特殊的工\n程或部位采用橡胶\n、塑料等材料\n。对防腐效果的判定以涂层厚度\n为指标\n。\n防腐涂层的设计厚度与涂层种类\n、环境条件\n、构件重要性等\n因素有关\n，目前常用的油漆种类及涂层厚度见表5\n。\n表5\n油漆种类及涂层厚度\n序\n号\n涂层(油漆) 种类\n涂层厚度(p m\n)\n1\n油性酚醛\n、醇酸漆\n7 O\n～\n2 O 0\n2\n无机富锌漆\n8 O\n～\n1 5 O\n3\n有机硅漆\n1 0 O\n～\n1 5 O\n4\n聚氨酯漆\n1O 0\n～\n2 0 0\n5\n氯化橡胶漆\n1 5 O\n～\n3 O O\n6\n环氧树脂漆\n1 5 O\n～\n2 5 0\n7\n氟碳漆\n1 0 0\n～\n2 O 0\nl2\n．1\n．5\n在防腐涂层厚度检测前\n，应对涂层的外观质量进行检\n查\n。如存在外观质量问题\n，应进行修补\n，并在修补后检测涂层\n厚度\n。\n1 2\n．2\n检测设备\n1 2\n．2\n．1\n检测防腐涂层厚度的仪器较多\n，根据测试原理\n，可分为\n磁性测厚仪\n、超声测厚仪\n、涡流测厚仪等\n。对检测使用何种仪器\n不做规定\n，仪器的量程\n、分辨率及误差符合要求即可用于检测\n。\n目前的涂层测厚仪最大量程\n一\n般在1 O 0 0 p m\n～\n1 5 O 0 p m\n左右\n，\nwww.weboos.com",
+      "clean_text": "防腐涂层厚度检测\n1 2\n.1\n般规定\n1 2\n.1 - 1\n目前钢结构防腐涂层以油漆类材料为主\n,\n些特殊的工\n程或部位采用橡胶\n、塑料等材料\n。对防腐效果的判定以涂层厚度\n为指标\n防腐涂层的设计厚度与涂层种类\n、环境条件\n、构件重要性等\n因素有关\n,目前常用的油漆种类及涂层厚度见表5\n表5\n油漆种类及涂层厚度\n序\n号\n涂层(油漆) 种类\n涂层厚度(p m\n)\n1\n油性酚醛\n、醇酸漆\n7 O\n~\n2 O 0\n2\n无机富锌漆\n8 O\n~\n1 5 O\n3\n有机硅漆\n1 0 O\n~\n1 5 O\n4\n聚氨酯漆\n1O 0\n~\n2 0 0\n5\n氯化橡胶漆\n1 5 O\n~\n3 O O\n6\n环氧树脂漆\n1 5 O\n~\n2 5 0\n7\n氟碳漆\n1 0 0\n~\n2 O 0\nl2\n.1\n.5\n在防腐涂层厚度检测前\n,应对涂层的外观质量进行检\n查\n。如存在外观质量问题\n,应进行修补\n,并在修补后检测涂层\n厚度\n1 2\n.2\n检测设备\n1 2\n.2\n.1\n检测防腐涂层厚度的仪器较多\n,根据测试原理\n,可分为\n磁性测厚仪\n、超声测厚仪\n、涡流测厚仪等\n。对检测使用何种仪器\n不做规定\n,仪器的量程\n、分辨率及误差符合要求即可用于检测\n目前的涂层测厚仪最大量程\n般在1 O 0 0 p m\n~\n1 5 O 0 p m\n左右\n,",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 93,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 406,
+      "unique_chars": 168,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "小分辨率为1弘m\n～\n2 肛m\n，示值相对误差小于3 ％\n，可以满足\n一\n般\n检测需要\n。如涂层厚度较厚\n，可局部取样直接测量厚度\n。\n1 2\n．2\n．2\n大部分仪器探头面积较小\n，但构件曲率半径过小\n，会导\n致\n一\n些型号的仪器探头无法与测点有效贴合\n，增大测试误差\n。\nl2\n．3\n检测步骤\nl 2\n．3\n．1\n清除测试点表面的防火涂层等时\n，应注意避免损伤防腐\n涂层\n。\n1 2\n．3\n．2\n零点校准和二点校准是测厚仪校准的常用方法\n。为减少\n仪器的测试误差\n，宜采用二点校准\n。\n二点校准是在零点校准的基\n础上\n，在厚度大致等于预计的待测涂层厚度的标准片上进行\n一\n次\n测量\n，调节仪器上的按钮\n，使其达到标准片的标称值\n。\nl 2\n．3\n．3\n可用于铜\n、铝\n、锌\n、锡等材料防腐涂层厚度的检测\n，为\n减少测试误差\n，校准时垫片材质应与基体金属基本相同\n。校准时\n所选用的标准片厚度应与待测涂层厚度接近\n。\nl 2\n．3\n．4\n测试时\n，仪器探头与涂层接触力度应适中\n，避免用力过\n大导致测点涂层变薄\n。试件边缘\n、阴角\n、水平圆管下表面等部位\n的涂层\n一\n般较厚\n，检测数据不具代表性\nwww.weboos.com",
+      "clean_text": "小分辨率为1弘m\n~\n2 肛m\n,示值相对误差小于3 %\n,可以满足\n般\n检测需要\n。如涂层厚度较厚\n,可局部取样直接测量厚度\n1 2\n.2\n.2\n大部分仪器探头面积较小\n,但构件曲率半径过小\n,会导\n致\n些型号的仪器探头无法与测点有效贴合\n,增大测试误差\nl2\n.3\n检测步骤\nl 2\n.3\n.1\n清除测试点表面的防火涂层等时\n,应注意避免损伤防腐\n涂层\n1 2\n.3\n.2\n零点校准和二点校准是测厚仪校准的常用方法\n。为减少\n仪器的测试误差\n,宜采用二点校准\n二点校准是在零点校准的基\n础上\n,在厚度大致等于预计的待测涂层厚度的标准片上进行\n次\n测量\n,调节仪器上的按钮\n,使其达到标准片的标称值\nl 2\n.3\n.3\n可用于铜\n、铝\n、锌\n、锡等材料防腐涂层厚度的检测\n,为\n减少测试误差\n,校准时垫片材质应与基体金属基本相同\n。校准时\n所选用的标准片厚度应与待测涂层厚度接近\nl 2\n.3\n.4\n测试时\n,仪器探头与涂层接触力度应适中\n,避免用力过\n大导致测点涂层变薄\n。试件边缘\n、阴角\n、水平圆管下表面等部位\n的涂层\n般较厚\n,检测数据不具代表性",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 94,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 438,
+      "unique_chars": 159,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 13,
+      "bbox": null,
+      "raw_text": "13\n防火涂层厚度检测\n13\n．1\n一\n般规定\nl3\n．1 ．1\n钢结构防火涂料分膨胀型和非膨胀型\n，主要有超薄型\n、\n薄型\n、厚型3 种\n。对于超薄型防火涂层厚度\n，可参照本标准第\n1 2 章的方法进行检测\n。\nl3\n．1 ．4\n受施工工艺\n、涂层材料等影响\n，构件不同位置的防火涂\n层厚度可能不同\n，对水平向构件\n，测点应布置在构件顶面\n、侧\n面\n、底面；对竖向构件\n，测点应布置在不同高度处\n。对于桁架或\n网架结构而言\n，应将其杆件作为构件\n，按梁\n、柱构件的测量方法\n进行检测\n。\n13\n．2\n检测量具\nl3\n．2\n．1\n常用防火涂层类型及相应厚度见表6\n。\n表6\n常用防火涂层类型及相对应的厚度\n序号\n涂层类型\n涂层厚度\n(m\nm\n)\nl\n超薄型\n≤3\n2\n薄型\n3\n～\n7\n3\n厚型\n7\n～\n4 5\n厚型防火涂层通常超出涂层测厚仪的最大量程\n，\n一\n般情况\n下\n，用卡尺\n、探针检测较为适宜\n。\nl3\n．2\n．2\n防火涂层可抹涂\n、喷涂施工\n，其涂层厚度值较离散\n，过\n高的检测精度在实际工程中意义不大\n，同时为方便检i贝0操作\n，对\n超薄型\n、薄型\n、厚型涂层的检测精度统\n一\n规定为不低于O\n．5 m\nm\n。\n13\n．3\n检测步骤\n13\n．3\n．1\n构件的连接部位的涂层厚度可能偏大\n，检测数据不具代\n8\nwww.weboos.com",
+      "clean_text": "13 防火涂层厚度检测\n13 .1\n般规定\nl3\n.1 .1\n钢结构防火涂料分膨胀型和非膨胀型\n,主要有超薄型\n薄型\n、厚型3 种\n。对于超薄型防火涂层厚度\n,可参照本标准第\n1 2 章的方法进行检测\nl3\n.1 .4\n受施工工艺\n、涂层材料等影响\n,构件不同位置的防火涂\n层厚度可能不同\n,对水平向构件\n,测点应布置在构件顶面\n、侧\n面\n、底面;对竖向构件\n,测点应布置在不同高度处\n。对于桁架或\n网架结构而言\n,应将其杆件作为构件\n,按梁\n、柱构件的测量方法\n进行检测\n13 .2\n检测量具\nl3\n.2\n.1\n常用防火涂层类型及相应厚度见表6\n表6\n常用防火涂层类型及相对应的厚度\n序号\n涂层类型\n涂层厚度\n(m\n)\nl\n超薄型\n≤3\n2\n薄型\n3 ~\n7\n3\n厚型\n7 ~\n4 5\n厚型防火涂层通常超出涂层测厚仪的最大量程\n,\n般情况\n下\n,用卡尺\n、探针检测较为适宜\nl3\n.2\n.2\n防火涂层可抹涂\n、喷涂施工\n,其涂层厚度值较离散\n,过\n高的检测精度在实际工程中意义不大\n,同时为方便检i贝0操作\n,对\n超薄型\n、薄型\n、厚型涂层的检测精度统\n规定为不低于O\n.5 m\n.3\n检测步骤\n.3\n.1\n构件的连接部位的涂层厚度可能偏大\n,检测数据不具代",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 95,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 69,
+      "unique_chars": 45,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "表性\n。\nl 3\n．3\n．2\n对于厚型防火涂层表面凹凸不平的情况\n，为便于检测\n，\n可用砂纸将涂层表面适当打磨平整\n。\nl3\n．3\n．3\n检测后\n，宜修复局部剥除的防火涂层\nwww.weboos.com",
+      "clean_text": "表性\nl 3\n.3\n.2\n对于厚型防火涂层表面凹凸不平的情况\n,为便于检测\n,\n可用砂纸将涂层表面适当打磨平整\nl3\n.3\n.3\n检测后\n,宜修复局部剥除的防火涂层",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 96,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 517,
+      "unique_chars": 189,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 8,
+      "bbox": null,
+      "raw_text": "1 4\n钢结构动力特性检测\nl4\n．1\n一\n般规定\n1 4\n．1 ．2\n本条规定了适用于动力特性检测的对象\n，通过动力特性\n检测能为结构的理论分析\n、结构损伤识别和采取减振措施提供\n依据\n。\nl4\n．2\n检测设备\n14\n．2\n．1\n、\nl4\n．2\n．2\n传感器按测试参数分类可分为位移计\n、速度\n计\n、加速度计和应变计\n，按工作原理分可分为电阻式\n、\n电容式\n、\n电动势式和电量式等类型\n，每种类型的传感器都有\n一\n定的使用特\n性\n，同\n一\n种类型的传感器有不同的测量范围\n，在选择传感器时应\n考虑被测参数的频率\n、幅值的要求\n，综合确定适合的传感器\n。在\n满足被测结构动态响应的同时\n，尽可能地提高输出信号的信\n噪比\n。\nl4\n．2\n．3\n根据测试的需求\n，保留有用的频段信号\n，对无用的频段\n信号\n、噪声进行抑制\n，从而提高信噪比\n。为防止部分频谱的相互\n重叠\n，\n一\n般选择采样频率为处理信号中最高频率的2\n．5 倍或更\n高\n，对O\n．4 倍采样频率以上频段进行低通滤波\n，防止离散的信号\n频谱与原信号频谱不\n一\n致\n。\n14\n．2\n．4\n动态信号测试系统由传感器\n、动态信号测试仪组成\n，动\n态信号测试系统应满足相关规范的要求\n。\n14\n．3\n检测技术\nl4\n．3\n．1\n检测前应了解被测结构的结构形式\n、材料特性\n、结构或\n构件截面尺寸等\n，选择检测采用的激励方式\n，估计被测参数的幅\n度变化和频率响应范围\n。对于复杂的结构\n，宜通过计算分析来确\n8\nwww.weboos.com",
+      "clean_text": "1 4\n钢结构动力特性检测\nl4\n.1\n般规定\n1 4\n.1 .2\n本条规定了适用于动力特性检测的对象\n,通过动力特性\n检测能为结构的理论分析\n、结构损伤识别和采取减振措施提供\n依据\nl4\n.2\n检测设备\n14 .2\n.1\nl4\n.2\n.2\n传感器按测试参数分类可分为位移计\n、速度\n计\n、加速度计和应变计\n,按工作原理分可分为电阻式\n电容式\n电动势式和电量式等类型\n,每种类型的传感器都有\n定的使用特\n性\n,同\n种类型的传感器有不同的测量范围\n,在选择传感器时应\n考虑被测参数的频率\n、幅值的要求\n,综合确定适合的传感器\n。在\n满足被测结构动态响应的同时\n,尽可能地提高输出信号的信\n噪比\nl4\n.2\n.3\n根据测试的需求\n,保留有用的频段信号\n,对无用的频段\n信号\n、噪声进行抑制\n,从而提高信噪比\n。为防止部分频谱的相互\n重叠\n,\n般选择采样频率为处理信号中最高频率的2\n.5 倍或更\n高\n,对O\n.4 倍采样频率以上频段进行低通滤波\n,防止离散的信号\n频谱与原信号频谱不\n致\n14 .2\n.4\n动态信号测试系统由传感器\n、动态信号测试仪组成\n,动\n态信号测试系统应满足相关规范的要求\n14 .3\n检测技术\nl4\n.3\n.1\n检测前应了解被测结构的结构形式\n、材料特性\n、结构或\n构件截面尺寸等\n,选择检测采用的激励方式\n,估计被测参数的幅\n度变化和频率响应范围\n。对于复杂的结构\n,宜通过计算分析来确",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 97,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 690,
+      "unique_chars": 253,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 8,
+      "bbox": null,
+      "raw_text": "定其范围\n。检测前制定完整详细的检测方案\n，准备好检测设备\n。\nl4\n．3\n．2\n环境随机振动激励法无需测量荷载\n，直接从响应信号中\n识别模态参数\n，可以对结构实现在线模态分析\n，能够比较真实的\n反应结构的工作状态\n，而且测试系统相对简单\n，但由于精度不\n高\n，应特别注意避免产生虚假模态；对于复杂的结构\n，单点激励\n能量\n一\n般较小\n，很难使整个结构获得足够能量振动起来\n，结构上\n的响应信号较小\n，信噪比过低\n，不宜单独使用\n，在条件允许的情\n况下宜采用多点激励方法\n。对于相对简单结构\n，可采用初始位移\n法\n、重物撞击法等方法进行激励\n，对于复杂重要结构\n，在条件许\n可的情况下\n，采用稳态正弦激振方法\n。\n14\n．3\n．3\n信号的时间分辨率和采样间隔有关\n，采样间隔越小\n，时\n域中取值点之间越细密\n。信号的频域分辨率和采样时长有关\n，信\n号长度越长\n，频域分辨率越高\n。根据测试需要\n，选择适合的采样\n间隔和采样时长\n，同时必须满足采样定理的基本要求\n。\n14\n．3\n．4\n传感器的安装谐振频率是控制测试系统频率的关键\n，传\n感器与被测物的连接刚度和传感的质量本身构成了\n一\n个弹簧和质\n量二阶单自由度系统\n，安装谐振频率越高\n，测试的响应信号越能\n反应结构实际响应状态\n。\n一\n般而言\n，以下几种安装方式的安装谐\n振频率由高到低依次为：\nl\n传感器与被测物采用螺栓直接连接\n(\n一\n般称为刚性连\n接) ；\n2\n传感器与被测物体用薄层胶\n、石蜡等直接粘贴；\n3\n用螺栓将传感器安装在垫座上；\n4\n传感器吸附在磁性垫座上；\n5\n传感器吸附在厚磁性垫座上\n，垫座与被测物体采用钉子\n连接固定\n，且垫座与被测物体间悬空；\n6\n传感器通过触针与被测物体接触\n。\n14\n．3\n．5\n节点处某些模态无法被激发出来\n，传感器安装位置应远\n离节点\n，尽可能选择能量输出较大的位置\n，提高传感器信号输出\n信噪比\n。\n8\nwww.weboos.com",
+      "clean_text": "定其范围\n。检测前制定完整详细的检测方案\n,准备好检测设备\nl4\n.3\n.2\n环境随机振动激励法无需测量荷载\n,直接从响应信号中\n识别模态参数\n,可以对结构实现在线模态分析\n,能够比较真实的\n反应结构的工作状态\n,而且测试系统相对简单\n,但由于精度不\n高\n,应特别注意避免产生虚假模态;对于复杂的结构\n,单点激励\n能量\n般较小\n,很难使整个结构获得足够能量振动起来\n,结构上\n的响应信号较小\n,信噪比过低\n,不宜单独使用\n,在条件允许的情\n况下宜采用多点激励方法\n。对于相对简单结构\n,可采用初始位移\n法\n、重物撞击法等方法进行激励\n,对于复杂重要结构\n,在条件许\n可的情况下\n,采用稳态正弦激振方法\n14 .3\n.3\n信号的时间分辨率和采样间隔有关\n,采样间隔越小\n,时\n域中取值点之间越细密\n。信号的频域分辨率和采样时长有关\n,信\n号长度越长\n,频域分辨率越高\n。根据测试需要\n,选择适合的采样\n间隔和采样时长\n,同时必须满足采样定理的基本要求\n14 .3\n.4\n传感器的安装谐振频率是控制测试系统频率的关键\n,传\n感器与被测物的连接刚度和传感的质量本身构成了\n个弹簧和质\n量二阶单自由度系统\n,安装谐振频率越高\n,测试的响应信号越能\n反应结构实际响应状态\n般而言\n,以下几种安装方式的安装谐\n振频率由高到低依次为:\nl\n传感器与被测物采用螺栓直接连接\n(\n般称为刚性连\n接) ;\n2 传感器与被测物体用薄层胶\n、石蜡等直接粘贴;\n3 用螺栓将传感器安装在垫座上;\n4 传感器吸附在磁性垫座上;\n5 传感器吸附在厚磁性垫座上\n,垫座与被测物体采用钉子\n连接固定\n,且垫座与被测物体间悬空;\n6 传感器通过触针与被测物体接触\n.3\n.5\n节点处某些模态无法被激发出来\n,传感器安装位置应远\n离节点\n,尽可能选择能量输出较大的位置\n,提高传感器信号输出\n信噪比",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 98,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 151,
+      "unique_chars": 85,
+      "image_area_ratio": 0.9991,
+      "aspect_ratio": 0.6998,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 14,
+      "bbox": null,
+      "raw_text": "14\n．4\n检测数据分析\nl 4\n．4\n．1\n对原始信号进行分析前\n，应仔细核对\n，避免产生差错\n。\n14\n．4\n．2\n对记录的原始信号进行转换\n、滤波\n、放大等处理\n，提高\n信号的信噪比\n，为信号的计算分析做好准备\n。\n14\n．4\n．3\n根据检测中采用的激励方式\n，选择合适的信号处理方\n法\n，减少信号因截断\n、转换等造成的分析误差\n，提供所测结构的\n相关模态参数\nwww.weboos.com",
+      "clean_text": "14 .4\n检测数据分析\nl 4\n.4\n.1\n对原始信号进行分析前\n,应仔细核对\n,避免产生差错\n14 .4\n.2\n对记录的原始信号进行转换\n、滤波\n、放大等处理\n,提高\n信号的信噪比\n,为信号的计算分析做好准备\n14 .4\n.3\n根据检测中采用的激励方式\n,选择合适的信号处理方\n法\n,减少信号因截断\n、转换等造成的分析误差\n,提供所测结构的\n相关模态参数",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 147,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 2,
+      "role": "cover",
+      "part": "",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 160,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 3,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 150,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 4,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 516,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 5,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 83,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 6,
+      "role": "toc",
+      "part": "",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 242,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 7,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 309,
+      "double_spread": false,
+      "book_page": 7,
+      "clause_nos": []
+    },
+    {
+      "page": 8,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 174,
+      "double_spread": false,
+      "book_page": 13,
+      "clause_nos": []
+    },
+    {
+      "page": 9,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 681,
+      "double_spread": false,
+      "book_page": 1,
+      "clause_nos": []
+    },
+    {
+      "page": 10,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 822,
+      "double_spread": false,
+      "book_page": 7,
+      "clause_nos": []
+    },
+    {
+      "page": 11,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 478,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 12,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 140,
+      "double_spread": false,
+      "book_page": 1,
+      "clause_nos": []
+    },
+    {
+      "page": 13,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 489,
+      "double_spread": false,
+      "book_page": 2,
+      "clause_nos": []
+    },
+    {
+      "page": 14,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 445,
+      "double_spread": false,
+      "book_page": 2,
+      "clause_nos": []
+    },
+    {
+      "page": 15,
+      "role": "body",
+      "part": "正文",
+      "extraction": "hybrid",
+      "readable": "ocr_suspect",
+      "char_count": 21,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 16,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 470,
+      "double_spread": false,
+      "book_page": 3,
+      "clause_nos": []
+    },
+    {
+      "page": 17,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 194,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 18,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 556,
+      "double_spread": false,
+      "book_page": 5,
+      "clause_nos": []
+    },
+    {
+      "page": 19,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 556,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 20,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 441,
+      "double_spread": false,
+      "book_page": 3,
+      "clause_nos": []
+    },
+    {
+      "page": 21,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 550,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 22,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 512,
+      "double_spread": false,
+      "book_page": 4,
+      "clause_nos": []
+    },
+    {
+      "page": 23,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 114,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 24,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 550,
+      "double_spread": false,
+      "book_page": 5,
+      "clause_nos": []
+    },
+    {
+      "page": 25,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 431,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 26,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 545,
+      "double_spread": false,
+      "book_page": 5,
+      "clause_nos": []
+    },
+    {
+      "page": 27,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 529,
+      "double_spread": false,
+      "book_page": 6,
+      "clause_nos": []
+    },
+    {
+      "page": 28,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 549,
+      "double_spread": false,
+      "book_page": 6,
+      "clause_nos": []
+    },
+    {
+      "page": 29,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 559,
+      "double_spread": false,
+      "book_page": 2,
+      "clause_nos": []
+    },
+    {
+      "page": 30,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 637,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 31,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 82,
+      "double_spread": false,
+      "book_page": 6,
+      "clause_nos": []
+    },
+    {
+      "page": 32,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 580,
+      "double_spread": false,
+      "book_page": 7,
+      "clause_nos": []
+    },
+    {
+      "page": 33,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 495,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 34,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 522,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 35,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 221,
+      "double_spread": false,
+      "book_page": 7,
+      "clause_nos": []
+    },
+    {
+      "page": 36,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 282,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 37,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 431,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 38,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 636,
+      "double_spread": false,
+      "book_page": 7,
+      "clause_nos": []
+    },
+    {
+      "page": 39,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 480,
+      "double_spread": false,
+      "book_page": 2,
+      "clause_nos": []
+    },
+    {
+      "page": 40,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 442,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 41,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 489,
+      "double_spread": false,
+      "book_page": 8,
+      "clause_nos": []
+    },
+    {
+      "page": 42,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 165,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 43,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 436,
+      "double_spread": false,
+      "book_page": 9,
+      "clause_nos": []
+    },
+    {
+      "page": 44,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 672,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 45,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 436,
+      "double_spread": false,
+      "book_page": 10,
+      "clause_nos": []
+    },
+    {
+      "page": 46,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 224,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 47,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 521,
+      "double_spread": false,
+      "book_page": 3,
+      "clause_nos": []
+    },
+    {
+      "page": 48,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 72,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 49,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 513,
+      "double_spread": false,
+      "book_page": 3,
+      "clause_nos": []
+    },
+    {
+      "page": 50,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 152,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 51,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 232,
+      "double_spread": false,
+      "book_page": 13,
+      "clause_nos": []
+    },
+    {
+      "page": 52,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 343,
+      "double_spread": false,
+      "book_page": 13,
+      "clause_nos": []
+    },
+    {
+      "page": 53,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 485,
+      "double_spread": false,
+      "book_page": 4,
+      "clause_nos": []
+    },
+    {
+      "page": 54,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 519,
+      "double_spread": false,
+      "book_page": 14,
+      "clause_nos": []
+    },
+    {
+      "page": 55,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 176,
+      "double_spread": false,
+      "book_page": 4,
+      "clause_nos": []
+    },
+    {
+      "page": 56,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 153,
+      "double_spread": false,
+      "book_page": 4,
+      "clause_nos": []
+    },
+    {
+      "page": 57,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 338,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 58,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "hybrid",
+      "readable": "ocr_suspect",
+      "char_count": 59,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 59,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "hybrid",
+      "readable": "ocr_suspect",
+      "char_count": 135,
+      "double_spread": false,
+      "book_page": 4,
+      "clause_nos": []
+    },
+    {
+      "page": 60,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 235,
+      "double_spread": false,
+      "book_page": 1,
+      "clause_nos": []
+    },
+    {
+      "page": 61,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 471,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 62,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "hybrid",
+      "readable": "ocr_suspect",
+      "char_count": 52,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 63,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 224,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 64,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 249,
+      "double_spread": false,
+      "book_page": 5,
+      "clause_nos": []
+    },
+    {
+      "page": 65,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 258,
+      "double_spread": false,
+      "book_page": 7,
+      "clause_nos": []
+    },
+    {
+      "page": 66,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 48,
+      "double_spread": false,
+      "book_page": 14,
+      "clause_nos": []
+    },
+    {
+      "page": 67,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 618,
+      "double_spread": false,
+      "book_page": 1,
+      "clause_nos": [
+        "1.0.2"
+      ]
+    },
+    {
+      "page": 68,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 485,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "1.0.2",
+        "1.0.3"
+      ]
+    },
+    {
+      "page": 69,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 310,
+      "double_spread": false,
+      "book_page": 2,
+      "clause_nos": [
+        "1.0.3"
+      ]
+    },
+    {
+      "page": 70,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 589,
+      "double_spread": false,
+      "book_page": 3,
+      "clause_nos": [
+        "3.1.2",
+        "3.1.3"
+      ]
+    },
+    {
+      "page": 71,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 701,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "3.1.3"
+      ]
+    },
+    {
+      "page": 72,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 704,
+      "double_spread": false,
+      "book_page": 6,
+      "clause_nos": [
+        "3.1.3"
+      ]
+    },
+    {
+      "page": 73,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 414,
+      "double_spread": false,
+      "book_page": 3,
+      "clause_nos": [
+        "3.1.3"
+      ]
+    },
+    {
+      "page": 74,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 208,
+      "double_spread": false,
+      "book_page": 4,
+      "clause_nos": [
+        "4.1.3"
+      ]
+    },
+    {
+      "page": 75,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 569,
+      "double_spread": false,
+      "book_page": 5,
+      "clause_nos": [
+        "5.1.1",
+        "5.1.2"
+      ]
+    },
+    {
+      "page": 76,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 719,
+      "double_spread": false,
+      "book_page": 6,
+      "clause_nos": [
+        "5.1.2"
+      ]
+    },
+    {
+      "page": 77,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 609,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "5.1.2"
+      ]
+    },
+    {
+      "page": 78,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 173,
+      "double_spread": false,
+      "book_page": 5,
+      "clause_nos": [
+        "5.1.2"
+      ]
+    },
+    {
+      "page": 79,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 573,
+      "double_spread": false,
+      "book_page": 6,
+      "clause_nos": []
+    },
+    {
+      "page": 80,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 446,
+      "double_spread": false,
+      "book_page": 6,
+      "clause_nos": []
+    },
+    {
+      "page": 81,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 537,
+      "double_spread": false,
+      "book_page": 7,
+      "clause_nos": [
+        "7.1.1",
+        "7.1.3",
+        "7.1.5"
+      ]
+    },
+    {
+      "page": 82,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 595,
+      "double_spread": false,
+      "book_page": 1,
+      "clause_nos": [
+        "7.1.5"
+      ]
+    },
+    {
+      "page": 83,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 283,
+      "double_spread": false,
+      "book_page": 7,
+      "clause_nos": [
+        "7.1.5"
+      ]
+    },
+    {
+      "page": 84,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 400,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "8.1.1",
+        "8.1.3"
+      ]
+    },
+    {
+      "page": 85,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 563,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "8.1.3"
+      ]
+    },
+    {
+      "page": 86,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 518,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "8.1.3"
+      ]
+    },
+    {
+      "page": 87,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 433,
+      "double_spread": false,
+      "book_page": 9,
+      "clause_nos": [
+        "8.1.3",
+        "9.1.2"
+      ]
+    },
+    {
+      "page": 88,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 146,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "9.1.2"
+      ]
+    },
+    {
+      "page": 89,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 507,
+      "double_spread": false,
+      "book_page": 7,
+      "clause_nos": [
+        "9.1.2"
+      ]
+    },
+    {
+      "page": 90,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 579,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "9.1.2"
+      ]
+    },
+    {
+      "page": 91,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 466,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "9.1.2"
+      ]
+    },
+    {
+      "page": 92,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 421,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "9.1.2"
+      ]
+    },
+    {
+      "page": 93,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 406,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "9.1.2"
+      ]
+    },
+    {
+      "page": 94,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 438,
+      "double_spread": false,
+      "book_page": 13,
+      "clause_nos": [
+        "9.1.2"
+      ]
+    },
+    {
+      "page": 95,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 69,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "9.1.2"
+      ]
+    },
+    {
+      "page": 96,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 517,
+      "double_spread": false,
+      "book_page": 8,
+      "clause_nos": [
+        "9.1.2"
+      ]
+    },
+    {
+      "page": 97,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 690,
+      "double_spread": false,
+      "book_page": 8,
+      "clause_nos": [
+        "9.1.2"
+      ]
+    },
+    {
+      "page": 98,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 151,
+      "double_spread": false,
+      "book_page": 14,
+      "clause_nos": [
+        "9.1.2"
+      ]
+    }
+  ]
+}

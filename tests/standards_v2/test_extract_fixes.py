@@ -171,3 +171,50 @@ def test_check_dirty_text_layer_marks_needs_review():
                           "clean_text": "结构安全等级为 Bsu 级。", "page_from": 1}],
              "tables": []}
     assert check_dirty_text_layer(clean) == []
+
+
+def test_repeated_clause_number_merges_page_break_continuation(workdir, make_pdf):
+    pdf = make_pdf("dup_numeric.pdf", [
+        ["1 总则", "1.0.1 应按表"],
+        ["1.0.1 中规定的内容执行。", "1.0.2 第二条条文。"],
+    ])
+    from pipeline.standards.v2.extract import extract_document
+    result, _ = extract_document(pdf, "GB 55021-2021",
+                                 out_root=workdir / "out")
+    clauses = result["elements"]["clauses"]
+    assert [c["clause_no"] for c in clauses].count("1.0.1") == 1
+    clause = next(c for c in clauses if c["clause_no"] == "1.0.1")
+    assert "中规定的内容执行" in clause["clean_text"]
+    assert (clause["page_from"], clause["page_to"]) == (1, 2)
+    assert any(item["type"] == schema.ANOM_CLAUSE_REPEAT_MERGED
+               for item in result["anomaly_queue"]["items"])
+
+
+def test_repeated_clause_number_merges_article_reference(workdir, make_pdf):
+    pdf = make_pdf("dup_ref.pdf", [
+        ["GB 55021-2021 测试规范", "1 总则", "1.0.1 第一条。", "1.0.2 第二条应"],
+        ["第 1.0.2 条规定的项目评级外，尚应符合下列规定。",
+         "2 基本规定", "2.0.1 基本条文。"],
+    ])
+    from pipeline.standards.v2.extract import extract_document
+    result, _ = extract_document(pdf, "GB 55021-2021",
+                                 out_root=workdir / "out")
+    clauses = result["elements"]["clauses"]
+    assert [c["clause_no"] for c in clauses].count("1.0.2") == 1
+    clause = next(c for c in clauses if c["clause_no"] == "1.0.2")
+    assert "第 1.0.2 条规定的项目评级外" in clause["clean_text"]
+    assert clause["page_to"] == 2
+
+
+def test_repeated_policy_article_merged(workdir, make_pdf):
+    pdf = make_pdf("dup_policy.pdf", [
+        ["第一条 总则内容。", "第二条 应遵守第一条的规定。"],
+        ["第一条规定的行为，应当制止。"],
+    ])
+    from pipeline.standards.v2.extract import extract_document
+    result, _ = extract_document(pdf, "京建发〔2010〕272号",
+                                 out_root=workdir / "out")
+    assert result["doc_type"] == schema.DOC_POLICY
+    clauses = result["elements"]["clauses"]
+    assert [c["clause_no"] for c in clauses] == ["第一条", "第二条"]
+    assert "第一条规定的行为" in clauses[0]["clean_text"]

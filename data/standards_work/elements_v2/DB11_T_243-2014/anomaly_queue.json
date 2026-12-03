@@ -1,0 +1,607 @@
+{
+  "edition_id": "DB11/T 243-2014",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "9.4.2 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "9.4.2",
+      "page": 27,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 12 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "补录表号或确认是否续表",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 12 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5 基础和地脚螺栓(锚栓)的允许偏差」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.4.3",
+      "page": 16,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表7 跨接地线最小规格」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.2.10",
+      "page": 18,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 19 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 19,
+      "suggested_action": "补录表号或确认是否续表",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 19 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 19,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 19,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表23 主体承重结构及地基基础结构技术状况评定标准」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.4.4",
+      "page": 29,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 32 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 32,
+      "suggested_action": "补录表号或确认是否续表",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 32 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 32,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 32,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 42 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 42,
+      "suggested_action": "补录表号或确认是否续表",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 42 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 42,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 42,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 19,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 无数据行",
+      "part": "正文",
+      "clause_no": "",
+      "page": 32,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 32,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 42,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 F.5 无数据行",
+      "part": "附录",
+      "clause_no": "",
+      "page": 47,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 4.1「一般要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 4.2「材料」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 9,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 4.3「结构设计与计算」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 9,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 4.4「结构构造要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 5.1「一般要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 11,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 5.3「光污染限制」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 5.4「照明设备」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 5.5「照明器材」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 6.1「供配电系统」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 13,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 6.2「电击及电气火灾防护」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 13,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 6.3「设备安装及线路敷设」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 14,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 6.4「防雷与接地」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 14,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 7.1「一般要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 15,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 7.2「基础和支座」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 15,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 7.3「钢结构制作」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 16,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 7.4「钢结构安装」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 16,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 7.5「结构工程施工验收」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 17,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.1「一般要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 18,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.2「导管敷设」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 18,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.3「线槽敷设」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 19,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.4「电线电缆敷设」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 20,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.5「配电箱、柜安装」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 22,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.6「灯具安装」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 23,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.7「接地与防雷安装」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 23,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.8「系统通电试运行」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 23,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.9「电气系统质量验收和资料」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 24,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 9.1「一般要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 24,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 9.2「日常检查和维护」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 25,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 9.3「特殊天气的检查与保养」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 26,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 10.1「一般要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 27,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 9.4「大中修」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 27,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 10.2「材料性能检测」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 28,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 10.3「结构构件状态检测」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 28,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 10.4「结构构件技术状况评定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 29,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 10.5「承载能力检算」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 30,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 10.6「结构安全性评定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 31,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 11.1「一般要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 32,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 11.2「资料管理」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 32,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    }
+  ]
+}

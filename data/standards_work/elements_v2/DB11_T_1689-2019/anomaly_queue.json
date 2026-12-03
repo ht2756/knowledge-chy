@@ -1,0 +1,46 @@
+{
+  "edition_id": "DB11/T 1689-2019",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 8.2 标题不一致：目录「现状调查」/ 正文「现状勘查」",
+      "part": "",
+      "clause_no": "",
+      "page": 2,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section A.1「一般要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 28,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section A.2「抗震验算」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 28,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section B.1「砖木结构抗震墙基准面积率」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 30,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    }
+  ]
+}

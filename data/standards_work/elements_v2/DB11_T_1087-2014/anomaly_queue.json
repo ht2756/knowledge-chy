@@ -1,0 +1,547 @@
+{
+  "edition_id": "DB11/T 1087-2014",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "3.0.9 → 3.0.11 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "3.0.11",
+      "page": 12,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.2.10 → 10.2.12 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "10.2.12",
+      "page": 63,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "3.0.1 → 3.0.13 跳号（缺 11 条）",
+      "part": "条文说明",
+      "clause_no": "3.0.13",
+      "page": 139,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.1.1 → 4.1.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "4.1.3",
+      "page": 140,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.1.3 → 4.1.5 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "4.1.5",
+      "page": 140,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "9.5.4 → 9.5.7 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "9.5.7",
+      "page": 145,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.2.1 → 10.2.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "10.2.3",
+      "page": 146,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "13.1.10 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "13.1.10",
+      "page": 83,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "10.2.10 正文行首出现独立条号「10.2.11」，疑似吞条",
+      "part": "正文",
+      "clause_no": "10.2.10",
+      "page": 63,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 16 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 16,
+      "suggested_action": "补录表号或确认是否续表",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 16 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 16,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 16,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 25 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 25,
+      "suggested_action": "补录表号或确认是否续表",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 25 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 25,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 25,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 27 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 27,
+      "suggested_action": "补录表号或确认是否续表",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 27 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 27,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 27,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.7.9  石材吊顶工程安装的允许偏差和检验方法」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.7.9",
+      "page": 35,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 50 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 50,
+      "suggested_action": "补录表号或确认是否续表",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 50 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 50,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 50,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 56 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 56,
+      "suggested_action": "补录表号或确认是否续表",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 56 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 56,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 56,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 65 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 65,
+      "suggested_action": "补录表号或确认是否续表",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 65 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 65,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 65,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表13.2.17  每平方米玻璃的表面质量和检验方法」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "13.2.17",
+      "page": 86,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 107 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 107,
+      "suggested_action": "补录表号或确认是否续表",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 107 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 107,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 107,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表14.10.14 石构件安装的允许偏差和检验方法」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "14.10.14",
+      "page": 117,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表14.18.5  古建混色油漆(含颜料光油)涂饰质量和检验方法」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "14.18.5",
+      "page": 123,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 16,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 25,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 5.5.14 无数据行",
+      "part": "正文",
+      "clause_no": "",
+      "page": 26,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 27,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 无数据行",
+      "part": "正文",
+      "clause_no": "",
+      "page": 50,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 50,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 56,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 10.3.11 无数据行",
+      "part": "正文",
+      "clause_no": "",
+      "page": 64,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 65,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 13.9.18 无数据行",
+      "part": "正文",
+      "clause_no": "",
+      "page": 104,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 107,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 6 标题不一致：目录「吊顶工程」/ 正文「门窗横框标高」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 7 标题不一致：目录「轻质隔墙工程」/ 正文「门窗竖向偏离中心」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 8 标题不一致：目录「墙饰面工程」/ 正文「门窗框与扇搭接量」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 4.4 标题不一致：目录「地面基层工程」/ 正文「楼地面基层工程」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 10 标题不一致：目录「楼地面工程」/ 正文「装配间隙」",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 9 标题不一致：目录「涂饰工程」/ 正文「同一平面高低差」",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 13.4.8：按续行并入原条（第 91 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "13.4.8",
+      "page": 91,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "条文说明重复条号 4.1.1：按续行并入原条（第 140 页起），未新建条文",
+      "part": "条文说明",
+      "clause_no": "4.1.1",
+      "page": 140,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "条文说明重复条号 6.1.2：按续行并入原条（第 142 页起），未新建条文",
+      "part": "条文说明",
+      "clause_no": "6.1.2",
+      "page": 142,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    }
+  ]
+}

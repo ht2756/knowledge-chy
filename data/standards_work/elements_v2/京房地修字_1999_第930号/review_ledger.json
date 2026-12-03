@@ -1,0 +1,334 @@
+{
+  "edition_id": "京房地修字〔1999〕第930号",
+  "standard_code": "京房地修字〔1999〕第930号",
+  "doc_type": "policy_notice",
+  "source_pdf_sha256": "f0bab5e340b534a6468028d1d19808d41f954bf3c3ed8255b3f8ccca77201507",
+  "page_count": 5,
+  "extractor_version": "v2.0.0",
+  "pages": [
+    {
+      "page": 1,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 2,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 3,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 4,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 5,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    }
+  ],
+  "clauses": [
+    {
+      "clause_no": "第一条",
+      "part": "正文",
+      "text_sha256": "1c52adc266fb759126edc10776264ca0ab1e7ddc3f171c336d3a9c4cf9da8d4b",
+      "page_from": 1,
+      "page_to": 1,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第二条",
+      "part": "正文",
+      "text_sha256": "2410af7b8f00d1f93c0e6e1ede4c120c87295191980382d7c86cf8707a6c1363",
+      "page_from": 1,
+      "page_to": 1,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第三条",
+      "part": "正文",
+      "text_sha256": "8870889c7ea2f8077d7417e12363e2cfa2079c0c847df8095bf2918d18299d09",
+      "page_from": 1,
+      "page_to": 1,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第四条",
+      "part": "正文",
+      "text_sha256": "d305457e757965aa2da1a93359f9a1304d84dfd75e3905b13ccd4de4715b91ac",
+      "page_from": 1,
+      "page_to": 1,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第五条",
+      "part": "正文",
+      "text_sha256": "bb85fd3b0b424e9d6619c111bab3b7b0b827e8e06f86c86b4ea098d55fd34927",
+      "page_from": 2,
+      "page_to": 2,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第六条",
+      "part": "正文",
+      "text_sha256": "b2a0bea38dd51dc856a6551163a5daf08ff9a3d57d105e7f7c6da5b81380b89f",
+      "page_from": 2,
+      "page_to": 3,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第七条",
+      "part": "正文",
+      "text_sha256": "5fb41e27c058046082ae903c62677935813d1360aba7f0f82659d2d227247bee",
+      "page_from": 3,
+      "page_to": 3,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第八条",
+      "part": "正文",
+      "text_sha256": "c8ab3d0cb208e2c99edfdaf46e3590306b3950428a08e7fb292e68fa1f93648c",
+      "page_from": 3,
+      "page_to": 3,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第九条",
+      "part": "正文",
+      "text_sha256": "a5944717bba66935878d74e00404a2abe1526d4890c0f5309019f8c0ece710a4",
+      "page_from": 3,
+      "page_to": 3,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第十条",
+      "part": "正文",
+      "text_sha256": "43f157a9e9616216007f923e6757a0d2e9da0212837cecc21b2ef327eae82e83",
+      "page_from": 3,
+      "page_to": 3,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第十一条",
+      "part": "正文",
+      "text_sha256": "f9f41661ef5b06aef657259b1b100549ab13a8d652fd687207bfbb555ca7bb5a",
+      "page_from": 3,
+      "page_to": 3,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第十二条",
+      "part": "正文",
+      "text_sha256": "53d17c385c2aba28d0450ad5b0406da46195a791dca693762220df79baf5cec0",
+      "page_from": 3,
+      "page_to": 3,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第十三条",
+      "part": "正文",
+      "text_sha256": "01c0e76b6db48a0985a265194b0d33df8fc2a0f90acbe46ddde1a62f9824eb8b",
+      "page_from": 3,
+      "page_to": 3,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第十四条",
+      "part": "正文",
+      "text_sha256": "62afdd2e0c6020679b89c8311d4d07570944014d46ea5294e9d8b460b16a6300",
+      "page_from": 3,
+      "page_to": 3,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第十五条",
+      "part": "正文",
+      "text_sha256": "a29e200ad2e256dadfe1e696acbc16cf6b6a4a86cac76709f7e81d4ee79383c1",
+      "page_from": 3,
+      "page_to": 4,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第十六条",
+      "part": "正文",
+      "text_sha256": "86777b304c6eabb2dac113e0bf14f07e9c2fba56328d19c4c508983ee9b78a77",
+      "page_from": 4,
+      "page_to": 4,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第十七条",
+      "part": "正文",
+      "text_sha256": "cc980b5103947f938fae7edf5ecd5e72366e78944f60f8ea2fe97127e6f1683c",
+      "page_from": 4,
+      "page_to": 4,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第十八条",
+      "part": "正文",
+      "text_sha256": "a917851910373fcee6bf0018362e1e7a8ff319fd19ab157f2f62a8e190b40019",
+      "page_from": 4,
+      "page_to": 4,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第十九条",
+      "part": "正文",
+      "text_sha256": "9269df777d7d9f03bd895a2c8b0cf7a2ab01e320ec863ab23858772012887ec9",
+      "page_from": 4,
+      "page_to": 4,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第二十条",
+      "part": "正文",
+      "text_sha256": "fab2e6b597f357c06f15e6a1d96f7929d40826ca6f6297fc0dd89d27e4f3a933",
+      "page_from": 4,
+      "page_to": 4,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第二十一条",
+      "part": "正文",
+      "text_sha256": "7e2fcb23a43d84175d9f073e2b22337b36f02ea9bd578a5e0b3eee63d816dc88",
+      "page_from": 4,
+      "page_to": 4,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第二十二条",
+      "part": "正文",
+      "text_sha256": "b07a8c4df748999295d850d89913abd4be060d3f732ea16d0409092ae124066e",
+      "page_from": 4,
+      "page_to": 4,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第二十三条",
+      "part": "正文",
+      "text_sha256": "8c539260cef377c2df8618fafab2065a59ab7877bcb90e032b2512869ac3bf14",
+      "page_from": 4,
+      "page_to": 4,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第二十四条",
+      "part": "正文",
+      "text_sha256": "568ef2a75f9891feebede19283e3392617c92ff98666c6a362067ce430f2a847",
+      "page_from": 4,
+      "page_to": 4,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "第二十五条",
+      "part": "正文",
+      "text_sha256": "f21227cc25bd3a5ada36ad7708b6ab91f163a768784380a270dbd0ade8e82416",
+      "page_from": 4,
+      "page_to": 5,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    }
+  ],
+  "verified_count": 0,
+  "ledger_sha256": "502362631cf6c90b5d682ac3953dedb6bba4cf1c1ed346038d2ec2a88783d04b"
+}

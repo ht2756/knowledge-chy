@@ -1,0 +1,346 @@
+{
+  "edition_id": "DB11/T 512-2024",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.1.2 → 4.1.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "4.1.4",
+      "page": 91,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.1.5 → 4.1.7 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "4.1.7",
+      "page": 91,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.1.7 → 4.1.9 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "4.1.9",
+      "page": 91,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.2.1 → 4.2.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "4.2.3",
+      "page": 92,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.2.4 → 4.2.6 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "4.2.6",
+      "page": 93,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.3.9 → 4.3.12 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "4.3.12",
+      "page": 93,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.3.13 → 4.3.17 跳号（缺 3 条）",
+      "part": "条文说明",
+      "clause_no": "4.3.17",
+      "page": 93,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.3.1 → 4.3.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "4.3.3",
+      "page": 93,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.3.3 → 4.3.5 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "4.3.5",
+      "page": 93,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.3.5 → 4.3.9 跳号（缺 3 条）",
+      "part": "条文说明",
+      "clause_no": "4.3.9",
+      "page": 93,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.4.4 → 4.4.6 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "4.4.6",
+      "page": 94,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.1.5 → 7.1.11 跳号（缺 5 条）",
+      "part": "条文说明",
+      "clause_no": "7.1.11",
+      "page": 97,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.1.1 → 7.1.5 跳号（缺 3 条）",
+      "part": "条文说明",
+      "clause_no": "7.1.5",
+      "page": 97,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.4.1 → 7.4.6 跳号（缺 4 条）",
+      "part": "条文说明",
+      "clause_no": "7.4.6",
+      "page": 97,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.8.1 → 7.8.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "7.8.3",
+      "page": 98,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "9.1.6 → 9.1.13 跳号（缺 6 条）",
+      "part": "条文说明",
+      "clause_no": "9.1.13",
+      "page": 100,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "5.7.4 正文行首出现独立条号「5.7.2」，疑似吞条",
+      "part": "正文",
+      "clause_no": "5.7.4",
+      "page": 37,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 29 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 29,
+      "suggested_action": "补录表号或确认是否续表",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 29 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 29,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 29,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.8.2-1  四点支撑石材蜂窝复合板挠度系数」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.8.2",
+      "page": 38,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 3.2.3-1 第 3 行列数 6 ≠ 表头列数 5",
+      "part": "正文",
+      "clause_no": "",
+      "page": 15,
+      "suggested_action": "核对合并单元格/列对齐，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 29,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "附录重复条号 A.3.4：按续行并入原条（第 73 页起），未新建条文",
+      "part": "附录",
+      "clause_no": "A.3.4",
+      "page": 73,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 10「结构胶的相容性、邵氏硬度及标准状态下的拉伸粘」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 62,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 11「龙骨焊接与防腐处理」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 62,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 12「石材专用密封胶质量证明文件」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 63,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 13「粘结法用的粘结胶质量证明文件」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 63,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section A.1「一般规定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 71,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section A.2「墙、柱饰面设计」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 71,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section A.3「地面饰面设计」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 72,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section A.4「楼梯饰面设计」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 73,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section A.5「拼花饰面设计」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 73,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section A.6「饰面转角设计」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 73,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    }
+  ]
+}

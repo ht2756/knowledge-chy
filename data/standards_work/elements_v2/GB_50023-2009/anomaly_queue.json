@@ -1,0 +1,3832 @@
+{
+  "edition_id": "GB 50023-2009",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "page_unreadable",
+      "severity": "error",
+      "detail": "第 2 页不可读",
+      "part": "",
+      "clause_no": "",
+      "page": 2,
+      "suggested_action": "人工补录或重新扫描该页",
+      "source": "check"
+    },
+    {
+      "type": "page_unreadable",
+      "severity": "error",
+      "detail": "第 2 页不可读（watermark_only）",
+      "part": "",
+      "clause_no": "",
+      "page": 2,
+      "suggested_action": "人工补录或重新扫描该页",
+      "source": "extract"
+    },
+    {
+      "type": "page_unreadable",
+      "severity": "error",
+      "detail": "第 160 页不可读",
+      "part": "",
+      "clause_no": "",
+      "page": 160,
+      "suggested_action": "人工补录或重新扫描该页",
+      "source": "check"
+    },
+    {
+      "type": "page_unreadable",
+      "severity": "error",
+      "detail": "第 160 页不可读（watermark_only）",
+      "part": "",
+      "clause_no": "",
+      "page": 160,
+      "suggested_action": "人工补录或重新扫描该页",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "1.0.1 → 1.0.6 跳号（缺 4 条）",
+      "part": "正文",
+      "clause_no": "1.0.6",
+      "page": 14,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.1.2 → 5.1.4 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "5.1.4",
+      "page": 27,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.2.14 → 5.2.16 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "5.2.16",
+      "page": 40,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.3.1 → 5.3.3 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "5.3.3",
+      "page": 41,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.3.4 → 5.3.6 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "5.3.6",
+      "page": 45,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.3.15 → 5.3.17 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "5.3.17",
+      "page": 50,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.2.9 → 6.2.11 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "6.2.11",
+      "page": 57,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.1.1 → 7.1.3 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "7.1.3",
+      "page": 68,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.3.3 → 7.3.5 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "7.3.5",
+      "page": 75,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "8.2.7 → 8.2.9 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "8.2.9",
+      "page": 84,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "9.1.2 → 9.1.5 跳号（缺 2 条）",
+      "part": "正文",
+      "clause_no": "9.1.5",
+      "page": 94,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "9.3.1 → 9.3.4 跳号（缺 2 条）",
+      "part": "正文",
+      "clause_no": "9.3.4",
+      "page": 98,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "9.4.4 → 9.4.6 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "9.4.6",
+      "page": 101,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "9.5.2 → 9.5.4 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "9.5.4",
+      "page": 103,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "9.5.5 → 9.5.7 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "9.5.7",
+      "page": 104,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.1.5 → 10.1.8 跳号（缺 2 条）",
+      "part": "正文",
+      "clause_no": "10.1.8",
+      "page": 108,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.1.11 → 10.1.13 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "10.1.13",
+      "page": 109,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.1.15 → 10.1.17 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "10.1.17",
+      "page": 110,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "11.1.1 → 11.1.4 跳号（缺 2 条）",
+      "part": "正文",
+      "clause_no": "11.1.4",
+      "page": 118,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "11.1.5 → 11.1.7 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "11.1.7",
+      "page": 120,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "11.2.5 → 11.2.7 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "11.2.7",
+      "page": 124,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "11.3.2 → 11.3.4 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "11.3.4",
+      "page": 125,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "11.3.5 → 11.3.8 跳号（缺 2 条）",
+      "part": "正文",
+      "clause_no": "11.3.8",
+      "page": 126,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "E.0.1 → E.0.6 跳号（缺 4 条）",
+      "part": "附录",
+      "clause_no": "E.0.6",
+      "page": 145,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "E.0.6 → E.0.9 跳号（缺 2 条）",
+      "part": "附录",
+      "clause_no": "E.0.9",
+      "page": 147,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "F.0.1 → F.0.3 跳号（缺 1 条）",
+      "part": "附录",
+      "clause_no": "F.0.3",
+      "page": 150,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "1.0.3 → 1.0.7 跳号（缺 3 条）",
+      "part": "条文说明",
+      "clause_no": "1.0.7",
+      "page": 170,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.2.2 → 4.2.5 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "4.2.5",
+      "page": 177,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.1.2 → 5.1.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "5.1.4",
+      "page": 179,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.2.3 → 5.2.9 跳号（缺 5 条）",
+      "part": "条文说明",
+      "clause_no": "5.2.9",
+      "page": 182,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.2.10 → 5.2.12 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "5.2.12",
+      "page": 183,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.3.5 → 5.3.12 跳号（缺 6 条）",
+      "part": "条文说明",
+      "clause_no": "5.3.12",
+      "page": 185,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.3.1 → 5.3.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "5.3.3",
+      "page": 185,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.3.3 → 5.3.5 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "5.3.5",
+      "page": 185,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.3.12 → 5.3.18 跳号（缺 5 条）",
+      "part": "条文说明",
+      "clause_no": "5.3.18",
+      "page": 186,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.1.2 → 6.1.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "6.1.4",
+      "page": 187,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.2.8 → 6.2.10 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "6.2.10",
+      "page": 190,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.2.3 → 6.2.6 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "6.2.6",
+      "page": 190,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.2.11 → 6.2.15 跳号（缺 3 条）",
+      "part": "条文说明",
+      "clause_no": "6.2.15",
+      "page": 191,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.3.10 → 6.3.13 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "6.3.13",
+      "page": 192,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.3.4 → 6.3.9 跳号（缺 4 条）",
+      "part": "条文说明",
+      "clause_no": "6.3.9",
+      "page": 192,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.1.1 → 7.1.4 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "7.1.4",
+      "page": 193,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.2.1 → 7.2.4 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "7.2.4",
+      "page": 194,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.3.2 → 7.3.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "7.3.4",
+      "page": 196,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.3.5 → 7.3.8 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "7.3.8",
+      "page": 196,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "8.1.2 → 8.1.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "8.1.4",
+      "page": 198,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "9.4.4 → 9.4.7 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "9.4.7",
+      "page": 208,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "9.5.1 → 9.5.7 跳号（缺 5 条）",
+      "part": "条文说明",
+      "clause_no": "9.5.7",
+      "page": 208,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.1.6 → 10.1.11 跳号（缺 4 条）",
+      "part": "条文说明",
+      "clause_no": "10.1.11",
+      "page": 209,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.1.1 → 10.1.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "10.1.3",
+      "page": 209,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.1.3 → 10.1.6 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "10.1.6",
+      "page": 209,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.1.11 → 10.1.16 跳号（缺 4 条）",
+      "part": "条文说明",
+      "clause_no": "10.1.16",
+      "page": 210,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.2.2 → 10.2.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "10.2.4",
+      "page": 210,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.2.6 → 10.2.9 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "10.2.9",
+      "page": 211,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.3.2 → 10.3.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "10.3.4",
+      "page": 212,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.3.4 → 10.3.6 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "10.3.6",
+      "page": 212,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "11.1.1 → 11.1.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "11.1.3",
+      "page": 213,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "11.1.3 → 11.1.5 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "11.1.5",
+      "page": 213,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "11.2.2 → 11.2.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "11.2.4",
+      "page": 214,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "正文",
+      "clause_no": "5.1.4",
+      "page": 27,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "正文",
+      "clause_no": "5.2.3",
+      "page": 30,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "正文",
+      "clause_no": "5.2.7",
+      "page": 33,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "正文",
+      "clause_no": "5.2.16",
+      "page": 40,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "正文",
+      "clause_no": "5.3.3",
+      "page": 41,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "正文",
+      "clause_no": "5.3.15",
+      "page": 50,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "正文",
+      "clause_no": "9.5.5",
+      "page": 103,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "条文说明",
+      "clause_no": "5.1.1",
+      "page": 179,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "条文说明",
+      "clause_no": "5.2.12",
+      "page": 183,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "条文说明",
+      "clause_no": "5.2.13",
+      "page": 183,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "条文说明",
+      "clause_no": "5.2.15",
+      "page": 184,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "条文说明",
+      "clause_no": "9.5.1",
+      "page": 208,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_out_of_order",
+      "severity": "warn",
+      "detail": "5.2.16 → 5.2.8 条号未递增",
+      "part": "条文说明",
+      "clause_no": "5.2.8",
+      "page": 190,
+      "suggested_action": "核对是否跨页/OCR 导致条号错位",
+      "source": "check"
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "5.2.4 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "5.2.4",
+      "page": 30,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "5.3.4 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "5.3.4",
+      "page": 42,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "5.3.6 文本层存在 OCR 污染字符：多、多",
+      "part": "正文",
+      "clause_no": "5.3.6",
+      "page": 45,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "6.2.4 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "6.2.4",
+      "page": 55,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "6.2.13 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "6.2.13",
+      "page": 58,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "5.3.18 文本层存在 OCR 污染字符：~",
+      "part": "条文说明",
+      "clause_no": "5.3.18",
+      "page": 186,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 1 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 1,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 2 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 2,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 3 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 3,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 4 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 5 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 6 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 7 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 8 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 9 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 9,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 10 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 11 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 11,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 12 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 13 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 13,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 14 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 14,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 15 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 15,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 16 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 16,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 17 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 17,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 18 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 18,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 19 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 19,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 20 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 20,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 21 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 21,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 22 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 22,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 23 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 23,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 24 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 24,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 25 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 25,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 26 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 26,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 27 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 27,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 28 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 28,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 29 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 29,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 30 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 30,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 31 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 31,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 32 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 32,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 33 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 33,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 34 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 34,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 35 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 35,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 36 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 36,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 37 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 37,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 38 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 38,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 39 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 39,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 40 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 40,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 41 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 41,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 42 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 42,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 43 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 43,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 44 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 44,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 45 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 45,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 46 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 46,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 47 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 47,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 48 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 48,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 49 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 49,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 50 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 50,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 51 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 51,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 52 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 52,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 53 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 53,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 54 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 54,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 55 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 55,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 56 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 56,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 57 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 57,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 58 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 58,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 59 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 59,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 60 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 60,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 61 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 61,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 62 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 62,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 63 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 63,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 64 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 64,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 65 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 65,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 66 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 66,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 67 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 67,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 68 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 68,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 69 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 69,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 70 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 70,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 71 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 71,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 72 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 72,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 73 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 73,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 74 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 74,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 75 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 75,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 76 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 76,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 77 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 77,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 78 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 78,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 79 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 79,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 80 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 80,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 81 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 81,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 82 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 82,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 83 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 83,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 84 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 84,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 85 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 85,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 86 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 86,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 87 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 87,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 88 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 88,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 89 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 89,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 90 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 90,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 91 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 91,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 92 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 92,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 93 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 93,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 94 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 94,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 95 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 95,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 96 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 96,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 97 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 97,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 98 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 98,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 99 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 99,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 100 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 100,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 101 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 101,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 102 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 102,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 103 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 103,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 104 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 104,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 105 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 105,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 106 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 106,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 107 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 107,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 108 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 108,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 109 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 109,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 110 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 110,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 111 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 111,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 112 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 112,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 113 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 113,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 114 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 114,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 115 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 115,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 116 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 116,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 117 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 117,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 118 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 118,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 119 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 119,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 120 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 120,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 121 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 121,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 122 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 122,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 123 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 123,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 124 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 124,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 125 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 125,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 126 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 126,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 127 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 127,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 128 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 128,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 129 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 129,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 130 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 130,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 131 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 131,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 132 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 132,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 133 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 133,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 134 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 134,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 135 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 135,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 136 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 136,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 137 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 137,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 138 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 138,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 139 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 139,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 140 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 140,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 141 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 141,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 142 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 142,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 143 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 143,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 144 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 144,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 145 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 145,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 146 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 146,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 147 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 147,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 148 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 148,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 149 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 149,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 150 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 150,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 151 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 151,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 152 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 152,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 153 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 153,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 154 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 154,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 155 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 155,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 156 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 156,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 157 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 157,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 158 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 158,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 159 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 159,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 160 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 160,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 161 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 161,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 162 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 162,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 163 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 163,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 164 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 164,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 165 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 165,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 166 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 166,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 167 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 167,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 168 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 168,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 169 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 169,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 170 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 170,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 171 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 171,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 172 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 172,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 173 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 173,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 174 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 174,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 175 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 175,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 176 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 176,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 177 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 177,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 178 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 178,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 179 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 179,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 180 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 180,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 181 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 181,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 182 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 182,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 183 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 183,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 184 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 184,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 185 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 185,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 186 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 186,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 187 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 187,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 188 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 188,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 189 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 189,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 190 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 190,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 191 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 191,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 192 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 192,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 193 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 193,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 194 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 194,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 195 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 195,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 196 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 196,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 197 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 197,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 198 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 198,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 199 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 199,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 200 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 200,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 201 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 201,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 202 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 202,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 203 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 203,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 204 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 204,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 205 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 205,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 206 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 206,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 207 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 207,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 208 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 208,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 209 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 209,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 210 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 210,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 211 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 211,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 212 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 212,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 213 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 213,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 214 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 214,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 215 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 215,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 216 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 216,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 217 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 217,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 218 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 218,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "7.1.1 正文行首出现独立条号「7.1.2」，疑似吞条",
+      "part": "正文",
+      "clause_no": "7.1.1",
+      "page": 68,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "9.1.5 正文行首出现独立条号「9.2.3」，疑似吞条",
+      "part": "正文",
+      "clause_no": "9.1.5",
+      "page": 94,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "10.14.6 正文行首出现独立条号「10.1.7」，疑似吞条",
+      "part": "正文",
+      "clause_no": "10.14.6",
+      "page": 106,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "11.1.7 正文行首出现独立条号「11.1.6」，疑似吞条",
+      "part": "正文",
+      "clause_no": "11.1.7",
+      "page": 120,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "11.3.5 正文行首出现独立条号「11.3.8」，疑似吞条",
+      "part": "正文",
+      "clause_no": "11.3.5",
+      "page": 125,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "3.0.1 正文行首出现独立条号「3.0.3」，疑似吞条",
+      "part": "条文说明",
+      "clause_no": "3.0.1",
+      "page": 171,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "10.2.6 正文行首出现独立条号「10.2.7」，疑似吞条",
+      "part": "条文说明",
+      "clause_no": "10.2.6",
+      "page": 211,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表3.0.5 特征周期值 〈s)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "3.0.5",
+      "page": 21,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表4.2.7 地基土静承载力长期压密提高系数」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "4.2.7",
+      "page": 26,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表4.2.9 挡土结构的地震角」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "4.2.9",
+      "page": 26,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 5.2.2 A类砌体房屋刚性体系抗震横墙的最大间距 (m)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.2",
+      "page": 30,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 5.2.4-1 乙类设防时 A 类砖房构造柱设置要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.4",
+      "page": 31,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 5.2.4-2 A类彻体房屋转梁的布置和构造要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.4",
+      "page": 31,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「续表 5. 2. 4-2」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.4",
+      "page": 32,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 5.2.5 ”楼盖、屋盖构件的最小支承长度 (mmy)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.5",
+      "page": 32,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 5.2.9-2 抗需墙体类别修正系数」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.9",
+      "page": 37,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5. 2. 14-2 ”局部影响系数什」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.14",
+      "page": 39,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.3.1 区类多层砌体房屋的层数和总高度限值 〈m)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.3.1",
+      "page": 41,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.3.3-1 B类多层砌体房屋的抗震横墙最大间距 〈m)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.3.3",
+      "page": 41,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 5.3. 5-1 砖砌体房屋构造柱设置要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.3.4",
+      "page": 43,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 5.3. 5-2 ”混凝土小砌块房屋芯柱设置要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.3.4",
+      "page": 43,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 5.3.5-3 混凝土中砌块房屋芯柱设置要求,」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.3.4",
+      "page": 44,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 5.3.5-4 ”多层砖房现浇钢筋混凝土转梁设置和配筋要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.3.4",
+      "page": 45,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 5.3.13 ”砌体抗震抗剪强度的正应力影响系数」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.3.13",
+      "page": 49,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.1.1 B类现浇钢筋混凝土房屋适用的最大高度 (m)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.1.1",
+      "page": 52,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.2.1-1 A类钢筋混凝土房屋抗圳墙无大洞口的楼盖、亡盖的长宽比」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.2.1",
+      "page": 54,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 6.2.1-2 抗侧力黏土砖填充墙平均间距的限值」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.2.1",
+      "page": 55,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.3.1 钢筋混闯土结构的抗圭等级」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.1",
+      "page": 59,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 6.3.2-1 轴压比限值」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.2",
+      "page": 60,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 6.3.2-2 了类钢筋混凝土房屋抗震墙无大洞口的楼盖、屋盖长宽比」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.2",
+      "page": 61,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 6.3.5-1 柱纵向钢筋的最小总配筋率 《5%)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.5",
+      "page": 63,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 6.3.5-2 柱加密区的苦筋最大间距和最小直径」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.5",
+      "page": 63,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 6.3. 5-3 ”柱加密区的夭筋最小体积配条率 〈%%)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.5",
+      "page": 64,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 6.3.7-2 抗圳墙边缘构件的配简要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.7",
+      "page": 65,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.3.7-1 抗震墙墙板横向、坚向分布钢筋的配筋要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.7",
+      "page": 65,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表7.2.1 A类内框架和底层框架砖房最大高度 【mj) 和层数限值」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.2.1",
+      "page": 69,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表7.2.2 A类内框架和底层框架砖房抗霸横墙的最大间距 《my)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.2.2",
+      "page": 70,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表7.2.6 底层框架砖房抗震承载力简化验算的底层」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.2.6",
+      "page": 72,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表7.3.1 B类内框架和底层框架砖房最大高度 {(m) 和层数限值」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.3.1",
+      "page": 74,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表7.3.2 B类内框架和底层框架砖房抗震横墙的最大间距 (m)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.3.2",
+      "page": 74,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表7.3.6 计 算 系 数」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.3.6",
+      "page": 76,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表8.2.3-1 A类厂房无栋屋盖的支撑布置」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.2.3",
+      "page": 80,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 8.2.3-3 A类厂房有栋屋盖的支撑布置」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.2.3",
+      "page": 81,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表8.2.3-4 A类锅齿形厂房三角形刚架立柱间坚向支撑布置」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.2.3",
+      "page": 82,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表8.3.3-1 了3类厂房无标屋盖的支撑布置」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.3.3",
+      "page": 86,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「续表 8. 3.3-1」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.3.3",
+      "page": 87,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 8.3.3-2 了B类三房中间井式天窗无枕屋善支撑布置」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.3.3",
+      "page": 88,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表8.3.4 加密区的最小绑盘直径 mm)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.3.4",
+      "page": 89,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 8.3.5 柱间支撑交叉斜杆的最大长纲比」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.3.5",
+      "page": 90,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表9.2.5 人类单层砖柱厂房木屋盖的支拓布置」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "9.1.5",
+      "page": 96,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表9.4.5 也类单层砖柱厂房木屋盖的支撑布置」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "9.4.4",
+      "page": 100,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 10.1.8 杯在杞〈梁) 或墙上的最小支承长度 (mm)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.1.8",
+      "page": 108,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 10.2.5 ”房屋稀口高度和横墙间距  ,」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.2.5",
+      "page": 112,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表10.3.5 房屋栓口高度和横墙间距」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.3.5",
+      "page": 115,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 10. 3. 10-2 ”多层石房的抗震横填间距 〈m)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.3.10",
+      "page": 116,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 10.3. 10-1 多层石房总高度 〈m) 和层数限值」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.3.10",
+      "page": 116,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表11.1.4 A类砖烟粤的最小配简要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "11.1.5",
+      "page": 119,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 11.1.6 B类砖烟向的最小配筋要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "11.1.5",
+      "page": 120,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表111.7 烟向底部的剪力修正系数」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "11.1.7",
+      "page": 122,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 11.3.5 砖简壁配筋范围和最小配筋           .」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "11.3.5",
+      "page": 125,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表A. 0.1-2 彻体非抗震设计的抗剪强度设计值 C(N/mms)」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "A.0.1",
+      "page": 128,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表A.0.i-1 砌体非抗震设计的抗剪强度标准值 (Nmmz )」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "A.0.1",
+      "page": 128,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表A.0.2-1 混凝土强度标准值 (Nmnn )」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "A.0.2",
+      "page": 129,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表A.0.2-2 混凝土强度设计值 (N/mnm )」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "A.0.2",
+      "page": 129,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表A.0.3-1 钢筋强度标准值 (Nmmz )」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "A.0.3",
+      "page": 129,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表A.0.3-2 钢筋强度设计值 (N/mm2)」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "A.0.3",
+      "page": 130,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表A.0.4 钢筋的弹性模量 (N/mrmz》」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "A.0.4",
+      "page": 130,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 B. 0. 1-1 抗震墙基准面积率〈自承重墙)」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "B.0.3",
+      "page": 132,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「续表 B. 0. 1-1」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "B.0.3",
+      "page": 133,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 B. 0.1-2 抗圭墙基准面积率 〈承重横墙)」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "B.0.3",
+      "page": 133,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「续表 B. 0. 1-2」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "B.0.3",
+      "page": 134,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 G.0.1 木柱常用圆截面尺寸 (cm)」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "G.0.6",
+      "page": 152,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 G.0.2 楼层木大梁常用截面尺寸 cm)」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "G.0.6",
+      "page": 153,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 G.0.3 木龙骨常用截面尺寸cm)」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "G.0.6",
+      "page": 153,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 G.0.6 木橡常用截面尺寸 〈cm)」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "G.0.6",
+      "page": 157,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表1 抗淫设防烈度和设计基本地震加速度值的对应关系」未找到对应表格对象",
+      "part": "条文说明",
+      "clause_no": "",
+      "page": 168,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 5. 2. 9-1 时根据重力荷载和墙体开洞情况作了调整,则这种鉴」未找到对应表格对象",
+      "part": "条文说明",
+      "clause_no": "5.2.13",
+      "page": 183,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表2 8度、9 度设防时抗圳承载力简化验算的抗震横墙间距和」未找到对应表格对象",
+      "part": "条文说明",
+      "clause_no": "5.3.18",
+      "page": 186,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表B.0. 1-1~表 B. 0. 1-3 查得的基准面积谤,用名 表示“按各自」未找到对应表格对象",
+      "part": "条文说明",
+      "clause_no": "",
+      "page": 215,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "toc_missing",
+      "severity": "warn",
+      "detail": "未解析到目录条目，无法做目录与正文对账",
+      "part": "",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "确认目次页是否有可识别文本层或补 OCR",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 8.2.3：按续行并入原条（第 79 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "8.2.3",
+      "page": 81,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "条文说明重复条号 5.2.2：按续行并入原条（第 182 页起），未新建条文",
+      "part": "条文说明",
+      "clause_no": "5.2.2",
+      "page": 182,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    }
+  ]
+}

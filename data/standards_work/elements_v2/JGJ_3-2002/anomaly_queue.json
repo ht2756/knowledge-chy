@@ -1,0 +1,456 @@
+{
+  "edition_id": "JGJ 3-2002",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "partial_revision_unresolved",
+      "severity": "error",
+      "detail": "未识别出带修订动作的目标准条号，局部修订件无法自动绑定",
+      "part": "局部修订",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "人工确认目标标准号与修订条号，补充局部修订对照表",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 23 页使用 OCR（private_use_garbage），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 23,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 36 页使用 OCR（private_use_garbage），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 36,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 56 页使用 OCR（private_use_garbage），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 56,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 73 页使用 OCR（private_use_garbage），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 73,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 74 页使用 OCR（private_use_garbage），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 74,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 80 页使用 OCR（private_use_garbage），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 80,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 86 页使用 OCR（private_use_garbage），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 86,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 88 页使用 OCR（private_use_garbage），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 88,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 89 页使用 OCR（private_use_garbage），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 89,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 91 页使用 OCR（private_use_garbage），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 91,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 92 页使用 OCR（private_use_garbage），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 92,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 98 页使用 OCR（private_use_garbage），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 98,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 99 页使用 OCR（private_use_garbage），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 99,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 103 页使用 OCR（private_use_garbage），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 103,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 107 页使用 OCR（private_use_garbage），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 107,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 122 页使用 OCR（private_use_garbage），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 122,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 147 页使用 OCR（private_use_garbage），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 147,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 160 页使用 OCR（private_use_garbage），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 160,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「11.3.1」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「3.3.8」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「4.4.1」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「4.4.2」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「4.4.3」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「4.4.4」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「4.4.5」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「6.1.1」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「6.1.2」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「6.1.3」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「6.5.5」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「7.2.18」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「7.2.19」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「7.2.20」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「7.2.21」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「7.2.22」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「7.2.26」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「7.2.27」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「7.2.6」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「7.2.7」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「7.2.8」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「9.1.1」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「9.1.2」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「9.1.3」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「9.1.4」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "S1.1 正文行首出现独立条号「9.1.5」，疑似吞条",
+      "part": "局部修订",
+      "clause_no": "S1.1",
+      "page": 7,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    }
+  ]
+}

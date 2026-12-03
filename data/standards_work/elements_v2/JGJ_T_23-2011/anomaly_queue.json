@@ -1,0 +1,1462 @@
+{
+  "edition_id": "JGJ/T 23-2011",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "page_unreadable",
+      "severity": "error",
+      "detail": "第 2 页不可读",
+      "part": "",
+      "clause_no": "",
+      "page": 2,
+      "suggested_action": "人工补录或重新扫描该页",
+      "source": "check"
+    },
+    {
+      "type": "page_unreadable",
+      "severity": "error",
+      "detail": "第 2 页不可读（watermark_only）",
+      "part": "",
+      "clause_no": "",
+      "page": 2,
+      "suggested_action": "人工补录或重新扫描该页",
+      "source": "extract"
+    },
+    {
+      "type": "page_unreadable",
+      "severity": "error",
+      "detail": "第 5 页不可读",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工补录或重新扫描该页",
+      "source": "check"
+    },
+    {
+      "type": "page_unreadable",
+      "severity": "error",
+      "detail": "第 5 页不可读（watermark_only）",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工补录或重新扫描该页",
+      "source": "extract"
+    },
+    {
+      "type": "page_unreadable",
+      "severity": "error",
+      "detail": "第 7 页不可读",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "人工补录或重新扫描该页",
+      "source": "check"
+    },
+    {
+      "type": "page_unreadable",
+      "severity": "error",
+      "detail": "第 7 页不可读（watermark_only）",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "人工补录或重新扫描该页",
+      "source": "extract"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "error",
+      "detail": "目录有「appendix C ,非水平方向检测时的回弹值修正值 7」，正文未解析到对应条目",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "3.1.2 → 3.1.4 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "3.1.4",
+      "page": 9,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.0.2 → 5.0.4 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "5.0.4",
+      "page": 12,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.0.3 → 7.0.5 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "7.0.5",
+      "page": 14,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "1.0.2 → 1.0.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "1.0.4",
+      "page": 29,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "正文",
+      "clause_no": "5.0.1",
+      "page": 12,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "正文",
+      "clause_no": "5.0.2",
+      "page": 12,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "正文",
+      "clause_no": "5.0.4",
+      "page": 12,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "3.1.2 文本层存在 OCR 污染字符：士、士",
+      "part": "正文",
+      "clause_no": "3.1.2",
+      "page": 9,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "3.2.2 文本层存在 OCR 污染字符：士",
+      "part": "正文",
+      "clause_no": "3.2.2",
+      "page": 9,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "6.2.3 文本层存在 OCR 污染字符：士",
+      "part": "正文",
+      "clause_no": "6.2.3",
+      "page": 13,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "6.3.1 文本层存在 OCR 污染字符：士、士",
+      "part": "正文",
+      "clause_no": "6.3.1",
+      "page": 13,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "3.2.1 文本层存在 OCR 污染字符：士",
+      "part": "条文说明",
+      "clause_no": "3.2.1",
+      "page": 30,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "6.2.2 文本层存在 OCR 污染字符：士",
+      "part": "条文说明",
+      "clause_no": "6.2.2",
+      "page": 34,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 1 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 1,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 2 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 2,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 3 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 3,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 4 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 5 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 6 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 7 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 8 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 9 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 9,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 10 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 11 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 11,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 12 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 13 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 13,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 14 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 14,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 15 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 15,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 16 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 16,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 17 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 17,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 18 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 18,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 19 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 19,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 20 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 20,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 21 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 21,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 22 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 22,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 23 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 23,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 24 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 24,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 25 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 25,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 26 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 26,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 27 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 27,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 28 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 28,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 29 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 29,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 30 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 30,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 31 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 31,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 32 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 32,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 33 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 33,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 34 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 34,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 35 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 35,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "5.0.1 正文行首出现独立条号「5.0.4」，疑似吞条",
+      "part": "条文说明",
+      "clause_no": "5.0.1",
+      "page": 33,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "warn",
+      "detail": "正文 7 个章级标题中有 5 个未出现在目录：['3', '4', '5', '6', '7']",
+      "part": "",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "确认目录是否漏项或正文章号是否 OCR 误读",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 1 标题不一致：目录「General Provisions .pe」/ 正文「总 则」",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 2 标题不一致：目录「Terms and Symbol pp」/ 正文「术语和符号」",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 2.2 标题不一致：目录「Symbol」/ 正文「符 号」",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 3.3 标题不一致：目录「Maintenance oo」/ 正文「保 养」",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 4.1 标题不一致：目录「General Requirements ee」/ 正文「一般规定」",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 4.2 标题不一致：目录「Rebound Value Measurement」/ 正文「回弹值测量」",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 4.4 标题不一致：目录「Pumped Strength Concrete Testing re」/ 正文「泵送混凝土的检测」",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 1 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 1,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 1 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 1,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 2 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 2,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 2 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 2,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 3 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 3,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 3 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 3,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 4 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 4 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 5 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 5 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 6 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 6 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 7 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 7 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 8 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 8 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 9 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 9,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 9 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 9,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 10 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 10 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 11 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 11,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 11 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 11,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 12 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 12 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 13 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 13,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 13 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 13,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 14 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 14,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 14 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 14,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 15 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 15,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 15 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 15,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 16 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 16,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 16 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 16,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 17 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 17,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 17 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 17,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 18 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 18,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 18 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 18,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 19 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 19,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 19 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 19,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 20 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 20,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 20 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 20,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 21 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 21,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 21 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 21,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 22 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 22,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 22 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 22,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 23 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 23,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 23 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 23,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 24 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 24,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 24 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 24,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 25 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 25,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 25 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 25,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 26 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 26,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 26 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 26,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 27 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 27,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 27 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 27,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 28 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 28,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 28 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 28,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 29 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 29,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 29 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 29,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 30 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 30,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 30 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 30,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 31 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 31,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 31 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 31,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 32 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 32,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 32 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 32,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 33 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 33,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 33 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 33,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 34 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 34,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 34 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 34,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 35 页判定为双页合扫（left）",
+      "part": "",
+      "clause_no": "",
+      "page": 35,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "double_spread",
+      "severity": "info",
+      "detail": "第 35 页判定为双页合扫（right）",
+      "part": "",
+      "clause_no": "",
+      "page": 35,
+      "suggested_action": "核对左右页条号与页码映射",
+      "source": "extract"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 3「回 弹 仪」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 9,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 3.1「技术要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 9,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 4「检测技术」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 5「回弹值计算」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 4.3「碳化深度值测量」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 6「测强曲线」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 13,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 6.1「一般规定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 13,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 6.2「统一测强曲线」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 13,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 7「混凝土强度的计算」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 14,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 appendix A「测区混凝土强度换算表」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 15,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 appendix D「不同浇筑面的回弹值修正值」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 24,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    }
+  ]
+}

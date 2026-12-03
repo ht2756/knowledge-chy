@@ -1,0 +1,1786 @@
+{
+  "metadata": {
+    "edition_id": "JGJ/T 110-2017",
+    "standard_code": "JGJ/T 110-2017",
+    "name_zh": "建筑工程饰面砖粘结强度检验标准",
+    "version": "2017",
+    "status": "unknown",
+    "source_pdf": "data/standards/pdfs/JGJ_T 110-2017_建筑工程饰面砖粘结强度检验标准.pdf",
+    "source_pdf_sha256": "c6a9acc26a86f33f95e71994dd091e93656bebf3493ed6ec79d3fbe3d4f573fe",
+    "page_count": 37,
+    "doc_type": "engineering_standard",
+    "extractor_version": "v2.0.0",
+    "ocr_engine_version": "tesseract 5.5.2",
+    "publish_date": "2017-05-18",
+    "implement_date": "2017-11-01",
+    "part_boundaries": {
+      "body_start_page": 8,
+      "explanation_start_page": 25,
+      "explanation_source": "heading",
+      "drafting_note_start_page": null,
+      "explanation_body_start_page": 28
+    },
+    "toc_pages": [
+      6,
+      7
+    ]
+  },
+  "chapters": [
+    {
+      "level": "chapter",
+      "id": "1",
+      "title": "总则",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": 6,
+      "body_page": 8,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "2",
+      "title": "术语",
+      "part": "正文",
+      "toc_page": 2,
+      "toc_physical_page": 6,
+      "body_page": 9,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "3",
+      "title": "基本规定",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": 6,
+      "body_page": 10,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "4",
+      "title": "检验方法",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": 6,
+      "body_page": 12,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "5",
+      "title": "粘结强度计算",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": 6,
+      "body_page": 16,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "6",
+      "title": "粘结强度检验评定",
+      "part": "正文",
+      "toc_page": 10,
+      "toc_physical_page": 6,
+      "body_page": 17,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "1",
+      "title": "总则",
+      "part": "条文说明",
+      "toc_page": null,
+      "toc_physical_page": 6,
+      "body_page": 28,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "2",
+      "title": "术语",
+      "part": "条文说明",
+      "toc_page": 2,
+      "toc_physical_page": 6,
+      "body_page": 30,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "3",
+      "title": "基本规定",
+      "part": "条文说明",
+      "toc_page": null,
+      "toc_physical_page": 6,
+      "body_page": 31,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "4",
+      "title": "检验方法",
+      "part": "条文说明",
+      "toc_page": null,
+      "toc_physical_page": 6,
+      "body_page": 33,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "5",
+      "title": "粘结强度计算",
+      "part": "条文说明",
+      "toc_page": null,
+      "toc_physical_page": 6,
+      "body_page": 35,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "6",
+      "title": "粘结强度检验评定",
+      "part": "条文说明",
+      "toc_page": 10,
+      "toc_physical_page": 6,
+      "body_page": 36,
+      "synthetic_id": false
+    }
+  ],
+  "appendices": [
+    {
+      "level": "appendix",
+      "id": "A",
+      "title": "饰面砖粘结强度试样",
+      "part": "附录",
+      "toc_page": 11,
+      "toc_physical_page": 6,
+      "body_page": 18,
+      "synthetic_id": false,
+      "normative": null
+    },
+    {
+      "level": "appendix",
+      "id": "A",
+      "title": "饰面砖粘结强度试样断开",
+      "part": "条文说明",
+      "toc_page": 11,
+      "toc_physical_page": 6,
+      "body_page": 37,
+      "synthetic_id": false,
+      "normative": null
+    }
+  ],
+  "clauses": [
+    {
+      "clause_no": "1.0.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "1",
+      "heading": "为规范建筑工程饰面砖粘结强度检验方法,保证建筑工",
+      "raw_text": "1. 0.1 为规范建筑工程饰面砖粘结强度检验方法，保证建筑工\n程饰面砖粘结质量，制定本标准。",
+      "clean_text": "1. 0.1 为规范建筑工程饰面砖粘结强度检验方法,保证建筑工\n程饰面砖粘结质量,制定本标准。",
+      "text_sha256": "25dc791127c329711f38303cdc7fb9aadb79e55603f6dc5d225f724efb40af91",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 1,
+      "book_page_to": 1,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            44.2,
+            132.2,
+            338.1,
+            161.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "1.0.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "1",
+      "heading": "本标准适用于建筑工程外墙饰面砖粘结强度的检验,也",
+      "raw_text": "1. 0. 2 本标准适用于建筑工程外墙饰面砖粘结强度的检验，也\n适用于水泥基粘结材料满粘内墙饰面砖的粘结强度检验。",
+      "clean_text": "1. 0. 2 本标准适用于建筑工程外墙饰面砖粘结强度的检验,也\n适用于水泥基粘结材料满粘内墙饰面砖的粘结强度检验。",
+      "text_sha256": "90869ce2bd340bfbff7b4e1e649d5651c4a41957a702e56359dc0e5b52ab0c46",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 1,
+      "book_page_to": 1,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            43.9,
+            163.7,
+            338.4,
+            192.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "1.0.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "1",
+      "heading": "建筑工程饰面砖粘结强度的检验除应符合本标准外,尚",
+      "raw_text": "1. 0. 3 建筑工程饰面砖粘结强度的检验除应符合本标准外，尚\n应符合国家现行有关标准的规定。",
+      "clean_text": "1. 0. 3 建筑工程饰面砖粘结强度的检验除应符合本标准外,尚\n应符合国家现行有关标准的规定。",
+      "text_sha256": "30582f0fc6c7b8ca28ab25dec5d60c42a891edf100af4f9fc57f491709b35e38",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 1,
+      "book_page_to": 1,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            43.9,
+            195.1,
+            337.7,
+            224.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "2.0.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2",
+      "heading": "标准块",
+      "raw_text": "2.0.1 标准块\nstandard block \n尺寸长×宽×厚为95mm × 45mm ×（6 ～8)mm 或40mm ×\n40mm ×（6～8)mm，用45 号钢或锋钢材料制作的，与粘结强度\n检测仪配合使用的金属块。",
+      "clean_text": "2.0.1 标准块\nstandard block \n尺寸长×宽×厚为95mm × 45mm ×(6 ~8)mm 或40mm ×\n40mm ×(6~8)mm,用45 号钢或锋钢材料制作的,与粘结强度\n检测仪配合使用的金属块。",
+      "text_sha256": "115530b5e14529d77233481c7d845b76d6b18832dbc4734e0a1e7e40f91cfd1c",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            38.9,
+            132.1,
+            333.7,
+            192.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "2.0.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2",
+      "heading": "基体",
+      "raw_text": "2.0.2 基体\nprimary substrate \n作为建筑主体结构或围护结构的泪凝土或砌体。",
+      "clean_text": "2.0.2 基体\nprimary substrate \n作为建筑主体结构或围护结构的泪凝土或砌体。",
+      "text_sha256": "14e86e20684f5fa28d72c9529f047ba6fde52aeb638cd24a6ca93717058f1c0b",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            38.9,
+            195.0,
+            274.7,
+            223.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "2.0.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2",
+      "heading": "断缝",
+      "raw_text": "2.0.3 断缝\nbreaking joint \n以标准块的长、宽为基准，使用切割锯，从饰面砖表面切割\n至基体表面或加强抹面层表面，制成矩形检测试样的边缝。",
+      "clean_text": "2.0.3 断缝\nbreaking joint \n以标准块的长、宽为基准,使用切割锯,从饰面砖表面切割\n至基体表面或加强抹面层表面,制成矩形检测试样的边缝。",
+      "text_sha256": "032cd37683162f3590470656449edbde686765b8dc7188746caad90f17fac421",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            38.9,
+            226.4,
+            333.5,
+            270.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "2.0.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2",
+      "heading": "粘结层",
+      "raw_text": "2. o. 4 粘结层\nbonding layer \n固定饰面砖的粘结料层。",
+      "clean_text": "2. o. 4 粘结层\nbonding layer \n固定饰面砖的粘结料层。",
+      "text_sha256": "90d1e0f5a5a2a1fecd5862d5816646b9a3b178bc4565dac0663c10eee9380c87",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            39.2,
+            268.5,
+            182.3,
+            302.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "2.0.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2",
+      "heading": "粘结力",
+      "raw_text": "2.0.5 粘结力\nadhesive force \n检测试样饰面砖与粘结层界面、粘结层自身、粘结层与找平\n层界面、找平层自身或找平层与基体界面，在垂直于表面的拉力\n作用下断开时的拉力值。",
+      "clean_text": "2.0.5 粘结力\nadhesive force \n检测试样饰面砖与粘结层界面、粘结层自身、粘结层与找平\n层界面、找平层自身或找平层与基体界面,在垂直于表面的拉力\n作用下断开时的拉力值。",
+      "text_sha256": "e607331bfedecfe281b29a6bfc0a7d9696bdf44f5e1edd3129e77e6140a13a57",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            38.8,
+            305.2,
+            334.2,
+            365.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "2.0.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2",
+      "heading": "粘结强度",
+      "raw_text": "2.0.6 粘结强度\nadhesive strength \n检测试样饰面砖单位面积上的粘结力。",
+      "clean_text": "2.0.6 粘结强度\nadhesive strength \n检测试样饰面砖单位面积上的粘结力。",
+      "text_sha256": "1549528215400eb7f29d84090d96745acda558ae8201412e8fd3084372984dee",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            38.9,
+            368.1,
+            232.9,
+            397.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "3.0.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "粘结强度检测仪每年校准不应少于一次。发现异常时应",
+      "raw_text": "3. o. 1 粘结强度检测仪每年校准不应少于一次。发现异常时应\n维修、校准。",
+      "clean_text": "3. o. 1 粘结强度检测仪每年校准不应少于一次。发现异常时应\n维修、校准。",
+      "text_sha256": "9a80479e527675a2efdbf32dac9cee29ec2ffe71797dca85e0f3ae54972f7d90",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            44.8,
+            129.5,
+            340.1,
+            163.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "3.0.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "带饰面砖的预制构件进人施工现场后,应对饰面砖粘结",
+      "raw_text": "3.0.2 带饰面砖的预制构件进人施工现场后，应对饰面砖粘结\n强度进行复验。",
+      "clean_text": "3.0.2 带饰面砖的预制构件进人施工现场后,应对饰面砖粘结\n强度进行复验。",
+      "text_sha256": "915b1d20cf5650e9f207b02200756b8725b433c76a0586144c86f0288493b11a",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            44.8,
+            166.0,
+            340.3,
+            194.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "3.0.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "带饰面砖的预制构件应符合下列规定:",
+      "raw_text": "3.0.3 带饰面砖的预制构件应符合下列规定：\n1 生产厂应提供带饰面砖的预制构件质量及其他证明文件，\n其中饰面砖粘结强度检验结果应符合本标准的规定。\n2 复验应以每500m2 同类带饰面砖的预制构件为－个检验\n批，不足500m2 应为→个检验批。每批应取一组3 块板，每块板\n应制取1 个试样对饰面砖粘结强度进行检验。",
+      "clean_text": "3.0.3 带饰面砖的预制构件应符合下列规定:\n1 生产厂应提供带饰面砖的预制构件质量及其他证明文件,\n其中饰面砖粘结强度检验结果应符合本标准的规定。\n2 复验应以每500m2 同类带饰面砖的预制构件为-个检验\n批,不足500m2 应为→个检验批。每批应取一组3 块板,每块板\n应制取1 个试样对饰面砖粘结强度进行检验。",
+      "text_sha256": "e5e0efb9a3f0b7f0b3b9a6d10a932aa457507564401dbb8cdc6570415c09307e",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            44.7,
+            197.2,
+            340.6,
+            289.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "3.0.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "现场粘贴外墙饰面砖应符合F列规定:",
+      "raw_text": "3.0.4 现场粘贴外墙饰面砖应符合F列规定：\n1 现场粘贴外墙饰面砖施工前应对饰面砖样板粘结强度进\n行检验。\n2 每种类型的基体上应粘贴不小于lm2 饰面砖样板，每个\n样板应各制取一组3 个饰面砖粘结强度试样，取样间距不得小\n于500mm 。\n3 大面积施工应采用饰面砖样板粘结强度合格的饰面砖、\n粘结材料和施工工艺。",
+      "clean_text": "3.0.4 现场粘贴外墙饰面砖应符合F列规定:\n1 现场粘贴外墙饰面砖施工前应对饰面砖样板粘结强度进\n行检验。\n2 每种类型的基体上应粘贴不小于lm2 饰面砖样板,每个\n样板应各制取一组3 个饰面砖粘结强度试样,取样间距不得小\n于500mm 。\n3 大面积施工应采用饰面砖样板粘结强度合格的饰面砖、\n粘结材料和施工工艺。",
+      "text_sha256": "cfbf67d2145a2c08eaa279f8f1adaabb02c845eed37315ac8a59418c15991d7e",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            44.5,
+            291.8,
+            340.6,
+            414.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "3.0.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "现场粘贴施工的外墙饰面砖,应对饰面砖粘结强度进行",
+      "raw_text": "3.0.5 现场粘贴施工的外墙饰面砖，应对饰面砖粘结强度进行\n检验。",
+      "clean_text": "3.0.5 现场粘贴施工的外墙饰面砖,应对饰面砖粘结强度进行\n检验。",
+      "text_sha256": "d1d17b2d2457650d869acb807506a14de966902af578ac0452afeb2b92ab61f5",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            44.3,
+            417.8,
+            340.6,
+            446.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "3.0.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "现场粘贴饰面砖粘结强度检验应以每500m2 同类基体饰",
+      "raw_text": "3.0.6 现场粘贴饰面砖粘结强度检验应以每500m2 同类基体饰\n面砖为一个检验批，不足500m2 应为一个检验批。每批应取不少\n于一组3 个试样，每连续三个楼层应取不少于二组试样，取样宜\n均匀分布。",
+      "clean_text": "3.0.6 现场粘贴饰面砖粘结强度检验应以每500m2 同类基体饰\n面砖为一个检验批,不足500m2 应为一个检验批。每批应取不少\n于一组3 个试样,每连续三个楼层应取不少于二组试样,取样宜\n均匀分布。",
+      "text_sha256": "86ef7572838eb689aadf82c86748d2973be8bdfad9ea375d85f05010da40487a",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            44.3,
+            449.0,
+            341.1,
+            509.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "3.0.7",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "当按现行行业标准《外墙饰面砖工程施工及验收规程》",
+      "raw_text": "3.0.7 当按现行行业标准《外墙饰面砖工程施工及验收规程》\nJGJ 126 采用水泥基粘结材料粘贴外墙饰面砖后，可按水泥基粘\n结材料使用说明书的规定时间或样板饰面砖粘结强度达到合格的\n龄期，进行饰面砖粘结强度检验。当粘贴后28d 以内达不到标准\n或有争议时，应以28d～60d 内约定时间检验的粘结强度为准。",
+      "clean_text": "3.0.7 当按现行行业标准《外墙饰面砖工程施工及验收规程》\nJGJ 126 采用水泥基粘结材料粘贴外墙饰面砖后,可按水泥基粘\n结材料使用说明书的规定时间或样板饰面砖粘结强度达到合格的\n龄期,进行饰面砖粘结强度检验。当粘贴后28d 以内达不到标准\n或有争议时,应以28d~60d 内约定时间检验的粘结强度为准。",
+      "text_sha256": "7f8b0f8b54d7d606ebaed39b786ba4bea69b64787e4a34967fe4075646370308",
+      "page_from": 10,
+      "page_to": 11,
+      "book_page_from": 3,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            44.3,
+            512.1,
+            341.1,
+            525.4
+          ]
+        },
+        {
+          "page": 11,
+          "bbox": [
+            37.5,
+            56.8,
+            331.8,
+            116.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.0.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "检测仪器、辅助工具及材料应符合下列规定:",
+      "raw_text": "4.0.1 检测仪器、辅助工具及材料应符合下列规定：\n1 粘结强度检测仪，最大试验拉力宜为lOkN，最小分辨\n单位应为0. OlkN ，数显式粘结强度检测仪应符合现行行业标准\n《数显式粘结强度检测仪》JG/T 507 的规定。\n2 钢直尺的分度值应为lmmo\n3 应具备下列辅助工具及材料：\n1 ）手持切割锯；\n2 ）标准块胶粘剂，粘结强度宜大于3. OMPa; \n3 ）胶带。",
+      "clean_text": "4.0.1 检测仪器、辅助工具及材料应符合下列规定:\n1 粘结强度检测仪,最大试验拉力宜为lOkN,最小分辨\n单位应为0. OlkN ,数显式粘结强度检测仪应符合现行行业标准\n《数显式粘结强度检测仪》JG/T 507 的规定。\n2 钢直尺的分度值应为lmmo\n3 应具备下列辅助工具及材料:\n1 )手持切割锯;\n2 )标准块胶粘剂,粘结强度宜大于3. OMPa; \n3 )胶带。",
+      "text_sha256": "6cfa4d75f4a177986cd05933169b68ebeb3dc58c708e2ffc4117e2dcc44b4f93",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            44.2,
+            138.0,
+            337.7,
+            276.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.0.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "断缝应符合下列规定:",
+      "raw_text": "4.0.2 断缝应符合下列规定：\n1 现场粘贴饰面砖断缝应从饰面砖表面切割至基体表面，\n深度应→致。对有加强处理措施的加气混凝土、轻质砌块、轻质\n墙板和外墙外保温系统上粘贴的外墙饰面砖，在加强处理措施符\n合设计要求或保温系统符合国家和地方标准粘贴外墙饰面砖要\n求，并有隐敲工程验收合格证明的前提F ，应切割至加强抹面层\n表面。\n2 带饰面砖的预制构件断缝应从饰面砖表面切割至饰面砖\n底凸出的面，深度应一致。\n3 试样切割长度和宽度宜与标准块相同，其中有两道相邻\n切割线应沿饰面砖边缝切割。",
+      "clean_text": "4.0.2 断缝应符合下列规定:\n1 现场粘贴饰面砖断缝应从饰面砖表面切割至基体表面,\n深度应→致。对有加强处理措施的加气混凝土、轻质砌块、轻质\n墙板和外墙外保温系统上粘贴的外墙饰面砖,在加强处理措施符\n合设计要求或保温系统符合国家和地方标准粘贴外墙饰面砖要\n求,并有隐敲工程验收合格证明的前提F ,应切割至加强抹面层\n表面。\n2 带饰面砖的预制构件断缝应从饰面砖表面切割至饰面砖\n底凸出的面,深度应一致。\n3 试样切割长度和宽度宜与标准块相同,其中有两道相邻\n切割线应沿饰面砖边缝切割。",
+      "text_sha256": "c461ac4a856db00b76ab14e19ca49f93471d26da3cbae44a253389934781a9c4",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            43.7,
+            279.8,
+            338.2,
+            450.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.0.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "标准块胶粘应符合下列规定:",
+      "raw_text": "4.0.3 标准块胶粘应符合下列规定：\n1 在胶粘标准块前，应清除试样饰面砖表面和标准块胶粘\n面污渍锈渍并保持干燥。\n现场温度低于5°C 时，标准块宜预热后再进行胶粘。\n胶粘剂应按使用说明书的规定随用随配，在标准块和试\n样饰面砖表面应均匀涂胶，标准块胶粘时不应粘连断缝，并应及\n时用胶带固定。\n4 在饰面砖上胶粘标准块应分为基体不带加强或保温现场\n粘贴饰面砖试样胶粘标准块（图\n4. 0. 3-1) 、基体带加强或保温\n现场粘贴饰面砖试样胶粘标准块（图\n4. 0. 3 2 ）和预制构件饰面\n砖试样胶粘标准块（图4. 0. 3-3 ）。\n气\n，\n牛\n句\n3\n4\n．\n，\n3\nr\no\n图4. 0. 3-1 \n基体不带加强或保温现场粘贴饰\n面砖试样胶粘标准块示意\nl一标准块；\n2 胶粘剂；\n3一饰面砖；\n4 粘结层；\n5 找平层；\n6 基体\n图4. 0. 3-2 \n基体带加强或保温现场粘贴\n饰面砖试样胶粘标准块示意\n1 标准块；\n2一胶粘剂；\n3一饰面砖；\n4 粘结层；\n5 加强抹面层；\n6 保温层或低强度基体",
+      "clean_text": "4.0.3 标准块胶粘应符合下列规定:\n1 在胶粘标准块前,应清除试样饰面砖表面和标准块胶粘\n面污渍锈渍并保持干燥。\n现场温度低于5°C 时,标准块宜预热后再进行胶粘。\n胶粘剂应按使用说明书的规定随用随配,在标准块和试\n样饰面砖表面应均匀涂胶,标准块胶粘时不应粘连断缝,并应及\n时用胶带固定。\n4 在饰面砖上胶粘标准块应分为基体不带加强或保温现场\n粘贴饰面砖试样胶粘标准块(图\n4. 0. 3-1) 、基体带加强或保温\n现场粘贴饰面砖试样胶粘标准块(图\n4. 0. 3 2 )和预制构件饰面\n砖试样胶粘标准块(图4. 0. 3-3 )。\n气\n,\n牛\n句\n3\n4\n.\n,\n3\nr\no\n图4. 0. 3-1 \n基体不带加强或保温现场粘贴饰\n面砖试样胶粘标准块示意\nl一标准块;\n2 胶粘剂;\n3一饰面砖;\n4 粘结层;\n5 找平层;\n6 基体\n图4. 0. 3-2 \n基体带加强或保温现场粘贴\n饰面砖试样胶粘标准块示意\n1 标准块;\n2一胶粘剂;\n3一饰面砖;\n4 粘结层;\n5 加强抹面层;\n6 保温层或低强度基体",
+      "text_sha256": "d54638c06ba6db9d7ffec6bb0f08c0f5c84ec79cded3eed979a8cd9c579a3696",
+      "page_from": 12,
+      "page_to": 13,
+      "book_page_from": 4,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            44.0,
+            454.9,
+            338.9,
+            528.9
+          ]
+        },
+        {
+          "page": 13,
+          "bbox": [
+            41.0,
+            62.7,
+            336.2,
+            464.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.0.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "粘结强度检测仪的安装(图4.0.4 )和检测程序应符合",
+      "raw_text": "4.0.4 粘结强度检测仪的安装（图4.0.4 ）和检测程序应符合\n下列规定：\n检测前在标准块上应安装带有万向接头的拉力杆。\n图4. 0. 3~3 \n预制构件饰面砖试样胶粘标准块示意\n1一标准块；\n2一胶粘剂；~－一饰面砖；\n4→混凝土层\n2 \n3 \n4 \n2 应安装专用穿心式千斤顶，使拉力杆通过穿心千斤顶中\n心并与饰面砖表面垂直。\n3 当调整千斤顶活塞时，应使活塞升出2mm，并应将数字\n显示器调零，再拧紧拉力杆螺母。\n4 当检测饰面砖粘结力时，应匀速摇转手柄升压，直至饰\n面砖试样断开，并应按本标准附录A 的格式记录粘结强度检测\n仪的数字显示器峰值，该值应为粘结力值。\ns 检测后应降压至千斤顶复位，取下拉力杆螺母及拉杆。\n2 \n3 \n图4. 0. 4 \n粘结强度检测仪安装示意\n1 拉力杆；\n2 万向接头；\n3一标准块；\n4一支架；\n5 穿心式千斤顶；\n6 拉力杆螺母\n4 \n5 \n6 ",
+      "clean_text": "4.0.4 粘结强度检测仪的安装(图4.0.4 )和检测程序应符合\n下列规定:\n检测前在标准块上应安装带有万向接头的拉力杆。\n图4. 0. 3~3 \n预制构件饰面砖试样胶粘标准块示意\n1一标准块;\n2一胶粘剂;~-一饰面砖;\n4→混凝土层\n2 \n3 \n4 \n2 应安装专用穿心式千斤顶,使拉力杆通过穿心千斤顶中\n心并与饰面砖表面垂直。\n3 当调整千斤顶活塞时,应使活塞升出2mm,并应将数字\n显示器调零,再拧紧拉力杆螺母。\n4 当检测饰面砖粘结力时,应匀速摇转手柄升压,直至饰\n面砖试样断开,并应按本标准附录A 的格式记录粘结强度检测\n仪的数字显示器峰值,该值应为粘结力值。\ns 检测后应降压至千斤顶复位,取下拉力杆螺母及拉杆。\n2 \n3 \n图4. 0. 4 \n粘结强度检测仪安装示意\n1 拉力杆;\n2 万向接头;\n3一标准块;\n4一支架;\n5 穿心式千斤顶;\n6 拉力杆螺母\n4 \n5 \n6 ",
+      "text_sha256": "d7bdeae9bab16e2f02dc7cac4e2d2283a66bf0f72b7abf9abf4c7c1bbcaa2588",
+      "page_from": 13,
+      "page_to": 14,
+      "book_page_from": 6,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": [
+            41.0,
+            476.0,
+            337.2,
+            518.3
+          ]
+        },
+        {
+          "page": 14,
+          "bbox": [
+            42.3,
+            81.4,
+            337.8,
+            482.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "appendix",
+          "target": "A"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.0.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "饰面砖粘结力检测完毕后,应按本标准附录A 表",
+      "raw_text": "4.0.S 饰面砖粘结力检测完毕后，应按本标准附录A 表\nA. o. 1 1 ～表A. 0. 1 3 确定试样断开状态，测量试样每对切割边\n的中部距离（精确到lmm），作为试样边长，计算试样面积，并\n应按本标准附录A 表A. o. 2 的格式记录。当检测结果为本标准\n表A. 0. 1-1 ～表A.0.1-3 中代号1 或代号2 试样断开状态且粘结\n强度小于标准平均值要求时，应分析原因并在其附近重新选点\n检测。",
+      "clean_text": "4.0.S 饰面砖粘结力检测完毕后,应按本标准附录A 表\nA. o. 1 1 ~表A. 0. 1 3 确定试样断开状态,测量试样每对切割边\n的中部距离(精确到lmm),作为试样边长,计算试样面积,并\n应按本标准附录A 表A. o. 2 的格式记录。当检测结果为本标准\n表A. 0. 1-1 ~表A.0.1-3 中代号1 或代号2 试样断开状态且粘结\n强度小于标准平均值要求时,应分析原因并在其附近重新选点\n检测。",
+      "text_sha256": "7902c683f59f34cbdd09579bafdd53d419974c796b111c8dc6ef079ddd02a3ba",
+      "page_from": 14,
+      "page_to": 15,
+      "book_page_from": 7,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            42.1,
+            494.5,
+            338.7,
+            522.6
+          ]
+        },
+        {
+          "page": 15,
+          "bbox": [
+            42.0,
+            65.2,
+            336.4,
+            138.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "appendix",
+          "target": "A"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "5.0.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5",
+      "heading": "",
+      "raw_text": "s. o. 1 \n试样粘结强度应按下式计算：\nR；＝去× 103\n(5. 0. 1) \n式中：R\n第i 个试样粘结强度\nCMPa），精确到0. lMPa; \nX；一一→第i 个试样粘结力\nCkN），精确到0. OlkN; \nS; \n第z 个试样面积（mm勺，精确到lmm2\n0 ",
+      "clean_text": "s. o. 1 \n试样粘结强度应按下式计算:\nR;=去× 103\n(5. 0. 1) \n式中:R\n第i 个试样粘结强度\nCMPa),精确到0. lMPa; \nX;一一→第i 个试样粘结力\nCkN),精确到0. OlkN; \nS; \n第z 个试样面积(mm勺,精确到lmm2\n0 ",
+      "text_sha256": "c1b779522cbf82a2149f76fc122f9ea3b24012d7c231ae08b9952f408457f003",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            47.9,
+            135.1,
+            341.6,
+            229.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "5.0.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5",
+      "heading": "每组试样平均粘结强度应按下式计算:",
+      "raw_text": "5.0.2 每组试样平均粘结强度应按下式计算：\nRm ＝唁R;\n(5. 0. 2) \n式中：Rm－一每组试样平均粘结强度\nCMPa），精确到0. lMPa 。",
+      "clean_text": "5.0.2 每组试样平均粘结强度应按下式计算:\nRm =唁R;\n(5. 0. 2) \n式中:Rm-一每组试样平均粘结强度\nCMPa),精确到0. lMPa 。",
+      "text_sha256": "cf489cd8ae480618da83bdb38992ed9cd9f9f0272b2b40081056cde01f259a30",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            47.4,
+            231.7,
+            341.1,
+            291.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "6.0.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6",
+      "heading": "带饰面砖的预制构件,当一组试样均符合判定指标要求",
+      "raw_text": "6. 0.1 带饰面砖的预制构件，当一组试样均符合判定指标要求\n时，判定其粘结强度合格；当一组试样均不符合判定指标要求\n时，判定其粘结强度不合格；当一组试样仅符合判定指标的一项\n要求时，应在该组试样原取样检验批内重新抽取两组试样检验，\n若检验结果仍有一项不符合判定指标要求时，则判定其粘结强度\n不合格。判定指标应符合下列规定：\n1 每组试样平均粘结强度不应小于0. 6MPa 。\n2 每组允许有一个试样的粘结强度小于0. 6MPa ，但不应\n小于0. 4MPa 。",
+      "clean_text": "6. 0.1 带饰面砖的预制构件,当一组试样均符合判定指标要求\n时,判定其粘结强度合格;当一组试样均不符合判定指标要求\n时,判定其粘结强度不合格;当一组试样仅符合判定指标的一项\n要求时,应在该组试样原取样检验批内重新抽取两组试样检验,\n若检验结果仍有一项不符合判定指标要求时,则判定其粘结强度\n不合格。判定指标应符合下列规定:\n1 每组试样平均粘结强度不应小于0. 6MPa 。\n2 每组允许有一个试样的粘结强度小于0. 6MPa ,但不应\n小于0. 4MPa 。",
+      "text_sha256": "456f6f50f0926d1b5f3f112128c29d49dc71371394042bd0de51cd2a0865ef70",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": [
+            37.9,
+            142.1,
+            332.1,
+            280.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "6.0.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6",
+      "heading": "现场粘贴的同类饰面砖,当一组试样均符合判定指标要",
+      "raw_text": "6.0.2 现场粘贴的同类饰面砖，当一组试样均符合判定指标要\n求时，判定其粘结强度合格；当一组试样均不符合判定指标要求\n时，判定其粘结强度不合格；当一组试样仅符合判定指标的一项\n要求时，应在该组试样原取样检验批内重新抽取两组试样检验，\n若检验结果仍有一项不符合判定指标要求时，判定其粘结强度不\n合格。判定指标应符合下列规定：\n1 每组试样平均粘结强度不应小于0.4MPa 。\n2 每组允许有一个试样的粘结强度小于0. 4MPa，但不应\n小于0. 3MPa 。",
+      "clean_text": "6.0.2 现场粘贴的同类饰面砖,当一组试样均符合判定指标要\n求时,判定其粘结强度合格;当一组试样均不符合判定指标要求\n时,判定其粘结强度不合格;当一组试样仅符合判定指标的一项\n要求时,应在该组试样原取样检验批内重新抽取两组试样检验,\n若检验结果仍有一项不符合判定指标要求时,判定其粘结强度不\n合格。判定指标应符合下列规定:\n1 每组试样平均粘结强度不应小于0.4MPa 。\n2 每组允许有一个试样的粘结强度小于0. 4MPa,但不应\n小于0. 3MPa 。",
+      "text_sha256": "86a7847ee7c12233df1d4f80414ae24f71751ef8e5d33cc348cce2ba77fdedd6",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": [
+            37.9,
+            284.9,
+            332.4,
+            421.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "A.0.1",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录A",
+      "heading": "饰面砖粘结强度试样断开状态应按表A. 0. 1-1 ~表",
+      "raw_text": "A. 0.1 饰面砖粘结强度试样断开状态应按表A. 0. 1-1 ～表\nA. 0. 1 3 确定。\n代号\n2 \n3 \n表A.0.1-1\n基体不带加强或保温现场粘贴饰面砖\n粘结强度试样断开状态\n图示\n噩1111.__一一－一一标准块\n晒？？芒雪±±±一一胶粘剂\n合\n／／饰面砖\n邱销丝丝丝丝丝马丝丝翻一一粘结层\n斗一一找平层\n基体\n留睡\n一－标准块\n甲－圈一－甲－－皿－\n一胶粘剂\n凶且Zι~ 合1ι4佳句且τ7饰面砖\n~一一粘结层\nγ历二三磊磊磊二直在层\n瞌姐\n一一标准块\n蛐腼跚跚回回回酣圄圄圆圆圆\n一胶粘剂\n防切勿级勿级级勿级饭勿w_a__ 饰面砖\n仓\n一－粘结层\n「－一一－－一一一一←气平一一找平层\n尹俨’J纠.／Y／.ν豆＇：：！Y乒乒一基体\n撞睡\n一－标准块\n圈圈圈－圃皿血跚跚囚一一胶粘剂\n~脱一饰面砖\n仓\n飞三〉粘结层\nI \n斗一一找平层\nW纠约合仍在亏7.2);专←一基体\n断开状态\n胶粘剂与饰面砖或标准块界\n面断开\n饰面砖为主断开\n饰面砖与粘结层界面为主\n断开\n粘结层为主断开\n续表A. o. 1-1 \n断开状态\n代号\n图示\n5 陆篇篇篇华华华丝丝告一饰面砖\n-\n－…E噩噩\n一一一一标准块\n幽幽噩噩噩幽隘幽幽边一胶粘剂\n合\n～』粘结层\n| \n一←一找平层\n岁；二；；;yy＿，，红比3ν化7.X乒乒一基体\n粘结层与找平层界面为主\n断开\n6 ~~篇一饰面砖\nE晒\n一标准块\n腼脚酣睡－－型唰一胶粘剂\n芒芒士芒芒二粘结层\n找平层\n？乡级马纺乡乡但仍护统一基体\n找平层为主断开\n7 \n块\n剂\n砖\n踞\n层\n丰\n》\nZ\n串\n币\n2\nH\nμ\nO\nZ\nZ\ni\nt\nA\nV\n标\n胶\n饰\n粘\n找\n基\n:\n1 \n11 \n:; \n:\n1 !: \n!: \n!; \n!: \n翩\n圈\n万\n笛\n一\n旦\n＼\n二\n!! \n!\n1 \n:\n1 !: \n回\n国\n圃\n，\n，\n2\n4\n国\n－\nT\n刘\n4\n4\n1\n:; \n:\n1 \n:; \n; \n找平层与基体界面为主断开\n8 \n？一呵，嚣甲酬世七二益恶药\n也乞乞乏主三黠\n校对于刁阿亏切~基体\n基体为主断开\n表A. 0. 1-2 \n基体带加强或保温现场粘贴饰\n面砖粘结强度试样断开状态\n代号\n图示\n断开状态\n标准块\n胶粘剂\n饰面砖\n粘结层\n加强抹面层\n保温层或低\n强度基体\n胶粘剂与饰面砖或标准\n块界面断开\n2 I \nu \nA'777、\n3 I \n/\\ \n4 I \n5 \n续表A.0.1-2\n图\n刁亏\n断开状态\n标准块\n胶粘剂\n// 饰粘面结砖\n层\n饰面砖为主断开\n加强抹面层\n保温层或低\n强度基体\n标准块\n胶粘剂\n饰面砖\nI \n饰面砖与粘结层界面为\n粘结层\n主断\n加强抹面层\n开\n保强温度基层体\n或低\n标准块\n胶粘剂\n......... \n-\n..___ 饰粘面结砖\n层\n粘结层为主断开\n加强抹面层\n贯重量在低\n标准块\n胶粘剂\n饰面砖\n粘结层与加强抹而层界\n面为主断开\n粘结层\n| \n加强抹面层为主断开\n加强抹面层\n保温层或低\n强度基本\n代号\n2 \n3 \n4 \n表A. 0.1-3 \n预制构件饰面砖粘结强度试样断开状态\n图示\n睽圈\n／／标准块\n除喇喇酬翩翩翻倒一胶粘剂\n合\n－－－－饰面砖\n!{j fλ／／jr/-;1/y ：＃－一混凝土层\n醺嚣\n／／标准块\n隐感蘸黯瀚瓣罐蹦幢鳞耀脚一胶粘剂\n，，仓~地华7饰面砖\n（／／／／.／）及／;Q铲混凝且\n标准块\n胶粘剂\n仓\n饰面砖\n多努友罗窍彷琴另一混凝土层\n标准块\n胶粘剂\n饰面砖\n混凝土层\n断开状态\n胶粘剂与饰面砖或标准块界\n面断开\n饰面砖为主断开\n饰面砖与混凝土层界面为主\n断开\n混凝土层为主断开",
+      "clean_text": "A. 0.1 饰面砖粘结强度试样断开状态应按表A. 0. 1-1 ~表\nA. 0. 1 3 确定。\n代号\n2 \n3 \n表A.0.1-1\n基体不带加强或保温现场粘贴饰面砖\n粘结强度试样断开状态\n图示\n噩1111.__一一-一一标准块\n晒??芒雪±±±一一胶粘剂\n合\n//饰面砖\n邱销丝丝丝丝丝马丝丝翻一一粘结层\n斗一一找平层\n基体\n留睡\n一-标准块\n甲-圈一-甲--皿-\n一胶粘剂\n凶且Zι~ 合1ι4佳句且τ7饰面砖\n~一一粘结层\nγ历二三磊磊磊二直在层\n瞌姐\n一一标准块\n蛐腼跚跚回回回酣圄圄圆圆圆\n一胶粘剂\n防切勿级勿级级勿级饭勿w_a__ 饰面砖\n仓\n一-粘结层\n「-一一--一一一一←气平一一找平层\n尹俨’J纠./Y/.ν豆'::!Y乒乒一基体\n撞睡\n一-标准块\n圈圈圈-圃皿血跚跚囚一一胶粘剂\n~脱一饰面砖\n仓\n飞三〉粘结层\nI \n斗一一找平层\nW纠约合仍在亏7.2);专←一基体\n断开状态\n胶粘剂与饰面砖或标准块界\n面断开\n饰面砖为主断开\n饰面砖与粘结层界面为主\n断开\n粘结层为主断开\n续表A. o. 1-1 \n断开状态\n代号\n图示\n5 陆篇篇篇华华华丝丝告一饰面砖\n-\n-...E噩噩\n一一一一标准块\n幽幽噩噩噩幽隘幽幽边一胶粘剂\n合\n~』粘结层\n| \n一←一找平层\n岁;二;;;yy_,,红比3ν化7.X乒乒一基体\n粘结层与找平层界面为主\n断开\n6 ~~篇一饰面砖\nE晒\n一标准块\n腼脚酣睡--型唰一胶粘剂\n芒芒士芒芒二粘结层\n找平层\n?乡级马纺乡乡但仍护统一基体\n找平层为主断开\n7 \n块\n剂\n砖\n踞\n层\n丰\n》\nZ\n串\n币\n2\nH\nμ\nO\nZ\nZ\ni\nt\nA\nV\n标\n胶\n饰\n粘\n找\n基\n:\n1 \n11 \n:; \n:\n1 !: \n!: \n!; \n!: \n翩\n圈\n万\n笛\n一\n旦\n\\\n二\n!! \n!\n1 \n:\n1 !: \n回\n国\n圃\n,\n,\n2\n4\n国\n-\nT\n刘\n4\n4\n1\n:; \n:\n1 \n:; \n; \n找平层与基体界面为主断开\n8 \n?一呵,嚣甲酬世七二益恶药\n也乞乞乏主三黠\n校对于刁阿亏切~基体\n基体为主断开\n表A. 0. 1-2 \n基体带加强或保温现场粘贴饰\n面砖粘结强度试样断开状态\n代号\n图示\n断开状态\n标准块\n胶粘剂\n饰面砖\n粘结层\n加强抹面层\n保温层或低\n强度基体\n胶粘剂与饰面砖或标准\n块界面断开\n2 I \nu \nA'777、\n3 I \n/\\ \n4 I \n5 \n续表A.0.1-2\n图\n刁亏\n断开状态\n标准块\n胶粘剂\n// 饰粘面结砖\n层\n饰面砖为主断开\n加强抹面层\n保温层或低\n强度基体\n标准块\n胶粘剂\n饰面砖\nI \n饰面砖与粘结层界面为\n粘结层\n主断\n加强抹面层\n开\n保强温度基层体\n或低\n标准块\n胶粘剂\n......... \n-\n..___ 饰粘面结砖\n层\n粘结层为主断开\n加强抹面层\n贯重量在低\n标准块\n胶粘剂\n饰面砖\n粘结层与加强抹而层界\n面为主断开\n粘结层\n| \n加强抹面层为主断开\n加强抹面层\n保温层或低\n强度基本\n代号\n2 \n3 \n4 \n表A. 0.1-3 \n预制构件饰面砖粘结强度试样断开状态\n图示\n睽圈\n//标准块\n除喇喇酬翩翩翻倒一胶粘剂\n合\n----饰面砖\n!{j fλ//jr/-;1/y :#-一混凝土层\n醺嚣\n//标准块\n隐感蘸黯瀚瓣罐蹦幢鳞耀脚一胶粘剂\n,,仓~地华7饰面砖\n(////./)及/;Q铲混凝且\n标准块\n胶粘剂\n仓\n饰面砖\n多努友罗窍彷琴另一混凝土层\n标准块\n胶粘剂\n饰面砖\n混凝土层\n断开状态\n胶粘剂与饰面砖或标准块界\n面断开\n饰面砖为主断开\n饰面砖与混凝土层界面为主\n断开\n混凝土层为主断开",
+      "text_sha256": "68e9774cd15497df2bbbbd23df0e1c350955263eea06e6d508f4910f0030688f",
+      "page_from": 18,
+      "page_to": 21,
+      "book_page_from": 11,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 18,
+          "bbox": [
+            46.4,
+            156.2,
+            340.6,
+            524.3
+          ]
+        },
+        {
+          "page": 19,
+          "bbox": [
+            38.6,
+            59.3,
+            329.7,
+            523.1
+          ]
+        },
+        {
+          "page": 20,
+          "bbox": [
+            46.4,
+            62.3,
+            329.9,
+            517.5
+          ]
+        },
+        {
+          "page": 21,
+          "bbox": [
+            46.5,
+            61.4,
+            334.9,
+            485.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "A.0.2",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录A",
+      "heading": "饰面砖粘结强度检测可采用表A. o. 2 的格式记录。",
+      "raw_text": "A. 0. 2 饰面砖粘结强度检测可采用表A. o. 2 的格式记录。\n表A.0.2\n饰面砖粘结强度检测记录\n委托单位\n检测日期\n工程名称\n环境温度\n仪器及编号\n标准块胶粘剂\n基体类型\n饰面砖\n饰面砖\n粘结材料\n品种及牌号\n试样\n龄期\n试样边长试样面积粘结力\n粘结强度\n断开\n试样\n备注\n编号\n(d) \n(mm) \n(mm') \n（时~）\n(MPa) \n状态\n部位\n审核：\n记录：\n检测：",
+      "clean_text": "A. 0. 2 饰面砖粘结强度检测可采用表A. o. 2 的格式记录。\n表A.0.2\n饰面砖粘结强度检测记录\n审核:\n记录:\n检测:",
+      "text_sha256": "fbbbea05f128f6339dcaf2080e10470a8da5a6c3c24c486b3eb3e77f0bd29050",
+      "page_from": 22,
+      "page_to": 22,
+      "book_page_from": 15,
+      "book_page_to": 15,
+      "page_spans": [
+        {
+          "page": 22,
+          "bbox": [
+            38.8,
+            57.0,
+            325.1,
+            367.0
+          ]
+        }
+      ],
+      "tables": [
+        "A.0.2"
+      ],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "1.0.1",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "1",
+      "heading": "本条阐明了制定本标准的目的。建筑工程饰面砖粘结",
+      "raw_text": "1. o. 1 本条阐明了制定本标准的目的。建筑工程饰面砖粘结\n强度关系到人民生命财产的安全，建筑物饰面砖因粘结强度问\n题造成脱落伤人毁物的事故时有发生。\n1997 年参照国外有关\n标准，依据国内不同气候环境条件下建筑工程饰面砖粘结强度\n的现场实测和实验室试验数据，制定了中华人民共和国行业标\n准《建筑工程饰面砖粘结强度检验标准》\nJGJ 110 →97 ，该标准\n为我国提供了统一的饰面砖粘结强度检验评定标准和检测手\n段。\n2008 年对该标准进行了修订，增加了施工前饰面砖粘结\n强度检验和施工质量过程控制，对有加强措施的加气海凝土、\n轻质砌块、轻质墙板和外墙外保温系统等基体上粘贴外墙饰面\n砖明确了粘结强度检验方法，但原标准是基于现场水泥拌砂落\n后的粘贴工艺，不能适应饰面砖粘结质量的检验和控制，有必\n要对原标准进行修订。",
+      "clean_text": "1. o. 1 本条阐明了制定本标准的目的。建筑工程饰面砖粘结\n强度关系到人民生命财产的安全,建筑物饰面砖因粘结强度问\n题造成脱落伤人毁物的事故时有发生。\n1997 年参照国外有关\n标准,依据国内不同气候环境条件下建筑工程饰面砖粘结强度\n的现场实测和实验室试验数据,制定了中华人民共和国行业标\n准《建筑工程饰面砖粘结强度检验标准》\nJGJ 110 →97 ,该标准\n为我国提供了统一的饰面砖粘结强度检验评定标准和检测手\n段。\n2008 年对该标准进行了修订,增加了施工前饰面砖粘结\n强度检验和施工质量过程控制,对有加强措施的加气海凝土、\n轻质砌块、轻质墙板和外墙外保温系统等基体上粘贴外墙饰面\n砖明确了粘结强度检验方法,但原标准是基于现场水泥拌砂落\n后的粘贴工艺,不能适应饰面砖粘结质量的检验和控制,有必\n要对原标准进行修订。",
+      "text_sha256": "a1c17f48c7da3292c412cade5a919a8c68acc37a62394877824022ee86e0266a",
+      "page_from": 28,
+      "page_to": 28,
+      "book_page_from": 1,
+      "book_page_to": 1,
+      "page_spans": [
+        {
+          "page": 28,
+          "bbox": [
+            45.4,
+            126.8,
+            340.6,
+            333.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "1.0.2",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "1",
+      "heading": "本条规定了本标准适用于建筑工程外墙饰面砖粘结强",
+      "raw_text": "1. 0. 2 本条规定了本标准适用于建筑工程外墙饰面砖粘结强\n度的检验，也就是说外墙粘贴饰面砖要严格按本标准的要求对\n饰面砖粘结强度进行检测和验证评定，保证外墙饰面砖粘结足\n够牢固，防止日晒雨淋作用下的外墙饰面砖高空脱落伤人毁\n物。内墙粘贴的饰面砖使用环境变化不大，悬空不高，通过控\n制使用合格粘结材料、规范设计施工并保证饰面砖大面不空鼓\n就可以保证粘贴工程质量，没有必要同外墙饰面砖那样破坏已\n经粘贴好的饰面砖来检验粘结强度。当设计或合同约定采用水\n泥基粘结材料满粘内墙饰面砖检测饰面砖粘结强度时，应按照\n本标准规定的检测方法进行；采用非水泥基粘结材料点粘内墙\n饰面砖的粘结力分布不均匀，粘结强度值元法确定，不可按照\n本标准规定的方法进行检测。现行行业标准《外墙饰面砖工程\n施工及验收规程》\nJG]\n126 要求外墙饰面砖粘贴只能采用水泥\n基粘结材料满粘，不存在其他粘结材料粘贴外墙饰面砖情况，\n因此，外墙饰面砖粘结强度的检验没有必要同内墙饰面砖那样\n强调采用水泥基粘结材料满粘。",
+      "clean_text": "1. 0. 2 本条规定了本标准适用于建筑工程外墙饰面砖粘结强\n度的检验,也就是说外墙粘贴饰面砖要严格按本标准的要求对\n饰面砖粘结强度进行检测和验证评定,保证外墙饰面砖粘结足\n够牢固,防止日晒雨淋作用下的外墙饰面砖高空脱落伤人毁\n物。内墙粘贴的饰面砖使用环境变化不大,悬空不高,通过控\n制使用合格粘结材料、规范设计施工并保证饰面砖大面不空鼓\n就可以保证粘贴工程质量,没有必要同外墙饰面砖那样破坏已\n经粘贴好的饰面砖来检验粘结强度。当设计或合同约定采用水\n泥基粘结材料满粘内墙饰面砖检测饰面砖粘结强度时,应按照\n本标准规定的检测方法进行;采用非水泥基粘结材料点粘内墙\n饰面砖的粘结力分布不均匀,粘结强度值元法确定,不可按照\n本标准规定的方法进行检测。现行行业标准《外墙饰面砖工程\n施工及验收规程》\nJG]\n126 要求外墙饰面砖粘贴只能采用水泥\n基粘结材料满粘,不存在其他粘结材料粘贴外墙饰面砖情况,\n因此,外墙饰面砖粘结强度的检验没有必要同内墙饰面砖那样\n强调采用水泥基粘结材料满粘。",
+      "text_sha256": "c848b8b13c596d95e02e568a256b0ddf705bd9ed841b6a8518f328d8d3c061ea",
+      "page_from": 28,
+      "page_to": 29,
+      "book_page_from": 1,
+      "book_page_to": 23,
+      "page_spans": [
+        {
+          "page": 28,
+          "bbox": [
+            44.9,
+            336.0,
+            340.6,
+            522.2
+          ]
+        },
+        {
+          "page": 29,
+          "bbox": [
+            37.2,
+            52.5,
+            331.2,
+            110.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "2.0.1",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "2",
+      "heading": "考虑到工程上常用的饰面砖规格尺寸,检验到边角薄弱",
+      "raw_text": "2. o. 1 考虑到工程上常用的饰面砖规格尺寸，检验到边角薄弱\n部位，仪器的轻便性和标准规定的仪器量程范围，避免大小不同\n尺寸的标准块检测出不同结果引起争议，在保证相对准确的基础\n上，规定了两种规格的标准块。\n95mm × 45mm 标准块适用于边\n长大于50mm 的饰面砖试样，\n40mm × 40mm 标准块适用于边长\n不大于50mm 的陶瓷锦砖试样。\n2.0.5 、",
+      "clean_text": "2. o. 1 考虑到工程上常用的饰面砖规格尺寸,检验到边角薄弱\n部位,仪器的轻便性和标准规定的仪器量程范围,避免大小不同\n尺寸的标准块检测出不同结果引起争议,在保证相对准确的基础\n上,规定了两种规格的标准块。\n95mm × 45mm 标准块适用于边\n长大于50mm 的饰面砖试样,\n40mm × 40mm 标准块适用于边长\n不大于50mm 的陶瓷锦砖试样。\n2.0.5 、",
+      "text_sha256": "7dd0b6264beaa997b44b1fad7daebd87e085aad32ef479ed66c937637463fe00",
+      "page_from": 30,
+      "page_to": 30,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 30,
+          "bbox": [
+            45.1,
+            123.5,
+            340.3,
+            235.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "2.0.6",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "2",
+      "heading": "外墙外保温系统的抹面层以内相当于带保温并进",
+      "raw_text": "2. o. 6 外墙外保温系统的抹面层以内相当于带保温并进\n行加强处理的基体，整体按基体对待，混凝土墙基体上直接粘贴\n饰面暗没有找平层，没有找平层的粘结力和粘结强度则不考虑找\n平层。",
+      "clean_text": "2. o. 6 外墙外保温系统的抹面层以内相当于带保温并进\n行加强处理的基体,整体按基体对待,混凝土墙基体上直接粘贴\n饰面暗没有找平层,没有找平层的粘结力和粘结强度则不考虑找\n平层。",
+      "text_sha256": "aa7ffe3606f2d71b8c898c56054fe7225886df44e9808db62f963a8dd1111993",
+      "page_from": 30,
+      "page_to": 30,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 30,
+          "bbox": [
+            45.1,
+            217.9,
+            340.6,
+            283.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "3.0.2",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "随着国家鼓励的工厂化生产现场装配式建筑的发展,带",
+      "raw_text": "3.0.2 随着国家鼓励的工厂化生产现场装配式建筑的发展，带\n饰面砖的墙板等预制构件将越来越多的用于工程，由于带饰面砖\n的预制构件安装后不再进行饰面砖粘结强度检验，为了避免出现\n饰面砖粘结不牢的问题，对进入施工现场后的带饰面砖的预制构\n件进行饰面砖粘结强度复验很有必要。",
+      "clean_text": "3.0.2 随着国家鼓励的工厂化生产现场装配式建筑的发展,带\n饰面砖的墙板等预制构件将越来越多的用于工程,由于带饰面砖\n的预制构件安装后不再进行饰面砖粘结强度检验,为了避免出现\n饰面砖粘结不牢的问题,对进入施工现场后的带饰面砖的预制构\n件进行饰面砖粘结强度复验很有必要。",
+      "text_sha256": "f16bcb71d640a1ee15dd0d1aed43e2c6ad24d429a9b679d6c9cf31965c54e1d2",
+      "page_from": 31,
+      "page_to": 31,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 31,
+          "bbox": [
+            33.2,
+            130.6,
+            328.4,
+            206.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "3.0.4",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "为了避免大面积粘贴外墙饰面砖后出现饰面砖粘结强度",
+      "raw_text": "3.0.4 为了避免大面积粘贴外墙饰面砖后出现饰面砖粘结强度\n不达标造成的严重损失，本条规定现场粘贴外墙饰面砖施工前，\n在每种类型的基体上各粘贴饰面砖制作样板，对饰面砖粘结强度\n进行检验，采用饰面砖粘结强度合格后的饰面砖、粘结材料和施\n工工艺，目的是防患于未然。",
+      "clean_text": "3.0.4 为了避免大面积粘贴外墙饰面砖后出现饰面砖粘结强度\n不达标造成的严重损失,本条规定现场粘贴外墙饰面砖施工前,\n在每种类型的基体上各粘贴饰面砖制作样板,对饰面砖粘结强度\n进行检验,采用饰面砖粘结强度合格后的饰面砖、粘结材料和施\n工工艺,目的是防患于未然。",
+      "text_sha256": "191cf83dbd8f9a84108ce61e2361c477f2a0a00208e7b516e35a54731537a2e5",
+      "page_from": 31,
+      "page_to": 31,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 31,
+          "bbox": [
+            33.2,
+            209.1,
+            328.4,
+            285.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "3.0.5",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "根据饰面砖工程的特点,在施工前制作的样板饰面砖粘",
+      "raw_text": "3. o. 5 根据饰面砖工程的特点，在施工前制作的样板饰面砖粘\n结强度合格的基础上，为了督促施工单位严格施工，保证完工的\n饰面砖安全可靠，加上大量在外墙外保温系统上粘贴外墙饰面砖\n的粘结质量受施工影响较大，有必要对外墙饰面砖粘结强度进行\n检验，约束施工行为。为了解决施工脚手架拆除后不能到有代表\n性的部位检验外墙饰面砖粘结强度的难题，施工过程中发现问题\n便于及时处理，不再要求工程完工以后才能进行外墙饰面砖粘结\n强度检验，现场粘贴一部分外墙饰面西后就可以进行外墙饰面砖\n粘结强度检验，保证检验批、检验数量和位置符合标准要求\n就行。",
+      "clean_text": "3. o. 5 根据饰面砖工程的特点,在施工前制作的样板饰面砖粘\n结强度合格的基础上,为了督促施工单位严格施工,保证完工的\n饰面砖安全可靠,加上大量在外墙外保温系统上粘贴外墙饰面砖\n的粘结质量受施工影响较大,有必要对外墙饰面砖粘结强度进行\n检验,约束施工行为。为了解决施工脚手架拆除后不能到有代表\n性的部位检验外墙饰面砖粘结强度的难题,施工过程中发现问题\n便于及时处理,不再要求工程完工以后才能进行外墙饰面砖粘结\n强度检验,现场粘贴一部分外墙饰面西后就可以进行外墙饰面砖\n粘结强度检验,保证检验批、检验数量和位置符合标准要求\n就行。",
+      "text_sha256": "6f2feb7a59d4a9ebd9d973bbdf209dae0e1ec91125d1e22c75582e03df1f971d",
+      "page_from": 31,
+      "page_to": 31,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 31,
+          "bbox": [
+            33.0,
+            283.1,
+            328.6,
+            442.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "3.0.6",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "由于不再要求工程完工以后才能进行外墙饰面砖粘结强",
+      "raw_text": "3. o. 6 由于不再要求工程完工以后才能进行外墙饰面砖粘结强\n度检验，现场粘贴一部分外墙饰面砖后施工脚手架拆除前就可以\n进行外墙饰面砖粘结强度检验，为加强施工过程中饰面砖粘结强\n度检验创造了条件，结合每连续三个楼层取不少于一组试样的要\n求，现场粘贴饰面砖粘结强度检验批调整为以每500m2 同类基体\n饰面砖为一个检验批，不足500m2 也为一个检验批，每批取不少\n于一组试样，每组3 个试样，每连续三个楼层取不少于一组试\n样，取样宜均匀分布。",
+      "clean_text": "3. o. 6 由于不再要求工程完工以后才能进行外墙饰面砖粘结强\n度检验,现场粘贴一部分外墙饰面砖后施工脚手架拆除前就可以\n进行外墙饰面砖粘结强度检验,为加强施工过程中饰面砖粘结强\n度检验创造了条件,结合每连续三个楼层取不少于一组试样的要\n求,现场粘贴饰面砖粘结强度检验批调整为以每500m2 同类基体\n饰面砖为一个检验批,不足500m2 也为一个检验批,每批取不少\n于一组试样,每组3 个试样,每连续三个楼层取不少于一组试\n样,取样宜均匀分布。",
+      "text_sha256": "4e5bf4e245fd5a1a5f9393b14433b1376421d2fc31346614478347ef80bbd314",
+      "page_from": 31,
+      "page_to": 32,
+      "book_page_from": 3,
+      "book_page_to": 26,
+      "page_spans": [
+        {
+          "page": 31,
+          "bbox": [
+            33.0,
+            440.5,
+            329.1,
+            521.3
+          ]
+        },
+        {
+          "page": 32,
+          "bbox": [
+            48.8,
+            55.4,
+            342.3,
+            98.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "3.0.7",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "3",
+      "heading": "原标准是以现场水泥拌砂作为饰面砖粘结材料确定的粘",
+      "raw_text": "3.0.7 原标准是以现场水泥拌砂作为饰面砖粘结材料确定的粘\n结强度检验时间，现场水泥拌砂既不环保，质量也达不到现行行\n业标准《陶瓷砖胶粘剂》JC/T 547 的要求，现行行业标准《外\n墙饰面砖工程施工及验收规程》JGJ\n126 已经要求外墙饰面砖粘\n贴应采用水泥基粘结材料，其性能应符合现行行业标准《陶瓷砖\n胶粘剂》JC/T 547 的规定。故本次修订调整为以符合标准的成\n品水泥基粘结材料为基准。考虑到希望脚手架拆除前尽快进行外\n墙饰面砖粘结强度检验的要求，通过实验室和室外试验验证在\n20℃以上普通型瓷砖胶粘贴饰面砖龄期3d 时已经能达到标准要\n求的粘结强度0.4MPa;\n5 ℃～10℃粘贴饰面砖龄期7d 时能达到\n标准要求的粘结强度0. 4MPa ，采用耐低温的瓷砖胶粘贴饰面砖\n龄期3d 时能达到标准要求的粘结强度0.4MPa 。因此，可以在\n施工前样板测定饰面砖粘结强度达到合格的龄期时间进行饰面砖\n粘结强度检验，也可按照资砖胶使用说明书的规定时间进行饰面\n砖粘结强度检验，龄期28d 以内达不到标准或有争议时，以龄期\n达到28d～60d 内建设单位为主约定时间检验的粘结强度为准。\n行业标准《外墙饰面砖工程施工及验收规程》\nJGJ\n126 一2015 规\n定外墙饰面砖粘贴不得采用有机物作为主要枯结材料，故本标准\n不考虑这类粘结材料。",
+      "clean_text": "3.0.7 原标准是以现场水泥拌砂作为饰面砖粘结材料确定的粘\n结强度检验时间,现场水泥拌砂既不环保,质量也达不到现行行\n业标准《陶瓷砖胶粘剂》JC/T 547 的要求,现行行业标准《外\n墙饰面砖工程施工及验收规程》JGJ\n126 已经要求外墙饰面砖粘\n贴应采用水泥基粘结材料,其性能应符合现行行业标准《陶瓷砖\n胶粘剂》JC/T 547 的规定。故本次修订调整为以符合标准的成\n品水泥基粘结材料为基准。考虑到希望脚手架拆除前尽快进行外\n墙饰面砖粘结强度检验的要求,通过实验室和室外试验验证在\n20°C以上普通型瓷砖胶粘贴饰面砖龄期3d 时已经能达到标准要\n求的粘结强度0.4MPa;\n5 °C~10°C粘贴饰面砖龄期7d 时能达到\n标准要求的粘结强度0. 4MPa ,采用耐低温的瓷砖胶粘贴饰面砖\n龄期3d 时能达到标准要求的粘结强度0.4MPa 。因此,可以在\n施工前样板测定饰面砖粘结强度达到合格的龄期时间进行饰面砖\n粘结强度检验,也可按照资砖胶使用说明书的规定时间进行饰面\n砖粘结强度检验,龄期28d 以内达不到标准或有争议时,以龄期\n达到28d~60d 内建设单位为主约定时间检验的粘结强度为准。\n行业标准《外墙饰面砖工程施工及验收规程》\nJGJ\n126 一2015 规\n定外墙饰面砖粘贴不得采用有机物作为主要枯结材料,故本标准\n不考虑这类粘结材料。",
+      "text_sha256": "8ad9e0770c6ac06aa7e370cf1111db87e79b688f770b2ab45627d0af04f02d2b",
+      "page_from": 32,
+      "page_to": 32,
+      "book_page_from": 26,
+      "book_page_to": 26,
+      "page_spans": [
+        {
+          "page": 32,
+          "bbox": [
+            48.5,
+            102.4,
+            343.0,
+            396.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.0.1",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "本条规定了一般情况下所采用的仪器、工具、材料及其",
+      "raw_text": "4. 0. 1 本条规定了一般情况下所采用的仪器、工具、材料及其\n应满足的要求。测量试样每对切割边的距离用分度值为lmm 的\n钢直尺即可，没必要用不易操作的游标卡尺。标准块胶粘剂不再\n限定用环氧系胶粘剂，其他快速固化胶粘剂如双组分改性丙烯酸\n醋胶也可用，但粘结强度宜大于3.0MPa 。",
+      "clean_text": "4. 0. 1 本条规定了一般情况下所采用的仪器、工具、材料及其\n应满足的要求。测量试样每对切割边的距离用分度值为lmm 的\n钢直尺即可,没必要用不易操作的游标卡尺。标准块胶粘剂不再\n限定用环氧系胶粘剂,其他快速固化胶粘剂如双组分改性丙烯酸\n醋胶也可用,但粘结强度宜大于3.0MPa 。",
+      "text_sha256": "80b365107ace92caf8cc60cf42e1fdbe0490d9f17a85c4c22073ec401bd469e2",
+      "page_from": 33,
+      "page_to": 33,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 33,
+          "bbox": [
+            34.8,
+            131.7,
+            328.8,
+            207.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.0.2",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "加气混凝土、轻质砌块和轻质墙板等基体强度较低,如",
+      "raw_text": "4.0.2 加气混凝土、轻质砌块和轻质墙板等基体强度较低，如\n果要粘贴外墙饰面砖，必须进行可靠的加强处理，断缝时至少切\n割至验收合格的加强层表面，可以切人加强层表面内约Zmm,\n但不能切断加强网。普通的粘贴法外墙外保温系统不应粘贴外墙\n饰面砖，只有在保温层密度、与墙体粘结面积、加强处理措施和\n饰面砖粘结等符合国家和地方标准有关外墙外保温系统粘贴外墙\n饰面砖的要求，并有隐蔽工程验收合格证明的前提下，断缝时才\n可切割至保温系统抹面层表面。行业标准《胶粉聚苯颗粒外墙外\n保温系统材料》JG/T 158 \n2013 等已经有外墙外保温粘贴饰面\n砖要求。\n饰面砖直接和1昆凝土→体浇筑反打而成的带饰面砖预制构件\n断缝应从饰面砖表面至少切割至与砖底凸出的面齐平，深度应一\n致，可以多切约Zmm 。\n试样切割长度和宽度尽可能与标准块相同．其中有两道相邻\n切割线应沿饰面砖边缝切割，要包含可能缺少粘结材料的两条相\n邻饰面砖边缝。",
+      "clean_text": "4.0.2 加气混凝土、轻质砌块和轻质墙板等基体强度较低,如\n果要粘贴外墙饰面砖,必须进行可靠的加强处理,断缝时至少切\n割至验收合格的加强层表面,可以切人加强层表面内约Zmm,\n但不能切断加强网。普通的粘贴法外墙外保温系统不应粘贴外墙\n饰面砖,只有在保温层密度、与墙体粘结面积、加强处理措施和\n饰面砖粘结等符合国家和地方标准有关外墙外保温系统粘贴外墙\n饰面砖的要求,并有隐蔽工程验收合格证明的前提下,断缝时才\n可切割至保温系统抹面层表面。行业标准《胶粉聚苯颗粒外墙外\n保温系统材料》JG/T 158 \n2013 等已经有外墙外保温粘贴饰面\n砖要求。\n饰面砖直接和1昆凝土→体浇筑反打而成的带饰面砖预制构件\n断缝应从饰面砖表面至少切割至与砖底凸出的面齐平,深度应一\n致,可以多切约Zmm 。\n试样切割长度和宽度尽可能与标准块相同.其中有两道相邻\n切割线应沿饰面砖边缝切割,要包含可能缺少粘结材料的两条相\n邻饰面砖边缝。",
+      "text_sha256": "00bc88f0a8a9af2861e30bf8e279d2b48139eeb0b26b297bb47a4279e1b1a827",
+      "page_from": 33,
+      "page_to": 33,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 33,
+          "bbox": [
+            34.6,
+            211.9,
+            329.1,
+            459.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.0.3",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "表面不平整的饰面砖可先用胶粘剂补平表面后,再用胶",
+      "raw_text": "4.0.3 表面不平整的饰面砖可先用胶粘剂补平表面后，再用胶\n粘剂胶粘标准块，也可用合适的厚涂层胶粘剂直接胶粘标准块，\n打磨表面不平整的饰面砖不可取。",
+      "clean_text": "4.0.3 表面不平整的饰面砖可先用胶粘剂补平表面后,再用胶\n粘剂胶粘标准块,也可用合适的厚涂层胶粘剂直接胶粘标准块,\n打磨表面不平整的饰面砖不可取。",
+      "text_sha256": "d2d1f929c42d526ee871ed979b0691d29f37fe8ad9942f7c175e29d5f089aef1",
+      "page_from": 33,
+      "page_to": 33,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 33,
+          "bbox": [
+            34.6,
+            463.9,
+            329.3,
+            506.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.0.5",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "试样面积取断缝所包围的区域面积,试样边长取试样每",
+      "raw_text": "4.0.5 试样面积取断缝所包围的区域面积，试样边长取试样每\n对切割边的中部距离，测量精确到lrnrn，直线切割边的中部测\n得的长度值一般接近两端和中部三个测量值的平均值。陶瓷锦砖\n试样包含陶瓷锦砖之间的灰缝时，试样中的灰缝视作陶瓷锦砖的\n一部分。当检测结果为本标准表A. o. 1-1 ～表A. o. 1 3 中代号1\n或代号2 试样断开状态，粘结强度不小于标准平均值且断缝符合\n要求时，检测结果取断开时的检测值，能表明该试样粘结强度符\n合标准要求。当饰面砖以里的粘结层等粘结强度很高时，按原标\n准重新选点检测会持续出现粘结剂与饰由砖或标准块界面断开的\n代号1 断开状态或饰面砖为主断开的代号2 断开状态，设法选点\n检测出代号1 或代号2 以外的断开状态难实现也没有必要。故只\n要求当检测结果为本标准表A. 0. 1 -\n1 ～表A. 0. 1-3 中代号1 或\n代号2 试样断开状态且粘结强度小于标准平均值要求时，才分析\n原因，采取对光滑饰面砖试样表面切浅道等增强胶粘剂粘结的措\n施，并重新选点检测。当基体以外的各层粘结强度都很高时，出\n现本标准表A. 0. 1-1 代号8 试样断开状态即基体为主断开是正常\n现象，基体断开时的检测值也作为粘结强度是否合格的结果。",
+      "clean_text": "4.0.5 试样面积取断缝所包围的区域面积,试样边长取试样每\n对切割边的中部距离,测量精确到lrnrn,直线切割边的中部测\n得的长度值一般接近两端和中部三个测量值的平均值。陶瓷锦砖\n试样包含陶瓷锦砖之间的灰缝时,试样中的灰缝视作陶瓷锦砖的\n一部分。当检测结果为本标准表A. o. 1-1 ~表A. o. 1 3 中代号1\n或代号2 试样断开状态,粘结强度不小于标准平均值且断缝符合\n要求时,检测结果取断开时的检测值,能表明该试样粘结强度符\n合标准要求。当饰面砖以里的粘结层等粘结强度很高时,按原标\n准重新选点检测会持续出现粘结剂与饰由砖或标准块界面断开的\n代号1 断开状态或饰面砖为主断开的代号2 断开状态,设法选点\n检测出代号1 或代号2 以外的断开状态难实现也没有必要。故只\n要求当检测结果为本标准表A. 0. 1 -\n1 ~表A. 0. 1-3 中代号1 或\n代号2 试样断开状态且粘结强度小于标准平均值要求时,才分析\n原因,采取对光滑饰面砖试样表面切浅道等增强胶粘剂粘结的措\n施,并重新选点检测。当基体以外的各层粘结强度都很高时,出\n现本标准表A. 0. 1-1 代号8 试样断开状态即基体为主断开是正常\n现象,基体断开时的检测值也作为粘结强度是否合格的结果。",
+      "text_sha256": "e7674d061454548c96551b1882ce6e3500ec3228c73c6aee2af0242eecf4e17b",
+      "page_from": 33,
+      "page_to": 34,
+      "book_page_from": 4,
+      "book_page_to": 28,
+      "page_spans": [
+        {
+          "page": 33,
+          "bbox": [
+            34.8,
+            511.0,
+            329.3,
+            521.8
+          ]
+        },
+        {
+          "page": 34,
+          "bbox": [
+            49.5,
+            55.9,
+            345.6,
+            302.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "5.0.2",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "5",
+      "heading": "单个试样粘结强度和每组试样平均粘结强度都精",
+      "raw_text": "5. o. 2 单个试样粘结强度和每组试样平均粘结强度都精\n确到O. lMPa ，与粘结强度检验评定→致。公式中的字母也调整\n成前后一致。",
+      "clean_text": "5. o. 2 单个试样粘结强度和每组试样平均粘结强度都精\n确到O. lMPa ,与粘结强度检验评定→致。公式中的字母也调整\n成前后一致。",
+      "text_sha256": "e8e916387f4f83714a1ccf64b296f31062e1f275546ccfc033367ca844af44b2",
+      "page_from": 35,
+      "page_to": 35,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 35,
+          "bbox": [
+            42.2,
+            133.4,
+            336.9,
+            182.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "6.0.2",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "6",
+      "heading": "外墙饰面砖粘结强度指标值的确定依据:",
+      "raw_text": "6.0.2 外墙饰面砖粘结强度指标值的确定依据：\n1 根据在北京、哈尔滨、珠海、河南等地不同气候条件下\n对不同工程的实测和实验室的验证，从以下几方面考虑：\n1 ）气候的特征。具体做法是分别选哈尔滨、北京、珠海、\n河南四省市做试样实测统计分析，使之满足现行国家\n标准《建筑气候区划标准》\nGB\n50178 的气候特征\n要求。\n2）工程现场和实验室两类试样的统计分析，分别求出饰\n面砖脱落的临界值，及未脱落的指标值，并确定其\n概率。\n3）对饰面砖进行力学计算，考虑面砖的吸水率、温度变\n形、风压的正负作用，并按设计周期50 年计算，确定\n其指标值。\n4）急冷急热、耐候、台风作用的饰面砖强度指标确定。\n5）国内有关单位对外墙外保温系统粘贴饰面砖的实验\n结果。\n综合上述因素，确定标准指标值。\n2 参照了日本《建筑工事共通仕样书》的第11. 2. 1 条和第\n11. 2. 7 条及《建筑工事施工监理指针》第\n11. 5. 2 条中（a ）和\n(b）款的粘结强度指标值。",
+      "clean_text": "6.0.2 外墙饰面砖粘结强度指标值的确定依据:\n1 根据在北京、哈尔滨、珠海、河南等地不同气候条件下\n对不同工程的实测和实验室的验证,从以下几方面考虑:\n1 )气候的特征。具体做法是分别选哈尔滨、北京、珠海、\n河南四省市做试样实测统计分析,使之满足现行国家\n标准《建筑气候区划标准》\nGB\n50178 的气候特征\n要求。\n2)工程现场和实验室两类试样的统计分析,分别求出饰\n面砖脱落的临界值,及未脱落的指标值,并确定其\n概率。\n3)对饰面砖进行力学计算,考虑面砖的吸水率、温度变\n形、风压的正负作用,并按设计周期50 年计算,确定\n其指标值。\n4)急冷急热、耐候、台风作用的饰面砖强度指标确定。\n5)国内有关单位对外墙外保温系统粘贴饰面砖的实验\n结果。\n综合上述因素,确定标准指标值。\n2 参照了日本《建筑工事共通仕样书》的第11. 2. 1 条和第\n11. 2. 7 条及《建筑工事施工监理指针》第\n11. 5. 2 条中(a )和\n(b)款的粘结强度指标值。",
+      "text_sha256": "3ad5402ab26e54f373a54a19ddc19224011181ca9982e1f4964a66a63fb558aa",
+      "page_from": 36,
+      "page_to": 36,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 36,
+          "bbox": [
+            40.4,
+            137.0,
+            335.5,
+            449.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "A.0.1",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "附录A",
+      "heading": "本标准表A. 0. 1 1 ~表A.0.1-3 中饰面砖粘结强度i式样",
+      "raw_text": "A. 0.1 本标准表A. 0. 1 1 ～表A.0.1-3 中饰面砖粘结强度i式样\n断开状态所称“……为主断开”，是指试样该种断开形式的断面\n面积占试样面积的50% 以上。",
+      "clean_text": "A. 0.1 本标准表A. 0. 1 1 ~表A.0.1-3 中饰面砖粘结强度i式样\n断开状态所称“......为主断开”,是指试样该种断开形式的断面\n面积占试样面积的50% 以上。",
+      "text_sha256": "602f5c1eedd8506889db53c12ddceb9770e99ec7dc6937ab8c52c13c5f08ab0d",
+      "page_from": 37,
+      "page_to": 37,
+      "book_page_from": 31,
+      "book_page_to": 31,
+      "page_spans": [
+        {
+          "page": 37,
+          "bbox": [
+            41.9,
+            151.6,
+            335.9,
+            196.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "A.0.2",
+      "part": "条文说明",
+      "synthetic_id": false,
+      "parent_id": "附录A",
+      "heading": "本标准表A. o. 2 饰面砖粘结强度检测记录可根据当地实",
+      "raw_text": "A.0.2 本标准表A. o. 2 饰面砖粘结强度检测记录可根据当地实\n际情况，增加记录项目，调整记录格式。表中的断开状态对分析\n饰面砖粘结强度不合格的原因很重要。",
+      "clean_text": "A.0.2 本标准表A. o. 2 饰面砖粘结强度检测记录可根据当地实\n际情况,增加记录项目,调整记录格式。表中的断开状态对分析\n饰面砖粘结强度不合格的原因很重要。",
+      "text_sha256": "74a7e9da68297ad696c7f3e6a8efbcd961f4285e1605ae4d9467e5ffcdf854e1",
+      "page_from": 37,
+      "page_to": 37,
+      "book_page_from": 31,
+      "book_page_to": 31,
+      "page_spans": [
+        {
+          "page": 37,
+          "bbox": [
+            41.9,
+            195.2,
+            336.2,
+            243.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    }
+  ],
+  "tables": [
+    {
+      "table_no": "A.0.2",
+      "title": "饰面砖粘结强度检测记录",
+      "parent_clause_no": "A.0.2",
+      "part": "附录",
+      "page_from": 22,
+      "page_to": 22,
+      "headers": [
+        [
+          "委托单位",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "检测日期",
+          "",
+          ""
+        ],
+        [
+          "工程名称",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "环境温度",
+          "",
+          ""
+        ]
+      ],
+      "rows_json": [
+        [
+          "仪器及编号",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "标准块胶粘剂",
+          "",
+          ""
+        ],
+        [
+          "基体类型",
+          "",
+          "",
+          "饰面砖 粘结材料",
+          "",
+          "",
+          "饰面砖 品种及牌号",
+          "",
+          ""
+        ],
+        [
+          "试样 编号",
+          "龄期 (d)",
+          "试样边长 (mm)",
+          "试样面积 (mm')",
+          "粘结力 （时~）",
+          "粘结强度 (MPa)",
+          "断开 状态",
+          "试样 部位",
+          "备注"
+        ]
+      ],
+      "markdown": "| 委托单位 |  |  |  |  |  | 检测日期 |  |  |\n| 工程名称 |  |  |  |  |  | 环境温度 |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 仪器及编号 |  |  |  |  |  | 标准块胶粘剂 |  |  |\n| 基体类型 |  |  | 饰面砖 粘结材料 |  |  | 饰面砖 品种及牌号 |  |  |\n| 试样 编号 | 龄期 (d) | 试样边长 (mm) | 试样面积 (mm') | 粘结力 （时~） | 粘结强度 (MPa) | 断开 状态 | 试样 部位 | 备注 |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        37.7,
+        97.2,
+        334.9,
+        353.3
+      ],
+      "page_bboxes": {
+        "22": [
+          37.7,
+          97.2,
+          334.9,
+          353.3
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 9,
+      "has_note_marker": false
+    }
+  ],
+  "terms": [],
+  "referenced_standards": [
+    {
+      "code": "JGJ 110-2008",
+      "name": "建 筑工程饰面砖粘结强度检验标准",
+      "first_page": 3
+    }
+  ],
+  "formulas": [
+    {
+      "clause_no": "5.0.1",
+      "part": "正文",
+      "raw_text": "R;=去× 103",
+      "latex_candidate": "R;=去\\times  103",
+      "page": 16,
+      "bbox": [
+        161.7,
+        159.3,
+        226.7,
+        176.4
+      ]
+    }
+  ],
+  "toc": {
+    "pages": [
+      6,
+      7
+    ],
+    "entries": [
+      {
+        "level": "chapter",
+        "id": "1",
+        "title": "总则",
+        "book_page": null,
+        "physical_page": 6
+      },
+      {
+        "level": "chapter",
+        "id": "2",
+        "title": "术语",
+        "book_page": 2,
+        "physical_page": 6
+      },
+      {
+        "level": "chapter",
+        "id": "3",
+        "title": "基本规定",
+        "book_page": null,
+        "physical_page": 6
+      },
+      {
+        "level": "chapter",
+        "id": "4",
+        "title": "检验方法",
+        "book_page": null,
+        "physical_page": 6
+      },
+      {
+        "level": "chapter",
+        "id": "5",
+        "title": "粘结强度计算",
+        "book_page": null,
+        "physical_page": 6
+      },
+      {
+        "level": "chapter",
+        "id": "6",
+        "title": "粘结强度检验评定",
+        "book_page": 10,
+        "physical_page": 6
+      },
+      {
+        "level": "appendix",
+        "id": "A",
+        "title": "饰面砖粘结强度试样断开状态和检测记录",
+        "book_page": 11,
+        "physical_page": 6
+      }
+    ]
+  },
+  "preamble": [
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "断开状态和检测记录"
+    },
+    {
+      "part": "条文说明",
+      "page": 35,
+      "text": "5. o. 1 、"
+    },
+    {
+      "part": "条文说明",
+      "page": 37,
+      "text": "状态和检测记录"
+    }
+  ],
+  "partial_revision": null
+}

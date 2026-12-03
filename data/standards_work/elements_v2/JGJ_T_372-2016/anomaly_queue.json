@@ -1,0 +1,543 @@
+{
+  "edition_id": "JGJ/T 372-2016",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "2.1.1 → 2.1.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "2.1.3",
+      "page": 65,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.3.3 → 4.3.5 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "4.3.5",
+      "page": 77,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.5.3 → 4.5.5 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "4.5.5",
+      "page": 77,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.4.1 → 6.4.4 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "6.4.4",
+      "page": 88,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.4.4 → 6.4.6 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "6.4.6",
+      "page": 88,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.1.3 → 7.1.5 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "7.1.5",
+      "page": 89,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.2.1 → 7.2.4 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "7.2.4",
+      "page": 90,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.4.2 → 7.4.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "7.4.4",
+      "page": 92,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.5.4 → 7.5.6 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "7.5.6",
+      "page": 94,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "8.1.2 → 8.1.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "8.1.4",
+      "page": 96,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "8.1.5 → 8.1.7 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "8.1.7",
+      "page": 96,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "8.2.2 → 8.2.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "8.2.4",
+      "page": 96,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "正文",
+      "clause_no": "6.4.1",
+      "page": 28,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "第 64 页疑似污染条号：1. o. 2",
+      "part": "",
+      "clause_no": "",
+      "page": 64,
+      "suggested_action": "对照原页确认条号，保留原文并登记差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "1.0.2 条号原文存在污染写法「1. o. 2」，已正确切分",
+      "part": "条文说明",
+      "clause_no": "1.0.2",
+      "page": 64,
+      "suggested_action": "对照原页确认条号，保留原文并登记差异",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "条文说明",
+      "clause_no": "1.0.2",
+      "page": 64,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "7.2.5 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "7.2.5",
+      "page": 31,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "7.5.1 文本层存在 OCR 污染字符：~、~",
+      "part": "正文",
+      "clause_no": "7.5.1",
+      "page": 34,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "A.0.2 文本层存在 OCR 污染字符：~",
+      "part": "附录",
+      "clause_no": "A.0.2",
+      "page": 43,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "D.0.5 文本层存在 OCR 污染字符：~",
+      "part": "附录",
+      "clause_no": "D.0.5",
+      "page": 49,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "E.0.4 文本层存在 OCR 污染字符：士",
+      "part": "附录",
+      "clause_no": "E.0.4",
+      "page": 51,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "G.0.1 文本层存在 OCR 污染字符：~",
+      "part": "附录",
+      "clause_no": "G.0.1",
+      "page": 56,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "表 8 文本层存在 OCR 污染字符：士、士",
+      "part": "条文说明",
+      "clause_no": "",
+      "page": 82,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "4.1.3 正文行首出现独立条号「5.2.3」，疑似吞条",
+      "part": "正文",
+      "clause_no": "4.1.3",
+      "page": 18,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "7.2.1 正文行首出现独立条号「7.2.2」，疑似吞条",
+      "part": "条文说明",
+      "clause_no": "7.2.1",
+      "page": 89,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "7.2.1 正文行首出现独立条号「7.2.3」，疑似吞条",
+      "part": "条文说明",
+      "clause_no": "7.2.1",
+      "page": 89,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表3.2.3」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "3.2.3",
+      "page": 15,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表4.1. 2」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "4.1.2",
+      "page": 18,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5. 2. 4-1」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.4",
+      "page": 23,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5. 2. 4-2」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.4",
+      "page": 23,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.1.3」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.1.3",
+      "page": 25,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6. 3.1-2 速凝剂强度影晌系数kz 取值」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.1",
+      "page": 27,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.3.6」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.6",
+      "page": 27,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表7.4.6」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.4.6",
+      "page": 34,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表7. s. 2-2」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.5.2",
+      "page": 35,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表10」未找到对应表格对象",
+      "part": "条文说明",
+      "clause_no": "6.1.2",
+      "page": 83,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 3.2.2-1 无数据行",
+      "part": "正文",
+      "clause_no": "",
+      "page": 15,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 3.2.3 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 16,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 10 缺少表题",
+      "part": "条文说明",
+      "clause_no": "",
+      "page": 84,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 5 标题不一致：目录「喷射混凝土性能」/ 正文「喷射混凝土最小粘结强度应符合本规程第」",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 4.3 标题不一致：目录「边坡工程喷射混凝土设计 _」/ 正文「边坡工程喷射混凝土设计」",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 4.5 标题不一致：目录「加固工程喷射棍凝土设计」/ 正文「加固工程喷射混凝土设计」",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 6.5 标题不一致：目录「高强喷射、混凝土」/ 正文「高强喷射混凝土」",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "appendix E 标题不一致：目录「喷射混凝士抗弯强度和残余抗弯强度等级试验」/ 正文「喷射混凝土抗弯强度和」",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 9 标题不一致：目录「质量检验与验收 m」/ 正文「质量检验与验收」",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 7.4 标题不一致：目录「喷射捏凝土的制备与运输」/ 正文「喷射混凝土的制备与运输」",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 3.2.2：按续行并入原条（第 15 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "3.2.2",
+      "page": 15,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "附录重复条号 D.0.2：按续行并入原条（第 48 页起），未新建条文",
+      "part": "附录",
+      "clause_no": "D.0.2",
+      "page": 48,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "附录重复条号 F.0.2：按续行并入原条（第 53 页起），未新建条文",
+      "part": "附录",
+      "clause_no": "F.0.2",
+      "page": 53,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "info",
+      "detail": "第 59 页为文本层 + OCR 混合来源",
+      "part": "",
+      "clause_no": "",
+      "page": 59,
+      "suggested_action": "",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "info",
+      "detail": "第 60 页为文本层 + OCR 混合来源",
+      "part": "",
+      "clause_no": "",
+      "page": 60,
+      "suggested_action": "",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "info",
+      "detail": "第 97 页为文本层 + OCR 混合来源",
+      "part": "",
+      "clause_no": "",
+      "page": 97,
+      "suggested_action": "",
+      "source": "extract"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 4.4「基坑工程喷射混凝土设计」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 20,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "edition_id": "DB11/T 882-2023",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "3.2.3 → 3.2.5 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "3.2.5",
+      "page": 64,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "3.3.1 → 3.3.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "3.3.3",
+      "page": 64,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.3.1 → 4.3.5 跳号（缺 3 条）",
+      "part": "条文说明",
+      "clause_no": "4.3.5",
+      "page": 66,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.1.1 → 6.1.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "6.1.3",
+      "page": 68,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.2.1 → 6.2.6 跳号（缺 4 条）",
+      "part": "条文说明",
+      "clause_no": "6.2.6",
+      "page": 68,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.2.3 → 7.2.6 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "7.2.6",
+      "page": 70,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "8.2.1 → 8.2.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "8.2.3",
+      "page": 71,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.2.1 → 10.2.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "10.2.3",
+      "page": 74,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.3.1 → 10.3.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "10.3.3",
+      "page": 74,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "13.2.3 → 13.2.5 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "13.2.5",
+      "page": 78,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "10.4.2 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "10.4.2",
+      "page": 33,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "10.4.4 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "10.4.4",
+      "page": 33,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "10.5.2 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "10.5.2",
+      "page": 33,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "10.5.4 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "10.5.4",
+      "page": 33,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    }
+  ]
+}

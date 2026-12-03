@@ -1,0 +1,146 @@
+{
+  "edition_id": "DB11/T 849-2021",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.3.7 → 5.3.11 跳号（缺 3 条）",
+      "part": "条文说明",
+      "clause_no": "5.3.11",
+      "page": 80,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.3.5 → 5.3.7 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "5.3.7",
+      "page": 80,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.4.3 → 5.4.5 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "5.4.5",
+      "page": 81,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.4.5 → 5.4.9 跳号（缺 3 条）",
+      "part": "条文说明",
+      "clause_no": "5.4.9",
+      "page": 81,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.5.4 → 5.5.6 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "5.5.6",
+      "page": 82,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.5.7 → 5.5.9 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "5.5.9",
+      "page": 83,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.1.2 → 6.1.5 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "6.1.5",
+      "page": 85,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.1.7 → 6.1.9 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "6.1.9",
+      "page": 85,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.8.2 → 6.8.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "6.8.4",
+      "page": 93,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.8.6 → 6.8.8 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "6.8.8",
+      "page": 94,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.9.3 → 6.9.5 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "6.9.5",
+      "page": 95,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "A.0.1 → A.0.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "A.0.3",
+      "page": 97,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "A.0.3 → A.0.7 跳号（缺 3 条）",
+      "part": "条文说明",
+      "clause_no": "A.0.7",
+      "page": 98,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "A.0.7 → A.0.9 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "A.0.9",
+      "page": 99,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    }
+  ]
+}

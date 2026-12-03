@@ -1,0 +1,1639 @@
+{
+  "metadata": {
+    "edition_id": "建设部令第110号",
+    "standard_code": "建设部令第110号",
+    "name_zh": "住宅室内装饰装修管理办法",
+    "version": null,
+    "status": "unknown",
+    "source_pdf": "data/standards/pdfs/建设部令第110号_住宅室内装饰装修管理办法.pdf",
+    "source_pdf_sha256": "9f74147dad15da85f4436614ac77eeefe9772af256587fb72b5096e6614ca508",
+    "page_count": 9,
+    "doc_type": "policy_notice",
+    "extractor_version": "v2.0.0",
+    "ocr_engine_version": "tesseract 5.5.2",
+    "publish_date": null,
+    "implement_date": null,
+    "part_boundaries": {
+      "body_start_page": 1,
+      "explanation_start_page": null,
+      "explanation_source": null,
+      "drafting_note_start_page": null,
+      "explanation_body_start_page": null
+    },
+    "toc_pages": []
+  },
+  "chapters": [
+    {
+      "level": "chapter",
+      "id": "第一章",
+      "title": "总则",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 1,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "第二章",
+      "title": "一般规定",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 1,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "第三章",
+      "title": "开工申报与监督",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 3,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "第四章",
+      "title": "委托与承接",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 5,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "第五章",
+      "title": "室内环境质量",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 6,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "第六章",
+      "title": "竣工验收与保修",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 6,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "第七章",
+      "title": "法律责任",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 7,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "第八章",
+      "title": "附则",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 9,
+      "synthetic_id": false
+    }
+  ],
+  "appendices": [],
+  "clauses": [
+    {
+      "clause_no": "第一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第一章",
+      "heading": "为加强住宅室内装饰装修管理,保证装饰装修工程质量和安全,",
+      "raw_text": "　　第一条　为加强住宅室内装饰装修管理，保证装饰装修工程质量和安全，\n维护公共安全和公众利益，根据有关法律、法规，制定本办法。",
+      "clean_text": "  第一条 为加强住宅室内装饰装修管理,保证装饰装修工程质量和安全,\n维护公共安全和公众利益,根据有关法律、法规,制定本办法。",
+      "text_sha256": "c3ecd93db6081a66b8d1315aabf9640c96635c0f22906106a94838da0093fa36",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": 1,
+      "book_page_to": 1,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            82.5,
+            324.3,
+            510.9,
+            356.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第一章",
+      "heading": "在城市从事住宅室内装饰装修活动,实施对住宅室内装饰装修活",
+      "raw_text": "　　第二条　在城市从事住宅室内装饰装修活动，实施对住宅室内装饰装修活\n动的监督管理，应当遵守本办法。\n　　本办法所称住宅室内装饰装修，是指住宅竣工验收合格后，业主或者住宅\n使用人（以下简称装修人）对住宅室内进行装饰装修的建筑活动。",
+      "clean_text": "  第二条 在城市从事住宅室内装饰装修活动,实施对住宅室内装饰装修活\n动的监督管理,应当遵守本办法。\n  本办法所称住宅室内装饰装修,是指住宅竣工验收合格后,业主或者住宅\n使用人(以下简称装修人)对住宅室内进行装饰装修的建筑活动。",
+      "text_sha256": "efb104d7d3ebfc07aae0e8b23497e6eb8fe064db26e55fddac4b29e2d4d5baf3",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": 1,
+      "book_page_to": 1,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            82.5,
+            372.9,
+            510.9,
+            454.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第一章",
+      "heading": "住宅室内装饰装修应当保证工程质量和安全,符合工程建设强制",
+      "raw_text": "　　第三条　住宅室内装饰装修应当保证工程质量和安全，符合工程建设强制\n性标准。",
+      "clean_text": "  第三条 住宅室内装饰装修应当保证工程质量和安全,符合工程建设强制\n性标准。",
+      "text_sha256": "1c6921a347b6006d19ce5a8844faec626a0712fb186cf7ab7bef7e4fab1c63bb",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": 1,
+      "book_page_to": 1,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            82.5,
+            470.2,
+            510.9,
+            502.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第一章",
+      "heading": "国务院建设行政主管部门负责全国住宅室内装饰装修活动的管理",
+      "raw_text": "　　第四条　国务院建设行政主管部门负责全国住宅室内装饰装修活动的管理\n工作。\n　　省、自治区人民政府建设行政主管部门负责本行政区域内的住宅室内装饰\n装修活动的管理工作。\n　　直辖市、市、县人民政府房地产行政主管部门负责本行政区域内的住宅室\n内装饰装修活动的管理工作。",
+      "clean_text": "  第四条 国务院建设行政主管部门负责全国住宅室内装饰装修活动的管理\n工作。\n  省、自治区人民政府建设行政主管部门负责本行政区域内的住宅室内装饰\n装修活动的管理工作。\n  直辖市、市、县人民政府房地产行政主管部门负责本行政区域内的住宅室\n内装饰装修活动的管理工作。",
+      "text_sha256": "45354d0bf62f69a008e89c326df8e8100a4dfe13e7f59d98fc0d172ac150bae9",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": 1,
+      "book_page_to": 1,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            82.5,
+            518.8,
+            510.9,
+            648.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第二章",
+      "heading": "住宅室内装饰装修活动,禁止下列行为:",
+      "raw_text": "　　第五条　住宅室内装饰装修活动，禁止下列行为：\n　　（一）未经原设计单位或者具有相应资质等级的设计单位提出设计方案，\n变动建筑主体和承重结构；\n　　（二）将没有防水要求的房间或者阳台改为卫生间、厨房间；\n　　（三）扩大承重墙上原有的门窗尺寸，拆除连接阳台的砖、混凝土墙体；\n　　（四）损坏房屋原有节能设施，降低节能效果；\n　　（五）其他影响建筑结构和使用安全的行为。\n　　本办法所称建筑主体，是指建筑实体的结构构造，包括屋盖、楼盖、梁、\n柱、支撑、墙体、连接接点和基础等。\n　　本办法所称承重结构，是指直接将本身自重与各种外加作用力系统地传递\n给基础地基的主要结构构件和其连接接点，包括承重墙体、立杆、柱、框架\n柱、支墩、楼板、梁、屋架、悬索等。",
+      "clean_text": "  第五条 住宅室内装饰装修活动,禁止下列行为:\n  (一)未经原设计单位或者具有相应资质等级的设计单位提出设计方案,\n变动建筑主体和承重结构;\n  (二)将没有防水要求的房间或者阳台改为卫生间、厨房间;\n  (三)扩大承重墙上原有的门窗尺寸,拆除连接阳台的砖、混凝土墙体;\n  (四)损坏房屋原有节能设施,降低节能效果;\n  (五)其他影响建筑结构和使用安全的行为。\n  本办法所称建筑主体,是指建筑实体的结构构造,包括屋盖、楼盖、梁、\n柱、支撑、墙体、连接接点和基础等。\n  本办法所称承重结构,是指直接将本身自重与各种外加作用力系统地传递\n给基础地基的主要结构构件和其连接接点,包括承重墙体、立杆、柱、框架\n柱、支墩、楼板、梁、屋架、悬索等。",
+      "text_sha256": "3bda7027b5666be7232c529d2c1c5860aab75f00f1423ea4b29d9b575db2353a",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            82.5,
+            119.7,
+            510.9,
+            413.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第二章",
+      "heading": "装修人从事住宅室内装饰装修活动,未经批准,不得有下列行",
+      "raw_text": "　　第六条　装修人从事住宅室内装饰装修活动，未经批准，不得有下列行\n为：\n　　（一）搭建建筑物、构筑物；\n　　（二）改变住宅外立面，在非承重外墙上开门、窗；\n　　（三）拆改供暖管道和设施；\n　　（四）拆改燃气管道和设施。\n　　本条所列第（一）项、第（二）项行为，应当经城市规划行政主管部门批\n准；第（三）项行为，应当经供暖管理单位批准；第（四）项行为应当经燃气\n管理单位批准。",
+      "clean_text": "  第六条 装修人从事住宅室内装饰装修活动,未经批准,不得有下列行\n为:\n  (一)搭建建筑物、构筑物;\n  (二)改变住宅外立面,在非承重外墙上开门、窗;\n  (三)拆改供暖管道和设施;\n  (四)拆改燃气管道和设施。\n  本条所列第(一)项、第(二)项行为,应当经城市规划行政主管部门批\n准;第(三)项行为,应当经供暖管理单位批准;第(四)项行为应当经燃气\n管理单位批准。",
+      "text_sha256": "7ff9d2fb5081e2bfdc6b625ede1f5f95026bfa1cf69afda795fece8dcab34d19",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            82.5,
+            429.4,
+            510.9,
+            645.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第七条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第二章",
+      "heading": "住宅室内装饰装修超过设计标准或者规范增加楼面荷载的,应当",
+      "raw_text": "　　第七条　住宅室内装饰装修超过设计标准或者规范增加楼面荷载的，应当\n经原设计单位或者具有相应资质等级的设计单位提出设计方案。",
+      "clean_text": "  第七条 住宅室内装饰装修超过设计标准或者规范增加楼面荷载的,应当\n经原设计单位或者具有相应资质等级的设计单位提出设计方案。",
+      "text_sha256": "1efa382f4af9e3ae7896c600f1c00dafdae61986d92f21c794504001b656a931",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            82.5,
+            661.6,
+            510.9,
+            694.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第八条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第二章",
+      "heading": "改动卫生间、厨房间防水层的,应当按照防水标准制订施工方",
+      "raw_text": "　　第八条　改动卫生间、厨房间防水层的，应当按照防水标准制订施工方\n案，并做闭水试验。",
+      "clean_text": "  第八条 改动卫生间、厨房间防水层的,应当按照防水标准制订施工方\n案,并做闭水试验。",
+      "text_sha256": "b3dbaa8ae7138e929b1da3b894f3042f7bd3673f40d87a29530669c8899748f4",
+      "page_from": 2,
+      "page_to": 3,
+      "book_page_from": 2,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            82.5,
+            710.2,
+            498.3,
+            722.8
+          ]
+        },
+        {
+          "page": 3,
+          "bbox": [
+            82.5,
+            107.1,
+            195.8,
+            119.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第九条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第二章",
+      "heading": "装修人经原设计单位或者具有相应资质等级的设计单位提出设计",
+      "raw_text": "　　第九条　装修人经原设计单位或者具有相应资质等级的设计单位提出设计\n方案变动建筑主体和承重结构的，或者装修活动涉及本办法第六条　、第七条\n　、第八条内容的，必须委托具有相应资质的装饰装修企业承担。\n第九条规定行为的，应当立即制止；已造成事实后果或者拒不改正的，应当及\n时报告有关部门依法处理。对装修人或者装饰装修企业违反住宅室内装饰装修\n管理服务协议的，追究违约责任。",
+      "clean_text": "  第九条 装修人经原设计单位或者具有相应资质等级的设计单位提出设计\n方案变动建筑主体和承重结构的,或者装修活动涉及本办法第六条 、第七条\n 、第八条内容的,必须委托具有相应资质的装饰装修企业承担。\n第九条规定行为的,应当立即制止;已造成事实后果或者拒不改正的,应当及\n时报告有关部门依法处理。对装修人或者装饰装修企业违反住宅室内装饰装修\n管理服务协议的,追究违约责任。",
+      "text_sha256": "0644c2754615773104922fde9485b5fbd0776db22cb99a8fd6d31aa227eaf94a",
+      "page_from": 3,
+      "page_to": 4,
+      "book_page_from": 3,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            82.5,
+            135.9,
+            510.9,
+            188.1
+          ]
+        },
+        {
+          "page": 4,
+          "bbox": [
+            82.5,
+            667.6,
+            510.9,
+            719.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第二章",
+      "heading": "装饰装修企业必须按照工程建设强制性标准和其他技术标准施",
+      "raw_text": "　　第十条　装饰装修企业必须按照工程建设强制性标准和其他技术标准施\n工，不得偷工减料，确保装饰装修工程质量。",
+      "clean_text": "  第十条 装饰装修企业必须按照工程建设强制性标准和其他技术标准施\n工,不得偷工减料,确保装饰装修工程质量。",
+      "text_sha256": "9e3decdfdff1a82c732799d0f907f437666608636c878c14bbb3a9a9e149753a",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            82.5,
+            204.3,
+            498.3,
+            236.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第二章",
+      "heading": "装饰装修企业从事住宅室内装饰装修活动,应当遵守施工安全",
+      "raw_text": "　　第十一条　装饰装修企业从事住宅室内装饰装修活动，应当遵守施工安全\n操作规程，按照规定采取必要的安全防护和消防措施，不得擅自动用明火和进\n行焊接作业，保证作业人员和周围住房及财产的安全。",
+      "clean_text": "  第十一条 装饰装修企业从事住宅室内装饰装修活动,应当遵守施工安全\n操作规程,按照规定采取必要的安全防护和消防措施,不得擅自动用明火和进\n行焊接作业,保证作业人员和周围住房及财产的安全。",
+      "text_sha256": "7bbb923e5fb8961e0bf963265d4ea46c0f6f4308ce2479d49b852ae0297bfa0a",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            82.5,
+            252.9,
+            510.9,
+            305.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第二章",
+      "heading": "装修人和装饰装修企业从事住宅室内装饰装修活动,不得侵占",
+      "raw_text": "　　第十二条　装修人和装饰装修企业从事住宅室内装饰装修活动，不得侵占\n公共空间，不得损害公共部位和设施。",
+      "clean_text": "  第十二条 装修人和装饰装修企业从事住宅室内装饰装修活动,不得侵占\n公共空间,不得损害公共部位和设施。",
+      "text_sha256": "5257d4f434257efa87bbbe36f2b647a2372607c4da6a82c9acc42cc6d8be7c62",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            82.5,
+            321.3,
+            510.9,
+            353.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第三章",
+      "heading": "装修人在住宅室内装饰装修工程开工前,应当向物业管理企业",
+      "raw_text": "　　第十三条　装修人在住宅室内装饰装修工程开工前，应当向物业管理企业\n或者房屋管理机构（以下简称物业管理单位）申报登记。\n　　非业主的住宅使用人对住宅室内进行装饰装修，应当取得业主的书面同\n意。",
+      "clean_text": "  第十三条 装修人在住宅室内装饰装修工程开工前,应当向物业管理企业\n或者房屋管理机构(以下简称物业管理单位)申报登记。\n  非业主的住宅使用人对住宅室内进行装饰装修,应当取得业主的书面同\n意。",
+      "text_sha256": "7bb4d0cc6b53e5c4160000d2861871e5f37eb2b313bb159d2b821b35387e2dbd",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            82.5,
+            454.0,
+            510.9,
+            535.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第三章",
+      "heading": "申报登记应当提交下列材料:",
+      "raw_text": "　　第十四条　申报登记应当提交下列材料：\n　　（一）房屋所有权证（或者证明其合法权益的有效凭证）；\n　　（二）申请人身份证件；\n　　（三）装饰装修方案；\n　　（四）变动建筑主体或者承重结构的，需提交原设计单位或者具有相应资\n质等级的设计单位提出的设计方案；\n　　（五）涉及本办法第六条行为的，需提交有关部门的批准文件，涉及本办\n法第七条　、第八条行为的，需提交设计方案或者施工方案；\n　　（六）委托装饰装修企业施工的，需提供该企业相关资质证书的复印件。\n　　非业主的住宅使用人，还需提供业主同意装饰装修的书面证明。",
+      "clean_text": "  第十四条 申报登记应当提交下列材料:\n  (一)房屋所有权证(或者证明其合法权益的有效凭证);\n  (二)申请人身份证件;\n  (三)装饰装修方案;\n  (四)变动建筑主体或者承重结构的,需提交原设计单位或者具有相应资\n质等级的设计单位提出的设计方案;\n  (五)涉及本办法第六条行为的,需提交有关部门的批准文件,涉及本办\n法第七条 、第八条行为的,需提交设计方案或者施工方案;\n  (六)委托装饰装修企业施工的,需提供该企业相关资质证书的复印件。\n  非业主的住宅使用人,还需提供业主同意装饰装修的书面证明。",
+      "text_sha256": "fe3e29c24af8dc5a615f3b08c06ff40e99fc934a21e7d12cef85c74cc9aed20d",
+      "page_from": 3,
+      "page_to": 4,
+      "book_page_from": 3,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            82.5,
+            551.2,
+            510.9,
+            727.6
+          ]
+        },
+        {
+          "page": 4,
+          "bbox": [
+            82.5,
+            107.7,
+            510.9,
+            177.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第三章",
+      "heading": "物业管理单位应当将住宅室内装饰装修工程的禁止行为和注意",
+      "raw_text": "　　第十五条　物业管理单位应当将住宅室内装饰装修工程的禁止行为和注意\n事项告知装修人和装修人委托的装饰装修企业。\n　　装修人对住宅进行装饰装修前，应当告知邻里。",
+      "clean_text": "  第十五条 物业管理单位应当将住宅室内装饰装修工程的禁止行为和注意\n事项告知装修人和装修人委托的装饰装修企业。\n  装修人对住宅进行装饰装修前,应当告知邻里。",
+      "text_sha256": "606552521abdfd3b6b9ecae85f18b1c773a93b68d20bb39a34d2480e2542cf33",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            82.5,
+            194.1,
+            510.9,
+            255.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第三章",
+      "heading": "装修人,或者装修人和装饰装修企业,应当与物业管理单位签",
+      "raw_text": "　　第十六条　装修人，或者装修人和装饰装修企业，应当与物业管理单位签\n订住宅室内装饰装修管理服务协议。\n　　住宅室内装饰装修管理服务协议应当包括下列内容：\n　　（一）装饰装修工程的实施内容；\n　　（二）装饰装修工程的实施期限；\n　　（三）允许施工的时间；\n　　（四）废弃物的清运与处置；\n　　（五）住宅外立面设施及防盗窗的安装要求；\n　　（六）禁止行为和注意事项；\n　　（七）管理服务费用；\n　　（八）违约责任；\n　　（九）其他需要约定的事项。",
+      "clean_text": "  第十六条 装修人,或者装修人和装饰装修企业,应当与物业管理单位签\n订住宅室内装饰装修管理服务协议。\n  住宅室内装饰装修管理服务协议应当包括下列内容:\n  (一)装饰装修工程的实施内容;\n  (二)装饰装修工程的实施期限;\n  (三)允许施工的时间;\n  (四)废弃物的清运与处置;\n  (五)住宅外立面设施及防盗窗的安装要求;\n  (六)禁止行为和注意事项;\n  (七)管理服务费用;\n  (八)违约责任;\n  (九)其他需要约定的事项。",
+      "text_sha256": "60e0f0ec0a67f046f3abe9211468e0c36eea0dd11764ffad86a07e0179a40b22",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            82.5,
+            271.5,
+            510.9,
+            592.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十七条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第三章",
+      "heading": "物业管理单位应当按照住宅室内装饰装修管理服务协议实施管",
+      "raw_text": "　　第十七条　物业管理单位应当按照住宅室内装饰装修管理服务协议实施管\n理，发现装修人或者装饰装修企业有本办法第五条行为的，或者未经有关部门\n批准实施本办法第六条所列行为的，或者有违反本办法第七条　、第八条　、",
+      "clean_text": "  第十七条 物业管理单位应当按照住宅室内装饰装修管理服务协议实施管\n理,发现装修人或者装饰装修企业有本办法第五条行为的,或者未经有关部门\n批准实施本办法第六条所列行为的,或者有违反本办法第七条 、第八条 、",
+      "text_sha256": "e357db8bb41c05853ecf56c69dfa2519c2d4329db9e2128fb4e9db90165f3f99",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            82.5,
+            608.2,
+            510.9,
+            660.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十八条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第三章",
+      "heading": "有关部门接到物业管理单位关于装修人或者装饰装修企业有违",
+      "raw_text": "　　第十八条　有关部门接到物业管理单位关于装修人或者装饰装修企业有违\n反本办法行为的报告后，应当及时到现场检查核实，依法处理。",
+      "clean_text": "  第十八条 有关部门接到物业管理单位关于装修人或者装饰装修企业有违\n反本办法行为的报告后,应当及时到现场检查核实,依法处理。",
+      "text_sha256": "0a7013af9feb97bdc541c98d6cbd052be80e5ac3001a3ca508a90d3e15ade939",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            82.5,
+            108.9,
+            510.9,
+            141.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十九条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第三章",
+      "heading": "禁止物业管理单位向装修人指派装饰装修企业或者强行推销装",
+      "raw_text": "　　第十九条　禁止物业管理单位向装修人指派装饰装修企业或者强行推销装\n饰装修材料。",
+      "clean_text": "  第十九条 禁止物业管理单位向装修人指派装饰装修企业或者强行推销装\n饰装修材料。",
+      "text_sha256": "b7470f3c47798668f2d2b49b25bc5524d572763ff0780abd6bd72ff4aa7c33ea",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            82.5,
+            157.5,
+            510.9,
+            189.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第三章",
+      "heading": "装修人不得拒绝和阻碍物业管理单位依据住宅室内装饰装修管",
+      "raw_text": "　　第二十条　装修人不得拒绝和阻碍物业管理单位依据住宅室内装饰装修管\n理服务协议的约定，对住宅室内装饰装修活动的监督检查。",
+      "clean_text": "  第二十条 装修人不得拒绝和阻碍物业管理单位依据住宅室内装饰装修管\n理服务协议的约定,对住宅室内装饰装修活动的监督检查。",
+      "text_sha256": "6631d963e293c2ad68c5d869a4ca5cb56afa9e3f33f435ab4be2b7443919e8a8",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            82.5,
+            206.1,
+            510.9,
+            238.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第三章",
+      "heading": "任何单位和个人对住宅室内装饰装修中出现的影响公众利益",
+      "raw_text": "　　第二十一条　任何单位和个人对住宅室内装饰装修中出现的影响公众利益\n的质量事故、质量缺陷以及其他影响周围住户正常生活的行为，都有权检举、\n控告、投诉。",
+      "clean_text": "  第二十一条 任何单位和个人对住宅室内装饰装修中出现的影响公众利益\n的质量事故、质量缺陷以及其他影响周围住户正常生活的行为,都有权检举、\n控告、投诉。",
+      "text_sha256": "2d9c17223086ec32b20f3750db22c5c6be5398c582daa0f3d7afcf0a5de4ecb6",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            82.5,
+            254.7,
+            510.9,
+            306.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "承接住宅室内装饰装修工程的装饰装修企业,必须经建设行",
+      "raw_text": "　　第二十二条　承接住宅室内装饰装修工程的装饰装修企业，必须经建设行\n政主管部门资质审查，取得相应的建筑业企业资质证书，并在其资质等级许可\n的范围内承揽工程。",
+      "clean_text": "  第二十二条 承接住宅室内装饰装修工程的装饰装修企业,必须经建设行\n政主管部门资质审查,取得相应的建筑业企业资质证书,并在其资质等级许可\n的范围内承揽工程。",
+      "text_sha256": "224c3089342a93936d0443a44e40068fb27aba3defdcf7dad2c42a0e6f7dd6da",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            82.5,
+            405.4,
+            510.9,
+            457.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "装修人委托企业承接其装饰装修工程的,应当选择具有相应",
+      "raw_text": "　　第二十三条　装修人委托企业承接其装饰装修工程的，应当选择具有相应\n资质等级的装饰装修企业。",
+      "clean_text": "  第二十三条 装修人委托企业承接其装饰装修工程的,应当选择具有相应\n资质等级的装饰装修企业。",
+      "text_sha256": "99bae0902d7bc40e5cb6b27bfcb751d98faf08bf2d2688c68a9eb0847abdc1cd",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            82.5,
+            473.8,
+            510.9,
+            506.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "装修人与装饰装修企业应当签订住宅室内装饰装修书面合",
+      "raw_text": "　　第二十四条　装修人与装饰装修企业应当签订住宅室内装饰装修书面合\n同，明确双方的权利和义务。\n　　住宅室内装饰装修合同应当包括下列主要内容：\n　　（一）委托人和被委托人的姓名或者单位名称、住所地址、联系电话；\n　　（二）住宅室内装饰装修的房屋间数、建筑面积，装饰装修的项目、方\n式、规格、质量要求以及质量验收方式；\n　　（三）装饰装修工程的开工、竣工时间；\n　　（四）装饰装修工程保修的内容、期限；\n　　（五）装饰装修工程价格，计价和支付方式、时间；\n　　（六）合同变更和解除的条件；\n　　（七）违约责任及解决纠纷的途径；\n　　（八）合同的生效时间；\n　　（九）双方认为需要明确的其他条款。",
+      "clean_text": "  第二十四条 装修人与装饰装修企业应当签订住宅室内装饰装修书面合\n同,明确双方的权利和义务。\n  住宅室内装饰装修合同应当包括下列主要内容:\n  (一)委托人和被委托人的姓名或者单位名称、住所地址、联系电话;\n  (二)住宅室内装饰装修的房屋间数、建筑面积,装饰装修的项目、方\n式、规格、质量要求以及质量验收方式;\n  (三)装饰装修工程的开工、竣工时间;\n  (四)装饰装修工程保修的内容、期限;\n  (五)装饰装修工程价格,计价和支付方式、时间;\n  (六)合同变更和解除的条件;\n  (七)违约责任及解决纠纷的途径;\n  (八)合同的生效时间;\n  (九)双方认为需要明确的其他条款。",
+      "text_sha256": "8db52c1b6c4a095da1d330b26d2bd939036b825f26af090a62ec6af24ad2406e",
+      "page_from": 5,
+      "page_to": 6,
+      "book_page_from": 5,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            82.5,
+            522.4,
+            498.3,
+            718.6
+          ]
+        },
+        {
+          "page": 6,
+          "bbox": [
+            82.5,
+            107.7,
+            397.5,
+            235.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "住宅室内装饰装修工程发生纠纷的,可以协商或者调解解",
+      "raw_text": "　　第二十五条　住宅室内装饰装修工程发生纠纷的，可以协商或者调解解\n决。不愿协商、调解或者协商、调解不成的，可以依法申请仲裁或者向人民法\n院起诉。",
+      "clean_text": "  第二十五条 住宅室内装饰装修工程发生纠纷的,可以协商或者调解解\n决。不愿协商、调解或者协商、调解不成的,可以依法申请仲裁或者向人民法\n院起诉。",
+      "text_sha256": "ab1e6a5a652a9aa5c43224823877a6de62df84d780420291dc06d1099bc28875",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            82.5,
+            251.7,
+            510.9,
+            303.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第五章",
+      "heading": "装饰装修企业从事住宅室内装饰装修活动,应当严格遵守规",
+      "raw_text": "　　第二十六条　装饰装修企业从事住宅室内装饰装修活动，应当严格遵守规\n定的装饰装修施工时间，降低施工噪音，减少环境污染。",
+      "clean_text": "  第二十六条 装饰装修企业从事住宅室内装饰装修活动,应当严格遵守规\n定的装饰装修施工时间,降低施工噪音,减少环境污染。",
+      "text_sha256": "ebc6c733284469473801b5b641c53db48f349a5b357cf32528229f2b024d17d3",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            82.5,
+            402.4,
+            510.9,
+            434.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十七条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第五章",
+      "heading": "住宅室内装饰装修过程中所形成的各种固体、可燃液体等废",
+      "raw_text": "　　第二十七条　住宅室内装饰装修过程中所形成的各种固体、可燃液体等废\n物，应当按照规定的位置、方式和时间堆放和清运。严禁违反规定将各种固\n体、可燃液体等废物堆放于住宅垃圾道、楼道或者其他地方。",
+      "clean_text": "  第二十七条 住宅室内装饰装修过程中所形成的各种固体、可燃液体等废\n物,应当按照规定的位置、方式和时间堆放和清运。严禁违反规定将各种固\n体、可燃液体等废物堆放于住宅垃圾道、楼道或者其他地方。",
+      "text_sha256": "371a48ac9e2339c92afc3fb6fe9688dfecaef252ac77b5c035b965bba55c835b",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            82.5,
+            451.0,
+            510.9,
+            503.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十八条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第五章",
+      "heading": "住宅室内装饰装修工程使用的材料和设备必须符合国家标",
+      "raw_text": "　　第二十八条　住宅室内装饰装修工程使用的材料和设备必须符合国家标\n准，有质量检验合格证明和有中文标识的产品名称、规格、型号、生产厂厂\n名、厂址等。禁止使用国家明令淘汰的建筑装饰装修材料和设备。",
+      "clean_text": "  第二十八条 住宅室内装饰装修工程使用的材料和设备必须符合国家标\n准,有质量检验合格证明和有中文标识的产品名称、规格、型号、生产厂厂\n名、厂址等。禁止使用国家明令淘汰的建筑装饰装修材料和设备。",
+      "text_sha256": "f48febfd0b2c4d7caa05ed5da5052106fadb8f908478b63c8c3ed752c195970c",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            82.5,
+            519.4,
+            498.3,
+            571.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十九条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第五章",
+      "heading": "装修人委托企业对住宅室内进行装饰装修的,装饰装修工程",
+      "raw_text": "　　第二十九条　装修人委托企业对住宅室内进行装饰装修的，装饰装修工程\n竣工后，空气质量应当符合国家有关标准。装修人可以委托有资格的检测单位",
+      "clean_text": "  第二十九条 装修人委托企业对住宅室内进行装饰装修的,装饰装修工程\n竣工后,空气质量应当符合国家有关标准。装修人可以委托有资格的检测单位",
+      "text_sha256": "82ccde912b11ce3f7f436a559be3b4a3ffd4353a08f28f26706676004b325284",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            82.5,
+            587.8,
+            510.9,
+            620.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "住宅室内装饰装修工程竣工后,装修人应当按照工程设计合同",
+      "raw_text": "　　第三十条　住宅室内装饰装修工程竣工后，装修人应当按照工程设计合同\n约定和相应的质量标准进行验收。验收合格后，装饰装修企业应当出具住宅室\n内装饰装修质量保修书。\n　　物业管理单位应当按照装饰装修管理服务协议进行现场检查，对违反法\n律、法规和装饰装修管理服务协议的，应当要求装修人和装饰装修企业纠正，\n并将检查记录存档。",
+      "clean_text": "  第三十条 住宅室内装饰装修工程竣工后,装修人应当按照工程设计合同\n约定和相应的质量标准进行验收。验收合格后,装饰装修企业应当出具住宅室\n内装饰装修质量保修书。\n  物业管理单位应当按照装饰装修管理服务协议进行现场检查,对违反法\n律、法规和装饰装修管理服务协议的,应当要求装修人和装饰装修企业纠正,\n并将检查记录存档。",
+      "text_sha256": "53c13d473d6a38cb93bedffe0a8d05d85a90ef3ed7505816154e6dafeec4d5c2",
+      "page_from": 6,
+      "page_to": 7,
+      "book_page_from": 6,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            82.5,
+            720.4,
+            510.9,
+            733.0
+          ]
+        },
+        {
+          "page": 7,
+          "bbox": [
+            82.5,
+            113.1,
+            510.9,
+            213.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "住宅室内装饰装修工程竣工后,装饰装修企业负责采购装饰",
+      "raw_text": "　　第三十一条　住宅室内装饰装修工程竣工后，装饰装修企业负责采购装饰\n装修材料及设备的，应当向业主提交说明书、保修单和环保说明书。",
+      "clean_text": "  第三十一条 住宅室内装饰装修工程竣工后,装饰装修企业负责采购装饰\n装修材料及设备的,应当向业主提交说明书、保修单和环保说明书。",
+      "text_sha256": "94b653b4f3e17b607dfb7db9429c12874183a2c3cc6506bc17803115370a5624",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            82.5,
+            230.1,
+            510.9,
+            262.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "在正常使用条件下,住宅室内装饰装修工程的最低保修期限",
+      "raw_text": "　　第三十二条　在正常使用条件下，住宅室内装饰装修工程的最低保修期限\n为二年，有防水要求的厨房、卫生间和外墙面的防渗漏为五年。保修期自住宅\n室内装饰装修工程竣工验收合格之日起计算。",
+      "clean_text": "  第三十二条 在正常使用条件下,住宅室内装饰装修工程的最低保修期限\n为二年,有防水要求的厨房、卫生间和外墙面的防渗漏为五年。保修期自住宅\n室内装饰装修工程竣工验收合格之日起计算。",
+      "text_sha256": "4913360db8a1f543a4f9bc7737f8509d8e03d7ab9274cd302b54f6a655f29489",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            82.5,
+            278.7,
+            510.9,
+            330.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第七章",
+      "heading": "因住宅室内装饰装修活动造成相邻住宅的管道堵塞、渗漏",
+      "raw_text": "　　第三十三条　因住宅室内装饰装修活动造成相邻住宅的管道堵塞、渗漏\n水、停水停电、物品毁坏等，装修人应当负责修复和赔偿；属于装饰装修企业\n责任的，装修人可以向装饰装修企业追偿。\n　　装修人擅自拆改供暖、燃气管道和设施造成损失的，由装修人负责赔偿。",
+      "clean_text": "  第三十三条 因住宅室内装饰装修活动造成相邻住宅的管道堵塞、渗漏\n水、停水停电、物品毁坏等,装修人应当负责修复和赔偿;属于装饰装修企业\n责任的,装修人可以向装饰装修企业追偿。\n  装修人擅自拆改供暖、燃气管道和设施造成损失的,由装修人负责赔偿。",
+      "text_sha256": "aef1a6599c90821602e94f89f57c0a53abd56a6d400f48f51ba4d72df883c44d",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            82.5,
+            429.4,
+            510.9,
+            510.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第七章",
+      "heading": "装修人因住宅室内装饰装修活动侵占公共空间,对公共部位",
+      "raw_text": "　　第三十四条　装修人因住宅室内装饰装修活动侵占公共空间，对公共部位\n和设施造成损害的，由城市房地产行政主管部门责令改正，造成损失的，依法\n承担赔偿责任。",
+      "clean_text": "  第三十四条 装修人因住宅室内装饰装修活动侵占公共空间,对公共部位\n和设施造成损害的,由城市房地产行政主管部门责令改正,造成损失的,依法\n承担赔偿责任。",
+      "text_sha256": "9d1a167c8f1004c7036f1859b21c613bb0e7f6d7032606e814ab83101c07e6a4",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            82.5,
+            526.6,
+            510.9,
+            578.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第七章",
+      "heading": "装修人未申报登记进行住宅室内装饰装修活动的,由城市房",
+      "raw_text": "　　第三十五条　装修人未申报登记进行住宅室内装饰装修活动的，由城市房\n地产行政主管部门责令改正，处5百元以上1千元以下的罚款。",
+      "clean_text": "  第三十五条 装修人未申报登记进行住宅室内装饰装修活动的,由城市房\n地产行政主管部门责令改正,处5百元以上1千元以下的罚款。",
+      "text_sha256": "31142f6688d193d1b72ad09c9c420b6b6a04c8001c1d599ce74342d857507080",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            82.5,
+            595.0,
+            510.9,
+            627.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第七章",
+      "heading": "装修人违反本办法规定,将住宅室内装饰装修工程委托给不",
+      "raw_text": "　　第三十六条　装修人违反本办法规定，将住宅室内装饰装修工程委托给不\n具有相应资质等级企业的，由城市房地产行政主管部门责令改正，处5百元以\n上1千元以下的罚款。",
+      "clean_text": "  第三十六条 装修人违反本办法规定,将住宅室内装饰装修工程委托给不\n具有相应资质等级企业的,由城市房地产行政主管部门责令改正,处5百元以\n上1千元以下的罚款。",
+      "text_sha256": "504c8a86e71f5eec0d8bf0a9716482ca4f9291207168f7d85e9290eb5e0701e8",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            82.5,
+            643.6,
+            510.9,
+            695.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十七条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第七章",
+      "heading": "装饰装修企业自行采购或者向装修人推荐使用不符合国家标",
+      "raw_text": "　　第三十七条　装饰装修企业自行采购或者向装修人推荐使用不符合国家标\n准的装饰装修材料，造成空气污染超标的，由城市房地产行政主管部门责令改\n正，造成损失的，依法承担赔偿责任。",
+      "clean_text": "  第三十七条 装饰装修企业自行采购或者向装修人推荐使用不符合国家标\n准的装饰装修材料,造成空气污染超标的,由城市房地产行政主管部门责令改\n正,造成损失的,依法承担赔偿责任。",
+      "text_sha256": "bb1235d67c055a26a80959cbb5f4f6b5c199045ccd5f3bd0190851bd4fc1bce4",
+      "page_from": 7,
+      "page_to": 8,
+      "book_page_from": 7,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            82.5,
+            712.0,
+            510.9,
+            724.6
+          ]
+        },
+        {
+          "page": 8,
+          "bbox": [
+            82.5,
+            107.1,
+            510.9,
+            139.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十八条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第七章",
+      "heading": "住宅室内装饰装修活动有下列行为之一的,由城市房地产行",
+      "raw_text": "　　第三十八条　住宅室内装饰装修活动有下列行为之一的，由城市房地产行\n政主管部门责令改正，并处罚款：\n　　（一）将没有防水要求的房间或者阳台改为卫生间、厨房间的，或者拆除\n连接阳台的砖、混凝土墙体的，对装修人处5百元以上1千元以下的罚款，对装\n饰装修企业处1千元以上1万元以下的罚款；\n　　（二）损坏房屋原有节能设施或者降低节能效果的，对装饰装修企业处1\n千元以上5千元以下的罚款；\n　　（三）擅自拆改供暖、燃气管道和设施的，对装修人处5百元以上1千元以\n下的罚款；\n　　（四）未经原设计单位或者具有相应资质等级的设计单位提出设计方案，\n擅自超过设计标准或者规范增加楼面荷载的，对装修人处5百元以上1千元以下\n的罚款，对装饰装修企业处1千元以上1万元以下的罚款。",
+      "clean_text": "  第三十八条 住宅室内装饰装修活动有下列行为之一的,由城市房地产行\n政主管部门责令改正,并处罚款:\n  (一)将没有防水要求的房间或者阳台改为卫生间、厨房间的,或者拆除\n连接阳台的砖、混凝土墙体的,对装修人处5百元以上1千元以下的罚款,对装\n饰装修企业处1千元以上1万元以下的罚款;\n  (二)损坏房屋原有节能设施或者降低节能效果的,对装饰装修企业处1\n千元以上5千元以下的罚款;\n  (三)擅自拆改供暖、燃气管道和设施的,对装修人处5百元以上1千元以\n下的罚款;\n  (四)未经原设计单位或者具有相应资质等级的设计单位提出设计方案,\n擅自超过设计标准或者规范增加楼面荷载的,对装修人处5百元以上1千元以下\n的罚款,对装饰装修企业处1千元以上1万元以下的罚款。",
+      "text_sha256": "6358edfc1cc7408d905637e5ae4151fa1a78d4bfbe3e107c7f25c0c8b8b0cd93",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            82.5,
+            155.7,
+            510.9,
+            422.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十九条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第七章",
+      "heading": "未经城市规划行政主管部门批准,在住宅室内装饰装修活动",
+      "raw_text": "　　第三十九条　未经城市规划行政主管部门批准，在住宅室内装饰装修活动\n中搭建建筑物、构筑物的，或者擅自改变住宅外立面、在非承重外墙上开门、\n窗的，由城市规划行政主管部门按照《城市规划法》及相关法规的规定处罚。",
+      "clean_text": "  第三十九条 未经城市规划行政主管部门批准,在住宅室内装饰装修活动\n中搭建建筑物、构筑物的,或者擅自改变住宅外立面、在非承重外墙上开门、\n窗的,由城市规划行政主管部门按照《城市规划法》及相关法规的规定处罚。",
+      "text_sha256": "1efe32a95e2243f7f420375c4f520ae052b7cca0a04f5a8f8cb133016064f9c4",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            82.5,
+            438.4,
+            510.9,
+            490.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第七章",
+      "heading": "装修人或者装饰装修企业违反《建设工程质量管理条例》的,",
+      "raw_text": "　　第四十条　装修人或者装饰装修企业违反《建设工程质量管理条例》的，\n由建设行政主管部门按照有关规定处罚。",
+      "clean_text": "  第四十条 装修人或者装饰装修企业违反《建设工程质量管理条例》的,\n由建设行政主管部门按照有关规定处罚。",
+      "text_sha256": "735d87142c4b12d71c65f2bffe65474ac248c9352db40435f693ed2e98d70ac8",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            82.5,
+            506.8,
+            510.9,
+            539.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第七章",
+      "heading": "装饰装修企业违反国家有关安全生产规定和安全生产技术规",
+      "raw_text": "　　第四十一条　装饰装修企业违反国家有关安全生产规定和安全生产技术规\n程，不按照规定采取必要的安全防护和消防措施，擅自动用明火作业和进行焊\n接作业的，或者对建筑安全事故隐患不采取措施予以消除的，由建设行政主管\n部门责令改正，并处1千元以上1万元以下的罚款；情节严重的，责令停业整\n顿，并处1万元以上3万元以下的罚款；造成重大安全事故的，降低资质等级或\n者吊销资质证书。",
+      "clean_text": "  第四十一条 装饰装修企业违反国家有关安全生产规定和安全生产技术规\n程,不按照规定采取必要的安全防护和消防措施,擅自动用明火作业和进行焊\n接作业的,或者对建筑安全事故隐患不采取措施予以消除的,由建设行政主管\n部门责令改正,并处1千元以上1万元以下的罚款;情节严重的,责令停业整\n顿,并处1万元以上3万元以下的罚款;造成重大安全事故的,降低资质等级或\n者吊销资质证书。",
+      "text_sha256": "59ab20734e95b01511c3ac962b88484ad83f74160f34026eb5b844a6aa1a139a",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            82.5,
+            555.4,
+            510.9,
+            667.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第七章",
+      "heading": "物业管理单位发现装修人或者装饰装修企业有违反本办法规",
+      "raw_text": "　　第四十二条　物业管理单位发现装修人或者装饰装修企业有违反本办法规\n定的行为不及时向有关部门报告的，由房地产行政主管部门给予警告，可处装\n饰装修管理服务协议约定的装饰装修管理服务费2至3倍的罚款。",
+      "clean_text": "  第四十二条 物业管理单位发现装修人或者装饰装修企业有违反本办法规\n定的行为不及时向有关部门报告的,由房地产行政主管部门给予警告,可处装\n饰装修管理服务协议约定的装饰装修管理服务费2至3倍的罚款。",
+      "text_sha256": "0848272d7c26f2ed38b23f2e9fef09f8bbe63af6287173c118651551cb263ebf",
+      "page_from": 8,
+      "page_to": 9,
+      "book_page_from": 8,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            82.5,
+            683.2,
+            510.9,
+            715.6
+          ]
+        },
+        {
+          "page": 9,
+          "bbox": [
+            82.5,
+            107.1,
+            435.3,
+            119.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第七章",
+      "heading": "有关部门的工作人员接到物业管理单位对装修人或者装饰装",
+      "raw_text": "　　第四十三条　有关部门的工作人员接到物业管理单位对装修人或者装饰装\n修企业违法行为的报告后，未及时处理，玩忽职守的，依法给予行政处分。",
+      "clean_text": "  第四十三条 有关部门的工作人员接到物业管理单位对装修人或者装饰装\n修企业违法行为的报告后,未及时处理,玩忽职守的,依法给予行政处分。",
+      "text_sha256": "8027684c78a6ac82cc57530eb2ef7d1d1562affb7b600ee711270811d69c1c6c",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 9,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            82.5,
+            135.9,
+            510.9,
+            168.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第八章",
+      "heading": "工程投资额在30万元以下或者建筑面积在300平方米以下,",
+      "raw_text": "　　第四十四条　工程投资额在30万元以下或者建筑面积在300平方米以下，\n可以不申请办理施工许可证的非住宅装饰装修活动参照本办法执行。",
+      "clean_text": "  第四十四条 工程投资额在30万元以下或者建筑面积在300平方米以下,\n可以不申请办理施工许可证的非住宅装饰装修活动参照本办法执行。",
+      "text_sha256": "9545446bbff52a6996eb072cd93ce16133ff482faa844511f479b558867286b8",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 9,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            82.5,
+            266.7,
+            504.6,
+            299.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第八章",
+      "heading": "住宅竣工验收合格前的装饰装修工程管理,按照《建设工程",
+      "raw_text": "　　第四十五条　住宅竣工验收合格前的装饰装修工程管理，按照《建设工程\n质量管理条例》执行。",
+      "clean_text": "  第四十五条 住宅竣工验收合格前的装饰装修工程管理,按照《建设工程\n质量管理条例》执行。",
+      "text_sha256": "4248f5392124deb0c1eb6722ef12a573ca4046419eda48873ca04a46316f0d9e",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 9,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            82.5,
+            315.3,
+            510.9,
+            347.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第八章",
+      "heading": "省、自治区、直辖市人民政府建设行政主管部门可以依据本",
+      "raw_text": "　　第四十六条　省、自治区、直辖市人民政府建设行政主管部门可以依据本\n办法，制定实施细则。",
+      "clean_text": "  第四十六条 省、自治区、直辖市人民政府建设行政主管部门可以依据本\n办法,制定实施细则。",
+      "text_sha256": "71ab3dd84fab54cdb5d5734070e1c5d1ccb2e07077e956499834c1a22e9737bf",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 9,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            82.5,
+            363.9,
+            510.9,
+            396.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十七条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第八章",
+      "heading": "本办法由国务院建设行政主管部门负责解释。",
+      "raw_text": "　　第四十七条　本办法由国务院建设行政主管部门负责解释。",
+      "clean_text": "  第四十七条 本办法由国务院建设行政主管部门负责解释。",
+      "text_sha256": "7c3b38ed48d8df9f2983369e189409b630083b762934b841f701636895dc9d2a",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 9,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            82.5,
+            412.6,
+            435.3,
+            425.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十八条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第八章",
+      "heading": "本办法自2002年5月1日起施行。",
+      "raw_text": "　　第四十八条　本办法自2002年5月1日起施行。",
+      "clean_text": "  第四十八条 本办法自2002年5月1日起施行。",
+      "text_sha256": "7d6cc73d118da4000ec9fe36ff87ee636bb539957e048c386b2ae6ebdc442039",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 9,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            82.5,
+            441.4,
+            359.7,
+            454.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    }
+  ],
+  "tables": [],
+  "terms": [],
+  "referenced_standards": [],
+  "formulas": [],
+  "toc": {
+    "pages": [],
+    "entries": []
+  },
+  "preamble": [
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "住宅室内装饰装修管理办法"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "(2002年3月5日中华人民共和国建设部令第110号公布 自2002年5月"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "1日起施行)"
+    }
+  ],
+  "partial_revision": null
+}

@@ -1,0 +1,117 @@
+{
+  "edition_id": "DB11/T 1812-2020",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.2.1 → 4.2.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "4.2.3",
+      "page": 34,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.2.3 → 4.2.5 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "4.2.5",
+      "page": 35,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "A.3.2 文本层存在 OCR 污染字符：~、~",
+      "part": "附录",
+      "clause_no": "A.3.2",
+      "page": 24,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "appendix A 标题不一致：目录「既有玻璃幕墙面板坠落风险排查法 振动测试法」/ 正文「既有玻璃幕墙面板坠落风险部位定位 振动测试法」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 3.3 标题不一致：目录「检测鉴定抽样规定」/ 正文「检查、检测抽样规定」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 6.3 标题不一致：目录「框支撑玻璃幕墙支承结构」/ 正文「框支承玻璃幕墙支承结构」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section A.1「范围」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 24,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section A.2「检测原理」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 24,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section A.3「检测设备」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 24,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section A.4「检测步骤」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 24,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section A.5「坠落风险判断」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 26,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    }
+  ]
+}

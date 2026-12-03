@@ -1,0 +1,2757 @@
+{
+  "edition_id": "JGJ 18-2012",
+  "page_count": 79,
+  "page_profiles": [
+    {
+      "physical_page": 1,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 117,
+      "unique_chars": 65,
+      "image_area_ratio": 0.5542,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 1,
+      "bbox": null,
+      "raw_text": "UINML\n\n中华人民共和国行业标准         |列\nP                                                  可(一 二1\n\n钢筋焊接尽验收规程\nSeci裔eatiom or Welding and aecnjtance\n加 Feiaiorcing rel ha\n2田12-人9-人 发布          212 -=-咀-人 实施\n中华人民共和国建设部       发 布\n",
+      "clean_text": "UINML\n中华人民共和国行业标准         |列\nP                                                  可(一 二1\n钢筋焊接尽验收规程\nSeci裔eatiom or Welding and aecnjtance\n加 Feiaiorcing rel ha\n2田12-人9-人 发布          212 -=-咀-人 实施\n中华人民共和国建设部       发 布",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 2,
+      "role": "cover",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 129,
+      "unique_chars": 63,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 2,
+      "bbox": null,
+      "raw_text": "2 \n中华人民共和国行业标准 \n钢筋焊接及验收规程 \nSpecification for welding and acceptance \nof reinforcing steel bars \nJGJ18-2012 \n批准部门： 中华人民共和国住房和城乡建设部 \n施行日期： 2012 年08 月01 日 \n中国建筑工业出版社 \n2012 北 京 ",
+      "clean_text": "中华人民共和国行业标准 \n钢筋焊接及验收规程 \nSpecification for welding and acceptance \nof reinforcing steel bars \n批准部门: 中华人民共和国住房和城乡建设部 \n施行日期: 2012 年08 月01 日 \n中国建筑工业出版社 \n2012 北 京 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 3,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 964,
+      "unique_chars": 322,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 3,
+      "bbox": null,
+      "raw_text": "3 \n前   言 \n根据住房和城乡建设部建标［2009］88 号文的要求，标准修订组认真贯彻国家节材节\n能，环境保护的政策，调查研究，进行大量钢筋焊接试验，总结实践经验，参考国内外相关\n标准和资料，并在广泛征求意见的基础上修订、编制了本规程。 \n本规程主要技术内容是：1 总则；2 术语和符号；3 材料；4 钢筋焊接；5 质量检验与\n验收；6 焊工考试；7 焊接安全。 \n本规程修订的主要内容：1.增加了术语和符号；2.根据国家现行标准，特别是\nGB1499.2-2007《钢筋混凝土用钢 第2 部分：热轧带肋钢筋》中细晶粒钢筋的出现，做了细\n晶粒钢筋各种焊接方法的试验后，增加了适用于焊接的钢筋牌号和规格；3.对用于钢筋电渣\n压力焊的钢筋下限直径，从14mm 延伸至12mm；4.在焊接工艺方法方面，将箍筋闪光对焊\n从原来“钢筋闪光对焊”中列出，增补内容，单独成节；5.在钢筋电弧焊中，增加了CO2\n气体保护电弧焊的内容；6.在钢筋气压焊方面，增加了半自动钢筋固态气压焊和钢筋氧液化\n石油气熔态气压焊的内容；7.在预埋件T 形接头焊接中增加了钢筋埋弧螺柱焊。 \n在质量检验与验收的一般规定中，对于焊接接头拉伸试验质量要求作了较大修改，更好\n地符合生产实际，便于操作；对焊箍筋接头质量要求，独立成节；增加对焊箍筋接头、预埋\n件钢筋T 型接头的连接方式和力学性能检验为主控项目。 \n新增第7 章焊接安全。 \n本规程中以黑体字标志的条文为强制性条文，即：1.0.4，3.0.8，4.1.4，5.1.9，5.1.10 共\n五条，必须严格执行。与JGJ18-2003 中条文比较，条文内容有所修改补充。 \n本规程第1 版于1965 年批准发布以来，随着钢筋焊接技术的不断发展，经84 版、96\n版、2003 版，至此已是第四次修订。钢筋焊接技术具有很多优越性，是一项节材、节能、\n少尘、少烟的环保技术，钢筋焊接工作者应正确实施规程，确保质量，降低成本，精益求精，\n有所创新，为国家经济建设作贡献。 \n本规程由住房和城乡建设部负责管理和对强制性条文的解释，由主编单位负责对具体技\n术内容的解释。 \n本规程主编单位：陕西省建筑科学研究院（地址：西安市环城西路北段272 号，邮政编\n码：710082，电话：029-88644583） \n本规程参编单位：     陕西建工集团总公司 \n中国建筑科学研究院 \n北京建工集团有限责任公司 \n中国水利水电十二工程局有限公司 \n上海市建设工程检测行业协会 ",
+      "clean_text": "前   言 \n根据住房和城乡建设部建标[2009]88 号文的要求,标准修订组认真贯彻国家节材节\n能,环境保护的政策,调查研究,进行大量钢筋焊接试验,总结实践经验,参考国内外相关\n标准和资料,并在广泛征求意见的基础上修订、编制了本规程。 \n本规程主要技术内容是:1 总则;2 术语和符号;3 材料;4 钢筋焊接;5 质量检验与\n验收;6 焊工考试;7 焊接安全。 \n本规程修订的主要内容:1.增加了术语和符号;2.根据国家现行标准,特别是\nGB1499.2-2007《钢筋混凝土用钢 第2 部分:热轧带肋钢筋》中细晶粒钢筋的出现,做了细\n晶粒钢筋各种焊接方法的试验后,增加了适用于焊接的钢筋牌号和规格;3.对用于钢筋电渣\n压力焊的钢筋下限直径,从14mm 延伸至12mm;4.在焊接工艺方法方面,将箍筋闪光对焊\n从原来“钢筋闪光对焊”中列出,增补内容,单独成节;5.在钢筋电弧焊中,增加了CO2\n气体保护电弧焊的内容;6.在钢筋气压焊方面,增加了半自动钢筋固态气压焊和钢筋氧液化\n石油气熔态气压焊的内容;7.在预埋件T 形接头焊接中增加了钢筋埋弧螺柱焊。 \n在质量检验与验收的一般规定中,对于焊接接头拉伸试验质量要求作了较大修改,更好\n地符合生产实际,便于操作;对焊箍筋接头质量要求,独立成节;增加对焊箍筋接头、预埋\n件钢筋T 型接头的连接方式和力学性能检验为主控项目。 \n新增第7 章焊接安全。 \n本规程中以黑体字标志的条文为强制性条文,即:1.0.4,3.0.8,4.1.4,5.1.9,5.1.10 共\n五条,必须严格执行。与JGJ18-2003 中条文比较,条文内容有所修改补充。 \n本规程第1 版于1965 年批准发布以来,随着钢筋焊接技术的不断发展,经84 版、96\n版、2003 版,至此已是第四次修订。钢筋焊接技术具有很多优越性,是一项节材、节能、\n少尘、少烟的环保技术,钢筋焊接工作者应正确实施规程,确保质量,降低成本,精益求精,\n有所创新,为国家经济建设作贡献。 \n本规程由住房和城乡建设部负责管理和对强制性条文的解释,由主编单位负责对具体技\n术内容的解释。 \n本规程主编单位:陕西省建筑科学研究院(地址:西安市环城西路北段272 号,邮政编\n码:710082,电话:029-88644583) \n本规程参编单位:     陕西建工集团总公司 \n中国建筑科学研究院 \n北京建工集团有限责任公司 \n中国水利水电十二工程局有限公司 \n上海市建设工程检测行业协会 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 4,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 237,
+      "unique_chars": 146,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 4,
+      "bbox": null,
+      "raw_text": "4 \n国家建筑钢材质量监督检验中心 \n中冶建筑研究总院有限公司 \n贵州省建设工程质量监督总站 \n中铁二局第一工程有限公司 \n钢铁研究总院 \n无锡市日新机械厂 \n成都斯达特焊接研究所 \n西安市闫良区建设局 \n广东省清远市代建项目管理局 \n陕西省第三建筑工程公司 \n冶金工业信息标准研究院 \n首钢总公司 \n山东石横特钢集团有限公司 \n郑州广源建设工程检测有限公司 \n宁波市富豪标线工程有限公司 \n本规程主要起草人：吴成材   陸建勇    张宣关    李增福 \n王晓锋   冯  跃    李本端    纪怀钦 \n朱建国   马德志    杨力列    袁远刚 \n彭  云   邹士平    黄贤聪    孙小雷 \n杨秀敏   宫  平    冯  超    鲁丽燕 \n柴建铭   张连杰    郑乃谷 ",
+      "clean_text": "国家建筑钢材质量监督检验中心 \n中冶建筑研究总院有限公司 \n贵州省建设工程质量监督总站 \n中铁二局第一工程有限公司 \n钢铁研究总院 \n无锡市日新机械厂 \n成都斯达特焊接研究所 \n西安市闫良区建设局 \n广东省清远市代建项目管理局 \n陕西省第三建筑工程公司 \n冶金工业信息标准研究院 \n首钢总公司 \n山东石横特钢集团有限公司 \n郑州广源建设工程检测有限公司 \n宁波市富豪标线工程有限公司 \n本规程主要起草人:吴成材   陸建勇    张宣关    李增福 \n王晓锋   冯  跃    李本端    纪怀钦 \n朱建国   马德志    杨力列    袁远刚 \n彭  云   邹士平    黄贤聪    孙小雷 \n杨秀敏   宫  平    冯  超    鲁丽燕 \n柴建铭   张连杰    郑乃谷 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 5,
+      "role": "toc",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1804,
+      "unique_chars": 88,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 5,
+      "bbox": null,
+      "raw_text": "5 \n目  次 \n1  总则································································· \n2  术语和符号··························································· \n3  材料································································· \n4  钢筋焊接····························································· \n4.1  一般规定························································· \n4.2  钢筋电阻点焊····················································· \n4.3  钢筋闪光对焊····················································· \n4.4  箍筋闪光对焊····················································· \n4.5  钢筋电弧焊······················································· \n4.6  钢筋电渣压力焊··················································· \n4.7  钢筋气压焊······················································· \n4.8  预埋件钢筋埋弧压力焊············································· \n4.9  预埋件钢筋埋弧螺柱焊············································· \n5  质量检验与验收······················································· \n5.1  一般规定························································· \n5.2  钢筋焊接骨架和焊接网············································· \n5.3  钢筋闪光对焊接头················································· \n5.4  箍筋闪光对焊接头················································· \n5.5  钢筋电弧焊接头··················································· \n5.6  钢筋电渣压力焊接头··············································· \n5.7  钢筋气压焊接头··················································· \n5.8  预埋件钢筋T 形接头··············································· \n6   焊工考试···························································· \n7   焊接安全···························································· \n附录A  纵向受力钢筋焊接接头检验批质量验收记录··························· \n附录B  钢筋焊工考试合格证··············································· \n本规程用词说明·························································· \n引用标准名录···························································· \n条文说明································································ ",
+      "clean_text": "目  次 \n1  总则································································· \n2  术语和符号··························································· \n3  材料································································· \n4  钢筋焊接····························································· \n4.1  一般规定························································· \n4.2  钢筋电阻点焊····················································· \n4.3  钢筋闪光对焊····················································· \n4.4  箍筋闪光对焊····················································· \n4.5  钢筋电弧焊······················································· \n4.6  钢筋电渣压力焊··················································· \n4.7  钢筋气压焊······················································· \n4.8  预埋件钢筋埋弧压力焊············································· \n4.9  预埋件钢筋埋弧螺柱焊············································· \n5  质量检验与验收······················································· \n5.1  一般规定························································· \n5.2  钢筋焊接骨架和焊接网············································· \n5.3  钢筋闪光对焊接头················································· \n5.4  箍筋闪光对焊接头················································· \n5.5  钢筋电弧焊接头··················································· \n5.6  钢筋电渣压力焊接头··············································· \n5.7  钢筋气压焊接头··················································· \n5.8  预埋件钢筋T 形接头··············································· \n6   焊工考试···························································· \n7   焊接安全···························································· \n附录A  纵向受力钢筋焊接接头检验批质量验收记录··························· \n附录B  钢筋焊工考试合格证··············································· \n本规程用词说明·························································· \n引用标准名录···························································· \n条文说明································································ ",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 6,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1141,
+      "unique_chars": 49,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 6,
+      "bbox": null,
+      "raw_text": "6 \nContents \n1 General  provisions \n2 Terms  and  symbols \n3 Materials \n4 Welding  of  reinforcing  steel  bars \n4.1  General   stipulation \n4.2  Resistance   spot   welding  of  reinforcing  steel  bar \n4.3  Flash  butt  welding  of  reinforcing  steel  bar \n4.4  Flash  butt  welding   of  stirrup \n4.5  Arc  welding  of  reinforcing   steel  bar \n4.6  Electroslag   pressure  welding   of  reinforcing   steel  \nbar \n4.7  Gas  pressure  welding  of  reinforcing  steel   bar  \n4.8  Submerged-arc   pressure  welding  of   reinforcing  steel  \nbar  at   prefabricated   components   \n4.9   Submerged-arc  stud  welding  of  reinforcing  steel  \nbar  at  prefabricated  components \n5  Quality  inspection  and  acceptance \n5.1  General  requirement \n5.2  Welded  frame  and  welded  fabric  of  reinforcing  \nsteel  bars \n5.3  Flash  butt  welded  joint  of  reinforcing  steel  bar  \n5.4  Flash  butt  welded  joint  of  stirrup   \n5.5  Arc  welded  joint  of  reinforcing  steel  bar  \n5.6  Electroslag  pressure  welded  joint  of  reinforcing  steel  \nbar \n5.7  Gas  pressure  welded  joint  of  reinforcing  steel   bar \n5.8 T-joint  of  reinforcing  steel  bar  at  prefabricated  \ncomponents  \n6   Examine  of  weldor \n7   Welding   safety   \nAppendix A  Quality  acceptance  record  of  welded   joints  \ninspection  group   for  longitudinal  loaded  reinforcing  \nsteel  bars \nAppendix B  Certificate  of  weldor inspection  and  test   for  \nreinforcing  steel  bar  \nExplanation  of  wording  in  this  Specification   \nNormative  standard \nProvisions   explanation ",
+      "clean_text": "Contents \n1 General  provisions \n2 Terms  and  symbols \n3 Materials \n4 Welding  of  reinforcing  steel  bars \n4.1  General   stipulation \n4.2  Resistance   spot   welding  of  reinforcing  steel  bar \n4.3  Flash  butt  welding  of  reinforcing  steel  bar \n4.4  Flash  butt  welding   of  stirrup \n4.5  Arc  welding  of  reinforcing   steel  bar \n4.6  Electroslag   pressure  welding   of  reinforcing   steel  \nbar \n4.7  Gas  pressure  welding  of  reinforcing  steel   bar  \n4.8  Submerged-arc   pressure  welding  of   reinforcing  steel  \nbar  at   prefabricated   components   \n4.9   Submerged-arc  stud  welding  of  reinforcing  steel  \nbar  at  prefabricated  components \n5  Quality  inspection  and  acceptance \n5.1  General  requirement \n5.2  Welded  frame  and  welded  fabric  of  reinforcing  \nsteel  bars \n5.3  Flash  butt  welded  joint  of  reinforcing  steel  bar  \n5.4  Flash  butt  welded  joint  of  stirrup   \n5.5  Arc  welded  joint  of  reinforcing  steel  bar  \n5.6  Electroslag  pressure  welded  joint  of  reinforcing  steel  \nbar \n5.7  Gas  pressure  welded  joint  of  reinforcing  steel   bar \n5.8 T-joint  of  reinforcing  steel  bar  at  prefabricated  \ncomponents  \n6   Examine  of  weldor \n7   Welding   safety   \nAppendix A  Quality  acceptance  record  of  welded   joints  \ninspection  group   for  longitudinal  loaded  reinforcing  \nsteel  bars \nAppendix B  Certificate  of  weldor inspection  and  test   for  \nreinforcing  steel  bar  \nExplanation  of  wording  in  this  Specification   \nNormative  standard \nProvisions   explanation ",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 7,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 360,
+      "unique_chars": 150,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 7,
+      "bbox": null,
+      "raw_text": "7 \n1 总 则 \n1.0.1   为了在钢筋焊接施工中采用合理的焊接工艺和统一质量验收标准,做到技术先进,节\n材节能，经济合理，安全适用，确保质量，制订本规程。 \n1.0.2   本规程适用于一般工业与民用建筑工程混凝土结构中的钢筋焊接施工及质量检验与\n验收; 本规程适用的焊接方法包括钢筋电阻点焊、闪光对焊、箍筋闪光对焊、电弧焊、电渣\n压力焊、气压焊和预埋件T 形接头钢筋埋弧压力焊、埋弧螺柱焊等焊接方法。 \n1.0.3   本规程适用于热轧光圆钢筋、普通热轧带肋钢筋、细晶粒热轧带肋钢筋、冷轧带肋\n钢筋、余热处理钢筋等的合适钢筋直径和焊接方法，在本规程规定范围内选择使用。 \n1.0.4  从事钢筋焊接施工的焊工必须持有钢筋焊工考试合格证，才能按照合格证规定的范\n围上岗操作。 \n1.0.5  在进行钢筋焊接施工及质量检验与验收时，除按本规程执行外，尚应符合国家现行\n强制性标准的规定。 ",
+      "clean_text": "1 总 则 \n1.0.1   为了在钢筋焊接施工中采用合理的焊接工艺和统一质量验收标准,做到技术先进,节\n材节能,经济合理,安全适用,确保质量,制订本规程。 \n1.0.2   本规程适用于一般工业与民用建筑工程混凝土结构中的钢筋焊接施工及质量检验与\n验收; 本规程适用的焊接方法包括钢筋电阻点焊、闪光对焊、箍筋闪光对焊、电弧焊、电渣\n压力焊、气压焊和预埋件T 形接头钢筋埋弧压力焊、埋弧螺柱焊等焊接方法。 \n1.0.3   本规程适用于热轧光圆钢筋、普通热轧带肋钢筋、细晶粒热轧带肋钢筋、冷轧带肋\n钢筋、余热处理钢筋等的合适钢筋直径和焊接方法,在本规程规定范围内选择使用。 \n1.0.4  从事钢筋焊接施工的焊工必须持有钢筋焊工考试合格证,才能按照合格证规定的范\n围上岗操作。 \n1.0.5  在进行钢筋焊接施工及质量检验与验收时,除按本规程执行外,尚应符合国家现行\n强制性标准的规定。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 8,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1035,
+      "unique_chars": 182,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 8,
+      "bbox": null,
+      "raw_text": "8 \n2 术语和符号 \n2.1 术语 \n2.1.1   钢筋电阻点焊  resistance  spot  welding  of  reinforcing  steel  bar  \n将两钢筋安放成交叉叠接形式，压紧于两电极之间，利用电阻热熔化母材金属，加压\n形成焊点的一种压焊方法。 \n2.1.2  钢筋闪光对焊  flash  butt welding  of  reinforcing  steel  bar \n将两钢筋以对接形式安放在对焊机上，利用电阻热使接触点金属熔化，产生强烈闪光\n和飞溅，迅速施加顶锻力完成的一种压焊方法。 \n2.1.3  箍筋闪光对焊  flash  butt  welding  of  stirrup  \n将待焊箍筋两端以对接形式安放在对焊机上，利用电阻热使接触点金属熔化，产生强\n烈闪光和飞溅，迅速施加顶锻力，焊接形成封闭环式箍筋的一种压焊方法。 \n2.1.4   钢筋电弧焊   arc  welding  of  reinforcing  steel  bar \n钢筋电弧焊包括焊条电弧焊和二氧化碳气体保护电弧焊二种工艺方法。 \n钢筋焊条电弧焊是以焊条作为一极，钢筋为另一极，利用焊接电流通过产生的电弧热进\n行焊接的一种熔焊方法。 \n2.1.5   钢筋二氧化碳气体保护电弧焊   carbon-dioxide arc  welding  of reinforcing  \nsteel bar  \n以焊丝作为一极，钢筋为另一极，并以CO2气体作为电弧介质，保护金属熔滴、焊接熔\n池和焊接区高温金属的一种钢筋电弧焊方法。二氧化碳气体保护焊简称CO2 焊（ CO2 arc  \nwelding）。 \n2.1.6 钢筋电渣压力焊  electroslag  pressure  welding  of  reinforcing  steel  \nbar  \n将两钢筋安放成竖向对接形式，利用焊接电流通过两钢筋端面间隙，在焊剂层下形成电\n弧过程和电渣过程，产生电弧热和电阻热，熔化钢筋，加压完成的一种压焊方法。 \n2.1.7  钢筋气压焊  gas  pressure   welding   of  reinforcing  steel  bar \n采用氧乙炔火焰或氧液化石油气火焰，（或其他火焰）对两钢筋对接处加热，使其达到\n热塑性状态（固态）或熔化状态（熔态）后，加压完成的一种压焊方法。 \n加热达到固态的，约1150～1250℃，称钢筋固态气压焊；加热达到熔态的，在1540℃\n以上，称钢筋熔态气压焊。 \n2.1.8  预埋件钢筋埋弧压力焊  submerged-arc pressure welding of  reinforcing  \nsteel  bar  at  prefabricated  components  \n将钢筋与钢板安放成T 形接头形式，利用焊接电流通过，在焊剂层下产生电弧，形成熔",
+      "clean_text": "2 术语和符号 \n2.1 术语 \n2.1.1   钢筋电阻点焊  resistance  spot  welding  of  reinforcing  steel  bar  \n将两钢筋安放成交叉叠接形式,压紧于两电极之间,利用电阻热熔化母材金属,加压\n形成焊点的一种压焊方法。 \n2.1.2  钢筋闪光对焊  flash  butt welding  of  reinforcing  steel  bar \n将两钢筋以对接形式安放在对焊机上,利用电阻热使接触点金属熔化,产生强烈闪光\n和飞溅,迅速施加顶锻力完成的一种压焊方法。 \n2.1.3  箍筋闪光对焊  flash  butt  welding  of  stirrup  \n将待焊箍筋两端以对接形式安放在对焊机上,利用电阻热使接触点金属熔化,产生强\n烈闪光和飞溅,迅速施加顶锻力,焊接形成封闭环式箍筋的一种压焊方法。 \n2.1.4   钢筋电弧焊   arc  welding  of  reinforcing  steel  bar \n钢筋电弧焊包括焊条电弧焊和二氧化碳气体保护电弧焊二种工艺方法。 \n钢筋焊条电弧焊是以焊条作为一极,钢筋为另一极,利用焊接电流通过产生的电弧热进\n行焊接的一种熔焊方法。 \n2.1.5   钢筋二氧化碳气体保护电弧焊   carbon-dioxide arc  welding  of reinforcing  \nsteel bar  \n以焊丝作为一极,钢筋为另一极,并以CO2气体作为电弧介质,保护金属熔滴、焊接熔\n池和焊接区高温金属的一种钢筋电弧焊方法。二氧化碳气体保护焊简称CO2 焊( CO2 arc  \nwelding)。 \n2.1.6 钢筋电渣压力焊  electroslag  pressure  welding  of  reinforcing  steel  \nbar  \n将两钢筋安放成竖向对接形式,利用焊接电流通过两钢筋端面间隙,在焊剂层下形成电\n弧过程和电渣过程,产生电弧热和电阻热,熔化钢筋,加压完成的一种压焊方法。 \n2.1.7  钢筋气压焊  gas  pressure   welding   of  reinforcing  steel  bar \n采用氧乙炔火焰或氧液化石油气火焰,(或其他火焰)对两钢筋对接处加热,使其达到\n热塑性状态(固态)或熔化状态(熔态)后,加压完成的一种压焊方法。 \n加热达到固态的,约1150~1250°C,称钢筋固态气压焊;加热达到熔态的,在1540°C\n以上,称钢筋熔态气压焊。 \n2.1.8  预埋件钢筋埋弧压力焊  submerged-arc pressure welding of  reinforcing  \nsteel  bar  at  prefabricated  components  \n将钢筋与钢板安放成T 形接头形式,利用焊接电流通过,在焊剂层下产生电弧,形成熔",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 9,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 897,
+      "unique_chars": 253,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 9,
+      "bbox": null,
+      "raw_text": "9 \n池，加压完成的一种压焊方法。 \n2.1.9  预埋件钢筋埋弧螺柱焊  submerged-arc  stud  welding  of  reinforcing  \nstecl bar at  prefabricated  components  \n用电弧螺柱焊焊枪夹持钢筋,使钢筋垂直对准钢板，采用螺柱焊电源设备产生强电流、\n短时间的焊接电弧，在熔剂层保护下使钢筋焊接端面与钢板产生熔池后，适时将钢筋插入熔\n池，形成T 形接头的焊接方法。 \n2.1.10  普通热轧钢筋   Hot rolled bars  \n    按热轧状态交货的钢筋，其金相组织主要是铁素体加珠光体，不得有影响使用性能的其\n他组织存在。 \n2.1.11  细晶粒热轧钢筋  hot rolled bars fine grain  \n在热轧过程中，通过控轧和控冷工艺形成的细晶粒钢筋，其金相组织主要是铁素体加珠\n光体，不得有影响使用性能的其他组织存在，晶粒度不粗于9 级。 \n2.1.12  压入深度  pressed  depth  \n 在焊接骨架或焊接网的电阻点焊中，两钢筋相互压入的深度与较小钢筋直径比，以%表\n示。 \n2.1.13  待焊箍筋   waiting   weld   stirrup  \n   用调直的钢筋，按箍筋的内净空尺寸和角度弯制成设计规定的形状，等待进行闪光对\n焊的箍筋。 \n2.1.14  对焊箍筋   butt welded srirrup  \n待焊箍筋经闪光对焊形成的封闭环式箍筋。 \n2.1.15  焊缝余高  reinforcement ；excess weld  metal  \n焊缝表面两焊趾连线上的那部分金属高度。 \n2.1.16  熔合区 bond  \n焊接接头中，焊缝与热影响区相互过渡的区域。 \n2.1.17  热影响区 heat-affected  zone  \n焊接或热切割过程中，钢筋母材因受热的影响（但未熔化），使金属组织和力学性能发生\n变化的区域。 \n若进一步区分，热影响区又可分成晶粒长大的粗晶区，混晶区（不完全重结晶区）和细 \n晶区（重结晶区）等。 \n2.1.18  延性断裂  ductile  fracture  \n伴随明显塑性变形而形成延性断口（断裂面与拉应力垂直或倾斜，其上具有细小的凹凸，\n呈纤维状）的断裂。 \n2.1.19  脆性断裂  brittle  fracture  \n几乎不伴随塑性变形而形成脆性断口（断裂面通常与拉应力垂直，宏观上由具有光泽的\n亮面组成）的断裂。 ",
+      "clean_text": "池,加压完成的一种压焊方法。 \n2.1.9  预埋件钢筋埋弧螺柱焊  submerged-arc  stud  welding  of  reinforcing  \nstecl bar at  prefabricated  components  \n用电弧螺柱焊焊枪夹持钢筋,使钢筋垂直对准钢板,采用螺柱焊电源设备产生强电流、\n短时间的焊接电弧,在熔剂层保护下使钢筋焊接端面与钢板产生熔池后,适时将钢筋插入熔\n池,形成T 形接头的焊接方法。 \n2.1.10  普通热轧钢筋   Hot rolled bars  \n    按热轧状态交货的钢筋,其金相组织主要是铁素体加珠光体,不得有影响使用性能的其\n他组织存在。 \n2.1.11  细晶粒热轧钢筋  hot rolled bars fine grain  \n在热轧过程中,通过控轧和控冷工艺形成的细晶粒钢筋,其金相组织主要是铁素体加珠\n光体,不得有影响使用性能的其他组织存在,晶粒度不粗于9 级。 \n2.1.12  压入深度  pressed  depth  \n 在焊接骨架或焊接网的电阻点焊中,两钢筋相互压入的深度与较小钢筋直径比,以%表\n示。 \n2.1.13  待焊箍筋   waiting   weld   stirrup  \n   用调直的钢筋,按箍筋的内净空尺寸和角度弯制成设计规定的形状,等待进行闪光对\n焊的箍筋。 \n2.1.14  对焊箍筋   butt welded srirrup  \n待焊箍筋经闪光对焊形成的封闭环式箍筋。 \n2.1.15  焊缝余高  reinforcement ;excess weld  metal  \n焊缝表面两焊趾连线上的那部分金属高度。 \n2.1.16  熔合区 bond  \n焊接接头中,焊缝与热影响区相互过渡的区域。 \n2.1.17  热影响区 heat-affected  zone  \n焊接或热切割过程中,钢筋母材因受热的影响(但未熔化),使金属组织和力学性能发生\n变化的区域。 \n若进一步区分,热影响区又可分成晶粒长大的粗晶区,混晶区(不完全重结晶区)和细 \n晶区(重结晶区)等。 \n2.1.18  延性断裂  ductile  fracture  \n伴随明显塑性变形而形成延性断口(断裂面与拉应力垂直或倾斜,其上具有细小的凹凸,\n呈纤维状)的断裂。 \n2.1.19  脆性断裂  brittle  fracture  \n几乎不伴随塑性变形而形成脆性断口(断裂面通常与拉应力垂直,宏观上由具有光泽的\n亮面组成)的断裂。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 10,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 566,
+      "unique_chars": 115,
+      "image_area_ratio": 0.0017,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 10,
+      "bbox": null,
+      "raw_text": "10 \n2.2.1 钢筋符号 \n      φ-HPB 300 钢筋 \n-HRB 335 钢筋 \nF-HRBF 335 钢筋 \n-HRB 400 钢筋 \nF-HRBF 400 钢筋 \n-HRB 500 钢筋 \nF-HRBF 500 钢筋 \nR -RRB 400 钢筋 \nφ\nR-CRB550 钢筋 \n2.2.2 焊接接头尺寸符号 \n      d-钢筋（箍筋）直径 \n      l-帮条、搭接长度 \n      Lg-箍筋下料长度 \n      Bg-箍筋内净宽度 \n      Lg-箍筋内净长度 \nb-焊缝表面宽度 \ns-焊缝厚度 \nk-焊脚尺寸 \nhy-焊缝余高 \n2.2.3 焊接工艺符号 \n      L1-左调伸长度 \n      L2-右调伸长度 \n      Fj-夹紧力 \n      Fd-顶锻力 \n      Ft-弹性压力 \n      S-动钳口位移 \n      I2-二次电流 \n      I2h-二次焊接电流 \n      I2f-二次分流电流 \n      t1-烧化时间 \n      t1.1-一次烧化时间 \n      t1.2-二次烧化时间 \n      t2-预热时间 \n      t3-顶锻时间 \n      t3.1-有电顶锻时间 \n      t3.2-无电顶锻时间 \n      A-烧化留量 \n      a1-左烧化留量 \n      a2-右烧化留量 \n      A1-一次烧化留量 \n      a1.1-左一次烧化留量 \n      a2.1-右一次烧化留量 \n      A2-二次烧化留量 \na1.2-左二次烧化留量 \na2.2-右二次烧化留量 \n      B-预热留量 \n      b1-左预热留量 \n      b2-右预热留量 \n      C-顶锻留量 \n      c1-左顶锻留量 \n      c2-右顶锻留量 \n      c1′-左有电顶锻留量 \n      c2′-右有电顶锻留量 \n      c1″-左无电顶锻留量 \n      c2″-右无电顶锻留量 \n      △-焊接总留量 \n2.2.4 钢筋力学性能符号 \n      ReH-上屈服强度 \n      ReL-下屈服强度 \n      Rm-抗拉强度 \nA- 断后伸长率 \n2.2   符 号 ",
+      "clean_text": "2.2.1 钢筋符号 \n      φ-HPB 300 钢筋 \n-HRB 335 钢筋 \nF-HRBF 335 钢筋 \n-HRB 400 钢筋 \nF-HRBF 400 钢筋 \n-HRB 500 钢筋 \nF-HRBF 500 钢筋 \nR -RRB 400 钢筋 \nφ\nR-CRB550 钢筋 \n2.2.2 焊接接头尺寸符号 \n      d-钢筋(箍筋)直径 \n      l-帮条、搭接长度 \n      Lg-箍筋下料长度 \n      Bg-箍筋内净宽度 \n      Lg-箍筋内净长度 \nb-焊缝表面宽度 \ns-焊缝厚度 \nk-焊脚尺寸 \nhy-焊缝余高 \n2.2.3 焊接工艺符号 \n      L1-左调伸长度 \n      L2-右调伸长度 \n      Fj-夹紧力 \n      Fd-顶锻力 \n      Ft-弹性压力 \n      S-动钳口位移 \n      I2-二次电流 \n      I2h-二次焊接电流 \n      I2f-二次分流电流 \n      t1-烧化时间 \n      t1.1-一次烧化时间 \n      t1.2-二次烧化时间 \n      t2-预热时间 \n      t3-顶锻时间 \n      t3.1-有电顶锻时间 \n      t3.2-无电顶锻时间 \n      A-烧化留量 \n      a1-左烧化留量 \n      a2-右烧化留量 \n      A1-一次烧化留量 \n      a1.1-左一次烧化留量 \n      a2.1-右一次烧化留量 \n      A2-二次烧化留量 \na1.2-左二次烧化留量 \na2.2-右二次烧化留量 \n      B-预热留量 \n      b1-左预热留量 \n      b2-右预热留量 \n      C-顶锻留量 \n      c1-左顶锻留量 \n      c2-右顶锻留量 \n      c1′-左有电顶锻留量 \n      c2′-右有电顶锻留量 \n      c1′′-左无电顶锻留量 \n      c2′′-右无电顶锻留量 \n      △-焊接总留量 \n2.2.4 钢筋力学性能符号 \n      ReH-上屈服强度 \n      ReL-下屈服强度 \n      Rm-抗拉强度 \nA- 断后伸长率 \n2.2   符 号 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 11,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1249,
+      "unique_chars": 140,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "3  材  料 \n3.0.1  适用于本规程的焊接钢筋，其力学性能和化学成分应分别符合下列现行国家标准的\n规定： \n《钢筋混凝土用钢 第2 部分：热轧带肋钢筋》GB 1499.2； \n《钢筋混凝土用钢 第1 部分：热轧光圆钢筋》GB 1499.1； \n《钢筋混凝土用余热处理钢筋》GB 13014； \n《冷轧带肋钢筋》GB 13788。  \n3.0.2  预埋件接头、熔槽帮条焊接头和坡口焊接头中的钢板和型钢，一般可采用低碳钢和\n低合金钢，其力学性能和化学成分应符合现行国家标准《碳素结构钢》GB/T 700 或《低合\n金高强度结构钢》GB/T 1591 中的规定。 \n3.0.3  钢筋电弧焊所采用的焊条和焊丝，其型号应根据设计确定；若设计无规\n定时，可按表3.0.3 选用。                                                                  \n表3.0.3   钢筋电弧焊焊接材料匹配推荐表 \n电弧焊接头型式 \n钢筋牌号 \n帮条焊 \n搭接焊 \n坡口焊 \n熔槽帮条焊 \n预埋件穿孔塞焊 \n窄间隙焊 \n钢筋与钢板搭接焊 \n预埋件T 形角焊 \nHPB 235 \nGB/T 5117： E43XX \nGB/T 8110： \nER49、50-X \nGB/T 5117： E43XX \nGB/T 8110： \nER49、50-X \nGB/T 5117： E43XX  \nGB/T 8110： \nER49、50-X \nGB/T 5117： E43XX  \nGB/T 8110： \nER49、50-X \nHPB 300 \nGB/T 5117： E43XX  \nGB/T 8110： \nER49、50-X \nGB/T 5117： E43XX  \nGB/T 8110： \nER49、50-X \nGB/T 5117： E43XX  \nGB/T 8110： \nER49、50-X \nGB/T 5117： E43XX  \nGB/T 8110： \nER49、50-X \nHRB 335 \n HRBF 335 \nGB/T 5117： \nE43XX  E50XX \nGB/T 5118： E50XX-X \nGB/T 8110： \nER49、50-X \nGB/T 5117： E50XX \nGB/T 5118： \nE50XX-X \nGB/T 8110： \nER49、50-X \nGB/T5117： \nE5015、16 \nGB/T 5118： \nE5015、16-X \nGB/T 8110： \nER49、50-X \nGB/T 5117： \nE43XX  E50XX \nGB/T 5118： E50XX-X \nGB/T 8110： \nER49、50-X \nHRB 400  \nHRBF 400 \nGB/T 5117： E50XX \nGB/T 5118： E50XX-X \nGB/T 8110： \nER 50-X \nGB/T 5118： \nE55XX-X \nGB/T 8110： \nER 50、55-X  \nGB/T 5118： \nE5515、16-X \nGB/T 8110： \nER 50、55-X  \nGB/T 5117： E50XX \nGB/T 5118： E50XX-X \nGB/T 8110： \nER 50-X \nHRB 500  \nHRBF 500 \nGB/T 5118： \nE55、60XX-X \nGB/T 8110： \nER 55-X \nGB/T 5118： \nE60XX-X \nGB/T 5118： \nE6015、16-X \nGB/T 5118： \nE55、60XX-X \nGB/T 8110： \nER 55-X \nKL 400 \nGB/T 5118： \nE55XX-X \nGB/T 8110： \nER 55-X \nGB/T 5118： \nE55XX-X \nGB/T 5118： \nE5515、16-X \nGB/T 5118： \nE55XX-X \nGB/T 8110： \nER 55-X ",
+      "clean_text": "3  材  料 \n3.0.1  适用于本规程的焊接钢筋,其力学性能和化学成分应分别符合下列现行国家标准的\n规定: \n《钢筋混凝土用钢 第2 部分:热轧带肋钢筋》GB 1499.2; \n《钢筋混凝土用钢 第1 部分:热轧光圆钢筋》GB 1499.1; \n《钢筋混凝土用余热处理钢筋》GB 13014; \n《冷轧带肋钢筋》GB 13788。  \n3.0.2  预埋件接头、熔槽帮条焊接头和坡口焊接头中的钢板和型钢,一般可采用低碳钢和\n低合金钢,其力学性能和化学成分应符合现行国家标准《碳素结构钢》GB/T 700 或《低合\n金高强度结构钢》GB/T 1591 中的规定。 \n3.0.3  钢筋电弧焊所采用的焊条和焊丝,其型号应根据设计确定;若设计无规\n定时,可按表3.0.3 选用。                                                                  \n表3.0.3   钢筋电弧焊焊接材料匹配推荐表 \n电弧焊接头型式 \n钢筋牌号 \n帮条焊 \n搭接焊 \n坡口焊 \n熔槽帮条焊 \n预埋件穿孔塞焊 \n窄间隙焊 \n钢筋与钢板搭接焊 \n预埋件T 形角焊 \nHPB 235 \nGB/T 5117: E43XX \nGB/T 8110: \nER49、50-X \nGB/T 5117: E43XX \nGB/T 8110: \nER49、50-X \nGB/T 5117: E43XX  \nGB/T 8110: \nER49、50-X \nGB/T 5117: E43XX  \nGB/T 8110: \nER49、50-X \nHPB 300 \nGB/T 5117: E43XX  \nGB/T 8110: \nER49、50-X \nGB/T 5117: E43XX  \nGB/T 8110: \nER49、50-X \nGB/T 5117: E43XX  \nGB/T 8110: \nER49、50-X \nGB/T 5117: E43XX  \nGB/T 8110: \nER49、50-X \nHRB 335 \n HRBF 335 \nGB/T 5117: \nE43XX  E50XX \nGB/T 5118: E50XX-X \nGB/T 8110: \nER49、50-X \nGB/T 5117: E50XX \nGB/T 5118: \nE50XX-X \nGB/T 8110: \nER49、50-X \nGB/T5117: \nE5015、16 \nGB/T 5118: \nE5015、16-X \nGB/T 8110: \nER49、50-X \nGB/T 5117: \nE43XX  E50XX \nGB/T 5118: E50XX-X \nGB/T 8110: \nER49、50-X \nHRB 400  \nHRBF 400 \nGB/T 5117: E50XX \nGB/T 5118: E50XX-X \nGB/T 8110: \nER 50-X \nGB/T 5118: \nE55XX-X \nGB/T 8110: \nER 50、55-X  \nGB/T 5118: \nE5515、16-X \nGB/T 8110: \nER 50、55-X  \nGB/T 5117: E50XX \nGB/T 5118: E50XX-X \nGB/T 8110: \nER 50-X \nHRB 500  \nHRBF 500 \nGB/T 5118: \nE55、60XX-X \nGB/T 8110: \nER 55-X \nGB/T 5118: \nE60XX-X \nGB/T 5118: \nE6015、16-X \nGB/T 5118: \nE55、60XX-X \nGB/T 8110: \nER 55-X \nKL 400 \nGB/T 5118: \nE55XX-X \nGB/T 8110: \nER 55-X \nGB/T 5118: \nE55XX-X \nGB/T 5118: \nE5515、16-X \nGB/T 5118: \nE55XX-X \nGB/T 8110: \nER 55-X ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 12,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 488,
+      "unique_chars": 140,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 2,
+      "bbox": null,
+      "raw_text": "2 \n3.0.4  采用的焊条应符合现行国家标准《碳钢焊条》GB/T 5117 或《低合金钢焊条》GB/T \n5118 的规定。 \n3.0.5  采用的焊丝应符合现行国家标准《气体保护电弧焊用碳钢、低合金钢焊丝》GB/T 8110\n的规定。 \n3.0.6   氧气的质量应符合现行国家标准《工业用氧》GB/T 3863 的规定，其纯度应大于或\n等于99.5%。 \n乙炔的质量应符合现行国家标准《溶解乙炔》GB 6819 的规定，其纯度应大于或等于\n98.0%。 \n液化石油气应符合现行国家标准《液化石油气》GB 11174 或《油气田液化石油气》GB \n9052.1 的各项规定。 \n二氧化碳应符合国家现行标准《焊接用二氧化碳》HG/T 2537 中优等品的规定。 \n3.0.7  在电渣压力焊、预埋件钢筋埋弧压力焊和预埋件钢筋埋弧螺柱焊中，可采用HJ431\n焊剂。 \n3.0.8   凡施焊的各种钢筋、钢板均应有质量证明书；焊条、焊丝、氧气、乙炔、液化石油\n气、二氧化碳、焊剂应有产品合格证。 \n3.0.9   钢筋进厂(场)时，应按现行国家标准中的规定，抽取试件作力学性能检验，其质量\n必须符合有关标准规定。 \n3.0.10   各种焊接材料应分类存放、妥善管理；应采取防止锈蚀、受潮变质的措施。 ",
+      "clean_text": "3.0.4  采用的焊条应符合现行国家标准《碳钢焊条》GB/T 5117 或《低合金钢焊条》GB/T \n5118 的规定。 \n3.0.5  采用的焊丝应符合现行国家标准《气体保护电弧焊用碳钢、低合金钢焊丝》GB/T 8110\n的规定。 \n3.0.6   氧气的质量应符合现行国家标准《工业用氧》GB/T 3863 的规定,其纯度应大于或\n等于99.5%。 \n乙炔的质量应符合现行国家标准《溶解乙炔》GB 6819 的规定,其纯度应大于或等于\n98.0%。 \n液化石油气应符合现行国家标准《液化石油气》GB 11174 或《油气田液化石油气》GB \n9052.1 的各项规定。 \n二氧化碳应符合国家现行标准《焊接用二氧化碳》HG/T 2537 中优等品的规定。 \n3.0.7  在电渣压力焊、预埋件钢筋埋弧压力焊和预埋件钢筋埋弧螺柱焊中,可采用HJ431\n焊剂。 \n3.0.8   凡施焊的各种钢筋、钢板均应有质量证明书;焊条、焊丝、氧气、乙炔、液化石油\n气、二氧化碳、焊剂应有产品合格证。 \n3.0.9   钢筋进厂(场)时,应按现行国家标准中的规定,抽取试件作力学性能检验,其质量\n必须符合有关标准规定。 \n3.0.10   各种焊接材料应分类存放、妥善管理;应采取防止锈蚀、受潮变质的措施。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 13,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 606,
+      "unique_chars": 64,
+      "image_area_ratio": 0.0349,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 3,
+      "bbox": null,
+      "raw_text": "3 \n4   钢筋焊接 \n4.1  一般规定 \n4.1.1  钢筋焊接时，各种焊接方法的适用范围见表4.1.1 的规定。 \n表4.1.1 钢筋焊接方法的适用范围 \n适 用 范 围 \n焊接方法 \n接头型式 \n钢筋牌号 \n钢筋直径（mm） \n电阻点焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nCRB550 \n6～16 \n6～16 \n6～16 \n5～12 \n闪光对焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500 HRBF500   \nRRB400  \n8～22 \n8～32 \n8～32 \n10～32 \n10～32 \n箍筋闪光对焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \n6～16 \n6～16 \n6～16 \n双面焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n6～22 \n6～40 \n6～40 \n6～40 \n帮\n条\n焊 \n单面焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n6～22 \n6～40 \n6～40 \n6～40 \n双面焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n6～22 \n6～40 \n6～40 \n6～40 \n搭\n接\n焊 \n单面焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n6～22 \n6～40 \n6～40 \n6～40 \n电\n弧 \n焊 \n熔槽帮条焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n20～22 \n20～40 \n20～40 \n20～40 ",
+      "clean_text": "4   钢筋焊接 \n4.1  一般规定 \n4.1.1  钢筋焊接时,各种焊接方法的适用范围见表4.1.1 的规定。 \n表4.1.1 钢筋焊接方法的适用范围 \n适 用 范 围 \n焊接方法 \n接头型式 \n钢筋牌号 \n钢筋直径(mm) \n电阻点焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nCRB550 \n6~16 \n6~16 \n6~16 \n5~12 \n闪光对焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500 HRBF500   \nRRB400  \n8~22 \n8~32 \n8~32 \n10~32 \n10~32 \n箍筋闪光对焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \n6~16 \n6~16 \n6~16 \n双面焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n6~22 \n6~40 \n6~40 \n6~40 \n帮\n条\n焊 \n单面焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n6~22 \n6~40 \n6~40 \n6~40 \n双面焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n6~22 \n6~40 \n6~40 \n6~40 \n搭\n接\n焊 \n单面焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n6~22 \n6~40 \n6~40 \n6~40 \n电\n弧 \n焊 \n熔槽帮条焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n20~22 \n20~40 \n20~40 \n20~40 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 14,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 812,
+      "unique_chars": 126,
+      "image_area_ratio": 0.0278,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 4,
+      "bbox": null,
+      "raw_text": "4 \n续表4.1.1 \n适用范围 \n焊接方法 \n接头型式 \n钢筋牌号 \n 钢筋直径（mm） \n平焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n18～40 \n18～40 \n18～40 \n18～40 \n坡\n口\n焊 \n立焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n18～40 \n18～40 \n18～40 \n18～40 \n钢筋与钢板 \n搭接焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n8～40 \n8～40 \n8～40 \n8～40 \n窄间隙焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \n16～40 \n 16～40 \n 16～40 \n角焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n6～25 \n6～25 \n6～25 \n6～25 \n穿孔塞焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n20～25 \n20～25 \n20～25 \n20～25 \n埋弧压力焊 \n电\n弧\n焊 \n预\n埋\n件\n钢\n筋 \n埋弧螺柱焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n6～25 \n6～25 \n6～25 \n6～25 \n电渣压力焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n12～32 \n12～32 \n12～32 \n12～32 \n固  态 \n气 \n压 \n焊 \n熔  态 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n12～40 \n12～40 \n12～40 \n12～40 \n注：1.电阻点焊时，适用范围的钢筋直径指两根不同直径钢筋交叉叠接中较小钢筋的直径； \n2.电弧焊含焊条电弧焊和CO2气体保护电弧焊； \n3.在生产中，对于有较高要求的抗震结构用钢筋，在牌号后加E（例如：HRB400E，HRBF400E）可参照同级\n别钢筋施焊。 \n4.生产中，如果有HPB235 钢筋需要进行焊接时，可参考采用HPB300 钢筋的焊接工艺参数。 ",
+      "clean_text": "续表4.1.1 \n适用范围 \n焊接方法 \n接头型式 \n钢筋牌号 \n 钢筋直径(mm) \n平焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n18~40 \n18~40 \n18~40 \n18~40 \n坡\n口\n焊 \n立焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n18~40 \n18~40 \n18~40 \n18~40 \n钢筋与钢板 \n搭接焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n8~40 \n8~40 \n8~40 \n8~40 \n窄间隙焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \n16~40 \n 16~40 \n 16~40 \n角焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n6~25 \n6~25 \n6~25 \n6~25 \n穿孔塞焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n20~25 \n20~25 \n20~25 \n20~25 \n埋弧压力焊 \n电\n弧\n焊 \n预\n埋\n件\n钢\n筋 \n埋弧螺柱焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n6~25 \n6~25 \n6~25 \n6~25 \n电渣压力焊 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n12~32 \n12~32 \n12~32 \n12~32 \n固  态 \n气 \n压 \n焊 \n熔  态 \nHPB300 \nHRB335  HRBF335 \nHRB400  HRBF400 \nHRB500  HRBF500 \n12~40 \n12~40 \n12~40 \n12~40 \n注:1.电阻点焊时,适用范围的钢筋直径指两根不同直径钢筋交叉叠接中较小钢筋的直径; \n2.电弧焊含焊条电弧焊和CO2气体保护电弧焊; \n3.在生产中,对于有较高要求的抗震结构用钢筋,在牌号后加E(例如:HRB400E,HRBF400E)可参照同级\n别钢筋施焊。 \n4.生产中,如果有HPB235 钢筋需要进行焊接时,可参考采用HPB300 钢筋的焊接工艺参数。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 15,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 997,
+      "unique_chars": 269,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 5,
+      "bbox": null,
+      "raw_text": "5 \n4.1.2  细晶粒热轧钢筋 HRBF335、HRBF400、HRBF500 施焊时，可采用与HRB335、HRB400、\nHRB500 钢筋相同的或者近似的，并经试验确认的焊接工艺参数。 \n4.1.3  电渣压力焊适用于柱、墙、构筑物等现浇混凝土结构中竖向受力钢筋的连接；不得\n在竖向焊接后横置于梁、板等构件中作水平钢筋使用。 \n4.1.4  在工程开工正式焊接之前，参与该项施焊的焊工应进行现场条件下的焊接工艺试\n验，并经试验合格后，方可正式生产。试验结果应符合质量检验与验收时的要求。 \n4.1.5  钢筋焊接施工之前，应清除钢筋、钢板焊接部位以及钢筋与电极接触处表面上的锈\n斑、油污、杂物等；钢筋端部当有弯折、扭曲时，应予以矫直或切除。 \n4.1.6  带肋钢筋进行闪光对焊、电弧焊、电渣压力焊和气压焊时，宜将纵肋对纵肋安放和\n焊接。 \n4.1.7  焊剂应存放在干燥的库房内，若受潮时，在使用前应经250～350\n0C 烘焙2h。使用中\n回收的焊剂应清除熔渣和杂物，并应与新焊剂混合均匀后使用。 \n4.1.8  两根同牌号、不同直径的钢筋可进行闪光对焊、电渣压力焊或气压焊，闪光对焊时\n其径差不得超过4mm，电渣压力焊或气压焊时，其径差不得超过7mm。焊接工艺参数可在大、\n小直径钢筋焊接工艺参数之间偏大选用，两根钢筋的轴线应在同一直线上。对接头强度的要\n求，应按较小直径钢筋计算。 \n4.1.9  两根同直径、不同牌号的钢筋可进行电渣压力焊或气压焊，其钢筋牌号应在表4.1.1\n的范围内，焊接工艺参数按较高牌号钢筋选用，对接头强度的要求按较低牌号钢筋强度计算。 \n4.1.10  进行电阻点焊、闪光对焊、埋弧压力焊时，应随时观察电源电压的波动情报况；当\n电源电压下降大于5%、小于8%时，应采取提高焊接变压器级数的措施；当大于或等于8%时，\n不得进行焊接。 \n4.1.11  在环境温度低于-5℃条件下施焊时，焊接工艺应符合下列要求： \n1 闪光对焊，宜采用预热闪光焊或闪光一预热闪光焊；可增加调伸长度，采用较低变压器级\n数，增加预热次数和间歇时间。 \n2 电弧焊时，宜增大焊接电流，减低焊接速度。 \n电弧帮条焊或搭接焊时，第一层焊缝应从中间引弧，向两端施焊；以后各层控温施焊，\n层间温度控制在150～350℃之间。多层施焊时，可采用回火焊道施焊。 \n4.1.12  当环境温度低于-20℃时，不宜进行各种焊接。 \n4.1.13  雨天、雪天不宜在现场进行施焊；必须施焊时，应采取有效遮蔽措施。焊后未冷却\n接头不得碰到冰雪。 ",
+      "clean_text": "4.1.2  细晶粒热轧钢筋 HRBF335、HRBF400、HRBF500 施焊时,可采用与HRB335、HRB400、\nHRB500 钢筋相同的或者近似的,并经试验确认的焊接工艺参数。 \n4.1.3  电渣压力焊适用于柱、墙、构筑物等现浇混凝土结构中竖向受力钢筋的连接;不得\n在竖向焊接后横置于梁、板等构件中作水平钢筋使用。 \n4.1.4  在工程开工正式焊接之前,参与该项施焊的焊工应进行现场条件下的焊接工艺试\n验,并经试验合格后,方可正式生产。试验结果应符合质量检验与验收时的要求。 \n4.1.5  钢筋焊接施工之前,应清除钢筋、钢板焊接部位以及钢筋与电极接触处表面上的锈\n斑、油污、杂物等;钢筋端部当有弯折、扭曲时,应予以矫直或切除。 \n4.1.6  带肋钢筋进行闪光对焊、电弧焊、电渣压力焊和气压焊时,宜将纵肋对纵肋安放和\n焊接。 \n4.1.7  焊剂应存放在干燥的库房内,若受潮时,在使用前应经250~350\n0C 烘焙2h。使用中\n回收的焊剂应清除熔渣和杂物,并应与新焊剂混合均匀后使用。 \n4.1.8  两根同牌号、不同直径的钢筋可进行闪光对焊、电渣压力焊或气压焊,闪光对焊时\n其径差不得超过4mm,电渣压力焊或气压焊时,其径差不得超过7mm。焊接工艺参数可在大、\n小直径钢筋焊接工艺参数之间偏大选用,两根钢筋的轴线应在同一直线上。对接头强度的要\n求,应按较小直径钢筋计算。 \n4.1.9  两根同直径、不同牌号的钢筋可进行电渣压力焊或气压焊,其钢筋牌号应在表4.1.1\n的范围内,焊接工艺参数按较高牌号钢筋选用,对接头强度的要求按较低牌号钢筋强度计算。 \n4.1.10  进行电阻点焊、闪光对焊、埋弧压力焊时,应随时观察电源电压的波动情报况;当\n电源电压下降大于5%、小于8%时,应采取提高焊接变压器级数的措施;当大于或等于8%时,\n不得进行焊接。 \n4.1.11  在环境温度低于-5°C条件下施焊时,焊接工艺应符合下列要求: \n1 闪光对焊,宜采用预热闪光焊或闪光一预热闪光焊;可增加调伸长度,采用较低变压器级\n数,增加预热次数和间歇时间。 \n2 电弧焊时,宜增大焊接电流,减低焊接速度。 \n电弧帮条焊或搭接焊时,第一层焊缝应从中间引弧,向两端施焊;以后各层控温施焊,\n层间温度控制在150~350°C之间。多层施焊时,可采用回火焊道施焊。 \n4.1.12  当环境温度低于-20°C时,不宜进行各种焊接。 \n4.1.13  雨天、雪天不宜在现场进行施焊;必须施焊时,应采取有效遮蔽措施。焊后未冷却\n接头不得碰到冰雪。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 16,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 805,
+      "unique_chars": 212,
+      "image_area_ratio": 0.0715,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 6,
+      "bbox": null,
+      "raw_text": "6 \n4.1.14  在现场进行闪光对焊或电弧焊，当超过四级风力时，应采取挡风措施。进行气压焊，\n当超过三级风力时，应采取挡风措施。 \n4.1.15  焊机应经常维护保养和定期检修，确保正常使用。 \n4.2  钢筋电阻点焊 \n4.2.1  混凝土结构中钢筋焊接骨架和钢筋焊接网，宜采用电阻点焊制作。 \n4.2.2  钢筋焊接骨架和钢筋焊接网可由HPB300、HRB335、HRBF335、HRB400、HRBF400、\nHRB500、CRB550 钢筋制成。 \n当两根钢筋直径不同时，焊接骨架较小钢筋直径小于或等于10mm 时，大、小钢筋直\n径之比不宜大于3；当较小钢筋直径为12～16mm 时，大、小钢筋直径之比不宜大于2。 \n焊接网较小钢筋直径不得小于较大钢筋直径的0.6 倍。 \n4.2.3  电阻点焊的工艺过程中，应包括预压，通电、锻压 \n三个阶段，其示意见图4.2.3。                           \n4.2.4  电阻点焊的工艺参数应根据钢筋牌号、直径及焊机性         \n能等具体情况，选择变压器级数、焊接通电时间和电极压力。       图4.2.3 点焊过程示意图 \n4.2.5  焊点的压入深度应为较小钢筋直径的18%～25%。      t1-预压时间；t2-通电时间； t3-锻压时间； \n4.2.6  大型钢筋焊接网、水泥管钢筋焊接骨架等适用于成批生产；焊接时应按设备使用说明\n书中的规定进行安装、调试和操作，根据钢筋直径选用合适电极压力、焊接电流和焊接通电\n时间。 \n4.2.7  在点焊生产中，应经常保持电极与钢筋之间接触面的清洁平整；当电极使用变形时，\n应及时修整。 \n4.2.8  钢筋点焊生产过程中，应随时检查制品的外观质量；当发现焊接缺陷时，应查找原因\n并采取措施，及时消除。 \n4.3 钢筋闪光对焊 \n4.3.1 钢筋闪光对焊有3 种工艺方法，见图4.3.1。 \n                                 图 4.3.1  钢筋闪光对焊工艺过程图解 \n（a） 连续闪光焊；（b）预热闪光焊；（c）闪光一预热闪光焊 \nt1 —烧化时间；  t1.1 —一次烧化时间； t1.2 —二次烧化时间； \nt2 —预热时间；t3.1 —有电顶锻时间；t3.2 —无电顶锻时间 ",
+      "clean_text": "4.1.14  在现场进行闪光对焊或电弧焊,当超过四级风力时,应采取挡风措施。进行气压焊,\n当超过三级风力时,应采取挡风措施。 \n4.1.15  焊机应经常维护保养和定期检修,确保正常使用。 \n4.2  钢筋电阻点焊 \n4.2.1  混凝土结构中钢筋焊接骨架和钢筋焊接网,宜采用电阻点焊制作。 \n4.2.2  钢筋焊接骨架和钢筋焊接网可由HPB300、HRB335、HRBF335、HRB400、HRBF400、\nHRB500、CRB550 钢筋制成。 \n当两根钢筋直径不同时,焊接骨架较小钢筋直径小于或等于10mm 时,大、小钢筋直\n径之比不宜大于3;当较小钢筋直径为12~16mm 时,大、小钢筋直径之比不宜大于2。 \n焊接网较小钢筋直径不得小于较大钢筋直径的0.6 倍。 \n4.2.3  电阻点焊的工艺过程中,应包括预压,通电、锻压 \n三个阶段,其示意见图4.2.3。                           \n4.2.4  电阻点焊的工艺参数应根据钢筋牌号、直径及焊机性         \n能等具体情况,选择变压器级数、焊接通电时间和电极压力。       图4.2.3 点焊过程示意图 \n4.2.5  焊点的压入深度应为较小钢筋直径的18%~25%。      t1-预压时间;t2-通电时间; t3-锻压时间; \n4.2.6  大型钢筋焊接网、水泥管钢筋焊接骨架等适用于成批生产;焊接时应按设备使用说明\n书中的规定进行安装、调试和操作,根据钢筋直径选用合适电极压力、焊接电流和焊接通电\n时间。 \n4.2.7  在点焊生产中,应经常保持电极与钢筋之间接触面的清洁平整;当电极使用变形时,\n应及时修整。 \n4.2.8  钢筋点焊生产过程中,应随时检查制品的外观质量;当发现焊接缺陷时,应查找原因\n并采取措施,及时消除。 \n4.3 钢筋闪光对焊 \n4.3.1 钢筋闪光对焊有3 种工艺方法,见图4.3.1。 \n                                 图 4.3.1  钢筋闪光对焊工艺过程图解 \n(a) 连续闪光焊;(b)预热闪光焊;(c)闪光一预热闪光焊 \nt1 —烧化时间;  t1.1 —一次烧化时间; t1.2 —二次烧化时间; \nt2 —预热时间;t3.1 —有电顶锻时间;t3.2 —无电顶锻时间 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 17,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 551,
+      "unique_chars": 151,
+      "image_area_ratio": 0.07,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 7,
+      "bbox": null,
+      "raw_text": "7 \n     生产中，可按不同条件进行选用: \n     1 当钢筋直径较小，钢筋强度级别较低，在表4.3.2 规定的范围内，可采用“连续闪光\n焊”； \n     2 当超过表中规定，且钢筋端面较平整，宜采用“预热闪光焊”； \n     3 当超过表中规定，且钢筋端面不平整，应采用“闪光一预热闪光焊”。 \n4.3.2  连续闪光焊所能焊接的钢筋上限直径，应根据焊机容量、钢筋牌号等具体情况而定，\n并应符合表4.3.2 的规定。 \n表4.3.2  连续闪光焊钢筋上限直径 \n焊机容量 \n钢筋牌号 \n钢筋直径（mm） \n160 \n(150) \nHPB300     \nHRB335  HRBF335     \nHRB400  HRBF400   \nHRB500  HRBF500 \n22 \n22 \n20 \n20 \n100 \nHPB300     \nHRB335  HRBF335     \nHRB400  HRBF400  \nHRB500  HRBF500 \n20 \n20 \n18 \n16 \n80 \n(75) \nHPB300     \nHRB335  HRBF335     \nHRB400  HRBF400    \n16 \n14 \n12 \n注：对于有较高要求的抗震结构用钢筋在牌号后加E（例如：HRB400E、HRBF400E），可参照同级别钢筋\n进行闪光对焊。 \n4.3.3  闪光对焊三种工艺方法留量见图4.3.3，施焊中，应熟练掌握合适的各项工艺参数。 \n                                                （a） \n                                 L1、L2—调伸长度；a1+a2—烧化留量； c1+c2—顶锻留量；  \n                                        c'\n1+c'\n2—有电顶锻留量；c''\n1+c''\n2—无电顶锻留量； \n                                                        △—焊接总留量 \n                                                      （b） ",
+      "clean_text": "     生产中,可按不同条件进行选用: \n     1 当钢筋直径较小,钢筋强度级别较低,在表4.3.2 规定的范围内,可采用“连续闪光\n焊”; \n     2 当超过表中规定,且钢筋端面较平整,宜采用“预热闪光焊”; \n     3 当超过表中规定,且钢筋端面不平整,应采用“闪光一预热闪光焊”。 \n4.3.2  连续闪光焊所能焊接的钢筋上限直径,应根据焊机容量、钢筋牌号等具体情况而定,\n并应符合表4.3.2 的规定。 \n表4.3.2  连续闪光焊钢筋上限直径 \n焊机容量 \n钢筋牌号 \n钢筋直径(mm) \n160 \n(150) \nHPB300     \nHRB335  HRBF335     \nHRB400  HRBF400   \nHRB500  HRBF500 \n22 \n22 \n20 \n20 \n100 \nHPB300     \nHRB335  HRBF335     \nHRB400  HRBF400  \nHRB500  HRBF500 \n20 \n20 \n18 \n16 \n80 HPB300\n(75) \nHRB335  HRBF335     \nHRB400  HRBF400    \n16 \n14 \n12 \n注:对于有较高要求的抗震结构用钢筋在牌号后加E(例如:HRB400E、HRBF400E),可参照同级别钢筋\n进行闪光对焊。 \n4.3.3  闪光对焊三种工艺方法留量见图4.3.3,施焊中,应熟练掌握合适的各项工艺参数。 \n                                                (a) \n                                 L1、L2—调伸长度;a1+a2—烧化留量; c1+c2—顶锻留量;  \n                                        c'\n1+c'\n2—有电顶锻留量;c''\n1+c''\n2—无电顶锻留量; \n                                                        △—焊接总留量 \n                                                      (b) ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 18,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 744,
+      "unique_chars": 179,
+      "image_area_ratio": 0.0387,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 8,
+      "bbox": null,
+      "raw_text": "8 \n                                 L1、L2—调伸长度；b1+b2—预热留量； a1+ a2—烧化留量；  \n                                        c1+c2—顶锻留量； c'\n1+c'\n2—有电顶锻留量； \n                                         c''\n1+c''\n2—无电顶锻留量；△—焊接总留量 \n                                                         （c） \n                                 L1、L2—调伸长度；a1.1+a2.1—一次烧化留量； a1.2+ a2.2—二次烧化留量；  \n                                          b1+b2—预热留量；c1+c2—顶锻留量；c'\n1+c'\n2—有电顶锻留量； \n                                              c''\n1+c''\n2—无电顶锻留量；△—焊接总留量 \n                                    图4.3.3 钢筋闪光对焊三种工艺方法留量图解 \n                                      （a）连续闪光焊；（b）预热闪光焊；（c) 闪光一预热闪光焊 \n4.3.4  闪光对焊时，应选择合适的调伸长度、烧化留量、顶锻留量以及变压器级数等焊接参\n数。 \n1 调伸长度的选择，应随着钢筋牌号的提高和钢筋直径的加大而增长，主要是减缓接头\n的温度梯度，防止在热影响区产生淬硬组织。当焊接HRB400、HRB500 等级别钢筋时，调\n伸长度宜在40mm~60mm 内选用。 \n2 烧化留量的选择，应根据焊接工艺方法确定。当连续闪光焊时，闪光过程应较长。\n烧化留量应等于两根钢筋在断料时切断机刀口严重压伤部分（包括端面的不平整度），再加\n8mm。 \n闪光—预热闪光焊时，应区分一次烧化留量和二次烧化留量。一次烧化留量应不小于\n10mm。预热闪光焊时的烧化留量应不小于10mm。 \n3 需要预热时，宜采用电阻预热法。预热留量应为1～2mm，预热次数应为1～4 次；\n每次预热时间应为1.5～2s，间歇时间应为3～4s。 \n4 顶锻留量应为4～10mm,并应随钢筋直径的增大和钢筋牌号的提高而增加。其中，有\n电顶锻留量约占1/3，无电顶锻留量约占2/3，焊接时必须控制得当。 \n焊接HRB500 钢筋时，顶锻留量宜稍微增大，以确保焊接质量。 \n注：生产中，如果有RRB400 钢筋需要进行闪光对焊时，与热轧钢筋比较，应减小调伸长度，提高焊",
+      "clean_text": "                                 L1、L2—调伸长度;b1+b2—预热留量; a1+ a2—烧化留量;  \n                                        c1+c2—顶锻留量; c'\n1+c'\n2—有电顶锻留量; \n                                         c''\n1+c''\n2—无电顶锻留量;△—焊接总留量 \n                                                         (c) \n                                 L1、L2—调伸长度;a1.1+a2.1—一次烧化留量; a1.2+ a2.2—二次烧化留量;  \n                                          b1+b2—预热留量;c1+c2—顶锻留量;c'\n1+c'\n2—有电顶锻留量; \n                                              c''\n1+c''\n2—无电顶锻留量;△—焊接总留量 \n                                    图4.3.3 钢筋闪光对焊三种工艺方法留量图解 \n                                      (a)连续闪光焊;(b)预热闪光焊;(c) 闪光一预热闪光焊 \n4.3.4  闪光对焊时,应选择合适的调伸长度、烧化留量、顶锻留量以及变压器级数等焊接参\n数。 \n1 调伸长度的选择,应随着钢筋牌号的提高和钢筋直径的加大而增长,主要是减缓接头\n的温度梯度,防止在热影响区产生淬硬组织。当焊接HRB400、HRB500 等级别钢筋时,调\n伸长度宜在40mm~60mm 内选用。 \n2 烧化留量的选择,应根据焊接工艺方法确定。当连续闪光焊时,闪光过程应较长。\n烧化留量应等于两根钢筋在断料时切断机刀口严重压伤部分(包括端面的不平整度),再加\n8mm。 \n闪光—预热闪光焊时,应区分一次烧化留量和二次烧化留量。一次烧化留量应不小于\n10mm。预热闪光焊时的烧化留量应不小于10mm。 \n3 需要预热时,宜采用电阻预热法。预热留量应为1~2mm,预热次数应为1~4 次;\n每次预热时间应为1.5~2s,间歇时间应为3~4s。 \n4 顶锻留量应为4~10mm,并应随钢筋直径的增大和钢筋牌号的提高而增加。其中,有\n电顶锻留量约占1/3,无电顶锻留量约占2/3,焊接时必须控制得当。 \n焊接HRB500 钢筋时,顶锻留量宜稍微增大,以确保焊接质量。 \n注:生产中,如果有RRB400 钢筋需要进行闪光对焊时,与热轧钢筋比较,应减小调伸长度,提高焊",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 19,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 521,
+      "unique_chars": 199,
+      "image_area_ratio": 0.0492,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 9,
+      "bbox": null,
+      "raw_text": "9 \n接变压器级数，缩短加热时间，快速顶锻，形成快热快冷条件，使热影响区长度控制在钢筋直径的0.6 倍\n范围之内。 \n4.3.5   变压器级数应根据钢筋牌号、直径、焊机容量以及焊接工艺方法等具体情况选择。 \n4.3.6   HRB500 钢筋焊接时，应采用预热闪光焊或闪光一预热闪光焊工艺。当接头拉伸试\n验结果,发生脆性断裂或弯曲试验不能达到规定要求时，尚应在焊机上进行焊后热处理。 \n4.3.7  在闪光对焊生产中，当出现异常现象或焊接缺陷时，应查找原因，采取措施，及时消\n除。 \n4.4  箍筋闪光对焊 \n4.4.1  箍筋闪光对焊的焊点位置宜设在箍筋受力较小一边。不等边的多边形柱箍筋对焊点位\n置宜设在两个边上，见图4.4.1-1；大尺寸箍筋焊点位置见图4.4.1-2 \n图4.4.1-1 不等边多边形箍筋的焊点位置                图4.4.1-2   大尺寸箍筋焊点位置 \n4.4.2  箍筋下料长度应预留焊接总留量△，其中包括烧化留量A、预热留量B 和顶端留量C。\n矩形箍筋下料长度可参照下式计算： \nLg=2（ag+bg）+△ \n式中，Lg—箍筋下料长度（mm） \nag —箍筯内净长度（mm） \nbg —箍筯内净宽度（mm） \n△ —焊接总留量（mm） \n当切断机下料，增加压痕长度，采用闪光一预热闪光焊工艺时，焊接总留量△随之增大，\n约为1.0d～1.5d。 ",
+      "clean_text": "接变压器级数,缩短加热时间,快速顶锻,形成快热快冷条件,使热影响区长度控制在钢筋直径的0.6 倍\n范围之内。 \n4.3.5   变压器级数应根据钢筋牌号、直径、焊机容量以及焊接工艺方法等具体情况选择。 \n4.3.6   HRB500 钢筋焊接时,应采用预热闪光焊或闪光一预热闪光焊工艺。当接头拉伸试\n验结果,发生脆性断裂或弯曲试验不能达到规定要求时,尚应在焊机上进行焊后热处理。 \n4.3.7  在闪光对焊生产中,当出现异常现象或焊接缺陷时,应查找原因,采取措施,及时消\n除。 \n4.4  箍筋闪光对焊 \n4.4.1  箍筋闪光对焊的焊点位置宜设在箍筋受力较小一边。不等边的多边形柱箍筋对焊点位\n置宜设在两个边上,见图4.4.1-1;大尺寸箍筋焊点位置见图4.4.1-2 \n图4.4.1-1 不等边多边形箍筋的焊点位置                图4.4.1-2   大尺寸箍筋焊点位置 \n4.4.2  箍筋下料长度应预留焊接总留量△,其中包括烧化留量A、预热留量B 和顶端留量C。\n矩形箍筋下料长度可参照下式计算: \nLg=2(ag+bg)+△ \n式中,Lg—箍筋下料长度(mm) \nag —箍筯内净长度(mm) \nbg —箍筯内净宽度(mm) \n△ —焊接总留量(mm) \n当切断机下料,增加压痕长度,采用闪光一预热闪光焊工艺时,焊接总留量△随之增大,\n约为1.0d~1.5d。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 20,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 481,
+      "unique_chars": 204,
+      "image_area_ratio": 0.036,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 10,
+      "bbox": null,
+      "raw_text": "10 \n上列计算值应经试焊后核对确定。 \n4.4.3  应精心将下料钢筋按设计图纸规定尺寸弯曲成形，制成待焊箍筋，并使两个对焊头完\n全对准，具有一定弹性压力，见图4.4.3 \n图4.4.3 待焊箍筋 \nag-箍筋内净长度；b-g 箍筋内净宽度；△-焊接总留量；F t-弹性压力Ft 弹性压力 \n4.4.4  待焊箍筋应进行加工质量的检查，按每一工作班、同一牌号钢筋、同一加工设备完成\n的待焊箍筋作为一个检验批，每批抽查不少于3 件。检查项目包括：①箍筋内净空尺寸是否\n符合设计图纸规定，允许偏差在±5mm 之内；②两钢筋头应完全对准。 \n4.4.5  箍筋闪光对焊应符合下列要求 \n1 宜使用100kVA 的箍筋专用对焊机。 \n2 焊接工艺参数、操作要领、焊接缺陷的产生与消除措施等，可参照“4.3 钢筋闪光\n对焊”相关条文实施。 \n3 焊接变压器级数应适当提高，二次电流稍大； \n4 无电顶锻时间延长数秒钟。 \n4.5  钢 筋 电 弧 焊  \n4.5.1  钢筋电弧焊应包括焊条电弧焊和CO2气体保护电弧焊二种工艺方法。 \n二氧化碳气体保护电弧焊设备应由焊接电源、送丝系统、焊枪、供气系统、控制电路\n等5 部分组成。 \n4.5.2 钢筋二氧化碳气体保护电弧焊时，主要的焊接工艺参数如下： ",
+      "clean_text": "上列计算值应经试焊后核对确定。 \n4.4.3  应精心将下料钢筋按设计图纸规定尺寸弯曲成形,制成待焊箍筋,并使两个对焊头完\n全对准,具有一定弹性压力,见图4.4.3 \n图4.4.3 待焊箍筋 \nag-箍筋内净长度;b-g 箍筋内净宽度;△-焊接总留量;F t-弹性压力Ft 弹性压力 \n4.4.4  待焊箍筋应进行加工质量的检查,按每一工作班、同一牌号钢筋、同一加工设备完成\n的待焊箍筋作为一个检验批,每批抽查不少于3 件。检查项目包括:1箍筋内净空尺寸是否\n符合设计图纸规定,允许偏差在±5mm 之内;2两钢筋头应完全对准。 \n4.4.5  箍筋闪光对焊应符合下列要求 \n1 宜使用100kVA 的箍筋专用对焊机。 \n2 焊接工艺参数、操作要领、焊接缺陷的产生与消除措施等,可参照“4.3 钢筋闪光\n对焊”相关条文实施。 \n3 焊接变压器级数应适当提高,二次电流稍大; \n4 无电顶锻时间延长数秒钟。 \n4.5  钢 筋 电 弧 焊  \n4.5.1  钢筋电弧焊应包括焊条电弧焊和CO2气体保护电弧焊二种工艺方法。 \n二氧化碳气体保护电弧焊设备应由焊接电源、送丝系统、焊枪、供气系统、控制电路\n等5 部分组成。 \n4.5.2 钢筋二氧化碳气体保护电弧焊时,主要的焊接工艺参数如下: ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 21,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 437,
+      "unique_chars": 148,
+      "image_area_ratio": 0.045,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 11,
+      "bbox": null,
+      "raw_text": "11 \n    1 焊接电流； \n    2 极性； \n    3 电弧电压（弧长）； \n    4 焊接速度； \n    5 焊丝伸出长度（干伸长）； \n6 焊枪角度； \n7 焊接位置； \n8 焊丝尺寸； \n    施焊时，应根据焊机性能，焊接接头形状、焊接位置，选用正确焊接工艺参数。 \n4.5.3 钢筋电弧焊包括帮条焊 、搭接焊、坡口焊、窄间隙焊和熔槽帮条焊5 种接头型式。\n焊接时，应符合下列要求：  \n   1  应根据钢筋牌号、直径、接头型式和焊接位置， 选择焊接材料，确定焊接工艺和焊\n接参数；  \n   2  焊接时，引弧应在垫板、帮条或形成焊缝的部位进行，不得烧伤主筋；  \n   3  焊接地线与钢筋应接触良好；  \n   4  焊接过程中应及时清渣，焊缝表面应光滑, 焊缝余高应平缓过渡，弧坑应填满； \n   4.5.4  帮条焊时，宜采用双面焊（图4.5.4-a）；当不能进行双面焊时，方可采用单面焊\n（图4.5.4-b），帮条长度应符合表4.5.4 的规定。当帮条牌号与主筋相同时，帮条直径可\n与主筋相同或小一个规格；当帮条直径与主筋相同时，帮条牌号可与主筋相同或低一个牌号。 \n图4.5.4   钢筋帮条焊接头 \n（a）双面焊；（b）单面焊 \nd－钢筋直径；l－帮条长度 ",
+      "clean_text": "    1 焊接电流; \n    2 极性; \n    3 电弧电压(弧长); \n    4 焊接速度; \n    5 焊丝伸出长度(干伸长); \n6 焊枪角度; \n7 焊接位置; \n8 焊丝尺寸; \n    施焊时,应根据焊机性能,焊接接头形状、焊接位置,选用正确焊接工艺参数。 \n4.5.3 钢筋电弧焊包括帮条焊 、搭接焊、坡口焊、窄间隙焊和熔槽帮条焊5 种接头型式。\n焊接时,应符合下列要求:  \n   1  应根据钢筋牌号、直径、接头型式和焊接位置, 选择焊接材料,确定焊接工艺和焊\n接参数;  \n   2  焊接时,引弧应在垫板、帮条或形成焊缝的部位进行,不得烧伤主筋;  \n   3  焊接地线与钢筋应接触良好;  \n   4  焊接过程中应及时清渣,焊缝表面应光滑, 焊缝余高应平缓过渡,弧坑应填满; \n   4.5.4  帮条焊时,宜采用双面焊(图4.5.4-a);当不能进行双面焊时,方可采用单面焊\n(图4.5.4-b),帮条长度应符合表4.5.4 的规定。当帮条牌号与主筋相同时,帮条直径可\n与主筋相同或小一个规格;当帮条直径与主筋相同时,帮条牌号可与主筋相同或低一个牌号。 \n图4.5.4   钢筋帮条焊接头 \n(a)双面焊;(b)单面焊 \nd-钢筋直径;l-帮条长度 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 22,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 721,
+      "unique_chars": 185,
+      "image_area_ratio": 0.0645,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 12,
+      "bbox": null,
+      "raw_text": "12 \n表4.5.4  钢筋帮条长度 \n钢筋牌号  \n焊缝型式  \n帮条长度 l  \n单面焊  \n≥8d  \nHPB300 \n双面焊  \n≥4d  \n单面焊  \n≥10d  \nHPB235\\HRB335 \nHRBF335\\HRB400 \nHRBF400\\HRB500 \nHRBF500\\RRB400 \n双面焊  \n≥5d  \n注： d 为主筋直径(mm)。 \n4.5.5 搭接焊时，宜采用双面焊（图4.5.5-a)。当不能进行双面焊时，方可采用单面焊（图\n4.5.3-b）。搭接长度可与本规程表4.5.4 帮条长度相同。 \n4.5.6 帮条焊接头或搭接焊接头的焊缝厚度 s 不应小于主筋直径的0.3 倍；焊缝宽度 b \n不应小于主筋直径的0.8 倍（图4.5.6）。 \n注：焊缝厚度S 很重要，当需要时，截切试件断面，经磨光、腐蚀后，才能测出; 以下有关条文规定均同。 \n图4.5.5   钢筋搭接焊接头                图4.5.6   焊缝尺寸示意图 \n（a） 双面焊；（b）单面焊              b 一焊缝宽度；s 一焊缝厚度； \nd 一钢筋直筋；l 一搭接长度                   d 一钢筋直径 \n4.5.7 帮条焊或搭接焊时，钢筋的装配和焊接应符合下列要求： \n1 帮条焊时，两主筋端面的间隙应为2～5mm； \n2 搭接焊时，焊接端钢筋应预弯，并应使两钢筋的轴线在同一直线上； \n3 帮条焊时，帮条与主筋之间应用四点定位焊固定；搭接焊时，应用两点固定；定位焊\n缝与帮条端部或搭接端部的距离宜大于或等于20mm ； \n4 焊接时，应在帮条焊或搭接焊形成焊缝中引弧；在端头收弧前应填满弧坑，并应使主\n焊缝与定位焊缝的始端和终端熔合。 \n4.5.8 熔槽帮条焊适用于直径20mm 及以上钢筋的现场安装焊接。焊接时应加角钢作垫板\n模。接头形式（图4.5.8）、角钢尺寸和焊接工艺应符合下列要求： \n1 角钢边长宜为40～60mm； \n2 钢筋端头应加工平整； \n3 从接缝处垫板引弧后应连续施焊，并应使钢筋端部熔合，防止未焊透、气孔或夹渣； ",
+      "clean_text": "表4.5.4  钢筋帮条长度 \n钢筋牌号  \n焊缝型式  \n帮条长度 l  \n单面焊  \n≥8d  \nHPB300 \n双面焊  \n≥4d  \n单面焊  \n≥10d  \nHPB235\\HRB335 \nHRBF335\\HRB400 \nHRBF400\\HRB500 \nHRBF500\\RRB400 \n双面焊  \n≥5d  \n注: d 为主筋直径(mm)。 \n4.5.5 搭接焊时,宜采用双面焊(图4.5.5-a)。当不能进行双面焊时,方可采用单面焊(图\n4.5.3-b)。搭接长度可与本规程表4.5.4 帮条长度相同。 \n4.5.6 帮条焊接头或搭接焊接头的焊缝厚度 s 不应小于主筋直径的0.3 倍;焊缝宽度 b \n不应小于主筋直径的0.8 倍(图4.5.6)。 \n注:焊缝厚度S 很重要,当需要时,截切试件断面,经磨光、腐蚀后,才能测出; 以下有关条文规定均同。 \n图4.5.5   钢筋搭接焊接头                图4.5.6   焊缝尺寸示意图 \n(a) 双面焊;(b)单面焊              b 一焊缝宽度;s 一焊缝厚度; \nd 一钢筋直筋;l 一搭接长度                   d 一钢筋直径 \n4.5.7 帮条焊或搭接焊时,钢筋的装配和焊接应符合下列要求: \n1 帮条焊时,两主筋端面的间隙应为2~5mm; \n2 搭接焊时,焊接端钢筋应预弯,并应使两钢筋的轴线在同一直线上; \n3 帮条焊时,帮条与主筋之间应用四点定位焊固定;搭接焊时,应用两点固定;定位焊\n缝与帮条端部或搭接端部的距离宜大于或等于20mm ; \n4 焊接时,应在帮条焊或搭接焊形成焊缝中引弧;在端头收弧前应填满弧坑,并应使主\n焊缝与定位焊缝的始端和终端熔合。 \n4.5.8 熔槽帮条焊适用于直径20mm 及以上钢筋的现场安装焊接。焊接时应加角钢作垫板\n模。接头形式(图4.5.8)、角钢尺寸和焊接工艺应符合下列要求: \n1 角钢边长宜为40~60mm; \n2 钢筋端头应加工平整; \n3 从接缝处垫板引弧后应连续施焊,并应使钢筋端部熔合,防止未焊透、气孔或夹渣; ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 23,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 615,
+      "unique_chars": 185,
+      "image_area_ratio": 0.1002,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 13,
+      "bbox": null,
+      "raw_text": "13 \n4 焊接过程中应停焊清渣1 次；焊平后，再进行焊缝余高的焊接，其高度为2～4mm ； \n5 钢筋与角钢垫板之间，应加焊侧面焊缝1～3 层，焊缝应饱满，表面应平整。 \n图4.5.8 钢筋熔槽帮条焊接头 \n 4.5.9   窄间隙焊适用于直径 16mm 及以上钢筋的现场水平连接。焊接时，钢筋端部应置\n于铜模中，并应留出一定间隙，连续焊接，熔化钢筋端面和使熔敷金属填充间隙形成接头（图\n4.5.9）；其焊接工艺应符合下列要求：                             \n1 钢筋端面应平整； \n2 宜选用低氢焊接材料，可参照表3.0.3 选用；                          \n3 从焊缝根部引弧后应连续进行焊接，左右来回运弧，      图4.5.9  钢筋窄间隙焊接头 \n在钢筋端面处电弧应少许停留，并使熔合； \n4 当焊至端面间隙的4/5 高度后，焊缝逐渐扩宽；当熔池过大时，应改连续焊为断续\n焊，避免过热； \n5 焊缝余高应为2～4mm ，且应平缓过渡至钢筋表面。 \n4.5.10 预埋件钢筋电弧焊T 形接头可分为角焊和穿孔塞焊两种（图4.5.10），装配和焊接\n时，应符合下列要求： \n1 当采用HBB235、HPB300 钢筋时，角焊缝焊脚尺寸（k)不得小于钢筋直径的0.5 倍；\n采用其他牌号钢筋时，焊脚尺寸（k）不得小于钢筋直径的0.6 倍； \n2 施焊中，不得使钢筋咬边和烧伤。 \n图4.5.10  预埋件钢筋电弧焊T 形接头 \n（a）角焊；（b）穿孔塞焊 \nk－焊脚尺寸 \n   4.5.11 钢筋与钢板搭接焊时，焊接接头（图4.5.11）应符合下列要求： \n1 HPB235、HPB300 钢筋的搭接长度（l）不得小于4 倍钢筋直径，其他牌号钢筋搭接",
+      "clean_text": "4 焊接过程中应停焊清渣1 次;焊平后,再进行焊缝余高的焊接,其高度为2~4mm ; \n5 钢筋与角钢垫板之间,应加焊侧面焊缝1~3 层,焊缝应饱满,表面应平整。 \n图4.5.8 钢筋熔槽帮条焊接头 \n 4.5.9   窄间隙焊适用于直径 16mm 及以上钢筋的现场水平连接。焊接时,钢筋端部应置\n于铜模中,并应留出一定间隙,连续焊接,熔化钢筋端面和使熔敷金属填充间隙形成接头(图\n4.5.9);其焊接工艺应符合下列要求:                             \n1 钢筋端面应平整; \n2 宜选用低氢焊接材料,可参照表3.0.3 选用;                          \n3 从焊缝根部引弧后应连续进行焊接,左右来回运弧,      图4.5.9  钢筋窄间隙焊接头 \n在钢筋端面处电弧应少许停留,并使熔合; \n4 当焊至端面间隙的4/5 高度后,焊缝逐渐扩宽;当熔池过大时,应改连续焊为断续\n焊,避免过热; \n5 焊缝余高应为2~4mm ,且应平缓过渡至钢筋表面。 \n4.5.10 预埋件钢筋电弧焊T 形接头可分为角焊和穿孔塞焊两种(图4.5.10),装配和焊接\n时,应符合下列要求: \n1 当采用HBB235、HPB300 钢筋时,角焊缝焊脚尺寸(k)不得小于钢筋直径的0.5 倍;\n采用其他牌号钢筋时,焊脚尺寸(k)不得小于钢筋直径的0.6 倍; \n2 施焊中,不得使钢筋咬边和烧伤。 \n图4.5.10  预埋件钢筋电弧焊T 形接头 \n(a)角焊;(b)穿孔塞焊 \nk-焊脚尺寸 \n   4.5.11 钢筋与钢板搭接焊时,焊接接头(图4.5.11)应符合下列要求: \n1 HPB235、HPB300 钢筋的搭接长度(l)不得小于4 倍钢筋直径,其他牌号钢筋搭接",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 24,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 648,
+      "unique_chars": 200,
+      "image_area_ratio": 0.0572,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 14,
+      "bbox": null,
+      "raw_text": "14 \n长度（l）不得小于5 倍钢筋直径； \n2 焊缝宽度不得小于钢筋直径的0.6 倍，焊缝厚度不得小于钢筋直径的0.35 倍    \n图4.5.11  钢筋与钢板搭接焊接头 \nd－钢筋直径；l－搭接长度；b－焊缝宽度；s－焊缝厚度 \n4.5.12 坡口焊的准备工作和焊接工艺应符合下列要求： \n1 坡口面应平顺，切口边缘不得有裂纹、 \n钝边和缺棱； \n2 坡口角度可按图4.5.12 中数据选用； \n3 钢垫板厚度宜为4～6mm ，长度宜为 \n40～60mm；平焊时。垫板宽度应为钢筋           （a）                   （b） \n直径加10mm ；横焊时，垫板宽度宜等               图4.5.12 钢筋坡口焊接接头 \n于钢筋直径；                                       （a）平焊；（b）横焊  \n4 焊缝的宽度应大于V 形坡口的边缘2～3mm ，焊缝余高为2～4mm ，并平缓过渡至钢\n筋表面；                              \n    5 钢筋与钢垫板之间，应加焊二、三层侧面焊缝； \n    6 当发现接头中有弧坑、气孔及咬边等缺陷时，应立即补焊。 \n4.6  钢筋电渣压力焊 \n4.6.1  电渣压力焊适用于现浇钢筋混凝土结构中竖向或斜向（倾斜度在4：1 范围内）钢筋\n的连接。 \n4.6.2  直径12mm 钢筋电渣压力焊时，应采用小型焊接夹具，上下两钢筋对正，不偏歪，\n多做焊接工艺试验，确保焊接质量。 \n4.6.3   电渣压力焊焊机容量应根据所焊钢筋直径选定，接线端应连接紧密，确保良好导电。 \n4.6.4  焊接夹具应具有足够刚度，夹具型式、型号应与焊接钢筋配套，上下钳口应同心，在\n最大允许荷载下应移动灵活，操作便利，电压表、时间显示器应配备齐全。 \n4.6.5  电渣压力焊工艺过程应符合下列要求： \n1 焊接夹具的上下钳口应夹紧于上、下钢筋上；钢筋一经夹紧，钢筋应同心，且不得晃\n动； ",
+      "clean_text": "长度(l)不得小于5 倍钢筋直径; \n2 焊缝宽度不得小于钢筋直径的0.6 倍,焊缝厚度不得小于钢筋直径的0.35 倍    \n图4.5.11  钢筋与钢板搭接焊接头 \nd-钢筋直径;l-搭接长度;b-焊缝宽度;s-焊缝厚度 \n4.5.12 坡口焊的准备工作和焊接工艺应符合下列要求: \n1 坡口面应平顺,切口边缘不得有裂纹、 \n钝边和缺棱; \n2 坡口角度可按图4.5.12 中数据选用; \n3 钢垫板厚度宜为4~6mm ,长度宜为 \n40~60mm;平焊时。垫板宽度应为钢筋           (a)                   (b) \n直径加10mm ;横焊时,垫板宽度宜等               图4.5.12 钢筋坡口焊接接头 \n于钢筋直径;                                       (a)平焊;(b)横焊  \n4 焊缝的宽度应大于V 形坡口的边缘2~3mm ,焊缝余高为2~4mm ,并平缓过渡至钢\n筋表面;                              \n    5 钢筋与钢垫板之间,应加焊二、三层侧面焊缝; \n    6 当发现接头中有弧坑、气孔及咬边等缺陷时,应立即补焊。 \n4.6  钢筋电渣压力焊 \n4.6.1  电渣压力焊适用于现浇钢筋混凝土结构中竖向或斜向(倾斜度在4:1 范围内)钢筋\n的连接。 \n4.6.2  直径12mm 钢筋电渣压力焊时,应采用小型焊接夹具,上下两钢筋对正,不偏歪,\n多做焊接工艺试验,确保焊接质量。 \n4.6.3   电渣压力焊焊机容量应根据所焊钢筋直径选定,接线端应连接紧密,确保良好导电。 \n4.6.4  焊接夹具应具有足够刚度,夹具型式、型号应与焊接钢筋配套,上下钳口应同心,在\n最大允许荷载下应移动灵活,操作便利,电压表、时间显示器应配备齐全。 \n4.6.5  电渣压力焊工艺过程应符合下列要求: \n1 焊接夹具的上下钳口应夹紧于上、下钢筋上;钢筋一经夹紧,钢筋应同心,且不得晃\n动; ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 25,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 769,
+      "unique_chars": 215,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 15,
+      "bbox": null,
+      "raw_text": "15 \n    2 引弧可采用直接引电弧法，或铁丝圈（焊条芯）引弧法； \n3 引燃电弧后，应先进行电弧过程，然后，加快上钢筋下送速度，使上钢筋端面插入液\n态渣池约2mm，转变为电渣的过程，最后在断电的同时，迅速下压上钢筋，挤出熔化金属\n和熔渣。 \n4 接头焊毕，应稍作停歇，方可回收焊剂和卸下焊接夹具；敲去渣壳后，四周焊包凸出\n钢筋表面的高度，当钢筋直径为25mm 及以下时不得小于4mm；当钢筋直径为28mm 及以\n上时不得小于6mm。 \n4.6.6  电渣压力焊焊接参数应包括焊接电流、焊接电压和通电时间，采用HJ 431 焊剂时，\n宜符合表4.6.6 的规定。采用专用焊剂或自动电渣压力焊机时候，应根据焊剂或焊机使用说\n明书中推荐数据，通过试验确定。 \n不同直径钢筋焊接时，钢筋直径相差宜不超过7mm，上下两钢筋轴线应在同一直线上，\n焊接接头上下钢筋轴线偏差不得超过2mm。 \n表4.6.6  电渣压力焊焊接参数 \n焊接电压（V） \n焊接通电时间（s） \n钢筋直径 \n焊接电流 \n电弧过程U2.1 \n电渣过程U2.2 \n电弧过程t1 \n电渣过程t2 \n12 \n160～180 \n9 \n2 \n14 \n200～220 \n12 \n3 \n16 \n220～250 \n14 \n4 \n18 \n250～300 \n15 \n5 \n20 \n300～350 \n17 \n5 \n22 \n350～400 \n18 \n6 \n25 \n400～450 \n21 \n6 \n28 \n500～550 \n24 \n6 \n32 \n600～650 \n35～45 \n18～22 \n27 \n7 \n4.6.7   在焊接生产中焊工应进行自检，当发现偏心、弯折、烧伤等焊接缺陷时，应查找原\n因和采取措施，及时消除。 \n4.7 钢筋气压焊 \n4.7.1 \n气压焊可用于钢筋在垂直位置、水平位置或倾斜位置的对接焊接。 \n   气压焊按加热温度和工艺方法的不同，可分为固态气压焊和熔态气压焊两种，各有 \n特点；施工单位可根据设备等情况选择采用。 \n4.7.3  气压焊按加热火焰所用燃烧气体的不同，主要可分为氧乙炔气压焊和氧液化石油气\n气压焊两种。氧液化石油气火焰的加热温度稍低。施工单位可根据具体情况选用。 ",
+      "clean_text": "    2 引弧可采用直接引电弧法,或铁丝圈(焊条芯)引弧法; \n3 引燃电弧后,应先进行电弧过程,然后,加快上钢筋下送速度,使上钢筋端面插入液\n态渣池约2mm,转变为电渣的过程,最后在断电的同时,迅速下压上钢筋,挤出熔化金属\n和熔渣。 \n4 接头焊毕,应稍作停歇,方可回收焊剂和卸下焊接夹具;敲去渣壳后,四周焊包凸出\n钢筋表面的高度,当钢筋直径为25mm 及以下时不得小于4mm;当钢筋直径为28mm 及以\n上时不得小于6mm。 \n4.6.6  电渣压力焊焊接参数应包括焊接电流、焊接电压和通电时间,采用HJ 431 焊剂时,\n宜符合表4.6.6 的规定。采用专用焊剂或自动电渣压力焊机时候,应根据焊剂或焊机使用说\n明书中推荐数据,通过试验确定。 \n不同直径钢筋焊接时,钢筋直径相差宜不超过7mm,上下两钢筋轴线应在同一直线上,\n焊接接头上下钢筋轴线偏差不得超过2mm。 \n表4.6.6  电渣压力焊焊接参数 \n焊接电压(V) \n焊接通电时间(s) \n钢筋直径 \n焊接电流 \n电弧过程U2.1 \n电渣过程U2.2 \n电弧过程t1 \n电渣过程t2 \n12 160~180\n9 \n2 \n14 200~220\n12 \n3 \n16 220~250\n14 \n4 \n18 250~300\n15 \n5 \n20 300~350\n17 \n5 \n22 350~400\n18 \n6 \n25 400~450\n21 \n6 \n28 500~550\n24 \n6 \n32 600~650\n35~45 \n18~22 \n27 \n7 \n4.6.7   在焊接生产中焊工应进行自检,当发现偏心、弯折、烧伤等焊接缺陷时,应查找原\n因和采取措施,及时消除。 \n4.7 钢筋气压焊 \n4.7.1 气压焊可用于钢筋在垂直位置、水平位置或倾斜位置的对接焊接。\n   气压焊按加热温度和工艺方法的不同,可分为固态气压焊和熔态气压焊两种,各有 \n特点;施工单位可根据设备等情况选择采用。 \n4.7.3  气压焊按加热火焰所用燃烧气体的不同,主要可分为氧乙炔气压焊和氧液化石油气\n气压焊两种。氧液化石油气火焰的加热温度稍低。施工单位可根据具体情况选用。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 26,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 711,
+      "unique_chars": 228,
+      "image_area_ratio": 0.0471,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 16,
+      "bbox": null,
+      "raw_text": "16 \n4.7.4  气压焊设备应符合下列要求： \n1  供气装置应包括氧气瓶、溶解乙炔气瓶或液化石油气瓶、干式回火防止器、减压器\n及胶管等。 \n2  焊接夹具应能夹紧钢筋，当钢筋承受最大的轴向压力时，钢筋与夹头之间不得产生\n相对滑移；应便于钢筋的安装定位，并在施焊过程中保持刚度；动夹头应与定夹头同心，并\n且当不同直径钢筋焊接时，亦应保持同心；动夹头的位移应大于或等于现场最大直径钢筋焊\n接时所需要的压缩长度。 \n3 采用半自动钢筋固态气压焊时，应增加电动加压装置，控制开关，以及钢筋常温直角\n切断机。使用带有加压控制开关的多嘴环管加热器，以及辅助设备带有陶瓷切割片的钢筋常\n温（亦称冷间）直角切断机 \n4 当采用氧液化石油气火焰进行加热焊接时，需要配备梅花状喷嘴的多嘴环管加热器。 \n4.7.5  采用固态气压焊时，其焊接工艺应符合下列要求： \n 1 焊前钢筋端面应切平、打磨，使其露出金属光泽，钢筋安装夹牢，预压顶紧后，两钢\n筋端面局部间隙不得大于3mm。 \n2 气压焊加热开始至钢筋端面密合前，应采用碳化焰集中加热；钢筋端面密合后可采用\n中性焰宽幅加热；使钢筋端部加热至1150～1250℃； \n3 气压焊顶压时，对钢筋施加的顶压力应为30～40N/mm2。 \n4 常用的三次加压法工艺过程，以φ25mm 钢筋为例，见图4.7.5。 \n5 当采用半自动钢筋固态气压焊时，应使用钢筋常温直角切断机断料，两钢筋端面间隙\n控制在1～2 mm，钢筋端面平滑，可直接焊接；另外，由于采用自动液压加压，可一人操\n作。 \n图 4.7.5   三次加压法焊接工艺过程图解 \nt1 一碳化焰对准钢筋接缝处集中加热；F1 一次加压，预压； \nt2 一中性焰往复宽幅加热； F2 一二次加压，接缝密合； \nt1+t2 一根据钢筋直径和火焰热功率而定；F3 一三次加压，镦粗成形 ",
+      "clean_text": "4.7.4  气压焊设备应符合下列要求: \n1  供气装置应包括氧气瓶、溶解乙炔气瓶或液化石油气瓶、干式回火防止器、减压器\n及胶管等。 \n2  焊接夹具应能夹紧钢筋,当钢筋承受最大的轴向压力时,钢筋与夹头之间不得产生\n相对滑移;应便于钢筋的安装定位,并在施焊过程中保持刚度;动夹头应与定夹头同心,并\n且当不同直径钢筋焊接时,亦应保持同心;动夹头的位移应大于或等于现场最大直径钢筋焊\n接时所需要的压缩长度。 \n3 采用半自动钢筋固态气压焊时,应增加电动加压装置,控制开关,以及钢筋常温直角\n切断机。使用带有加压控制开关的多嘴环管加热器,以及辅助设备带有陶瓷切割片的钢筋常\n温(亦称冷间)直角切断机 \n4 当采用氧液化石油气火焰进行加热焊接时,需要配备梅花状喷嘴的多嘴环管加热器。 \n4.7.5  采用固态气压焊时,其焊接工艺应符合下列要求: \n 1 焊前钢筋端面应切平、打磨,使其露出金属光泽,钢筋安装夹牢,预压顶紧后,两钢\n筋端面局部间隙不得大于3mm。 \n2 气压焊加热开始至钢筋端面密合前,应采用碳化焰集中加热;钢筋端面密合后可采用\n中性焰宽幅加热;使钢筋端部加热至1150~1250°C; \n3 气压焊顶压时,对钢筋施加的顶压力应为30~40N/mm2。 \n4 常用的三次加压法工艺过程,以φ25mm 钢筋为例,见图4.7.5。 \n5 当采用半自动钢筋固态气压焊时,应使用钢筋常温直角切断机断料,两钢筋端面间隙\n控制在1~2 mm,钢筋端面平滑,可直接焊接;另外,由于采用自动液压加压,可一人操\n作。 \n图 4.7.5   三次加压法焊接工艺过程图解 \nt1 一碳化焰对准钢筋接缝处集中加热;F1 一次加压,预压; \nt2 一中性焰往复宽幅加热; F2 一二次加压,接缝密合; \nt1+t2 一根据钢筋直径和火焰热功率而定;F3 一三次加压,镦粗成形 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 27,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 584,
+      "unique_chars": 217,
+      "image_area_ratio": 0.0267,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 17,
+      "bbox": null,
+      "raw_text": "17 \n4.7.6  采用熔态气压焊时，其焊接工艺应符合下列要求： \n1 安装时，两钢筋端面之间应预留3～5mm 间隙； \n2 气压焊开始时，首先使用中性焰加热，待钢筋端头至熔化状态，附着物随熔滴流走，\n端部呈凸状时，即加压，挤出熔化金属，并密合牢固； \n4.7.7  在加热过程中，当在钢筋端面缝隙完全密合之前发生灭火中断现象时，应将钢筋取 \n下重新打磨、安装，然后点燃火焰进行焊接。当发生在钢筋端面缝隙完全密合之后，可继续\n加热加压。 \n4.7.8  在焊接生产中，焊工应自检，当发现焊接缺陷时，应查找原因和采取措施，及时消除。 \n4.8  预埋件钢筋埋弧压力焊 \n4.8.1  预埋件钢筋埋弧压力焊设备应符合下列要求。 \n   1  根据钢筋直径大小，选用500 型或1000 型弧焊变压器作为焊接电源； \n   2  焊接机构应操作方便、灵活；宜装有高频引弧装置；焊接地线宜采取对称接地法，以\n减少电弧偏移；见图4.8.1；操作台面上应装有电压表和电流表； \n                            图4.8.1  对称接地示意图 \n                        1—钢筋； 2—钢板； 3—焊剂； 4—电弧 \n                        5—熔池； 6—钢板电极； 7—焊接变压器 \n    3  控制系统应灵敏、准确；并应配备时间显示装置或时间继电器，以控制焊接通电时\n间。 \n 4.8.2   埋弧压力焊工艺过程应符合下列要求： \n    1  钢板应放平，并与铜板电极接触紧密； \n    2  将锚固钢筋夹于夹钳内，应夹牢；并应放好挡圈，注满焊剂； \n    3  接通高频引弧装置和焊接电源后，应立即将钢筋上提，引燃电弧，使电弧稳定燃烧，\n再渐渐下送； ",
+      "clean_text": "4.7.6  采用熔态气压焊时,其焊接工艺应符合下列要求: \n1 安装时,两钢筋端面之间应预留3~5mm 间隙; \n2 气压焊开始时,首先使用中性焰加热,待钢筋端头至熔化状态,附着物随熔滴流走,\n端部呈凸状时,即加压,挤出熔化金属,并密合牢固; \n4.7.7  在加热过程中,当在钢筋端面缝隙完全密合之前发生灭火中断现象时,应将钢筋取 \n下重新打磨、安装,然后点燃火焰进行焊接。当发生在钢筋端面缝隙完全密合之后,可继续\n加热加压。 \n4.7.8  在焊接生产中,焊工应自检,当发现焊接缺陷时,应查找原因和采取措施,及时消除。 \n4.8  预埋件钢筋埋弧压力焊 \n4.8.1  预埋件钢筋埋弧压力焊设备应符合下列要求。 \n   1  根据钢筋直径大小,选用500 型或1000 型弧焊变压器作为焊接电源; \n   2  焊接机构应操作方便、灵活;宜装有高频引弧装置;焊接地线宜采取对称接地法,以\n减少电弧偏移;见图4.8.1;操作台面上应装有电压表和电流表; \n                            图4.8.1  对称接地示意图 \n                        1—钢筋; 2—钢板; 3—焊剂; 4—电弧 \n                        5—熔池; 6—钢板电极; 7—焊接变压器 \n    3  控制系统应灵敏、准确;并应配备时间显示装置或时间继电器,以控制焊接通电时\n间。 \n 4.8.2   埋弧压力焊工艺过程应符合下列要求: \n    1  钢板应放平,并与铜板电极接触紧密; \n    2  将锚固钢筋夹于夹钳内,应夹牢;并应放好挡圈,注满焊剂; \n    3  接通高频引弧装置和焊接电源后,应立即将钢筋上提,引燃电弧,使电弧稳定燃烧,\n再渐渐下送; ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 28,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 583,
+      "unique_chars": 178,
+      "image_area_ratio": 0.0312,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 18,
+      "bbox": null,
+      "raw_text": "18 \n    4  顶压时不得用力过猛； \n    5  敲去渣壳，四周焊包凸出钢筋表面的高度不得小于2mm。 \n   钢筋位移过程见图4.8.2。 \n                             图4.8.2   预埋件钢筋埋弧压力焊上钢筋位移图解 \n                                   （a)小直径钢筋；（b）大直径钢筋 \n4.8.3  埋弧压力焊的焊接参数应包括引弧提升高度、电弧电压、焊接电流和焊接通电时间。 \n4.8.4  在埋弧压力焊生产中，引弧、燃弧、（钢筋维持原位或缓慢下送）和顶压等环节应紧\n密配合；焊接地线应与铜板电板接触紧密；并应及时消除电极钳口的铁锈和污物，修理电极\n钳口的形状。 \n4.8.5  在埋弧压力焊生产中，焊工应自检，当发现焊接缺陷时，应查找原因和采取措施，及\n时消除。 \n  4.9  预埋件钢筋埋弧螺柱焊 \n4.9.1  预埋件钢筋埋弧螺柱焊设备应包括：埋弧螺柱焊机、焊枪、焊接电缆、控制电缆和钢\n筋夹头等。 \n 4.9.2  埋弧螺柱焊机由晶闸管整流器和调节-控制系统组成，有多种型号，在生产中，应根 \n据钢筋直径选用，见表4.9.2。 \n表 4.9.2   焊机选用 \n  4.9.3  埋弧螺柱焊焊枪有电磁提升式和电机拖动式两种，生产中，应根据钢筋直径和长度，\n选用合适的焊枪。 \n序号 \n钢筋直径（mm） \n焊机型号 \n焊接电流调节范围（A） \n1 \n6～10 \nRSM-1000 \n-1000 \n2 \n12 \nRSM-1000/RSM-2500 \n-1000/-2500 \n3 \n14 \nRSM-2500 \n-2500 \n4 \n16～25 \nRSM-2500/RSM-3150 \n-2500/-3150 \n5 \n28 \nRSM-3150 \n-3150 ",
+      "clean_text": "    4  顶压时不得用力过猛; \n    5  敲去渣壳,四周焊包凸出钢筋表面的高度不得小于2mm。 \n   钢筋位移过程见图4.8.2。 \n                             图4.8.2   预埋件钢筋埋弧压力焊上钢筋位移图解 \n                                   (a)小直径钢筋;(b)大直径钢筋 \n4.8.3  埋弧压力焊的焊接参数应包括引弧提升高度、电弧电压、焊接电流和焊接通电时间。 \n4.8.4  在埋弧压力焊生产中,引弧、燃弧、(钢筋维持原位或缓慢下送)和顶压等环节应紧\n密配合;焊接地线应与铜板电板接触紧密;并应及时消除电极钳口的铁锈和污物,修理电极\n钳口的形状。 \n4.8.5  在埋弧压力焊生产中,焊工应自检,当发现焊接缺陷时,应查找原因和采取措施,及\n时消除。 \n  4.9  预埋件钢筋埋弧螺柱焊 \n4.9.1  预埋件钢筋埋弧螺柱焊设备应包括:埋弧螺柱焊机、焊枪、焊接电缆、控制电缆和钢\n筋夹头等。 \n 4.9.2  埋弧螺柱焊机由晶闸管整流器和调节-控制系统组成,有多种型号,在生产中,应根 \n据钢筋直径选用,见表4.9.2。 \n表 4.9.2   焊机选用 \n  4.9.3  埋弧螺柱焊焊枪有电磁提升式和电机拖动式两种,生产中,应根据钢筋直径和长度,\n选用合适的焊枪。 \n序号 \n钢筋直径(mm) \n焊机型号 \n焊接电流调节范围(A) \n1 6~10\nRSM-1000 \n-1000 \n2 \n12 RSM-1000/RSM-2500\n-1000/-2500 \n3 \n14 RSM-2500\n-2500 \n4 16~25\nRSM-2500/RSM-3150 \n-2500/-3150 \nRSM-3150 \n-3150 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 29,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 542,
+      "unique_chars": 163,
+      "image_area_ratio": 0.0364,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 19,
+      "bbox": null,
+      "raw_text": "19 \n  4.9.4  预埋件钢筋埋弧螺柱焊工艺应符合下列要求。 \n   1 将预埋件钢板放平，在钢板的最远处对称点，用两根接地电缆的一端与螺柱焊机电源\n的正极（+）连接，另一端连接接地钳，与钢板接触紧密、牢固。 \n   2 将钢筋推入焊枪的夹持钳内，顶紧于钢板，在焊剂挡圈内注满焊剂。 \n   3 选择合适的焊接参数，主要有：焊接电流和焊接通电时间，均在焊机上设定；钢筋伸\n出长度、钢筋提升量，在焊枪上设定。参数见表4.9.4。 \n表4.9.4   埋弧螺柱焊焊接参数 \n钢筋牌号 \n钢筋直径 \n（mm） \n焊接电流（A）焊接时间 \n（s） \n伸出长度 \n（mm） \n提伸高度\n（mm） \n焊剂牌号 \n12 \n600 \n3 \n6 \n8 \n14 \n700 \n3.2 \n7 \n9 \n16 \n800 \n4.8 \n8 \n10 \n18 \n850 \n6.\\0 \n8 \n10 \n20 \n920 \n7 \n9 \n11 \nHPB300 \nHRB335 \nHRBF335 \nHRB400 \nHRBF400 \n25 \n1200 \n10 \n9 \n11 \nHJ431 \n   4 拨动焊枪上按钮“开”，接通电源，钢筋上提，引燃电弧。 \n   5 经设定燃弧时间，钢筋插入熔池，自动断电； \n   6 停息数秒钟，打掉渣壳，焊接完成。 \n 电磁铁提升式钢筋埋弧螺柱焊工艺过程见图4.9.4。 \n              （a）                (b)                  (c)                 (d)               (e) \n                                          图4.9.4  预埋件钢筋埋弧螺柱焊示意图 \n（a）套上焊剂挡圈，顶紧钢筋，注满焊剂； (b) 接通电源，钢筋上提，引燃电弧； \n                                 (c) 燃弧；   (d) 钢筋插入熔池，自动断电；  (e) 打掉渣壳，焊接完成 ",
+      "clean_text": "  4.9.4  预埋件钢筋埋弧螺柱焊工艺应符合下列要求。 \n   1 将预埋件钢板放平,在钢板的最远处对称点,用两根接地电缆的一端与螺柱焊机电源\n的正极(+)连接,另一端连接接地钳,与钢板接触紧密、牢固。 \n   2 将钢筋推入焊枪的夹持钳内,顶紧于钢板,在焊剂挡圈内注满焊剂。 \n   3 选择合适的焊接参数,主要有:焊接电流和焊接通电时间,均在焊机上设定;钢筋伸\n出长度、钢筋提升量,在焊枪上设定。参数见表4.9.4。 \n表4.9.4   埋弧螺柱焊焊接参数 \n钢筋牌号 \n钢筋直径 \n(mm) \n焊接电流(A)焊接时间 \n(s) \n伸出长度 \n(mm) \n提伸高度\n(mm) \n焊剂牌号 \n12 600\n3 \n6 \n8 \n14 700\n3.2 \n7 \n9 \n16 800\n4.8 \n8 \n10 \n18 850\n6.\\0 \n8 \n10 \n20 920\n7 \n9 \n11 \nHPB300 \nHRB335 \nHRBF335 \nHRB400 \nHRBF400 \n25 1200\n10 \n9 \n11 \nHJ431 \n   4 拨动焊枪上按钮“开”,接通电源,钢筋上提,引燃电弧。 \n   5 经设定燃弧时间,钢筋插入熔池,自动断电; \n   6 停息数秒钟,打掉渣壳,焊接完成。 \n 电磁铁提升式钢筋埋弧螺柱焊工艺过程见图4.9.4。 \n              (a)                (b)                  (c)                 (d)               (e) \n                                          图4.9.4  预埋件钢筋埋弧螺柱焊示意图 \n(a)套上焊剂挡圈,顶紧钢筋,注满焊剂; (b) 接通电源,钢筋上提,引燃电弧; \n                                 (c) 燃弧;   (d) 钢筋插入熔池,自动断电;  (e) 打掉渣壳,焊接完成 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 30,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 771,
+      "unique_chars": 194,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 20,
+      "bbox": null,
+      "raw_text": "20 \n5  质量检验与验收 \n5.1   一 般 规 定 \n5.1.1  钢筋焊接接头或焊接制品（焊接骨架、焊接网）应按检验批进行质量检验与验收。检\n验批的划分应符合本章第5.2 节～第5.8 节的有关规定。质量检验与检收应包括外观质量检\n查和力学性能检验，并划分为主控项目和一般项目两类。 \n5.1.2  纵向受力钢筋焊接接头验收中，闪光对焊接头、箍筋闪光对焊接头、电弧焊接头、电\n渣压力焊接头、气压焊接头、预埋件钢筋T 形接头的连接方式检查和接头力学性能检验应\n为主控项目，焊接接头的外观质量检查应为一般项目。主控项目的质量应符合本规程的有关\n规定。 \n5.1.3  非纵向受力钢筋焊接接头的质量检验与验收，包括焊接骨架、焊接网交叉钢筋电阻点\n焊焊点、钢筋与钢板电弧搭接焊接头为一般项目。 \n5.1.4  纵向受力钢筋焊接接头的连接方式应符合设计要求，并应全数检查，检验方法为目视\n观察。 \n5.1.5  纵向受力钢筋焊接接头的外观质量检查应符合下列规定： \n   1 每一检验批中应随机抽取10%的焊接接头；箍筋闪光对焊接头应随机抽取5%。检查\n结果，当外观质量各小项不合格数均小于或等于抽检数的10%，则该批焊接接头外观质量\n评为合格。 \n   2 当某一小项不合格数超过抽检数的10%时，应对该批焊接接头该小项逐个进行复检，\n并剔出不合格接头：对外观检查不合格接头采取修整或焊补措施后，可提交二次验收。 \n5.1.6  焊接接头外观检查时，首先应由焊工对所焊接头或制品进行自检；然后由施工单位专\n业质量检查员检验；监理（建设）单位进行验收记录。 \n5.1.7  施工单位专业检查员应检查焊接材料产品合格证和焊接工艺试验时的接头力学性能\n试验报告。 \n5.1.8  钢筋焊接接头力学性能检验时，应在接头外观检查合格后随机抽取试件进行试验。试\n验方法应按现行行业标准《钢筋焊接接头试验方法标准》JGJ/T27 有关规定执行。试验报告\n应包括下列内容： \n   1 工程名称、取样部位； \n   2 批号、批量； ",
+      "clean_text": "5  质量检验与验收 \n5.1   一 般 规 定 \n5.1.1  钢筋焊接接头或焊接制品(焊接骨架、焊接网)应按检验批进行质量检验与验收。检\n验批的划分应符合本章第5.2 节~第5.8 节的有关规定。质量检验与检收应包括外观质量检\n查和力学性能检验,并划分为主控项目和一般项目两类。 \n5.1.2  纵向受力钢筋焊接接头验收中,闪光对焊接头、箍筋闪光对焊接头、电弧焊接头、电\n渣压力焊接头、气压焊接头、预埋件钢筋T 形接头的连接方式检查和接头力学性能检验应\n为主控项目,焊接接头的外观质量检查应为一般项目。主控项目的质量应符合本规程的有关\n规定。 \n5.1.3  非纵向受力钢筋焊接接头的质量检验与验收,包括焊接骨架、焊接网交叉钢筋电阻点\n焊焊点、钢筋与钢板电弧搭接焊接头为一般项目。 \n5.1.4  纵向受力钢筋焊接接头的连接方式应符合设计要求,并应全数检查,检验方法为目视\n观察。 \n5.1.5  纵向受力钢筋焊接接头的外观质量检查应符合下列规定: \n   1 每一检验批中应随机抽取10%的焊接接头;箍筋闪光对焊接头应随机抽取5%。检查\n结果,当外观质量各小项不合格数均小于或等于抽检数的10%,则该批焊接接头外观质量\n评为合格。 \n   2 当某一小项不合格数超过抽检数的10%时,应对该批焊接接头该小项逐个进行复检,\n并剔出不合格接头:对外观检查不合格接头采取修整或焊补措施后,可提交二次验收。 \n5.1.6  焊接接头外观检查时,首先应由焊工对所焊接头或制品进行自检;然后由施工单位专\n业质量检查员检验;监理(建设)单位进行验收记录。 \n5.1.7  施工单位专业检查员应检查焊接材料产品合格证和焊接工艺试验时的接头力学性能\n试验报告。 \n5.1.8  钢筋焊接接头力学性能检验时,应在接头外观检查合格后随机抽取试件进行试验。试\n验方法应按现行行业标准《钢筋焊接接头试验方法标准》JGJ/T27 有关规定执行。试验报告\n应包括下列内容: \n   1 工程名称、取样部位; \n   2 批号、批量; ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 31,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 742,
+      "unique_chars": 153,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 21,
+      "bbox": null,
+      "raw_text": "21 \n   3 钢筋生产厂家和钢筋批号，钢筋牌号、规格； \n   4 焊接方法； \n   5 焊工姓名及考试合格证编号； \n   6 施工单位； \n   7 力学性能试验结果。 \n5.1.9  钢筋闪光对焊接头、电弧焊接头、电渣压力焊接头、气压焊接头、箍筋闪光对焊接\n头、预埋件钢筋T 形接头的拉伸试验结果评定如下。 \n   1 符合下列条件之一，评定为合格。 \n    ① 3 个试件均断于钢筋母材，延性断裂，抗拉强度大于等于钢筋母材抗拉强度标准值。 \n    ② 2 个试件断于钢筋母材，延性断裂，抗拉强度大于等于钢筋母材抗拉强度标准值；1\n个试件断于焊缝，或热影响区，脆性断裂，或延性断裂，抗拉强度大于等于钢筋母材抗拉强\n度标准值。 \n   2 符合下列条件之一，评定为复验。 \n    ① 2 个试件断于钢筋母材，延性断裂，抗拉强度大于等于钢筋母材抗拉强度标准值；1\n个试件断于焊缝，或热影响区，呈脆性断裂，或延性断裂，抗拉强度小于钢筋母材抗拉强度\n标准值。 \n    ② 1 个试件断于钢筋母材，延性断裂，抗拉强度大于等于钢筋母材抗拉强度标准值；2\n个试件断于焊缝，或热影响区，呈脆性断裂，抗拉强度大于等于钢筋母材抗拉强度标准值。 \n    ③ 3 个试件全部断于焊缝，或热影响区，呈脆性断裂，抗拉强度均大于等于钢筋母材\n抗拉强度标准值。 \n3 复验时，应再切取6 个试件。复验结果，当仍有1 个试件的抗拉强度小于钢筋母材\n的抗拉强度标准值；或有3 个试件断于焊缝或热影响区，呈脆性断裂，均应判定该批接头为\n不合格品。 \n4 凡不符合上述复验条件的检验批接头，均评为不合格品。 \n5 当拉伸试验中，有试件断于钢筋母材，却呈脆性断裂；或者断于热影响区，呈延性\n断裂，其抗拉强度却小于钢筋母材抗拉强度标准值。以上两种情况均属异常现象，应视该项\n试验无效，并检查钢筋的材质性能。 \n5.1.10  钢筋闪光对焊接头、气压焊接头进行弯曲试验时，焊缝应处于弯曲中心点，弯心直\n径和弯曲角度应符合表5.1.10 的规定。 ",
+      "clean_text": "   3 钢筋生产厂家和钢筋批号,钢筋牌号、规格; \n   4 焊接方法; \n   5 焊工姓名及考试合格证编号; \n   6 施工单位; \n   7 力学性能试验结果。 \n5.1.9  钢筋闪光对焊接头、电弧焊接头、电渣压力焊接头、气压焊接头、箍筋闪光对焊接\n头、预埋件钢筋T 形接头的拉伸试验结果评定如下。 \n   1 符合下列条件之一,评定为合格。 \n    1 3 个试件均断于钢筋母材,延性断裂,抗拉强度大于等于钢筋母材抗拉强度标准值。 \n    2 2 个试件断于钢筋母材,延性断裂,抗拉强度大于等于钢筋母材抗拉强度标准值;1\n个试件断于焊缝,或热影响区,脆性断裂,或延性断裂,抗拉强度大于等于钢筋母材抗拉强\n度标准值。 \n   2 符合下列条件之一,评定为复验。 \n    1 2 个试件断于钢筋母材,延性断裂,抗拉强度大于等于钢筋母材抗拉强度标准值;1\n个试件断于焊缝,或热影响区,呈脆性断裂,或延性断裂,抗拉强度小于钢筋母材抗拉强度\n标准值。 \n    2 1 个试件断于钢筋母材,延性断裂,抗拉强度大于等于钢筋母材抗拉强度标准值;2\n个试件断于焊缝,或热影响区,呈脆性断裂,抗拉强度大于等于钢筋母材抗拉强度标准值。 \n    3 3 个试件全部断于焊缝,或热影响区,呈脆性断裂,抗拉强度均大于等于钢筋母材\n抗拉强度标准值。 \n3 复验时,应再切取6 个试件。复验结果,当仍有1 个试件的抗拉强度小于钢筋母材\n的抗拉强度标准值;或有3 个试件断于焊缝或热影响区,呈脆性断裂,均应判定该批接头为\n不合格品。 \n4 凡不符合上述复验条件的检验批接头,均评为不合格品。 \n5 当拉伸试验中,有试件断于钢筋母材,却呈脆性断裂;或者断于热影响区,呈延性\n断裂,其抗拉强度却小于钢筋母材抗拉强度标准值。以上两种情况均属异常现象,应视该项\n试验无效,并检查钢筋的材质性能。 \n5.1.10  钢筋闪光对焊接头、气压焊接头进行弯曲试验时,焊缝应处于弯曲中心点,弯心直\n径和弯曲角度应符合表5.1.10 的规定。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 32,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 685,
+      "unique_chars": 195,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 22,
+      "bbox": null,
+      "raw_text": "22 \n表5.1.10  接头弯曲试验指标 \n钢  筋  牌  号 \n弯曲直径 \n弯曲角度（°） \nHPB235、HPB300 \n2d \n90 \nHRB335、HRBF335 \n4d \n90 \nHRB400、HRBF400、RRB400 \n5d \n90 \nHRB500、HRBF500 \n7d \n90 \n注：1  d 为钢筋直径（mm）； \n    2  直径大于25mm 的钢筋焊接接头，弯心直径应增加1 倍钢筋直径。 \n当试验结果，弯至90°，有2 个或3 个试件外侧（含焊缝和热影响区）未发生破裂，\n应评定该批接头弯曲试验合格。 \n当有2 个试件发生破裂，应进行复验。 \n当有3 个试件发生破裂，则一次判定该批接头为不合格品。 \n复验时，应再加取6 个试件。复验结果，当仅有1～2 个试件发生破裂时，应评定该批\n接头为合格品。 \n注：当试件外侧横向裂纹宽度达到0.5mm 时，应认定已经破裂。 \n5.1.11 钢筋焊接骨架和焊接网如有专业标准，其质量检验与验收可按专业标准的规定实\n施；如无专业标准，应按本规程5.2 钢筋焊接骨架和焊接网规定执行。 \n5.1.12 钢筋焊接接头或焊接制品质量验收时，应在施工单位自行质量评定合格的基础上，\n由监理（建设）单位对检验批有关资料进行检查，组织项目专业质量检查员等进行验收，对\n焊接接头和焊接制品合格与否做出结论。 \n    纵向受力钢筋焊接接头和焊接制品检验批质量验收记录可按本规程附录A 进行。 \n5.2  钢筋焊接骨架和焊接网 \n5.2.1 焊接骨架和焊接网的质量检验应包括外观检查和力学性能检验，并应按下列规定抽取\n试样： \n1 凡钢筋牌号、直径及尺寸相同的焊接骨架和焊接网应视为同一类型制品，且每300 件\n作为一批，一周内不足300 件的亦应按一批计算；  \n2 外观检查应按同一类型制品分批检查，每批抽查5%，且不得少于10件；  ",
+      "clean_text": "表5.1.10  接头弯曲试验指标 \n钢  筋  牌  号 \n弯曲直径 \n弯曲角度(°) \nHPB235、HPB300 \n2d \n90 \nHRB335、HRBF335 \n4d \n90 \nHRB400、HRBF400、RRB400 \n5d \n90 \nHRB500、HRBF500 \n7d \n90 \n注:1  d 为钢筋直径(mm); \n    2  直径大于25mm 的钢筋焊接接头,弯心直径应增加1 倍钢筋直径。 \n当试验结果,弯至90°,有2 个或3 个试件外侧(含焊缝和热影响区)未发生破裂,\n应评定该批接头弯曲试验合格。 \n当有2 个试件发生破裂,应进行复验。 \n当有3 个试件发生破裂,则一次判定该批接头为不合格品。 \n复验时,应再加取6 个试件。复验结果,当仅有1~2 个试件发生破裂时,应评定该批\n接头为合格品。 \n注:当试件外侧横向裂纹宽度达到0.5mm 时,应认定已经破裂。 \n5.1.11 钢筋焊接骨架和焊接网如有专业标准,其质量检验与验收可按专业标准的规定实\n施;如无专业标准,应按本规程5.2 钢筋焊接骨架和焊接网规定执行。 \n5.1.12 钢筋焊接接头或焊接制品质量验收时,应在施工单位自行质量评定合格的基础上,\n由监理(建设)单位对检验批有关资料进行检查,组织项目专业质量检查员等进行验收,对\n焊接接头和焊接制品合格与否做出结论。 \n    纵向受力钢筋焊接接头和焊接制品检验批质量验收记录可按本规程附录A 进行。 \n5.2  钢筋焊接骨架和焊接网 \n5.2.1 焊接骨架和焊接网的质量检验应包括外观检查和力学性能检验,并应按下列规定抽取\n试样: \n1 凡钢筋牌号、直径及尺寸相同的焊接骨架和焊接网应视为同一类型制品,且每300 件\n作为一批,一周内不足300 件的亦应按一批计算;  \n2 外观检查应按同一类型制品分批检查,每批抽查5%,且不得少于10件;  ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 33,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 719,
+      "unique_chars": 199,
+      "image_area_ratio": 0.0525,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 23,
+      "bbox": null,
+      "raw_text": "23 \n3 力学性能检验的试样，应从每批成品中切取；切取过试样的制品，应补焊同牌号、同\n直径的钢筋，其每边的搭接长度不应小于2 个孔格的长度； \n当焊接骨架所切取试样的尺寸小于规定的试样尺寸，或受力钢筋直径大于8mm 时，可在\n生产过程中制作模拟焊接试验网片（图5.2.1-a），从中切取试样。  \n4 由几种直径钢筋组合的焊接骨架或焊接网，应对每种组合的焊点作力学性能检验；  \n5 热轧钢筋的焊点应作剪切试验，试样数量为3 个；对冷轧带肋钢筋还应沿钢筋焊接网\n两个方向各截取一个试样进行拉伸试验。 \n拉伸试验：拉伸试样至少有一个交叉点。试样长度应保证夹具之间的距离不小于20 倍\n试样直径或180 mm（取两者中较大值）。对于并筋，非受拉钢筋应在离交叉焊点约20 mm 处\n切断。拉伸试样如图5.2.1-b 所示。拉伸试样上的横向钢筋宜距交叉点约25mm 处切断。 \n剪切试验：应沿同一横向钢筋随机截取3 个试样。钢筋网两个方向均为单根钢筋时，较\n粗钢筋为受拉钢筋；对于并筋，其中之一为受拉钢筋，另一支非受拉钢筋应在交叉焊点处切\n断，但不应损伤受拉钢筋焊点。剪切试样如图5.2.1-c。剪切试样上的横向钢筋应距交叉点\n不小于25mm 处切断。 \n            （a）                     (b)                    (c) \n图5.2.1  钢筋模拟焊接试验网片与试样 \n（a）模拟焊接试验网片简图；（b）钢筋焊点拉伸试样；（c）钢筋焊点剪切试样； \n5.2.2 焊接骨架外观质量检查结果，应符合下列要求：  \nl 每件制品的焊点脱落、漏焊数量不得超过焊点总数的4%，且相邻两焊点不得有漏焊\n及脱落； \n2 应量测焊接骨架的长度和宽度，并应抽查纵、横方向3～5个网格的尺寸，其允许偏差\n应符合表5.2.2的规定。  \n当外观检查结果不符合上述要求时，应逐件检查，并剔出不合格品。对不合格品经整修\n后，可提交二次验收。  ",
+      "clean_text": "3 力学性能检验的试样,应从每批成品中切取;切取过试样的制品,应补焊同牌号、同\n直径的钢筋,其每边的搭接长度不应小于2 个孔格的长度; \n当焊接骨架所切取试样的尺寸小于规定的试样尺寸,或受力钢筋直径大于8mm 时,可在\n生产过程中制作模拟焊接试验网片(图5.2.1-a),从中切取试样。  \n4 由几种直径钢筋组合的焊接骨架或焊接网,应对每种组合的焊点作力学性能检验;  \n5 热轧钢筋的焊点应作剪切试验,试样数量为3 个;对冷轧带肋钢筋还应沿钢筋焊接网\n两个方向各截取一个试样进行拉伸试验。 \n拉伸试验:拉伸试样至少有一个交叉点。试样长度应保证夹具之间的距离不小于20 倍\n试样直径或180 mm(取两者中较大值)。对于并筋,非受拉钢筋应在离交叉焊点约20 mm 处\n切断。拉伸试样如图5.2.1-b 所示。拉伸试样上的横向钢筋宜距交叉点约25mm 处切断。 \n剪切试验:应沿同一横向钢筋随机截取3 个试样。钢筋网两个方向均为单根钢筋时,较\n粗钢筋为受拉钢筋;对于并筋,其中之一为受拉钢筋,另一支非受拉钢筋应在交叉焊点处切\n断,但不应损伤受拉钢筋焊点。剪切试样如图5.2.1-c。剪切试样上的横向钢筋应距交叉点\n不小于25mm 处切断。 \n            (a)                     (b)                    (c) \n图5.2.1  钢筋模拟焊接试验网片与试样 \n(a)模拟焊接试验网片简图;(b)钢筋焊点拉伸试样;(c)钢筋焊点剪切试样; \n5.2.2 焊接骨架外观质量检查结果,应符合下列要求:  \nl 每件制品的焊点脱落、漏焊数量不得超过焊点总数的4%,且相邻两焊点不得有漏焊\n及脱落; \n2 应量测焊接骨架的长度和宽度,并应抽查纵、横方向3~5个网格的尺寸,其允许偏差\n应符合表5.2.2的规定。  \n当外观检查结果不符合上述要求时,应逐件检查,并剔出不合格品。对不合格品经整修\n后,可提交二次验收。  ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 34,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 641,
+      "unique_chars": 185,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 24,
+      "bbox": null,
+      "raw_text": "24 \n表5.2.2   焊接骨架的允许偏差 \n项    目 \n允许偏差（mm） \n长度 \n±10 \n宽度 \n±5 \n焊接骨架 \n高度 \n±5 \n骨架钢筋间距 \n±10 \n间距 \n±15 \n受力主筋 \n排距 \n±5 \n5.2.3 焊接网外形尺寸检查和外观质量检查结果，应符合下列要求：  \n1 钢筋焊接网间距的允许偏差取±10 mm 和规定间距的±5%的较大值。网片长度和宽度\n的允许偏差取±25mm 和规定长度的±0.5%的较大值。网片两对角线之差不得大于10mm ；网\n格数量应符合设计规定； \n2 钢筋焊接网焊点开焊数量不应超过整张网片交叉点总数的1%，并且任一根钢筋上开焊\n点不得超过该支钢筋上交叉点总数的一半。焊接网最外边钢筋上的交叉点不得开焊；  \n3 钢筋焊接网表面不应有影响使用的缺陷。当性能符合要求时, 允许钢筋表面存在浮锈\n和因矫直造成的钢筋表面轻微损伤。 \n5.2.4 剪切试验时应采用的抗剪力试验专用夹具。 \n5.2.5  钢筋焊接骨架、焊接网焊点剪切试验结果，3 个试样抗剪力平均值应符合下式要求： \nF≥0.3A0ReL \n式中  F ——抗剪力（N）；  \n0\nA ——受拉钢筋的公称横截面面积（mm\n2）；   \nReL——受拉钢筋规定的屈服强度（N/mm\n2\n）。 \n注：冷轧带肋钢筋的屈服强度按440N/mm\n2计算。 \n5.2.6  冷轧带肋钢筋试样拉伸试验结果，其抗拉强度不得小于550N/mm\n2\n。 \n5.2.7  当拉伸试验结果不合格时，应再切取双倍数量试样进行复检；复验结果均合格时，\n应评定该批焊接制品焊点拉伸试验合格。  \n当剪切试验结果不合格时，应从该批制品中再切取6 个试样进行复验；当全部试样平均\n值达到要求时，应评定该批焊接制品焊点剪切试验合格。 ",
+      "clean_text": "表5.2.2   焊接骨架的允许偏差 \n项    目 \n允许偏差(mm) \n长度 \n±10 \n宽度 \n±5 \n焊接骨架 \n高度 \n±5 \n骨架钢筋间距 \n±10 \n间距 \n±15 \n受力主筋 \n排距 \n±5 \n5.2.3 焊接网外形尺寸检查和外观质量检查结果,应符合下列要求:  \n1 钢筋焊接网间距的允许偏差取±10 mm 和规定间距的±5%的较大值。网片长度和宽度\n的允许偏差取±25mm 和规定长度的±0.5%的较大值。网片两对角线之差不得大于10mm ;网\n格数量应符合设计规定; \n2 钢筋焊接网焊点开焊数量不应超过整张网片交叉点总数的1%,并且任一根钢筋上开焊\n点不得超过该支钢筋上交叉点总数的一半。焊接网最外边钢筋上的交叉点不得开焊;  \n3 钢筋焊接网表面不应有影响使用的缺陷。当性能符合要求时, 允许钢筋表面存在浮锈\n和因矫直造成的钢筋表面轻微损伤。 \n5.2.4 剪切试验时应采用的抗剪力试验专用夹具。 \n5.2.5  钢筋焊接骨架、焊接网焊点剪切试验结果,3 个试样抗剪力平均值应符合下式要求: \nF≥0.3A0ReL \n式中  F ——抗剪力(N);  \n0\nA ——受拉钢筋的公称横截面面积(mm\n2);   \nReL——受拉钢筋规定的屈服强度(N/mm\n2 )。\n注:冷轧带肋钢筋的屈服强度按440N/mm\n2计算。 \n5.2.6  冷轧带肋钢筋试样拉伸试验结果,其抗拉强度不得小于550N/mm\n2 。\n5.2.7  当拉伸试验结果不合格时,应再切取双倍数量试样进行复检;复验结果均合格时,\n应评定该批焊接制品焊点拉伸试验合格。  \n当剪切试验结果不合格时,应从该批制品中再切取6 个试样进行复验;当全部试样平均\n值达到要求时,应评定该批焊接制品焊点剪切试验合格。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 35,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 603,
+      "unique_chars": 146,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 25,
+      "bbox": null,
+      "raw_text": "25 \n5.3 钢筋闪光对焊接头 \n5.3.1  闪光对焊接头的质量检验，应分批进行外观检查和力学性能检验，按下列规定作为一\n个检验批； \n1 在同一台班内，由同一个焊工完成的300 个同牌号、同直径钢筋焊接接头应作为一\n批。当同一台班内焊接的接头数量较少，可在一周之内累计计算；累计仍不足300 个接头时，\n应按一批计算； \n2 力学性能检验时，应从每批接头中随机切取6 个接头，其中3 个做拉伸试验，3 个做\n弯曲试验； \n3 异径接头可只做拉伸试验。 \n5.3.2  闪光对焊接头外观检查结果，应符合下列要求： \n 1 接头处不得有横向裂纹； \n 2 与电极接触处的钢筋表面不得有明显烧伤； \n 3 接头处的弯折角度不得大于3°\n°； \n 4 接头处的轴线偏移不得大于钢筋直径的0.1 倍，且不得大于2 ㎜。 \n5.4   箍筋闪光对焊接头 \n5.4.1  箍筋闪光对焊接头应分批进行外观质量检查和力学性能检验，要求如下， \n检验批数量分成两种：当钢筋直径为10mm 及以下，为1200 个;钢筋直径为12 mm 及\n以上，为600 个。应按同一焊工完成的不超过上述数量同钢筋牌号、同直径的箍筋闪光对焊\n接头作为一个检验批。当同一台班内焊接的接头数量较少时，可累计计算；当超过规定数量\n时，其超出部分，亦可累计计算。 \n每个检验批随机抽取5%个箍筋闪光对焊接头作外观检查；随机切取3 个对焊接头做拉\n伸 试 验。 \n5.4.2  箍筋闪光对焊接头外观质量检查结果，应符合下列规定。 \n1 对焊接头表面应呈圆滑状，不得有横向裂纹； \n2 轴线偏移不大于钢筋直径0.1 倍； ",
+      "clean_text": "5.3 钢筋闪光对焊接头 \n5.3.1  闪光对焊接头的质量检验,应分批进行外观检查和力学性能检验,按下列规定作为一\n个检验批; \n1 在同一台班内,由同一个焊工完成的300 个同牌号、同直径钢筋焊接接头应作为一\n批。当同一台班内焊接的接头数量较少,可在一周之内累计计算;累计仍不足300 个接头时,\n应按一批计算; \n2 力学性能检验时,应从每批接头中随机切取6 个接头,其中3 个做拉伸试验,3 个做\n弯曲试验; \n3 异径接头可只做拉伸试验。 \n5.3.2  闪光对焊接头外观检查结果,应符合下列要求: \n 1 接头处不得有横向裂纹; \n 2 与电极接触处的钢筋表面不得有明显烧伤; \n 3 接头处的弯折角度不得大于3°\n°; \n 4 接头处的轴线偏移不得大于钢筋直径的0.1 倍,且不得大于2 mm。 \n5.4   箍筋闪光对焊接头 \n5.4.1  箍筋闪光对焊接头应分批进行外观质量检查和力学性能检验,要求如下, \n检验批数量分成两种:当钢筋直径为10mm 及以下,为1200 个;钢筋直径为12 mm 及\n以上,为600 个。应按同一焊工完成的不超过上述数量同钢筋牌号、同直径的箍筋闪光对焊\n接头作为一个检验批。当同一台班内焊接的接头数量较少时,可累计计算;当超过规定数量\n时,其超出部分,亦可累计计算。 \n每个检验批随机抽取5%个箍筋闪光对焊接头作外观检查;随机切取3 个对焊接头做拉\n伸 试 验。 \n5.4.2  箍筋闪光对焊接头外观质量检查结果,应符合下列规定。 \n1 对焊接头表面应呈圆滑状,不得有横向裂纹; \n2 轴线偏移不大于钢筋直径0.1 倍; ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 36,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 636,
+      "unique_chars": 202,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 26,
+      "bbox": null,
+      "raw_text": "26 \n3 弯折角度不得大于3°； \n4 对焊接头所在直线边凹凸不得大于5mm； \n5 对焊箍筋内净空尺寸的允许偏差在±5mm 之内； \n6 与电极接触无明显烧伤。 \n5.4.3  箍筋闪光对焊接头力学性能检验结果应符合本规程5.1.9 条规定。 \n5.5  钢 筋 电 弧 焊 接 头  \n5.5.1  电弧焊接头的质量检验，应分批进行外观检查和力学性能检验，并应按下列规定作\n为一个检验批：  \n1 在现浇混凝土结构中，应以300 个同牌号钢筋、同型式接头作为一批；在房屋结构\n中，应在不超过二楼层中300 个同牌号钢筋、同型式接头作为一批。每批随机切取3 个接\n头，做拉伸试验。  \n2 在装配式结构中，可按生产条件制作模拟试件，每批3 个，做拉伸试验。  \n3 钢筋与钢板电弧搭接焊接头可只进行外观检查。  \n注：在同一批中若有几种不同直径的钢筋焊接接头，应在最大直径钢筋接头和最小直径钢筋接头中分\n别切取3 个试件进行拉伸试验。  \n5.5.2  电弧焊接头外观检查结果，应符合下列要求：  \n1 焊缝表面应平整，不得有凹陷或焊瘤；  \n2 焊接接头区域不得有肉眼可见的裂纹；  \n3 咬边深度、气孔、夹渣等缺陷允许值及接头尺寸的允许偏差，应符合表5.5.2 的规\n定；  \n4 坡口焊、熔槽帮条焊和窄间隙焊接头的焊缝余高应为2～4mm。  \n表5.5.2 钢筋电孤焊接头尺寸偏差及缺陷允许值 \n接头型式 \n名   称 \n单  位 \n帮条焊 \n搭接焊 \n钢筋与钢板\n搭接焊 \n坡口焊 \n窄间隙焊 \n熔槽帮条焊 \n帮条沿接头中心线的纵向偏移 \nmm \n0.3d \n— \n— \n接头处弯折角度 \n° \n3 \n3 \n3 \n接头处钢筋轴线的偏移 \nmm \n0.1d \n0.1d \n0.1d \n焊缝宽度 \nmm \n+0.1d \n+0.1d \n— \n焊缝长度 \nmm \n-0.3d \n-0.3d \n— ",
+      "clean_text": "3 弯折角度不得大于3°; \n4 对焊接头所在直线边凹凸不得大于5mm; \n5 对焊箍筋内净空尺寸的允许偏差在±5mm 之内; \n6 与电极接触无明显烧伤。 \n5.4.3  箍筋闪光对焊接头力学性能检验结果应符合本规程5.1.9 条规定。 \n5.5  钢 筋 电 弧 焊 接 头  \n5.5.1  电弧焊接头的质量检验,应分批进行外观检查和力学性能检验,并应按下列规定作\n为一个检验批:  \n1 在现浇混凝土结构中,应以300 个同牌号钢筋、同型式接头作为一批;在房屋结构\n中,应在不超过二楼层中300 个同牌号钢筋、同型式接头作为一批。每批随机切取3 个接\n头,做拉伸试验。  \n2 在装配式结构中,可按生产条件制作模拟试件,每批3 个,做拉伸试验。  \n3 钢筋与钢板电弧搭接焊接头可只进行外观检查。  \n注:在同一批中若有几种不同直径的钢筋焊接接头,应在最大直径钢筋接头和最小直径钢筋接头中分\n别切取3 个试件进行拉伸试验。  \n5.5.2  电弧焊接头外观检查结果,应符合下列要求:  \n1 焊缝表面应平整,不得有凹陷或焊瘤;  \n2 焊接接头区域不得有肉眼可见的裂纹;  \n3 咬边深度、气孔、夹渣等缺陷允许值及接头尺寸的允许偏差,应符合表5.5.2 的规\n定;  \n4 坡口焊、熔槽帮条焊和窄间隙焊接头的焊缝余高应为2~4mm。  \n表5.5.2 钢筋电孤焊接头尺寸偏差及缺陷允许值 \n接头型式 \n名   称 \n单  位 \n帮条焊 \n搭接焊 \n钢筋与钢板\n搭接焊 \n坡口焊 \n窄间隙焊 \n熔槽帮条焊 \n帮条沿接头中心线的纵向偏移 \nmm \n0.3d \n— \n— \n接头处弯折角度 \n° \n接头处钢筋轴线的偏移 \nmm \n0.1d \n0.1d \n0.1d \n焊缝宽度 \nmm \n+0.1d \n+0.1d \n— \n焊缝长度 \nmm \n-0.3d \n-0.3d \n— ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 37,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 734,
+      "unique_chars": 175,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 27,
+      "bbox": null,
+      "raw_text": "27 \n横向咬边深度 \nmm \n0.5 \n0.5 \n0.5 \n数量 \n个 \n2 \n2 \n— \n在长2d 焊缝表面上的气孔\n及夹渣 \n面积 \nmm\n2 \n6 \n6 \n— \n数量 \n个 \n— \n— \n2 \n在全部焊缝表面上的气孔\n及夹渣 \n面积 \nmm\n2 \n— \n— \n6 \n注： d 为钢筋直径(mm) \n5.5.3 当模拟试件试验结果不符合要求时，应进行复验。复验应从现场焊接接头中切取，其\n数量和要求与初始试验时相同。  \n5.6  钢筋电渣压力焊接头 \n5.6.1  电渣压力焊接头的质量检验，应分批进行外观检查和力学性能检验，并应按下列规\n定作为一个检验批： \n在现浇钢筋混凝土结构中，应以300 个同牌号钢筋接头作为一批；在房屋结构中，应在\n不超过二楼层中300 个同牌号钢筋接头作为一批；当不足300 个接头时，仍应作为一批。每\n批随机切取3 个接头试件做拉伸试验。 \n5.6.2  电渣压力焊接头外观检查结果，应符合下列要求： \n1.四周焊包凸出钢筋表面的高度，当钢筋直径为25mm 及以下时，不得小于4mm；当钢\n筋直径为28mm 及以上时，不得小于6mm; \n2.钢筋与电极接触处，应无烧伤缺陷； \n3.接头处的弯折角度不得大于3°； \n4.接头处的轴线偏移不得大于钢筋直径的0.1 倍，且不得大于2mm。 \n5.7 \n钢筋气压焊接头 \n5.7.1 \n气压焊接头的质量检验，应分批进行外观检查和力学性能检验，并应按下列规定作 \n为一个检验批： \n在现浇钢筋混凝土结构中，应以300 个同牌号钢筋接头作为一批；在房屋结构中，应在\n不超过二楼层中300 个同牌号钢筋接头作为一批；当不足300 个接头时，仍应作为一批。 \n在柱、墙的竖向钢筋连接中，应从每批接头中随机切取3 个接头做拉伸试验；在梁、板\n的水平钢筋连接中，应另切取3 个接头做弯曲试验。 \n异径气压焊接头可只做拉伸试验。在同一批中，若有几种不同直径的钢筋焊接接头，应\n在最大直径钢筋的焊接接头和最小直径钢筋的焊接接头中分别切取3 个接头进行拉伸、弯曲",
+      "clean_text": "横向咬边深度 \nmm \n0.5 \n0.5 \n0.5 \n数量 \n个 \n— \n在长2d 焊缝表面上的气孔\n及夹渣 \n面积 \nmm\n2 \n6 \n6 —\n数量 \n个 \n— \n— \n2 \n在全部焊缝表面上的气孔\n及夹渣 \n面积 \nmm\n2 —\n— \n6 \n注: d 为钢筋直径(mm) \n5.5.3 当模拟试件试验结果不符合要求时,应进行复验。复验应从现场焊接接头中切取,其\n数量和要求与初始试验时相同。  \n5.6  钢筋电渣压力焊接头 \n5.6.1  电渣压力焊接头的质量检验,应分批进行外观检查和力学性能检验,并应按下列规\n定作为一个检验批: \n在现浇钢筋混凝土结构中,应以300 个同牌号钢筋接头作为一批;在房屋结构中,应在\n不超过二楼层中300 个同牌号钢筋接头作为一批;当不足300 个接头时,仍应作为一批。每\n批随机切取3 个接头试件做拉伸试验。 \n5.6.2  电渣压力焊接头外观检查结果,应符合下列要求: \n1.四周焊包凸出钢筋表面的高度,当钢筋直径为25mm 及以下时,不得小于4mm;当钢\n筋直径为28mm 及以上时,不得小于6mm; \n2.钢筋与电极接触处,应无烧伤缺陷; \n3.接头处的弯折角度不得大于3°; \n4.接头处的轴线偏移不得大于钢筋直径的0.1 倍,且不得大于2mm。 \n5.7 钢筋气压焊接头\n5.7.1 气压焊接头的质量检验,应分批进行外观检查和力学性能检验,并应按下列规定作\n为一个检验批: \n在现浇钢筋混凝土结构中,应以300 个同牌号钢筋接头作为一批;在房屋结构中,应在\n不超过二楼层中300 个同牌号钢筋接头作为一批;当不足300 个接头时,仍应作为一批。 \n在柱、墙的竖向钢筋连接中,应从每批接头中随机切取3 个接头做拉伸试验;在梁、板\n的水平钢筋连接中,应另切取3 个接头做弯曲试验。 \n异径气压焊接头可只做拉伸试验。在同一批中,若有几种不同直径的钢筋焊接接头,应\n在最大直径钢筋的焊接接头和最小直径钢筋的焊接接头中分别切取3 个接头进行拉伸、弯曲",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 38,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 594,
+      "unique_chars": 159,
+      "image_area_ratio": 0.0521,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 28,
+      "bbox": null,
+      "raw_text": "28 \n试验。 \n5.7.2  固态或熔态气压焊接头外观检查结果，应符合下列要求； \n1 接头处的轴线偏移e 不得大于钢筋直径的0.15 倍，且不得大于4mm（图5.7.2-a）；当\n不同直径钢筋焊接时，应按较小钢筋直径计算；当大于上述规定值，但在钢筋直径的0.30\n倍以下时，可加热矫正；当大于0.30 倍时，应切除重焊； \n图 5.7.2   钢筋气压焊接外观质量图解 \n（a）轴线偏移；（b）镦粗直径；（c）镦粗长度 \n2 接头处的弯折角度不得大于3°；当大于规定值时，应重新加热矫正； \n3 固态气压焊接头镦粗直径dc 不得小于钢筋直径的1.4 倍，熔态气压焊接头镦粗直径dc\n不得小于钢筋直径的1.2 倍（图5.7.2-b）; 当小于上述规定值时，应重新加热镦粗； \n4 镦粗长度Lc 不得小于钢筋直径的1.0 倍，且凸起部分平缓圆滑（图5.7.2-c）；当小于上\n述规定值时，应重新加热镦长。 \n5.8  预埋件钢筋T 形接头 \n5.8.1  预埋件钢筋T 形接头的外观检查，应从同一台班内完成的同类型预埋件中抽查5%，\n且不得少于10 件 \n5.8.2  当进行力学性能检验时，应以300 件同类型预埋件作为一批。一周内连续焊接时，可\n累计计算。当不足300 件时，亦应按一批计算。 \n    应从每批预埋件中随机切取3 个接头做拉伸试验，试件的钢筋长度应大于或等于\n200mm，钢板的长度和宽度均应大于或等于60mm，并视钢筋直径而定。见图5.8.2。 \n 图5.8.2  预埋件钢筋T 形接头拉伸试件 \n                                       1—钢板；2—钢筋 ",
+      "clean_text": "试验。 \n5.7.2  固态或熔态气压焊接头外观检查结果,应符合下列要求; \n1 接头处的轴线偏移e 不得大于钢筋直径的0.15 倍,且不得大于4mm(图5.7.2-a);当\n不同直径钢筋焊接时,应按较小钢筋直径计算;当大于上述规定值,但在钢筋直径的0.30\n倍以下时,可加热矫正;当大于0.30 倍时,应切除重焊; \n图 5.7.2   钢筋气压焊接外观质量图解 \n(a)轴线偏移;(b)镦粗直径;(c)镦粗长度 \n2 接头处的弯折角度不得大于3°;当大于规定值时,应重新加热矫正; \n3 固态气压焊接头镦粗直径dc 不得小于钢筋直径的1.4 倍,熔态气压焊接头镦粗直径dc\n不得小于钢筋直径的1.2 倍(图5.7.2-b); 当小于上述规定值时,应重新加热镦粗; \n4 镦粗长度Lc 不得小于钢筋直径的1.0 倍,且凸起部分平缓圆滑(图5.7.2-c);当小于上\n述规定值时,应重新加热镦长。 \n5.8  预埋件钢筋T 形接头 \n5.8.1  预埋件钢筋T 形接头的外观检查,应从同一台班内完成的同类型预埋件中抽查5%,\n且不得少于10 件 \n5.8.2  当进行力学性能检验时,应以300 件同类型预埋件作为一批。一周内连续焊接时,可\n累计计算。当不足300 件时,亦应按一批计算。 \n    应从每批预埋件中随机切取3 个接头做拉伸试验,试件的钢筋长度应大于或等于\n200mm,钢板的长度和宽度均应大于或等于60mm,并视钢筋直径而定。见图5.8.2。 \n 图5.8.2  预埋件钢筋T 形接头拉伸试件 \n                                       1—钢板;2—钢筋 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 39,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 750,
+      "unique_chars": 240,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 29,
+      "bbox": null,
+      "raw_text": "29 \n5.8.3  预埋件钢筋焊条电弧焊条接头外观检查结果，应符合下列要求： \n   1  焊条电弧焊时，角焊缝焊脚尺寸（k）应符合4.5.10 条第1 款的规定； \n   2  焊缝表面不得有气孔、夹渣和肉眼可见裂纹； \n   3  钢筋咬边深度不得超过0.5mm； \n   4  钢筋相对钢板的直角偏差不得大于3°。 \n5.8.4  预埋件外观检查结果，当有2 个接头不符合上述要求时，应对全数接头的这一项目进\n行检查，并剔出不合格品，不合格接头经补焊后可提交二次验收。 \n5.8.5 预埋件钢筋T 形接头拉伸试验结果，3 个试件的抗拉强度均应符合下列要求： \n   1  HPB300 钢筋接头不得小于400MPa； \n   2  HRB335、HRBF335 钢筋接头不得小于435MPa； \n   3  HRB400、HRBF400 钢筋接头不得小于520MPa。 \n4  HRB500、HRBF500 钢筋接头不得小于610Mpa。 \n当试验结果若有一个试件接头强度小于规定值时，应进行复验。 \n复验时，应再取6 个试件。复验结果，其抗拉强度均达到上述要术时，应评定该批接头\n为合格品。 \n6  焊工考试 \n6.0.1  经专业培训结业的学员，或具有独立焊接工作能力的焊工，方可参加钢\n筋焊工考试。 \n6.0.2  焊工考试应由经市或市以上建设行政主管部门审查批准的单位负责进\n行。考试完毕，对考试合格的焊工应签发合格证。合格证的式样应符合本规程附\n录B 的规定。 \n6.03 钢筋焊工考试应包括理论知识考试和操作技能考试两部分；经理论知识考\n试合格的焊工，方可参加操作技能考试。 \n6.04 理论知识考试应包括下列内容： \n   1 钢筋的牌号、规格及性能； \n   2 焊机的使用和维护； \n   3 焊条、焊剂、氧气、乙炔、液化石油气、二氧化碳气的性能和选用； \n4 焊前准备、技术要求、焊接接头和焊接制品的质量检验与验收标准； \n5 焊接工艺方法及其特点，焊接参数的选择； \n6 焊接缺陷产生的原因及消除措施； \n7 电工知识； \n8 焊接安全技术知识。 ",
+      "clean_text": "5.8.3  预埋件钢筋焊条电弧焊条接头外观检查结果,应符合下列要求: \n   1  焊条电弧焊时,角焊缝焊脚尺寸(k)应符合4.5.10 条第1 款的规定; \n   2  焊缝表面不得有气孔、夹渣和肉眼可见裂纹; \n   3  钢筋咬边深度不得超过0.5mm; \n   4  钢筋相对钢板的直角偏差不得大于3°。 \n5.8.4  预埋件外观检查结果,当有2 个接头不符合上述要求时,应对全数接头的这一项目进\n行检查,并剔出不合格品,不合格接头经补焊后可提交二次验收。 \n5.8.5 预埋件钢筋T 形接头拉伸试验结果,3 个试件的抗拉强度均应符合下列要求: \n   1  HPB300 钢筋接头不得小于400MPa; \n   2  HRB335、HRBF335 钢筋接头不得小于435MPa; \n   3  HRB400、HRBF400 钢筋接头不得小于520MPa。 \n4  HRB500、HRBF500 钢筋接头不得小于610Mpa。 \n当试验结果若有一个试件接头强度小于规定值时,应进行复验。 \n复验时,应再取6 个试件。复验结果,其抗拉强度均达到上述要术时,应评定该批接头\n为合格品。 \n6  焊工考试 \n6.0.1  经专业培训结业的学员,或具有独立焊接工作能力的焊工,方可参加钢\n筋焊工考试。 \n6.0.2  焊工考试应由经市或市以上建设行政主管部门审查批准的单位负责进\n行。考试完毕,对考试合格的焊工应签发合格证。合格证的式样应符合本规程附\n录B 的规定。 \n6.03 钢筋焊工考试应包括理论知识考试和操作技能考试两部分;经理论知识考\n试合格的焊工,方可参加操作技能考试。 \n6.04 理论知识考试应包括下列内容: \n   1 钢筋的牌号、规格及性能; \n   2 焊机的使用和维护; \n   3 焊条、焊剂、氧气、乙炔、液化石油气、二氧化碳气的性能和选用; \n4 焊前准备、技术要求、焊接接头和焊接制品的质量检验与验收标准; \n5 焊接工艺方法及其特点,焊接参数的选择; \n6 焊接缺陷产生的原因及消除措施; \n7 电工知识; \n8 焊接安全技术知识。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 40,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 762,
+      "unique_chars": 188,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 30,
+      "bbox": null,
+      "raw_text": "30 \n具体内容和要求应由各考试单位按焊工报考焊接方法对应出题。 \n6.0.5 焊工操作技能考试用的钢筋、焊条、焊剂、氧气、乙炔、液化石油气、二\n氧化碳气等，应符合本规程有关规定，焊接设备可根据具体情况确定。 \n6.0.6 焊工操作技能考试评定标准应符合表6.0.6 的规定；焊接方法、钢筋牌号\n及直径、试件组合与组数，可由考试单位根据实际情况确定。焊接参数由焊工自\n行选择。 \n表6.0.6   焊工操作技能考试评定标准 \n每组试数量 \n焊接方法 \n钢筋牌号及直径\n（mm） \n剪切 \n拉伸 \n弯曲 \n评定标准 \nφ\nR10＋φ\nR6 \n3 \n2 \n— \n电阻点焊 \nD18＋φ6 \n3 \n— \n— \n   3 个剪切试件抗剪力均不\n得小于本规程第5.2.5 条的\n规定值；冷轧带肋钢筋纵向和\n横向各1 个拉伸试件的抗拉\n强度不得小于550N/mm\n2 \nφ、B、B\nF、C\nF、 \nD、D\nF、6～32 \n— \n3 \n3 \n闪光对焊（封\n闭环式箍筋闪\n光对焊） \nC14～32 \n— \n3 \n3 \n3 个热轧钢筋接头拉伸试件的\n抗拉强度均不得小于该牌号\n钢筋抗拉强度标准值：RRB400\n钢筋试件的抗拉强度均不小\n于570N/mm \n2;全部试件均应断\n于焊缝之外，呈延性断裂。3\n个弯曲试件弯至90\n0，均不得\n发生破裂。箍筋闪光对焊接头\n只做拉伸试验 \n帮条平焊 \n帮条立焊 \nφ、B、B\nF、C\nF、 \nD、D\nF、25～32 \n搭接平焊 \n搭接立焊 \nφ、B、B\nF、C\nF、 \nD、D\nF、25～32 \n熔   槽 \n帮条焊 \nφ、B、B\nF、C\nF、 \nD、D\nF、25～40 \n坡口平焊 \n坡口立焊 \nφ、B、B\nF、C\nF、 \nD、D\nF、18～32 \n窄间隙焊 \nB、C、 \n16～40 \n电 \n弧 \n焊 \n钢筋与钢 \n板搭接焊 \nB、B\nF、C、C\nF、 \nD、D\nF、8～20＋低\n碳钢板≥0.6d \n— \n3 \n— \n3 个热轧钢筋接头拉伸试件的\n抗拉强度均不得小于该牌号\n钢筋抗拉强度标准值：全部试\n件均应断于焊缝之外，呈延性\n断裂 \n电渣压力焊 \nB、B\nF、C、C\nF、 \n16～32 \n— \n3 \n— \n3 个拉伸试件的抗拉强度均不\n得小于该牌号钢筋抗拉强度\n标准值，并至少有2 个试件断\n于焊缝之外，呈延性断裂 ",
+      "clean_text": "具体内容和要求应由各考试单位按焊工报考焊接方法对应出题。 \n6.0.5 焊工操作技能考试用的钢筋、焊条、焊剂、氧气、乙炔、液化石油气、二\n氧化碳气等,应符合本规程有关规定,焊接设备可根据具体情况确定。 \n6.0.6 焊工操作技能考试评定标准应符合表6.0.6 的规定;焊接方法、钢筋牌号\n及直径、试件组合与组数,可由考试单位根据实际情况确定。焊接参数由焊工自\n行选择。 \n表6.0.6   焊工操作技能考试评定标准 \n每组试数量 \n焊接方法 \n钢筋牌号及直径\n(mm) \n剪切 \n拉伸 \n弯曲 \n评定标准 \nφ\nR10+φ\nR6 \n3 得小于本规程第5.2.5 条的\n2 —\n电阻点焊 \nD18+φ6 \n3 —\n— \n   3 个剪切试件抗剪力均不\n规定值;冷轧带肋钢筋纵向和\n横向各1 个拉伸试件的抗拉\n强度不得小于550N/mm\n2 \nφ、B、B\nF、C\nF、 \nD、D\nF、6~32 \n— \n3 \n3 \n闪光对焊(封\n闭环式箍筋闪\n光对焊) \nC14~32 \n— \n3 \n3 个弯曲试件弯至90\n3 个热轧钢筋接头拉伸试件的\n抗拉强度均不得小于该牌号\n钢筋抗拉强度标准值:RRB400\n钢筋试件的抗拉强度均不小\n于570N/mm \n2;全部试件均应断\n于焊缝之外,呈延性断裂。3\n0,均不得\n发生破裂。箍筋闪光对焊接头\n只做拉伸试验 \n帮条平焊 \n帮条立焊 \nφ、B、B\nF、C\nF、 \nD、D\nF、25~32 \n搭接平焊 \n搭接立焊 \nφ、B、B\nF、C\nF、 \nD、D\nF、25~32 \n熔   槽 \n帮条焊 \nφ、B、B\nF、C\nF、 \nD、D\nF、25~40 \n坡口平焊 \n坡口立焊 \nφ、B、B\nF、C\nF、 \nD、D\nF、18~32 \n窄间隙焊 \nB、C、 \n16~40 \n电 \n弧 \n焊 \n钢筋与钢 \n板搭接焊 \nB、B\nF、C、C\nF、 \nD、D\nF、8~20+低\n碳钢板≥0.6d \n— \n3 —\n3 个热轧钢筋接头拉伸试件的\n抗拉强度均不得小于该牌号\n钢筋抗拉强度标准值:全部试\n件均应断于焊缝之外,呈延性\n断裂 \n电渣压力焊 \nB、B\nF、C、C\nF、 \n16~32 \n— \n— \n3 个拉伸试件的抗拉强度均不\n得小于该牌号钢筋抗拉强度\n标准值,并至少有2 个试件断\n于焊缝之外,呈延性断裂 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 41,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 533,
+      "unique_chars": 194,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 31,
+      "bbox": null,
+      "raw_text": "31 \n续表   6.0.6 \n每组试件数量 \n焊接方法 \n钢筋牌号及直径\n（mm） \n剪切 \n拉伸 \n弯曲 \n评 定 标 准 \n气压焊 \nB、B\nF、C、C\nF、 \n16～32 \n— \n3 \n3 \n3 个拉伸试件抗拉强度均不得\n小于该牌号钢筋抗拉强度标准\n值，并断于焊 \n缝（压焊面）之外，呈延性断裂\n3 个弯曲试件弯至900 均不得发\n生破裂 \n预埋件钢筋 \n电弧焊 \nB、B\nF、C、C\nF、 \n      6～25\n预埋件钢筋 \n埋弧压力焊 \n埋弧螺柱焊 \nB、B\nF、C、C\nF、 \n      6～25 \n— \n3 \n— \n3 个拉伸试件的抗拉强度均\n不得 \n小于该牌号钢筋抗拉强度标准\n值 \n注： 1 为钢板厚度，d 为钢筋直径； \n2 固态气压焊考试时，钢筋直径可扩大至40mm； \n3 闪光对焊接头、气压焊接头进行弯曲试验时，弯心直径和弯曲角度见表5.1.10 \n6.0.7  当剪切试验、拉伸试验结果，在一组试件中公有1 个试件未达到规定的要求时，可补\n焊一组试件进行补试，但不得超过一次。试验要求应与初始试验相同。 \n6.0.8  持有合格证的焊工当在焊接生产中三个月内出现二批不合格品时，应取消其合格资\n格。 \n6.0.9  持有合格证的焊工，每两年应复试一次；当脱离焊接生产岗位半年以上，在生产操作\n前应首先进行复试，复试可只进行操作技能考试。 \n6.0.10 焊工考试完毕，考试单位应填写“钢筋焊工考试结果登记表，”立卷归档备查。 \n6.0.11  工程质量监督单位应对上岗操作的焊工随机抽查验证。 ",
+      "clean_text": "续表   6.0.6 \n每组试件数量 \n焊接方法 \n钢筋牌号及直径\n(mm) \n剪切 \n拉伸 \n弯曲 \n评 定 标 准 \n气压焊 \nB、B\nF、C、C\nF、 \n16~32 \n— \n3 \n3 值,并断于焊\n3 个拉伸试件抗拉强度均不得\n小于该牌号钢筋抗拉强度标准\n缝(压焊面)之外,呈延性断裂\n3 个弯曲试件弯至900 均不得发\n生破裂 \n预埋件钢筋 \n电弧焊 \nB、B\nF、C、C\nF、 \n      6~25\n预埋件钢筋 \n埋弧压力焊 \n埋弧螺柱焊 \nB、B\nF、C、C\nF、 \n      6~25 \n— \n3 —\n3 个拉伸试件的抗拉强度均\n不得 \n小于该牌号钢筋抗拉强度标准\n值 \n注: 1 为钢板厚度,d 为钢筋直径; \n2 固态气压焊考试时,钢筋直径可扩大至40mm; \n3 闪光对焊接头、气压焊接头进行弯曲试验时,弯心直径和弯曲角度见表5.1.10 \n6.0.7  当剪切试验、拉伸试验结果,在一组试件中公有1 个试件未达到规定的要求时,可补\n焊一组试件进行补试,但不得超过一次。试验要求应与初始试验相同。 \n6.0.8  持有合格证的焊工当在焊接生产中三个月内出现二批不合格品时,应取消其合格资\n格。 \n6.0.9  持有合格证的焊工,每两年应复试一次;当脱离焊接生产岗位半年以上,在生产操作\n前应首先进行复试,复试可只进行操作技能考试。 \n6.0.10 焊工考试完毕,考试单位应填写“钢筋焊工考试结果登记表,”立卷归档备查。 \n6.0.11  工程质量监督单位应对上岗操作的焊工随机抽查验证。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 42,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 959,
+      "unique_chars": 325,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 32,
+      "bbox": null,
+      "raw_text": "32 \n7  焊 接 安 全 \n7.0.1  安全培训与人员管理 \n1  承担焊接工程的企业，应对实施焊接操作和安全管理人员进行安全培训，经考核合\n格方可上岗。建立健全各项焊接安全生产管理制度。 \n2 操作人员必须按焊接设备制造厂提供的操作说明书或有关规程，正确使用设备和实\n施焊接操作。 \n7.0.2  焊接操作及配合人员应按规定并结合实际情况穿戴劳动防护用品。 \n1 焊接人员操作前，应戴好安全帽，佩戴电焊手套 、围裙、护腿，穿阻燃工作服。\n穿绝缘鞋(如皮鞋)，应佩戴防护眼镜 (滤光或遮光镜)、头罩或手持面罩。 \n2 焊接人员进行仰焊或其他操作，应佩戴皮制或耐火材质的套袖、披肩罩或斗篷，以\n防头部灼伤。 \n7.0.3  焊接工作区域的防护 \n1 焊接设备、焊机、钢瓶、电缆及其他器具应稳妥放置。焊接电弧的辐射及飞溅范围，\n应设不可燃或耐火屏板、罩、屏，防止人员受到伤害。 \n2 焊接作业区域应无火灾隐患。焊机周围及上下方半径5～10m 以内，不得堆放油类、\n木材、氧气瓶、乙炔瓶、液化石油气瓶等易燃、易爆物品，防止火灾事故发生。 \n3 焊机不得受潮和雨淋。露天使用的焊接设备应予以保护，受潮的焊接设备在使用前\n必须彻底干燥并经适当试验。 \n4 焊接作业必须在足够的通风条件下(自然通风或机械通风)进行，避免操作人员吸入\n焊接操作产生的烟气流。 \n5 在焊接作业场所应当设置警告标志。 \n7.0.4  焊接设备应安放在通风、干燥、无碰撞、无剧烈震动、无高温、无易燃品存在的地\n方。特殊环境条件下还应对设备采取特殊的防护措施。 \n7.0.5  除在施工工作面焊接外，钢筋焊接时，应在专门搭设的能防雨、防潮、防晒的工房\n内生产，工房的屋顶应有安全防护和排水措施，地面应干燥。应防止飞溅的金属火花伤人。 \n焊接区域应按现场易燃物品的性质和数量，配置足够的灭火设备，如水池、沙箱、水龙\n带、消防栓或手提灭火器。 \n7.0.6  各种焊机的配电开关箱内，应安装熔断器和漏电保护开关。焊接电源的外壳应有良\n好可靠的接地或接零。焊机的保护接地线应直接从接地极处引接，其接地电阻值应不大于4\n欧姆。 \n7.0.7  冷却水管、输气管、控制电缆、焊接电缆均应完好无损；接头处连接牢固，无渗漏，\n绝缘良好；发现损坏应及时修理。 \n各种管线和电缆不得挪作拖拉设备的工具。 \n7.0.8  在封闭空间内进行焊接操作时，必须设专人监护。 \n7.0.9  高空作业时，操作人员必须系安全带，搭设防护栏杆，其下方和焊接火星所及范围",
+      "clean_text": "7  焊 接 安 全 \n7.0.1  安全培训与人员管理 \n1  承担焊接工程的企业,应对实施焊接操作和安全管理人员进行安全培训,经考核合\n格方可上岗。建立健全各项焊接安全生产管理制度。 \n2 操作人员必须按焊接设备制造厂提供的操作说明书或有关规程,正确使用设备和实\n施焊接操作。 \n7.0.2  焊接操作及配合人员应按规定并结合实际情况穿戴劳动防护用品。 \n1 焊接人员操作前,应戴好安全帽,佩戴电焊手套 、围裙、护腿,穿阻燃工作服。\n穿绝缘鞋(如皮鞋),应佩戴防护眼镜 (滤光或遮光镜)、头罩或手持面罩。 \n2 焊接人员进行仰焊或其他操作,应佩戴皮制或耐火材质的套袖、披肩罩或斗篷,以\n防头部灼伤。 \n7.0.3  焊接工作区域的防护 \n1 焊接设备、焊机、钢瓶、电缆及其他器具应稳妥放置。焊接电弧的辐射及飞溅范围,\n应设不可燃或耐火屏板、罩、屏,防止人员受到伤害。 \n2 焊接作业区域应无火灾隐患。焊机周围及上下方半径5~10m 以内,不得堆放油类、\n木材、氧气瓶、乙炔瓶、液化石油气瓶等易燃、易爆物品,防止火灾事故发生。 \n3 焊机不得受潮和雨淋。露天使用的焊接设备应予以保护,受潮的焊接设备在使用前\n必须彻底干燥并经适当试验。 \n4 焊接作业必须在足够的通风条件下(自然通风或机械通风)进行,避免操作人员吸入\n焊接操作产生的烟气流。 \n5 在焊接作业场所应当设置警告标志。 \n7.0.4  焊接设备应安放在通风、干燥、无碰撞、无剧烈震动、无高温、无易燃品存在的地\n方。特殊环境条件下还应对设备采取特殊的防护措施。 \n7.0.5  除在施工工作面焊接外,钢筋焊接时,应在专门搭设的能防雨、防潮、防晒的工房\n内生产,工房的屋顶应有安全防护和排水措施,地面应干燥。应防止飞溅的金属火花伤人。 \n焊接区域应按现场易燃物品的性质和数量,配置足够的灭火设备,如水池、沙箱、水龙\n带、消防栓或手提灭火器。 \n7.0.6  各种焊机的配电开关箱内,应安装熔断器和漏电保护开关。焊接电源的外壳应有良\n好可靠的接地或接零。焊机的保护接地线应直接从接地极处引接,其接地电阻值应不大于4\n欧姆。 \n7.0.7  冷却水管、输气管、控制电缆、焊接电缆均应完好无损;接头处连接牢固,无渗漏,\n绝缘良好;发现损坏应及时修理。 \n各种管线和电缆不得挪作拖拉设备的工具。 \n7.0.8  在封闭空间内进行焊接操作时,必须设专人监护。 \n7.0.9  高空作业时,操作人员必须系安全带,搭设防护栏杆,其下方和焊接火星所及范围",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 43,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 376,
+      "unique_chars": 175,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 33,
+      "bbox": null,
+      "raw_text": "33 \n内，应彻底清除易燃、易爆物品。 \n7.0.10  氧气瓶、溶解乙炔气瓶或液化石油气瓶、干式回火防止器、减压器及胶管等，应防\n止损坏。发现压力表指针失灵，瓶阀、胶管有泄漏，应立即修理或更换。 \n气瓶必须进行定期检查，使用期满或送检不合格的气瓶禁止继续使用。 \n7.0.11  各种气瓶应摆放稳固。钢瓶在装车、卸车及运输时，应避免互相碰撞。氧气瓶不能\n与燃气瓶、油类材料以及其他易燃物品同车运输。 \n吊运钢瓶时应使用吊架或合适的台架，不得使用吊钩、钢索和电磁吸盘。钢瓶使用完时，\n要留有一定的余压力。 \n钢瓶在夏季使用时要防止暴晒，冬季使用时如发生冻结、结霜或出气量不足时，只能用\n温水解冻。 \n7.0.12  贮存、使用、运输氧气瓶、溶解乙炔气瓶、液化石油气瓶、二氧化碳气瓶时，应分\n别按照国家质量技术监督局颁发的现行《气瓶安全监察规程》和劳动部颁发的现行《溶解乙\n炔气瓶安全监察规程》中有关规定执行。 ",
+      "clean_text": "内,应彻底清除易燃、易爆物品。 \n7.0.10  氧气瓶、溶解乙炔气瓶或液化石油气瓶、干式回火防止器、减压器及胶管等,应防\n止损坏。发现压力表指针失灵,瓶阀、胶管有泄漏,应立即修理或更换。 \n气瓶必须进行定期检查,使用期满或送检不合格的气瓶禁止继续使用。 \n7.0.11  各种气瓶应摆放稳固。钢瓶在装车、卸车及运输时,应避免互相碰撞。氧气瓶不能\n与燃气瓶、油类材料以及其他易燃物品同车运输。 \n吊运钢瓶时应使用吊架或合适的台架,不得使用吊钩、钢索和电磁吸盘。钢瓶使用完时,\n要留有一定的余压力。 \n钢瓶在夏季使用时要防止暴晒,冬季使用时如发生冻结、结霜或出气量不足时,只能用\n温水解冻。 \n7.0.12  贮存、使用、运输氧气瓶、溶解乙炔气瓶、液化石油气瓶、二氧化碳气瓶时,应分\n别按照国家质量技术监督局颁发的现行《气瓶安全监察规程》和劳动部颁发的现行《溶解乙\n炔气瓶安全监察规程》中有关规定执行。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 44,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 447,
+      "unique_chars": 147,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 34,
+      "bbox": null,
+      "raw_text": "34 \n表A1  钢筋闪光对焊接头检验批质量验收记录 \n工程名称 \n验收部位 \n施工单位 \n批号及批量 \n施工执行标准 \n名称及编号 \n钢筋焊接及验收规程 \nJGJ18-201X \n钢筋牌号及直径 \n（mm） \n项目经理 \n施工班组组长 \n质量验收规程的规定 \n施工单位检查 \n评定记录 \n监理（建设）单位验收记录 \n1 接头试件拉伸试验 \n5.1.9 条 \n主 \n控 \n项 \n目 \n2 接头试件弯曲试验 \n5.1.10 条 \n施工单位检查评定记录 \n质量验收规程的规定 \n抽查数 \n合格数 \n不合格 \n监理（建设）单位 \n验收记录 \n1 \n接头处不得有横 \n向裂纹 \n5.3.2 条 \n2 \n与电极接触处的 \n钢筋表面不得有明 \n显烧伤 \n5.3.2 条 \n3 \n接头处的弯折角度 \n≯3° \n5.3.2 条 \n一 \n般 \n项 \n目 \n4 \n轴线偏移≯0.1 钢\n筋直径，且≯2mm \n5.3.2 条 \n施工单位检查评定结果 \n项目专业质量检查员： \n                                           年  月  日 \n监理（建设）单位验收结论 \n监理工程师（建设单位项目专业技术负责人）： \n                                           年  月  日 \n注： 1  一般项目各小项检查评定不合格时，在小格内打×记号；  \n2  本表由施工单位项目专业检查员填写，监理工程师（建设单位项目专业技术负责人）组织项目专业质量检\n查员等进行验收。 \n附录A   纵向受力钢筋焊接接头 \n检验批质量验收记录 ",
+      "clean_text": "表A1  钢筋闪光对焊接头检验批质量验收记录 \n工程名称 \n验收部位 \n施工单位 \n批号及批量 \n施工执行标准 \n名称及编号 \n钢筋焊接及验收规程 \nJGJ18-201X \n钢筋牌号及直径 \n(mm) \n项目经理 \n施工班组组长 \n质量验收规程的规定 \n施工单位检查 \n评定记录 \n监理(建设)单位验收记录 \n1 接头试件拉伸试验 \n5.1.9 条 \n主 \n控 \n项 \n目 \n2 接头试件弯曲试验 \n5.1.10 条 \n施工单位检查评定记录 \n质量验收规程的规定 \n抽查数 \n合格数 \n不合格 \n监理(建设)单位 \n验收记录 \n1 接头处不得有横\n向裂纹 \n5.3.2 条 \n2 钢筋表面不得有明\n与电极接触处的 \n显烧伤 \n5.3.2 条 \n3 接头处的弯折角度\n≯3° \n5.3.2 条 \n一 \n般 \n项 \n目 \n4 轴线偏移≯0.1 钢\n筋直径,且≯2mm \n5.3.2 条 \n施工单位检查评定结果 \n项目专业质量检查员: \n                                           年  月  日 \n监理(建设)单位验收结论 \n监理工程师(建设单位项目专业技术负责人): \n                                           年  月  日 \n注: 1  一般项目各小项检查评定不合格时,在小格内打×记号;  \n2  本表由施工单位项目专业检查员填写,监理工程师(建设单位项目专业技术负责人)组织项目专业质量检\n查员等进行验收。 \n附录A   纵向受力钢筋焊接接头 \n检验批质量验收记录 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 45,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 452,
+      "unique_chars": 163,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 35,
+      "bbox": null,
+      "raw_text": "35 \n表A2   箍筋闪光对焊接头检验批质量验收记录 \n工程名称 \n验收部位 \n施工单位 \n批号及批量 \n施工执行标准 \n名称及编号 \n钢筋焊接及验收规程 \nJGJ18-201X \n钢筋牌号及直径 \n（mm） \n项目经理 \n施工班组组长 \n质量验收规程的规定 \n施工单位检查 \n评定记录 \n监理（建设）单位验收记录 \n主 \n控 \n项 \n目 \n1 \n接头试件拉伸试验 \n5.1.9 条 \n施工单位检查评定记录 \n质量验收规程的规定 \n抽查数 \n合格数 \n不合格 \n监理（建设）单\n位 \n验收记录 \n1 \n对焊接头表面应呈圆滑\n状，不得有横向裂纹 \n5.4.2 条 \n2 \n轴线偏移不大于钢筋直\n径0.1 倍 \n5.4.2 条 \n3 弯折角度不得大于3°； \n5.4.2 条 \n一 \n般 \n项 \n目 \n4 \n直线边凹凸不得大于\n5mm \n5.4.2 条 \n5 \n箍筋内净空尺寸在允许\n偏差±5mm 之内 \n5.4.2 条 \n6 \n与电极接触处无明显烧\n伤 \n5.4.2 条 \n施工单位检查评定结果 \n项目专业质量检查员： \n                                           年  月  日 \n监理（建设）单位验收结论 \n监理工程师（建设单位项目专业技术负责人）： \n                                           年  月  日 \n注： 1  一般项目各小项检查评定不合格时，在小格内打×记号；  \n2  本表由施工单位项目专业检查员填写，监理工程师（建设单位项目专业技术负责人）组织项目专业质量检查\n员等进行验收。 ",
+      "clean_text": "表A2   箍筋闪光对焊接头检验批质量验收记录 \n工程名称 \n验收部位 \n施工单位 \n批号及批量 \n施工执行标准 \n名称及编号 \n钢筋焊接及验收规程 \nJGJ18-201X \n钢筋牌号及直径 \n(mm) \n项目经理 \n施工班组组长 \n质量验收规程的规定 \n施工单位检查 \n评定记录 \n监理(建设)单位验收记录 \n主 \n控 \n项 \n目 \n1 接头试件拉伸试验\n5.1.9 条 \n施工单位检查评定记录 \n质量验收规程的规定 \n抽查数 \n合格数 \n不合格 \n监理(建设)单\n位 \n验收记录 \n1 对焊接头表面应呈圆滑\n状,不得有横向裂纹 \n5.4.2 条 \n2 轴线偏移不大于钢筋直\n径0.1 倍 \n5.4.2 条 \n3 弯折角度不得大于3°; \n5.4.2 条 \n一 \n般 \n项 \n目 \n4 直线边凹凸不得大于\n5mm \n5.4.2 条 \n5 箍筋内净空尺寸在允许\n偏差±5mm 之内 \n5.4.2 条 \n6 与电极接触处无明显烧\n伤 \n5.4.2 条 \n施工单位检查评定结果 \n项目专业质量检查员: \n                                           年  月  日 \n监理(建设)单位验收结论 \n监理工程师(建设单位项目专业技术负责人): \n                                           年  月  日 \n注: 1  一般项目各小项检查评定不合格时,在小格内打×记号;  \n2  本表由施工单位项目专业检查员填写,监理工程师(建设单位项目专业技术负责人)组织项目专业质量检查\n员等进行验收。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 46,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 418,
+      "unique_chars": 154,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "表A3   钢筋电弧焊接头检验批质量验收记录 \n工程名称 \n验收部位 \n施工单位 \n批号及批量   \n施工执行标准\n名称及编号 \n钢筋焊接及验收规程 \nJGJ18-201X \n钢筋牌号及直径 \n（mm） \n项目经理 \n施工班组组长 \n质量验收规程的规定 \n施工单位检查 \n评定记录 \n监理（建设）单位验收记录 \n主控\n项目 \n1 \n接头试件拉伸试验 \n5.1.9 条  \n施工单位检查评定记录 \n质量验收规程的规定 \n抽查数 \n合格数 \n不合格 \n监理（建设）\n单位验收记录 \n1 \n   焊缝表面应平整，\n不 \n得有凹陷或焊瘤 \n5.5.2 条  \n2 \n接头区域不得有肉\n眼可见裂纹 \n5.5.2 条  \n3 \n咬边深度、气孔、夹\n渣等缺陷允许值及接\n头尺寸允许偏差 \n5.5.2 条  \n 一\n般项\n目  \n4 \n焊缝余高应为\n2mm～4mm \n5.5.2 条  \n施工单位检查评定结果 \n项目专业质量检查员： \n                                           年  月  日 \n监理（建设）单位验收结论 \n监理工程师（建设单位项目专业技术负责人）：  \n年  月  日 \n注： 1  一般项目各小项检查评定不合格时，在小格内打×记号；  \n2  本表由施工单位项目专业检查员填写，监理工程师（建设单位项目专业技术负责人）组织项目专业质量检查\n员等进行验收。 ",
+      "clean_text": "表A3   钢筋电弧焊接头检验批质量验收记录 \n工程名称 \n验收部位 \n施工单位 \n批号及批量   \n施工执行标准\n名称及编号 \n钢筋焊接及验收规程 \nJGJ18-201X \n钢筋牌号及直径 \n(mm) \n项目经理 \n施工班组组长 \n质量验收规程的规定 \n施工单位检查 \n评定记录 \n监理(建设)单位验收记录 \n主控\n项目 \n1 接头试件拉伸试验\n5.1.9 条  \n施工单位检查评定记录 \n质量验收规程的规定 \n抽查数 \n合格数 \n不合格 \n监理(建设)\n单位验收记录 \n1 不\n   焊缝表面应平整,\n得有凹陷或焊瘤 \n5.5.2 条  \n2 接头区域不得有肉\n眼可见裂纹 \n5.5.2 条  \n3 渣等缺陷允许值及接\n咬边深度、气孔、夹\n头尺寸允许偏差 \n5.5.2 条  \n 一\n般项\n目  \n4 焊缝余高应为\n2mm~4mm \n5.5.2 条  \n施工单位检查评定结果 \n项目专业质量检查员: \n                                           年  月  日 \n监理(建设)单位验收结论 \n监理工程师(建设单位项目专业技术负责人):  \n年  月  日 \n注: 1  一般项目各小项检查评定不合格时,在小格内打×记号;  \n2  本表由施工单位项目专业检查员填写,监理工程师(建设单位项目专业技术负责人)组织项目专业质量检查\n员等进行验收。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 47,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 448,
+      "unique_chars": 143,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 2,
+      "bbox": null,
+      "raw_text": "2 \n表A4  钢筋电渣压力焊接头检验批质量验收记录 \n工程名称 \n验收部位 \n施工单位 \n批号及批量 \n施工执行标准\n名称及编号 \n钢筋焊接及验收规程\nJGJ18-201X \n钢筋牌号及直径\n（mm） \n项目经理 \n施工班组组长 \n质量验收规程的规定 \n施工单位检查 \n评定记录 \n监理（建设）单位验收记录 \n主 \n控 \n项 \n目 \n1 \n接头试件拉伸试验 \n5.1.9 条 \n施工单位检查评定记录 \n质量验收规程的规定 \n抽查数 \n合格数 \n不合格 \n监理（建设）\n单位验收记录 \n1  \n  当钢筋直径小于等于\n25mm 时，焊包高度不得\n小于4mm； \n当钢筋直径大于等于\n28mm 时，焊包高度不得\n小于6mm \n5.6.2 条 \n2  \n钢筋与电极接触处无\n烧伤缺陷 \n5.6.2 条 \n3  \n接头处的弯折角度≯3\n° \n5.6.2 条 \n一 \n般 \n项 \n目  \n4  \n轴线偏移≯0.1 钢筋\n直径，且≯2mm \n5.6.2 条 \n施工单位检查评定结果 \n项目专业质量检查员： \n                                           年  月  日 \n监理（建设）单位验收结论 \n监理工程师（建设单位项目专业技术负责人）： \n                                           年  月  日 \n注：  1  一般项目各小项检查评定不合格时，在小格内打×记号；  \n2  本表由施工单位项目专业检查员填写，监理工程师（建设单位项目专业技术负责人）组织项目专业质量检\n查员等进行验收。 ",
+      "clean_text": "表A4  钢筋电渣压力焊接头检验批质量验收记录 \n工程名称 \n验收部位 \n施工单位 \n批号及批量 \n施工执行标准\n名称及编号 \n钢筋焊接及验收规程\nJGJ18-201X \n钢筋牌号及直径\n(mm) \n项目经理 \n施工班组组长 \n质量验收规程的规定 \n施工单位检查 \n评定记录 \n监理(建设)单位验收记录 \n主 \n控 \n项 \n目 \n1 接头试件拉伸试验\n5.1.9 条 \n施工单位检查评定记录 \n质量验收规程的规定 \n抽查数 \n合格数 \n不合格 \n监理(建设)\n单位验收记录 \n1 当钢筋直径大于等于\n  当钢筋直径小于等于\n25mm 时,焊包高度不得\n小于4mm; \n28mm 时,焊包高度不得\n小于6mm \n5.6.2 条 \n2 烧伤缺陷\n钢筋与电极接触处无\n5.6.2 条 \n3 °\n接头处的弯折角度≯3\n5.6.2 条 \n一 \n般 \n项 \n目  \n4 直径,且≯2mm\n轴线偏移≯0.1 钢筋\n5.6.2 条 \n施工单位检查评定结果 \n项目专业质量检查员: \n                                           年  月  日 \n监理(建设)单位验收结论 \n监理工程师(建设单位项目专业技术负责人): \n                                           年  月  日 \n注:  1  一般项目各小项检查评定不合格时,在小格内打×记号;  \n2  本表由施工单位项目专业检查员填写,监理工程师(建设单位项目专业技术负责人)组织项目专业质量检\n查员等进行验收。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 48,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 437,
+      "unique_chars": 136,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 3,
+      "bbox": null,
+      "raw_text": "3 \n表A5  钢筋固态/熔态气压焊接头检验批质量验收记录 \n工程名称 \n验收部位 \n施工单位 \n批号及批量 \n施工执行标准 \n名称及编号 \n钢筋焊接及验收规程 \nJGJ18-201X \n钢筋牌号及直径 \n（mm） \n项目经理 \n施工班组组长 \n质量验收规程的规定 \n施工单位检查 \n评定记录 \n监理（建设）单位验收记录 \n1 \n 接头试件拉伸试验 \n5.1.9 条 \n主 \n控 \n项 \n目 \n2 \n接头试件弯曲试验 \n5.1.10 条 \n施工单位检查评定记录 \n质量验收规程的规定 \n抽查数 \n合格数 \n不合格 \n监理（建设）单位 \n验收记录 \n1  \n轴线偏移≯0.15 钢\n筋直径，且≯4mm \n5.7.2 条 \n2  \n接头处的弯折角度\n≯3° \n5.7.2 条 \n3  \n固态镦粗直径≮1.4d \n熔态镦粗直径≮1.2d \n5.7.2 条 \n 一 \n般 \n项 \n目  \n4  \n镦粗长度≮1.0 钢筋\n直径d \n5.7.2 条 \n施工单位检查评定结果 \n项目专业质量检查员： \n                                           年  月  日 \n监理（建设）单位验收结论 \n监理工程师（建设单位项目专业技术负责人）： \n                                           年  月  日 \n注： 1  一般项目各小项检查评定不合格时，在小格内打×记号；  \n2  本表由施工单位项目专业检查员填写，监理工程师（建设单位项目专业技术负责人）组织项目专业质量检查员\n等进行验收。 ",
+      "clean_text": "表A5  钢筋固态/熔态气压焊接头检验批质量验收记录 \n工程名称 \n验收部位 \n施工单位 \n批号及批量 \n施工执行标准 \n名称及编号 \n钢筋焊接及验收规程 \nJGJ18-201X \n钢筋牌号及直径 \n(mm) \n项目经理 \n施工班组组长 \n质量验收规程的规定 \n施工单位检查 \n评定记录 \n监理(建设)单位验收记录 \n1 接头试件拉伸试验\n5.1.9 条 \n主 \n控 \n项 \n目 \n2 接头试件弯曲试验\n5.1.10 条 \n施工单位检查评定记录 \n质量验收规程的规定 \n抽查数 \n合格数 \n不合格 \n监理(建设)单位 \n验收记录 \n1 筋直径,且≯4mm\n轴线偏移≯0.15 钢\n5.7.2 条 \n2 ≯3°\n接头处的弯折角度\n5.7.2 条 \n3 熔态镦粗直径≮1.2d\n固态镦粗直径≮1.4d \n5.7.2 条 \n 一 \n般 \n项 \n目  \n4 直径d\n镦粗长度≮1.0 钢筋\n5.7.2 条 \n施工单位检查评定结果 \n项目专业质量检查员: \n                                           年  月  日 \n监理(建设)单位验收结论 \n监理工程师(建设单位项目专业技术负责人): \n                                           年  月  日 \n注: 1  一般项目各小项检查评定不合格时,在小格内打×记号;  \n2  本表由施工单位项目专业检查员填写,监理工程师(建设单位项目专业技术负责人)组织项目专业质量检查员\n等进行验收。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 49,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 470,
+      "unique_chars": 169,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 4,
+      "bbox": null,
+      "raw_text": "4 \n表A6  预埋件钢筋T 形接头检验批质量验收记录 \n工程名称 \n验收部位 \n施工单位 \n批号及批量 \n施工执行标准 \n名称及编号 \n钢筋焊接及验收规程 \nJGJ18-201X \n钢筋牌号及直径 \n（mm） \n项目经理 \n施工班组组长 \n质量验收规程的规定 \n施工单位检查 \n评定记录 \n监理（建设）单位验收记录 \n主 \n控 \n项 \n目 \n1 \n 接头试件拉伸试验 \n5.1.9 条 \n施工单位检查评定记录 \n质量验收规程的规定 \n抽查数 \n合格数 \n不合格 \n监理（建设）单位 \n验收记录 \n1  \n焊条电弧焊时：角焊缝\n焊脚尺寸（k ）应符合\n4.5.10 第1 款规定。 \n埋弧压力焊和埋弧螺柱\n焊时，四周焊包凸出钢筋\n表面的高度≮2mm。 \n5.8.3 条 \n2  \n焊缝表面不得有气孔、\n夹渣和肉眼可见裂纹。 \n5.8.3 条 \n3  \n钢筋咬边深度不得超\n过0.5mm。 \n5.8.3 条 \n 一 \n般 \n项 \n目  \n4  \n钢筋相对钢板的直角\n偏差不得大于3°。 \n5.8.3 条 \n施工单位检查评定结果 \n项目专业质量检查员： \n                                           年  月  日 \n监理（建设）单位验收结论 \n监理工程师（建设单位项目专业技术负责人）： \n                                           年  月  日 \n注： 1  一般项目各小项检查评定不合格时，在小格内打×记号；  \n2  本表由施工单位项目专业检查员填写，监理工程师（建设单位项目专业技术负责人）组织项目专业质量检查员\n等进行验收。 ",
+      "clean_text": "表A6  预埋件钢筋T 形接头检验批质量验收记录 \n工程名称 \n验收部位 \n施工单位 \n批号及批量 \n施工执行标准 \n名称及编号 \n钢筋焊接及验收规程 \nJGJ18-201X \n钢筋牌号及直径 \n(mm) \n项目经理 \n施工班组组长 \n质量验收规程的规定 \n施工单位检查 \n评定记录 \n监理(建设)单位验收记录 \n主 \n控 \n项 \n目 \n1 接头试件拉伸试验\n5.1.9 条 \n施工单位检查评定记录 \n质量验收规程的规定 \n抽查数 \n合格数 \n不合格 \n监理(建设)单位 \n验收记录 \n1 埋弧压力焊和埋弧螺柱\n焊条电弧焊时:角焊缝\n焊脚尺寸(k )应符合\n4.5.10 第1 款规定。 \n焊时,四周焊包凸出钢筋\n表面的高度≮2mm。 \n5.8.3 条 \n2 夹渣和肉眼可见裂纹。\n焊缝表面不得有气孔、\n5.8.3 条 \n3 过0.5mm。\n钢筋咬边深度不得超\n5.8.3 条 \n 一 \n般 \n项 \n目  \n4 偏差不得大于3°。\n钢筋相对钢板的直角\n5.8.3 条 \n施工单位检查评定结果 \n项目专业质量检查员: \n                                           年  月  日 \n监理(建设)单位验收结论 \n监理工程师(建设单位项目专业技术负责人): \n                                           年  月  日 \n注: 1  一般项目各小项检查评定不合格时,在小格内打×记号;  \n2  本表由施工单位项目专业检查员填写,监理工程师(建设单位项目专业技术负责人)组织项目专业质量检查员\n等进行验收。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 50,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 135,
+      "unique_chars": 78,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 5,
+      "bbox": null,
+      "raw_text": "5 \n附录B    钢筋焊工考试合格证式样 \n塑料封套                         封1                                      封4 \n硬纸 \n封2         硬纸                         封3 \n钢筋焊工考试 \n合格证 \n   省   市 \n钢筋焊工考试委员会 \n本证授予操作范围 \n焊接方法                   \n钢筋焊工考试委员会 \n注  意  事  项 \n  1  本证仅限证明焊工打操作能力\n用； \n  2  此证应妥为保存，不得转借他\n人； \n  3  此证记载各项，不得私自涂改； \n  4  超过有效期限，本证无效。 ",
+      "clean_text": "附录B    钢筋焊工考试合格证式样 \n塑料封套                         封1                                      封4 \n硬纸 \n封2         硬纸                         封3 \n钢筋焊工考试 \n合格证 \n   省   市 \n钢筋焊工考试委员会 \n本证授予操作范围 \n焊接方法                   \n钢筋焊工考试委员会 \n注  意  事  项 \n  1  本证仅限证明焊工打操作能力\n用; \n  2  此证应妥为保存,不得转借他\n人; \n  3  此证记载各项,不得私自涂改; \n  4  超过有效期限,本证无效。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 51,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 188,
+      "unique_chars": 102,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 6,
+      "bbox": null,
+      "raw_text": "6 \n     证芯                   第1 页      证芯                    第2 页 \n证芯                     第3 页         证芯                          第4 页  \n姓  名：                  \n 性  别：               \n   年  龄：              \n   编  号：              \n   工作单位              \n  焊接方法               \n钢印 \n钢筋焊工考试委员会（公章） \n  发证日期        年      月     日 \n  有 效 期        年      月     日 \n日 常 工 作 质 量 记 录 \n年  月  至  年  月 \n工程名称                           \n焊接方法                           \n检验记录档案号                     \n合格率                             \n事故记录： \n基本理论知识考试： \n操 作 技 能 考 试： \n日期 \n焊 接 \n方 法 \n试 件 \n编 号 \n钢筋牌号 \n及直径 \n（mm） \n拉伸/弯\n曲/剪切   \n试验结果 \n备注： \n照 \n片 \n复试签证 \n日 期 \n内容说明 \n负责人签字 \n注：复试合佫签证和有效期为二年 ",
+      "clean_text": "     证芯                   第1 页      证芯                    第2 页 \n证芯                     第3 页         证芯                          第4 页  \n姓  名:                  \n 性  别:               \n   年  龄:              \n   编  号:              \n   工作单位              \n  焊接方法               \n钢印 \n钢筋焊工考试委员会(公章) \n  发证日期        年      月     日 \n  有 效 期        年      月     日 \n日 常 工 作 质 量 记 录 \n年  月  至  年  月 \n工程名称                           \n焊接方法                           \n检验记录档案号                     \n合格率                             \n事故记录: \n基本理论知识考试: \n操 作 技 能 考 试: \n日期 \n焊 接 \n方 法 \n试 件 \n编 号 \n钢筋牌号 \n及直径 \n(mm) \n拉伸/弯\n曲/剪切   \n试验结果 \n备注: \n照 \n片 \n复试签证 \n日 期 \n内容说明 \n负责人签字 \n注:复试合佫签证和有效期为二年 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 52,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 24,
+      "unique_chars": 24,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 7,
+      "bbox": null,
+      "raw_text": "7 \n中华人民共和国行业标准 \n钢筋焊接及验收规程 \nJGJ18—2012 \n条文说明 ",
+      "clean_text": "中华人民共和国行业标准 \n钢筋焊接及验收规程 \n条文说明 ",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 53,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 493,
+      "unique_chars": 231,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 8,
+      "bbox": null,
+      "raw_text": "8 \n前  言 \n《钢筋焊接及验收规程》JGJ18-2012，经住房和城乡建设部2012 年08 月01 日以第\n1324 号公告批准，业已发布。 \n执行本规程时应认真贯彻国家关于节材、节能、环境保护的重要政策。 \n首先，应根据设计规定，结合现场条件，选用合适的焊接工艺方法；其次，选用合适\n的焊接材料，既满足接头强度等使用性能的要求，又要精打细算，不浪费材料；第三，培\n训焊工，提高焊接操作技术，努力做到现场接头一次检验，合格率达到100%；第四，施\n焊过程中，采取措施，节约0.1 公斤钢筋、钢材、焊条、焊丝、焊剂，节约一升水，一度\n电，0.1 立方气，第五，保护环境，减少废气、废渣的排放，现场整洁，文明施工，做到提\n高焊接质量，施工安全，降低成本，扩大应用，不断创新，促进钢筋焊接技术的更好发展。 \n规程《钢筋焊接及验收规程》JGJ18-2003 共有条文125 条，本规程为    条。 \n为便于广大设计，施工，监理、检测、科研、学校等单位有关人员在使用本规程时，\n能正确理解和执行条文规定，本规程编制组按章、节、条顺序编制了本标准的条文说明，\n供使用者参考。在使用中如发现本条文说明有不妥之处，请将意见寄陕西省建筑科学研究\n院本规程管理组，谢谢！ ",
+      "clean_text": "前  言 \n《钢筋焊接及验收规程》JGJ18-2012,经住房和城乡建设部2012 年08 月01 日以第\n1324 号公告批准,业已发布。 \n执行本规程时应认真贯彻国家关于节材、节能、环境保护的重要政策。 \n首先,应根据设计规定,结合现场条件,选用合适的焊接工艺方法;其次,选用合适\n的焊接材料,既满足接头强度等使用性能的要求,又要精打细算,不浪费材料;第三,培\n训焊工,提高焊接操作技术,努力做到现场接头一次检验,合格率达到100%;第四,施\n焊过程中,采取措施,节约0.1 公斤钢筋、钢材、焊条、焊丝、焊剂,节约一升水,一度\n电,0.1 立方气,第五,保护环境,减少废气、废渣的排放,现场整洁,文明施工,做到提\n高焊接质量,施工安全,降低成本,扩大应用,不断创新,促进钢筋焊接技术的更好发展。 \n规程《钢筋焊接及验收规程》JGJ18-2003 共有条文125 条,本规程为    条。 \n为便于广大设计,施工,监理、检测、科研、学校等单位有关人员在使用本规程时,\n能正确理解和执行条文规定,本规程编制组按章、节、条顺序编制了本标准的条文说明,\n供使用者参考。在使用中如发现本条文说明有不妥之处,请将意见寄陕西省建筑科学研究\n院本规程管理组,谢谢! ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 54,
+      "role": "toc",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1498,
+      "unique_chars": 64,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 9,
+      "bbox": null,
+      "raw_text": "9 \n目  次 \n1  总则································································· \n2  术语和符号··························································· \n3  材料································································· \n4  钢筋焊接····························································· \n4.1  一般规定························································· \n4.2  钢筋电阻点焊····················································· \n4.3  钢筋闪光对焊····················································· \n4.4  箍筋闪光对焊····················································· \n4.5  钢筋电弧焊······················································· \n4.6  钢筋电渣压力焊··················································· \n4.7  钢筋气压焊······················································· \n4.8  预埋件钢筋埋弧压力焊············································· \n4.9  预埋件钢筋埋弧螺柱焊············································· \n5  质量检验与验收······················································· \n5.1  一般规定························································· \n5.2  钢筋焊接骨架和焊接网············································· \n5.3  钢筋闪光对焊接头················································· \n5.4  箍筋闪光对焊接头·················································· \n5.5  钢筋电弧焊接头··················································· \n5.6  钢筋电渣压力焊接头··············································· \n5.7  钢筋气压焊接头··················································· \n5.8  预埋件钢筋T 型接头··············································· \n6   焊工考试···························································· \n7   焊接安全···························································· ",
+      "clean_text": "目  次 \n1  总则································································· \n2  术语和符号··························································· \n3  材料································································· \n4  钢筋焊接····························································· \n4.1  一般规定························································· \n4.2  钢筋电阻点焊····················································· \n4.3  钢筋闪光对焊····················································· \n4.4  箍筋闪光对焊····················································· \n4.5  钢筋电弧焊······················································· \n4.6  钢筋电渣压力焊··················································· \n4.7  钢筋气压焊······················································· \n4.8  预埋件钢筋埋弧压力焊············································· \n4.9  预埋件钢筋埋弧螺柱焊············································· \n5  质量检验与验收······················································· \n5.1  一般规定························································· \n5.2  钢筋焊接骨架和焊接网············································· \n5.3  钢筋闪光对焊接头················································· \n5.4  箍筋闪光对焊接头·················································· \n5.5  钢筋电弧焊接头··················································· \n5.6  钢筋电渣压力焊接头··············································· \n5.7  钢筋气压焊接头··················································· \n5.8  预埋件钢筋T 型接头··············································· \n6   焊工考试···························································· \n7   焊接安全···························································· ",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 55,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 667,
+      "unique_chars": 248,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 10,
+      "bbox": null,
+      "raw_text": "10 \n1  总  则 \n1.0.1  本规程对钢筋焊接给出具体规定，是为了保证钢筋焊接质量和施工安全，并为焊\n接工艺提供技术指导，总结我国试验研究成果和生产实践经验编制而成。 \n1.0.2   本规程适用于一般工业与民用建筑工程混凝土结构中钢筋焊接施工及质量检验\n与验收。如结构工程对钢筋焊接接头性能有特殊要求，例如：动载疲劳性能，耐腐蚀性能，\n低温冲击吸收功等，应按照设计要求加做相应的接头性能试验。 \n其他土木工程如果需要，可参照使用本规程。 \n     本条所列焊接方法包括目前我国钢筋焊接领域中广泛使用的全部焊接方法，充分反映\n了我国钢筋焊接技术的进步与水平。 \n1.0.3   随着我国冶金工业的不断发展，一些原有牌号的钢筋品种、规格的生产已逐渐消\n减，新的牌号钢筋已经出现，通过试验研究和初步试用，取得良好效果，确定规定的应用\n范围。 \n1.0.4   目前，我国钢筋焊接设备多数是手工操作，且青年工人较多，钢筋焊接质量的好\n坏在很大程度上决定于焊工的素质，包括政治认识，技术理论知识，操作技能和熟练程度，\n以及认真负责的工作态度。某些工程的质量事故是与焊接质量不好有关联的。规定本条文\n的目的是强调对焊工的培训、教育和考试，以促进焊接技术水平的提高，保证焊接质量，\n本条文为强制性条文。 \n1.0.5  本规程系现行国家标准《混凝土结构设计规范》GB50010 和《混凝土结构施工质量\n验收规范》GB50204 相配套的专业技术标准。因此，在钢筋焊接施工中，除执行本规程规\n定外，尚应符合国家强制性标准的规定，例如，在同一构件内钢筋焊接接头的设置，应符\n合现行国家标准《混凝土结构工程施工质量验收规范》GB50204 中有关规定。 ",
+      "clean_text": "1  总  则 \n1.0.1  本规程对钢筋焊接给出具体规定,是为了保证钢筋焊接质量和施工安全,并为焊\n接工艺提供技术指导,总结我国试验研究成果和生产实践经验编制而成。 \n1.0.2   本规程适用于一般工业与民用建筑工程混凝土结构中钢筋焊接施工及质量检验\n与验收。如结构工程对钢筋焊接接头性能有特殊要求,例如:动载疲劳性能,耐腐蚀性能,\n低温冲击吸收功等,应按照设计要求加做相应的接头性能试验。 \n其他土木工程如果需要,可参照使用本规程。 \n     本条所列焊接方法包括目前我国钢筋焊接领域中广泛使用的全部焊接方法,充分反映\n了我国钢筋焊接技术的进步与水平。 \n1.0.3   随着我国冶金工业的不断发展,一些原有牌号的钢筋品种、规格的生产已逐渐消\n减,新的牌号钢筋已经出现,通过试验研究和初步试用,取得良好效果,确定规定的应用\n范围。 \n1.0.4   目前,我国钢筋焊接设备多数是手工操作,且青年工人较多,钢筋焊接质量的好\n坏在很大程度上决定于焊工的素质,包括政治认识,技术理论知识,操作技能和熟练程度,\n以及认真负责的工作态度。某些工程的质量事故是与焊接质量不好有关联的。规定本条文\n的目的是强调对焊工的培训、教育和考试,以促进焊接技术水平的提高,保证焊接质量,\n本条文为强制性条文。 \n1.0.5  本规程系现行国家标准《混凝土结构设计规范》GB50010 和《混凝土结构施工质量\n验收规范》GB50204 相配套的专业技术标准。因此,在钢筋焊接施工中,除执行本规程规\n定外,尚应符合国家强制性标准的规定,例如,在同一构件内钢筋焊接接头的设置,应符\n合现行国家标准《混凝土结构工程施工质量验收规范》GB50204 中有关规定。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 56,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 731,
+      "unique_chars": 245,
+      "image_area_ratio": 0.0394,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 11,
+      "bbox": null,
+      "raw_text": "11 \n2 术语和符号 \n2.1 术语 \n本章术语系根据本规程的特点和需要，参照国家标准《焊接术语》GB/T3375-94 和《金\n属材料  力学性能试验术语》GB/T10623-2008 中有关规定而制定。这些名词术语中的大部\n分为原《规程》JGJ18-2003 中已有；但根据规程内容的增加，新增钢筋二氧化碳气体保护\n电弧焊、待焊箍筋、对焊箍筋3 个术语；另外，新增普通热轧钢筋和细晶粒热轧钢筋2 个\n术语，系摘自国家标准《钢筋混凝土用钢  第2 部分：热轧带肋钢筋》GB1499.2-2007。 \n2.1.12  压入深度为电阻点焊的焊点质量验查术语，见图1。 \n                                图1  压入深度 dy \n2.1.15  焊缝余高，为电弧焊接头外观检查术语，见图2。 \n                             图2  焊缝余高 hy \n2.1.17  焊接接头一般由焊缝、熔合区、热影响区、母材四部分组成。“焊缝”和“母材”\n易于理解，故只列入“熔合区”和“热影响区”二个术语。热影响区又可分为过热区、正\n火区（又称重结晶区）、不完全相变区（不完全重结晶区）和再结晶区四部分。 \n钢筋焊接接头热影响区宽度主要决定于焊接方法；其次，为热输入。当采用较大热输\n入时，对不同焊接接头进行测定，其热影响区区宽度如下，供参考： \n1  钢筋电阻点焊焊点：0.5d \n2  钢筋闪光对焊接头：0.7d \n3  钢筋电弧焊接头：6～10mm； \n4  钢筋电渣压力焊接头：0.8d； \n5  钢筋气压焊接头：1.0d； \n6  预埋件钢筋埋弧压力焊接头：0.8d。 \n注：d 为钢筋直径（mm）。 \n2.1.18 从结构安全度考虑，希望并要求在外力作用下结 \n构中的钢筋焊接头发生延性断裂，而不脆性断裂。 \n当延性断裂时，断口有明显塑性变形，断口呈杯锥状， \n一侧呈杯形，一侧呈锥形，断口通常分为纤维区、放射区             图3  延性断口 \n和剪切唇区，即所谓断口特征三要素，见图3。               F-纤维区；R-放射区；S-剪切唇区 ",
+      "clean_text": "2 术语和符号 \n2.1 术语 \n本章术语系根据本规程的特点和需要,参照国家标准《焊接术语》GB/T3375-94 和《金\n属材料  力学性能试验术语》GB/T10623-2008 中有关规定而制定。这些名词术语中的大部\n分为原《规程》JGJ18-2003 中已有;但根据规程内容的增加,新增钢筋二氧化碳气体保护\n电弧焊、待焊箍筋、对焊箍筋3 个术语;另外,新增普通热轧钢筋和细晶粒热轧钢筋2 个\n术语,系摘自国家标准《钢筋混凝土用钢  第2 部分:热轧带肋钢筋》GB1499.2-2007。 \n2.1.12  压入深度为电阻点焊的焊点质量验查术语,见图1。 \n                                图1  压入深度 dy \n2.1.15  焊缝余高,为电弧焊接头外观检查术语,见图2。 \n                             图2  焊缝余高 hy \n2.1.17  焊接接头一般由焊缝、熔合区、热影响区、母材四部分组成。“焊缝”和“母材”\n易于理解,故只列入“熔合区”和“热影响区”二个术语。热影响区又可分为过热区、正\n火区(又称重结晶区)、不完全相变区(不完全重结晶区)和再结晶区四部分。 \n钢筋焊接接头热影响区宽度主要决定于焊接方法;其次,为热输入。当采用较大热输\n入时,对不同焊接接头进行测定,其热影响区区宽度如下,供参考: \n1  钢筋电阻点焊焊点:0.5d \n2  钢筋闪光对焊接头:0.7d \n3  钢筋电弧焊接头:6~10mm; \n4  钢筋电渣压力焊接头:0.8d; \n5  钢筋气压焊接头:1.0d; \n6  预埋件钢筋埋弧压力焊接头:0.8d。 \n注:d 为钢筋直径(mm)。 \n2.1.18 从结构安全度考虑,希望并要求在外力作用下结 \n构中的钢筋焊接头发生延性断裂,而不脆性断裂。 \n当延性断裂时,断口有明显塑性变形,断口呈杯锥状, \n一侧呈杯形,一侧呈锥形,断口通常分为纤维区、放射区             图3  延性断口 \n和剪切唇区,即所谓断口特征三要素,见图3。               F-纤维区;R-放射区;S-剪切唇区 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 57,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 978,
+      "unique_chars": 249,
+      "image_area_ratio": 0.0017,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 12,
+      "bbox": null,
+      "raw_text": "12 \n3  材  料 \n3.0.1  目前我国生产的钢筋品种比较多，其中，进行焊接的有4 种： \n1 热轧带肋钢筋;2 热轧光圆钢筋；3 余热处理钢筋；4 冷轧带肋钢筋。这些钢筋的\n力学性能和化学成分应分别符合国家现行标准的规定。不同牌号钢筋的主要力学性能见\n表1。表中序号2、 3、 4 、6、的符号摘自国家标准《混凝土结构设计规范》GB 50010\n—2002 中表4.2.2-1。细晶粒钢筋符号，在同级别钢筋后加F。 \n表1   不同牌号钢筋的主要力学性能 \n伸长率（%） \n屈服强度ReL \n(或Rp0.2)MPa \n抗拉强度Rm \nMPa \nA \nA11.3 \n序\n号 \n钢筋牌\n号 \n不小于 \n符号 \n1 \nHPB235 \n235 \n370 \n25 \n2 \nHPB300 \n300 \n420 \n25 \nφ \n3 \nHRB335 \nHRBF335 \n335 \n455 \n17 \nF \n4 \nHRB400 \nHRBF400 \n400 \n540 \n16 \nF \n5 \nHRB500 \nHRBF500 \n500 \n630 \n15 \n   F \n6 \nRRB400 \n440 \n600 \n14 \nR \n7 \nCRB550 \n500 \n550 \n8 \nφ\nR \n注：1）HPB235 钢筋将逐步被淘汰，其符号φ移作HPB300 用。 \n2）HRB500 钢筋符号系借用原Ⅳ级钢筋符号 \n3.0.2  在预埋件接头、熔槽帮条焊接头和坡口焊接头中的钢板和型钢，一般可采用低碳钢\n和低合金钢，其力学性能和化学成分应符合现行国家标准《碳素结构钢》GB/T 700 或《低\n合金高强度结构钢》GB/T 1591 中的规定。 \n3.0.4  有关焊条的规定说明如下： \n1 本规程按国家标准《碳钢焊条》GB/T 5117-1995 中有关焊条型号列出。 \n焊条型号的第一个字母E（Electrode）表示焊条，前两位数字表示熔敷金属抗拉强度的最\n小值，第三位数字表示焊条的焊接位置，第三位和第四位数字组合时，表示焊接电流种类\n及药皮类型。药皮类型有很多种。表3.0.3 中，凡后两位数字为“03”的焊条，为钛钙型\n药皮焊条（酸性），交、直流两用，工艺性能良好，是最常用焊条之一。在实际生产中，根\n据具体情况，亦可选用相同熔敷金属抗拉强度的其他药皮类型焊条。  \n2 窄间隙焊用焊条，当焊接HPB300钢筋，可采用E4316、E4315焊条；焊接HRB335钢筋，\n应采用E5016、E5015焊条。焊接HRB400 钢筋，应采用E6016、E6015焊条。后两位数字为“16”\n焊条，其药皮类型为低氢钾型，交流或直流反接；后两位数字为“15”焊条，其药皮类型为\n低氢钠型，直流反接。该两种焊条均为碱性焊条；采用该两种焊条焊后，熔敷金属中含氢量",
+      "clean_text": "3  材  料 \n3.0.1  目前我国生产的钢筋品种比较多,其中,进行焊接的有4 种: \n1 热轧带肋钢筋;2 热轧光圆钢筋;3 余热处理钢筋;4 冷轧带肋钢筋。这些钢筋的\n力学性能和化学成分应分别符合国家现行标准的规定。不同牌号钢筋的主要力学性能见\n表1。表中序号2、 3、 4 、6、的符号摘自国家标准《混凝土结构设计规范》GB 50010\n—2002 中表4.2.2-1。细晶粒钢筋符号,在同级别钢筋后加F。 \n表1   不同牌号钢筋的主要力学性能 \n伸长率(%) \n屈服强度ReL \n(或Rp0.2)MPa \n抗拉强度Rm \nMPa \nA \nA11.3 \n序\n号 \n钢筋牌\n号 \n不小于 \n符号 \n1 HPB235\n235 \n370 \n25 \n2 HPB300\n300 \n420 \n25 φ\n3 HRB335\nHRBF335 \n335 \n455 \n17 F\n4 HRB400\nHRBF400 \n400 \n540 \n16 \nF \n5 HRB500\nHRBF500 \n500 \n630 \n15 F\n6 RRB400\n440 \n600 \n14 R\n7 CRB550\n500 \n550 \n8 φ\nR \n注:1)HPB235 钢筋将逐步被淘汰,其符号φ移作HPB300 用。 \n2)HRB500 钢筋符号系借用原IV级钢筋符号 \n3.0.2  在预埋件接头、熔槽帮条焊接头和坡口焊接头中的钢板和型钢,一般可采用低碳钢\n和低合金钢,其力学性能和化学成分应符合现行国家标准《碳素结构钢》GB/T 700 或《低\n合金高强度结构钢》GB/T 1591 中的规定。 \n3.0.4  有关焊条的规定说明如下: \n1 本规程按国家标准《碳钢焊条》GB/T 5117-1995 中有关焊条型号列出。 \n焊条型号的第一个字母E(Electrode)表示焊条,前两位数字表示熔敷金属抗拉强度的最\n小值,第三位数字表示焊条的焊接位置,第三位和第四位数字组合时,表示焊接电流种类\n及药皮类型。药皮类型有很多种。表3.0.3 中,凡后两位数字为“03”的焊条,为钛钙型\n药皮焊条(酸性),交、直流两用,工艺性能良好,是最常用焊条之一。在实际生产中,根\n据具体情况,亦可选用相同熔敷金属抗拉强度的其他药皮类型焊条。  \n2 窄间隙焊用焊条,当焊接HPB300钢筋,可采用E4316、E4315焊条;焊接HRB335钢筋,\n应采用E5016、E5015焊条。焊接HRB400 钢筋,应采用E6016、E6015焊条。后两位数字为“16”\n焊条,其药皮类型为低氢钾型,交流或直流反接;后两位数字为“15”焊条,其药皮类型为\n低氢钠型,直流反接。该两种焊条均为碱性焊条;采用该两种焊条焊后,熔敷金属中含氢量",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 58,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1154,
+      "unique_chars": 233,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 13,
+      "bbox": null,
+      "raw_text": "13 \n极低，延性和冲击韧度较高。  \n3 在钢筋帮条焊和搭接焊中，当焊接HRB335钢筋时，可以采用不与母材等强的E4303\n焊条；现说明如下：  \n在这些接头中，荷载施加于接头的力不是由与钢筋等截面的焊缝金属抗拉力所承受，\n而是由焊缝金属抗剪力承受。焊缝金属抗剪力等于焊缝剪切面积乘以抗剪强度。所以，虽然\n采用该种型号焊条，其熔敷金属抗拉强度小于钢筋抗拉强度（约为0.85倍），焊缝金属的抗\n剪强度小于抗拉强度（0.6倍），但焊缝金属剪切面积大于钢筋横截面面积甚多（约为3.0\n倍）。故允许采用E4303型焊条（熔敷金属抗拉强度为420N/mm\n2 ，约43kgf/mm\n2）进行HRB335\n钢筋帮条焊和搭接焊。举例计算如下：  \n以φ25 HRB335钢筋双面搭接焊为例，采用E4303焊条。  \n钢筋抗拉力： 490.9×455=223359.5N  \n焊缝剪切面积：长按4d计， 100mm，  \n厚0.3d，7.5mm，  \n两条焊缝剪切面积：， 2×100 ×7.5＝1500mm\n2\n；  \n焊缝金属抗剪强度为抗拉强度0.6倍，0.6×420=252N/ mm\n2\n；  \n焊缝金属抗拉力为： 1500×252＝378000N  \n焊缝金属抗拉力与钢筋抗拉力之比为： 378000/223359.1= 1.69  \n此外，大量试验和多年来生产应用表明，能完全满足要求，是安全的。 \n当进行钢筋坡口焊时，本规程中规定，对HRB335 钢筋进行焊接不仅采用E5003 型焊条，\n并且钢筋与钢垫板之间，应加焊二、 三层侧面焊缝，这对接头起到一定加强作用。  \n3.0.5   表3.0.3 中ER 表示焊丝49、50、55 表示熔敷金属抗拉强度最低值为490、500、\n550MPa。焊丝又有多种牌号，其化学成分见表2 ，最常用的焊丝为H08Mn2SiA。 \n                                   表2  几种气体保护焊用焊丝化学成分 \n化学成分（质量分数，%） \n序号 \n牌号 \nC \nMn \nSi \nP \nS \nCr \nNi \nCu \n1 \nH08MnSi \n≤0.11 \n1.20～1.50 \n0.40～0.70 ≤0.035 ≤0.035 \n≤0.20 \n≤0.30 \n≤0.20 \n2 \nH08Mn2Si \n≤0.11 \n1.70～2.10 \n0.65～0.95 ≤0.035 ≤0.035 \n≤0.20 \n≤0.30 \n≤0.20 \n3 \nH08Mn2SiA \n≤0.11 \n1.80～2.10 \n1.80～2.10 ≤0.030 ≤0.030 \n≤0.20 \n≤0.30 \n≤0.20 \n钢丝直径为0.6 ㎜、0.8 ㎜、1.0 ㎜、1.2 ㎜、1.6 ㎜、2.0 ㎜、2.2 ㎜多种。常用的焊\n丝直径为1.0 ㎜和1.2 ㎜。每盘焊丝重15～20 ㎏。 \n3.0.6  对氧气的质量要求，根据国家标准《工业氧》GB/T 3863—2008中规定，氧含量，\n按体积分数，优等品指标分为≥ 99.5％，一等品为≥ 99.2％。本规程中规定：按体积分\n数，氧含量≥ 99.5％。 \n     在国家标准《溶解乙炔》GB 6819—2004中规定，溶解乙炔的质量标准如下：乙炔纯度，",
+      "clean_text": "极低,延性和冲击韧度较高。  \n3 在钢筋帮条焊和搭接焊中,当焊接HRB335钢筋时,可以采用不与母材等强的E4303\n焊条;现说明如下:  \n在这些接头中,荷载施加于接头的力不是由与钢筋等截面的焊缝金属抗拉力所承受,\n而是由焊缝金属抗剪力承受。焊缝金属抗剪力等于焊缝剪切面积乘以抗剪强度。所以,虽然\n采用该种型号焊条,其熔敷金属抗拉强度小于钢筋抗拉强度(约为0.85倍),焊缝金属的抗\n剪强度小于抗拉强度(0.6倍),但焊缝金属剪切面积大于钢筋横截面面积甚多(约为3.0\n倍)。故允许采用E4303型焊条(熔敷金属抗拉强度为420N/mm\n2 ,约43kgf/mm\n2)进行HRB335\n钢筋帮条焊和搭接焊。举例计算如下:  \n以φ25 HRB335钢筋双面搭接焊为例,采用E4303焊条。  \n钢筋抗拉力: 490.9×455=223359.5N  \n焊缝剪切面积:长按4d计, 100mm,  \n厚0.3d,7.5mm,  \n两条焊缝剪切面积:, 2×100 ×7.5=1500mm\n2 ;\n焊缝金属抗剪强度为抗拉强度0.6倍,0.6×420=252N/ mm\n2 ;\n焊缝金属抗拉力为: 1500×252=378000N  \n焊缝金属抗拉力与钢筋抗拉力之比为: 378000/223359.1= 1.69  \n此外,大量试验和多年来生产应用表明,能完全满足要求,是安全的。 \n当进行钢筋坡口焊时,本规程中规定,对HRB335 钢筋进行焊接不仅采用E5003 型焊条,\n并且钢筋与钢垫板之间,应加焊二、 三层侧面焊缝,这对接头起到一定加强作用。  \n3.0.5   表3.0.3 中ER 表示焊丝49、50、55 表示熔敷金属抗拉强度最低值为490、500、\n550MPa。焊丝又有多种牌号,其化学成分见表2 ,最常用的焊丝为H08Mn2SiA。 \n                                   表2  几种气体保护焊用焊丝化学成分 \n化学成分(质量分数,%) \n序号 \n牌号 \nC \nMn \nSi \nP \nS \nCr \nNi \nCu \n1 H08MnSi\n≤0.11 \n1.20~1.50 \n0.40~0.70 ≤0.035 ≤0.035 \n≤0.20 \n≤0.30 \n≤0.20 \n2 H08Mn2Si\n≤0.11 \n1.70~2.10 \n0.65~0.95 ≤0.035 ≤0.035 \n≤0.20 \n≤0.30 \n≤0.20 \n3 H08Mn2SiA\n≤0.11 \n1.80~2.10 \n1.80~2.10 ≤0.030 ≤0.030 \n≤0.20 \n≤0.30 \n≤0.20 \n钢丝直径为0.6 mm、0.8 mm、1.0 mm、1.2 mm、1.6 mm、2.0 mm、2.2 mm多种。常用的焊\n丝直径为1.0 mm和1.2 mm。每盘焊丝重15~20 kg。 \n3.0.6  对氧气的质量要求,根据国家标准《工业氧》GB/T 3863—2008中规定,氧含量,\n按体积分数,优等品指标分为≥ 99.5%,一等品为≥ 99.2%。本规程中规定:按体积分\n数,氧含量≥ 99.5%。 \n     在国家标准《溶解乙炔》GB 6819—2004中规定,溶解乙炔的质量标准如下:乙炔纯度,",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 59,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 984,
+      "unique_chars": 260,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 14,
+      "bbox": null,
+      "raw_text": "14 \n以体积比，大于或等于98％；磷化氢、硫化氢含量，应使用硝酸银试纸不变色。 \n在推广应用氧液化石油气压焊时，应使用符合国家现行标准中规定质量要求的液化石\n油气。 \n国家现行标准《焊接用二氧化碳》HG/T 2537-1993 中规定，优等品要求二氧化碳含\n量（V/V）不得低于99.9%，水蒸气与乙醇总含量（m/m）不得高于0.005%,无异味;本规程\n要求采用优等品。分类见下表3。 \n表3  焊接用二氧化碳组分含量的要求 \n组分含量 \n项    目 \n优等品 \n一等品 \n合格品 \n二氧化碳含量，V/V，10\n-2 \n99.9 \n99.7 \n99.5 \n液态水  油 \n不得检出 \n不得检出 \n不得检出 \n水蒸气+乙醇含量，m/m, 10\n-2 \n0.005 \n0.02 \n0.05 \n气味 \n无异味 \n无异味 \n无异味 \n注：二氧化碳气体在电弧高温作用下将发生分解，因而是一种活性气体。 \n3.0.7  在钢筋电渣压力焊和埋弧压力焊生产中，多年来一直借用埋弧焊的常用焊剂。1985\n年之前，焊剂无国家标准，但有企业标准和焊接材料说明书。原焊剂企业标准中，焊剂牌\n号按其化学成分来划分。HJ431焊剂为一种高锰高硅低氟焊剂，是一种最常用熔炼型焊剂；\n此外，HJ330焊剂是一种中锰高硅低氟焊剂，应用亦较多，这二种焊剂的化学成分见表4。  \n表4  HJ330 和HJ431 焊剂化学成分（%） \n焊剂牌号 \nSi02 \nCaF2 \nCa0 \nMg0 \nA1203 \nHJ330 \n44～48 \n3～6 \n≤3 \n16～20 \n≤4 \nHJ431 \n40～44 \n3～6.5 \n≤5.5 \n5～7.5 \n≤4 \n焊剂牌号 \nMn0 \nFe0 \nK20+Na0 \nS \nP \nHJ330 \n22～26 \n≤1.5 \n— \n≤0.08 \n≤0.08 \nHJ431 \n34～38 \n≤1.8 \n— \n≤0.08 \n≤0.08 \n原焊剂企业标准，焊剂牌号的划分不涉及到填充焊丝，适合于钢筋电渣压力焊、预埋\n件钢筋埋弧压力焊和预埋件钢筋埋弧螺柱焊的实际情况；并且绝大部分焊剂生产厂至今仍沿\n用原企业标准。因此，在本规程中规定“可采用HJ431焊剂”。HJ 为焊剂汉语拼音第一字母。  \n在现行国家标准《埋弧焊用低合金钢焊丝和焊剂》GB/T 12470-2003 中规定，焊剂型号第\n一个字母为F，表示焊剂（Flux）；之后，由熔敷金属拉伸性能、试样状态、熔敷金属吸\n收功、焊剂渣系四个代号，另加焊丝牌号组成。但是在电渣压力焊、埋弧压力焊和埋弧螺\n柱焊时，不添加焊丝，无熔敷金属，因此无法使用GB 12470—2003 中规定的焊剂型号。 \n3.0.8  本条文强调各种钢筋和焊接材料必须质量合格，可靠。本条文为强制性条文。 ",
+      "clean_text": "以体积比,大于或等于98%;磷化氢、硫化氢含量,应使用硝酸银试纸不变色。 \n在推广应用氧液化石油气压焊时,应使用符合国家现行标准中规定质量要求的液化石\n油气。 \n国家现行标准《焊接用二氧化碳》HG/T 2537-1993 中规定,优等品要求二氧化碳含\n量(V/V)不得低于99.9%,水蒸气与乙醇总含量(m/m)不得高于0.005%,无异味;本规程\n要求采用优等品。分类见下表3。 \n表3  焊接用二氧化碳组分含量的要求 \n组分含量 \n项    目 \n优等品 \n一等品 \n合格品 \n二氧化碳含量,V/V,10\n-2 \n99.9 \n99.7 \n99.5 \n液态水  油 \n不得检出 \n不得检出 \n不得检出 \n水蒸气+乙醇含量,m/m, 10\n-2 \n0.005 \n0.02 \n0.05 \n气味 \n无异味 \n无异味 \n无异味 \n注:二氧化碳气体在电弧高温作用下将发生分解,因而是一种活性气体。 \n3.0.7  在钢筋电渣压力焊和埋弧压力焊生产中,多年来一直借用埋弧焊的常用焊剂。1985\n年之前,焊剂无国家标准,但有企业标准和焊接材料说明书。原焊剂企业标准中,焊剂牌\n号按其化学成分来划分。HJ431焊剂为一种高锰高硅低氟焊剂,是一种最常用熔炼型焊剂;\n此外,HJ330焊剂是一种中锰高硅低氟焊剂,应用亦较多,这二种焊剂的化学成分见表4。  \n表4  HJ330 和HJ431 焊剂化学成分(%) \n焊剂牌号 \nSi02 \nCaF2 \nCa0 \nMg0 \nA1203 \nHJ330 \n44~48 \n3~6 \n≤3 \n16~20 \n≤4 \nHJ431 \n40~44 \n3~6.5 \n≤5.5 \n5~7.5 \n≤4 \n焊剂牌号 \nMn0 \nFe0 \nK20+Na0 \nS \nP \nHJ330 \n22~26 \n≤1.5 \n— \n≤0.08 \n≤0.08 \nHJ431 \n34~38 \n≤1.8 \n— \n≤0.08 \n≤0.08 \n原焊剂企业标准,焊剂牌号的划分不涉及到填充焊丝,适合于钢筋电渣压力焊、预埋\n件钢筋埋弧压力焊和预埋件钢筋埋弧螺柱焊的实际情况;并且绝大部分焊剂生产厂至今仍沿\n用原企业标准。因此,在本规程中规定“可采用HJ431焊剂”。HJ 为焊剂汉语拼音第一字母。  \n在现行国家标准《埋弧焊用低合金钢焊丝和焊剂》GB/T 12470-2003 中规定,焊剂型号第\n一个字母为F,表示焊剂(Flux);之后,由熔敷金属拉伸性能、试样状态、熔敷金属吸\n收功、焊剂渣系四个代号,另加焊丝牌号组成。但是在电渣压力焊、埋弧压力焊和埋弧螺\n柱焊时,不添加焊丝,无熔敷金属,因此无法使用GB 12470—2003 中规定的焊剂型号。 \n3.0.8  本条文强调各种钢筋和焊接材料必须质量合格,可靠。本条文为强制性条文。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 60,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 865,
+      "unique_chars": 297,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 15,
+      "bbox": null,
+      "raw_text": "15 \n3.0.9  根据国家标准《混凝土结构工程施工质量验收规范》GB 50204—2002 中第5.2.1 条\n的规定而制定。 \n4  钢 筋 焊 接 \n4.1  一 般 规 定 \n4.1.1  各种焊接方法的适用范围，做了一些修改： \n1.取消了HPB235 钢筋，是贯彻国家逐步淘汰低强钢筋的政策；考虑到GB 1499.1-2008 \n中还有HPB235 牌号钢筋，以及某些偏远地区可能有这些钢筋存在，在表4.1.1 注中予以补\n充说明。 \n2.HPB300 是新牌号钢筋，但是从其化学成分和力学性能分析，其焊接性能良好，增\n加列入。 \n4.1.2  通过试验表明，细晶粒热轧钢筋HRBF335、HRBF400 和HRBF500 具有良好焊接性能，\n但尚未经大量生产实践和考验，根据GB1499.2-2007 第7.6.3 条，作出上述规定。 \n4.1.3  电渣压力焊祗适用于竖向钢筋的连接；若将钢筋竖向焊接，然后放置于梁、板构件\n中作水平钢筋之用，显然是不合适的。 \n4.1.4  在工程开工或者每批钢筋正式焊接之前，无论采用何种焊接工艺方法，均须采用与\n生产相同条件进行焊接工艺试验，以便了解钢筋焊接性能，选择最佳焊接参数，以及掌握\n担负生产的焊工的技术水平。每种牌号、每种规格钢筋至少做1 组试件。若第1 次未通过，\n应改进工艺，调整参数，直至合格为止。采用的焊接工艺参数应做好记录，以备查考。本\n条文为强制性条文。 \n接头试件力学性能试验（拉伸、弯曲、剪切等）结果应符合质量检验与验收时的要求。 \n4.1.5  焊前准备工作的好坏直接影响焊接质量，为了防止焊接接头产生夹渣、气孔等缺陷，\n在焊接区域内，钢筋表面铁锈、油污、熔渣等必须清除；影响接头成形的钢筋端部弯折、\n霹裂等，应予矫正或切除。 \n4.1.6  带肋钢筋进行对接连接时，宜将纵肋对纵肋，以获得足够的有效连接面积，这是总\n结生产经验而规定。 \n4.1.7  本条文规定，焊剂若受潮，必须提前进行烘焙，以防止产生气孔；使用过焊剂与新\n焊剂掺和使用时，应是少量的，比例要合适。 \n4.1.8  在工程施工中经常遇到上述情况，钢筋气压焊在JGJ 18-2003 中有规定；钢筋闪光\n对焊和钢筋电渣压力焊通过本次规程修订所做实验得出结论。 ",
+      "clean_text": "3.0.9  根据国家标准《混凝土结构工程施工质量验收规范》GB 50204—2002 中第5.2.1 条\n的规定而制定。 \n4  钢 筋 焊 接 \n4.1  一 般 规 定 \n4.1.1  各种焊接方法的适用范围,做了一些修改: \n1.取消了HPB235 钢筋,是贯彻国家逐步淘汰低强钢筋的政策;考虑到GB 1499.1-2008 \n中还有HPB235 牌号钢筋,以及某些偏远地区可能有这些钢筋存在,在表4.1.1 注中予以补\n充说明。 \n2.HPB300 是新牌号钢筋,但是从其化学成分和力学性能分析,其焊接性能良好,增\n加列入。 \n4.1.2  通过试验表明,细晶粒热轧钢筋HRBF335、HRBF400 和HRBF500 具有良好焊接性能,\n但尚未经大量生产实践和考验,根据GB1499.2-2007 第7.6.3 条,作出上述规定。 \n4.1.3  电渣压力焊祗适用于竖向钢筋的连接;若将钢筋竖向焊接,然后放置于梁、板构件\n中作水平钢筋之用,显然是不合适的。 \n4.1.4  在工程开工或者每批钢筋正式焊接之前,无论采用何种焊接工艺方法,均须采用与\n生产相同条件进行焊接工艺试验,以便了解钢筋焊接性能,选择最佳焊接参数,以及掌握\n担负生产的焊工的技术水平。每种牌号、每种规格钢筋至少做1 组试件。若第1 次未通过,\n应改进工艺,调整参数,直至合格为止。采用的焊接工艺参数应做好记录,以备查考。本\n条文为强制性条文。 \n接头试件力学性能试验(拉伸、弯曲、剪切等)结果应符合质量检验与验收时的要求。 \n4.1.5  焊前准备工作的好坏直接影响焊接质量,为了防止焊接接头产生夹渣、气孔等缺陷,\n在焊接区域内,钢筋表面铁锈、油污、熔渣等必须清除;影响接头成形的钢筋端部弯折、\n霹裂等,应予矫正或切除。 \n4.1.6  带肋钢筋进行对接连接时,宜将纵肋对纵肋,以获得足够的有效连接面积,这是总\n结生产经验而规定。 \n4.1.7  本条文规定,焊剂若受潮,必须提前进行烘焙,以防止产生气孔;使用过焊剂与新\n焊剂掺和使用时,应是少量的,比例要合适。 \n4.1.8  在工程施工中经常遇到上述情况,钢筋气压焊在JGJ 18-2003 中有规定;钢筋闪光\n对焊和钢筋电渣压力焊通过本次规程修订所做实验得出结论。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 61,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 942,
+      "unique_chars": 305,
+      "image_area_ratio": 0.0288,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 16,
+      "bbox": null,
+      "raw_text": "16 \n4.1.9  通过本次规程修订所做试验，得出结论；生产中施焊前，再做试验确定。 \n4.1.10  生产实践证明，在采用上述焊接方法时，电源电压的波动对焊接质量有较大影响。\n在现场施工时，由于用设备多，往往造成电压降较大。为此要求焊接电源箱内装设电压表，\n焊工可随时观察电压波动情况，及时调整焊接工艺参数，以保证焊接质量。 \n4.1.11  根据试验资料表明，在实验条件下对普通低合金钢钢筋23 个钢种、2300 个负温\n焊接接头的工艺性能、力学性能、金相、硬度以及冷却速度等作了系统的试验研究，认为\n闪光对焊在-28℃施焊，电弧焊在-50℃下进行焊接时，如焊接工艺和参数选择适当，其接\n头的综合性能良好。但是考虑到试点工程最低温度为-23℃，以及由于温度过低，工人操作\n不便，为确保工程质量，故规定当环境温度低于-20℃时，不宜进行各种焊接。 \n   负温焊接与常温焊接相比，主要是一个负温引起的冷却速度加快的问题。因此，其接头\n构造和焊接工艺必须遵守常温焊接的规定外，还需在焊接工艺参数上作一些必要的调整。 \n   1 预热：在负温条件下进行帮条电弧焊或搭接电弧焊时，从中部引弧，对两端就起到了\n预热的作用。 \n   2 缓冷：采用多层施焊时，层间温度控制在150～350℃之间，使接头热影响区附近的\n冷却速度减慢1～2 倍左右，从而减弱了淬硬倾向，改善了接头的综合性能。 \n   3 回火：如果采用上述两种工艺，还不能保证焊接质量时，则采用“回火焊道施焊法”，\n其作用是对原来的热影响区起到回火的效果。回火温度为500℃左右。如一旦产生淬硬组\n织，经回火后将产生回火马氏体、回火索氏体组织，从而改善接头的综合性能。回火焊道\n施焊法见图4。 \n                                          图4  钢筋负温电弧焊回火焊道示意图 \n                                   （a）帮条焊；（b）搭接焊； （c）坡口焊 \n4.1.12  见4.1.11 说明。 \n4.1.13  焊后未冷却接头若碰到冰雪，易产生淬硬组织，应该防止。 \n4.1.14  风速7.9m/s 为四级风力；风速5.4m/s 为三级风力。 \n4.2  钢筋电阻点焊 \n4.2.1  采用电阻点焊焊接钢筋骨架或钢筋网，是一种生产率高，质量好的工艺方法，应积\n极推广采用。 \n4.2.2  在焊接骨架中，若大小钢筋直径之比相差悬殊，不利于保证钢筋焊接质量；焊接网\n中大小钢筋直径之比，与国家标准《钢筋混凝土用钢筋焊接网》GB/T1499.3-2002 保持一\n致。 ",
+      "clean_text": "4.1.9  通过本次规程修订所做试验,得出结论;生产中施焊前,再做试验确定。 \n4.1.10  生产实践证明,在采用上述焊接方法时,电源电压的波动对焊接质量有较大影响。\n在现场施工时,由于用设备多,往往造成电压降较大。为此要求焊接电源箱内装设电压表,\n焊工可随时观察电压波动情况,及时调整焊接工艺参数,以保证焊接质量。 \n4.1.11  根据试验资料表明,在实验条件下对普通低合金钢钢筋23 个钢种、2300 个负温\n焊接接头的工艺性能、力学性能、金相、硬度以及冷却速度等作了系统的试验研究,认为\n闪光对焊在-28°C施焊,电弧焊在-50°C下进行焊接时,如焊接工艺和参数选择适当,其接\n头的综合性能良好。但是考虑到试点工程最低温度为-23°C,以及由于温度过低,工人操作\n不便,为确保工程质量,故规定当环境温度低于-20°C时,不宜进行各种焊接。 \n   负温焊接与常温焊接相比,主要是一个负温引起的冷却速度加快的问题。因此,其接头\n构造和焊接工艺必须遵守常温焊接的规定外,还需在焊接工艺参数上作一些必要的调整。 \n   1 预热:在负温条件下进行帮条电弧焊或搭接电弧焊时,从中部引弧,对两端就起到了\n预热的作用。 \n   2 缓冷:采用多层施焊时,层间温度控制在150~350°C之间,使接头热影响区附近的\n冷却速度减慢1~2 倍左右,从而减弱了淬硬倾向,改善了接头的综合性能。 \n   3 回火:如果采用上述两种工艺,还不能保证焊接质量时,则采用“回火焊道施焊法”,\n其作用是对原来的热影响区起到回火的效果。回火温度为500°C左右。如一旦产生淬硬组\n织,经回火后将产生回火马氏体、回火索氏体组织,从而改善接头的综合性能。回火焊道\n施焊法见图4。 \n                                          图4  钢筋负温电弧焊回火焊道示意图 \n                                   (a)帮条焊;(b)搭接焊; (c)坡口焊 \n4.1.12  见4.1.11 说明。 \n4.1.13  焊后未冷却接头若碰到冰雪,易产生淬硬组织,应该防止。 \n4.1.14  风速7.9m/s 为四级风力;风速5.4m/s 为三级风力。 \n4.2  钢筋电阻点焊 \n4.2.1  采用电阻点焊焊接钢筋骨架或钢筋网,是一种生产率高,质量好的工艺方法,应积\n极推广采用。 \n4.2.2  在焊接骨架中,若大小钢筋直径之比相差悬殊,不利于保证钢筋焊接质量;焊接网\n中大小钢筋直径之比,与国家标准《钢筋混凝土用钢筋焊接网》GB/T1499.3-2002 保持一\n致。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 62,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 752,
+      "unique_chars": 181,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 17,
+      "bbox": null,
+      "raw_text": "17 \n4.2.3  本条文强调电阻点焊工艺过程中，必须经过 \n三个阶段，若缺少“预压”或“锻压”阶段，必将影响焊 \n接质量。               \n4.2.4  当采用DN3-75 型气压式点焊机焊接HPB300 \n钢筋时，焊接通电时间应符合表5 的规定，电极压力应符 \n合表6 的规定。 \n表5   焊接通电时间（s） \n较小钢筋直径（mm） \n变压器 \n级  数 \n4 \n5 \n6 \n8 \n10 \n12 \n14 \n1 \n1.10 \n0.12 \n- \n- \n- \n- \n- \n2 \n0.08 \n0.07 \n- \n- \n- \n- \n- \n3 \n- \n- \n0.22 \n0.70 \n1.50 \n- \n- \n4 \n- \n- \n0.20 \n0.60 \n1.25 \n2.50 \n4.00 \n5 \n- \n- \n0.50 \n1.00 \n2.00 \n3.50 \n6 \n- \n- \n0.40 \n0.75 \n1.50 \n3.00 \n7 \n- \n- \n- \n- \n0.50 \n1.20 \n2.50 \n注：点焊HRB335、HRB335F、HRB400、HRBF400、HRB500 或CRB550 钢筋时，焊接通电时间可延长20%-25% \n表6   电极压力（N） \n较小钢筋直径（mm） \nHPB300 \nHRB335 \nHRB400 \nHRB500 \nCRB550 \n4 \n980~1470 \n1470—1960 \n5 \n1470~1960 \n1960—2450 \n6 \n1960~2450 \n2450—2940 \n8 \n2450~2940 \n2940—3430 \n10 \n2940~3920 \n3430—3920 \n12 \n3430~4410 \n4410—4900 \n14 \n3920~4900 \n4900—5880 \n4.2.5  焊点压入深度过小，不能保证焊点的抗剪力；压入深度过大，对于冷轧带肋钢筋，\n会影响主筋的抗拉强度。 \n4.2.6  在焊接生产中，准确调整好各个电极之间的距离，经常检查各个焊点的焊接电流和\n焊接通电时间，十分重要；特别是采用钢筋焊接网成型机组，配置多个焊接变压器，更要\n认真安装、调试和操作，以确保各焊点质量。 \n4.2.7  电极的质量及表面状态对点焊质量影响较大，因此提出上述两点要求，以保证点焊\n质量和延长电极的使用寿命。 \n4.2.8  点焊制品焊接缺陷及消除措施见表7。 ",
+      "clean_text": "4.2.3  本条文强调电阻点焊工艺过程中,必须经过 \n三个阶段,若缺少“预压”或“锻压”阶段,必将影响焊 \n接质量。               \n4.2.4  当采用DN3-75 型气压式点焊机焊接HPB300 \n钢筋时,焊接通电时间应符合表5 的规定,电极压力应符 \n合表6 的规定。 \n表5   焊接通电时间(s) \n较小钢筋直径(mm) \n变压器 \n级  数 \n4 \n5 \n6 \n8 \n10 \n12 \n14 \n1 \n1.10 \n0.12 -\n- \n- \n- \n- \n2 \n0.08 \n0.07 -\n- \n- \n- \n- \n3 -\n- \n0.22 \n0.70 \n1.50 -\n- \n4 -\n- \n0.20 \n0.60 \n1.25 \n2.50 \n4.00 \n5 -\n- \n0.50 \n1.00 \n2.00 \n3.50 \n6 -\n- \n0.40 \n0.75 \n1.50 \n3.00 \n7 -\n- \n- \n- \n0.50 \n1.20 \n2.50 \n注:点焊HRB335、HRB335F、HRB400、HRBF400、HRB500 或CRB550 钢筋时,焊接通电时间可延长20%-25% \n表6   电极压力(N) \n较小钢筋直径(mm) \nHPB300 \nHRB335 \nHRB400 \nHRB500 \nCRB550 \n4 980~1470\n1470—1960 \n5 1470~1960\n1960—2450 \n6 1960~2450\n2450—2940 \n8 2450~2940\n2940—3430 \n10 2940~3920\n3430—3920 \n12 3430~4410\n4410—4900 \n14 3920~4900\n4900—5880 \n4.2.5  焊点压入深度过小,不能保证焊点的抗剪力;压入深度过大,对于冷轧带肋钢筋,\n会影响主筋的抗拉强度。 \n4.2.6  在焊接生产中,准确调整好各个电极之间的距离,经常检查各个焊点的焊接电流和\n焊接通电时间,十分重要;特别是采用钢筋焊接网成型机组,配置多个焊接变压器,更要\n认真安装、调试和操作,以确保各焊点质量。 \n4.2.7  电极的质量及表面状态对点焊质量影响较大,因此提出上述两点要求,以保证点焊\n质量和延长电极的使用寿命。 \n4.2.8  点焊制品焊接缺陷及消除措施见表7。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 63,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 860,
+      "unique_chars": 272,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 18,
+      "bbox": null,
+      "raw_text": "18 \n表7    点焊制品焊接缺陷及消除措施 \n缺陷 \n产  生  原  因 \n消  除  措  施 \n焊点过烧 \n1. 变压器级数过高； \n2. 通电时间太长 \n3. 上下电极不对中心； \n4. 继电器接触失灵 \n1. 降低变压器级数； \n2. 缩短通电时间； \n3. 切断电源，校正电极； \n4. 清理触点，调节间隙 \n焊点脱落 \n1. 电流过小； \n2. 压力不够； \n3. 压入深度不足； \n4. 通电时间太短 \n1. 提高变压器级数； \n2. 加大弹簧压力或调大气压； \n3. 调整两电极间距离符合压入深度要求； \n4. 延长通电时间 \n钢筋表面\n烧    伤 \n1. 钢筋和电极接触表面太脏； \n2. 焊接时没有预压过程或预压力过小； \n3. 电流过大； \n4. 电极变形 \n1. 清刷电极与钢筋表面的铁锈和油污； \n2. 保证预压过程和适当的预压力； \n3. 降低变压器级数； \n4. 修理或更换电极 \n4.3 钢筋闪光对焊 \n4.3.1  钢筋闪光对焊具有效率高、材料省、施焊方便，宜优先使用。施焊时，应选用合适\n的工艺方法和焊接参数。 \n4.3.2  连续闪光焊工艺方法简单、生产效率高，是焊工常用的一种办法，但是，采用这一\n方法，主要与焊机的容量、钢筋牌号和直径大小有密切关系，一定容量的焊机只能焊接与\n相适应规格的钢筋。因此，表4.3.2 对连续闪光焊采用不同容量的焊机时，对不同牌号钢\n筋所能焊接的上限直径加以规定，以保证焊接质量。当超过表中限值时，应采用预热闪光\n焊或闪光一预热闪光焊。 \n4.3.4  本条列出各项工艺参数均十分重要，例如，顶锻留量太大，会形成过大的镦粗头；\n太小又可能使焊缝结合不良，降低了强度。经验证明，顶锻留量以4～10mm 为宜。电阻预\n热法即：通电、顶紧、电阻预热、松开、再顶紧……。 \n4.3.5  本条文强调要根据钢筋牌号、直径、焊机容量以及不同的工艺方法，选择合适变压\n器级数;如果太低，次级电压也低，焊接电流小，就会使闪光困难，加热不足，更不能利用\n闪光保护焊口免受氧化；相反，如果变压器级数太高，闪光过强，也会使大量热量被金属\n微粒带走，钢筋端部温度升不上去。 \n4.3.6  焊后热处理可按下列程序进行。 \n1 待接头冷却至常温，将电极钳口调至最大间距，重新夹紧； \n2 应采用最低的变压器级数，进行脉冲式通电加热；每次脉冲循环，应包括通电时间",
+      "clean_text": "表7    点焊制品焊接缺陷及消除措施 \n缺陷 \n产  生  原  因 \n消  除  措  施 \n焊点过烧 \n1. 变压器级数过高; \n2. 通电时间太长 \n3. 上下电极不对中心; \n4. 继电器接触失灵 \n1. 降低变压器级数; \n2. 缩短通电时间; \n3. 切断电源,校正电极; \n4. 清理触点,调节间隙 \n焊点脱落 \n1. 电流过小; \n2. 压力不够; \n3. 压入深度不足; \n4. 通电时间太短 \n1. 提高变压器级数; \n2. 加大弹簧压力或调大气压; \n3. 调整两电极间距离符合压入深度要求; \n4. 延长通电时间 \n钢筋表面\n烧    伤 \n1. 钢筋和电极接触表面太脏; \n2. 焊接时没有预压过程或预压力过小; \n3. 电流过大; \n4. 电极变形 \n1. 清刷电极与钢筋表面的铁锈和油污; \n2. 保证预压过程和适当的预压力; \n3. 降低变压器级数; \n4. 修理或更换电极 \n4.3 钢筋闪光对焊 \n4.3.1  钢筋闪光对焊具有效率高、材料省、施焊方便,宜优先使用。施焊时,应选用合适\n的工艺方法和焊接参数。 \n4.3.2  连续闪光焊工艺方法简单、生产效率高,是焊工常用的一种办法,但是,采用这一\n方法,主要与焊机的容量、钢筋牌号和直径大小有密切关系,一定容量的焊机只能焊接与\n相适应规格的钢筋。因此,表4.3.2 对连续闪光焊采用不同容量的焊机时,对不同牌号钢\n筋所能焊接的上限直径加以规定,以保证焊接质量。当超过表中限值时,应采用预热闪光\n焊或闪光一预热闪光焊。 \n4.3.4  本条列出各项工艺参数均十分重要,例如,顶锻留量太大,会形成过大的镦粗头;\n太小又可能使焊缝结合不良,降低了强度。经验证明,顶锻留量以4~10mm 为宜。电阻预\n热法即:通电、顶紧、电阻预热、松开、再顶紧......。 \n4.3.5  本条文强调要根据钢筋牌号、直径、焊机容量以及不同的工艺方法,选择合适变压\n器级数;如果太低,次级电压也低,焊接电流小,就会使闪光困难,加热不足,更不能利用\n闪光保护焊口免受氧化;相反,如果变压器级数太高,闪光过强,也会使大量热量被金属\n微粒带走,钢筋端部温度升不上去。 \n4.3.6  焊后热处理可按下列程序进行。 \n1 待接头冷却至常温,将电极钳口调至最大间距,重新夹紧; \n2 应采用最低的变压器级数,进行脉冲式通电加热;每次脉冲循环,应包括通电时间",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 64,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 535,
+      "unique_chars": 199,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 19,
+      "bbox": null,
+      "raw_text": "19 \n和间歇时间，约为3s。 \n3 焊后热处理温度应在750～850℃之间，随后在环境温度下自然冷却。 \n4.3.7  钢筋闪光对焊的操作要领是： \n1 预热要充分； \n2 顶锻前瞬间闪光要强烈； \n3 顶锻快而有力。 \n闪光对焊的异常现象、焊接缺陷及消除措施见表8。 \n表8 闪光对焊异常现象、焊接缺陷及消除措施 \n异常现象和焊接缺陷 \n消  除  措  施 \n烧化过分剧烈并产生强烈的爆炸声 \n1.降低变压器级数; \n2.减慢烧化速度 \n闪光不稳定 \n1. 消除电极底部和表面和氧化物； \n2.提高变压器级数； \n3.加快烧化速度  \n接头中有氧化膜、未焊透或夹渣 \n1.增加预热程度； \n2.加快临近顶锻时的烧化程度； \n3.确保带电顶锻过程； \n4.加快顶锻压力； \n5.增大顶锻压力 \n接头中有缩孔 \n1.降低变压器级数； \n2.避免烧化过程过分强烈； \n3.适当增大顶锻留量及顶锻压力 \n焊缝金属过烧 \n1.减小预热程度； \n2.加快烧化速度，缩短焊接时间； \n3.避免过多带电顶锻 \n接头区域裂纹 \n1.检验钢筋的碳、硫、磷含量；若不符合规定时应更换钢\n筋； \n2.采取低频预热方法，增加预热程度 \n钢筋表面微熔及烧伤 \n1.消除钢筋被夹紧部位的铁锈和油污； \n2.消除电极内表面的氧化物； \n3.改进电极槽口形状，增大接触面积； \n4 夹紧钢筋 \n接头弯折或轴线偏移 \n1.正确调整电极位置； \n2.修整电极钳口或更换已变形的电极； \n3.切除或矫直钢筋的接头 ",
+      "clean_text": "和间歇时间,约为3s。 \n3 焊后热处理温度应在750~850°C之间,随后在环境温度下自然冷却。 \n4.3.7  钢筋闪光对焊的操作要领是: \n1 预热要充分; \n2 顶锻前瞬间闪光要强烈; \n3 顶锻快而有力。 \n闪光对焊的异常现象、焊接缺陷及消除措施见表8。 \n表8 闪光对焊异常现象、焊接缺陷及消除措施 \n异常现象和焊接缺陷 \n消  除  措  施 \n烧化过分剧烈并产生强烈的爆炸声 \n1.降低变压器级数; \n2.减慢烧化速度 \n闪光不稳定 \n1. 消除电极底部和表面和氧化物; \n2.提高变压器级数; \n3.加快烧化速度  \n接头中有氧化膜、未焊透或夹渣 \n1.增加预热程度; \n2.加快临近顶锻时的烧化程度; \n3.确保带电顶锻过程; \n4.加快顶锻压力; \n5.增大顶锻压力 \n接头中有缩孔 \n1.降低变压器级数; \n2.避免烧化过程过分强烈; \n3.适当增大顶锻留量及顶锻压力 \n焊缝金属过烧 \n1.减小预热程度; \n2.加快烧化速度,缩短焊接时间; \n3.避免过多带电顶锻 \n接头区域裂纹 \n1.检验钢筋的碳、硫、磷含量;若不符合规定时应更换钢\n筋; \n2.采取低频预热方法,增加预热程度 \n钢筋表面微熔及烧伤 \n1.消除钢筋被夹紧部位的铁锈和油污; \n2.消除电极内表面的氧化物; \n3.改进电极槽口形状,增大接触面积; \n4 夹紧钢筋 \n接头弯折或轴线偏移 \n1.正确调整电极位置; \n2.修整电极钳口或更换已变形的电极; \n3.切除或矫直钢筋的接头 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 65,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 574,
+      "unique_chars": 207,
+      "image_area_ratio": 0.0706,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 20,
+      "bbox": null,
+      "raw_text": "20 \n4.4  箍筋闪光对焊 \n4.4.1  上述规定，一是便于施焊，二是确保结构安全。 \n4.4.2  本条强调箍筋下料长度应准确，要通过计算，并经试焊确定。 \n4.4.3  本条系总结生产实践经验，作出规定， \n4.4.4  待焊箍筋的加工质量对于整个箍筋具有十分重要作用，故作此规定。 \n4.4.5  由于二次电流存在分流现象见图  5  ，因此焊接变压器级数应适当提高； \n（a）                         (b)  \n图 5  对焊机的焊接回路与分流 \na—钢筋闪光对焊;    b—箍筋闪光对焊； \n1—电极；2—动板；3—次级软导线； 4 一次级线圈； 5—变压器； 6—钢筋；7—箍筋 \nFj —夹紧力； Fd —顶锻力；I2 —二次电流； I2h — 二次焊接电流；I2f- 二次分流电流 \n箍筋闪光对焊的异常现象、焊接缺陷及消除措施见表9。 \n表9   箍筋闪光对焊的异常现象、焊接缺陷及消除措施见表 \n异常现象和焊接缺陷 \n消 除 措 施 \n箍筋下料尺寸不准，钢筋头歪斜 \n1 箍筋下料长度必须经弯曲和对焊试验确定； \n2 φ6～10mm 钢筋必须选用性能稳定、下料误差土3mm，\n能确保钢筋端面垂直于轴线的调直切断机。 \n待焊箍筋头分离、错位 \n1 制作箍筋时将有接头的对面一边的两个90\n0 角弯成\n87\n0～89\n0角，使接头处产生弹性压力Ft \n2 掌握让两钢筋头对准的技术。 \n焊接接头错位或被拉开 \n1 修整电极钳口，或更换已经磨损变形的电极； \n2 矫直变形的钢筋头； \n3 先将待焊箍筋一头在固定电极板上夹紧，再与待焊箍\n筋另一头完全对准后夹紧移动电极板 ",
+      "clean_text": "4.4  箍筋闪光对焊 \n4.4.1  上述规定,一是便于施焊,二是确保结构安全。 \n4.4.2  本条强调箍筋下料长度应准确,要通过计算,并经试焊确定。 \n4.4.3  本条系总结生产实践经验,作出规定, \n4.4.4  待焊箍筋的加工质量对于整个箍筋具有十分重要作用,故作此规定。 \n4.4.5  由于二次电流存在分流现象见图  5  ,因此焊接变压器级数应适当提高; \n(a)                         (b)  \n图 5  对焊机的焊接回路与分流 \na—钢筋闪光对焊;    b—箍筋闪光对焊; \n1—电极;2—动板;3—次级软导线; 4 一次级线圈; 5—变压器; 6—钢筋;7—箍筋 \nFj —夹紧力; Fd —顶锻力;I2 —二次电流; I2h — 二次焊接电流;I2f- 二次分流电流 \n箍筋闪光对焊的异常现象、焊接缺陷及消除措施见表9。 \n表9   箍筋闪光对焊的异常现象、焊接缺陷及消除措施见表 \n异常现象和焊接缺陷 \n消 除 措 施 \n箍筋下料尺寸不准,钢筋头歪斜 \n1 箍筋下料长度必须经弯曲和对焊试验确定; \n2 φ6~10mm 钢筋必须选用性能稳定、下料误差土3mm,\n能确保钢筋端面垂直于轴线的调直切断机。 \n待焊箍筋头分离、错位 \n1 制作箍筋时将有接头的对面一边的两个90\n0 角弯成\n87 0~89\n0角,使接头处产生弹性压力Ft \n2 掌握让两钢筋头对准的技术。 \n焊接接头错位或被拉开 \n1 修整电极钳口,或更换已经磨损变形的电极; \n2 矫直变形的钢筋头; \n3 先将待焊箍筋一头在固定电极板上夹紧,再与待焊箍\n筋另一头完全对准后夹紧移动电极板 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 66,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 684,
+      "unique_chars": 229,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 21,
+      "bbox": null,
+      "raw_text": "21 \n4.5  钢 筋 电 弧 焊 \n4.5.1  半自动二氧化碳气体保护电弧焊，具有设备轻巧、操作方便、焊接速度快、熔深大、\n变形小、清渣容易、适应性强等优点，其缺点是飞溅较大。近几年来，在钢筋焊接工程中\n开始推广应用。 \n4.5.2  焊接工艺参数说明如下，施焊时参考选用。 \n1. 焊接电流 \n焊接电流与送丝速度或熔化速度以非线性关系变化，当送丝速度增加时，焊接电流也 \n随之增大。 \n2. 极性 \n    大多采用反接，即焊丝接正极。这时，电弧稳定，熔滴过渡平稳，飞溅较低，焊缝成\n形较好，熔深较大。         \n3. 电弧电压（弧长）                                         \n当弧长过长，难以使电弧潜入焊件表面；弧长过短，容易引起短路。当电弧电压过高 \n时，容易产生气孔、飞溅和咬边；电弧电压过低时，会使焊丝插入熔池，成桩状。常用电\n弧电压是：短路过渡20～22V，喷射过渡25～28V。 \n4.  焊接速度 \n中等焊接速度时熔深最大。焊接速度降低时，单位长度焊缝上熔敷金属增加，焊接速 \n度过快时，会产生咬边倾向。 \n5.  焊丝伸出长度（干伸长） \n焊丝伸出长度是指导电嘴端头到焊丝端头的距离，短路过渡时合适的焊丝伸出长度 \n是6～13mm，其他熔滴过渡形式为13～25mm。 \n6.  焊枪角度 \n在平角焊时，焊丝轴线与水平板面成45°。  \n7. 焊接接头位置 \n   在平焊、横焊位置时，可以获得良好焊缝成形，当仰焊和向上立焊时，若是喷射过渡，\n容易引起铁水流失，要注意防范。 \n8.焊丝尺寸 \n   半自动焊多用φ0.6～φ1.6mm 焊丝，自动焊多用φ1.6～φ5.0mm 焊丝。在钢筋结构制\n作与安装中，大部分为半自动焊，其焊接电流以φ1.2 ㎜焊丝为例，常用焊接电流为220A。 \n4.5.3  本条文中提出的几点要求，例如：焊接地线随意乱搭，与钢筋接触不良时，很容易",
+      "clean_text": "4.5  钢 筋 电 弧 焊 \n4.5.1  半自动二氧化碳气体保护电弧焊,具有设备轻巧、操作方便、焊接速度快、熔深大、\n变形小、清渣容易、适应性强等优点,其缺点是飞溅较大。近几年来,在钢筋焊接工程中\n开始推广应用。 \n4.5.2  焊接工艺参数说明如下,施焊时参考选用。 \n1. 焊接电流 \n焊接电流与送丝速度或熔化速度以非线性关系变化,当送丝速度增加时,焊接电流也 \n随之增大。 \n2. 极性 \n    大多采用反接,即焊丝接正极。这时,电弧稳定,熔滴过渡平稳,飞溅较低,焊缝成\n形较好,熔深较大。         \n3. 电弧电压(弧长)                                         \n当弧长过长,难以使电弧潜入焊件表面;弧长过短,容易引起短路。当电弧电压过高 \n时,容易产生气孔、飞溅和咬边;电弧电压过低时,会使焊丝插入熔池,成桩状。常用电\n弧电压是:短路过渡20~22V,喷射过渡25~28V。 \n4.  焊接速度 \n中等焊接速度时熔深最大。焊接速度降低时,单位长度焊缝上熔敷金属增加,焊接速 \n度过快时,会产生咬边倾向。 \n5.  焊丝伸出长度(干伸长) \n焊丝伸出长度是指导电嘴端头到焊丝端头的距离,短路过渡时合适的焊丝伸出长度 \n是6~13mm,其他熔滴过渡形式为13~25mm。 \n6.  焊枪角度 \n在平角焊时,焊丝轴线与水平板面成45°。  \n7. 焊接接头位置 \n   在平焊、横焊位置时,可以获得良好焊缝成形,当仰焊和向上立焊时,若是喷射过渡,\n容易引起铁水流失,要注意防范。 \n8.焊丝尺寸 \n   半自动焊多用φ0.6~φ1.6mm 焊丝,自动焊多用φ1.6~φ5.0mm 焊丝。在钢筋结构制\n作与安装中,大部分为半自动焊,其焊接电流以φ1.2 mm焊丝为例,常用焊接电流为220A。 \n4.5.3  本条文中提出的几点要求,例如:焊接地线随意乱搭,与钢筋接触不良时,很容易",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 67,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 681,
+      "unique_chars": 244,
+      "image_area_ratio": 0.0404,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 22,
+      "bbox": null,
+      "raw_text": "22 \n发生起弧现象，烧伤钢筋或局部产生淬硬组织，形成脆断的起源点。在钢筋焊接区域之外\n随意引燃电弧，同样也会产生上述缺陷。这些都是焊工容易忽视而又是十分重要的问题。 \n 4.5.4  钢筋帮条焊时，若采用双面焊，接头中应力传递对称、平衡，受力性能良好；若\n采用单面焊，则较差。因此，尽可能采用双面焊。 \n帮条长度系根据计算和试验而定，多年生产应用表明，是可靠的。 \n4.5.5  当需要时，为防止钢筋搭接焊接头在拉伸试验时，在焊缝两端钢筋开裂，引起脆断，\n在焊缝两端可稍加绕焊，但不得烧伤主筋，见图6。 \n                                       图6  钢筋搭接焊绕焊                                \n   d—钢筋直径； l-搭接长度 \n4.5.7  在电弧焊接头中，定位焊缝是接头的重要组成部分。为了保证质量，不能随便点焊，\n尤其不能在帮条或搭接端头的主筋上点焊。否则，对于HRB335、HRB400 钢筋，很容易因定\n位焊缝过小、冷却速度快而发生裂纹和产生淬硬组织，形成脆断的起源点。因此，本条文作\n了“定位焊缝与帮条或搭接端部的距离宜大于或等于20mm”的规定。 \n 在钢筋搭接焊时，焊接端钢筋应适当预弯，以保证两钢筋的轴线在一直线上，这样，\n接头受力性能良好。 \n4.5.8  根据水利水电部门的试验报告，采用以角钢作垫模的熔槽焊接头型式，专门焊接直\n径20mm 及以上的粗直径钢筋。接头间隙10～16mm，其施焊工艺基本上连续进行，中间敲\n渣一次。焊后进行加强焊及侧面焊缝的焊接，其接头质量符合要求，效果较好。角钢长80～\n100mm，并与钢筋焊牢，具有帮条作用，结合其工艺特点，定名为熔槽帮条焊。 \n 4.5.10  在采用穿孔塞焊中，当需要时，可在内测加焊一圈角焊缝，以提高接头强度，见\n图7  。 \n                                            图 7 穿孔塞焊 \n                                           1-内侧加角焊缝 ",
+      "clean_text": "发生起弧现象,烧伤钢筋或局部产生淬硬组织,形成脆断的起源点。在钢筋焊接区域之外\n随意引燃电弧,同样也会产生上述缺陷。这些都是焊工容易忽视而又是十分重要的问题。 \n 4.5.4  钢筋帮条焊时,若采用双面焊,接头中应力传递对称、平衡,受力性能良好;若\n采用单面焊,则较差。因此,尽可能采用双面焊。 \n帮条长度系根据计算和试验而定,多年生产应用表明,是可靠的。 \n4.5.5  当需要时,为防止钢筋搭接焊接头在拉伸试验时,在焊缝两端钢筋开裂,引起脆断,\n在焊缝两端可稍加绕焊,但不得烧伤主筋,见图6。 \n                                       图6  钢筋搭接焊绕焊                                \n   d—钢筋直径; l-搭接长度 \n4.5.7  在电弧焊接头中,定位焊缝是接头的重要组成部分。为了保证质量,不能随便点焊,\n尤其不能在帮条或搭接端头的主筋上点焊。否则,对于HRB335、HRB400 钢筋,很容易因定\n位焊缝过小、冷却速度快而发生裂纹和产生淬硬组织,形成脆断的起源点。因此,本条文作\n了“定位焊缝与帮条或搭接端部的距离宜大于或等于20mm”的规定。 \n 在钢筋搭接焊时,焊接端钢筋应适当预弯,以保证两钢筋的轴线在一直线上,这样,\n接头受力性能良好。 \n4.5.8  根据水利水电部门的试验报告,采用以角钢作垫模的熔槽焊接头型式,专门焊接直\n径20mm 及以上的粗直径钢筋。接头间隙10~16mm,其施焊工艺基本上连续进行,中间敲\n渣一次。焊后进行加强焊及侧面焊缝的焊接,其接头质量符合要求,效果较好。角钢长80~\n100mm,并与钢筋焊牢,具有帮条作用,结合其工艺特点,定名为熔槽帮条焊。 \n 4.5.10  在采用穿孔塞焊中,当需要时,可在内测加焊一圈角焊缝,以提高接头强度,见\n图7  。 \n                                            图 7 穿孔塞焊 \n                                           1-内侧加角焊缝 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 68,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 587,
+      "unique_chars": 208,
+      "image_area_ratio": 0.06,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 23,
+      "bbox": null,
+      "raw_text": "23 \n4.6  钢筋电渣压力焊 \n4.6.1  钢筋电渣压力焊适用于竖向钢筋，或者倾斜度在4：1 范围内钢筋的焊接；若再增\n大倾斜度，会影响熔池的维持和焊包成形。 \n4.6.2  本次规程修订，根据工程中墙体钢筋连接的需要和多个试点工程的实践，从原规程\n钢筋下限直径为14mm，延伸至12mm。由于12mm 钢筋直径较细、较软，焊接夹具夹挂后，\n钢筋容易弯曲。因此规定应采用小型焊接夹具，多做焊接工艺试验。 \n4.6.3  钢筋电渣压力焊时，可采用交流（或直流）焊接电源；焊机容量应根据现场最大直\n径钢筋选用。 \n4.6.4  本条文对焊接夹具提出一些技术要求，使其可靠、耐用。焊接夹具型号较多，应根\n据钢筋直径、现场施工条件选用。 \n4.6.5  根据调研，多数采用直接引弧法，当然，也有采用焊条芯（铁丝圈）引弧的。规定\n四周焊包凸出钢筋表面的高度应不小于4mm，或者6mm，表明钢筋周边均已熔化，以确保焊\n接接头质量。以直径28mm 钢筋为例，焊接工艺过程图解见图8，上钢筋位移s，指采用焊\n条芯引弧法。 \n图8  钢筋电渣压力焊工艺过程图解 \n1-引弧过程；2-电弧过程；3-电渣过程；4-顶压过程 \n4.6.6  表中规定的焊接参数，供参照使用，在实际生产中，应通过焊接工艺试验，优选最\n佳焊接参数。合适的焊接参数还随采用的焊剂（例如，电渣压力焊专用焊剂）、焊机（例如，\n全自动电渣压力焊焊机）、钢筋牌号而有差异。 \n4.6.7  电渣压力焊焊接缺陷及消除措施见表10。 ",
+      "clean_text": "4.6  钢筋电渣压力焊 \n4.6.1  钢筋电渣压力焊适用于竖向钢筋,或者倾斜度在4:1 范围内钢筋的焊接;若再增\n大倾斜度,会影响熔池的维持和焊包成形。 \n4.6.2  本次规程修订,根据工程中墙体钢筋连接的需要和多个试点工程的实践,从原规程\n钢筋下限直径为14mm,延伸至12mm。由于12mm 钢筋直径较细、较软,焊接夹具夹挂后,\n钢筋容易弯曲。因此规定应采用小型焊接夹具,多做焊接工艺试验。 \n4.6.3  钢筋电渣压力焊时,可采用交流(或直流)焊接电源;焊机容量应根据现场最大直\n径钢筋选用。 \n4.6.4  本条文对焊接夹具提出一些技术要求,使其可靠、耐用。焊接夹具型号较多,应根\n据钢筋直径、现场施工条件选用。 \n4.6.5  根据调研,多数采用直接引弧法,当然,也有采用焊条芯(铁丝圈)引弧的。规定\n四周焊包凸出钢筋表面的高度应不小于4mm,或者6mm,表明钢筋周边均已熔化,以确保焊\n接接头质量。以直径28mm 钢筋为例,焊接工艺过程图解见图8,上钢筋位移s,指采用焊\n条芯引弧法。 \n图8  钢筋电渣压力焊工艺过程图解 \n1-引弧过程;2-电弧过程;3-电渣过程;4-顶压过程 \n4.6.6  表中规定的焊接参数,供参照使用,在实际生产中,应通过焊接工艺试验,优选最\n佳焊接参数。合适的焊接参数还随采用的焊剂(例如,电渣压力焊专用焊剂)、焊机(例如,\n全自动电渣压力焊焊机)、钢筋牌号而有差异。 \n4.6.7  电渣压力焊焊接缺陷及消除措施见表10。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 69,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 662,
+      "unique_chars": 255,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 24,
+      "bbox": null,
+      "raw_text": "24 \n表10 电渣压力焊焊接缺陷及消除措施 \n焊接缺陷 \n消 除 措 施 \n轴线偏移 \n1.矫直钢筋端部； \n2.正确安装夹具和钢筋； \n3.避免过大的顶压力； \n4.及时修理或更换夹具。 \n弯折 \n1.矫直钢筋端部； \n2.注意安装和扶持上钢筋； \n3.避免焊后过快卸夹具； \n4.修理或者更换夹具。 \n咬边 \n1.减少焊接电流； \n2.缩短焊接时间； \n3.注意上钳口的起点和止点，确保上钢筋顶压到位。 \n未焊合 \n1.增大焊接电池； \n2.避免焊接时间过短； \n3.检修夹具，确保上钢筋下送自如； \n焊包不均 \n1.钢筋端面应平整； \n2.填装焊剂尽量均匀； \n3.延长电渣过程时间，适当增加熔化量。 \n烧伤 \n1.钢筋导电部位除净铁锈； \n2.尽量夹紧钢筋。 \n焊包下淌 \n1.彻底封堵焊剂筒的漏孔； \n2.避免焊后过快回收焊剂。 \n4.7 钢筋气压焊 \n4.7.1  气压焊用的多嘴环管加热器和加压器比较轻巧，随意移动，故可在多种焊接位置进\n行施焊。 \n4.7.2  两种焊接工艺方法，各有特点，例如，采用固态气压焊时，增加了两钢筋之间的结\n合面积，接头外形整齐；采用熔态气压焊时，简化了对钢筋端面的要求，操作简便。 \n4.7.3  液化石油气是油田开采或炼油工业中的副产品，它在常温压下呈现气态，其主要成\n分是丙烷（C3H8），占50%～80%，其余是丁烷（C4H10），还用少量丙烯（C3H6）及丁烯（C4H8），\n为碳氢化合物组成的混合物。 \n液化石油气约在0.8～1.5MPa 压力下即变成液体，便于瓶装贮存运输。 \n液化石油气与氧气混合燃烧的火焰温度为2200～2800\n0C，稍低于氧乙火焰。 \n丙烷完全燃烧的整个化学反应式是： \nC3H8＋5O2→3CO2＋4H2O＋530.38KJ/mol ",
+      "clean_text": "表10 电渣压力焊焊接缺陷及消除措施 \n焊接缺陷 \n消 除 措 施 \n轴线偏移 \n1.矫直钢筋端部; \n2.正确安装夹具和钢筋; \n3.避免过大的顶压力; \n4.及时修理或更换夹具。 \n弯折 \n1.矫直钢筋端部; \n2.注意安装和扶持上钢筋; \n3.避免焊后过快卸夹具; \n4.修理或者更换夹具。 \n咬边 \n1.减少焊接电流; \n2.缩短焊接时间; \n3.注意上钳口的起点和止点,确保上钢筋顶压到位。 \n未焊合 \n1.增大焊接电池; \n2.避免焊接时间过短; \n3.检修夹具,确保上钢筋下送自如; \n焊包不均 \n1.钢筋端面应平整; \n2.填装焊剂尽量均匀; \n3.延长电渣过程时间,适当增加熔化量。 \n烧伤 \n1.钢筋导电部位除净铁锈; \n2.尽量夹紧钢筋。 \n焊包下淌 \n1.彻底封堵焊剂筒的漏孔; \n2.避免焊后过快回收焊剂。 \n4.7 钢筋气压焊 \n4.7.1  气压焊用的多嘴环管加热器和加压器比较轻巧,随意移动,故可在多种焊接位置进\n行施焊。 \n4.7.2  两种焊接工艺方法,各有特点,例如,采用固态气压焊时,增加了两钢筋之间的结\n合面积,接头外形整齐;采用熔态气压焊时,简化了对钢筋端面的要求,操作简便。 \n4.7.3  液化石油气是油田开采或炼油工业中的副产品,它在常温压下呈现气态,其主要成\n分是丙烷(C3H8),占50%~80%,其余是丁烷(C4H10),还用少量丙烯(C3H6)及丁烯(C4H8),\n为碳氢化合物组成的混合物。 \n液化石油气约在0.8~1.5MPa 压力下即变成液体,便于瓶装贮存运输。 \n液化石油气与氧气混合燃烧的火焰温度为2200~2800\n0C,稍低于氧乙火焰。 \n丙烷完全燃烧的整个化学反应式是: \nC3H8+5O2→3CO2+4H2O+530.38KJ/mol ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 70,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 581,
+      "unique_chars": 203,
+      "image_area_ratio": 0.0193,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 25,
+      "bbox": null,
+      "raw_text": "25 \n燃烧分两个阶段，第一阶段是： \nC3H8＋1.5O2→3CO＋4H2 \n来源于氧气瓶的氧与液化石油气瓶中丙烷的有效混合而燃烧，形成焰芯；并产生中间\n产物3CO＋4H2，见图9。 \n图9  氧液化石油气火焰 \n1-喷嘴；2-焰心；3-外焰 \n第二阶段是：中间产物与火焰周围空气中供给的氧燃烧，形成外焰： \n3CO＋4H2O＋3.5O2→3CO2＋4H2O \n同样，丁烷完全燃烧的整个化学反应式是： \nC4H10＋6.5O2→4CO2＋5H2O＋687.94KJ/mol \n第一阶段燃烧是： \nC4H10＋2O2→4CO＋5H2 \n第二阶段燃烧是： \n4CO＋5H2＋4.5O2→4CO2＋5H2O \n从以上第一阶段燃烧反应式可以看出：一份丙烷需要从氧气瓶给1.5 份氧;一份丁烷需\n要2.0 份氧。所以在氧液石油气火焰调节时，若是中性焰，氧与液化石油气的比例应该是\n约1.7：1（体积比）；实际施焊时，氧的比例还要高一些。 \n4.7.4  所有焊接设备各部件应坚固耐用，气管接头不得漏气，电气线路接触良好，自动控\n制系统反应灵敏，气瓶质量符合国家有关安全监察规程的规定。使用过程中，不得违规操\n作。 \n梅花状喷嘴端面见图10。 \n图10 梅花状喷嘴端面形状 \n1-紫铜；2-黄铜；3-大孔；4-小孔 \n4.7.5  当使用钢筋常温直角切断机断料时，由于高速切断，不产生高温，不产生氧化膜，\n不用打磨，端面平滑，因而可直接焊接。焊工操作液压开关，节省辅助工，提高工效。 ",
+      "clean_text": "燃烧分两个阶段,第一阶段是: \nC3H8+1.5O2→3CO+4H2 \n来源于氧气瓶的氧与液化石油气瓶中丙烷的有效混合而燃烧,形成焰芯;并产生中间\n产物3CO+4H2,见图9。 \n图9  氧液化石油气火焰 \n1-喷嘴;2-焰心;3-外焰 \n第二阶段是:中间产物与火焰周围空气中供给的氧燃烧,形成外焰: \n3CO+4H2O+3.5O2→3CO2+4H2O \n同样,丁烷完全燃烧的整个化学反应式是: \nC4H10+6.5O2→4CO2+5H2O+687.94KJ/mol \n第一阶段燃烧是: \nC4H10+2O2→4CO+5H2 \n第二阶段燃烧是: \n4CO+5H2+4.5O2→4CO2+5H2O \n从以上第一阶段燃烧反应式可以看出:一份丙烷需要从氧气瓶给1.5 份氧;一份丁烷需\n要2.0 份氧。所以在氧液石油气火焰调节时,若是中性焰,氧与液化石油气的比例应该是\n约1.7:1(体积比);实际施焊时,氧的比例还要高一些。 \n4.7.4  所有焊接设备各部件应坚固耐用,气管接头不得漏气,电气线路接触良好,自动控\n制系统反应灵敏,气瓶质量符合国家有关安全监察规程的规定。使用过程中,不得违规操\n作。 \n梅花状喷嘴端面见图10。 \n图10 梅花状喷嘴端面形状 \n1-紫铜;2-黄铜;3-大孔;4-小孔 \n4.7.5  当使用钢筋常温直角切断机断料时,由于高速切断,不产生高温,不产生氧化膜,\n不用打磨,端面平滑,因而可直接焊接。焊工操作液压开关,节省辅助工,提高工效。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 71,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 703,
+      "unique_chars": 223,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 26,
+      "bbox": null,
+      "raw_text": "26 \n当两钢筋直径不同时，应适当调整焊接工艺参数。 \n4.7.7  强调在钢筋端面缝隙完全密合之前，如果发生灭火中断现象时，为了保证焊接质量，\n必须将钢筋取下，重新打磨、安装，然后点燃火焰进行焊接操作。 \n4.7.8  气压焊接缺陷及消除措施见表11 \n表11 气压焊焊接缺陷及消除措施 \n焊接缺陷 \n产生原因 \n消除措施 \n轴线偏移（偏心） \n1.焊接夹具变形，两夹头不同心，或\n夹具刚度不够； \n2.两钢筋安装不正； \n3.钢筋接合端面倾斜； \n4.钢筋未夹紧进行焊接 \n1.检查夹具，及时修理或更换； \n2.重新安装夹紧； \n3.切平钢筋端面； \n4.夹紧钢筋再焊 \n弯   折 \n1.焊接夹具变形，两夹头不同心； \n2.平焊时，钢筋自由端过长； \n3.焊接夹具拆卸过早 \n1.检验夹具，及时修理或更换； \n2.缩短钢筋自由端长度； \n3.熄火后半分钟再拆夹具 \n镦粗直径不够 \n1.焊接夹具动夹头有效行程不够； \n2.顶压油缸有效行程不够； \n3.加热温度不够； \n4.压力不够 \n1.检查夹具和顶压油缸，及时更\n换； \n2.采用适宜的加热温度及压力 \n镦粗长度不够 \n1.加热幅度不够宽； \n2.顶压力过大过急 \n1.增大加热幅度； \n2.加压时应平稳 \n钢筋表面严重烧伤 \n1.火焰功率过大； \n2.加热时间过长； \n3.加热器摆动不匀 \n  调整加热火焰，正确掌握操作方\n法 \n未焊合 \n1.加热温度不够或热量分布不均； \n2.顶压力过小； \n3.接合端面不洁； \n4.端面氧化； \n5.中途灭火或火焰不当 \n  合理选择焊接参数，正确掌握操\n作方法 \n4.8  预埋件钢筋埋弧压力焊 \n4.8.1  本条文对埋弧压力焊的设备作出一些规定，要求可靠、耐用。 \n4.8.2  埋弧压力焊工艺的技术关键，在于正确掌握焊接的各个过程，本条文对此作了规定。\n4.8.3  当采用500 型焊接变压器时，焊接参数见表12，可改善接头成形，使四周焊包更加均\n匀。 ",
+      "clean_text": "当两钢筋直径不同时,应适当调整焊接工艺参数。 \n4.7.7  强调在钢筋端面缝隙完全密合之前,如果发生灭火中断现象时,为了保证焊接质量,\n必须将钢筋取下,重新打磨、安装,然后点燃火焰进行焊接操作。 \n4.7.8  气压焊接缺陷及消除措施见表11 \n表11 气压焊焊接缺陷及消除措施 \n焊接缺陷 \n产生原因 \n消除措施 \n轴线偏移(偏心) \n1.焊接夹具变形,两夹头不同心,或\n夹具刚度不够; \n2.两钢筋安装不正; \n3.钢筋接合端面倾斜; \n4.钢筋未夹紧进行焊接 \n1.检查夹具,及时修理或更换; \n2.重新安装夹紧; \n3.切平钢筋端面; \n4.夹紧钢筋再焊 \n弯   折 \n1.焊接夹具变形,两夹头不同心; \n2.平焊时,钢筋自由端过长; \n3.焊接夹具拆卸过早 \n1.检验夹具,及时修理或更换; \n2.缩短钢筋自由端长度; \n3.熄火后半分钟再拆夹具 \n镦粗直径不够 \n1.焊接夹具动夹头有效行程不够; \n2.顶压油缸有效行程不够; \n3.加热温度不够; \n4.压力不够 \n1.检查夹具和顶压油缸,及时更\n换; \n2.采用适宜的加热温度及压力 \n镦粗长度不够 \n1.加热幅度不够宽; \n2.顶压力过大过急 \n1.增大加热幅度; \n2.加压时应平稳 \n钢筋表面严重烧伤 \n1.火焰功率过大; \n2.加热时间过长; \n3.加热器摆动不匀 \n  调整加热火焰,正确掌握操作方\n法 \n未焊合 \n1.加热温度不够或热量分布不均; \n2.顶压力过小; \n3.接合端面不洁; \n4.端面氧化; \n5.中途灭火或火焰不当 \n  合理选择焊接参数,正确掌握操\n作方法 \n4.8  预埋件钢筋埋弧压力焊 \n4.8.1  本条文对埋弧压力焊的设备作出一些规定,要求可靠、耐用。 \n4.8.2  埋弧压力焊工艺的技术关键,在于正确掌握焊接的各个过程,本条文对此作了规定。\n4.8.3  当采用500 型焊接变压器时,焊接参数见表12,可改善接头成形,使四周焊包更加均\n匀。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 72,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 692,
+      "unique_chars": 164,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 27,
+      "bbox": null,
+      "raw_text": "27 \n表12  埋弧压力焊焊接参数 \n钢筋牌号 \n钢筋直径 \n（mm） \n引弧提升高度 \n(mm) \n电弧电压 \n(V) \n焊接电流 \n(A) \n焊接通电时间 \n(s) \n6 \n2.5 \n30～35 \n400～450 \n2 \n8 \n2.5 \n30～35 \n500～600 \n3 \n10 \n2.5 \n30～35 \n500～650 \n5 \n12 \n3.0 \n30～35 \n500～650 \n8 \n14 \n3.5 \n30～35 \n500～650 \n15 \n16 \n3.5 \n30～40 \n500～650 \n22 \n18 \n3.5 \n30～40 \n500～650 \n30 \n20 \n3.5 \n30～40 \n500～650 \n33 \nHPB300 \nHRB335 \nHRBF335 \nHRB400 \nHRBF400 \n22 \n4.0 \n30～40 \n500～650 \n36 \n    有的施工单位已有1000 型焊接变压器，可采用大电流、短时间的强参数焊接法，以提\n高劳动生产率。例如：焊接φ10mm 钢筋时，采用焊接电流550A～650A，焊接通电时间4s；\n焊接φ16mm 钢筋时，650A～800A，11s，焊接φ25mm 钢筋时，650A～800A，23s。 \n4.8.5  预埋件钢筋埋弧压力焊焊接缺陷及消除措施见表13。 \n                            表13 预埋件钢筋埋弧压力焊焊接缺陷及消除措施 \n焊接缺陷 \n                    消  除 措 施 \n钢筋咬边 \n1.减小焊接电流或缩短焊接时间； \n2.增大压力量 \n气    孔 \n1.烘焙焊剂； \n2.清除钢板和钢筋上的铁锈、油污； \n夹    渣 \n1.清除焊剂中熔渣等杂物； \n2.避免过早切断焊接电流； \n3.加快顶压速度 \n未 焊 合 \n1.增大焊接电流，增加焊接通电时间； \n2.适当加大压力 \n焊包不均匀 \n7. 保证焊接地线的接触良好； \n8. 使焊接处对称导电 \n钢板焊穿 \n1.减小焊接电流或减少焊接通电时间； \n2.避免钢板局部悬空 \n钢筋淬硬脆断 \n1.减小焊接电流，延长焊接时间； \n2.检查钢筋化学成分 \n钢板凹陷 \n1.减小焊接电流、延长焊接时间； \n2.减小顶压力，减小压入量 ",
+      "clean_text": "表12  埋弧压力焊焊接参数 \n钢筋牌号 \n钢筋直径 \n(mm) \n引弧提升高度 \n(mm) \n电弧电压 \n(V) \n焊接电流 \n(A) \n焊接通电时间 \n(s) \n6 \n2.5 30~35\n400~450 \n2 \n8 \n2.5 30~35\n500~600 \n3 \n10 \n2.5 30~35\n500~650 \n5 \n12 \n3.0 30~35\n500~650 \n8 \n14 \n3.5 30~35\n500~650 \n15 \n16 \n3.5 30~40\n500~650 \n22 \n18 \n3.5 30~40\n500~650 \n30 \n20 \n3.5 30~40\n500~650 \n33 \nHPB300 \nHRB335 \nHRBF335 \nHRB400 \nHRBF400 \n22 \n4.0 30~40\n500~650 \n36 \n    有的施工单位已有1000 型焊接变压器,可采用大电流、短时间的强参数焊接法,以提\n高劳动生产率。例如:焊接φ10mm 钢筋时,采用焊接电流550A~650A,焊接通电时间4s;\n焊接φ16mm 钢筋时,650A~800A,11s,焊接φ25mm 钢筋时,650A~800A,23s。 \n4.8.5  预埋件钢筋埋弧压力焊焊接缺陷及消除措施见表13。 \n                            表13 预埋件钢筋埋弧压力焊焊接缺陷及消除措施 \n焊接缺陷 \n                    消  除 措 施 \n钢筋咬边 \n1.减小焊接电流或缩短焊接时间; \n2.增大压力量 \n气    孔 \n1.烘焙焊剂; \n2.清除钢板和钢筋上的铁锈、油污; \n夹    渣 \n1.清除焊剂中熔渣等杂物; \n2.避免过早切断焊接电流; \n3.加快顶压速度 \n未 焊 合 \n1.增大焊接电流,增加焊接通电时间; \n2.适当加大压力 \n焊包不均匀 \n7. 保证焊接地线的接触良好; \n8. 使焊接处对称导电 \n钢板焊穿 \n1.减小焊接电流或减少焊接通电时间; \n2.避免钢板局部悬空 \n钢筋淬硬脆断 \n1.减小焊接电流,延长焊接时间; \n2.检查钢筋化学成分 \n钢板凹陷 \n1.减小焊接电流、延长焊接时间; \n2.减小顶压力,减小压入量 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 73,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 404,
+      "unique_chars": 173,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 28,
+      "bbox": null,
+      "raw_text": "28 \n4.9  预埋件钢筋埋弧螺柱焊 \n4.9.1  预埋件钢筋埋弧螺柱焊的特点，是强电流、短时间，它主要依靠埋弧螺柱焊机和焊\n枪来实施。 \n4.9.2  埋弧螺柱焊机一般采用晶闸管整流器供电，为了使焊接过程稳定，要求电源为直流、\n下降特性，钢筋接电源的负极（正接极性）；负载持续率一般为3%～10%，空载电压在70～\n100V 之间，电源最大焊接电流可达3000A。焊接通电时间为100～2000ms。 \n4.9.3  焊枪控制着“开-接通电源”，是进行焊接操作的重要部件。钢筋伸出量和提升量均\n在焊枪调节。在生产中。如果出现不稳定现象，应检查焊枪调节件是否牢固，运动件是否\n灵活。 \n4.9.4   焊接参数说明如下： \n1 焊接参数具体数值可根据焊机使用说明书提供的参数，经试焊后修正确定。 \n     2 确保引弧成功是焊接操作中的关键，要注意做好各项准备工作。焊接参数中焊接电\n流和焊接通电时间由焊机精确控制，如出现不稳定情况，由焊机供应厂派人检修；或者由\n经培训的维修人员维修。 ",
+      "clean_text": "4.9  预埋件钢筋埋弧螺柱焊 \n4.9.1  预埋件钢筋埋弧螺柱焊的特点,是强电流、短时间,它主要依靠埋弧螺柱焊机和焊\n枪来实施。 \n4.9.2  埋弧螺柱焊机一般采用晶闸管整流器供电,为了使焊接过程稳定,要求电源为直流、\n下降特性,钢筋接电源的负极(正接极性);负载持续率一般为3%~10%,空载电压在70~\n100V 之间,电源最大焊接电流可达3000A。焊接通电时间为100~2000ms。 \n4.9.3  焊枪控制着“开-接通电源”,是进行焊接操作的重要部件。钢筋伸出量和提升量均\n在焊枪调节。在生产中。如果出现不稳定现象,应检查焊枪调节件是否牢固,运动件是否\n灵活。 \n4.9.4   焊接参数说明如下: \n1 焊接参数具体数值可根据焊机使用说明书提供的参数,经试焊后修正确定。 \n     2 确保引弧成功是焊接操作中的关键,要注意做好各项准备工作。焊接参数中焊接电\n流和焊接通电时间由焊机精确控制,如出现不稳定情况,由焊机供应厂派人检修;或者由\n经培训的维修人员维修。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 74,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 782,
+      "unique_chars": 262,
+      "image_area_ratio": 0.0279,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 29,
+      "bbox": null,
+      "raw_text": "29 \n5  质量检验与验收 \n5.1   一 般 规 定 \n5.1.1  主控项目、一般项目的验收规定见现行国家标准《建筑工程施工质量验收统一标准》\nGB50300、《混凝土结构工程质量验收规范》GB50204 的有关规定。本条文强调焊接接头和\n焊接制品应按检验批进行质量检验与验收，且划分为主控项目和一般项目两类；同时，规\n定质量检验的内容，包括外观检查和力学性能检验两部分。 \n5.1.2  本次修订，增加箍筋闪光对焊接头和预埋件钢筋T 形接头的连接方式和接头力学性\n能检验为主控项目。 \n5.1.5  本条文规定了纵向受力钢筋焊接接头外观质量检查结果的合格点率要求，非纵向受\n力钢筋焊接外观质量见各节要求。 \n5.1.6  在钢筋焊接生产中，焊工对自己所焊接头的质量，心中是比较有数的，因此这里特\n别强调焊工的自检。焊工自检主要是在焊接过程中，通过眼睛观察和手的感觉来完成。允\n许焊工主动剔出不合格的接头，并切除重焊。质量检查员的检验，是在焊工认为合格的产\n品中进行检查，这样有利于提高焊工的责任心和自觉性。 \n5.1.7   本条文的规定十分重要，应认真实施。 \n5.1.8  在试验报告中，增加列入钢筋生产厂家和钢筋批号。 \n5.1.9  当拉伸试验结果，3 根试件全部断于钢筋母材，当然是最好的；但是考虑施工现场\n可能出现的种种不利因素，例如，钢筋直径较粗、合金无素含量较高、强度高等等，故要\n求至少有2 个试件断于钢筋母材，并呈延性断裂。 \n签于上述情况，复验结果，6 个试件中若有1～2 个试件脆断，其抗拉强度大于等于钢\n筋母材抗拉强度标准值，应评定复验合格。 \n    从结构抗震性能来考虑，希望并要求，在外力作用下，构件中钢筋（包括焊接接头）\n呈延性断裂，而不脆性断裂，故本条文作上述规定。 \n钢筋电弧焊接头拉伸试验断于焊缝示意见图11。 \n                     图11 钢筋电弧焊接头拉伸试验断于焊缝示意图 \n    本次修订，取消了原规程中关于抗拉强度的1.1 倍的提法和规定，克服某些误解，使\n条文规定更加严密，便于实施。 ",
+      "clean_text": "5  质量检验与验收 \n5.1   一 般 规 定 \n5.1.1  主控项目、一般项目的验收规定见现行国家标准《建筑工程施工质量验收统一标准》\nGB50300、《混凝土结构工程质量验收规范》GB50204 的有关规定。本条文强调焊接接头和\n焊接制品应按检验批进行质量检验与验收,且划分为主控项目和一般项目两类;同时,规\n定质量检验的内容,包括外观检查和力学性能检验两部分。 \n5.1.2  本次修订,增加箍筋闪光对焊接头和预埋件钢筋T 形接头的连接方式和接头力学性\n能检验为主控项目。 \n5.1.5  本条文规定了纵向受力钢筋焊接接头外观质量检查结果的合格点率要求,非纵向受\n力钢筋焊接外观质量见各节要求。 \n5.1.6  在钢筋焊接生产中,焊工对自己所焊接头的质量,心中是比较有数的,因此这里特\n别强调焊工的自检。焊工自检主要是在焊接过程中,通过眼睛观察和手的感觉来完成。允\n许焊工主动剔出不合格的接头,并切除重焊。质量检查员的检验,是在焊工认为合格的产\n品中进行检查,这样有利于提高焊工的责任心和自觉性。 \n5.1.7   本条文的规定十分重要,应认真实施。 \n5.1.8  在试验报告中,增加列入钢筋生产厂家和钢筋批号。 \n5.1.9  当拉伸试验结果,3 根试件全部断于钢筋母材,当然是最好的;但是考虑施工现场\n可能出现的种种不利因素,例如,钢筋直径较粗、合金无素含量较高、强度高等等,故要\n求至少有2 个试件断于钢筋母材,并呈延性断裂。 \n签于上述情况,复验结果,6 个试件中若有1~2 个试件脆断,其抗拉强度大于等于钢\n筋母材抗拉强度标准值,应评定复验合格。 \n    从结构抗震性能来考虑,希望并要求,在外力作用下,构件中钢筋(包括焊接接头)\n呈延性断裂,而不脆性断裂,故本条文作上述规定。 \n钢筋电弧焊接头拉伸试验断于焊缝示意见图11。 \n                     图11 钢筋电弧焊接头拉伸试验断于焊缝示意图 \n    本次修订,取消了原规程中关于抗拉强度的1.1 倍的提法和规定,克服某些误解,使\n条文规定更加严密,便于实施。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 75,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 474,
+      "unique_chars": 200,
+      "image_area_ratio": 0.1045,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 30,
+      "bbox": null,
+      "raw_text": "30 \n总体上看，修订后的条文规定，其对焊接接头的质量要求，比原来有所提高。 \n    本条文为强制性条文，应严格执行。 \n5.1.10  弯曲试验可在万能试验机、手动或电动液压弯曲试验器上进行；根据焊接接头实\n际情况，可将试件受压面金属主刺、镦粗部分消除、或保留。 \n本条文为强制性条文，必须严格执行。 \n5.2  钢筋焊接骨架和焊接网 \n5.2.1  本条文规定了焊接骨架和焊屠网质量检验与验收时的批量、每批抽取试件数、模拟\n焊接试验网片、剪切试件和拉伸试件的尺寸等，十分重要。 \n5.2.4  抗剪试验夹具见图12；该图系摘自国家标准《钢筋凝土用钢筋焊接网》GB/T \n1499.3-2002。 \n(a)                         (b)                           (c) \n图12 焊点抗剪试验夹具示意图 \n5.3 钢筋闪光对焊接头 \n5.3.1  闪光对焊是一种高生产率的焊接方法，每个班每一焊工所焊接的接头数量都超过\n100 个，甚至超过200 个，故每批的接头数量为300 个。如果同一台班的焊接接头数量较\n少，而又连续生产时，可以累计计算。一周内不足300 个，亦按一批计算；超过300 个时，\n按两批计算。 \n5.3.2  接头处的弯折对接头性能带来不利影响。一个弯折的闪光对焊接头，在承受外力后，",
+      "clean_text": "总体上看,修订后的条文规定,其对焊接接头的质量要求,比原来有所提高。 \n    本条文为强制性条文,应严格执行。 \n5.1.10  弯曲试验可在万能试验机、手动或电动液压弯曲试验器上进行;根据焊接接头实\n际情况,可将试件受压面金属主刺、镦粗部分消除、或保留。 \n本条文为强制性条文,必须严格执行。 \n5.2  钢筋焊接骨架和焊接网 \n5.2.1  本条文规定了焊接骨架和焊屠网质量检验与验收时的批量、每批抽取试件数、模拟\n焊接试验网片、剪切试件和拉伸试件的尺寸等,十分重要。 \n5.2.4  抗剪试验夹具见图12;该图系摘自国家标准《钢筋凝土用钢筋焊接网》GB/T \n1499.3-2002。 \n(a)                         (b)                           (c) \n图12 焊点抗剪试验夹具示意图 \n5.3 钢筋闪光对焊接头 \n5.3.1  闪光对焊是一种高生产率的焊接方法,每个班每一焊工所焊接的接头数量都超过\n100 个,甚至超过200 个,故每批的接头数量为300 个。如果同一台班的焊接接头数量较\n少,而又连续生产时,可以累计计算。一周内不足300 个,亦按一批计算;超过300 个时,\n按两批计算。 \n5.3.2  接头处的弯折对接头性能带来不利影响。一个弯折的闪光对焊接头,在承受外力后,",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 76,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 684,
+      "unique_chars": 215,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 31,
+      "bbox": null,
+      "raw_text": "31 \n在焊缝区必然产生应力分布不均，在一侧，提前达到屈服，甚至产生裂纹，故规定为≤3。 \n5.4  箍筋闪光对焊接头 \n5.4.1  箍筋闪光对焊接头的检验说明如下： \n 1 焊工及焊工之间在生产过程中，必须自检、互检，剔出有问题的对焊箍筋； \n2 施工、监理单位质量检查人员，应按本规程规定进行箍筋闪光对焊接头外观检查和接头\n力学性能检验，对合格的箍筋闪光对焊接头进行验收。 \n5.4.2  箍筋闪光对焊接头所在边顺直度，以对焊箍筋两角点为起点和终点，拉直线或用钢\n板直尺检查，其任意方向的凹凸不得大于5mm。 \n当任一项目合格率小于90%时，应对该批对焊箍筋的这一项目进行全部复验，并剔出\n不合格品，采取返工或焊补措施后，可提交二次验收。 \n5.5  钢 筋 电 弧 焊 接 头 \n5.5.2  本条文规定了钢筋电弧焊接头外观检查的质量要求。裂纹是不允许的；咬过深度、\n气孔、夹渣列表表示，其中，焊缝宽度，只允许有正偏差，以确保接头强度。 \n焊缝余高规定为2mm～4mm，这就是，应该有一些余高，但不允许有过大的焊缝余高。 \n5.6  钢筋电渣压力焊接头 \n5.6.1  钢筋电渣压力焊接头应进行外观质量检查和力学性能检验，以300 个同牌号钢筋焊\n接接头作为一批。不足300 个时，仍作为一批。 \n5.6.2  本条文提出了钢筋电渣压力焊接头外观检查时的质量要求，应认真执行。规定四周\n焊包凸出钢筋表面的高度，当钢筋直径小于等于25mm 时，不小于4mm；当钢筋直径大于等\n于28mm 时，不小于6mm，这表明，上下钢筋四周已经熔合。 \n5.8 \n钢筋气压焊接头 \n5.7.1   明确规定以300 个同牌号钢筋接头作为一批。 \n5.7.2   本条文规定对钢筋熔态气压焊接头的镦粗直径与固态气压焊接头相比，稍有不同。",
+      "clean_text": "在焊缝区必然产生应力分布不均,在一侧,提前达到屈服,甚至产生裂纹,故规定为≤3。 \n5.4  箍筋闪光对焊接头 \n5.4.1  箍筋闪光对焊接头的检验说明如下: \n 1 焊工及焊工之间在生产过程中,必须自检、互检,剔出有问题的对焊箍筋; \n2 施工、监理单位质量检查人员,应按本规程规定进行箍筋闪光对焊接头外观检查和接头\n力学性能检验,对合格的箍筋闪光对焊接头进行验收。 \n5.4.2  箍筋闪光对焊接头所在边顺直度,以对焊箍筋两角点为起点和终点,拉直线或用钢\n板直尺检查,其任意方向的凹凸不得大于5mm。 \n当任一项目合格率小于90%时,应对该批对焊箍筋的这一项目进行全部复验,并剔出\n不合格品,采取返工或焊补措施后,可提交二次验收。 \n5.5  钢 筋 电 弧 焊 接 头 \n5.5.2  本条文规定了钢筋电弧焊接头外观检查的质量要求。裂纹是不允许的;咬过深度、\n气孔、夹渣列表表示,其中,焊缝宽度,只允许有正偏差,以确保接头强度。 \n焊缝余高规定为2mm~4mm,这就是,应该有一些余高,但不允许有过大的焊缝余高。 \n5.6  钢筋电渣压力焊接头 \n5.6.1  钢筋电渣压力焊接头应进行外观质量检查和力学性能检验,以300 个同牌号钢筋焊\n接接头作为一批。不足300 个时,仍作为一批。 \n5.6.2  本条文提出了钢筋电渣压力焊接头外观检查时的质量要求,应认真执行。规定四周\n焊包凸出钢筋表面的高度,当钢筋直径小于等于25mm 时,不小于4mm;当钢筋直径大于等\n于28mm 时,不小于6mm,这表明,上下钢筋四周已经熔合。 \n5.8 钢筋气压焊接头\n5.7.1   明确规定以300 个同牌号钢筋接头作为一批。 \n5.7.2   本条文规定对钢筋熔态气压焊接头的镦粗直径与固态气压焊接头相比,稍有不同。",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 77,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 381,
+      "unique_chars": 180,
+      "image_area_ratio": 0.0884,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 32,
+      "bbox": null,
+      "raw_text": "32 \n接头轴线偏移加热矫正示意图见图13。 \n图13  接头轴线偏移加热矫正示意图 \n（a）第一次加热扳移；（b）第2 次加热扳正；（c）已矫正 \n粗箭线为火焰加热方向；细箭线为用力扳移方向 \n5.8  预埋件钢筋T 形接头 \n5.8.1  预埋件不仅起着预制构件之间的联系作用，还借助它传递应力。焊点是否牢固可靠，\n对于结构物的安全度将产生影响。本条文对外观检查的抽查数量作了具体规定。 \n5.8.2  预埋件钢筋T 形接头拉伸试验时，应采用专用夹具。 \n5.8.4  考虑到预埋件的实际情况，允许将外观不合格接头经焊补后，提交二次验收。 \n5.8.5  接头的强度要求和扳弯试验说明如下： \n1 国家标准GB 1499.1 和GB 1499.2 中钢筋牌号、强度等已调整，因此对预埋件钢筋T\n形接头拉伸试验结果也作相应调整。 \n2 在预埋件生产中，有的单位将钢筋扳弯30°后，观察接头区是否出现裂纹，作为企\n业对T 形接头质量检验的一种自检方法，供参考。 ",
+      "clean_text": "接头轴线偏移加热矫正示意图见图13。 \n图13  接头轴线偏移加热矫正示意图 \n(a)第一次加热扳移;(b)第2 次加热扳正;(c)已矫正 \n粗箭线为火焰加热方向;细箭线为用力扳移方向 \n5.8  预埋件钢筋T 形接头 \n5.8.1  预埋件不仅起着预制构件之间的联系作用,还借助它传递应力。焊点是否牢固可靠,\n对于结构物的安全度将产生影响。本条文对外观检查的抽查数量作了具体规定。 \n5.8.2  预埋件钢筋T 形接头拉伸试验时,应采用专用夹具。 \n5.8.4  考虑到预埋件的实际情况,允许将外观不合格接头经焊补后,提交二次验收。 \n5.8.5  接头的强度要求和扳弯试验说明如下: \n1 国家标准GB 1499.1 和GB 1499.2 中钢筋牌号、强度等已调整,因此对预埋件钢筋T\n形接头拉伸试验结果也作相应调整。 \n2 在预埋件生产中,有的单位将钢筋扳弯30°后,观察接头区是否出现裂纹,作为企\n业对T 形接头质量检验的一种自检方法,供参考。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 78,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 847,
+      "unique_chars": 268,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 33,
+      "bbox": null,
+      "raw_text": "33 \n6  焊 工 考 试 \n6.0.1  钢筋焊接质量直接关系到整个工程的质量，而焊接质量在很大程度上又决定于焊\n工的操作技能。因此，培训和考试焊工十分必要，亦为正确指派工作提供依据。 \n     焊工考试可以根据工程需要，在焊工进行培训的基础上来进行。 \n6.0.2  明确规定焊工考试应由经市或市级以上建设行政主管部门审查批准的单位负责进\n行；目的是提高培训质量，完善考试发证制度。 \n6.0.3  明确经理论知识考试合格的焊工才能参加操作技能考试。 \n6.0.4  本条文中规定了理论知识考试的范围，考试单位应根据焊工申报参加的焊接方法，\n对应出题。 \n6.0.5  本条文强调焊工考试用和材料必须是符合国家现行标准的合格材料，否则考试会\n失去意义。考试用的设备，应根据各单位的具体情况确定。所有材料，焊接设备，考试场\n地均由考试单位负责提供。 \n6.0.6  在焊工操作技能考试中，表6.0.6 所列各种焊接方法中规定的钢筋牌号及其直径，\n仅提供了一个大概范围，各单位可视具体情况而定。一般来说，钢筋牌号高、直径大的钢\n筋进行闪光对焊、电弧焊、电渣压力焊、气压焊考试合格者，焊接牌号低、直径小的钢筋，\n就基本没有什么问题；但是直径太小的，也不易焊。 \n     焊工操作技能考试的评定标准与原规程比较修改如下： \n1. 增加了冷轧带肋钢筋、HPB300钢筋电阻点焊试件的考试和评定标准，增加了HRB500\n钢筋各种焊接方法的考试，增加了细晶粒钢筋焊接考试；增加了预埋件钢筋埋弧\n螺柱焊的考试项目 。 \n2. 钢筋焊接考试评定标准略高于质量验收标准。这系基于以下两点考虑：（1）焊工\n考试时，客观条件比较优越；（2）在考试时能达到高标准质量要求，那么在生产\n实际中就会达到质量验收标准的要求，目的是把好焊工考试关，提高焊工操作技\n能。 \n6.0.7  本条文规定的目的是，给临场失误的焊工多一次考试机会。9 \n6.0.8  持有合格证的焊工若在焊接生产中三个月内出现二批不合格品时，表明该焊工操\n作 技能 有问题；为了确保工程质量，取消其合格资格，是必要的。 \n6.0.9  本条文规定需要进行复试的二种情况，其作用是，经常掌握焊工的操作技能和水\n平。 ",
+      "clean_text": "6  焊 工 考 试 \n6.0.1  钢筋焊接质量直接关系到整个工程的质量,而焊接质量在很大程度上又决定于焊\n工的操作技能。因此,培训和考试焊工十分必要,亦为正确指派工作提供依据。 \n     焊工考试可以根据工程需要,在焊工进行培训的基础上来进行。 \n6.0.2  明确规定焊工考试应由经市或市级以上建设行政主管部门审查批准的单位负责进\n行;目的是提高培训质量,完善考试发证制度。 \n6.0.3  明确经理论知识考试合格的焊工才能参加操作技能考试。 \n6.0.4  本条文中规定了理论知识考试的范围,考试单位应根据焊工申报参加的焊接方法,\n对应出题。 \n6.0.5  本条文强调焊工考试用和材料必须是符合国家现行标准的合格材料,否则考试会\n失去意义。考试用的设备,应根据各单位的具体情况确定。所有材料,焊接设备,考试场\n地均由考试单位负责提供。 \n6.0.6  在焊工操作技能考试中,表6.0.6 所列各种焊接方法中规定的钢筋牌号及其直径,\n仅提供了一个大概范围,各单位可视具体情况而定。一般来说,钢筋牌号高、直径大的钢\n筋进行闪光对焊、电弧焊、电渣压力焊、气压焊考试合格者,焊接牌号低、直径小的钢筋,\n就基本没有什么问题;但是直径太小的,也不易焊。 \n     焊工操作技能考试的评定标准与原规程比较修改如下: \n1. 增加了冷轧带肋钢筋、HPB300钢筋电阻点焊试件的考试和评定标准,增加了HRB500\n钢筋各种焊接方法的考试,增加了细晶粒钢筋焊接考试;增加了预埋件钢筋埋弧\n螺柱焊的考试项目 。 \n2. 钢筋焊接考试评定标准略高于质量验收标准。这系基于以下两点考虑:(1)焊工\n考试时,客观条件比较优越;(2)在考试时能达到高标准质量要求,那么在生产\n实际中就会达到质量验收标准的要求,目的是把好焊工考试关,提高焊工操作技\n能。 \n6.0.7  本条文规定的目的是,给临场失误的焊工多一次考试机会。9 \n6.0.8  持有合格证的焊工若在焊接生产中三个月内出现二批不合格品时,表明该焊工操\n作 技能 有问题;为了确保工程质量,取消其合格资格,是必要的。 \n6.0.9  本条文规定需要进行复试的二种情况,其作用是,经常掌握焊工的操作技能和水\n平。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 79,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 625,
+      "unique_chars": 282,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 34,
+      "bbox": null,
+      "raw_text": "34 \n6.0.10 “钢筋焊工考试结果登记表”式样见表。 \n6.0.11  制订本条文目的是通过抽查验证，使焊工考试制度得到更好贯彻执行，克服有证\n无证一个样弊端，在施工中提高焊接质量。 \n7  焊 接 安 全 \n7.0.1  安全管理人员应负责核查焊接作业人员所要求的资格；将焊接可能引起的安全事故\n告知操作人员。建立必要的安全措施、操作规则和预防措施。保证使用合格的设备；保证\n各类防护用品的合理使用；在现场配置防火、灭火设备，指派火灾警戒人员。 \n7.0.3   焊接作业场会产生烟尘、气体、弧光、火花、电击、热、辐射及噪声，故应设警\n告标志。 \n7.0.4  特殊环境指：室外的雨雪中；温度、湿度、气压超出正常范围或具有腐蚀、爆炸危\n险的环境。 \n7.0.5  易燃物品指：有机灰尘、木材、木屑、棉纱棉丝、干垫干草、各种石油产品、油漆、\n可燃保温材料等。 \n7.0.6  焊机的熔断器和漏电保护开关的容量，焊机电源线规格，焊机保护接地线规格，必\n须按焊接设备使用说明书要求配置和安装。万一有人触电，要迅速切断电源，并及时抢救。 \n7.0.7  本条文强调：①管线、电缆应完好；②连接牢固；③管线、电缆不得挪作他用。 \n7.0.8  封闭空间指桩、坑、箱体内等，这时通风条件恶劣，专人监护以防发生意外事故。 \n7.0.9  本条规定十分重要，由上方坠落火星引发火灾事故，时有发生，应吸取教训。 \n7.1.10 关于气瓶应用说明如下： \n1.用于氧气的气瓶、设备、管线或仪器严禁用于其他气体。 \n2.有缺陷的气瓶或瓶阀应做标识，送专业部门修理，经检验合格后方可重新使用。 ",
+      "clean_text": "6.0.10 “钢筋焊工考试结果登记表”式样见表。 \n6.0.11  制订本条文目的是通过抽查验证,使焊工考试制度得到更好贯彻执行,克服有证\n无证一个样弊端,在施工中提高焊接质量。 \n7  焊 接 安 全 \n7.0.1  安全管理人员应负责核查焊接作业人员所要求的资格;将焊接可能引起的安全事故\n告知操作人员。建立必要的安全措施、操作规则和预防措施。保证使用合格的设备;保证\n各类防护用品的合理使用;在现场配置防火、灭火设备,指派火灾警戒人员。 \n7.0.3   焊接作业场会产生烟尘、气体、弧光、火花、电击、热、辐射及噪声,故应设警\n告标志。 \n7.0.4  特殊环境指:室外的雨雪中;温度、湿度、气压超出正常范围或具有腐蚀、爆炸危\n险的环境。 \n7.0.5  易燃物品指:有机灰尘、木材、木屑、棉纱棉丝、干垫干草、各种石油产品、油漆、\n可燃保温材料等。 \n7.0.6  焊机的熔断器和漏电保护开关的容量,焊机电源线规格,焊机保护接地线规格,必\n须按焊接设备使用说明书要求配置和安装。万一有人触电,要迅速切断电源,并及时抢救。 \n7.0.7  本条文强调:1管线、电缆应完好;2连接牢固;3管线、电缆不得挪作他用。 \n7.0.8  封闭空间指桩、坑、箱体内等,这时通风条件恶劣,专人监护以防发生意外事故。 \n7.0.9  本条规定十分重要,由上方坠落火星引发火灾事故,时有发生,应吸取教训。 \n7.1.10 关于气瓶应用说明如下: \n1.用于氧气的气瓶、设备、管线或仪器严禁用于其他气体。 \n2.有缺陷的气瓶或瓶阀应做标识,送专业部门修理,经检验合格后方可重新使用。 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 117,
+      "double_spread": false,
+      "book_page": 1,
+      "clause_nos": []
+    },
+    {
+      "page": 2,
+      "role": "cover",
+      "part": "",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 129,
+      "double_spread": false,
+      "book_page": 2,
+      "clause_nos": []
+    },
+    {
+      "page": 3,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 964,
+      "double_spread": false,
+      "book_page": 3,
+      "clause_nos": []
+    },
+    {
+      "page": 4,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 237,
+      "double_spread": false,
+      "book_page": 4,
+      "clause_nos": []
+    },
+    {
+      "page": 5,
+      "role": "toc",
+      "part": "",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1804,
+      "double_spread": false,
+      "book_page": 5,
+      "clause_nos": []
+    },
+    {
+      "page": 6,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1141,
+      "double_spread": false,
+      "book_page": 6,
+      "clause_nos": []
+    },
+    {
+      "page": 7,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 360,
+      "double_spread": false,
+      "book_page": 7,
+      "clause_nos": [
+        "1.0.1",
+        "1.0.2",
+        "1.0.3",
+        "1.0.4",
+        "1.0.5"
+      ]
+    },
+    {
+      "page": 8,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1035,
+      "double_spread": false,
+      "book_page": 8,
+      "clause_nos": [
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.1.5",
+        "2.1.6",
+        "2.1.7",
+        "2.1.8"
+      ]
+    },
+    {
+      "page": 9,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 897,
+      "double_spread": false,
+      "book_page": 9,
+      "clause_nos": [
+        "2.1.10",
+        "2.1.11",
+        "2.1.12",
+        "2.1.13",
+        "2.1.14",
+        "2.1.15",
+        "2.1.16",
+        "2.1.17",
+        "2.1.18",
+        "2.1.19",
+        "2.1.8",
+        "2.1.9"
+      ]
+    },
+    {
+      "page": 10,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 566,
+      "double_spread": false,
+      "book_page": 10,
+      "clause_nos": [
+        "2.2.1",
+        "2.2.2",
+        "2.2.3",
+        "2.2.4"
+      ]
+    },
+    {
+      "page": 11,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1249,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "3.0.1",
+        "3.0.2",
+        "3.0.3"
+      ]
+    },
+    {
+      "page": 12,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 488,
+      "double_spread": false,
+      "book_page": 2,
+      "clause_nos": [
+        "3.0.10",
+        "3.0.4",
+        "3.0.5",
+        "3.0.6",
+        "3.0.7",
+        "3.0.8",
+        "3.0.9"
+      ]
+    },
+    {
+      "page": 13,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 606,
+      "double_spread": false,
+      "book_page": 3,
+      "clause_nos": [
+        "4.1.1"
+      ]
+    },
+    {
+      "page": 14,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 812,
+      "double_spread": false,
+      "book_page": 4,
+      "clause_nos": [
+        "4.1.1"
+      ]
+    },
+    {
+      "page": 15,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 997,
+      "double_spread": false,
+      "book_page": 5,
+      "clause_nos": [
+        "4.1.10",
+        "4.1.11",
+        "4.1.12",
+        "4.1.13",
+        "4.1.2",
+        "4.1.3",
+        "4.1.4",
+        "4.1.5",
+        "4.1.6",
+        "4.1.7",
+        "4.1.8",
+        "4.1.9"
+      ]
+    },
+    {
+      "page": 16,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 805,
+      "double_spread": false,
+      "book_page": 6,
+      "clause_nos": [
+        "4.1.14",
+        "4.1.15",
+        "4.2.1",
+        "4.2.2",
+        "4.2.3",
+        "4.2.4",
+        "4.2.5",
+        "4.2.6",
+        "4.2.7",
+        "4.2.8",
+        "4.3.1"
+      ]
+    },
+    {
+      "page": 17,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 551,
+      "double_spread": false,
+      "book_page": 7,
+      "clause_nos": [
+        "4.3.1",
+        "4.3.2",
+        "4.3.3"
+      ]
+    },
+    {
+      "page": 18,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 744,
+      "double_spread": false,
+      "book_page": 8,
+      "clause_nos": [
+        "4.3.3",
+        "4.3.4"
+      ]
+    },
+    {
+      "page": 19,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 521,
+      "double_spread": false,
+      "book_page": 9,
+      "clause_nos": [
+        "4.3.4",
+        "4.3.5",
+        "4.3.6",
+        "4.3.7",
+        "4.4.1",
+        "4.4.2"
+      ]
+    },
+    {
+      "page": 20,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 481,
+      "double_spread": false,
+      "book_page": 10,
+      "clause_nos": [
+        "4.4.2",
+        "4.4.3",
+        "4.4.4",
+        "4.4.5",
+        "4.5.1",
+        "4.5.2"
+      ]
+    },
+    {
+      "page": 21,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 437,
+      "double_spread": false,
+      "book_page": 11,
+      "clause_nos": [
+        "4.5.2",
+        "4.5.3",
+        "4.5.4"
+      ]
+    },
+    {
+      "page": 22,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 721,
+      "double_spread": false,
+      "book_page": 12,
+      "clause_nos": [
+        "4.5.4",
+        "4.5.5",
+        "4.5.6",
+        "4.5.7",
+        "4.5.8"
+      ]
+    },
+    {
+      "page": 23,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 615,
+      "double_spread": false,
+      "book_page": 13,
+      "clause_nos": [
+        "4.5.10",
+        "4.5.11",
+        "4.5.8",
+        "4.5.9"
+      ]
+    },
+    {
+      "page": 24,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 648,
+      "double_spread": false,
+      "book_page": 14,
+      "clause_nos": [
+        "4.5.11",
+        "4.5.12",
+        "4.6.1",
+        "4.6.2",
+        "4.6.3",
+        "4.6.4",
+        "4.6.5"
+      ]
+    },
+    {
+      "page": 25,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 769,
+      "double_spread": false,
+      "book_page": 15,
+      "clause_nos": [
+        "4.6.5",
+        "4.6.6",
+        "4.6.7",
+        "4.7.1",
+        "4.7.3"
+      ]
+    },
+    {
+      "page": 26,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 711,
+      "double_spread": false,
+      "book_page": 16,
+      "clause_nos": [
+        "4.7.4",
+        "4.7.5"
+      ]
+    },
+    {
+      "page": 27,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 584,
+      "double_spread": false,
+      "book_page": 17,
+      "clause_nos": [
+        "4.7.6",
+        "4.7.7",
+        "4.7.8",
+        "4.8.1",
+        "4.8.2"
+      ]
+    },
+    {
+      "page": 28,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 583,
+      "double_spread": false,
+      "book_page": 18,
+      "clause_nos": [
+        "4.8.2",
+        "4.8.3",
+        "4.8.4",
+        "4.8.5",
+        "4.9.1",
+        "4.9.2",
+        "4.9.3"
+      ]
+    },
+    {
+      "page": 29,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 542,
+      "double_spread": false,
+      "book_page": 19,
+      "clause_nos": [
+        "4.9.4"
+      ]
+    },
+    {
+      "page": 30,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 771,
+      "double_spread": false,
+      "book_page": 20,
+      "clause_nos": [
+        "5.1.1",
+        "5.1.2",
+        "5.1.3",
+        "5.1.4",
+        "5.1.5",
+        "5.1.6",
+        "5.1.7",
+        "5.1.8"
+      ]
+    },
+    {
+      "page": 31,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 742,
+      "double_spread": false,
+      "book_page": 21,
+      "clause_nos": [
+        "5.1.10",
+        "5.1.8",
+        "5.1.9"
+      ]
+    },
+    {
+      "page": 32,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 685,
+      "double_spread": false,
+      "book_page": 22,
+      "clause_nos": [
+        "5.1.10",
+        "5.1.11",
+        "5.1.12",
+        "5.2.1"
+      ]
+    },
+    {
+      "page": 33,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 719,
+      "double_spread": false,
+      "book_page": 23,
+      "clause_nos": [
+        "5.2.1",
+        "5.2.2"
+      ]
+    },
+    {
+      "page": 34,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 641,
+      "double_spread": false,
+      "book_page": 24,
+      "clause_nos": [
+        "5.2.2",
+        "5.2.3",
+        "5.2.4",
+        "5.2.5",
+        "5.2.6",
+        "5.2.7"
+      ]
+    },
+    {
+      "page": 35,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 603,
+      "double_spread": false,
+      "book_page": 25,
+      "clause_nos": [
+        "5.3.1",
+        "5.3.2",
+        "5.4.1",
+        "5.4.2"
+      ]
+    },
+    {
+      "page": 36,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 636,
+      "double_spread": false,
+      "book_page": 26,
+      "clause_nos": [
+        "5.4.2",
+        "5.4.3",
+        "5.5.1",
+        "5.5.2"
+      ]
+    },
+    {
+      "page": 37,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 734,
+      "double_spread": false,
+      "book_page": 27,
+      "clause_nos": [
+        "5.5.2",
+        "5.5.3",
+        "5.6.1",
+        "5.6.2",
+        "5.7.1"
+      ]
+    },
+    {
+      "page": 38,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 594,
+      "double_spread": false,
+      "book_page": 28,
+      "clause_nos": [
+        "5.7.1",
+        "5.7.2",
+        "5.8.1",
+        "5.8.2"
+      ]
+    },
+    {
+      "page": 39,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 750,
+      "double_spread": false,
+      "book_page": 29,
+      "clause_nos": [
+        "5.8.3",
+        "5.8.4",
+        "5.8.5",
+        "6.0.1",
+        "6.0.2"
+      ]
+    },
+    {
+      "page": 40,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 762,
+      "double_spread": false,
+      "book_page": 30,
+      "clause_nos": [
+        "6.0.2",
+        "6.0.5",
+        "6.0.6"
+      ]
+    },
+    {
+      "page": 41,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 533,
+      "double_spread": false,
+      "book_page": 31,
+      "clause_nos": [
+        "6.0.10",
+        "6.0.11",
+        "6.0.6",
+        "6.0.7",
+        "6.0.8",
+        "6.0.9"
+      ]
+    },
+    {
+      "page": 42,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 959,
+      "double_spread": false,
+      "book_page": 32,
+      "clause_nos": [
+        "7.0.1",
+        "7.0.2",
+        "7.0.3",
+        "7.0.4",
+        "7.0.5",
+        "7.0.6",
+        "7.0.7",
+        "7.0.8",
+        "7.0.9"
+      ]
+    },
+    {
+      "page": 43,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 376,
+      "double_spread": false,
+      "book_page": 33,
+      "clause_nos": [
+        "7.0.10",
+        "7.0.11",
+        "7.0.12",
+        "7.0.9"
+      ]
+    },
+    {
+      "page": 44,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 447,
+      "double_spread": false,
+      "book_page": 34,
+      "clause_nos": [
+        "7.0.12"
+      ]
+    },
+    {
+      "page": 45,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 452,
+      "double_spread": false,
+      "book_page": 35,
+      "clause_nos": []
+    },
+    {
+      "page": 46,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 418,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 47,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 448,
+      "double_spread": false,
+      "book_page": 2,
+      "clause_nos": []
+    },
+    {
+      "page": 48,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 437,
+      "double_spread": false,
+      "book_page": 3,
+      "clause_nos": []
+    },
+    {
+      "page": 49,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 470,
+      "double_spread": false,
+      "book_page": 4,
+      "clause_nos": [
+        "4.5.10"
+      ]
+    },
+    {
+      "page": 50,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 135,
+      "double_spread": false,
+      "book_page": 5,
+      "clause_nos": []
+    },
+    {
+      "page": 51,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 188,
+      "double_spread": false,
+      "book_page": 6,
+      "clause_nos": []
+    },
+    {
+      "page": 52,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 24,
+      "double_spread": false,
+      "book_page": 7,
+      "clause_nos": []
+    },
+    {
+      "page": 53,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 493,
+      "double_spread": false,
+      "book_page": 8,
+      "clause_nos": []
+    },
+    {
+      "page": 54,
+      "role": "toc",
+      "part": "",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1498,
+      "double_spread": false,
+      "book_page": 9,
+      "clause_nos": []
+    },
+    {
+      "page": 55,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 667,
+      "double_spread": false,
+      "book_page": 10,
+      "clause_nos": [
+        "1.0.1",
+        "1.0.2",
+        "1.0.3",
+        "1.0.4",
+        "1.0.5"
+      ]
+    },
+    {
+      "page": 56,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 731,
+      "double_spread": false,
+      "book_page": 11,
+      "clause_nos": [
+        "2.1.12",
+        "2.1.15",
+        "2.1.17",
+        "2.1.18"
+      ]
+    },
+    {
+      "page": 57,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 978,
+      "double_spread": false,
+      "book_page": 12,
+      "clause_nos": [
+        "3.0.1",
+        "3.0.2",
+        "3.0.4"
+      ]
+    },
+    {
+      "page": 58,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1154,
+      "double_spread": false,
+      "book_page": 13,
+      "clause_nos": [
+        "3.0.4",
+        "3.0.5",
+        "3.0.6"
+      ]
+    },
+    {
+      "page": 59,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 984,
+      "double_spread": false,
+      "book_page": 14,
+      "clause_nos": [
+        "3.0.6",
+        "3.0.7",
+        "3.0.8"
+      ]
+    },
+    {
+      "page": 60,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 865,
+      "double_spread": false,
+      "book_page": 15,
+      "clause_nos": [
+        "3.0.9",
+        "4.1.1",
+        "4.1.2",
+        "4.1.3",
+        "4.1.4",
+        "4.1.5",
+        "4.1.6",
+        "4.1.7",
+        "4.1.8"
+      ]
+    },
+    {
+      "page": 61,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 942,
+      "double_spread": false,
+      "book_page": 16,
+      "clause_nos": [
+        "4.1.10",
+        "4.1.11",
+        "4.1.12",
+        "4.1.13",
+        "4.1.14",
+        "4.1.9",
+        "4.2.1",
+        "4.2.2"
+      ]
+    },
+    {
+      "page": 62,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 752,
+      "double_spread": false,
+      "book_page": 17,
+      "clause_nos": [
+        "4.2.3",
+        "4.2.4",
+        "4.2.5",
+        "4.2.6",
+        "4.2.7",
+        "4.2.8"
+      ]
+    },
+    {
+      "page": 63,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 860,
+      "double_spread": false,
+      "book_page": 18,
+      "clause_nos": [
+        "4.2.8",
+        "4.3.1",
+        "4.3.2",
+        "4.3.4",
+        "4.3.5",
+        "4.3.6"
+      ]
+    },
+    {
+      "page": 64,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 535,
+      "double_spread": false,
+      "book_page": 19,
+      "clause_nos": [
+        "4.3.6",
+        "4.3.7"
+      ]
+    },
+    {
+      "page": 65,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 574,
+      "double_spread": false,
+      "book_page": 20,
+      "clause_nos": [
+        "4.4.1",
+        "4.4.2",
+        "4.4.3",
+        "4.4.4",
+        "4.4.5"
+      ]
+    },
+    {
+      "page": 66,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 684,
+      "double_spread": false,
+      "book_page": 21,
+      "clause_nos": [
+        "4.5.1",
+        "4.5.2",
+        "4.5.3"
+      ]
+    },
+    {
+      "page": 67,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 681,
+      "double_spread": false,
+      "book_page": 22,
+      "clause_nos": [
+        "4.5.10",
+        "4.5.3",
+        "4.5.4",
+        "4.5.5",
+        "4.5.7",
+        "4.5.8"
+      ]
+    },
+    {
+      "page": 68,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 587,
+      "double_spread": false,
+      "book_page": 23,
+      "clause_nos": [
+        "4.6.1",
+        "4.6.2",
+        "4.6.3",
+        "4.6.4",
+        "4.6.5",
+        "4.6.6",
+        "4.6.7"
+      ]
+    },
+    {
+      "page": 69,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 662,
+      "double_spread": false,
+      "book_page": 24,
+      "clause_nos": [
+        "4.6.7",
+        "4.7.1",
+        "4.7.2",
+        "4.7.3"
+      ]
+    },
+    {
+      "page": 70,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 581,
+      "double_spread": false,
+      "book_page": 25,
+      "clause_nos": [
+        "4.7.3",
+        "4.7.4",
+        "4.7.5"
+      ]
+    },
+    {
+      "page": 71,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 703,
+      "double_spread": false,
+      "book_page": 26,
+      "clause_nos": [
+        "4.7.5",
+        "4.7.7",
+        "4.7.8",
+        "4.8.1",
+        "4.8.2",
+        "4.8.3"
+      ]
+    },
+    {
+      "page": 72,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 692,
+      "double_spread": false,
+      "book_page": 27,
+      "clause_nos": [
+        "4.8.3",
+        "4.8.5"
+      ]
+    },
+    {
+      "page": 73,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 404,
+      "double_spread": false,
+      "book_page": 28,
+      "clause_nos": [
+        "4.9.1",
+        "4.9.2",
+        "4.9.3",
+        "4.9.4"
+      ]
+    },
+    {
+      "page": 74,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 782,
+      "double_spread": false,
+      "book_page": 29,
+      "clause_nos": [
+        "4.9.4",
+        "5.1.1",
+        "5.1.2",
+        "5.1.5",
+        "5.1.6",
+        "5.1.7",
+        "5.1.8",
+        "5.1.9"
+      ]
+    },
+    {
+      "page": 75,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 474,
+      "double_spread": false,
+      "book_page": 30,
+      "clause_nos": [
+        "5.1.10",
+        "5.1.9",
+        "5.2.1",
+        "5.2.4",
+        "5.3.1",
+        "5.3.2"
+      ]
+    },
+    {
+      "page": 76,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 684,
+      "double_spread": false,
+      "book_page": 31,
+      "clause_nos": [
+        "5.3.2",
+        "5.4.1",
+        "5.4.2",
+        "5.5.2",
+        "5.6.1",
+        "5.6.2",
+        "5.7.1",
+        "5.7.2"
+      ]
+    },
+    {
+      "page": 77,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 381,
+      "double_spread": false,
+      "book_page": 32,
+      "clause_nos": [
+        "5.7.2",
+        "5.8.1",
+        "5.8.2",
+        "5.8.4",
+        "5.8.5"
+      ]
+    },
+    {
+      "page": 78,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 847,
+      "double_spread": false,
+      "book_page": 33,
+      "clause_nos": [
+        "6.0.1",
+        "6.0.2",
+        "6.0.3",
+        "6.0.4",
+        "6.0.5",
+        "6.0.6",
+        "6.0.7",
+        "6.0.8",
+        "6.0.9"
+      ]
+    },
+    {
+      "page": 79,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 625,
+      "double_spread": false,
+      "book_page": 34,
+      "clause_nos": [
+        "6.0.10",
+        "6.0.11",
+        "7.0.1",
+        "7.0.3",
+        "7.0.4",
+        "7.0.5",
+        "7.0.6",
+        "7.0.7",
+        "7.0.8",
+        "7.0.9",
+        "7.1.10"
+      ]
+    }
+  ]
+}

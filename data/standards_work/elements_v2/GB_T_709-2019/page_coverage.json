@@ -1,0 +1,560 @@
+{
+  "edition_id": "GB/T 709-2019",
+  "page_count": 16,
+  "page_profiles": [
+    {
+      "physical_page": 1,
+      "role": "cover",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 191,
+      "unique_chars": 87,
+      "image_area_ratio": 0.0129,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "犐犆犛７７．１４０．５０\n犎４６\n中华人民共和国国家标准\n犌犅／犜７０９—２０１９\n代替ＧＢ／Ｔ７０９—２００６\n热轧钢板和钢带的尺寸、外形、重量\n及允许偏差\n犇犻犿犲狀狊犻狅狀，狊犺犪狆犲，狑犲犻犵犺狋犪狀犱狋狅犾犲狉犪狀犮犲犳狅狉犺狅狋狉狅犾犾犲犱狊狋犲犲犾狊狋狉犻狆，\n狆犾犪狋犲犪狀犱狊犺犲犲狋\n２０１９０３２５发布\n２０２００２０１实施\n国家市场监督管理总局\n中国国家标准化管理委员会发布",
+      "clean_text": "犐犆犛77.140.50\n犎46\n中华人民共和国国家标准\n犌犅/犜709—2019\n代替GB/T709—2006\n热轧钢板和钢带的尺寸、外形、重量\n及允许偏差\n犇犻犿犲狀狊犻狅狀,狊犺犪狆犲,狑犲犻犵犺狋犪狀犱狋狅犾犲狉犪狀犮犲犳狅狉犺狅狋 狉狅犾犾犲犱狊狋犲犲犾狊狋狉犻狆,\n狆犾犪狋犲犪狀犱狊犺犲犲狋\n2019.03.25发布\n2020.02.01实施\n国家市场监督管理总局\n中国国家标准化管理委员会发布",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "pua_dot_repaired:2"
+      ]
+    },
+    {
+      "physical_page": 2,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1221,
+      "unique_chars": 224,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "!　　\"\n　　!\"#$%ＧＢ／Ｔ１．１—２００９&'()*+,。\n!\"#-.ＧＢ／Ｔ７０９—２００６《/012314(56、78、9:;<=>?》。\n!\"#@ＧＢ／Ｔ７０９—２００６AB，CDEFGH7IJKLMNOP：\n———QRS“TU14”3“V012”(LW3XY（Z３．３、３．４）；\n———GH“[>?”\\“]>?”，“^>?”\\“P>?”（Z４．２，２００６_`(４．２）；\n———QRSabcdefcＰＦ．Ａ3abcghfcＰＦ．Ｂij;KLJk（Z４．４、７．１．１．２）；\n———GHS12314(56lm（Zn１，２００６_`(５．１）；\n———op012(Ｎj、Ａj、Ｂj、Ｃj>?qrstunv，rQRSwcxy４００ｍｍwc>\n?Jk，z{|c]}~\\５３００ｍｍ（Zn２，２００６_`n１、n２、n３、n４）；\n———QRSywcxy２００ｍｍ(12，wcz?（Z６．１．１．３）；\n———QRS，$%Ａ&'(z?(Jk（Z６．１．１．４）；\n———GHS14（V012）$)Xcy３４５ＭＰａ\\y３６０ＭＰａ(wc<=\n>?i，rocay３６０ＭＰａwc<=>?pn)X（Zn３3n４，\n２００６_`(n５）；\n———QRS12314wc<=>?;abcP$%defc(Jk（Z６．１．２、\n７．１．２）；　\n———QRS14、V012(wc<=>?;abcJks\"#v)Xc3Jk \n(（Z６．１．２．３、７．１．３）；\n———GHSp012¡c<=>?（Zn８，２００６_`(n１０）；\n———GHSV012¡c<=>?（Zn９，２００６_`(n１１）；\n———GHSp012(abcJk（Z７．１．１，２００６_`(n１２）；\n———GHSV012(abcJk（Zn１１，２００６_`(n１３）；\n———GH“U¢”\\“£c”，rQRS£c¤¥¦§¨©:(¨;Jk（Z７．３，２００６_`\n(７．３）；\n———QRSp012abc©:ª«¬（Z¬２）；\n———QRS£c¤¥¦§¨©:ª«¬（Z¬６）；\n———QRSytu12(9:，­®¯１０００ｋｇ(G°±ｋｇ(²³´)X（Zn１４）。\n!\"#µv¶1·¸¹º»'。\n!\"#µ¼¶1\"#NKL½¾º（ＳＡＣ／ＴＣ１８３）¿À。\n!\"#+,pÁ：ÂÃ¸¹ÄÅ\"#ÆÇÈ、ÉÊ1·ËÌÍ}zÎ、ÏÐÑÒÓÔ1·Í}zÎ、\nÕ1Ö×Í}zÎ、ØÙÚÛ1·（Ö×）Í}zÎ、ÙÜ1·Ö×Ý%Í}zÎ、ÞÙ1·ËÌÍ}z\nÎ、ß1ËÌÍ}zÎ。\n!\"#IJ+,à：áâ、uãä、åæ、çè、çé、êë、uì、íîÑ、ïðñ、òóô、õö、\nu÷ø、ùúû、áÜÑ。\n!\"#ü-.\"#(ýþ`!ÿ!\"#\\：\n———ＧＢ７０９—１９６５、ＧＢ７０９—１９８８、ＧＢ／Ｔ７０９—２００６。\nⅠ\n犌犅／犜７０９—２０１９",
+      "clean_text": "!  \"\n  !\"#$%GB/T1.1—2009&'()*+,。\n!\"#-.GB/T709—2006《/012314(56、78、9:;<=>?》。\n!\"#@GB/T709—2006AB,CDEFGH7IJKLMNOP:\n———QRS“TU14”3“V012”(LW3XY(Z3.3、3.4);\n———GH“[>?”\\“]>?”,“^>?”\\“P>?”(Z4.2,2006_`(4.2);\n———QRSabcdefcPF.A3abcghfcPF.Bij;KLJk(Z4.4、7.1.1.2);\n———GHS12314(56lm(Zn1,2006_`(5.1);\n———op012(Nj、Aj、Bj、Cj>?qrstunv,rQRSwcxy400mmwc>\n?Jk,z{|c]}~\\5300mm(Zn2,2006_`n1、n2、n3、n4);\n———QRSywcxy200mm(12,wcz?(Z6.1.1.3);\n———QRS,$%A&'(z?(Jk(Z6.1.1.4);\n———GHS14(V012)$)Xcy345MPa\\y360MPa(wc<=\n>?i,rocay360MPawc<=>?pn)X(Zn33n4,\n2006_`(n5);\n———QRS12314wc<=>?;abcP$%defc(Jk(Z6.1.2、\n7.1.2); \n———QRS14、V012(wc<=>?;abcJks\"#v)Xc3Jk \n((Z6.1.2.3、7.1.3);\n———GHSp012¡c<=>?(Zn8,2006_`(n10);\n———GHSV012¡c<=>?(Zn9,2006_`(n11);\n———GHSp012(abcJk(Z7.1.1,2006_`(n12);\n———GHSV012(abcJk(Zn11,2006_`(n13);\n———GH“U¢”\\“£c”,rQRS£c¤¥¦§ ̈©:( ̈;Jk(Z7.3,2006_`\n(7.3);\n———QRSp012abc©:a«¬(Z¬2);\n———QRS£c¤¥¦§ ̈©:a«¬(Z¬6);\n———QRSytu12(9:,­® ̄1000kg(G°±kg(23 ́)X(Zn14)。\n!\"#μv¶1· ̧1o»'。\n!\"#μ1⁄4¶1\"#NKL1⁄23⁄4o(SAC/TC183)¿À。\n!\"#+,pÁ:ÂÃ ̧1ÄÅ\"#ÆÇÈ、ÉÊ1·ËÌÍ}zÎ、ÏÐÑÒÓÔ1·Í}zÎ、\nÕ1Ö×Í}zÎ、ØÙÚÛ1·(Ö×)Í}zÎ、ÙÜ1·Ö×Ý%Í}zÎ、ÞÙ1·ËÌÍ}z\nÎ、ß1ËÌÍ}zÎ。\n!\"#IJ+,à:áâ、uãä、åæ、çè、çé、êë、uì、íîÑ、ïðñ、òóô、õö、\nu÷ø、ùúû、áÜÑ。\n!\"#ü-.\"#(ýþ`!ÿ!\"#\\:\n———GB709—1965、GB709—1988、GB/T709—2006。\nI\n犌犅/犜709—2019",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 3,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 521,
+      "unique_chars": 111,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 1,
+      "bbox": null,
+      "raw_text": "#$%&'%()*+、,-、./\n01234\n１　56\n!\"#)XS/012314(LW3XY、ij3-$、56、56<=>?、78、56;78\n©:、9:、²³G°。\n!\"#%¥y0&|cay６００ｍｍ(pu0&12（'P({p012）3|14，TU14，\nV012。\n２　7589:;<\nP)*y!)*(+¥,-a.(。/,0Ý1(2¥)*，30Ý1(`!%¥y!)\n*。/,a0Ý1(2¥)*，45`!（üÍ(GHp）%¥y!)*。\nＧＢ／Ｔ８１７０　²³G°)*@6}²³(nª37X\n３　=>'?@\nPLW3XY%¥y!)*。\n３．１\nA$%&　狆犾犪狋犲\n890&、a:X;<M8(/0=b1>。\n３．２\nB%(　狑犻犱犲狊狋狉犻狆\n0&|cay６００ｍｍr?@A(14。\n３．３\nCD%(　狊犾犻狋狑犻犱犲狊狋狉犻狆\nµ|14TUB?r?@A´14。\n３．４\nE$%&　狆犾犪狋犲／狊犺犲犲狋犮狌狋犳狉狅犿狊狋狉犻狆\nµ|14CTU14DUB?r$2A12。\n４　FG'HI\n４．１　$;Eij3-$OP：\nａ）　U;，ＥＣ；\nｂ）　aU;，ＥＭ。\n４．２　$wc>?Fjij3-$OP：\nａ）　Ｎj>?：]>?3P>?AG；\nｂ）　Ａj>?：$z{wc)XP>?；\n１\n犌犅／犜７０９—２０１９",
+      "clean_text": "#$%&'%()*+、,-、./\n01234\n1 56\n!\"#)XS/012314(LW3XY、ij3-$、56、56<=>?、78、56;78\n©:、9:、23G°。\n!\"#%¥y0&|cay600mm(pu0&12('P({p012)3|14,TU14,\nV012。\n2 7589:;<\nP)*y!)*(+¥,-a.(。/,0Ý1(2¥)*,30Ý1(`!%¥y!)\n*。/,a0Ý1(2¥)*,45`!(üÍ(GHp)%¥y!)*。\nGB/T8170 23G°)*@6}23(na37X\n3 =>'?@\nPLW3XY%¥y!)*。\n3.1\nA$%& 狆犾犪狋犲\n890&、a:X;<M8(/0=b1>。\n3.2\nB%( 狑犻犱犲狊狋狉犻狆\n0&|cay600mmr?@A(14。\n3.3\nCD%( 狊犾犻狋狑犻犱犲狊狋狉犻狆\nμ|14TUB?r?@A ́14。\n3.4\nE$%& 狆犾犪狋犲/狊犺犲犲狋犮狌狋犳狉狅犿狊狋狉犻狆\nμ|14CTU14DUB?r$2A12。\n4 FG'HI\n4.1 $;Eij3-$OP:\na) U;,EC;\nb) aU;,EM。\n4.2 $wc>?Fjij3-$OP:\na) Nj>?:]>?3P>?AG;\nb) Aj>?:$z{wc)XP>?;\n犌犅/犜709—2019",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 4,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 831,
+      "unique_chars": 106,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 2,
+      "bbox": null,
+      "raw_text": "ｃ）　Ｂj>?：:XP>?\\－０．３０ｍｍ；\nｄ）　Ｃj>?：:XP>?\\０．００ｍｍ。\n４．３　$wcfcij3-$OP：\nａ）　dewcfc，ＰＴ．Ａ；\nｂ）　ghwcfc，ＰＴ．Ｂ。\n４．４　$abcfcij3-$OP：\nａ）　deabcfc，ＰＦ．Ａ；\nｂ）　ghabcfc，ＰＦ．Ｂ。\n５　*+\n５．１　JK*+56\n12314(z{56lm+Hqn１()X。\nL１　JK*+56\npÁ\\IJ\nK{\nz{wc\nz{|c\nz{¡c\np012\n３．００～４５０\n６００～５３００\n２０００～２５０００\n|14\n≤２５．４０\n６００～２２００\n—\nV012\n≤２５．４０\n６００～２２００\n２０００～２５０００\nTU14\n≤２５．４０\n１２０～９００\n—\n５．２　MN)JK*+\n５．２．１　p012(z{wcsn１ü)XlmL，wcy３０ｍｍ(12$０．５ｍｍM²(NO5\n6；wcay３０ｍｍ(12$１ｍｍM²(NO56。\n５．２．２　p012(z{|csn１ü)XlmL，$１０ｍｍC５０ｍｍM²(NO56。\n５．２．３　14（V012）(z{wcsn１ü)XlmL，$０．１ｍｍM²(NO56。\n５．２．４　14（V012）(z{|csn１ü)XlmL，$１０ｍｍM²(NO56。\n５．２．５　12(¡csn１)XlmL，$５０ｍｍC１００ｍｍM²(NO56。\n５．２．６　PQJk，R，+STz{56'7(4U56(12314。\n６　*+1234\n６．１　OP1234\n６．１．１　A$%&OP1234\n６．１．１．１　p012wc<=>?+Hqn２（Ｎj）()X。\n６．１．１．２　PQJk，rsqVv0W>?jX，+z?³@n２)Xz?³AG(4U>?j\nX(p012，OＡj、Ｂj3Ｃj>?；+z?³@n２)Xz?³AG(}&]>?(p0\n12，]P>?µ)X。\n６．１．１．３　ywcxy２００ｍｍ(12，wcz?µYX，rsqVv0W。\n６．１．１．４　，$%Ａ&'(z?。\n２\n犌犅／犜７０９—２０１９",
+      "clean_text": "c) Bj>?::XP>?\\-0.30mm;\nd) Cj>?::XP>?\\0.00mm。\n4.3 $wcfcij3-$OP:\na) dewcfc,PT.A;\nb) ghwcfc,PT.B。\n4.4 $abcfcij3-$OP:\na) deabcfc,PF.A;\nb) ghabcfc,PF.B。\n5 *+\n5.1 JK*+56\n12314(z{56lm+Hqn1()X。\nL1 JK*+56\nK{\nz{wc\nz{|c\nz{¡c\np012\n3.00~450\n600~5300\n2000~25000\n|14\n≤25.40\n600~2200\nV012\n≤25.40\n600~2200\n2000~25000\nTU14\n≤25.40\n120~900\n5.2 MN)JK*+\n5.2.1 p012(z{wcsn1ü)XlmL,wcy30mm(12$0.5mmM2(NO5\n6;wcay30mm(12$1mmM2(NO56。\n5.2.2 p012(z{|csn1ü)XlmL,$10mmC50mmM2(NO56。\n5.2.3 14(V012)(z{wcsn1ü)XlmL,$0.1mmM2(NO56。\n5.2.4 14(V012)(z{|csn1ü)XlmL,$10mmM2(NO56。\n5.2.5 12(¡csn1)XlmL,$50mmC100mmM2(NO56。\n5.2.6 PQJk,R,+STz{56'7(4U56(12314。\n6 *+1234\n6.1 OP1234\n6.1.1 A$%&OP1234\n6.1.1.1 p012wc<=>?+Hqn2(Nj)()X。\n6.1.1.2 PQJk,rsqVv0W>?jX,+z?3@n2)Xz?3AG(4U>?j\nX(p012,OAj、Bj3Cj>?;+z?3@n2)Xz?3AG(}&]>?(p0\n12,]P>?μ)X。\n6.1.1.3 ywcxy200mm(12,wcz?μYX,rsqVv0W。\n6.1.1.4 ,$%A&'(z?。\n犌犅/犜709—2019",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 5,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 348,
+      "unique_chars": 86,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 3,
+      "bbox": null,
+      "raw_text": "６．１．２　%(（QRE$%&）OP1234\n６．１．２．１　)Xc犚ｅy３６０ＭＰａ14（V012）(wc>?+Hqn３()X。\nJk$ghwcfc（ＰＴ．Ｂ） +sqVv0W，0W($dewcfc（ＰＴ．Ａ）。PQ\nJk，sn３)X(z?lmL~14(]P>?。\n６．１．２．２　)Xc犚ｅay３６０ＭＰａ14（V012）(wc>?+Hqn４()X。\nJk$ghwcfc（ＰＴ．Ｂ） +sqVv0W，0W($dewcfc（ＰＴ．Ａ）。P\nQJk，sn４)X(z?lmL~14(]P>?。\n６．１．２．３　­\"#v)XcZ)Xwc<=>? ，14（V012）(wc<=>\n?µ，rsqVv0W。\n３\n犌犅／犜７０９—２０１９",
+      "clean_text": "6.1.2 %((QRE$%&)OP1234\n6.1.2.1 )Xc犚ey360MPa14(V012)(wc>?+Hqn3()X。\nJk$ghwcfc(PT.B) +sqVv0W,0W($dewcfc(PT.A)。PQ\nJk,sn3)X(z?lmL~14(]P>?。\n6.1.2.2 )Xc犚eay360MPa14(V012)(wc>?+Hqn4()X。\nJk$ghwcfc(PT.B) +sqVv0W,0W($dewcfc(PT.A)。P\nQJk,sn4)X(z?lmL~14(]P>?。\n6.1.2.3 ­\"#v)XcZ)Xwc<=>? ,14(V012)(wc<=>\n?μ,rsqVv0W。\n犌犅/犜709—2019",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 6,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1433,
+      "unique_chars": 43,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 4,
+      "bbox": null,
+      "raw_text": "!２　\"#$%&'()*+（犖,、犃,、犅,、犆,）\n!\"#$%\n&'()\n*+&',)-()./01\n≤１５００\n＞１５００～２５００\n＞２５００～４０００\n＞４０００～５３００\nＮ2\nＡ2\nＢ2\nＣ2\nＮ2\nＡ2\nＢ2\nＣ2\nＮ2\nＡ2\nＢ2\nＣ2\nＮ2\nＡ2\nＢ2\nＣ2\n３．００～５．００\n±０．４５＋０．５５\n－０．３５＋０．６０＋０．９０±０．５５＋０．７０\n－０．４０＋０．８０＋１．１０±０．６５＋０．８５\n－０．４５＋１．００＋１．３０\n—\n—\n—\n—\n＞５．００～８．００\n±０．５０＋０．６５\n－０．３５＋０．７０＋１．００±０．６０＋０．７５\n－０．４５＋０．９０＋１．２０±０．７５＋０．９５\n－０．５５＋１．２０＋１．５０\n—\n—\n—\n—\n＞８．００～１５．０\n±０．５５＋０．７０\n－０．４０＋０．８０＋１．１０±０．６５＋０．８５\n－０．４５＋１．００＋１．３０±０．８０＋１．０５\n－０．５５＋１．３０＋１．６０±０．９０＋１．２０\n－０．６０＋１．５０＋１．８０\n＞１５．０～２５．０\n±０．６５＋０．８５\n－０．４５＋１．００＋１．３０±０．７５＋１．００\n－０．５０＋１．２０＋１．５０±０．９０＋１．１５\n－０．６５＋１．５０＋１．８０±１．１０＋１．５０\n－０．７０＋１．９０＋２．２０\n＞２５．０～４０．０\n±０．７０＋０．９０\n－０．５０＋１．１０＋１．４０±０．８０＋１．０５\n－０．５５＋１．３０＋１．６０±１．００＋１．３０\n－０．７０＋１．７０＋２．００±１．２０＋１．６０\n－０．８０＋２．１０＋２．４０\n＞４０．０～６０．０\n±０．８０＋１．０５\n－０．５５＋１．３０＋１．６０±０．９０＋１．２０\n－０．６０＋１．５０＋１．８０±１．１０＋１．４５\n－０．７５＋１．９０＋２．２０±１．３０＋１．７０\n－０．９０＋２．３０＋２．６０\n＞６０．０～１００\n±０．９０＋１．２０\n－０．６０＋１．５０＋１．８０±１．１０＋１．５０\n－０．７０＋１．９０＋２．２０±１．３０＋１．７５\n－０．８５＋２．３０＋２．６０±１．５０＋２．００\n－１．００＋２．７０＋３．００\n＞１００～１５０\n±１．２０＋１．６０\n－０．８０＋２．１０＋２．４０±１．４０＋１．９０\n－０．９０＋２．５０＋２．８０±１．６０＋２．１５\n－１．０５＋２．９０＋３．２０±１．８０＋２．４０\n－１．２０＋３．３０＋３．６０\n＞１５０～２００\n±１．４０＋１．９０\n－０．９０＋２．５０＋２．８０±１．６０＋２．２０\n－１．００＋２．９０＋３．２０±１．８０＋２．４５\n－１．１５＋３．３０＋３．６０±１．９０＋２．５０\n－１．３０＋３．５０＋３．８０\n＞２００～２５０\n±１．６０＋２．２０\n－１．００＋２．９０＋３．２０±１．８０＋２．４０\n－１．２０＋３．３０＋３．６０±２．００＋２．７０\n－１．３０＋３．７０＋４．００±２．２０＋３．００\n－１．４０＋４．１０＋４．４０\n＞２５０～３００\n±１．８０＋２．４０\n－１．２０＋３．３０＋３．６０±２．００＋２．７０\n－１．３０＋３．７０＋４．００±２．２０＋２．９５\n－１．４５＋４．１０＋４．４０±２．４０＋３．２０\n－１．６０＋４．５０＋４．８０\n＞３００～４００\n±２．００＋２．７０\n－１．３０＋３．７０＋４．００±２．２０＋３．００\n－１．４０＋４．１０＋４．４０±２．４０＋３．２５\n－１．５５＋４．５０＋４．８０±２．６０＋３．５０\n－１．７０＋４．９０＋５．２０\n＞４００～４５０\n34\n　　Ｂ2()./*0156#－０．３０ｍｍ。\nＣ2()./*0156#０．００ｍｍ。\n４\n犌犅／犜７０９—２０１９",
+      "clean_text": "!2 \"#$%&'()*+(犖,、犃,、犅,、犆,)\n!\"#$%\n&'()\n*+&',)-()./01\n≤1500\n>1500~2500\n>2500~4000\n>4000~5300\nN2\nA2\nB2\nC2\nN2\nA2\nB2\nC2\nN2\nA2\nB2\nC2\nN2\nA2\nB2\nC2\n3.00~5.00\n±0.45+0.55\n-0.35+0.60+0.90±0.55+0.70\n-0.40+0.80+1.10±0.65+0.85\n-0.45+1.00+1.30\n>5.00~8.00\n±0.50+0.65\n-0.35+0.70+1.00±0.60+0.75\n-0.45+0.90+1.20±0.75+0.95\n-0.55+1.20+1.50\n>8.00~15.0\n±0.55+0.70\n-0.40+0.80+1.10±0.65+0.85\n-0.45+1.00+1.30±0.80+1.05\n-0.55+1.30+1.60±0.90+1.20\n-0.60+1.50+1.80\n>15.0~25.0\n±0.65+0.85\n-0.45+1.00+1.30±0.75+1.00\n-0.50+1.20+1.50±0.90+1.15\n-0.65+1.50+1.80±1.10+1.50\n-0.70+1.90+2.20\n>25.0~40.0\n±0.70+0.90\n-0.50+1.10+1.40±0.80+1.05\n-0.55+1.30+1.60±1.00+1.30\n-0.70+1.70+2.00±1.20+1.60\n-0.80+2.10+2.40\n>40.0~60.0\n±0.80+1.05\n-0.55+1.30+1.60±0.90+1.20\n-0.60+1.50+1.80±1.10+1.45\n-0.75+1.90+2.20±1.30+1.70\n-0.90+2.30+2.60\n>60.0~100\n±0.90+1.20\n-0.60+1.50+1.80±1.10+1.50\n-0.70+1.90+2.20±1.30+1.75\n-0.85+2.30+2.60±1.50+2.00\n-1.00+2.70+3.00\n>100~150\n±1.20+1.60\n-0.80+2.10+2.40±1.40+1.90\n-0.90+2.50+2.80±1.60+2.15\n-1.05+2.90+3.20±1.80+2.40\n-1.20+3.30+3.60\n>150~200\n±1.40+1.90\n-0.90+2.50+2.80±1.60+2.20\n-1.00+2.90+3.20±1.80+2.45\n-1.15+3.30+3.60±1.90+2.50\n-1.30+3.50+3.80\n>200~250\n±1.60+2.20\n-1.00+2.90+3.20±1.80+2.40\n-1.20+3.30+3.60±2.00+2.70\n-1.30+3.70+4.00±2.20+3.00\n-1.40+4.10+4.40\n>250~300\n±1.80+2.40\n-1.20+3.30+3.60±2.00+2.70\n-1.30+3.70+4.00±2.20+2.95\n-1.45+4.10+4.40±2.40+3.20\n-1.60+4.50+4.80\n>300~400\n±2.00+2.70\n-1.30+3.70+4.00±2.20+3.00\n-1.40+4.10+4.40±2.40+3.25\n-1.55+4.50+4.80±2.60+3.50\n-1.70+4.90+5.20\n>400~450\n34\n  B2()./*0156#-0.30mm。\nC2()./*0156#0.00mm。\n犌犅/犜709—2019",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 7,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1435,
+      "unique_chars": 58,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 5,
+      "bbox": null,
+      "raw_text": "L３　7?STUVWP犚犲TX３６０犕犘犪%(（QRE$%&）)OP1234\npÁ\\IJ\nz　{\nw　c\n14wc<=>?\ndefc　ＰＴ．Ａ\nghfc　ＰＴ．Ｂ\nz　{　|　c\nz　{　|　c\n６００～\n１２００\n＞１２００～\n１５００\n＞１５００～\n１８００\n＞１８００\n６００～\n１２００\n＞１２００～\n１５００\n＞１５００～\n１８００\n＞１８００\n≤１．５０\n±０．１５\n±０．１７\n—\n—\n±０．１０\n±０．１２\n—\n—\n＞１．５０～２．００\n±０．１７\n±０．１９\n±０．２１\n—\n±０．１３\n±０．１４\n±０．１４\n—\n＞２．００～２．５０\n±０．１８\n±０．２１\n±０．２３\n±０．２５\n±０．１４\n±０．１５\n±０．１７\n±０．２０\n＞２．５０～３．００\n±０．２０\n±０．２２\n±０．２４\n±０．２６\n±０．１５\n±０．１７\n±０．１９\n±０．２１\n＞３．００～４．００\n±０．２２\n±０．２４\n±０．２６\n±０．２７\n±０．１７\n±０．１８\n±０．２１\n±０．２２\n＞４．００～５．００\n±０．２４\n±０．２６\n±０．２８\n±０．２９\n±０．１９\n±０．２１\n±０．２２\n±０．２３\n＞５．００～６．００\n±０．２６\n±０．２８\n±０．２９\n±０．３１\n±０．２１\n±０．２２\n±０．２３\n±０．２５\n＞６．００～８．００\n±０．２９\n±０．３０\n±０．３１\n±０．３５\n±０．２３\n±０．２４\n±０．２５\n±０．２８\n＞８．００～１０．００\n±０．３２\n±０．３３\n±０．３４\n±０．４０\n±０．２６\n±０．２６\n±０．２７\n±０．３２\n＞１０．００～１２．５０\n±０．３５\n±０．３６\n±０．３７\n±０．４３\n±０．２８\n±０．２９\n±０．３０\n±０．３６\n＞１２．５０～１５．００\n±０．３７\n±０．３８\n±０．４０\n±０．４６\n±０．３０\n±０．３１\n±０．３３\n±０．３９\n＞１５．００～２５．４０\n±０．４０\n±０．４２\n±０．４５\n±０．５０\n±０．３２\n±０．３４\n±０．３７\n±０．４２\nL４　7?STUVWP犚犲YTX３６０犕犘犪%(（QRE$%&）)OP1234\npÁ\\IJ\nz　{\nw　c\n14wc<=>?\ndefc　ＰＴ．Ａ\nghfc　ＰＴ．Ｂ\nz　{　|　c\nz　{　|　c\n６００～\n１２００\n＞１２００～\n１５００\n＞１５００～\n１８００\n＞１８００\n６００～\n１２００\n＞１２００～\n１５００\n＞１５００～\n１８００\n＞１８００\n≤１．５０\n±０．１７\n±０．１９\n—\n—\n±０．１１\n±０．１３\n—\n—\n＞１．５０～２．００\n±０．１９\n±０．２１\n±０．２３\n—\n±０．１４\n±０．１５\n±０．１５\n—\n＞２．００～２．５０\n±０．２０\n±０．２３\n±０．２５\n±０．２８\n±０．１５\n±０．１７\n±０．１９\n±０．２２\n＞２．５０～３．００\n±０．２２\n±０．２４\n±０．２６\n±０．２９\n±０．１７\n±０．１９\n±０．２１\n±０．２３\n＞３．００～４．００\n±０．２４\n±０．２６\n±０．２９\n±０．３０\n±０．１９\n±０．２０\n±０．２３\n±０．２４\n＞４．００～５．００\n±０．２６\n±０．２９\n±０．３１\n±０．３２\n±０．２１\n±０．２３\n±０．２４\n±０．２５\n＞５．００～６．００\n±０．２９\n±０．３１\n±０．３２\n±０．３４\n±０．２３\n±０．２４\n±０．２５\n±０．２８\n＞６．００～８．００\n±０．３２\n±０．３３\n±０．３４\n±０．３９\n±０．２５\n±０．２６\n±０．２８\n±０．３１\n＞８．００～１０．００\n±０．３５\n±０．３６\n±０．３７\n±０．４４\n±０．２９\n±０．２９\n±０．３０\n±０．３５\n＞１０．００～１２．５０\n±０．３９\n±０．４０\n±０．４１\n±０．４７\n±０．３１\n±０．３２\n±０．３３\n±０．４０\n＞１２．５０～１５．００\n±０．４１\n±０．４２\n±０．４４\n±０．５１\n±０．３３\n±０．３４\n±０．３６\n±０．４３\n＞１５．００～２５．４０\n±０．４４\n±０．４６\n±０．５０\n±０．５５\n±０．３５\n±０．３７\n±０．４１\n±０．４６\n５\n犌犅／犜７０９—２０１９",
+      "clean_text": "L3 7?STUVWP犚犲TX360犕犘犪%((QRE$%&))OP1234\nz {\nw c\n14wc<=>?\ndefc PT.A\nghfc PT.B\nz { | c\nz { | c\n600~\n1200\n>1200~\n1500\n>1500~\n1800\n>1800\n600~\n1200\n>1200~\n1500\n>1500~\n1800\n>1800\n≤1.50\n±0.15\n±0.17\n±0.10\n±0.12\n>1.50~2.00\n±0.17\n±0.19\n±0.21\n±0.13\n±0.14\n±0.14\n>2.00~2.50\n±0.18\n±0.21\n±0.23\n±0.25\n±0.14\n±0.15\n±0.17\n±0.20\n>2.50~3.00\n±0.20\n±0.22\n±0.24\n±0.26\n±0.15\n±0.17\n±0.19\n±0.21\n>3.00~4.00\n±0.22\n±0.24\n±0.26\n±0.27\n±0.17\n±0.18\n±0.21\n±0.22\n>4.00~5.00\n±0.24\n±0.26\n±0.28\n±0.29\n±0.19\n±0.21\n±0.22\n±0.23\n>5.00~6.00\n±0.26\n±0.28\n±0.29\n±0.31\n±0.21\n±0.22\n±0.23\n±0.25\n>6.00~8.00\n±0.29\n±0.30\n±0.31\n±0.35\n±0.23\n±0.24\n±0.25\n±0.28\n>8.00~10.00\n±0.32\n±0.33\n±0.34\n±0.40\n±0.26\n±0.26\n±0.27\n±0.32\n>10.00~12.50\n±0.35\n±0.36\n±0.37\n±0.43\n±0.28\n±0.29\n±0.30\n±0.36\n>12.50~15.00\n±0.37\n±0.38\n±0.40\n±0.46\n±0.30\n±0.31\n±0.33\n±0.39\n>15.00~25.40\n±0.40\n±0.42\n±0.45\n±0.50\n±0.32\n±0.34\n±0.37\n±0.42\nL4 7?STUVWP犚犲YTX360犕犘犪%((QRE$%&))OP1234\nz {\nw c\n14wc<=>?\ndefc PT.A\nghfc PT.B\nz { | c\nz { | c\n600~\n1200\n>1200~\n1500\n>1500~\n1800\n>1800\n600~\n1200\n>1200~\n1500\n>1500~\n1800\n>1800\n≤1.50\n±0.17\n±0.19\n±0.11\n±0.13\n>1.50~2.00\n±0.19\n±0.21\n±0.23\n±0.14\n±0.15\n±0.15\n>2.00~2.50\n±0.20\n±0.23\n±0.25\n±0.28\n±0.15\n±0.17\n±0.19\n±0.22\n>2.50~3.00\n±0.22\n±0.24\n±0.26\n±0.29\n±0.17\n±0.19\n±0.21\n±0.23\n>3.00~4.00\n±0.24\n±0.26\n±0.29\n±0.30\n±0.19\n±0.20\n±0.23\n±0.24\n>4.00~5.00\n±0.26\n±0.29\n±0.31\n±0.32\n±0.21\n±0.23\n±0.24\n±0.25\n>5.00~6.00\n±0.29\n±0.31\n±0.32\n±0.34\n±0.23\n±0.24\n±0.25\n±0.28\n>6.00~8.00\n±0.32\n±0.33\n±0.34\n±0.39\n±0.25\n±0.26\n±0.28\n±0.31\n>8.00~10.00\n±0.35\n±0.36\n±0.37\n±0.44\n±0.29\n±0.29\n±0.30\n±0.35\n>10.00~12.50\n±0.39\n±0.40\n±0.41\n±0.47\n±0.31\n±0.32\n±0.33\n±0.40\n>12.50~15.00\n±0.41\n±0.42\n±0.44\n±0.51\n±0.33\n±0.34\n±0.36\n±0.43\n>15.00~25.40\n±0.44\n±0.46\n±0.50\n±0.55\n±0.35\n±0.37\n±0.41\n±0.46\n犌犅/犜709—2019",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 8,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 474,
+      "unique_chars": 72,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 6,
+      "bbox": null,
+      "raw_text": "６．２　BP1234\n６．２．１　U;p012(|c<=>?+Hqn５()X。\nL５　DZA$%&)BP1234\npÁ\\IJ\nz{wc\nz{|c\n<=>?\nP>?\n]>?\n３．００～１６．０\n≤１５００\n０\n＋１０\n＞１５００\n０\n＋１５\n＞１６．０～４００\n≤２０００\n０\n＋２０\n＞２０００～３０００\n０\n＋２５\n＞３０００\n０\n＋３０\n＞４００～４５０\nR\n６．２．２　aU;p012(|c<=>?µYX，rsqVv0W。\n６．２．３　|14（V012）(|c<=>?+Hqn６()X。\nL６　B%(（QRE$%&）)BP1234\npÁ\\IJ\nz{|c\n<=>?\naU;\nU;\n≤１２００\n＋２００\n＋３\n　０\n＞１２００～１５００\n＋２００\n＋５\n　０\n＞１５００\n＋２５０\n＋６\n　０\n６．２．４　TU14(|c<=>?+Hqn７()X。\nL７　CD%()BP1234\npÁ\\IJ\nz{|c\nz{wc\n≤４．００\n＞４．００～８．００\n＞８．００\n１２０～１６０\n＋１\n　０\n＋２\n　０\n＋２．５\n０\n＞１６０～２５０\n＋１\n　０\n＋２\n　０\n＋２．５\n０\n＞２５０～６００\n＋２\n　０\n＋２．５\n０\n＋３\n　０\n＞６００～９００\n＋２\n　０\n＋２．５\n０\n＋３\n　０\n６．３　[P1234\n６．３．１　p012(¡c<=>?+Hqn８()X。\n６\n犌犅／犜７０９—２０１９",
+      "clean_text": "6.2 BP1234\n6.2.1 U;p012(|c<=>?+Hqn5()X。\nL5 DZA$%&)BP1234\nz{wc\nz{|c\n<=>?\nP>?\n]>?\n3.00~16.0\n≤1500\n0 +10\n>1500\n0 +15\n>16.0~400\n≤2000\n0 +20\n>2000~3000\n0 +25\n>3000\n0 +30\n>400~450\nR\n6.2.2 aU;p012(|c<=>?μYX,rsqVv0W。\n6.2.3 |14(V012)(|c<=>?+Hqn6()X。\nL6 B%((QRE$%&))BP1234\nz{|c\n<=>?\naU;\nU;\n≤1200\n+200\n+3\n 0\n>1200~1500\n+200\n+5\n 0\n>1500\n+250\n+6\n 0\n6.2.4 TU14(|c<=>?+Hqn7()X。\nL7 CD%()BP1234\nz{|c\nz{wc\n≤4.00\n>4.00~8.00\n>8.00\n120~160\n+1\n0 +2\n0 +2.5\n0\n>160~250\n+1\n0 +2\n0 +2.5\n0\n>250~600\n+2\n0 +2.5\n0 +3\n 0\n>600~900\n+2\n+2.5\n+3\n6.3 [P1234\n6.3.1 p012(¡c<=>?+Hqn8()X。\n犌犅/犜709—2019",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 9,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 615,
+      "unique_chars": 102,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 7,
+      "bbox": null,
+      "raw_text": "L８　A$%&)[P1234\npÁ\\IJ\nz{¡c\n<=>?\n２０００～４０００ａ\n＋２００\n＞４０００～６０００ａ\n＋３００\n＞６０００～８０００ａ\n＋４００\n＞８０００～１００００\n＋５００\n＞１００００～１５０００\n＋７５０\n＞１５０００～２００００\n＋１００\n０\n＞２００００\n＋０．００５×z{¡c\n　０\n　　ａz{wcxy６０．０ｍｍ(12，¡c<=>?\\＋５０\n　０ｍｍ。\n６．３．２　V012(¡c<=>?+Hqn９()X。\nL９　E$%&)[P1234\npÁ\\IJ\nz{¡c\n<=>?\n≤２０００\n＋１００\n＞２０００～８０００\n＋０．００５×z{¡c\n　０\n＞８０００\n＋４００\n７　,-\n７．１　Y\\P\n７．１．１　A$%&\n７．１．１．１　]^_`\n７．１．１．１．１　p012$P[j1iX)Xabc：\nａ）　1jＬ：)X(c³axy４６０ＭＰａ，\\]C\\]R^]_`(12；\nｂ）　1jＨ：)X(c³xy４６０ＭＰａ，';üÍ\\]C\\]R^](12。\n７．１．１．１．２　abc+e¯©:12]na@85bc(xdefYX。Oghicd（85@12\n([j9kl(de）axy１０００ｍｍ，*m¥１０００ｍｍ¡(85。yn¡(hicdm¥¡c\n\\２０００ｍｍ(85。yhcaxy２ｍｍ(abc，a+o\\tjhi。\n７．１．１．２　a=_`\n７．１．１．２．１　p012(abc+Hqn１０()X。Jk$ghabcfc（ＰＦ．Ｂ） +sq\nVv0W，0W($deabcfc（ＰＦ．Ａ）。\n７\n犌犅／犜７０９—２０１９",
+      "clean_text": "L8 A$%&)[P1234\nz{¡c\n<=>?\n2000~4000a\n+200\n>4000~6000a\n+300\n>6000~8000a\n+400\n>8000~10000\n+500\n>10000~15000\n+750\n>15000~20000\n+100\n0\n>20000\n+0.005×z{¡c\n 0\n  az{wcxy60.0mm(12,¡c<=>?\\+50\n 0mm。\n6.3.2 V012(¡c<=>?+Hqn9()X。\nL9 E$%&)[P1234\nz{¡c\n<=>?\n≤2000\n+100\n>2000~8000\n+0.005×z{¡c\n 0\n>8000\n+400\n7 ,-\n7.1 Y\\P\n7.1.1 A$%&\n7.1.1.1 ]^_`\n7.1.1.1.1 p012$P[j1iX)Xabc:\na) 1jL:)X(c3axy460MPa,\\]C\\]R^]_`(12;\nb) 1jH:)X(c3xy460MPa,';üÍ\\]C\\]R^](12。\n7.1.1.1.2 abc+e ̄©:12]na@85bc(xdefYX。Oghicd(85@12\n([j9kl(de)axy1000mm,*m¥1000mm¡(85。yn¡(hicdm¥¡c\n\\2000mm(85。yhcaxy2mm(abc,a+o\\tjhi。\n7.1.1.2 a=_`\n7.1.1.2.1 p012(abc+Hqn10()X。Jk$ghabcfc(PF.B) +sq\nVv0W,0W($deabcfc(PF.A)。\n犌犅/犜709—2019",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 10,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 689,
+      "unique_chars": 90,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 8,
+      "bbox": null,
+      "raw_text": "７．１．１．２．２　­hicd（85@12([j9kl(de）s３００ｍｍ～１０００ｍｍbc，12(abc\nx³p+HqP)X：\nａ）　deabcfc（ＰＦ．Ａ）：1jＬ(abcx³\\hd(１．０％，1j Ｈ(abcx³\\\nhd(１．５％，Zq+a®¯n１０()X；\nｂ）　ghabcfc（ＰＦ．Ｂ）：1jＬ(abcx³\\hd(０．５％，1jＨ(abcx³\\h\nd(１．０％，Zq+a®¯n１０()X。\nL１０　A$%&)Y\\P\npÁ\\IJ\nz{wc\nabc\n1jＬ\n1j Ｈ\n©:¡c\n１０００\n２０００\n１０００\n２０００\nＰＦ．Ａ\nＰＦ．Ｂ\nＰＦ．Ａ\nＰＦ．Ｂ\nＰＦ．Ａ\nＰＦ．Ｂ\nＰＦ．Ａ\nＰＦ．Ｂ\n３．００～５．００\n９\n５\n１４\n１０\n１２\n７\n１７\n１４\n＞５．００～８．００\n８\n５\n１２\n１０\n１１\n７\n１５\n１３\n＞８．００～１５．０\n７\n３\n１１\n６\n１０\n７\n１４\n１２\n＞１５．０～２５．０\n７\n３\n１０\n６\n１０\n７\n１３\n１１\n＞２５．０～４０．０\n６\n３\n９\n６\n９\n７\n１２\n１１\n＞４０．０～２５０\n５\n３\n８\n６\n８\n６\n１２\n１０\n＞２５０～４５０\nR\n７．１．２　E$%&\n７．１．２．１　V012(abc+Hqn１１()X。\n７．１．２．２　y)Xcaxy３００ＭＰａ(V012，Jk$ghabcfc（ＰＦ．Ｂ）\n +sqVv0W，0W($deabcfc（ＰＦ．Ａ）。\nL１１　E$%&)Y\\P\nz{wc\nｍｍ\nz{|c\nｍｍ\nabc／ｍｍ\naxy\n)X(c犚ｅ／ＭＰａ\n≤３００\n＞３００\nＰＦ．Ａ\nＰＦ．Ｂ\n＞３００～３６０\n＞３６０～４２０\n＞４２０\n≤２．００\n≤１２００\n１８\n９\n１８\n２３\n＞１２００～１５００\n２０\n１０\n２３\n３０\n＞１５００\n２５\n１３\n２８\n３８\nR\n＞２．００～２５．４\n≤１２００\n１５\n８\n１８\n２３\n＞１２００～１５００\n１８\n９\n２３\n３０\n＞１５００\n２３\n１２\n２８\n３８\n$R\n８\n犌犅／犜７０９—２０１９",
+      "clean_text": "7.1.1.2.2 ­hicd(85@12([j9kl(de)s300mm~1000mmbc,12(abc\nx3p+HqP)X:\na) deabcfc(PF.A):1jL(abcx3\\hd(1.0%,1j H(abcx3\\\nhd(1.5%,Zq+a® ̄n10()X;\nb) ghabcfc(PF.B):1jL(abcx3\\hd(0.5%,1jH(abcx3\\h\nd(1.0%,Zq+a® ̄n10()X。\nL10 A$%&)Y\\P\nz{wc\nabc\n1jL\n1j H\n©:¡c\n1000\n2000\n1000\n2000\nPF.A\nPF.B\nPF.A\nPF.B\nPF.A\nPF.B\nPF.A\nPF.B\n3.00~5.00\n9\n5\n14\n10\n12\n7\n17\n14\n>5.00~8.00\n8\n5\n12\n10\n11\n7\n15\n13\n>8.00~15.0\n7\n3\n11\n6\n10\n7\n14\n12\n>15.0~25.0\n7\n3\n10\n6\n10\n7\n13\n11\n>25.0~40.0\n6\n3\n9\n6\n9\n7\n12\n11\n>40.0~250\n5\n3\n8\n6\n8\n6\n12\n10\n>250~450\nR\n7.1.2 E$%&\n7.1.2.1 V012(abc+Hqn11()X。\n7.1.2.2 y)Xcaxy300MPa(V012,Jk$ghabcfc(PF.B)\n +sqVv0W,0W($deabcfc(PF.A)。\nL11 E$%&)Y\\P\nz{wc\nmm\nz{|c\nmm\nabc/mm\naxy\n)X(c犚e/MPa\n≤300\n>300\nPF.A\nPF.B\n>300~360\n>360~420\n>420\n≤2.00\n≤1200\n18\n9\n18\n23\n>1200~1500\n>1500\nR\n>2.00~25.4\n≤1200\n>1200~1500\n>1500\n$R\n犌犅/犜709—2019",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 11,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 736,
+      "unique_chars": 133,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 9,
+      "bbox": null,
+      "raw_text": "７．１．３　bc_`\n７．１．３．１　­\"#v)XcZ)XabcJk ，p0123V012(abcµ\n，rsqVv0W。\n７．１．３．２　O¥r14(abcÍJk，s¥rs@tuvwxy:(z»P，')\nX，rsqVv0W。\n７．１．３．３　O¥r14(abcÍJk，s¥r14{|}ib~8，n１１)X³%¥y¥\nr14U?(12。\n７．２　def\n７．２．１　p012(+wx12$%56U?8，U;p012(+axy¡\nc(０．２％。\n７．２．２　|14（TU14）3V012($n１２()X。aU(aU;|14\n ，[a¡c$８．１aU(aU;14(wc、|c[a¡()X。\nL１２　B%(（QRCD%(）'E$%&)def\npÁ\\IJ\nj\nz{¡c\nz{|c\n，axy\nU;\naU;\n©:¡c\nV012\n＜５０００\n≥６００\n¡c×０．３％\n¡c×０．４％\n¡c\n≥５０００\n≥６００\n１５\n２０\nN«５０００ｍｍ¡c\n14\n—\n≥６００\n１５\n２０\nN«５０００ｍｍ¡c\n—\n＜６００\n１５\n—\n—\n７．３　ghP\n７．３．１　12(£c+wx12$56U?8。V0123U;p012(£c¤¥\n¨©: +axy12|c(１％；V0123U;p012(£c¤¥¦§¨©: ¦\n§¡c?³（³）(t+axy12|c(１％（｜犡１－犡２｜／２≤１％×|c）。 $\n%¨©:。\n７．３．２　wcxy４００ｍｍ(U;p012，£cµYX，rsqVv0W。\n７．４　i-\n14+:?@。14@(t8hc+a®¯n１３()X。\nL１３　i-jP\npÁ\\IJ\nz{|c\n8hc\nU;\naU;\n≤１０００\n２０\n５０\n＞１０００\n３０\n６０\n９\n犌犅／犜７０９—２０１９",
+      "clean_text": "7.1.3 bc_`\n7.1.3.1 ­\"#v)XcZ)XabcJk ,p0123V012(abcμ\n,rsqVv0W。\n7.1.3.2 O¥r14(abcÍJk,s¥rs@tuvwxy:(z»P,')\nX,rsqVv0W。\n7.1.3.3 O¥r14(abcÍJk,s¥r14{|}ib~8,n11)X3%¥y¥\nr14U?(12。\n7.2 def\n7.2.1 p012(+wx12$%56U?8,U;p012(+axy¡\nc(0.2%。\n7.2.2 |14(TU14)3V012($n12()X。aU(aU;|14\n ,[a¡c$8.1aU(aU;14(wc、|c[a¡()X。\nL12 B%((QRCD%()'E$%&)def\nj\nz{¡c\nz{|c\n,axy\nU;\naU;\n©:¡c\nV012\n<5000\n≥600\n¡c×0.3%\n¡c×0.4%\n¡c\n≥5000\n≥600\n15\n20 N«5000mm¡c\n14 <600\n≥600\n15\n20 N«5000mm¡c\n15\n7.3 ghP\n7.3.1 12(£c+wx12$56U?8。V0123U;p012(£c¤¥\n ̈©: +axy12|c(1%;V0123U;p012(£c¤¥¦§ ̈©: ¦\n§¡c?3(3)(t+axy12|c(1%(|犡1-犡2|/2≤1%×|c)。 $\n% ̈©:。\n7.3.2 wcxy400mm(U;p012,£cμYX,rsqVv0W。\n7.4 i-\n14+:?@。14@(t8hc+a® ̄n13()X。\nL13 i-jP\nz{|c\n8hc\nU;\naU;\n≤1000\n>1000\n犌犅/犜709—2019",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 12,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 502,
+      "unique_chars": 108,
+      "image_area_ratio": 0.0484,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 1,
+      "bbox": null,
+      "raw_text": "８　*+0,-k/\n８．１　Ylm[P\naU(aU;14wc、|c ，[a(¡c犔\\９０／z{wc（犔pÁ\\\nｍｍ，z{wcpÁ\\ｍｍ），Z+axy２０ｍ。\n８．２　OP\nU;14（V012）sdT;ay２５ｍｍ_©:；aU;14（V012）sdT;a\ny４０ｍｍ_©:。U;p012sd;<（T;3D;）ay２５ｍｍ_©:；aU;p012(\n©:<ÁµR。\n８．３　BP\n|c+s8y12C14v§(Á©:。\n８．４　[P\n12Lx8(¡c。\n８．５　Y\\P\n８．５．１　o12µsba]，C12!9:7a RNO¡¢。\n８．５．２　¥tP¡c\\１０００ｍｍC２０００ｍｍ(85，sdp012T;£.２５ｍｍ3dD;£.\\\n２００ｍｍC１００ｍｍ¤¥L(NO¦，©:12]na@85bc(xde，Z¬１。\n　　§W：\n１———dT;(8de（２５ｍｍ）；\n２———abc(©:¤；\n３———dD;(8de，deabcfc（ＰＦ．Ａ）\\２００ｍｍ，ghabcfc（ＰＦ．Ｂ）\\１００ｍｍ。\nn１　A$%&Y\\P)k/o\n８．５．３　©:p012h¨]na@85bc(xde，Z¬２。\n０１\n犌犅／犜７０９—２０１９",
+      "clean_text": "8 *+0,-k/\n8.1 Ylm[P\naU(aU;14wc、|c ,[a(¡c犔\\90/z{wc(犔pÁ\\\nmm,z{wcpÁ\\mm),Z+axy20m。\n8.2 OP\nU;14(V012)sdT;ay25mm_©:;aU;14(V012)sdT;a\ny40mm_©:。U;p012sd;<(T;3D;)ay25mm_©:;aU;p012(\n©:<ÁμR。\n8.3 BP\n|c+s8y12C14v§(Á©:。\n8.4 [P\n12Lx8(¡c。\n8.5 Y\\P\n8.5.1 o12μsba],C12!9:7a RNO¡¢。\n8.5.2 ¥tP¡c\\1000mmC2000mm(85,sdp012T;£.25mm3dD;£.\\\n200mmC100mm¤¥L(NO¦,©:12]na@85bc(xde,Z¬1。\n  §W:\n1———dT;(8de(25mm);\n2———abc(©:¤;\n3———dD;(8de,deabcfc(PF.A)\\200mm,ghabcfc(PF.B)\\100mm。\nn1 A$%&Y\\P)k/o\n8.5.3 ©:p012h ̈]na@85bc(xde,Z¬2。\n犌犅/犜709—2019",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 13,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 191,
+      "unique_chars": 61,
+      "image_area_ratio": 0.1537,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 11,
+      "bbox": null,
+      "raw_text": "　　§W：\n１———85；\n２———p012；\n犪———h©cd；\n犫———abc。\nn２　A$%&Y\\Pk/\n８．５．４　©:V012Pna@babc(xde，Z¬３。\n　　§W：\n１———abc。\nn３　E$%&)Y\\Pk/\n８．６　def\n©:12C14(ª8;@V9©:<i[l8§bc(xde，Z¬４。\n　　§W：\n１———；\n２———ª8;；\n３———85（§）。\nn４　def)k/\n１１\n犌犅／犜７０９—２０１９",
+      "clean_text": "  §W:\n1———85;\n2———p012;\n犪———h©cd;\n犫———abc。\nn2 A$%&Y\\Pk/\n8.5.4 ©:V012Pna@babc(xde,Z¬3。\n  §W:\n1———abc。\nn3 E$%&)Y\\Pk/\n8.6 def\n©:12C14(a8;@V9©:<i[l8§bc(xde,Z¬4。\n  §W:\n1———;\n2———a8;;\n3———85(§)。\nn4 def)k/\n犌犅/犜709—2019",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 14,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 361,
+      "unique_chars": 94,
+      "image_area_ratio": 0.1262,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 21,
+      "bbox": null,
+      "raw_text": "８．７　ghP\n12(£c¤¥'P[F¨bt©:：\nａ）　¨：12(D;sT;(8¡c，Z¬５。\n　　§W：\n１———£c；\n２———85（§）；\n３———;。\nn５　ghP)k/（pqr）\n　　ｂ）　¦§¨：12([j¦§¡c（¬６(犡１、犡２）?³（³）(１／２，Z¬６。\n　　§W：\n１　　———12¡c；\n２\n———12|c；\n犡１、犡２———¦§¡c。\nn６　ghP)k/（stur）\n９　./\n９．１　12$`«C9:A，14$9:A。\n９．２　12$`«9:A ，`«¬9¤¥z{56、­1®c\\７．８５ｋｇ／ｄｍ３{|¬¯，4U1F$\nA+\"#()X¬9。\n９．３　­12(wc<=>?\\}X^>?C[>? ，`«¬9ü¤¥(wc\\<=(xwc3\nwc(b°³。\n９．４　12`«¬9$n１４)X(¬¯¨{|¬¯。\n２１\n犌犅／犜７０９—２０１９",
+      "clean_text": "8.7 ghP\n12(£c¤¥'P[F ̈bt©::\na)  ̈:12(D;sT;(8¡c,Z¬5。\n  §W:\n1———£c;\n2———85(§);\n3———;。\nn5 ghP)k/(pqr)\n  b) ¦§ ̈:12([j¦§¡c(¬6(犡1、犡2)?3(3)(1/2,Z¬6。\n  §W:\n1  ———12¡c;\n2 ———12|c;\n犡1、犡2———¦§¡c。\nn6 ghP)k/(stur)\n9 ./\n9.1 12$`«C9:A,14$9:A。\n9.2 12$`«9:A ,`«¬9¤¥z{56、­1®c\\7.85kg/dm3{|¬ ̄,4U1F$\nA+\"#()X¬9。\n9.3 ­12(wc<=>?\\}X^>?C[>? ,`«¬9ü¤¥(wc\\<=(xwc3\nwc(b°3。\n9.4 12`«¬9$n14)X(¬ ̄ ̈{|¬ ̄。\n犌犅/犜709—2019",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 15,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 265,
+      "unique_chars": 71,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 31,
+      "bbox": null,
+      "raw_text": "L１４　%&vwx.)xyhr\n¬¯±²\n¬¯¨\n³g(G°\n´!9:／ｋｇ／（ｍｍ·ｍ２）７．８５（wc１ｍｍ，aµ１ｍ２(9:）\npÁ9:／ｋｇ／ｍ２\n´!9:［ｋｇ／（ｍｍ·ｍ２）］×wc（ｍｍ）\nG°±Í¶²·４Á\n12(aµ／ｍ２\n|c（ｍ）×¡c（ｍ）\nG°±Í¶²·４Á\ntu12(9:／ｋｇ\npÁ9:（ｋｇ／ｍ２）×aµ（ｍ２）\nG°±Í¶²·３Á，­®¯１０００ｋｇ \nG°±ｋｇ(²³\n9:／ｋｇ\n¸u129:b3\nｋｇ(²³\n１０　z{|}\n©:3¬¯³g$%G°³Bg¨{|G°，G°)*$ＧＢ／Ｔ８１７０()X¹|。\n３１\n犌犅／犜７０９—２０１９",
+      "clean_text": "L14 %&vwx.)xyhr\n¬ ̄±2\n¬ ̄ ̈\n3g(G°\n ́!9:/kg/(mm·m2)7.85(wc1mm,aμ1m2(9:)\npÁ9:/kg/m2\n ́!9:[kg/(mm·m2)]×wc(mm)\nG°±Í¶2·4Á\n12(aμ/m2\n|c(m)×¡c(m)\nG°±Í¶2·4Á\ntu12(9:/kg\npÁ9:(kg/m2)×aμ(m2)\nG°±Í¶2·3Á,­® ̄1000kg \nG°±kg(23\n9:/kg\n ̧u129:b3\nkg(23\n10 z{|}\n©:3¬ ̄3g$%G°3Bg ̈{|G°,G°)*$GB/T8170()X1|。\n犌犅/犜709—2019",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 16,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 459,
+      "unique_chars": 51,
+      "image_area_ratio": 0.0,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 41,
+      "bbox": null,
+      "raw_text": "~　　犃\n（8~）\nA$%&OP1234\n　　nＡ．１&'Sp012wc<=>?。\nL犃．１　A$%&OP1234\npÁ\\IJ\nz{|c\nwc<=>?\nＮj>?\nＡj>?\nＢj>?\nＣj>?\nP>?\n]>?\nP>?\n]>?\nP>?\n]>?\nP>?\n]>?\n３．００～＜５．００\n－０．５\n＋０．５\n－０．３\n＋０．７\n－０．３\n＋０．７\n０\n＋１．０\n５．００～＜８．００\n－０．６\n＋０．６\n－０．４\n＋０．８\n－０．３\n＋０．９\n０\n＋１．２\n８．００～＜１５．０\n－０．７\n＋０．７\n－０．５\n＋０．９\n－０．３\n＋１．１\n０\n＋１．４\n１５．０～＜２５．０\n－０．８\n＋０．８\n－０．６\n＋１．０\n－０．３\n＋１．３\n０\n＋１．６\n２５．０～＜４０．０\n－１．０\n＋１．０\n－０．７\n＋１．３\n－０．３\n＋１．７\n０\n＋２．０\n４０．０～＜８０．０\n－１．３\n＋１．３\n－０．９\n＋１．７\n－０．３\n＋２．３\n０\n＋２．６\n８０．０～＜１５０\n－１．６\n＋１．６\n－１．１\n＋２．１\n－０．３\n＋２．９\n０\n＋３．２\n１５０～＜２５０\n－１．８\n＋１．８\n－１．２\n＋２．４\n－０．３\n＋３．３\n０\n＋３．６\n２５０～４００\n－２．４\n＋２．４\n－１．３\n＋３．５\n－０．３\n＋４．５\n０\n＋４．８\n４１\n犌犅／犜７０９—２０１９",
+      "clean_text": "~  犃\n(8~)\nA$%&OP1234\n  nA.1&'Sp012wc<=>?。\nL犃.1 A$%&OP1234\nz{|c\nwc<=>?\nNj>?\nAj>?\nBj>?\nCj>?\nP>?\n]>?\nP>?\n]>?\nP>?\n]>?\nP>?\n]>?\n3.00~<5.00\n-0.5\n+0.5\n-0.3\n+0.7\n-0.3\n+0.7\n0 +1.0\n5.00~<8.00\n-0.6\n+0.6\n-0.4\n+0.8\n-0.3\n+0.9\n0 +1.2\n8.00~<15.0\n-0.7\n+0.7\n-0.5\n+0.9\n-0.3\n+1.1\n0 +1.4\n15.0~<25.0\n-0.8\n+0.8\n-0.6\n+1.0\n-0.3\n+1.3\n0 +1.6\n25.0~<40.0\n-1.0\n+1.0\n-0.7\n+1.3\n-0.3\n+1.7\n0 +2.0\n40.0~<80.0\n-1.3\n+1.3\n-0.9\n+1.7\n-0.3\n+2.3\n0 +2.6\n80.0~<150\n-1.6\n+1.6\n-1.1\n+2.1\n-0.3\n+2.9\n0 +3.2\n150~<250\n-1.8\n+1.8\n-1.2\n+2.4\n-0.3\n+3.3\n0 +3.6\n250~400\n-2.4\n+2.4\n-1.3\n+3.5\n-0.3\n+4.5\n0 +4.8\n犌犅/犜709—2019",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "role": "cover",
+      "part": "",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 191,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 2,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1221,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "7.1.2"
+      ]
+    },
+    {
+      "page": 3,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 521,
+      "double_spread": false,
+      "book_page": 1,
+      "clause_nos": [
+        "7.1.2"
+      ]
+    },
+    {
+      "page": 4,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 831,
+      "double_spread": false,
+      "book_page": 2,
+      "clause_nos": [
+        "5.2.1",
+        "5.2.2",
+        "5.2.3",
+        "5.2.4",
+        "5.2.5",
+        "5.2.6",
+        "6.1.1",
+        "6.1.1.1",
+        "6.1.1.2",
+        "6.1.1.3",
+        "6.1.1.4",
+        "7.1.2"
+      ]
+    },
+    {
+      "page": 5,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 348,
+      "double_spread": false,
+      "book_page": 3,
+      "clause_nos": [
+        "6.1.2",
+        "6.1.2.1",
+        "6.1.2.2",
+        "6.1.2.3",
+        "7.1.2"
+      ]
+    },
+    {
+      "page": 6,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1433,
+      "double_spread": false,
+      "book_page": 4,
+      "clause_nos": [
+        "6.1.2.3",
+        "7.1.2"
+      ]
+    },
+    {
+      "page": 7,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1435,
+      "double_spread": false,
+      "book_page": 5,
+      "clause_nos": [
+        "6.1.2.3",
+        "7.1.2"
+      ]
+    },
+    {
+      "page": 8,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 474,
+      "double_spread": false,
+      "book_page": 6,
+      "clause_nos": [
+        "6.2.1",
+        "6.2.2",
+        "6.2.3",
+        "6.2.4",
+        "6.3.1",
+        "7.1.2"
+      ]
+    },
+    {
+      "page": 9,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 615,
+      "double_spread": false,
+      "book_page": 7,
+      "clause_nos": [
+        "6.3.1",
+        "6.3.2",
+        "7.1.1",
+        "7.1.1.1",
+        "7.1.1.2",
+        "7.1.2"
+      ]
+    },
+    {
+      "page": 10,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 689,
+      "double_spread": false,
+      "book_page": 8,
+      "clause_nos": [
+        "7.1.1.2",
+        "7.1.2",
+        "7.1.2.1",
+        "7.1.2.2"
+      ]
+    },
+    {
+      "page": 11,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 736,
+      "double_spread": false,
+      "book_page": 9,
+      "clause_nos": [
+        "7.1.3",
+        "7.1.3.1",
+        "7.1.3.2",
+        "7.1.3.3",
+        "7.2.1",
+        "7.2.2",
+        "7.3.1",
+        "7.3.2"
+      ]
+    },
+    {
+      "page": 12,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 502,
+      "double_spread": false,
+      "book_page": 1,
+      "clause_nos": [
+        "7.3.2",
+        "8.5.1",
+        "8.5.2",
+        "8.5.3"
+      ]
+    },
+    {
+      "page": 13,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 191,
+      "double_spread": false,
+      "book_page": 11,
+      "clause_nos": [
+        "8.5.3",
+        "8.5.4"
+      ]
+    },
+    {
+      "page": 14,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 361,
+      "double_spread": false,
+      "book_page": 21,
+      "clause_nos": [
+        "8.5.4"
+      ]
+    },
+    {
+      "page": 15,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 265,
+      "double_spread": false,
+      "book_page": 31,
+      "clause_nos": [
+        "8.5.4"
+      ]
+    },
+    {
+      "page": 16,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 459,
+      "double_spread": false,
+      "book_page": 41,
+      "clause_nos": [
+        "8.5.4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "edition_id": "建设部令第110号",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 第九条：按续行并入原条（第 3 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "第九条",
+      "page": 4,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    }
+  ]
+}

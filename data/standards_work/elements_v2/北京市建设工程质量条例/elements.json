@@ -1,0 +1,3388 @@
+{
+  "metadata": {
+    "edition_id": "北京市建设工程质量条例",
+    "standard_code": "北京市建设工程质量条例",
+    "name_zh": "北京市建设工程质量条例",
+    "version": null,
+    "status": "unknown",
+    "source_pdf": "data/standards/pdfs/北京市建设工程质量条例.pdf",
+    "source_pdf_sha256": "428ce1e58b5634b707ccdd8d07ea3e715e8aab69b19687f29217d13466bccb92",
+    "page_count": 15,
+    "doc_type": "policy_notice",
+    "extractor_version": "v2.0.0",
+    "ocr_engine_version": "tesseract 5.5.2",
+    "publish_date": null,
+    "implement_date": null,
+    "part_boundaries": {
+      "body_start_page": 1,
+      "explanation_start_page": null,
+      "explanation_source": null,
+      "drafting_note_start_page": null,
+      "explanation_body_start_page": null
+    },
+    "toc_pages": []
+  },
+  "chapters": [
+    {
+      "level": "chapter",
+      "id": "第一章",
+      "title": "总则",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 1,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "第二章",
+      "title": "建设工程有关单位的质量责任",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 1,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "第三章",
+      "title": "建设工程有关人员的质量责任",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 3,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "第四章",
+      "title": "工程建设各阶段的质量责任",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 3,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "第五章",
+      "title": "建设工程质量保障",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 8,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "第六章",
+      "title": "法律责任",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 10,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "第七章",
+      "title": "附则",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 15,
+      "synthetic_id": false
+    }
+  ],
+  "appendices": [],
+  "clauses": [
+    {
+      "clause_no": "第一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第一章",
+      "heading": "为了明确建设工程质量责任,加强建设工程质量管理,保障建设工程质",
+      "raw_text": "第一条 为了明确建设工程质量责任，加强建设工程质量管理，保障建设工程质\n量，保护人民生命和财产安全，根据《中华人民共和国建筑法》、《建设工程质\n量管理条例》和其他有关法律、行政法规，结合本市实际情况，制定本条例。",
+      "clean_text": "第一条 为了明确建设工程质量责任,加强建设工程质量管理,保障建设工程质\n量,保护人民生命和财产安全,根据《中华人民共和国建筑法》、《建设工程质\n量管理条例》和其他有关法律、行政法规,结合本市实际情况,制定本条例。",
+      "text_sha256": "8953d0113b8b2b28c7ca11733814380acce06250f11c16da91e032711f4633f0",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            95.8,
+            199.5,
+            516.2,
+            256.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第一章",
+      "heading": "在本市行政区域内从事建设工程新建、改建、扩建、修缮等活动及对建",
+      "raw_text": "第二条 在本市行政区域内从事建设工程新建、改建、扩建、修缮等活动及对建\n设工程质量实施监督管理的，应当遵守本条例。\n本条例所称建设工程，包括房屋建筑和市政基础设施工程。",
+      "clean_text": "第二条 在本市行政区域内从事建设工程新建、改建、扩建、修缮等活动及对建\n设工程质量实施监督管理的,应当遵守本条例。\n本条例所称建设工程,包括房屋建筑和市政基础设施工程。",
+      "text_sha256": "16f72612749d36a45491bd3a21f3303d0fd0f5613eaae2d2a676497139660cb7",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            95.8,
+            266.3,
+            516.2,
+            330.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第一章",
+      "heading": "建设、勘察、设计、施工、监理、检测、监测、施工图审查、预拌混凝",
+      "raw_text": "第三条 建设、勘察、设计、施工、监理、检测、监测、施工图审查、预拌混凝\n土生产等建设工程有关单位和人员应当依照法律、法规、工程建设标准和合同约\n定从事工程建设活动，承担质量责任。",
+      "clean_text": "第三条 建设、勘察、设计、施工、监理、检测、监测、施工图审查、预拌混凝\n土生产等建设工程有关单位和人员应当依照法律、法规、工程建设标准和合同约\n定从事工程建设活动,承担质量责任。",
+      "text_sha256": "8ea74c57331ef05cce7fb2bb2545193fc5cf48542eaf2c4944e02cdc58a497f5",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            95.8,
+            339.8,
+            516.2,
+            397.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第一章",
+      "heading": "住房城乡建设行政主管部门负责建设工程质量监督管理工作;市政市",
+      "raw_text": "第四条 住房城乡建设行政主管部门负责建设工程质量监督管理工作；市政市\n容、园林绿化、文物、民防等行政主管部门负责公用设施、园林绿化、文物、人\n民防空等专业工程质量监督管理工作；规划行政主管部门负责勘察设计质量监督\n管理工作。\n交通、水务、公安消防、质监、环保、气象等部门按照各自职责，负责相关监督\n管理工作。",
+      "clean_text": "第四条 住房城乡建设行政主管部门负责建设工程质量监督管理工作;市政市\n容、园林绿化、文物、民防等行政主管部门负责公用设施、园林绿化、文物、人\n民防空等专业工程质量监督管理工作;规划行政主管部门负责勘察设计质量监督\n管理工作。\n交通、水务、公安消防、质监、环保、气象等部门按照各自职责,负责相关监督\n管理工作。",
+      "text_sha256": "f7a468fa0d69a9e341b24463fbebd2e39dc5731500418ab2967b712276d0a514",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            95.8,
+            407.3,
+            516.2,
+            531.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第一章",
+      "heading": "建设工程相关行业协会、学会应当加强行业自律,引导会员单位和人员",
+      "raw_text": "第五条 建设工程相关行业协会、学会应当加强行业自律，引导会员单位和人员\n依法从事工程建设活动，可以提供咨询、培训、信息、技术等服务，建立行业信\n用评价制度，向建设工程监督管理部门提出改进工作的意见和建议，维护行业、\n会员的合法权益和共同经济利益。",
+      "clean_text": "第五条 建设工程相关行业协会、学会应当加强行业自律,引导会员单位和人员\n依法从事工程建设活动,可以提供咨询、培训、信息、技术等服务,建立行业信\n用评价制度,向建设工程监督管理部门提出改进工作的意见和建议,维护行业、\n会员的合法权益和共同经济利益。",
+      "text_sha256": "cc69385efbc76ae341b02475bec5f365fdcb529bc9076b1f1481f9643efd722f",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            95.8,
+            541.5,
+            516.2,
+            619.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第一章",
+      "heading": "本市鼓励第三方机构开展建设工程质量认证、检测、咨询、培训、保",
+      "raw_text": "第六条 本市鼓励第三方机构开展建设工程质量认证、检测、咨询、培训、保\n险、担保、信用评价等服务。",
+      "clean_text": "第六条 本市鼓励第三方机构开展建设工程质量认证、检测、咨询、培训、保\n险、担保、信用评价等服务。",
+      "text_sha256": "cee0a3c9e109d0db7c0a9976cdf654c4eb2a1655d57d8f3279f2cf49594f1cc2",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            95.8,
+            628.5,
+            516.2,
+            666.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第七条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第一章",
+      "heading": "任何单位或者个人有权举报工程建设违法违规行为,投诉建设工程质量",
+      "raw_text": "第七条 任何单位或者个人有权举报工程建设违法违规行为，投诉建设工程质量\n事故和质量缺陷。",
+      "clean_text": "第七条 任何单位或者个人有权举报工程建设违法违规行为,投诉建设工程质量\n事故和质量缺陷。",
+      "text_sha256": "c5130fc29dac8aeaf290d95bead7ee27b0cc81af77edfa39151a30213f3d7ae0",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            95.8,
+            675.8,
+            516.2,
+            712.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第八条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第二章",
+      "heading": "建设单位依法对建设工程质量负责。建设单位应当落实法律法规规定的",
+      "raw_text": "第八条 建设单位依法对建设工程质量负责。建设单位应当落实法律法规规定的\n建设单位责任，建立工程质量责任制，对建设工程各阶段实施质量管理，督促建\n设工程有关单位和人员落实质量责任，处理建设过程和保修阶段建设工程质量缺\n陷和事故。",
+      "clean_text": "第八条 建设单位依法对建设工程质量负责。建设单位应当落实法律法规规定的\n建设单位责任,建立工程质量责任制,对建设工程各阶段实施质量管理,督促建\n设工程有关单位和人员落实质量责任,处理建设过程和保修阶段建设工程质量缺\n陷和事故。",
+      "text_sha256": "5971e658eda99dbb03046afe327bf5787c4c73a3520769340d3d85060d5f41ae",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            107.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第九条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第二章",
+      "heading": "勘察单位对建设工程勘察质量负责。勘察单位应当按照法律法规和工程",
+      "raw_text": "第九条 勘察单位对建设工程勘察质量负责。勘察单位应当按照法律法规和工程\n建设强制性标准开展勘察工作，勘探、测试、测量和试验原始记录应当真实、准\n确、完整，签署齐全。",
+      "clean_text": "第九条 勘察单位对建设工程勘察质量负责。勘察单位应当按照法律法规和工程\n建设强制性标准开展勘察工作,勘探、测试、测量和试验原始记录应当真实、准\n确、完整,签署齐全。",
+      "text_sha256": "97a94d806db2c2178f3b3b89c7b35c650428e7c90a422a3df05d87f71ee023e5",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            117.0,
+            516.2,
+            174.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第二章",
+      "heading": "设计单位对建设工程设计质量负责。设计单位应当按照法律法规和工程",
+      "raw_text": "第十条 设计单位对建设工程设计质量负责。设计单位应当按照法律法规和工程\n建设强制性标准开展设计工作，保证设计质量。",
+      "clean_text": "第十条 设计单位对建设工程设计质量负责。设计单位应当按照法律法规和工程\n建设强制性标准开展设计工作,保证设计质量。",
+      "text_sha256": "af3e21baca842a0040c21d6bb2ae9139940d549686505481707b0c2c8812aae2",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            183.8,
+            516.2,
+            221.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第二章",
+      "heading": "施工单位对建设工程施工质量负责。施工单位应当按照工程建设标",
+      "raw_text": "第十一条 施工单位对建设工程施工质量负责。施工单位应当按照工程建设标\n准、施工图设计文件施工，使用合格的建筑材料、建筑构配件和设备，不得偷工\n减料，加强施工安全管理，实行绿色施工。",
+      "clean_text": "第十一条 施工单位对建设工程施工质量负责。施工单位应当按照工程建设标\n准、施工图设计文件施工,使用合格的建筑材料、建筑构配件和设备,不得偷工\n减料,加强施工安全管理,实行绿色施工。",
+      "text_sha256": "7e13656597a20f72ff844af2d421b0491ad166b8d752ba13af9bcd017b27f743",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            231.0,
+            516.2,
+            288.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第二章",
+      "heading": "勘察、设计、施工总承包单位依法实施分包的,分包单位应当具备相",
+      "raw_text": "第十二条 勘察、设计、施工总承包单位依法实施分包的，分包单位应当具备相\n应资质、技术条件，并对承担的勘察、设计、施工质量负责。勘察、设计、施工\n总承包单位应当对分包单位进行监督管理。",
+      "clean_text": "第十二条 勘察、设计、施工总承包单位依法实施分包的,分包单位应当具备相\n应资质、技术条件,并对承担的勘察、设计、施工质量负责。勘察、设计、施工\n总承包单位应当对分包单位进行监督管理。",
+      "text_sha256": "9b39b77480fcb1f0f8d59b8c424f912e258bbb89291da16c6668bb1869d5e1ee",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            297.8,
+            516.2,
+            355.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第二章",
+      "heading": "监理单位对监理工作负责。监理单位应当按照法律法规、工程建设标",
+      "raw_text": "第十三条 监理单位对监理工作负责。监理单位应当按照法律法规、工程建设标\n准和施工图设计文件对施工质量实施监理。",
+      "clean_text": "第十三条 监理单位对监理工作负责。监理单位应当按照法律法规、工程建设标\n准和施工图设计文件对施工质量实施监理。",
+      "text_sha256": "af43131e42d3904a779818d11fc87387abcf2d1baed5fe2a93c2360f5c1ad10c",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            365.3,
+            516.2,
+            402.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第二章",
+      "heading": "工程质量检测单位、房屋安全鉴定单位应当按照法律法规、工程建设",
+      "raw_text": "第十四条 工程质量检测单位、房屋安全鉴定单位应当按照法律法规、工程建设\n标准，在规定范围内开展检测、鉴定活动，并对检测、鉴定数据和检测、鉴定报\n告的真实性、准确性负责。",
+      "clean_text": "第十四条 工程质量检测单位、房屋安全鉴定单位应当按照法律法规、工程建设\n标准,在规定范围内开展检测、鉴定活动,并对检测、鉴定数据和检测、鉴定报\n告的真实性、准确性负责。",
+      "text_sha256": "9cd62208f4dca41dc2aec788fa45f0ee568d5b53c274f739424edd33b731924a",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            411.8,
+            516.2,
+            469.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第二章",
+      "heading": "工程监测单位应当按照法律法规、工程建设标准和施工图设计文件实",
+      "raw_text": "第十五条 工程监测单位应当按照法律法规、工程建设标准和施工图设计文件实\n施监测，并对监测数据的真实性、准确性和可靠性负责。",
+      "clean_text": "第十五条 工程监测单位应当按照法律法规、工程建设标准和施工图设计文件实\n施监测,并对监测数据的真实性、准确性和可靠性负责。",
+      "text_sha256": "d6f1cb67fb497d1467859b14c4ceb32ebb2cad1621d5c31d4f3555791a7eecd0",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            479.3,
+            516.2,
+            516.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第二章",
+      "heading": "建筑材料、建筑构配件和设备的生产单位和供应单位按照规定对产品",
+      "raw_text": "第十六条 建筑材料、建筑构配件和设备的生产单位和供应单位按照规定对产品\n质量负责。\n建筑材料、建筑构配件和设备进场时，供应单位应当按照规定提供真实、有效的\n质量证明文件。结构性材料、重要功能性材料和设备进场检验合格后，供应单位\n应当按照规定报送供应单位名称、材料技术指标、采购单位和采购数量等信息。\n供应涉及建筑主体和承重结构材料的单位，其法定代表人还应当签署工程质量终\n身责任承诺书。",
+      "clean_text": "第十六条 建筑材料、建筑构配件和设备的生产单位和供应单位按照规定对产品\n质量负责。\n建筑材料、建筑构配件和设备进场时,供应单位应当按照规定提供真实、有效的\n质量证明文件。结构性材料、重要功能性材料和设备进场检验合格后,供应单位\n应当按照规定报送供应单位名称、材料技术指标、采购单位和采购数量等信息。\n供应涉及建筑主体和承重结构材料的单位,其法定代表人还应当签署工程质量终\n身责任承诺书。",
+      "text_sha256": "d92e3398d1c5b4da6b347e40a01f9b0983eeb74e02da0a9cf7c3a52e611c8015",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            525.8,
+            516.2,
+            670.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十七条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第二章",
+      "heading": "预拌混凝土生产单位应当具备相应资质,对预拌混凝土的生产质量负",
+      "raw_text": "第十七条 预拌混凝土生产单位应当具备相应资质，对预拌混凝土的生产质量负\n责。\n预拌混凝土生产单位应当对原材料质量进行检验，对配合比进行设计，按照配合\n比通知单生产，并按照法律法规和标准对生产质量进行验收。",
+      "clean_text": "第十七条 预拌混凝土生产单位应当具备相应资质,对预拌混凝土的生产质量负\n责。\n预拌混凝土生产单位应当对原材料质量进行检验,对配合比进行设计,按照配合\n比通知单生产,并按照法律法规和标准对生产质量进行验收。",
+      "text_sha256": "23daccd176f519c1f01d3d3ba046ff25cd29b3c4f3976c469b2bbd5fba4eae08",
+      "page_from": 2,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            680.3,
+            516.2,
+            718.1
+          ]
+        },
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            66.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十八条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第三章",
+      "heading": "建设、勘察、设计、施工、监理等单位的法定代表人应当签署授权委",
+      "raw_text": "第十八条 建设、勘察、设计、施工、监理等单位的法定代表人应当签署授权委\n托书，明确各自建设工程项目负责人。\n项目负责人应当签署工程质量终身责任承诺书。\n法定代表人和项目负责人在工程设计使用年限内对工程建设相应质量承担直接责\n任。",
+      "clean_text": "第十八条 建设、勘察、设计、施工、监理等单位的法定代表人应当签署授权委\n托书,明确各自建设工程项目负责人。\n项目负责人应当签署工程质量终身责任承诺书。\n法定代表人和项目负责人在工程设计使用年限内对工程建设相应质量承担直接责\n任。",
+      "text_sha256": "61e11b78287f942789c656fdc83ae8f5dba350a1ba0556505798353b6774479e",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            102.8,
+            516.2,
+            212.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十九条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第三章",
+      "heading": "建设单位项目负责人负责组织协调建设工程各阶段的质量管理工作,",
+      "raw_text": "第十九条 建设单位项目负责人负责组织协调建设工程各阶段的质量管理工作，\n督促有关单位落实质量责任，并对由其违法违规或不当行为造成的工程质量事故\n或者质量问题承担责任。\n勘察、设计单位项目负责人对因勘察、设计导致的工程质量事故或者质量问题承\n担责任。\n施工单位项目负责人对因施工导致的工程质量事故或者质量问题承担责任。\n监理单位项目负责人对施工质量承担监理责任。",
+      "clean_text": "第十九条 建设单位项目负责人负责组织协调建设工程各阶段的质量管理工作,\n督促有关单位落实质量责任,并对由其违法违规或不当行为造成的工程质量事故\n或者质量问题承担责任。\n勘察、设计单位项目负责人对因勘察、设计导致的工程质量事故或者质量问题承\n担责任。\n施工单位项目负责人对因施工导致的工程质量事故或者质量问题承担责任。\n监理单位项目负责人对施工质量承担监理责任。",
+      "text_sha256": "5c4a85be13d46f1d21f3d738f63eb194ed3d11259e5a10e1c187e498bd56d258",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            222.8,
+            516.2,
+            379.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第三章",
+      "heading": "从事工程建设活动的专业技术人员应当在注册许可范围和聘用单位业",
+      "raw_text": "第二十条 从事工程建设活动的专业技术人员应当在注册许可范围和聘用单位业\n务范围内从业，对签署技术文件的真实性和准确性负责，依法承担质量责任。",
+      "clean_text": "第二十条 从事工程建设活动的专业技术人员应当在注册许可范围和聘用单位业\n务范围内从业,对签署技术文件的真实性和准确性负责,依法承担质量责任。",
+      "text_sha256": "c33412ee000335602e06b389ff48ebe6b8f8d74e17a4d4b7d7f1aa4843e2c7e5",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            389.3,
+            516.2,
+            426.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第三章",
+      "heading": "从事工程建设活动的专业技术人员应当具备相应专业技术资格或者",
+      "raw_text": "第二十一条 从事工程建设活动的专业技术人员应当具备相应专业技术资格或者\n注册执业资格，按照规定接受继续教育；其中关键岗位专业技术人员应当按照相\n关行业职业标准和规定经培训考核合格。",
+      "clean_text": "第二十一条 从事工程建设活动的专业技术人员应当具备相应专业技术资格或者\n注册执业资格,按照规定接受继续教育;其中关键岗位专业技术人员应当按照相\n关行业职业标准和规定经培训考核合格。",
+      "text_sha256": "3a8a7f894af5f0a16d1047c1439f01012ac7a14aabe92e8d52a49eefc67538f0",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            435.8,
+            516.2,
+            493.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第三章",
+      "heading": "建设工程一线作业人员应当按照相关行业职业标准和规定经培训考",
+      "raw_text": "第二十二条 建设工程一线作业人员应当按照相关行业职业标准和规定经培训考\n核合格。建设工程有关单位应当建立健全一线作业人员的教育、培训制度，定期\n开展职业技能培训。",
+      "clean_text": "第二十二条 建设工程一线作业人员应当按照相关行业职业标准和规定经培训考\n核合格。建设工程有关单位应当建立健全一线作业人员的教育、培训制度,定期\n开展职业技能培训。",
+      "text_sha256": "785594b8a68de4c98890cb3188ccbbf59648ca41c2c7017644f89bde98695f1d",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            503.3,
+            516.2,
+            560.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "依法必须进行招标的建设工程,建设单位、施工单位应当按照规定",
+      "raw_text": "第二十三条 依法必须进行招标的建设工程，建设单位、施工单位应当按照规定\n编制资格预审文件、招标文件。资格预审文件或者招标文件发出的同时，建设单\n位、施工单位应当向有关行政主管部门备案。",
+      "clean_text": "第二十三条 依法必须进行招标的建设工程,建设单位、施工单位应当按照规定\n编制资格预审文件、招标文件。资格预审文件或者招标文件发出的同时,建设单\n位、施工单位应当向有关行政主管部门备案。",
+      "text_sha256": "43fe30470c96f6986da5873aacba42dc8f3a0e4a9acf633745815aac9740f236",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            623.3,
+            516.2,
+            680.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "建设单位进行工程发包,不得将一个单位工程发包给两个以上的施",
+      "raw_text": "第二十四条 建设单位进行工程发包，不得将一个单位工程发包给两个以上的施\n工单位。禁止建设单位对预拌混凝土直接发包。",
+      "clean_text": "第二十四条 建设单位进行工程发包,不得将一个单位工程发包给两个以上的施\n工单位。禁止建设单位对预拌混凝土直接发包。",
+      "text_sha256": "e9eecc75cdad315ca7f4f11b7bcbb64a9eef24692c89f7217262ed4b533147c0",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            690.0,
+            516.2,
+            727.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "建设单位、施工单位应当将工程建设合同、勘察合同、设计合同、",
+      "raw_text": "第二十五条 建设单位、施工单位应当将工程建设合同、勘察合同、设计合同、\n监理合同、施工分包合同、重要材料设备采购合同，按照规定报有关行政主管部\n门备案；建设工程规模标准、结构形式、使用功能等发生重大变更，依法应当由\n有关行政主管部门批准的，建设单位、施工单位应当将相关合同重新报备。",
+      "clean_text": "第二十五条 建设单位、施工单位应当将工程建设合同、勘察合同、设计合同、\n监理合同、施工分包合同、重要材料设备采购合同,按照规定报有关行政主管部\n门备案;建设工程规模标准、结构形式、使用功能等发生重大变更,依法应当由\n有关行政主管部门批准的,建设单位、施工单位应当将相关合同重新报备。",
+      "text_sha256": "f229048e36735db0b9f6aefdf26e24d7d9286af64e5b9545da7a66402dedfc1c",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            107.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "建设、勘察、设计、施工、监理等单位的项目负责人、供应涉及建",
+      "raw_text": "第二十六条 建设、勘察、设计、施工、监理等单位的项目负责人、供应涉及建\n筑主体和承重结构材料的单位的法定代表人，其签署的工程质量终身责任承诺书\n作为建设工程各阶段相关合同的附件，由建设单位在办理施工图设计文件审查、\n工程质量监督注册手续时向有关监督管理部门提交。\n工程质量终身责任承诺书应当存入建设工程档案，工程竣工验收合格后移交城市\n建设档案管理部门。",
+      "clean_text": "第二十六条 建设、勘察、设计、施工、监理等单位的项目负责人、供应涉及建\n筑主体和承重结构材料的单位的法定代表人,其签署的工程质量终身责任承诺书\n作为建设工程各阶段相关合同的附件,由建设单位在办理施工图设计文件审查、\n工程质量监督注册手续时向有关监督管理部门提交。\n工程质量终身责任承诺书应当存入建设工程档案,工程竣工验收合格后移交城市\n建设档案管理部门。",
+      "text_sha256": "6e050778a01914ca20b4c65ecfa8cd4675052cf96483a3cd2320dc4a934c4e3f",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            117.0,
+            516.2,
+            241.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十七条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "中央及外省市在京从事工程建设活动的企业应当按照本市有关规定",
+      "raw_text": "第二十七条 中央及外省市在京从事工程建设活动的企业应当按照本市有关规定\n办理备案手续，纳入建设工程质量信用管理范围。\n中央国家机关、驻京部队、中央企事业单位的审批类建设工程，建设单位应当按\n照规定在市住房城乡建设行政主管部门进行项目备案，纳入本市建设项目年度计\n划，并按照规定办理建设手续。\n第二节 勘察设计",
+      "clean_text": "第二十七条 中央及外省市在京从事工程建设活动的企业应当按照本市有关规定\n办理备案手续,纳入建设工程质量信用管理范围。\n中央国家机关、驻京部队、中央企事业单位的审批类建设工程,建设单位应当按\n照规定在市住房城乡建设行政主管部门进行项目备案,纳入本市建设项目年度计\n划,并按照规定办理建设手续。\n第二节 勘察设计",
+      "text_sha256": "4822b14605ed24a0865c2829dece03d562d729c4e9e0c46255c3dee018f007c9",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            251.3,
+            516.2,
+            382.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十八条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "深基坑、地基处理等岩土工程的设计应当由具备相应资质的单位承",
+      "raw_text": "第二十八条 深基坑、地基处理等岩土工程的设计应当由具备相应资质的单位承\n担，岩土工程设计单位对设计质量负责。设计文件应当按规定经审查后方可使\n用，具体规定由市规划行政主管部门会同有关部门另行制定。",
+      "clean_text": "第二十八条 深基坑、地基处理等岩土工程的设计应当由具备相应资质的单位承\n担,岩土工程设计单位对设计质量负责。设计文件应当按规定经审查后方可使\n用,具体规定由市规划行政主管部门会同有关部门另行制定。",
+      "text_sha256": "f187015b1968d6d4ac4c7fa6e675e07d8c833e834d833a27a332f9b7794f9361",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            391.5,
+            516.2,
+            448.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十九条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "建设工程由多个单位合作设计的,各设计单位应当通过合作协议确",
+      "raw_text": "第二十九条 建设工程由多个单位合作设计的，各设计单位应当通过合作协议确\n定各自的工作内容和责任划分。分阶段的合作设计，各设计单位分别承担各阶段\n的设计质量责任。",
+      "clean_text": "第二十九条 建设工程由多个单位合作设计的,各设计单位应当通过合作协议确\n定各自的工作内容和责任划分。分阶段的合作设计,各设计单位分别承担各阶段\n的设计质量责任。",
+      "text_sha256": "894f81a157b9c7af13fe5288ef9b5098e8a04b99e6dabd9032cf51d3f596343b",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            459.0,
+            516.2,
+            516.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "建设工程进行改建、扩建的,建设单位应当委托原设计单位或者具有",
+      "raw_text": "第三十条 建设工程进行改建、扩建的，建设单位应当委托原设计单位或者具有\n相同或者以上资质等级的设计单位设计。因改建、扩建工程造成工程质量问题\n的，改建、扩建工程的设计单位应当承担设计质量责任。",
+      "clean_text": "第三十条 建设工程进行改建、扩建的,建设单位应当委托原设计单位或者具有\n相同或者以上资质等级的设计单位设计。因改建、扩建工程造成工程质量问题\n的,改建、扩建工程的设计单位应当承担设计质量责任。",
+      "text_sha256": "4a827c6d676cc82dd29b339e0d40e12f229e03103f8a9137487de9d9de0cb30f",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            525.8,
+            516.2,
+            583.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "建设单位应当按照国家规定将施工图设计文件报城乡规划行政主管",
+      "raw_text": "第三十一条 建设单位应当按照国家规定将施工图设计文件报城乡规划行政主管\n部门审查。按照相关规定应当重新提交审查的，建设单位应当将修改后的施工图\n设计文件重新提交审查。经审查合格的施工图设计文件是建设工程施工、监理、\n验收及质量监督管理的依据。",
+      "clean_text": "第三十一条 建设单位应当按照国家规定将施工图设计文件报城乡规划行政主管\n部门审查。按照相关规定应当重新提交审查的,建设单位应当将修改后的施工图\n设计文件重新提交审查。经审查合格的施工图设计文件是建设工程施工、监理、\n验收及质量监督管理的依据。",
+      "text_sha256": "27d5f32a4c63dda755ac98410c81f8fcb4169746f866ff2e7360a74b9c4928d3",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            593.3,
+            516.2,
+            670.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "设计变更或者工程洽商改变施工图设计文件内容的,设计技术人员",
+      "raw_text": "第三十二条 设计变更或者工程洽商改变施工图设计文件内容的，设计技术人员\n应当按照规定签字签章。改变的内容作为施工图设计文件的组成部分。\n第三节 工程施工",
+      "clean_text": "第三十二条 设计变更或者工程洽商改变施工图设计文件内容的,设计技术人员\n应当按照规定签字签章。改变的内容作为施工图设计文件的组成部分。\n第三节 工程施工",
+      "text_sha256": "57e364dcd93720884b3a0d2e45432fe5c8fcb196dcd9327674d36799a600de43",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            680.3,
+            516.2,
+            744.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "依法应当申请建设工程施工许可的,建设单位应当在开工前依法申",
+      "raw_text": "第三十三条 依法应当申请建设工程施工许可的，建设单位应当在开工前依法申\n请领取施工许可证。建设单位领取施工许可证后，施工单位方可进行施工。\n施工许可证领取后，建设单位或者施工单位变更的，建设单位应当重新申请领取\n施工许可证；其他施工许可条件发生变更的，建设单位应当依法办理变更手续。",
+      "clean_text": "第三十三条 依法应当申请建设工程施工许可的,建设单位应当在开工前依法申\n请领取施工许可证。建设单位领取施工许可证后,施工单位方可进行施工。\n施工许可证领取后,建设单位或者施工单位变更的,建设单位应当重新申请领取\n施工许可证;其他施工许可条件发生变更的,建设单位应当依法办理变更手续。",
+      "text_sha256": "f6eb8decfe8118c698ac46416125ce47af50a1d0b9ef878e09ba3b1bc61f8fb7",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            113.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "禁止施工单位允许其他单位或者个人通过挂靠方式,以本单位的名",
+      "raw_text": "第三十四条 禁止施工单位允许其他单位或者个人通过挂靠方式，以本单位的名\n义承揽工程。禁止施工单位通过挂靠方式，以其他施工单位的名义承揽工程。\n施工单位不得转包或者违法分包工程。\n市住房城乡建设行政主管部门应当制定上述违法行为的具体认定和处理办法。",
+      "clean_text": "第三十四条 禁止施工单位允许其他单位或者个人通过挂靠方式,以本单位的名\n义承揽工程。禁止施工单位通过挂靠方式,以其他施工单位的名义承揽工程。\n施工单位不得转包或者违法分包工程。\n市住房城乡建设行政主管部门应当制定上述违法行为的具体认定和处理办法。",
+      "text_sha256": "46b36d79bbc78631cd7fea3e27e58e62b993a067e60c45d3da2335bd62c95c08",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            123.0,
+            516.2,
+            212.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "施工单位应当建立工程质量管理体系,设立项目管理机构,明确项",
+      "raw_text": "第三十五条 施工单位应当建立工程质量管理体系，设立项目管理机构，明确项\n目负责人，配备与工程项目规模和技术难度相适应的施工现场管理人员和专业技\n术人员，落实质量责任。",
+      "clean_text": "第三十五条 施工单位应当建立工程质量管理体系,设立项目管理机构,明确项\n目负责人,配备与工程项目规模和技术难度相适应的施工现场管理人员和专业技\n术人员,落实质量责任。",
+      "text_sha256": "66f29f6e1330cf58c318a7b10de2d05822912d891267a65e5ba79823b29628e9",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            222.8,
+            516.2,
+            280.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "监理单位应当在施工现场设立项目监理机构,明确总监理工程师,",
+      "raw_text": "第三十六条 监理单位应当在施工现场设立项目监理机构，明确总监理工程师，\n按照国家和本市规定配备与工程项目规模、特点和技术难度相适应的专业监理工\n程师、监理员，采取巡视、平行检验、对关键部位和关键工序旁站等方式实施监\n理。",
+      "clean_text": "第三十六条 监理单位应当在施工现场设立项目监理机构,明确总监理工程师,\n按照国家和本市规定配备与工程项目规模、特点和技术难度相适应的专业监理工\n程师、监理员,采取巡视、平行检验、对关键部位和关键工序旁站等方式实施监\n理。",
+      "text_sha256": "5f48320e90d26b151a865d921e54dcf51350e0ff5a73e37c49b71df777f83c75",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            289.5,
+            516.2,
+            367.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十七条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "勘察、设计单位应当提供现场技术服务,及时解决施工中出现的勘",
+      "raw_text": "第三十七条 勘察、设计单位应当提供现场技术服务，及时解决施工中出现的勘\n察、设计问题。现场服务的范围、标准及费用可以由建设单位与勘察、设计单位\n在合同中约定。",
+      "clean_text": "第三十七条 勘察、设计单位应当提供现场技术服务,及时解决施工中出现的勘\n察、设计问题。现场服务的范围、标准及费用可以由建设单位与勘察、设计单位\n在合同中约定。",
+      "text_sha256": "332b4b3578c7a3298a487498e05058785e5268802fba3c792dd76bc5925c118a",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            377.3,
+            516.2,
+            434.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十八条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "相关工程建设标准、施工图设计文件要求实施第三方监测的,建设",
+      "raw_text": "第三十八条 相关工程建设标准、施工图设计文件要求实施第三方监测的，建设\n单位应当委托监测单位进行监测。",
+      "clean_text": "第三十八条 相关工程建设标准、施工图设计文件要求实施第三方监测的,建设\n单位应当委托监测单位进行监测。",
+      "text_sha256": "a71f36e93030ae6675ce5e2a7bb1871278d85da8c1ef2cb7bc96b501d14b6114",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            444.0,
+            516.2,
+            481.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十九条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "建设单位、施工单位可以采取合同方式约定各自采购的建筑材料、",
+      "raw_text": "第三十九条 建设单位、施工单位可以采取合同方式约定各自采购的建筑材料、\n建筑构配件和设备，并对各自采购的建筑材料、建筑构配件和设备质量负责，按\n照规定报送采购信息。建设单位采购混凝土预制构件、钢筋和钢结构构件的，应\n当组织到货检验，并向施工单位出具检验合格证明。",
+      "clean_text": "第三十九条 建设单位、施工单位可以采取合同方式约定各自采购的建筑材料、\n建筑构配件和设备,并对各自采购的建筑材料、建筑构配件和设备质量负责,按\n照规定报送采购信息。建设单位采购混凝土预制构件、钢筋和钢结构构件的,应\n当组织到货检验,并向施工单位出具检验合格证明。",
+      "text_sha256": "dbfd4f50d886e4c4abde81db02d917a69ee898c4c66ee9f45b792b03a77eca0e",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            491.3,
+            516.2,
+            568.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "施工单位应当按照规定对建筑材料、建筑构配件和设备、预拌混凝",
+      "raw_text": "第四十条 施工单位应当按照规定对建筑材料、建筑构配件和设备、预拌混凝\n土、混凝土预制构件及有关专业工程材料进行进场检验；实施监理的建设工程，\n应当报监理单位审查；未经审查或者经审查不合格的，不得使用。\n监理单位应当监督施工单位将进场检验不合格的建筑材料、建筑构配件和设备、\n预拌混凝土、混凝土预制构件或者有关专业工程材料退出施工现场，并进行见证\n和记录。",
+      "clean_text": "第四十条 施工单位应当按照规定对建筑材料、建筑构配件和设备、预拌混凝\n土、混凝土预制构件及有关专业工程材料进行进场检验;实施监理的建设工程,\n应当报监理单位审查;未经审查或者经审查不合格的,不得使用。\n监理单位应当监督施工单位将进场检验不合格的建筑材料、建筑构配件和设备、\n预拌混凝土、混凝土预制构件或者有关专业工程材料退出施工现场,并进行见证\n和记录。",
+      "text_sha256": "e5588f4255bfd10ee2cf0faf2c3ec963dea09c6121616eef901a4b364afcd1b2",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            579.0,
+            516.2,
+            703.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "建设单位应当委托具有相应资质的检测单位,按照规定对见证取样",
+      "raw_text": "第四十一条 建设单位应当委托具有相应资质的检测单位，按照规定对见证取样\n的建筑材料、建筑构配件和设备、预拌混凝土、混凝土预制构件和工程实体质\n量、使用功能进行检测。施工单位进行取样、封样、送样，监理单位进行见证。",
+      "clean_text": "第四十一条 建设单位应当委托具有相应资质的检测单位,按照规定对见证取样\n的建筑材料、建筑构配件和设备、预拌混凝土、混凝土预制构件和工程实体质\n量、使用功能进行检测。施工单位进行取样、封样、送样,监理单位进行见证。",
+      "text_sha256": "575fa19467ca0b2d448a478c2ab1541067e20065805fbbf455a2c5e7ddb55f06",
+      "page_from": 5,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            713.3,
+            516.2,
+            750.3
+          ]
+        },
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            29.3,
+            515.8,
+            46.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "发现检测结果不合格且涉及结构安全的,工程质量检测单位应当自",
+      "raw_text": "第四十二条 发现检测结果不合格且涉及结构安全的，工程质量检测单位应当自\n出具报告之日起2个工作日内，报告住房城乡建设或者其他专业工程行政主管部\n门。行政主管部门应当及时进行处理。\n任何单位不得篡改或者伪造检测报告。",
+      "clean_text": "第四十二条 发现检测结果不合格且涉及结构安全的,工程质量检测单位应当自\n出具报告之日起2个工作日内,报告住房城乡建设或者其他专业工程行政主管部\n门。行政主管部门应当及时进行处理。\n任何单位不得篡改或者伪造检测报告。",
+      "text_sha256": "d847f2b949fed0d50c4fcb1b423574be3336d9ba074eb81630987870a6cba88c",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            55.5,
+            516.2,
+            139.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "监理单位应当按照规定审查施工单位现场质量保证制度,并监督执",
+      "raw_text": "第四十三条 监理单位应当按照规定审查施工单位现场质量保证制度，并监督执\n行。\n发现施工单位项目管理机构及其岗位人员不符合配备标准、施工单位项目负责人\n未在施工现场履行职责或者分包单位不具备相应资质的，监理单位应当要求施工\n单位改正；施工单位拒不改正的，可以要求暂停施工。\n发现涉及结构安全的重大质量问题的，监理单位应当要求施工单位立即停工整\n改。",
+      "clean_text": "第四十三条 监理单位应当按照规定审查施工单位现场质量保证制度,并监督执\n行。\n发现施工单位项目管理机构及其岗位人员不符合配备标准、施工单位项目负责人\n未在施工现场履行职责或者分包单位不具备相应资质的,监理单位应当要求施工\n单位改正;施工单位拒不改正的,可以要求暂停施工。\n发现涉及结构安全的重大质量问题的,监理单位应当要求施工单位立即停工整\n改。",
+      "text_sha256": "22d4035178c5f99bf1e8039ca914bb23631a5832a5df6c4d0fdfbf12a70aafd4",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            149.3,
+            516.2,
+            300.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "施工单位应当按照规定对隐蔽工程、检验批、分项和分部工程进行",
+      "raw_text": "第四十四条 施工单位应当按照规定对隐蔽工程、检验批、分项和分部工程进行\n自检。\n实施监理的建设工程，施工单位自检合格后应当报监理单位进行验收。经验收不\n合格的，监理单位应当要求施工单位整改并重新报验；未经监理单位验收或者经\n验收不合格，施工单位将隐蔽部位隐蔽的，监理单位应当要求施工单位停工整\n改，采取返工、检测等措施，并重新报验。",
+      "clean_text": "第四十四条 施工单位应当按照规定对隐蔽工程、检验批、分项和分部工程进行\n自检。\n实施监理的建设工程,施工单位自检合格后应当报监理单位进行验收。经验收不\n合格的,监理单位应当要求施工单位整改并重新报验;未经监理单位验收或者经\n验收不合格,施工单位将隐蔽部位隐蔽的,监理单位应当要求施工单位停工整\n改,采取返工、检测等措施,并重新报验。",
+      "text_sha256": "b3aad7e5c0fb3ca67596d81a12826749421ffca7de813ab8ec5050098e721520",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            309.8,
+            516.2,
+            434.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "监理单位按照本条例规定要求施工单位停工整改的,应当同时报告",
+      "raw_text": "第四十五条 监理单位按照本条例规定要求施工单位停工整改的，应当同时报告\n建设单位；施工单位拒不停工整改的，监理单位应当报告住房城乡建设或者其他\n专业工程行政主管部门。监理单位在施工单位停工整改完成前不予签认工程款支\n付申请。",
+      "clean_text": "第四十五条 监理单位按照本条例规定要求施工单位停工整改的,应当同时报告\n建设单位;施工单位拒不停工整改的,监理单位应当报告住房城乡建设或者其他\n专业工程行政主管部门。监理单位在施工单位停工整改完成前不予签认工程款支\n付申请。",
+      "text_sha256": "7e9122a0f068ed0ac34dedcefe1be5e03ea4b0598a1e31d1c96852c53fba6487",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            444.0,
+            516.2,
+            522.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "建设工程发生涉及结构安全的重大工程质量问题的,建设、施工、",
+      "raw_text": "第四十六条 建设工程发生涉及结构安全的重大工程质量问题的，建设、施工、\n监理单位应当自发现之日起3日内报告住房城乡建设或者其他专业工程行政主管\n部门。\n第四节 竣工验收",
+      "clean_text": "第四十六条 建设工程发生涉及结构安全的重大工程质量问题的,建设、施工、\n监理单位应当自发现之日起3日内报告住房城乡建设或者其他专业工程行政主管\n部门。\n第四节 竣工验收",
+      "text_sha256": "7f1d5a3ea1034cfc7ae811e0d865bcfb87a971e3e2bcfed26d3bc1d3f60ee0fb",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            531.8,
+            516.2,
+            616.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十七条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "单位工程完工后,施工总承包单位应当按照规定进行质量自检;自",
+      "raw_text": "第四十七条 单位工程完工后，施工总承包单位应当按照规定进行质量自检；自\n检合格的，监理单位应当组织单位工程质量竣工预验收。\n竣工预验收合格的，建设单位应当组织勘察、设计、施工、监理等单位进行单位\n工程质量竣工验收，形成单位工程质量竣工验收记录。",
+      "clean_text": "第四十七条 单位工程完工后,施工总承包单位应当按照规定进行质量自检;自\n检合格的,监理单位应当组织单位工程质量竣工预验收。\n竣工预验收合格的,建设单位应当组织勘察、设计、施工、监理等单位进行单位\n工程质量竣工验收,形成单位工程质量竣工验收记录。",
+      "text_sha256": "7b120003f65efdbb22c3ececefa830e9c727ae07adeb8e5805cd464eff61c4f1",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            625.5,
+            516.2,
+            709.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十八条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "单位工程质量竣工验收合格并具备法律法规规定的其他条件后,建",
+      "raw_text": "第四十八条 单位工程质量竣工验收合格并具备法律法规规定的其他条件后，建\n设单位应当组织勘察、设计、施工、监理等单位进行工程竣工验收；对住宅工\n程，工程竣工验收前建设单位应当组织施工、监理等单位进行分户验收。\n工程竣工验收应当形成经建设、勘察、设计、施工、监理等单位项目负责人签署\n的工程竣工验收记录，作为工程竣工验收合格的证明文件。工程竣工验收记录中\n各方意见签署齐备的日期为工程竣工时间。",
+      "clean_text": "第四十八条 单位工程质量竣工验收合格并具备法律法规规定的其他条件后,建\n设单位应当组织勘察、设计、施工、监理等单位进行工程竣工验收;对住宅工\n程,工程竣工验收前建设单位应当组织施工、监理等单位进行分户验收。\n工程竣工验收应当形成经建设、勘察、设计、施工、监理等单位项目负责人签署\n的工程竣工验收记录,作为工程竣工验收合格的证明文件。工程竣工验收记录中\n各方意见签署齐备的日期为工程竣工时间。",
+      "text_sha256": "e2b699b0f89edeae4e6ceee49ab569aa06834f451c228f73ea0aa75972c2b3f8",
+      "page_from": 6,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            719.3,
+            516.2,
+            756.3
+          ]
+        },
+        {
+          "page": 7,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            113.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四十九条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "轨道交通工程验收包括单位工程验收、项目工程验收和工程竣工验",
+      "raw_text": "第四十九条 轨道交通工程验收包括单位工程验收、项目工程验收和工程竣工验\n收三个阶段，建设单位应当制定各阶段验收方案。\n轨道交通工程的单位工程验收合格且相关专项验收合格后，方可组织项目工程验\n收。项目工程验收合格且按照规定完成不载客试运行后，方可组织工程竣工验\n收。\n轨道交通工程竣工验收合格，且消防、人民防空、运营设备和设施、环境保护设\n施、防雷装置、特种设备、卫生、供电、档案等按照规定验收后，方可交付试运\n营。轨道交通工程质量保修期限自交付试运营之日起计算。",
+      "clean_text": "第四十九条 轨道交通工程验收包括单位工程验收、项目工程验收和工程竣工验\n收三个阶段,建设单位应当制定各阶段验收方案。\n轨道交通工程的单位工程验收合格且相关专项验收合格后,方可组织项目工程验\n收。项目工程验收合格且按照规定完成不载客试运行后,方可组织工程竣工验\n收。\n轨道交通工程竣工验收合格,且消防、人民防空、运营设备和设施、环境保护设\n施、防雷装置、特种设备、卫生、供电、档案等按照规定验收后,方可交付试运\n营。轨道交通工程质量保修期限自交付试运营之日起计算。",
+      "text_sha256": "ea377cc06afc6c84b8e280373e175049a5c9f77734ff648e42a2aa8d377098a6",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            95.8,
+            123.0,
+            516.2,
+            294.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第五十条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "工程竣工验收合格,且消防、人民防空、环境卫生设施、防雷装置等",
+      "raw_text": "第五十条 工程竣工验收合格，且消防、人民防空、环境卫生设施、防雷装置等\n应当按照规定验收合格后，建设工程方可交付使用。\n通信工程、有线广播电视传输覆盖网、环境保护设施、特种设备等交付使用前应\n当按照规定验收。\n建设工程未经竣工验收或者竣工验收不合格，交付使用或者投入试运营，出现问\n题的，由建设单位承担责任。",
+      "clean_text": "第五十条 工程竣工验收合格,且消防、人民防空、环境卫生设施、防雷装置等\n应当按照规定验收合格后,建设工程方可交付使用。\n通信工程、有线广播电视传输覆盖网、环境保护设施、特种设备等交付使用前应\n当按照规定验收。\n建设工程未经竣工验收或者竣工验收不合格,交付使用或者投入试运营,出现问\n题的,由建设单位承担责任。",
+      "text_sha256": "8bc7a37109c7ecce11efb039ce1771fa4e97686775c83c06b70cbd739465cfb7",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            95.8,
+            303.8,
+            516.2,
+            434.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第五十一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "工程竣工验收合格后,建设单位应当将工程竣工验收报告、工程档",
+      "raw_text": "第五十一条 工程竣工验收合格后，建设单位应当将工程竣工验收报告、工程档\n案预验收文件及法律法规规定的其它文件报住房城乡建设或者其他专业工程行政\n主管部门备案。\n交通、消防、环保、人民防空、通信等工程的竣工验收备案，应当按照相关法\n律、法规和规章的规定执行。",
+      "clean_text": "第五十一条 工程竣工验收合格后,建设单位应当将工程竣工验收报告、工程档\n案预验收文件及法律法规规定的其它文件报住房城乡建设或者其他专业工程行政\n主管部门备案。\n交通、消防、环保、人民防空、通信等工程的竣工验收备案,应当按照相关法\n律、法规和规章的规定执行。",
+      "text_sha256": "cddcebfef78caa1e261a9da017b3f464c76ef29931b60a103cdd5a3169d775cb",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            95.8,
+            444.0,
+            516.2,
+            548.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第五十二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "工程竣工验收后6个月内,建设单位应当向城市建设档案管理部门移",
+      "raw_text": "第五十二条 工程竣工验收后6个月内，建设单位应当向城市建设档案管理部门移\n交建设工程档案原件。",
+      "clean_text": "第五十二条 工程竣工验收后6个月内,建设单位应当向城市建设档案管理部门移\n交建设工程档案原件。",
+      "text_sha256": "844567c5cf7688b7ff99c829c782b229d38e3f895159fc950204329ffa517c07",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            95.8,
+            558.0,
+            516.2,
+            595.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第五十三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "工程竣工验收前,建设单位应当设置永久性标识,载明工程名称和",
+      "raw_text": "第五十三条 工程竣工验收前，建设单位应当设置永久性标识，载明工程名称和\n建设、勘察、设计、施工、监理等单位名称以及项目负责人姓名等内容。\n第五节 保修使用",
+      "clean_text": "第五十三条 工程竣工验收前,建设单位应当设置永久性标识,载明工程名称和\n建设、勘察、设计、施工、监理等单位名称以及项目负责人姓名等内容。\n第五节 保修使用",
+      "text_sha256": "68559d8b8b1159eabe534045c8c490ef82df0a5cfda6ff04576d820f7941d0db",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            95.8,
+            605.3,
+            516.2,
+            668.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第五十四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "建设单位应当在建设工程质量保修范围和保修期限内对所有权人履",
+      "raw_text": "第五十四条 建设单位应当在建设工程质量保修范围和保修期限内对所有权人履\n行质量保修义务。\n建设单位对所有权人的工程质量保修期限自交付之日起计算。\n在建设工程保修期限内，经维修的部位保修期限自所有权人和相关单位验收合格\n之日起重新计算。",
+      "clean_text": "第五十四条 建设单位应当在建设工程质量保修范围和保修期限内对所有权人履\n行质量保修义务。\n建设单位对所有权人的工程质量保修期限自交付之日起计算。\n在建设工程保修期限内,经维修的部位保修期限自所有权人和相关单位验收合格\n之日起重新计算。",
+      "text_sha256": "78cf4b71c07af9ed74990c90705b0814af2f25a7fbd45d683e3ab359f2097e8a",
+      "page_from": 7,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            95.8,
+            678.0,
+            516.2,
+            742.1
+          ]
+        },
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            66.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第五十五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "建设单位在房屋建筑工程交付使用时,应当向所有权人提供房屋建",
+      "raw_text": "第五十五条 建设单位在房屋建筑工程交付使用时，应当向所有权人提供房屋建\n筑质量保证书和使用说明书。使用说明书应当载明房屋建筑的基本情况、设计使\n用寿命、性能指标、承重结构位置、管线布置、附属设备、配套设施及使用维护\n保养要求、禁止事项等。\n房屋建筑质量保证书和使用说明书示范文本由市住房城乡建设行政主管部门制\n定。",
+      "clean_text": "第五十五条 建设单位在房屋建筑工程交付使用时,应当向所有权人提供房屋建\n筑质量保证书和使用说明书。使用说明书应当载明房屋建筑的基本情况、设计使\n用寿命、性能指标、承重结构位置、管线布置、附属设备、配套设施及使用维护\n保养要求、禁止事项等。\n房屋建筑质量保证书和使用说明书示范文本由市住房城乡建设行政主管部门制\n定。",
+      "text_sha256": "a1eaa210754352471fb67c0c27ed1c2c7f0151cc9af3c3ba89dc5a8ab38014a4",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            75.8,
+            516.2,
+            200.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第五十六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "建设工程交付使用后,所有权人对建设工程使用安全负责。所有权",
+      "raw_text": "第五十六条 建设工程交付使用后，所有权人对建设工程使用安全负责。所有权\n人应当按照设计功能和使用说明使用建设工程，并按照规定负责组织对建设工程\n进行检查维护、安全评估、安全鉴定、抗震鉴定和安全问题治理等活动。",
+      "clean_text": "第五十六条 建设工程交付使用后,所有权人对建设工程使用安全负责。所有权\n人应当按照设计功能和使用说明使用建设工程,并按照规定负责组织对建设工程\n进行检查维护、安全评估、安全鉴定、抗震鉴定和安全问题治理等活动。",
+      "text_sha256": "50d3b937492b00fe4511639492f57ba0b29164c0d5245485a36f33fe4fa50238",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            210.8,
+            516.2,
+            268.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第五十七条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第四章",
+      "heading": "禁止房屋建筑所有权人或者使用人擅自变动房屋建筑主体和承重结",
+      "raw_text": "第五十七条 禁止房屋建筑所有权人或者使用人擅自变动房屋建筑主体和承重结\n构。\n任何单位和个人发现擅自变动的，可以向住房城乡建设行政主管部门举报。",
+      "clean_text": "第五十七条 禁止房屋建筑所有权人或者使用人擅自变动房屋建筑主体和承重结\n构。\n任何单位和个人发现擅自变动的,可以向住房城乡建设行政主管部门举报。",
+      "text_sha256": "1a4f5caa5661ea5f1fec5ce4446902bd21bcab9e7af2980b14d7d5ff1bdf4783",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            277.5,
+            516.2,
+            340.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第五十八条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第五章",
+      "heading": "建设工程有关单位应当按照自愿、平等、公平、诚实守信的原则,",
+      "raw_text": "第五十八条 建设工程有关单位应当按照自愿、平等、公平、诚实守信的原则，\n依法定程序签订勘察、设计、施工或者监理等合同，明确各自的权利义务，并按\n照合同约定履行义务。\n本市鼓励使用合同示范文本。\n建设工程相关合同经备案后作为结算工程建设费用的依据，合同当事人不得订立\n背离备案合同实质性内容的其他协议。",
+      "clean_text": "第五十八条 建设工程有关单位应当按照自愿、平等、公平、诚实守信的原则,\n依法定程序签订勘察、设计、施工或者监理等合同,明确各自的权利义务,并按\n照合同约定履行义务。\n本市鼓励使用合同示范文本。\n建设工程相关合同经备案后作为结算工程建设费用的依据,合同当事人不得订立\n背离备案合同实质性内容的其他协议。",
+      "text_sha256": "dacece679da40f989c3ad56e5e2d66bea1e378e698ee57e508f25ccaaaca7fe5",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            403.5,
+            516.2,
+            534.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第五十九条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第五章",
+      "heading": "建设单位应当设立工程质量管理部门负责工程质量管理工作,也可",
+      "raw_text": "第五十九条 建设单位应当设立工程质量管理部门负责工程质量管理工作，也可\n以聘请工程项目管理单位提供专业化质量管理服务。",
+      "clean_text": "第五十九条 建设单位应当设立工程质量管理部门负责工程质量管理工作,也可\n以聘请工程项目管理单位提供专业化质量管理服务。",
+      "text_sha256": "fb222152d4da6842422dce7a072224f53f68335f7bfc40abed947160ad431b6f",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            543.8,
+            516.2,
+            580.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第六十条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第五章",
+      "heading": "建设单位应当按照建设工程质量要求、技术标准,工程造价管理规定",
+      "raw_text": "第六十条 建设单位应当按照建设工程质量要求、技术标准，工程造价管理规定\n和工程计价依据，合理确定工程建设费用，政府投资工程还应当科学合理确定投\n资估算、设计概算和最高投标限价。\n投标单位报价总价低于本市规定的预警线，经评标专家委员会质询评审后中标\n的，建设单位可以适当提高履约担保金额。\n建设单位应当按照合同约定及时足额支付工程建设费用。",
+      "clean_text": "第六十条 建设单位应当按照建设工程质量要求、技术标准,工程造价管理规定\n和工程计价依据,合理确定工程建设费用,政府投资工程还应当科学合理确定投\n资估算、设计概算和最高投标限价。\n投标单位报价总价低于本市规定的预警线,经评标专家委员会质询评审后中标\n的,建设单位可以适当提高履约担保金额。\n建设单位应当按照合同约定及时足额支付工程建设费用。",
+      "text_sha256": "b9c3b37fb055c9acc5080cc7f626d169a7faf34f73fdfa0ede88aed17b653cd9",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            95.8,
+            591.0,
+            516.2,
+            721.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第六十一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第五章",
+      "heading": "建设单位调整勘察、设计周期和施工工期的,应当承担相应增加费",
+      "raw_text": "第六十一条 建设单位调整勘察、设计周期和施工工期的，应当承担相应增加费\n用。\n勘察、设计周期和施工工期按照国家和本市规定的定额及调整幅度确定，房屋征\n收、管线拆改移、树木伐移以及不可抗力等占用时间不包括在施工工期内。任何\n单位不得任意压缩合理勘察、设计周期和施工工期。",
+      "clean_text": "第六十一条 建设单位调整勘察、设计周期和施工工期的,应当承担相应增加费\n用。\n勘察、设计周期和施工工期按照国家和本市规定的定额及调整幅度确定,房屋征\n收、管线拆改移、树木伐移以及不可抗力等占用时间不包括在施工工期内。任何\n单位不得任意压缩合理勘察、设计周期和施工工期。",
+      "text_sha256": "b56634d95c2b2166b01c5fdb6d4ba132ea2e4b6aad7fcc1bb4f690041c0df946",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            133.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第六十二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第五章",
+      "heading": "本市推行建设工程质量保险制度。",
+      "raw_text": "第六十二条 本市推行建设工程质量保险制度。\n从事住宅工程房地产开发的建设单位在工程开工前，按照本市有关规定投保建设\n工程质量潜在缺陷责任保险，保险费用计入建设费用。保险范围包括地基基础、\n主体结构以及防水工程，地基基础和主体结构的保险期间至少为10年，防水工程\n的保险期间至少为5年。\n鼓励建设工程有关单位和从业人员投保职业责任保险。",
+      "clean_text": "第六十二条 本市推行建设工程质量保险制度。\n从事住宅工程房地产开发的建设单位在工程开工前,按照本市有关规定投保建设\n工程质量潜在缺陷责任保险,保险费用计入建设费用。保险范围包括地基基础、\n主体结构以及防水工程,地基基础和主体结构的保险期间至少为10年,防水工程\n的保险期间至少为5年。\n鼓励建设工程有关单位和从业人员投保职业责任保险。",
+      "text_sha256": "abf26bf498700e181c529fd5cca1b75d789d4ba072b1f91d83097de680f2b8e2",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            143.3,
+            516.2,
+            274.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第六十三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第五章",
+      "heading": "本市推行建设单位工程质量保修担保制度。",
+      "raw_text": "第六十三条 本市推行建设单位工程质量保修担保制度。\n从事住宅工程房地产开发的建设单位应当在房屋销售前，办理住宅工程质量保修\n担保。保修担保范围包括工程保温、管线、电梯等影响房屋建筑主要使用功能的\n分项和分部工程。已经投保工程质量潜在缺陷责任保险，且符合规定的保修范围\n和保修期限的，可以不再办理保修担保。\n其他建设单位参照前款执行。",
+      "clean_text": "第六十三条 本市推行建设单位工程质量保修担保制度。\n从事住宅工程房地产开发的建设单位应当在房屋销售前,办理住宅工程质量保修\n担保。保修担保范围包括工程保温、管线、电梯等影响房屋建筑主要使用功能的\n分项和分部工程。已经投保工程质量潜在缺陷责任保险,且符合规定的保修范围\n和保修期限的,可以不再办理保修担保。\n其他建设单位参照前款执行。",
+      "text_sha256": "ece4f97488ad831067983bbb74adaa2ca7bc330ba35bae30478c3af314dbe9f7",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            283.5,
+            516.2,
+            414.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第六十四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第五章",
+      "heading": "本市推行建设工程施工总承包单位施工质量保修担保制度。",
+      "raw_text": "第六十四条 本市推行建设工程施工总承包单位施工质量保修担保制度。\n施工总承包单位与建设单位可以按照本市有关规定，在施工总承包合同中约定施\n工质量保修担保方式。\n建设单位应当按照合同约定出具撤销保函申请书或者返还施工质量保证金。",
+      "clean_text": "第六十四条 本市推行建设工程施工总承包单位施工质量保修担保制度。\n施工总承包单位与建设单位可以按照本市有关规定,在施工总承包合同中约定施\n工质量保修担保方式。\n建设单位应当按照合同约定出具撤销保函申请书或者返还施工质量保证金。",
+      "text_sha256": "78d72ca5abd62b2f02ccd4f624e581b7a633472a0734381eb2801b00f0f94429",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            423.8,
+            516.2,
+            514.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第六十五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第五章",
+      "heading": "行业协会、学会、金融机构、行政主管部门等,可以根据建设工程",
+      "raw_text": "第六十五条 行业协会、学会、金融机构、行政主管部门等，可以根据建设工程\n有关单位、从业人员的信用情况，在担保保险、资格资质、招标投标、金融信\n贷、评奖评优等有关工程建设活动中，采取守信激励、失信惩戒措施。\n第二节 行政监管",
+      "clean_text": "第六十五条 行业协会、学会、金融机构、行政主管部门等,可以根据建设工程\n有关单位、从业人员的信用情况,在担保保险、资格资质、招标投标、金融信\n贷、评奖评优等有关工程建设活动中,采取守信激励、失信惩戒措施。\n第二节 行政监管",
+      "text_sha256": "46660116662c6f77c270beccc1f9fbc783def265452a114f077655644ea0076e",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            523.5,
+            516.2,
+            607.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第六十六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第五章",
+      "heading": "住房城乡建设和其他专业工程行政主管部门应当设立建设工程有关",
+      "raw_text": "第六十六条 住房城乡建设和其他专业工程行政主管部门应当设立建设工程有关\n单位、从业人员信用信息、处罚信息档案，建立信用、处罚信息交换共享机制，\n信用、处罚信息公开制度和分级分类监管制度。",
+      "clean_text": "第六十六条 住房城乡建设和其他专业工程行政主管部门应当设立建设工程有关\n单位、从业人员信用信息、处罚信息档案,建立信用、处罚信息交换共享机制,\n信用、处罚信息公开制度和分级分类监管制度。",
+      "text_sha256": "4f15bd8d55d66b62a526328a9df1085e1e2c4322774788a2f4187e1f014881bf",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            617.3,
+            516.2,
+            674.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第六十七条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第五章",
+      "heading": "住房城乡建设和其他专业工程行政主管部门应当按照国家标准、行",
+      "raw_text": "第六十七条 住房城乡建设和其他专业工程行政主管部门应当按照国家标准、行\n业标准和本市地方标准实施监管。\n根据建设工程质量管理的需要，本市可以制定严于国家标准和行业标准的地方标\n准。",
+      "clean_text": "第六十七条 住房城乡建设和其他专业工程行政主管部门应当按照国家标准、行\n业标准和本市地方标准实施监管。\n根据建设工程质量管理的需要,本市可以制定严于国家标准和行业标准的地方标\n准。",
+      "text_sha256": "911fb846dd0eb0a9bcd353a8231b47f28926959ddef43f678b7bb51b12504bdb",
+      "page_from": 9,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            95.8,
+            684.0,
+            516.2,
+            721.1
+          ]
+        },
+        {
+          "page": 10,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            66.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第六十八条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第五章",
+      "heading": "住房城乡建设和其他专业工程行政主管部门应当完善建设工程质量",
+      "raw_text": "第六十八条 住房城乡建设和其他专业工程行政主管部门应当完善建设工程质量\n投诉举报机制。",
+      "clean_text": "第六十八条 住房城乡建设和其他专业工程行政主管部门应当完善建设工程质量\n投诉举报机制。",
+      "text_sha256": "7aa85987d034b8cdf371e1c19e13c46bc91f2fabe83487e6ce592a03a1853203",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            95.8,
+            75.8,
+            516.2,
+            113.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第六十九条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第五章",
+      "heading": "住房城乡建设行政主管部门设立工程质量监督机构,受住房城乡建",
+      "raw_text": "第六十九条 住房城乡建设行政主管部门设立工程质量监督机构，受住房城乡建\n设行政主管部门委托具体负责建设工程质量监督行政执法工作，逐步建立监督执\n法过程追溯机制，定期对本地区工程质量动态状况进行分析、评估。\n专业工程行政主管部门可以自行或者委托专业工程质量监督机构，负责专业工程\n的质量监督行政执法工作。",
+      "clean_text": "第六十九条 住房城乡建设行政主管部门设立工程质量监督机构,受住房城乡建\n设行政主管部门委托具体负责建设工程质量监督行政执法工作,逐步建立监督执\n法过程追溯机制,定期对本地区工程质量动态状况进行分析、评估。\n专业工程行政主管部门可以自行或者委托专业工程质量监督机构,负责专业工程\n的质量监督行政执法工作。",
+      "text_sha256": "f36af3ed7ee7cf9f343764f9283c8bb1b31d1f33e5283d2cbbcbcc86823a8acb",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            95.8,
+            123.0,
+            516.2,
+            227.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第七十条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第五章",
+      "heading": "工程质量监督执法包括下列内容:",
+      "raw_text": "第七十条 工程质量监督执法包括下列内容：\n(一)建设工程有关单位执行法律法规和工程建设强制性标准的情况；\n(二)抽查、抽测涉及工程结构安全和主要使用功能的工程实体质量；\n(三)抽查、抽测主要建筑材料、建筑构配件和设备的质量；\n(四)对工程竣工验收进行监督；\n(五)组织或者参与工程质量事故的调查处理；\n(六)依法对违法违规行为实施行政处罚。",
+      "clean_text": "第七十条 工程质量监督执法包括下列内容:\n(一)建设工程有关单位执行法律法规和工程建设强制性标准的情况;\n(二)抽查、抽测涉及工程结构安全和主要使用功能的工程实体质量;\n(三)抽查、抽测主要建筑材料、建筑构配件和设备的质量;\n(四)对工程竣工验收进行监督;\n(五)组织或者参与工程质量事故的调查处理;\n(六)依法对违法违规行为实施行政处罚。",
+      "text_sha256": "108b58d5f21119db978cc7c95c959f72cf8c85ece07b9320444082288858bb3a",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            95.8,
+            237.0,
+            450.8,
+            412.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第七十一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第五章",
+      "heading": "本市建立建设工程质量监督协调机制。市住房城乡建设行政主管部",
+      "raw_text": "第七十一条 本市建立建设工程质量监督协调机制。市住房城乡建设行政主管部\n门负责本市建设工程质量综合协调工作，负有建设工程质量监督管理职责的部门\n应当加强质量监督的协作配合。\n在质量监督职责出现交叉或者不明确时，综合协调部门应当及时协调；难以确定\n的，应当指定临时监管部门或者暂时履行，并及时会同市政府相关部门确定职责\n部门。",
+      "clean_text": "第七十一条 本市建立建设工程质量监督协调机制。市住房城乡建设行政主管部\n门负责本市建设工程质量综合协调工作,负有建设工程质量监督管理职责的部门\n应当加强质量监督的协作配合。\n在质量监督职责出现交叉或者不明确时,综合协调部门应当及时协调;难以确定\n的,应当指定临时监管部门或者暂时履行,并及时会同市政府相关部门确定职责\n部门。",
+      "text_sha256": "7eb4cd5d08ba2db422d5cf315fa6b0cfbbcb784c1b83f7c7b44735dce419cd0b",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            95.8,
+            421.5,
+            516.2,
+            546.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第七十二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "国家机关工作人员在建设工程质量监督管理工作中玩忽职守、滥用",
+      "raw_text": "第七十二条 国家机关工作人员在建设工程质量监督管理工作中玩忽职守、滥用\n职权、徇私舞弊，构成犯罪的，依法追究刑事责任；尚不构成犯罪的，依法给予\n行政处分。",
+      "clean_text": "第七十二条 国家机关工作人员在建设工程质量监督管理工作中玩忽职守、滥用\n职权、徇私舞弊,构成犯罪的,依法追究刑事责任;尚不构成犯罪的,依法给予\n行政处分。",
+      "text_sha256": "a2f26e86bbab98eb99500a48b1bec0662f4a56a715fb5f2db104faafbb61f288",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            95.8,
+            582.0,
+            516.2,
+            640.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第七十三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "国家机关工作人员不得违反规定插手干预工程建设,影响工程建设",
+      "raw_text": "第七十三条 国家机关工作人员不得违反规定插手干预工程建设，影响工程建设\n正常开展或者干扰正常监管、执法活动，不当干预工程建设的，依照有关行政问\n责规定追究责任。",
+      "clean_text": "第七十三条 国家机关工作人员不得违反规定插手干预工程建设,影响工程建设\n正常开展或者干扰正常监管、执法活动,不当干预工程建设的,依照有关行政问\n责规定追究责任。",
+      "text_sha256": "b7e4595b97a46cae428e516cfc2137a6f6105a9d3ce742b270c3e9a2cc1439d8",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            95.8,
+            649.5,
+            516.2,
+            706.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第七十四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第九条规定,勘察单位勘探、测试、测量和试验原始记",
+      "raw_text": "第七十四条 违反本条例第九条规定，勘察单位勘探、测试、测量和试验原始记\n录不真实、准确、完备或者签署不齐全的，由规划行政主管部门责令改正，处1\n万元以上3万元以下的罚款。",
+      "clean_text": "第七十四条 违反本条例第九条规定,勘察单位勘探、测试、测量和试验原始记\n录不真实、准确、完备或者签署不齐全的,由规划行政主管部门责令改正,处1\n万元以上3万元以下的罚款。",
+      "text_sha256": "8325b6e575589bf63b1c8876fd7595fc3c4854afb9275cb6562765c4a56e81b6",
+      "page_from": 10,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            95.8,
+            716.3,
+            516.2,
+            754.1
+          ]
+        },
+        {
+          "page": 11,
+          "bbox": [
+            95.8,
+            29.3,
+            245.4,
+            46.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第七十五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第十一条规定,施工单位在施工中偷工减料,使用不合",
+      "raw_text": "第七十五条 违反本条例第十一条规定，施工单位在施工中偷工减料，使用不合\n格建筑材料、建筑构配件和设备，或者有不按照施工图设计文件或者施工技术标\n准施工的，由住房城乡建设或者专业工程行政主管部门责令改正，处工程合同价\n款百分之二以上百分之四以下的罚款；情节严重的，责令停业整顿，降低资质等\n级或者吊销资质证书。\n前款所称工程合同价款是指违法行为直接涉及或者可能影响的分项工程、单位工\n程或者建设工程合同价款。",
+      "clean_text": "第七十五条 违反本条例第十一条规定,施工单位在施工中偷工减料,使用不合\n格建筑材料、建筑构配件和设备,或者有不按照施工图设计文件或者施工技术标\n准施工的,由住房城乡建设或者专业工程行政主管部门责令改正,处工程合同价\n款百分之二以上百分之四以下的罚款;情节严重的,责令停业整顿,降低资质等\n级或者吊销资质证书。\n前款所称工程合同价款是指违法行为直接涉及或者可能影响的分项工程、单位工\n程或者建设工程合同价款。",
+      "text_sha256": "d427c79f5ecd206d828e2f3578db46f10adff93ab318360c9c5194f8e9ff0fd3",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            95.8,
+            55.5,
+            516.2,
+            200.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第七十六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第十四条规定,工程质量检测单位、房屋安全鉴定单位",
+      "raw_text": "第七十六条 违反本条例第十四条规定，工程质量检测单位、房屋安全鉴定单位\n未按照有关法律法规、工程建设标准开展检测、鉴定活动的，由住房城乡建设行\n政主管部门责令改正，处1万元以上3万元以下的罚款，暂停承接相关业务3个月\n至9个月。\n工程质量检测单位、房屋安全鉴定单位出具虚假、错误检测、鉴定报告的，由住\n房城乡建设行政主管部门责令改正，处5万元以上10万元以下的罚款，一年内暂\n停承接工程质量检测、房屋安全鉴定业务；情节严重的，依法吊销资质证书。",
+      "clean_text": "第七十六条 违反本条例第十四条规定,工程质量检测单位、房屋安全鉴定单位\n未按照有关法律法规、工程建设标准开展检测、鉴定活动的,由住房城乡建设行\n政主管部门责令改正,处1万元以上3万元以下的罚款,暂停承接相关业务3个月\n至9个月。\n工程质量检测单位、房屋安全鉴定单位出具虚假、错误检测、鉴定报告的,由住\n房城乡建设行政主管部门责令改正,处5万元以上10万元以下的罚款,一年内暂\n停承接工程质量检测、房屋安全鉴定业务;情节严重的,依法吊销资质证书。",
+      "text_sha256": "00acb1b439794f2dd0ccaa63c7343351421210b60e0be107c9f3499c5557297e",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            95.8,
+            210.8,
+            516.2,
+            355.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第七十七条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第十五条规定,工程监测单位未按照有关法律法规、工",
+      "raw_text": "第七十七条 违反本条例第十五条规定，工程监测单位未按照有关法律法规、工\n程建设强制性标准和施工图设计文件实施监测的，由规划行政主管部门责令改\n正，处1万元以上3万元以下的罚款，一年内暂停承接相关项目监测业务。\n工程监测单位伪造监测数据，或者出具虚假监测报告的，由规划行政主管部门责\n令改正，处5万元以上10万元以下的罚款，一年内暂停承接全部监测业务；情节\n严重的，依法吊销资质证书。",
+      "clean_text": "第七十七条 违反本条例第十五条规定,工程监测单位未按照有关法律法规、工\n程建设强制性标准和施工图设计文件实施监测的,由规划行政主管部门责令改\n正,处1万元以上3万元以下的罚款,一年内暂停承接相关项目监测业务。\n工程监测单位伪造监测数据,或者出具虚假监测报告的,由规划行政主管部门责\n令改正,处5万元以上10万元以下的罚款,一年内暂停承接全部监测业务;情节\n严重的,依法吊销资质证书。",
+      "text_sha256": "b6bb4d6924297cdf0e3b6922080210da1331b21a2ce0659f795771649b11fe4e",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            95.8,
+            365.3,
+            516.2,
+            490.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第七十八条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第十六条第二款、第十八条第二款、第二十六条规定,",
+      "raw_text": "第七十八条 违反本条例第十六条第二款、第十八条第二款、第二十六条规定，\n建设、勘察、设计、施工、监理等单位的项目负责人，供应涉及建筑主体和承重\n结构材料的单位的法定代表人未签署工程质量终身责任承诺书，或者建设单位未\n提交工程质量终身责任承诺书的，由住房城乡建设、规划或者专业工程行政主管\n部门责令限期改正，逾期未改正的，处1万元以上3万元以下的罚款。",
+      "clean_text": "第七十八条 违反本条例第十六条第二款、第十八条第二款、第二十六条规定,\n建设、勘察、设计、施工、监理等单位的项目负责人,供应涉及建筑主体和承重\n结构材料的单位的法定代表人未签署工程质量终身责任承诺书,或者建设单位未\n提交工程质量终身责任承诺书的,由住房城乡建设、规划或者专业工程行政主管\n部门责令限期改正,逾期未改正的,处1万元以上3万元以下的罚款。",
+      "text_sha256": "4b200608d602221dfd00c7cedfaeeed20bdb7eaf02cc94238338453b8bd8b8c4",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            95.8,
+            499.5,
+            516.2,
+            598.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第七十九条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第十七条第二款规定,预拌混凝土生产单位未进行配合",
+      "raw_text": "第七十九条 违反本条例第十七条第二款规定，预拌混凝土生产单位未进行配合\n比设计或者未按照配合比通知单生产、使用未经检验或者检验不合格的原材料、\n供应未经验收或者验收不合格的预拌混凝土的，由住房城乡建设或者其他行政主\n管部门责令改正，处10万元以上20万元以下的罚款；情节严重的，责令停业整顿\n或者吊销资质证书。",
+      "clean_text": "第七十九条 违反本条例第十七条第二款规定,预拌混凝土生产单位未进行配合\n比设计或者未按照配合比通知单生产、使用未经检验或者检验不合格的原材料、\n供应未经验收或者验收不合格的预拌混凝土的,由住房城乡建设或者其他行政主\n管部门责令改正,处10万元以上20万元以下的罚款;情节严重的,责令停业整顿\n或者吊销资质证书。",
+      "text_sha256": "7c6d4eb43e38011c838a62a4e804471e67b1853e43750b4692a67de15fa811da",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            95.8,
+            607.5,
+            516.2,
+            706.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第八十条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第二十条规定,从事工程建设活动的专业技术人员签署虚",
+      "raw_text": "第八十条 违反本条例第二十条规定，从事工程建设活动的专业技术人员签署虚\n假、错误技术文件的，由住房城乡建设、规划或者专业工程行政主管部门责令改\n正，处1万元以上5万元以下的罚款。",
+      "clean_text": "第八十条 违反本条例第二十条规定,从事工程建设活动的专业技术人员签署虚\n假、错误技术文件的,由住房城乡建设、规划或者专业工程行政主管部门责令改\n正,处1万元以上5万元以下的罚款。",
+      "text_sha256": "4414723ebe5ae38502e761366fe94951290870c989884c37356c21aa05f05147",
+      "page_from": 11,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            95.8,
+            715.5,
+            516.2,
+            752.6
+          ]
+        },
+        {
+          "page": 12,
+          "bbox": [
+            95.8,
+            29.3,
+            287.0,
+            46.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第八十一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第二十一条、第二十二条规定,建设工程有关单位有下",
+      "raw_text": "第八十一条 违反本条例第二十一条、第二十二条规定，建设工程有关单位有下\n列情形之一的，由住房城乡建设、规划或者专业工程行政主管部门责令改正，处\n1万元以上5万元以下的罚款：\n(一)使用不具备相应专业技术资格或者注册执业资格人员的；\n(二)使用未按照规定接受继续教育的专业技术人员的；\n(三)使用未通过培训考核的关键岗位专业技术人员的；\n(四)使用未通过培训考核的一线作业人员的；\n(五)未建立一线作业人员教育培训制度，或者未按照教育培训制度定期对一线作\n业人员开展职业技能培训的。",
+      "clean_text": "第八十一条 违反本条例第二十一条、第二十二条规定,建设工程有关单位有下\n列情形之一的,由住房城乡建设、规划或者专业工程行政主管部门责令改正,处\n1万元以上5万元以下的罚款:\n(一)使用不具备相应专业技术资格或者注册执业资格人员的;\n(二)使用未按照规定接受继续教育的专业技术人员的;\n(三)使用未通过培训考核的关键岗位专业技术人员的;\n(四)使用未通过培训考核的一线作业人员的;\n(五)未建立一线作业人员教育培训制度,或者未按照教育培训制度定期对一线作\n业人员开展职业技能培训的。",
+      "text_sha256": "1395ca64db227bcd7ea86a255c4fbb9f56adf1a7bc2a61dc72e9f4f61fa3955e",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            95.8,
+            55.5,
+            516.2,
+            265.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第八十二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第二十四条规定,建设单位将一个单位工程发包给两个",
+      "raw_text": "第八十二条 违反本条例第二十四条规定，建设单位将一个单位工程发包给两个\n以上的施工单位，或者将预拌混凝土直接发包的，由住房城乡建设或者专业工程\n行政主管部门责令改正，处单位工程合同价款百分之零点五以上百分之一以下的\n罚款；对全部或者部分使用国有资金的项目，可以暂停项目执行或者资金拨付。",
+      "clean_text": "第八十二条 违反本条例第二十四条规定,建设单位将一个单位工程发包给两个\n以上的施工单位,或者将预拌混凝土直接发包的,由住房城乡建设或者专业工程\n行政主管部门责令改正,处单位工程合同价款百分之零点五以上百分之一以下的\n罚款;对全部或者部分使用国有资金的项目,可以暂停项目执行或者资金拨付。",
+      "text_sha256": "a8a55e61cdcb93f129f261ecd1658e0f89f8082e9d7fdffa870201d8225ec0d1",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            95.8,
+            275.3,
+            516.2,
+            352.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第八十三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第三十三条第二款规定,建设单位或者施工单位发生变",
+      "raw_text": "第八十三条 违反本条例第三十三条第二款规定，建设单位或者施工单位发生变\n更未重新领取施工许可证施工的，由住房城乡建设或者专业工程行政主管部门责\n令改正，对建设单位处工程合同价款百分之一以上百分之二以下的罚款。",
+      "clean_text": "第八十三条 违反本条例第三十三条第二款规定,建设单位或者施工单位发生变\n更未重新领取施工许可证施工的,由住房城乡建设或者专业工程行政主管部门责\n令改正,对建设单位处工程合同价款百分之一以上百分之二以下的罚款。",
+      "text_sha256": "acb2b7d7e6eda3be32a77c97d2ec740f2e69a747a9e99dcd6e1c580d2cfd93d2",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            95.8,
+            363.0,
+            516.2,
+            420.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第八十四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第三十四条第一款规定,施工单位允许其他单位或者个",
+      "raw_text": "第八十四条 违反本条例第三十四条第一款规定，施工单位允许其他单位或者个\n人通过挂靠方式，以本单位的名义承揽工程的，由住房城乡建设或者专业工程行\n政主管部门责令改正，没收违法所得，处工程合同价款百分之二以上百分之四以\n下的罚款；可以责令停业整顿，降低资质等级；情节严重的，吊销资质证书。\n施工单位通过挂靠方式，以其他施工单位的名义承揽工程的，由住房城乡建设或\n者专业工程行政主管部门责令停止违法行为，没收违法所得，处工程合同价款百\n分之二以上百分之四以下的罚款，可以责令停业整顿，降低资质等级；情节严重\n的，吊销资质证书。施工单位未取得资质证书通过挂靠承揽工程的，从重处罚。\n违反本条例第三十四条第二款规定，施工单位将承包的工程转包或者违法分包\n的，由住房城乡建设或者专业工程行政主管部门责令改正，没收违法所得，处工\n程合同价款百分之零点五以上百分之一以下的罚款；可以责令停业整顿，降低资\n质等级；情节严重的，吊销资质证书。",
+      "clean_text": "第八十四条 违反本条例第三十四条第一款规定,施工单位允许其他单位或者个\n人通过挂靠方式,以本单位的名义承揽工程的,由住房城乡建设或者专业工程行\n政主管部门责令改正,没收违法所得,处工程合同价款百分之二以上百分之四以\n下的罚款;可以责令停业整顿,降低资质等级;情节严重的,吊销资质证书。\n施工单位通过挂靠方式,以其他施工单位的名义承揽工程的,由住房城乡建设或\n者专业工程行政主管部门责令停止违法行为,没收违法所得,处工程合同价款百\n分之二以上百分之四以下的罚款,可以责令停业整顿,降低资质等级;情节严重\n的,吊销资质证书。施工单位未取得资质证书通过挂靠承揽工程的,从重处罚。\n违反本条例第三十四条第二款规定,施工单位将承包的工程转包或者违法分包\n的,由住房城乡建设或者专业工程行政主管部门责令改正,没收违法所得,处工\n程合同价款百分之零点五以上百分之一以下的罚款;可以责令停业整顿,降低资\n质等级;情节严重的,吊销资质证书。",
+      "text_sha256": "6d8d2d7bfe48bcc6822229213a932c215dd5e301bf7415989194597585cc1228",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            95.8,
+            429.8,
+            516.2,
+            682.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第八十五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第三十六条、第四十一条规定,监理单位未对关键部位",
+      "raw_text": "第八十五条 违反本条例第三十六条、第四十一条规定，监理单位未对关键部位\n和关键工序进行旁站，或者见证过程弄虚作假的，由住房城乡建设或者专业工程\n行政主管部门责令改正，处3万元以上10万元以下的罚款。",
+      "clean_text": "第八十五条 违反本条例第三十六条、第四十一条规定,监理单位未对关键部位\n和关键工序进行旁站,或者见证过程弄虚作假的,由住房城乡建设或者专业工程\n行政主管部门责令改正,处3万元以上10万元以下的罚款。",
+      "text_sha256": "8bc17e0f92426035954e4bd956946b346d6ba4b2a679d3b288faadbf2f4926d3",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            95.8,
+            692.3,
+            516.2,
+            750.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第八十六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第三十九条规定,建设单位采购混凝土预制构件、钢筋",
+      "raw_text": "第八十六条 违反本条例第三十九条规定，建设单位采购混凝土预制构件、钢筋\n和钢结构构件，未组织到货检验的，由住房城乡建设或者专业工程行政主管部门\n责令改正，处10万以上20万以下的罚款；建设单位采购的建筑材料、建筑构配件\n和设备不合格且用于工程的，由住房城乡建设或者专业工程行政主管部门责令改\n正，处20万元以上50万元以下的罚款。",
+      "clean_text": "第八十六条 违反本条例第三十九条规定,建设单位采购混凝土预制构件、钢筋\n和钢结构构件,未组织到货检验的,由住房城乡建设或者专业工程行政主管部门\n责令改正,处10万以上20万以下的罚款;建设单位采购的建筑材料、建筑构配件\n和设备不合格且用于工程的,由住房城乡建设或者专业工程行政主管部门责令改\n正,处20万元以上50万元以下的罚款。",
+      "text_sha256": "40176264059d12d9f645f9a2273949b810b8e5c42287d61799e60911bd39d8ed",
+      "page_from": 13,
+      "page_to": 13,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            127.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第八十七条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第四十条第一款、第四十四条规定,施工单位有下列行",
+      "raw_text": "第八十七条 违反本条例第四十条第一款、第四十四条规定，施工单位有下列行\n为之一的，由住房城乡建设或者专业工程行政主管部门责令改正，处3万元以上\n10万元以下的罚款；造成质量事故的，责令停业整顿，降低资质等级或者吊销资\n质证书：\n(一)使用未经监理单位审查的建筑材料、建筑构配件和设备、预拌混凝土、混凝\n土预制构件及有关专业工程材料的；\n(二)对送检样品或者进场检验弄虚作假的；\n(三)隐蔽工程、检验批、分项工程、分部工程未经监理单位验收或者验收不合\n格，进行下一工序施工的。",
+      "clean_text": "第八十七条 违反本条例第四十条第一款、第四十四条规定,施工单位有下列行\n为之一的,由住房城乡建设或者专业工程行政主管部门责令改正,处3万元以上\n10万元以下的罚款;造成质量事故的,责令停业整顿,降低资质等级或者吊销资\n质证书:\n(一)使用未经监理单位审查的建筑材料、建筑构配件和设备、预拌混凝土、混凝\n土预制构件及有关专业工程材料的;\n(二)对送检样品或者进场检验弄虚作假的;\n(三)隐蔽工程、检验批、分项工程、分部工程未经监理单位验收或者验收不合\n格,进行下一工序施工的。",
+      "text_sha256": "a331ee1806cc49ab0c5f166875daea1ca65b0bea6525b5d19d31bd5f5af17f01",
+      "page_from": 13,
+      "page_to": 13,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": [
+            95.8,
+            137.3,
+            516.2,
+            334.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第八十八条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第四十一条规定,建设单位未按照规定委托检测单位进",
+      "raw_text": "第八十八条 违反本条例第四十一条规定，建设单位未按照规定委托检测单位进\n行检测的，由住房城乡建设或者专业工程行政主管部门责令改正，处10万元以上\n30万元以下的罚款。",
+      "clean_text": "第八十八条 违反本条例第四十一条规定,建设单位未按照规定委托检测单位进\n行检测的,由住房城乡建设或者专业工程行政主管部门责令改正,处10万元以上\n30万元以下的罚款。",
+      "text_sha256": "404b716c7bb5081956a8bfd3d803c6e3da168444a3049e6a854689f64422ec66",
+      "page_from": 13,
+      "page_to": 13,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": [
+            95.8,
+            345.0,
+            516.2,
+            402.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第八十九条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第四十二条第二款规定,篡改或者伪造检测报告的,由",
+      "raw_text": "第八十九条 违反本条例第四十二条第二款规定，篡改或者伪造检测报告的，由\n住房城乡建设或者专业工程行政主管部门责令改正，处3万元以上10万元以下的\n罚款。",
+      "clean_text": "第八十九条 违反本条例第四十二条第二款规定,篡改或者伪造检测报告的,由\n住房城乡建设或者专业工程行政主管部门责令改正,处3万元以上10万元以下的\n罚款。",
+      "text_sha256": "b3f86d2a362d604f22682aacecefa6a46f83ac5cb79c2dbbfeeb98273f5d0e0f",
+      "page_from": 13,
+      "page_to": 13,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": [
+            95.8,
+            411.8,
+            516.2,
+            469.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第九十条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第四十三条第二款和第三款、第四十四条第二款、第四十",
+      "raw_text": "第九十条 违反本条例第四十三条第二款和第三款、第四十四条第二款、第四十\n五条规定，监理单位未要求施工单位立即停工整改，或者施工单位拒不停工整改\n时未报告的，由住房城乡建设或者专业工程行政主管部门责令改正，处1万元以\n上5万元以下的罚款。\n施工单位不执行监理单位停工整改要求的，由住房城乡建设或者专业工程行政主\n管部门责令改正，处3万元以上10万元以下的罚款。",
+      "clean_text": "第九十条 违反本条例第四十三条第二款和第三款、第四十四条第二款、第四十\n五条规定,监理单位未要求施工单位立即停工整改,或者施工单位拒不停工整改\n时未报告的,由住房城乡建设或者专业工程行政主管部门责令改正,处1万元以\n上5万元以下的罚款。\n施工单位不执行监理单位停工整改要求的,由住房城乡建设或者专业工程行政主\n管部门责令改正,处3万元以上10万元以下的罚款。",
+      "text_sha256": "f08cfa9f93a50acbfd13b71bea29b4a41da1763fa274026195cba000a6b77c47",
+      "page_from": 13,
+      "page_to": 13,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": [
+            95.8,
+            479.3,
+            516.2,
+            604.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第九十一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第四十四条第二款、第四十七条第一款规定,监理单位",
+      "raw_text": "第九十一条 违反本条例第四十四条第二款、第四十七条第一款规定，监理单位\n将不合格的隐蔽工程、检验批、分项工程和分部工程按照合格进行验收，或者在\n单位工程质量竣工预验收中将质量不合格工程按照质量合格工程预验收的，由住\n房城乡建设或者专业工程行政主管部门责令改正，处3万元以上10万元以下的罚\n款。",
+      "clean_text": "第九十一条 违反本条例第四十四条第二款、第四十七条第一款规定,监理单位\n将不合格的隐蔽工程、检验批、分项工程和分部工程按照合格进行验收,或者在\n单位工程质量竣工预验收中将质量不合格工程按照质量合格工程预验收的,由住\n房城乡建设或者专业工程行政主管部门责令改正,处3万元以上10万元以下的罚\n款。",
+      "text_sha256": "5bbf082a6de5e83a4ac8f466d834aad5deb7658e2bf895fb4cc42a22059cef0a",
+      "page_from": 13,
+      "page_to": 13,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": [
+            95.8,
+            613.5,
+            516.2,
+            712.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第九十二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第四十六条规定,建设、施工、监理单位未在3日内报告",
+      "raw_text": "第九十二条 违反本条例第四十六条规定，建设、施工、监理单位未在3日内报告\n涉及结构安全的重大工程质量问题的，由住房城乡建设或者专业工程行政主管部\n门责令改正，处3万元以上10万元以下的罚款。",
+      "clean_text": "第九十二条 违反本条例第四十六条规定,建设、施工、监理单位未在3日内报告\n涉及结构安全的重大工程质量问题的,由住房城乡建设或者专业工程行政主管部\n门责令改正,处3万元以上10万元以下的罚款。",
+      "text_sha256": "2edb49ec85f506ee70f9ca3c8fd71bc6223d6246522176e3974de3fa467e6fd1",
+      "page_from": 13,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": [
+            95.8,
+            721.5,
+            516.2,
+            758.6
+          ]
+        },
+        {
+          "page": 14,
+          "bbox": [
+            95.8,
+            29.3,
+            340.7,
+            46.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第九十三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第四十七条第二款规定,建设、施工、监理等单位在单",
+      "raw_text": "第九十三条 违反本条例第四十七条第二款规定，建设、施工、监理等单位在单\n位工程质量竣工验收中将不合格工程按照合格验收的，由住房城乡建设或者专业\n工程行政主管部门责令改正，对建设单位处单位工程合同价款百分之二以上百分\n之四以下的罚款，对负有责任的施工、监理单位处10万元以上20万元以下的罚\n款。\n勘察、设计单位在单位工程质量竣工验收中将质量不合格单位工程按照质量合格\n单位工程验收的，由规划行政主管部门责令改正，处10万元以上20万元以下的罚\n款。",
+      "clean_text": "第九十三条 违反本条例第四十七条第二款规定,建设、施工、监理等单位在单\n位工程质量竣工验收中将不合格工程按照合格验收的,由住房城乡建设或者专业\n工程行政主管部门责令改正,对建设单位处单位工程合同价款百分之二以上百分\n之四以下的罚款,对负有责任的施工、监理单位处10万元以上20万元以下的罚\n款。\n勘察、设计单位在单位工程质量竣工验收中将质量不合格单位工程按照质量合格\n单位工程验收的,由规划行政主管部门责令改正,处10万元以上20万元以下的罚\n款。",
+      "text_sha256": "3937b955ced5574a54535ae504a9694a84c4c927c99c8599474ea6257a679773",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            95.8,
+            55.5,
+            516.2,
+            221.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第九十四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第四十八条第二款规定,施工单位在工程竣工验收中将",
+      "raw_text": "第九十四条 违反本条例第四十八条第二款规定，施工单位在工程竣工验收中将\n不合格工程按照合格验收的，由住房城乡建设或者专业工程行政主管部门责令改\n正，处工程合同价款百分之一以上百分之二以下的罚款。\n勘察、设计单位在工程竣工验收中将竣工验收不合格工程按照合格工程验收的，\n由规划行政主管部门责令改正，处合同约定的勘察费、设计费百分之二十五以上\n百分之五十以下的罚款。",
+      "clean_text": "第九十四条 违反本条例第四十八条第二款规定,施工单位在工程竣工验收中将\n不合格工程按照合格验收的,由住房城乡建设或者专业工程行政主管部门责令改\n正,处工程合同价款百分之一以上百分之二以下的罚款。\n勘察、设计单位在工程竣工验收中将竣工验收不合格工程按照合格工程验收的,\n由规划行政主管部门责令改正,处合同约定的勘察费、设计费百分之二十五以上\n百分之五十以下的罚款。",
+      "text_sha256": "59ac0ecd0e754cbd26ef6d2d985c0a1aad0c6e89fde28288286065d34ddb527c",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            95.8,
+            231.0,
+            516.2,
+            355.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第九十五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第五十三条规定,建设单位未按照规定设置永久性标识",
+      "raw_text": "第九十五条 违反本条例第五十三条规定，建设单位未按照规定设置永久性标识\n的，由住房城乡建设或者专业工程行政主管部门责令限期改正，逾期未改正的，\n处3万元的罚款。",
+      "clean_text": "第九十五条 违反本条例第五十三条规定,建设单位未按照规定设置永久性标识\n的,由住房城乡建设或者专业工程行政主管部门责令限期改正,逾期未改正的,\n处3万元的罚款。",
+      "text_sha256": "4ba2325d1253361a10eae3bc15c0a7e50e166de7990ab54fba07c77fd0e4aef5",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            95.8,
+            365.3,
+            516.2,
+            422.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第九十六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第五十四条规定,建设单位未履行质量保修义务的,由",
+      "raw_text": "第九十六条 违反本条例第五十四条规定，建设单位未履行质量保修义务的，由\n住房城乡建设或者专业工程行政主管部门责令改正，处10万元以上50万元以下的\n罚款，并对质量缺陷造成的损失承担赔偿责任。",
+      "clean_text": "第九十六条 违反本条例第五十四条规定,建设单位未履行质量保修义务的,由\n住房城乡建设或者专业工程行政主管部门责令改正,处10万元以上50万元以下的\n罚款,并对质量缺陷造成的损失承担赔偿责任。",
+      "text_sha256": "1bb21aced779b3c2ef57b7ba71e9c156b851b785e1b92a416ad38f9a994c0ad1",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            95.8,
+            432.0,
+            516.2,
+            490.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第九十七条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第五十五条第一款规定,建设单位未向房屋建筑所有权",
+      "raw_text": "第九十七条 违反本条例第五十五条第一款规定，建设单位未向房屋建筑所有权\n人提供房屋建筑质量保证书或者使用说明书的，由住房城乡建设或者专业工程行\n政主管部门责令改正，并可以处1万元以上5万元以下的罚款。",
+      "clean_text": "第九十七条 违反本条例第五十五条第一款规定,建设单位未向房屋建筑所有权\n人提供房屋建筑质量保证书或者使用说明书的,由住房城乡建设或者专业工程行\n政主管部门责令改正,并可以处1万元以上5万元以下的罚款。",
+      "text_sha256": "8cd57ce94d7b74112f04855dd24b4089268b0c5450c556c12e8b34fc54888792",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            95.8,
+            499.5,
+            516.2,
+            556.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第九十八条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第五十八条第三款规定,合同双方订立背离备案合同实",
+      "raw_text": "第九十八条 违反本条例第五十八条第三款规定，合同双方订立背离备案合同实\n质性内容协议的，由住房城乡建设、规划或者专业工程行政主管部门责令改正，\n可以处合同价款百分之零点五以上百分之一以下的罚款。",
+      "clean_text": "第九十八条 违反本条例第五十八条第三款规定,合同双方订立背离备案合同实\n质性内容协议的,由住房城乡建设、规划或者专业工程行政主管部门责令改正,\n可以处合同价款百分之零点五以上百分之一以下的罚款。",
+      "text_sha256": "6929ab417ed590f47619906cc14c75793924b7c0f8be02b9aec0f77f0e4030a5",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            95.8,
+            567.0,
+            516.2,
+            624.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第九十九条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第六十一条第二款规定,任何单位任意压缩合理勘察、",
+      "raw_text": "第九十九条 违反本条例第六十一条第二款规定，任何单位任意压缩合理勘察、\n设计周期或者施工工期的，由住房城乡建设、规划或者专业工程行政主管部门责\n令改正，处20万元以上50万元以下的罚款。",
+      "clean_text": "第九十九条 违反本条例第六十一条第二款规定,任何单位任意压缩合理勘察、\n设计周期或者施工工期的,由住房城乡建设、规划或者专业工程行政主管部门责\n令改正,处20万元以上50万元以下的罚款。",
+      "text_sha256": "9c57ec561edd721b0116d4585552ebd4d97728d2511f268cee6ad648ec688d9c",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            95.8,
+            633.8,
+            516.2,
+            691.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第一百条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第六十三条第二款规定,从事住宅工程房地产开发的建设",
+      "raw_text": "第一百条 违反本条例第六十三条第二款规定，从事住宅工程房地产开发的建设\n单位未按照规定办理住宅工程质量保修担保的，由住房城乡建设行政主管部门责\n令限期改正，逾期未改正的，处10万元以上30万元以下的罚款。",
+      "clean_text": "第一百条 违反本条例第六十三条第二款规定,从事住宅工程房地产开发的建设\n单位未按照规定办理住宅工程质量保修担保的,由住房城乡建设行政主管部门责\n令限期改正,逾期未改正的,处10万元以上30万元以下的罚款。",
+      "text_sha256": "ba4ae673a1e9e95bace0e2be86524e9da40524c58f6eabb18d75573fd450cd44",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            95.8,
+            701.3,
+            516.2,
+            758.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第一百零一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例第六十四条第三款规定,建设单位未及时出具撤销保",
+      "raw_text": "第一百零一条 违反本条例第六十四条第三款规定，建设单位未及时出具撤销保\n函申请书或者返还保证金的，由住房城乡建设或者专业工程行政主管部门责令限\n期改正，逾期未改正的，处10万元以上50万元以下的罚款。",
+      "clean_text": "第一百零一条 违反本条例第六十四条第三款规定,建设单位未及时出具撤销保\n函申请书或者返还保证金的,由住房城乡建设或者专业工程行政主管部门责令限\n期改正,逾期未改正的,处10万元以上50万元以下的罚款。",
+      "text_sha256": "31d72b749d39e866d667ef5d23fa7a9c91063e6a03d392dc9a88f28feb117544",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            86.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第一百零二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "依照本条例规定,给予单位罚款处罚的,对单位直接负责的主管",
+      "raw_text": "第一百零二条 依照本条例规定，给予单位罚款处罚的，对单位直接负责的主管\n人员和其他直接责任人员处单位罚款数额百分之五以上百分之十以下的罚款。建\n设、勘察、设计、施工、监理单位项目负责人和注册执业人员因过错造成涉及结\n构安全、主要使用功能等重大质量问题的，二年以内不得担任项目负责人。",
+      "clean_text": "第一百零二条 依照本条例规定,给予单位罚款处罚的,对单位直接负责的主管\n人员和其他直接责任人员处单位罚款数额百分之五以上百分之十以下的罚款。建\n设、勘察、设计、施工、监理单位项目负责人和注册执业人员因过错造成涉及结\n构安全、主要使用功能等重大质量问题的,二年以内不得担任项目负责人。",
+      "text_sha256": "d5f5a798513e04248045bea3e3c88cb900fc72d421a66cdd51a0c20ad8a05f11",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": [
+            95.8,
+            96.8,
+            516.2,
+            174.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第一百零三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第六章",
+      "heading": "违反本条例规定,建设工程有关单位和从业人员构成犯罪的,对",
+      "raw_text": "第一百零三条 违反本条例规定，建设工程有关单位和从业人员构成犯罪的，对\n直接责任人员依法追究刑事责任；造成损失的，责任单位依法承担赔偿责任。",
+      "clean_text": "第一百零三条 违反本条例规定,建设工程有关单位和从业人员构成犯罪的,对\n直接责任人员依法追究刑事责任;造成损失的,责任单位依法承担赔偿责任。",
+      "text_sha256": "a106515fe8eeeabefcce3b9af512cd0049dc3fcfab60a70a7c120e402b192214",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": [
+            95.8,
+            183.8,
+            516.2,
+            221.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第一百零四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第七章",
+      "heading": "本条例所称建设单位是指与勘察单位、设计单位、总承包单位、",
+      "raw_text": "第一百零四条 本条例所称建设单位是指与勘察单位、设计单位、总承包单位、\n监理单位等签订建设工程合同的法人。",
+      "clean_text": "第一百零四条 本条例所称建设单位是指与勘察单位、设计单位、总承包单位、\n监理单位等签订建设工程合同的法人。",
+      "text_sha256": "e78bb1aa27566c7c2c3daf7373c7a688e629b3327d405d3d1e00e031c03f4088",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": [
+            95.8,
+            257.3,
+            516.2,
+            294.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第一百零五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第七章",
+      "heading": "抢险救灾及其他临时性房屋建筑、农民自建低层住宅的建设活动",
+      "raw_text": "第一百零五条 抢险救灾及其他临时性房屋建筑、农民自建低层住宅的建设活动\n和军事建设工程的管理，不适用本条例。",
+      "clean_text": "第一百零五条 抢险救灾及其他临时性房屋建筑、农民自建低层住宅的建设活动\n和军事建设工程的管理,不适用本条例。",
+      "text_sha256": "37bfef69851f655a890863ce0d14f44979ab392c089ae736bd7a36a17ed1f457",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": [
+            95.8,
+            303.8,
+            516.2,
+            340.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第一百零六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "第七章",
+      "heading": "本条例自2016年1月1日起施行。",
+      "raw_text": "第一百零六条 本条例自2016年1月1日起施行。\n官方网页正文转换生成。",
+      "clean_text": "第一百零六条 本条例自2016年1月1日起施行。\n官方网页正文转换生成。",
+      "text_sha256": "4f5ae089be1772109250f0a2ee107370071459fe4d2dbf67edf936e31166e885",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": [
+            95.8,
+            351.0,
+            336.5,
+            425.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    }
+  ],
+  "tables": [],
+  "terms": [],
+  "referenced_standards": [],
+  "formulas": [],
+  "toc": {
+    "pages": [],
+    "entries": []
+  },
+  "preamble": [
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "北京市建设工程质量条例"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "2015年9月25日北京市第十四届人民代表大会常务委员会第二十一次会议通过"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "自2016年1月1日起施行"
+    },
+    {
+      "part": "正文",
+      "page": 3,
+      "text": "第一节 建设前期"
+    },
+    {
+      "part": "正文",
+      "page": 8,
+      "text": "第一节 市场机制"
+    }
+  ],
+  "partial_revision": null
+}

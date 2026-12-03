@@ -1,0 +1,1491 @@
+{
+  "edition_id": "JGJ/T 384-2016",
+  "page_count": 44,
+  "page_profiles": [
+    {
+      "physical_page": 1,
+      "role": "cover",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 158,
+      "unique_chars": 70,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "UDC \nP \n中华人民共和国行业标准\nJJ[ßJJ \nJGJ/ T 384 - 2016 \n备案号J 2211-2016 \n钻芯法检测混凝土强度技术规程\nTechnical specification for \ntesting concrete strength with drilled core method \n2016 -06 -14 \n发布\n2016 -12 -01\n实施\n中华人民共和国住房和城乡建设部\n发布",
+      "clean_text": "UDC \nP \n中华人民共和国行业标准\nJJ[ßJJ \n备案号J 2211-2016 \n钻芯法检测混凝土强度技术规程\nTechnical specification for \ntesting concrete strength with drilled core method \n2016 -06 -14 \n发布\n2016 -12 -01\n实施\n中华人民共和国住房和城乡建设部\n发布",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 2,
+      "role": "cover",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 140,
+      "unique_chars": 68,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 2016,
+      "bbox": null,
+      "raw_text": "中华人民共和国行业标准\n钻芯法检测混凝土强度技术规程\nTechnical specification for \ntesting concrete strength with drilled core rne出od\nJGJ/T 384 - 2016 \n批准部门:中华人民共和国住房和城乡建设部\n施行日期: 2 0 1 6 \n年\n1 2 \n月\n1 \n日\n中国建筑工业出版社\n2016\n北京",
+      "clean_text": "中华人民共和国行业标准\n钻芯法检测混凝土强度技术规程\nTechnical specification for \ntesting concrete strength with drilled core rne出od\n批准部门:中华人民共和国住房和城乡建设部\n施行日期: 2 0 1 6 \n年\n1 2 \n月\n1 日\n中国建筑工业出版社\n北京",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 3,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 335,
+      "unique_chars": 146,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "中华人民共和国行业标准\n钻芯i去检测混凝土强度技术规程\nT echnical specification for \ntesting concrete sü ength with clrilled core method \nJGJ/ T 384 - 2016 \n9峰\n中国建筑工业出版社出版、发行\n( 北京西交11百万庄)\n各地新华书店、建筑书店经销\n北京红光市IJ 版公司制版\n北京同文印刷有限责任公司印刷\n当坠\n] 1 本\n850 X 11 68 毫米\n1/32 \n印张\n1 %\n字数\n:i5 下车\n20 1 6 年\n1\n1 月第一版\n20\n1 6 年\n11 月第一次印刷\n定价\n10.00 元\n统一书号\n1 5 11 2\n.\n2886 5\n版权所有翻印必究\n如有印装质量问题，可寄本社退换\n( 邮政编码\n1 00037 )\n本社网址\nhttp: //www . ca bp. com . cn\n网上书店\nhttp: //www . china- building.com . c n",
+      "clean_text": "中华人民共和国行业标准\n钻芯i去检测混凝土强度技术规程\nT echnical specification for \ntesting concrete sü ength with clrilled core method \n9峰\n中国建筑工业出版社出版、发行\n( 北京西交11百万庄)\n各地新华书店、建筑书店经销\n北京红光市IJ 版公司制版\n北京同文印刷有限责任公司印刷\n当坠\n] 1 本\n850 X 11 68 毫米\n1/32 \n印张\n1 %\n字数\n:i5 下车\n20 1 6 年\n1 1 月第一版\n20 1 6 年\n11 月第一次印刷\n定价\n10.00 元\n统一书号\n1 5 11 2\n.\n2886 5\n版权所有翻印必究\n如有印装质量问题,可寄本社退换\n( 邮政编码\n1 00037 )\n本社网址\nhttp: //www . ca bp. com . cn\n网上书店\nhttp: //www . china- building.com . c n",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 4,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 178,
+      "unique_chars": 92,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 3,
+      "bbox": null,
+      "raw_text": "中华人民共和国住房和城乡建设部\n/、，\n主七\nL、\nt=I\n第\n11 43 号\n住房城乡建设部关于发布行业标准\n《钻芯法检测混凝土强度技术规程》的公告\n现批准\n《钻J巳、法检测混凝土强度技术规程》为行业标准，编\n号为J GJ jT 384 -\n20 16 ，自\n2 0 1 6 年12 月\n1 日起实施。\n本规程由我部标准定额研究所组织中国建筑工业出版社出版\n发行。\n中华人民共和国住房和城乡建设部\n20 1 6 年6 月\n1 4 日\n3 ",
+      "clean_text": "中华人民共和国住房和城乡建设部\n/、,\n主七\nL、\nt=I\n第\n11 43 号\n住房城乡建设部关于发布行业标准\n《钻芯法检测混凝土强度技术规程》的公告\n现批准\n《钻J巳、法检测混凝土强度技术规程》为行业标准,编\n号为J GJ jT 384 -\n20 16 ,自\n2 0 1 6 年12 月\n1 日起实施。\n本规程由我部标准定额研究所组织中国建筑工业出版社出版\n发行。\n中华人民共和国住房和城乡建设部\n20 1 6 年6 月\n1 4 日",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 5,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 455,
+      "unique_chars": 191,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "前\n根据住房和城乡建设部《关于印发( 2013 年工程建设标准规\n范制订、修订计划〉的通知)) (建标[ 2013 J 6 号)的要求，规程编制\n组经广泛调查研究，认真总结实践经验，参考有关国际标准和同\n外先进标准，并在广泛征求意见的基础上，编制了本规程。\n本规程的主要技术内容是\n:\n1 总则\n;\n2 术语和符号;\n3 检测\n设备;\n4 芯样钻取;\n5 芯样加工和试件;\n6 抗压强度检测;\n7 劈\n裂抗拉强度检测;\n8 抗折强度检测。\n本规程由住房和城乡建设部负责管理.m 中国建筑科学研究\n院负责具体技术内容的解释。执行过程中如有意见或建议，请寄\n送巾国建筑科学研究院(地址:\n北京市北三环东路3 0 号.\n111 1)政编\n码:\n100013) 。\n4 \n本规程主编单位:\n中国建筑科学研究院\n江苏兴邦建工集团有限公司\n本规程参编单位:\n山东省建筑科学研究院\n河北省建筑科学研究院\n江苏省建筑科学研究院\n重庆市建筑科学研究院\n中同建筑第四工程局有限公司\n江苏科永和工程建设质量检测鉴定中\n心有限公司\n北京市建设工程安全质量监督总站\n北京市房屋安全管理事务中心\n北京市建设监理协会\n中铁建设集团有限公司\n中电投工程研究检测评定中心",
+      "clean_text": "前\n根据住房和城乡建设部《关于印发( 2013 年工程建设标准规\n范制订、修订计划〉的通知)) (建标[ 2013 J 6 号)的要求,规程编制\n组经广泛调查研究,认真总结实践经验,参考有关国际标准和同\n外先进标准,并在广泛征求意见的基础上,编制了本规程。\n本规程的主要技术内容是\n:\n1 总则\n;\n2 术语和符号;\n3 检测\n设备;\n4 芯样钻取;\n5 芯样加工和试件;\n6 抗压强度检测;\n7 劈\n裂抗拉强度检测;\n8 抗折强度检测。\n本规程由住房和城乡建设部负责管理.m 中国建筑科学研究\n院负责具体技术内容的解释。执行过程中如有意见或建议,请寄\n送巾国建筑科学研究院(地址:\n北京市北三环东路3 0 号.\n111 1)政编\n码:\n100013) 。\n本规程主编单位:\n中国建筑科学研究院\n江苏兴邦建工集团有限公司\n本规程参编单位:\n山东省建筑科学研究院\n河北省建筑科学研究院\n江苏省建筑科学研究院\n重庆市建筑科学研究院\n中同建筑第四工程局有限公司\n江苏科永和工程建设质量检测鉴定中\n心有限公司\n北京市建设工程安全质量监督总站\n北京市房屋安全管理事务中心\n北京市建设监理协会\n中铁建设集团有限公司\n中电投工程研究检测评定中心",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 6,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 129,
+      "unique_chars": 99,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 5,
+      "bbox": null,
+      "raw_text": "本规程主要起草人员\n: 徐骋邸小坛徐学勇施永明\n崔士起路彦兴顾瑞南林文修\n林力勋韩放杨秀云冷恃\n张元t1J\n钱增志翠传明仇新刚\n孔旭文颜丙山王枫徐立斌\n郭尊亮居士113\n周浪林晓坤\n罗惠玲李兆胜\n本规程主要审查人员:徐天平吴\n体\n霍文营吴晓广\n徐有邻扬威王力波任学斌\n文先琪赵考重李延和1\n5 ",
+      "clean_text": "本规程主要起草人员\n: 徐骋邸小坛徐学勇施永明\n崔士起路彦兴顾瑞南林文修\n林力勋韩放杨秀云冷恃\n张元t1J\n钱增志翠传明仇新刚\n孔旭文颜丙山王枫徐立斌\n郭尊亮居士113\n周浪林晓坤\n罗惠玲李兆胜\n本规程主要审查人员:徐天平吴\n体\n霍文营吴晓广\n徐有邻扬威王力波任学斌\n文先琪赵考重李延和1",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 7,
+      "role": "toc",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1335,
+      "unique_chars": 90,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 6,
+      "bbox": null,
+      "raw_text": "目次\nl \n总贝IJ •• \n2 \n术语和科号\n….................…………….............. . ...……. 2 \n2.1 \n术语…………………………………………………………\n2\n2. 2 \n科号…………………………………………………………\n3\n3 \n检测设备\n…….......................….........…….........……. 4 \n4 \nJ芯样钻取\n................ .. …… · …………........………………. 5 \n5 \n心样加工和试件\n…….........................................……. 7 \n6 \n抗月1虽度检测\n...................... . .........……...... . ..………. 9 \n6. 1 \n一般规定……………………………………………………\n9\n6. 2 \n芯样岚件试验和抗压强度值计算\n…………………………… 9 \n6. 3 \n棍凝土抗压强度推定值\n…………………… … ……………\n1 0\n6. 4 \n钻芯修正法…………………………………………………\n11\n7 \n劈裂抗拉强度检测. ..... . .... . . .. ......\n. .... . .... . ….........……. 13 \n7. 1 \n一般规定\n………………………………………………… ] 3 \n7. 2 \n心样试件试验和劈裂抗拉强度值计算\n………………………\nu\n7.3 \n混凝土劈裂抗拉强度推定值…·……………………………. . 13 \n8 \n抗折强度检测……….. . .... . ……………….... . .............…. 16 \n附录A\n推定区间系数表\n... . ........ . .... . ……………. . ......…. 17 \n附录B\n芯样试件抗折强度测试方法\n........……..... . ...……. 19 \n本规程用词说明………........… .. ...... . …·……........... .. ..... 21 \n引用标准名录\n…........….... . .. . .. . ................……….......... 22 \n附:\n条文说明\n…........…............ . .. . . . .... . ....….........……. 23 \n6 ",
+      "clean_text": "目次\nl \n总贝IJ •• \n2 术语和科号\n................................................. . .......... 2 \n2.1 术语..................................................................\n2\n2. 2 科号..................................................................\n3\n3 检测设备\n............................................................... 4 \n4 J芯样钻取\n................ .. ...... · ....................................... 5 \n5 心样加工和试件\n...................................................... 7 \n6 抗月1虽度检测\n...................... . ..................... . ............ 9 \n6. 1 一般规定............................................................\n9\n6. 2 芯样岚件试验和抗压强度值计算\n................................. 9 \n6. 3 棍凝土抗压强度推定值\n........................ ... ...............\n1 0\n6. 4 钻芯修正法.........................................................\n11\n7 劈裂抗拉强度检测. ..... . .... . . .. ......\n. .... . .... . ................... 13 \n7. 1 一般规定\n......................................................... ] 3 \n7. 2 心样试件试验和劈裂抗拉强度值计算\n...........................\nu\n7.3 混凝土劈裂抗拉强度推定值...·.................................. . 13\n8 抗折强度检测........... . .... . ...................... . ................. 16\n附录A 推定区间系数表\n... . ........ . .... . ................ . .......... 17 \n附录B 芯样试件抗折强度测试方法\n................... . .......... 19 \n本规程用词说明.................... .. ...... . ...·................. .. ..... 21 \n引用标准名录\n.................. . .. . .. . ................................... 22 \n附:\n条文说明\n.......................... . .. . . . .... . ....................... 23 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 8,
+      "role": "toc",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1525,
+      "unique_chars": 65,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 1,
+      "bbox": null,
+      "raw_text": "Contents \n1 \nGcneral Provisions …………………………………………… 1 \n2 \nT erms and Symbols \n………………………………………… 2 \n2. 1 \nTe rm川………………………………………………………\n2\n2. 2 \nS户口büls\n…………………………………………………… 3 \n3 \nT esting Equipment …………………………………………… 4 \n4 \nOri lled Corc …………………………………………………… 5 \n5 \nCured Core and Core Specimcn \n…………..………………. 7 \n6 \nT est on Compressive Strength ……………………………… 9 \n6. ] \nGeneral Requirement5\n……………………………………… 9 \n6. 2 Test Requi rem巳nts and Calculatiün of Compre阳i ve Strenglh\n… 9 \n6. 3 \nE s tim日l ed C、omp rcss i ve Strength of Concrete\n……………… 10 \n6. ~ \nCorrected Amounl\n…………………………………………\n11 \n7 \nT est on Splitting T ensile Strength \n……………………… u \n7. 1 Ceneral Requiremc nt 日………………………………………\n1 3\n7. 2 Tesl R equirem e nt 严a n d Calculation of Splilling Tensile \nSlrcngth …………………………………………………… 13 \n7. 3 \nE只t ima ted Spliuing Ten问l e Strength of Concrete\n…………… 13 \n8 \nT est 011 Ruptur巳Str e ngth\n………………………………… 16 \nAppendix A \nCoeHicient List of Estimated Inte rva l\n……… 17 \nAppendix ß \nT est M ethod on Rupture Strength o f Core \nSpecimen ………………………………………… 19 \nExplanation of Wo rding in T hi s Specifi cation\n……………… 21 \nList of Quoted Standards …………………………………...... 22 \nAdcli tion : Explanéltion o[ P rovisions\n………………………… 23 \n7 ",
+      "clean_text": "Contents \n1 Gcneral Provisions ................................................... 1\n2 T erms and Symbols\n................................................ 2 \n2. 1 Te rm川...............................................................\n2\n2. 2 S户口büls\n............................................................ 3 \n3 T esting Equipment ................................................... 4\n4 Ori lled Corc ............................................................ 5\n5 Cured Core and Core Specimcn\n................................. 7 \n6 T est on Compressive Strength .................................... 9\n6. ] \nGeneral Requirement5\n............................................. 9 \n6. 2 Test Requi rem巳nts and Calculatiün of Compre阳i ve Strenglh\n... 9 \n6. 3 E s tim日l ed C、omp rcss i ve Strength of Concrete\n.................. 10 \n6. ~ \nCorrected Amounl\n................................................\n11 \n7 T est on Splitting T ensile Strength\n........................... u \n7. 1 Ceneral Requiremc nt 日.............................................\n1 3\n7. 2 Tesl R equirem e nt 严a n d Calculation of Splilling Tensile \nSlrcngth ............................................................ 13 \n7. 3 E只t ima ted Spliuing Ten问l e Strength of Concrete\n............... 13 \n8 T est 011 Ruptur巳Str e ngth\n....................................... 16 \nAppendix A \nCoeHicient List of Estimated Inte rva l\n......... 17 \nAppendix ß \nT est M ethod on Rupture Strength o f Core \nSpecimen ................................................ 19 \nExplanation of Wo rding in T hi s Specifi cation\n.................. 21 \nList of Quoted Standards ............................................. 22 \nAdcli tion : Explanéltion o[ P rovisions\n.............................. 23 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 9,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 118,
+      "unique_chars": 64,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 1,
+      "bbox": null,
+      "raw_text": "1\n总则\n1. 0.1 \n为规范钻芯法检测混凝土强度技术，保证检测精度，\n制\n定本规程。\n1. O. 2 \n本规程适用于钻心法检测普通?昆凝土的抗压强度、劈裂\n抗拉强度和抗折强度。\n1. 0.3 \n钻芯法检测混凝土强度除应符合本规程外，尚应符合国\n家现行有关标准的规定。\nl ",
+      "clean_text": "1 总则\n1. 0.1 为规范钻芯法检测混凝土强度技术,保证检测精度,\n制\n定本规程。\n1. O. 2 本规程适用于钻心法检测普通?昆凝土的抗压强度、劈裂\n抗拉强度和抗折强度。\n1. 0.3 钻芯法检测混凝土强度除应符合本规程外,尚应符合国\n家现行有关标准的规定。\nl ",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:1. 0.1 为规范钻芯法检测混凝土强度技术,保证检测精度,",
+        "suspected_clause_number_pollution:1. O. 2",
+        "spaced_clause_number:1. 0.3 钻芯法检测混凝土强度除应符合本规程外,尚应符合国"
+      ]
+    },
+    {
+      "physical_page": 10,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 605,
+      "unique_chars": 152,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 2,
+      "bbox": null,
+      "raw_text": "2 \n术语和符号\n2 .1\n术语\n2. 1. 1\n辛1~. ，E，;法\nd rill eu core method \n从结构或构件中辛l~i取圆柱状试件得到在检测龄期?昆凝土强度\n的方法。\n2. 1. 2 \n芯样出件抗j王强度值\ncomp re旧ve slTcnglh of core specimen \n由芯样试件得到相当于边~为\n15 0 mm 立方体试件的混凝土\n抗压强度。\n2\n乙. 1. 3 \n，E，巳、样试件劈裂J抗\n亢扣拉-13强虽j度支值\n日p同\nl i l川1m咆g\nt忧巳n川\nE\ncor巳\nSpCC In1Cn\n由心样i式件得到相当于边\nl王为\n1 50mm 立方体试件的?昆凝土\n劈裂抗拉强度。\n2. 1. 4 \n芯样试件抗折强度值\nrupturc strcngth of core specimen \n内心样试件得到相当于边氏为\n1 50 mm X 150mm X 600mm 的\n棱柱体试件的棍凝土抗折强度。\n2. 1. 5 \n1昆凝土强度推定值\nestimatcd strength of concrcLe \n?昆凝土强度分布中的0 . 05 分位值的估计值。\n2.1.6 \n构件?昆凝土强度代表值\nrcpresentative strengrh of con-\ncrete member \n单个构件?昆凝土强度实测值的均值。\n2.1.7 \n置信度\nconficlence level \n被测出量的真值落在某一区间的概率。\n2. 1. 8 \nHì~定区间\nestimated interval \n被测试量的真值落在指定置信度的范罔，该范罔件1 用于强度\n推定的上限值和l下限值界定。\n2. 1. 9 \n芯样试件\ncore speC Jn1en \n2 ",
+      "clean_text": "2 术语和符号\n2 .1 术语\n2. 1. 1 辛1~. ,E,;法\nd rill eu core method \n从结构或构件中辛l~i取圆柱状试件得到在检测龄期?昆凝土强度\n的方法。\n2. 1. 2 芯样出件抗j王强度值\ncomp re旧ve slTcnglh of core specimen \n由芯样试件得到相当于边~为\n15 0 mm 立方体试件的混凝土\n抗压强度。\n2 ,E,巳、样试件劈裂J抗\n乙. 1. 3 \n亢扣拉-13强虽j度支值\n日p同\nl i l川1m咆g\nt忧巳n川\nE\ncor巳\nSpCC In1Cn\n由心样i式件得到相当于边\nl王为\n1 50mm 立方体试件的?昆凝土\n劈裂抗拉强度。\n2. 1. 4 芯样试件抗折强度值\nrupturc strcngth of core specimen \n内心样试件得到相当于边氏为\n1 50 mm X 150mm X 600mm 的\n棱柱体试件的棍凝土抗折强度。\n2. 1. 5 1昆凝土强度推定值\nestimatcd strength of concrcLe \n?昆凝土强度分布中的0 . 05 分位值的估计值。\n2.1.6 构件?昆凝土强度代表值\nrcpresentative strengrh of concrete member \n单个构件?昆凝土强度实测值的均值。\n2.1.7 置信度\nconficlence level \n被测出量的真值落在某一区间的概率。\n2. 1. 8 Hì~定区间\nestimated interval \n被测试量的真值落在指定置信度的范罔,该范罔件1 用于强度\n推定的上限值和l下限值界定。\n2. 1. 9 芯样试件\ncore speC Jn1en ",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:2. 1. 1 辛1~. ,E,;法",
+        "spaced_clause_number:2. 1. 2 芯样出件抗j王强度值",
+        "spaced_clause_number:2. 1. 4 芯样试件抗折强度值",
+        "spaced_clause_number:2. 1. 5 1昆凝土强度推定值",
+        "spaced_clause_number:2. 1. 8 Hì~定区间",
+        "spaced_clause_number:2. 1. 9 芯样试件"
+      ]
+    },
+    {
+      "physical_page": 11,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 435,
+      "unique_chars": 165,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 3,
+      "bbox": null,
+      "raw_text": "从结构或构件巾钻取并加工制作为符合一定要求的混凝土圆\n柱体试件。\n2. 1. 10 \n检测批\ninspection lot \n?昆凝土强度等级、生产工艺、原材料、配合比、成型士艺;、\n养护条件基本相同，\n1'1，一定数量构件构成的检测对象。\n2.2\n符\n口\n可\n2.2. 1 \n材料强度\nr~u一\n间接方法得到的混凝土抗月二强度换算值;\n1 '('1J . ~.一混凝土抗压强度推定值;\nj '('\\h t'or一一心样试件抗Jf.强度值;\nj 'l'U ，t' ] -一混凝土1/c斥-强度的推定上限值;\nfru ，('2 一- 混凝土抗压强度的推定下限值;\n/，\n‘ 一- y昆凝土劈梨抗fv.强度推定值;\nf t.(\"()r \nJι样试件劈裂抗拉强度值;\n元，叭)f一一-L样试件抗折强度值。\n2.2.2 \n几何尺寸\nA 一一-心样试制: I~I~ 截面面积;\nd \n一，芯样试件的平均直径;\nH\n一一芯样试件的高度。\n2.2.3 \n计算参数\nF一-Z;样试件的破坏荷载;\ns一-芯样试件强度样本的标准差;\n丸\n，\nk 2 一一推定区间上限值系数和J -H良值系数;\n芯样试件强度换算系数;\nð.f- 修正量。\n3 ",
+      "clean_text": "从结构或构件巾钻取并加工制作为符合一定要求的混凝土圆\n柱体试件。\n2. 1. 10 检测批\ninspection lot \n?昆凝土强度等级、生产工艺、原材料、配合比、成型士艺;、\n养护条件基本相同,\n1'1,一定数量构件构成的检测对象。\n2.2 符\n口\n可\n2.2. 1 材料强度\nr~u一\n间接方法得到的混凝土抗月二强度换算值;\n1 '('1J . ~.一混凝土抗压强度推定值;\nj '('\\h t'or一一心样试件抗Jf.强度值;\nj 'l'U ,t' ] -一混凝土1/c斥-强度的推定上限值;\nfru ,('2 一- 混凝土抗压强度的推定下限值;\n/,\n‘ 一- y昆凝土劈梨抗fv.强度推定值;\nf t.(\"()r \nJι样试件劈裂抗拉强度值;\n元,叭)f一一-L样试件抗折强度值。\n2.2.2 几何尺寸\nA 一一-心样试制: I~I~ 截面面积;\nd \n一,芯样试件的平均直径;\nH\n一一芯样试件的高度。\n2.2.3 计算参数\nF一-Z;样试件的破坏荷载;\ns一-芯样试件强度样本的标准差;\n丸\n,\nk 2 一一推定区间上限值系数和J -H良值系数;\n芯样试件强度换算系数;\nð.f- 修正量。",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:2. 1. 10 检测批"
+      ]
+    },
+    {
+      "physical_page": 12,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 379,
+      "unique_chars": 162,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 3,
+      "bbox": null,
+      "raw_text": "3\n检测设备\n3.0.1 \n用于钻取芯样、芯样1m 工和测量的检测设备与仪器均应\n有产品合格证.\n计量器具经检定或校ì'1I~ .\n并应在有效期内使剧。\n3.0.2 钻芯机应具有足够的刚度. 操作灵活，\nI古| 定和移动方便­\nJi 应有水冷却系统。\n3.0.3 \n钻取，巴、样时有采用人造金刚石部璧钻头。\n钻头胎体不得\n有裂缝、缺边、少角、倾斜及喇叭口变形。\n3.0.-' 锯切芯样时使用的锯切机和磨平芯样的磨平机，应具有\n冷却系统和牢固夹紧芯样的装置;配套使用的人造金刚石圆锯片\n应有足够的刚度;锯切芯样宜使用双刀锯切机。\n3. O. 5 \n用于芯样端面加工的补平装置，应保证芯样的端困平整­\n并应保证心样端面与芯样轴线垂直。\n3.0.6 \n探视IJ 钢筋位置的钢筋探测仪，应适用于现场操作，最大\n探测深度不应小于60mm ，探切i! IJ位置偏差不宜大于3mm 。\n3.0.7 \n在钻芯下作完毕后，\n应对钻芯机和芯样加工设备进行维\n修保养。\n4 ",
+      "clean_text": "3 检测设备\n3.0.1 用于钻取芯样、芯样1m 工和测量的检测设备与仪器均应\n有产品合格证.\n计量器具经检定或校ì'1I~ .\n并应在有效期内使剧。\n3.0.2 钻芯机应具有足够的刚度. 操作灵活,\nI古| 定和移动方便­\nJi 应有水冷却系统。\n3.0.3 钻取,巴、样时有采用人造金刚石部璧钻头。\n钻头胎体不得\n有裂缝、缺边、少角、倾斜及喇叭口变形。\n3.0.-' 锯切芯样时使用的锯切机和磨平芯样的磨平机,应具有\n冷却系统和牢固夹紧芯样的装置;配套使用的人造金刚石圆锯片\n应有足够的刚度;锯切芯样宜使用双刀锯切机。\n3. O. 5 用于芯样端面加工的补平装置,应保证芯样的端困平整­\n并应保证心样端面与芯样轴线垂直。\n3.0.6 探视IJ 钢筋位置的钢筋探测仪,应适用于现场操作,最大\n探测深度不应小于60mm ,探切i! IJ位置偏差不宜大于3mm 。\n3.0.7 在钻芯下作完毕后,\n应对钻芯机和芯样加工设备进行维\n修保养。",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "suspected_clause_number_pollution:3. O. 5"
+      ]
+    },
+    {
+      "physical_page": 13,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 518,
+      "unique_chars": 221,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 4,
+      "bbox": null,
+      "raw_text": "4\n芯样钻取\n4. O. I \n采j十j 钻芯法检测结构或构件混凝土强度前，宜具备下列\n资料信息:\n1 \n工程名称及设计、施T ，监盟和建设单位名称;\n2 \n结构或构件种类、\n夕|、形尺寸及数量;\n3 \n设计?昆凝土强度等级:\n4 \n挠筑日期、配合比通知单和强度试验报告;\n5 \n结构或构件质量状况和施工记录;\n6 \n有关的结构设计施工图等。\n-'.0.2 \n.. 巳、样宜在结构或构件的下列部位钻取:\n1 \n结构或构件受力较小的部位;\n2 \n1昆凝土强度具有代表性的部位;\n3 \n便于钻芯机安放与操作的部位;\n4 \n宜采用钢筋探视IJ 仪测试或局部剔凿的方法避开主筋、预\n埋件和管线。\n-'.0.3 \n在构件上钻取多个芯样时，芯样宜取自不同部位。\n-'.0.4 \n钻心机就位并安放平稳后，应将钻芯机|舌| 定。\n固定的方\n法应根据钻芯机的构造和施工现场的具体情况确定。\n.. t O. 5 \n钻，tt机在未安装钻头之前. 应先通电确认主轴的旋转方\n向为顺时针方向。\n-'.0.6 \n钻Jt; 时用于冷却钻头和排除n~ 凝土碎屑的冷却水的流量\n宜为3 L/ m i n ~5 L/m i n 。\n4.0.7 \n钻取，巴:样时宜保持匀速钻进。\n.. t O. 8 \n芯样应进行标记，钻取部位应予以记录。芯样高度及质\n量不能满足要求时，贝IJ应重新奇lI 取芯样。\n4.0.9 \n心样应采取保护措施，避免在运输和贮存中损坏。\n5 ",
+      "clean_text": "4 芯样钻取\n4. O. I 采j十j 钻芯法检测结构或构件混凝土强度前,宜具备下列\n资料信息:\n1 工程名称及设计、施T ,监盟和建设单位名称;\n2 结构或构件种类、\n夕|、形尺寸及数量;\n3 设计?昆凝土强度等级:\n4 挠筑日期、配合比通知单和强度试验报告;\n5 结构或构件质量状况和施工记录;\n6 有关的结构设计施工图等。\n-'.0.2 \n.. 巳、样宜在结构或构件的下列部位钻取:\n1 结构或构件受力较小的部位;\n2 1昆凝土强度具有代表性的部位;\n3 便于钻芯机安放与操作的部位;\n4 宜采用钢筋探视IJ 仪测试或局部剔凿的方法避开主筋、预\n埋件和管线。\n-'.0.3 \n在构件上钻取多个芯样时,芯样宜取自不同部位。\n-'.0.4 \n钻心机就位并安放平稳后,应将钻芯机|舌| 定。\n固定的方\n法应根据钻芯机的构造和施工现场的具体情况确定。\n.. t O. 5 \n钻,tt机在未安装钻头之前. 应先通电确认主轴的旋转方\n向为顺时针方向。\n-'.0.6 \n钻Jt; 时用于冷却钻头和排除n~ 凝土碎屑的冷却水的流量\n宜为3 L/ m i n ~5 L/m i n 。\n4.0.7 钻取,巴:样时宜保持匀速钻进。\n.. t O. 8 \n芯样应进行标记,钻取部位应予以记录。芯样高度及质\n量不能满足要求时,贝IJ应重新奇lI 取芯样。\n4.0.9 心样应采取保护措施,避免在运输和贮存中损坏。",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 14,
+      "role": "body",
+      "extraction": "hybrid",
+      "readable": "ocr_suspect",
+      "char_count": 122,
+      "unique_chars": 51,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 6,
+      "bbox": null,
+      "raw_text": "4.0.10 \n钻芯后留下的孔洞应及时进行修补。\n~. 0.11 \n钻，巳操作应遵守\nITI 家有关安全生产和劳动保护的规定，\n并应遵守钻心现场安全生产的有关规定。\n6 \n4.0.11 人钙芯操作应遵守国家有关安全生产和劳动保护的规定.\n并应遵守钻世现场安全生产的有关规定。",
+      "clean_text": "4.0.10 钻芯后留下的孔洞应及时进行修补。\n~. 0.11 \n钻,巳操作应遵守\nITI 家有关安全生产和劳动保护的规定,\n并应遵守钻心现场安全生产的有关规定。\n4.0.11 人钙芯操作应遵守国家有关安全生产和劳动保护的规定.\n并应遵守钻世现场安全生产的有关规定。",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 15,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 623,
+      "unique_chars": 195,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 5,
+      "bbox": null,
+      "raw_text": "5 \n芯样加工和试件\n5. 0.1 \n从结构或构件中钻取的混凝土芯样应加工成符合本章规\n定的心样试件。\n5.0.2 \n抗压心样出件的高径比( H/J ) 宜为\n1 ;劈裂抗拉芯样试\n件的高径比( H /d ) 宜为\n2 ，且任何情况下不应小于\n1 ;抗折芯样\n试件的高径比( [-I /d ) 宜为3 . 5 。\n5.0.3 \n抗Jf $样试件内不宜含有钢筋，也可有- 根直径不大于\n10mm ÉI<] 钢筋，且钢筋应与芯样试件的轴线垂直井离开宣布而\n1 0mm 以上; 劈裂抗扣，巳、样试件在劈裂破坏面内不应含有钢筋;\n抗折芯样试件内不应有纵向钢筋。\n5.0.4 \n锯切后的芯样应按下列规定进行端面处理:\n1 \n抗月2. Jt;样试件的端面处理，可采取在磨平机上磨平端丽\n的处理方法，也可采用硫黄胶泥或环氧胶泥补平，补平层厚度不\n宜大于2mm 。\n抗门:‘强度低于30MPa 的芯样试件，不宜采用磨平\n端丽的处理方法;抗Jf强度高于60 MPa 的芯样试件，\n不宜采用\nME黄胶泥或环氧胶泥丰|、平的处理方法。\n2 \n劈梨抗拉心、样试1+ HI 抗折;ι样试件的端面处理，宜采取\n在!若平机上磨平端}丽的处理方法。\n5. O. 5 \n在试验前应按下列规定测量芯样试件的尺寸\n:\n1 \n平均直径应川J 游标卡) ( 在芯样试件上部、巾部和l 下部相\n互垂直的两个位置J丁共测量六次，取测量的算术平均值作为芯样\n试件的直径，精明l 至O . 5 mm;\n2\n芯样试件高度可用钢卷尺或钢板尺进行测量，\n精确\n至\n1. Omm; \n3 \n垂直度应用游际量角器j贝IJ 量芯样试件两个端而与母线的\n夹角，取最大值作为Jt、样试件的垂直度.\n精确至O . ] 0: \n7 ",
+      "clean_text": "5 芯样加工和试件\n5. 0.1 从结构或构件中钻取的混凝土芯样应加工成符合本章规\n定的心样试件。\n5.0.2 抗压心样出件的高径比( H/J ) 宜为\n1 ;劈裂抗拉芯样试\n件的高径比( H /d ) 宜为\n2 ,且任何情况下不应小于\n1 ;抗折芯样\n试件的高径比( [-I /d ) 宜为3 . 5 。\n5.0.3 抗Jf $样试件内不宜含有钢筋,也可有- 根直径不大于\n10mm ÉI<] 钢筋,且钢筋应与芯样试件的轴线垂直井离开宣布而\n1 0mm 以上; 劈裂抗扣,巳、样试件在劈裂破坏面内不应含有钢筋;\n抗折芯样试件内不应有纵向钢筋。\n5.0.4 锯切后的芯样应按下列规定进行端面处理:\n1 抗月2. Jt;样试件的端面处理,可采取在磨平机上磨平端丽\n的处理方法,也可采用硫黄胶泥或环氧胶泥补平,补平层厚度不\n宜大于2mm 。\n抗门:‘强度低于30MPa 的芯样试件,不宜采用磨平\n端丽的处理方法;抗Jf强度高于60 MPa 的芯样试件,\n不宜采用\nME黄胶泥或环氧胶泥丰|、平的处理方法。\n2 劈梨抗拉心、样试1+ HI 抗折;ι样试件的端面处理,宜采取\n在!若平机上磨平端}丽的处理方法。\n5. O. 5 在试验前应按下列规定测量芯样试件的尺寸\n:\n1 平均直径应川J 游标卡) ( 在芯样试件上部、巾部和l 下部相\n互垂直的两个位置J丁共测量六次,取测量的算术平均值作为芯样\n试件的直径,精明l 至O . 5 mm;\n2 芯样试件高度可用钢卷尺或钢板尺进行测量,\n精确\n至\n1. Omm; \n垂直度应用游际量角器j贝IJ 量芯样试件两个端而与母线的\n夹角,取最大值作为Jt、样试件的垂直度.\n精确至O . ] 0: ",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:5. 0.1 从结构或构件中钻取的混凝土芯样应加工成符合本章规",
+        "suspected_clause_number_pollution:5. O. 5"
+      ]
+    },
+    {
+      "physical_page": 16,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 303,
+      "unique_chars": 134,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 4,
+      "bbox": null,
+      "raw_text": "4 \n平整度\nl司用制板尺或角尺紧靠在芯样试件承j王面(线)上，\n一而转动钢板尺，\n一面用塞尺测量钢板尺与芯样试件承压而(线)\n之间的缝隙，取最大缝隙为芯样试件的平整度;也可采用其他专\n用设备测量。\n5.0.6 \n芯样试件尺寸偏差及外观质量出现下列情况时，相应的\n芯样试件不宜进行试验:\n1 \n11c压芯样试件的实际高径比( H /d) 小于要求高径比的\nO. 95 或大于1. 05 ; \n2 \n抗压芯样试件端丽与轴线的不垂直度超过\n1 。;\n3 \n抗斥;匹样试件端面的不平整度在每\n1 00mm K 度内超过\nO .lmm ，劈裂杭拉和才/L折芯样试刊承压线的不平普度在每\nl OO mm 氏度内超过O . 25 mm;\n4 \n沿芯样试件高度的任一直径与平均直径相差扭过\n1. 5mm; \n5 \n芯样有较大缺陷。\n8 ",
+      "clean_text": "平整度\nl司用制板尺或角尺紧靠在芯样试件承j王面(线)上,\n一而转动钢板尺,\n一面用塞尺测量钢板尺与芯样试件承压而(线)\n之间的缝隙,取最大缝隙为芯样试件的平整度;也可采用其他专\n用设备测量。\n5.0.6 芯样试件尺寸偏差及外观质量出现下列情况时,相应的\n芯样试件不宜进行试验:\n1 11c压芯样试件的实际高径比( H /d) 小于要求高径比的\nO. 95 或大于1. 05 ; \n2 抗压芯样试件端丽与轴线的不垂直度超过\n1 。;\n3 抗斥;匹样试件端面的不平整度在每\n1 00mm K 度内超过\nO .lmm ,劈裂杭拉和才/L折芯样试刊承压线的不平普度在每\nl OO mm 氏度内超过O . 25 mm;\n4 沿芯样试件高度的任一直径与平均直径相差扭过\n1. 5mm; \n5 芯样有较大缺陷。",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 17,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 556,
+      "unique_chars": 197,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 6,
+      "bbox": null,
+      "raw_text": "6 \n抗压强度检测\n6. 1\n一般规定\n6. 1. 1 \n钻芯法可用于确定检测批或单个构件的棍凝土抗压强度\n推定值，也可用于钻芯修正方法修正间接强度检测IJ 方法得到的混\n凝土抗压强度换算值。\n6. 1. 2\n抗压芯样试件宜使用直径为100mm 的芯样，且其直径\n不宜小于骨料，最大粒径的3 倍;也可采用小直径芯样，但其直径\n不应小于70mm 且不得小于骨料最大粒径的2 倍。\n6.2 \n芯样试件试验和抗压强度值计算\n6.2.1 \n芯样试件应在自然干燥状态、下进行抗压试验。\n当结构工\n作条件比较潮湿，需要确定潮温状态下混凝士的抗压强度时，\nJι \n样试件宜在20\n0\nC:::!::5\n0C 的清水中浸泡40h~4 8h ，从水中取出后应\n去除表面水渍，并立即进行试验。\n6.2.2 芯样试件抗压试验的操作应符合现行国家标准《普通温凝\n土力学性能试验方法标准)) GB/T 5008 1 中对立方体试件抗压试\n验的规定。\n6.2.3 芯样试件抗压强度值可按下式计算\n:\n! cu. cor -卢'c Fj A c \n(6.2. 3) \n式中\n:\nf，ι…r一←一芯样试件抗压强度值(MPa) ，精确至O.lMPa;\nF，一二芯样试件抗压试验的破坏荷载(N) ; \nA, -- 芯样试件抗压截面面积(mm\n2\n) ; \n卢「一一芯样试件强度换算系数，取1. 0 。\n6.2.4 \n当有可靠试验依据时，芯样试件强度换算系数品也可根\n据?昆凝土原材料和施工工艺情况通过试验确定' 。\n9 ",
+      "clean_text": "6 抗压强度检测\n6. 1 一般规定\n6. 1. 1 钻芯法可用于确定检测批或单个构件的棍凝土抗压强度\n推定值,也可用于钻芯修正方法修正间接强度检测IJ 方法得到的混\n凝土抗压强度换算值。\n6. 1. 2 抗压芯样试件宜使用直径为100mm 的芯样,且其直径\n不宜小于骨料,最大粒径的3 倍;也可采用小直径芯样,但其直径\n不应小于70mm 且不得小于骨料最大粒径的2 倍。\n6.2 芯样试件试验和抗压强度值计算\n6.2.1 芯样试件应在自然干燥状态、下进行抗压试验。\n当结构工\n作条件比较潮湿,需要确定潮温状态下混凝士的抗压强度时,\nJι \n样试件宜在20\n0 C:::!::5\n0C 的清水中浸泡40h~4 8h ,从水中取出后应\n去除表面水渍,并立即进行试验。\n6.2.2 芯样试件抗压试验的操作应符合现行国家标准《普通温凝\n土力学性能试验方法标准)) GB/T 5008 1 中对立方体试件抗压试\n验的规定。\n6.2.3 芯样试件抗压强度值可按下式计算\n:\n! cu. cor -卢'c Fj A c \n(6.2. 3) \n式中\n:\nf,ι...r一←一芯样试件抗压强度值(MPa) ,精确至O.lMPa;\nF,一二芯样试件抗压试验的破坏荷载(N) ; \nA, -- 芯样试件抗压截面面积(mm\n2 ) ;\n卢「一一芯样试件强度换算系数,取1. 0 。\n6.2.4 当有可靠试验依据时,芯样试件强度换算系数品也可根\n据?昆凝土原材料和施工工艺情况通过试验确定' 。",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:6. 1. 1 钻芯法可用于确定检测批或单个构件的棍凝土抗压强度",
+        "spaced_clause_number:6. 1. 2 抗压芯样试件宜使用直径为100mm 的芯样,且其直径"
+      ]
+    },
+    {
+      "physical_page": 18,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 547,
+      "unique_chars": 148,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "6.3 \n混凝土抗压强度推定值\n6.3. J \n钊iJt、法确定检测批的?昆凝土抗压强度推定值时，取样应\n遵守下列规定:\n1 \n心样试件的数量应根据检iY!IJ 批的容量确定。\n直径\nL OO mm\n的芯样试件的最小样本量不宜小于\n1 5 个，\n/ J、直径J t:样试件的最\n小样本量不宜小于20 个。\n2\n巴样应从检测批的结构构件中i随机抽取，\n每个心样宜*\n( 1 一个构件或结构的局部部位，\n取;ι 位置尚应符合本规程第\n4 . 0 . 2 条的规定。\n6.3.2 \n检测批混凝土抗压强度的推定值应按下列方法确定:\n1 \n检测才It 的混凝土抗斥强度推定值应计算推定|泛间，\nt1ì~ 定\n区间的上限值平11下限值应按下列公式计算:\nf <\n\\I . ol = 1，山. ('tlr. 111 \nk l .,'nL \nl\nl'u. â = j川飞，\n~ f，u . <<汀，\nf口l . t\"Or . m\n丘上\nJI 一\n11 -1 \n(6. 3. 2-1) \n(6. 3. 2-2) \n(6. 3. 2- 3) \n(6. 3. 2- 4. ) \n式rl:::r\n:\nj'(' l l. c.:ur.m 一一芯样试件杭斥强度平均值\n(MPa) ，精确\n至O . lMPa;\n10 \nj'nl o ('Or . i一一单个芯样试件抗Jf强度值\n(MPa )\n.\n精7if(J\n至O .lMPa;\nj 'f'U.(' J --混凝土抗斥强度推定上限值(MPa) ，精确\n至O. lMPa ;\nfιu胁\nt\n至O .lMPa ;\n丸\n，kz \n推定区间上限值系数和下限值系数，按本规",
+      "clean_text": "6.3 混凝土抗压强度推定值\n6.3. J \n钊iJt、法确定检测批的?昆凝土抗压强度推定值时,取样应\n遵守下列规定:\n1 心样试件的数量应根据检iY!IJ 批的容量确定。\n直径\nL OO mm\n的芯样试件的最小样本量不宜小于\n1 5 个,\n/ J、直径J t:样试件的最\n小样本量不宜小于20 个。\n2 巴样应从检测批的结构构件中i随机抽取,\n每个心样宜*\n( 1 一个构件或结构的局部部位,\n取;ι 位置尚应符合本规程第\n4 . 0 . 2 条的规定。\n6.3.2 检测批混凝土抗压强度的推定值应按下列方法确定:\n1 检测才It 的混凝土抗斥强度推定值应计算推定|泛间,\nt1ì~ 定\n区间的上限值平11下限值应按下列公式计算:\nf <\n\\I . ol = 1,山. ('tlr. 111 \nk l .,'nL \nl\nl'u. â = j川飞,\n~ f,u . <<汀,\nf口l . t\"Or . m\n丘上\nJI 一\n11 -1 \n(6. 3. 2-1) \n(6. 3. 2-2) \n(6. 3. 2- 3) \n(6. 3. 2- 4. ) \n式rl:::r\n:\nj'(' l l. c.:ur.m 一一芯样试件杭斥强度平均值\n(MPa) ,精确\n至O . lMPa;\nj'nl o ('Or . i一一单个芯样试件抗Jf强度值\n(MPa )\n.\n精7if(J\n至O .lMPa;\nj 'f'U.(' J --混凝土抗斥强度推定上限值(MPa) ,精确\n至O. lMPa ;\nfιu胁\nt\n至O .lMPa ;\n丸\n,kz \n推定区间上限值系数和下限值系数,按本规",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:4 . 0 . 2 条的规定。"
+      ]
+    },
+    {
+      "physical_page": 19,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 739,
+      "unique_chars": 230,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 11,
+      "bbox": null,
+      "raw_text": "程附录A 查得;\n飞u一一芯样试件~/L斥强度样本的标准差(M Pa) ，精\n确至O . O lMPa o\n2 \nIo\" . ，. 1 和儿川2 所构成推定区间的置信度宜为0 . 9 0 ;\n当采用\n小庄径，巳样试件时\n电\n推定区间的置信度可为0 . 8 5 0\nfnJ.l\" 1 与\n/'nl o \\_，2\n之间的差值不宜大于5 . 0 MPa 和O . 1 0元…川、两者的较大值。\n3 \nf<\" . ，.1 与j'{'u . c? 之间的差值大于5 . 0 MPa 和O .\nL O 几…叫两者\n的较大值时\n. 可适当增加样本容茧，或重新戈IJ 分检视IJilt ，直至满\n足本条第2 款的规定。\n4 \n当不具备本条第3 款条件FI才\n.\n不宜进行批量推定。\n5 \n宜以/二I . t. ! 作为检ì91忖IU昆凝土强度的Hì~定值。\n6.3.3 钻心法确定检测+ I-t y昆凝土抗压强度推定值时，可剔除芯\n样试件抗压强度样本中的异常值。剔除规则应按现行\n1\"-15:1 家标准\n《数据的统计处理和l 解释正态样本离群值的判断和处理)) GB/T\n4883 ft]定执行。\n当确有试验依据日才.\n可对芯样试件抗月二强度样\n本的标时ì'差儿，进行符合实际情况的修正或调整。\n6.3.4 钻心法确定单个构件泪凝土抗月二强度推定值时，\n心样试\n件的数量不应少于3 个;钻心对构件工作性能影响较大的小)\\!_寸\n构件，\nJ t、样试件的数量不得少于2 个。单个构件的7昆凝土抗斥强\n度推定值不再进行数据的舍弃，而应接，ι样试件?昆凝土抗压强度\n值巾的最小值确定。\n6.3.5 \n钻心法确定构件混凝土抗压强度代表值时，心样试件的\n数量宜为3 个，应取，ι样试件抗斥强度值的算术平均值作为构件\n?昆凝土抗斥强度代表值。\n6.-' \n钻芯修正法\n6. -'. 1 对间接测强方法迸行钻芯修正时，宜采用修正量的方法，\n也可采用其他形式的修正方法。\n6.4.2 \n当采用修正量的方法时，心样试件的数量和取芯位置应\n符合下列规定\n:\n11 ",
+      "clean_text": "程附录A 查得;\n飞u一一芯样试件~/L斥强度样本的标准差(M Pa) ,精\n确至O . O lMPa o\n2 Io\" . ,. 1 和儿川2 所构成推定区间的置信度宜为0 . 9 0 ;\n当采用\n小庄径,巳样试件时\n电\n推定区间的置信度可为0 . 8 5 0\nfnJ.l\" 1 与\n/'nl o \\_,2\n之间的差值不宜大于5 . 0 MPa 和O . 1 0元...川、两者的较大值。\n3 f<\" . ,.1 与j'{'u . c? 之间的差值大于5 . 0 MPa 和O .\nL O 几...叫两者\n的较大值时\n. 可适当增加样本容茧,或重新戈IJ 分检视IJilt ,直至满\n足本条第2 款的规定。\n4 当不具备本条第3 款条件FI才\n.\n不宜进行批量推定。\n5 宜以/二I . t. ! 作为检ì91忖IU昆凝土强度的Hì~定值。\n6.3.3 钻心法确定检测+ I-t y昆凝土抗压强度推定值时,可剔除芯\n样试件抗压强度样本中的异常值。剔除规则应按现行\n1\"-15:1 家标准\n《数据的统计处理和l 解释正态样本离群值的判断和处理)) GB/T\n4883 ft]定执行。\n当确有试验依据日才.\n可对芯样试件抗月二强度样\n本的标时ì'差儿,进行符合实际情况的修正或调整。\n6.3.4 钻心法确定单个构件泪凝土抗月二强度推定值时,\n心样试\n件的数量不应少于3 个;钻心对构件工作性能影响较大的小)\\!_寸\n构件,\nJ t、样试件的数量不得少于2 个。单个构件的7昆凝土抗斥强\n度推定值不再进行数据的舍弃,而应接,ι样试件?昆凝土抗压强度\n值巾的最小值确定。\n6.3.5 钻心法确定构件混凝土抗压强度代表值时,心样试件的\n数量宜为3 个,应取,ι样试件抗斥强度值的算术平均值作为构件\n?昆凝土抗斥强度代表值。\n6.-' \n钻芯修正法\n6. -'. 1 对间接测强方法迸行钻芯修正时,宜采用修正量的方法,\n也可采用其他形式的修正方法。\n6.4.2 当采用修正量的方法时,心样试件的数量和取芯位置应\n符合下列规定\n:",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 20,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 391,
+      "unique_chars": 112,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 1,
+      "bbox": null,
+      "raw_text": "1 \n自今径\n1 00mm 芯样试件的数量不应少于6 个，\n小直径芯样\n试件的数量不应少于9 个;\n2 \n当采用的间接检测方法为无损检测方法时，钻芯位置应\n与间接检测方法相应的测区重合;\n3 \n当采用的间接检测方法对结构构件有损伤时，钻芯位置\n应布置在相应测区的附近。\n6.4. 3 \n钻芯修正可按式(6 . 4. 3-1 )计算，修正量\nt:.1 可按式\n(6 . 4 . 3 -2h十算。\nÎcu. ,0 -几，十t:.f\nt:.f = fm.肌\n(6. 4.3-1) \n(6. 4. 3-2) \n式ft=l\n:\nt:.f一一修正量( MPa) ，精føl 至O.1 M Pa;\nj~ll . i() \n-\n修正后的换算强度( MPa) ，精f!)Îj至O.1MPa;\nÎcll . i -一修正前的换算强度( MPa) ，精确至O . 1MPa ;\nj 'cu. Ct)r. rn \n芯样试件抗压强度平均值\n( MPa) ，精确至\nO. lMPa ; \n12 \n几1.I11J\n所用间接检测方法对应芯样测区的换算强度的算\n术平均值(MPa) ，精确至O.1MPa 。",
+      "clean_text": "自今径\n1 00mm 芯样试件的数量不应少于6 个,\n小直径芯样\n试件的数量不应少于9 个;\n当采用的间接检测方法为无损检测方法时,钻芯位置应\n与间接检测方法相应的测区重合;\n3 当采用的间接检测方法对结构构件有损伤时,钻芯位置\n应布置在相应测区的附近。\n6.4. 3 钻芯修正可按式(6 . 4. 3-1 )计算,修正量\nt:.1 可按式\n(6 . 4 . 3 -2h十算。\nÎcu. ,0 -几,十t:.f\nt:.f = fm.肌\n(6. 4.3-1) \n(6. 4. 3-2) \n式ft=l\n:\nt:.f一一修正量( MPa) ,精føl 至O.1 M Pa;\nj~ll . i() \n-\n修正后的换算强度( MPa) ,精f!)Îj至O.1MPa;\nÎcll . i -一修正前的换算强度( MPa) ,精确至O . 1MPa ;\nj 'cu. Ct)r. rn \n芯样试件抗压强度平均值\n( MPa) ,精确至\nO. lMPa ; \n几1.I11J\n所用间接检测方法对应芯样测区的换算强度的算\n术平均值(MPa) ,精确至O.1MPa 。",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 21,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 523,
+      "unique_chars": 185,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 7,
+      "bbox": null,
+      "raw_text": "7 \n劈裂抗拉强度检测\n7. J\n一般规定\n7. 1. 1 \n钻心法可闻干确定检测批或单个构件的泪凝土劈裂抗拉\n强度Ht:定值。\n7. 1. 2 \n劈裂抗拉芯样试件宜使用直径为\n1 00mm 的心、样写\n且其\n在径不宜小于骨料最大粒径的3 倍。\n7.2 \n芯样试件试验和劈裂抗拉强度值计算\n7.2.1 \n芯样试件的试验状态应符合本规程第6 . 2 . 1 条的规定。\n7.2.2 \n心样试刊劈裂抗拉试盼的操作应符合现行国家标准《普通\n?昆凝土力学性能试验方法标准)) GB/T 50081 rl-I 对圆柱体试件劈\n裂抗拉试验的规定。\n7.2.3 \nJ t，;样试件劈裂抗拉强度值可按下式计算:\nj'l . cor 二O . 637卢，F ，/ A, \n(7.2. 3) \n式巾\n:\n.f 'I . ( 't Jr -- ) ~~ 样试在|二劈裂抗\n}ìl.强度值\n( MPa) ，精确\n至O . O lMPa ;\nF ，←\nJ巴、样试件劈裂抗扣试验的破坏荷载(N) ; \nA t--iEJ样试件劈裂面面积\nC mm\n2\n) ; \nβ 一一芯样试件强度换算系数.\n取O. 95 。\n7.2.\" \n当有可靠试验依据l 时，芯样试件强度换算系数卢t 也可根\n据1昆凝土原材料和施t工艺情况通过试验确定。\n7.3 \n混凝土劈裂抗拉强度推定值\n7.3.1 \n钻芯法确定检测批的混凝土劈裂抗扣强度推定值时，\n取\n样应遵守下列规定\n:\n1 \n芯样以件的数量应根据检测批的容量确定。但芯样试件\n13 ",
+      "clean_text": "7 劈裂抗拉强度检测\n7. J\n一般规定\n7. 1. 1 钻心法可闻干确定检测批或单个构件的泪凝土劈裂抗拉\n强度Ht:定值。\n7. 1. 2 劈裂抗拉芯样试件宜使用直径为\n1 00mm 的心、样写\n且其\n在径不宜小于骨料最大粒径的3 倍。\n7.2 芯样试件试验和劈裂抗拉强度值计算\n7.2.1 芯样试件的试验状态应符合本规程第6 . 2 . 1 条的规定。\n7.2.2 心样试刊劈裂抗拉试盼的操作应符合现行国家标准《普通\n?昆凝土力学性能试验方法标准)) GB/T 50081 rl-I 对圆柱体试件劈\n裂抗拉试验的规定。\n7.2.3 J t,;样试件劈裂抗拉强度值可按下式计算:\nj'l . cor 二O . 637卢,F ,/ A, \n(7.2. 3) \n式巾\n:\n.f 'I . ( 't Jr -- ) ~~ 样试在|二劈裂抗\n}ìl.强度值\n( MPa) ,精确\n至O . O lMPa ;\nF ,←\nJ巴、样试件劈裂抗扣试验的破坏荷载(N) ; \nA t--iEJ样试件劈裂面面积\nC mm\n2 ) ;\nβ 一一芯样试件强度换算系数.\n取O. 95 。\n7.2.\" \n当有可靠试验依据l 时,芯样试件强度换算系数卢t 也可根\n据1昆凝土原材料和施t工艺情况通过试验确定。\n7.3 混凝土劈裂抗拉强度推定值\n7.3.1 钻芯法确定检测批的混凝土劈裂抗扣强度推定值时,\n取\n样应遵守下列规定\n:\n芯样以件的数量应根据检测批的容量确定。但芯样试件",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:7. 1. 1 钻心法可闻干确定检测批或单个构件的泪凝土劈裂抗拉",
+        "spaced_clause_number:7. 1. 2 劈裂抗拉芯样试件宜使用直径为"
+      ]
+    },
+    {
+      "physical_page": 22,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 676,
+      "unique_chars": 167,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 2,
+      "bbox": null,
+      "raw_text": "的最小样本量不应小于10 个。\n2 \n取样的方式和l 位置应符合本规程第\n6 . 3 .\n1 条第\n2 款的\n规定。\n7.3.2 \n检切1!IJ tlt1昆凝土劈裂抗拉强度的推定值应按下列方法确定:\n1 \n检测批的?昆凝土劈裂抗扣强度推定值应计算推定区间\n.\n推定区间的上限伯和下限值应按下列公式计算\n:\nj't.el == j~l . cor . m -\nI?I .'\\' \nj 'l .e2 = ./, .I.:or.111 -\nk -z .,'\\ \n~ f，. \"，r .\n， \n/ ',, (:or. rl1 ==ι一-\n1. (:or. r'1l \n71 - 1 \n(7. 3. 2- 1) \n(7. 3. 2- 2> \n(7. 3. 2- 3) \n(7. 3. 2-4 ) \n式巾:\n.!'I . cor .nl--- 7巳;样试件劈裂抗}Îí.强度平均值( MPa)\n，\n精确\n至O . O lMPa ;\n'/ '1 0 ('(汀.. ←一单个，巴样试件劈裂抗拉强度值( MPa)\n.\n柏MI\nO. OlMPa ; \nj'，\n‘ 「一?昆凝土劈裂抗拉强度推定上限值(MPa)\n. 精确\n至O . O JMPa ;\nj 'l . l':? 一- 11~凝土劈裂抗fÎí.强度H~ 定下限值( MPa)\n. 精确\n至0 . 0 1 MPa ; \n/~ I\n' k2\n•\n-\n11f:定区rR] 上限们系数丰J.J 下限值系数.\nf豆'木规程\n|附录A 查得;\nJ t;样试件劈裂抗拉强度样本的标准差( MPa) . \n精确至0 . 0 ] M Pa 。\n2 \n./，. 01 和\n/ t . l':!. 所构成推定以\n|司的背信度有为0 . 90 ;\n当采J..H\n小直径4、样试件时. 推定民间的置信j立可为0 . 85 0\n3 \n当\n}.1 . ... 1 与I，. ，.~ 之间的是值不大于\nO .\n] 二j'lol'\\ l!. . m R才' .\n'1'[ 以\nj 't . t' l 作为检jÞ1 1J ~'It t昆凝土劈裂Hd ，'t:强度I~~HF:定俏。\n11 ",
+      "clean_text": "的最小样本量不应小于10 个。\n取样的方式和l 位置应符合本规程第\n6 . 3 .\n1 条第\n2 款的\n规定。\n7.3.2 检切1!IJ tlt1昆凝土劈裂抗拉强度的推定值应按下列方法确定:\n1 检测批的?昆凝土劈裂抗扣强度推定值应计算推定区间\n.\n推定区间的上限伯和下限值应按下列公式计算\n:\nj't.el == j~l . cor . m -\nI?I .'\\' \nj 'l .e2 = ./, .I.:or.111 -\nk -z .,'\\ \n~ f,. \",r .\n, \n/ ',, (:or. rl1 ==ι一-\n1. (:or. r'1l \n71 - 1 \n(7. 3. 2- 1) \n(7. 3. 2- 2> \n(7. 3. 2- 3) \n(7. 3. 2-4 ) \n式巾:\n.!'I . cor .nl--- 7巳;样试件劈裂抗}Îí.强度平均值( MPa)\n,\n精确\n至O . O lMPa ;\n'/ '1 0 ('(汀.. ←一单个,巴样试件劈裂抗拉强度值( MPa)\n.\n柏MI\nO. OlMPa ; \nj',\n‘ 「一?昆凝土劈裂抗拉强度推定上限值(MPa)\n. 精确\n至O . O JMPa ;\nj 'l . l':? 一- 11~凝土劈裂抗fÎí.强度H~ 定下限值( MPa)\n. 精确\n至0 . 0 1 MPa ; \n/~ I\n' k2\n•\n-\n11f:定区rR] 上限们系数丰J.J 下限值系数.\nf豆'木规程\n|附录A 查得;\nJ t;样试件劈裂抗拉强度样本的标准差( MPa) . \n精确至0 . 0 ] M Pa 。\n2 ./,. 01 和\n/ t . l':!. 所构成推定以\n|司的背信度有为0 . 90 ;\n当采J..H\n小直径4、样试件时. 推定民间的置信j立可为0 . 85 0\n当\n}.1 . ... 1 与I,. ,.~ 之间的是值不大于\nO .\n] 二j'lol'\\ l!. . m R才' .\n'1'[ 以\nj 't . t' l 作为检jÞ1 1J ~'It t昆凝土劈裂Hd ,'t:强度I~~HF:定俏。",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 23,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 329,
+      "unique_chars": 111,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 4,
+      "bbox": null,
+      "raw_text": "4 \n主与f，. o l 与\n{l o l:2 之间的差值大于O . 15f，川r . 1l 1 时，检测批混\n凝土劈裂抗拉强度的推定值可取芯样试件劈裂抗f\\i:强度的最\n小{直。\n7.3.3 \n钻，芯法确定检测批准凝土劈裂抗~:\\i:强度t{~ 定值时\n，\n芯样\n试件劈裂抗拉强度样本中异常值的剔除和标准差儿，的修正或调整\n应符合本规程第6 . 3.3 条的规定。\n7.3.4 \n钻，芯法确定单个构件的泪凝土劈裂抗拉强度推定值时，\n心样试件的数量不应少于3 个。单个构件的?昆凝土劈裂抗拉强度\n推定值不再进行数据的舍弃，而应按芯样试件混凝土劈裂抗拉强\n度值中的最小值确定。\n7.3.5 \n钻芯法确定构件?昆凝土劈裂抗拉强度代表值时\n，\n芯样试\n件的数量宜为3 个，应取，巳样试件劈梨抗拉强度值的算术平均值\n作为构件?昆凝土劈裂抗拉强度代表俏。",
+      "clean_text": "4 主与f,. o l 与\n{l o l:2 之间的差值大于O . 15f,川r . 1l 1 时,检测批混\n凝土劈裂抗拉强度的推定值可取芯样试件劈裂抗f\\i:强度的最\n小{直。\n7.3.3 钻,芯法确定检测批准凝土劈裂抗~:\\i:强度t{~ 定值时\n,\n芯样\n试件劈裂抗拉强度样本中异常值的剔除和标准差儿,的修正或调整\n应符合本规程第6 . 3.3 条的规定。\n7.3.4 钻,芯法确定单个构件的泪凝土劈裂抗拉强度推定值时,\n心样试件的数量不应少于3 个。单个构件的?昆凝土劈裂抗拉强度\n推定值不再进行数据的舍弃,而应按芯样试件混凝土劈裂抗拉强\n度值中的最小值确定。\n7.3.5 钻芯法确定构件?昆凝土劈裂抗拉强度代表值时\n,\n芯样试\n件的数量宜为3 个,应取,巳样试件劈梨抗拉强度值的算术平均值\n作为构件?昆凝土劈裂抗拉强度代表俏。",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 24,
+      "role": "body",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 339,
+      "unique_chars": 128,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 8,
+      "bbox": null,
+      "raw_text": "8 \n抗折强度检测\n8. 0.1 \n钻J芯法门l 月J 于确定构件的tf~凝土杭折强度Hf 定值。\n8.0.2\n抗折;2; 样试件宜使用直径为\nI O Omm 的J巳、样.\n且其自;径\n不白'小于骨和| 最大粒径的3 俏。\n8.0.3 \n芯样试件的试验状态应符合本规程第6 . 2 .\n1 条的规定。\n8.0.-' \n芯样试件tJL折强度值测试方法可按木)~程附录B 测定。\n8.0.5 \n钻心法确定单个构件;昆凝土抗折强度推定值时，\n心样试\n件的数量不应少于3 个。单个构件的?昆凝土iA折强度推定值不:间'\n进行数据的舍弃.\n而应J安，芯样试111昆凝土打L1斤强度{南巾的最小f商\n确定。\n8. O. 6 \nTI1Î' l!.;法确定构件?昆凝土Hc折强度代表值n-j\" .\n芯样试件的\n数量宜为3 个.\n应取Jt; 样试件抗折强度值的算术平均值作为构件\n?昆凝土杭折强度代表值。\n16 ",
+      "clean_text": "8 抗折强度检测\n8. 0.1 钻J芯法门l 月J 于确定构件的tf~凝土杭折强度Hf 定值。\n8.0.2 抗折;2; 样试件宜使用直径为\nI O Omm 的J巳、样.\n且其自;径\n不白'小于骨和| 最大粒径的3 俏。\n8.0.3 芯样试件的试验状态应符合本规程第6 . 2 .\n1 条的规定。\n8.0.-' \n芯样试件tJL折强度值测试方法可按木)~程附录B 测定。\n8.0.5 钻心法确定单个构件;昆凝土抗折强度推定值时,\n心样试\n件的数量不应少于3 个。单个构件的?昆凝土iA折强度推定值不:间'\n进行数据的舍弃.\n而应J安,芯样试111昆凝土打L1斤强度{南巾的最小f商\n确定。\n8. O. 6 TI1Î' l!.;法确定构件?昆凝土Hc折强度代表值n-j\" .\n芯样试件的\n数量宜为3 个.\n应取Jt; 样试件抗折强度值的算术平均值作为构件\n?昆凝土杭折强度代表值。",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:8. 0.1 钻J芯法门l 月J 于确定构件的tf~凝土杭折强度Hf 定值。",
+        "suspected_clause_number_pollution:8. O. 6"
+      ]
+    },
+    {
+      "physical_page": 25,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 956,
+      "unique_chars": 85,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 17,
+      "bbox": null,
+      "raw_text": "附录A\n推定区间系数表\nA.0.1 \nk l 宜为置信度为0 . 90 ，错判概率为0 . 05 条件下的限值\n系数;\nk z 宜为置信度为0 . 90 ，漏判概率为0 . 05 条件下的限值系\n数。\n当采用小直径芯样试件时，走l 可为置信度为O . 邸，\n!fr!i 判概\n率为0 . 05 条件下的限值系数;\nk z 可为置信度为0.85 ，漏判概率\n为O .\n1 0 条件下的限值系数。\nA.0.2 \n'ì式件数与上限值系数企1 、下限值系数儿的关系可按表\nA. O. 2 取值。\n表A.O.2\n上、下限值系数表\n试件数\n11\n/'1 (0. 05) /'2(0. 05) \n走2 (0. 10) \ni式{牛敛\n11\n/'1 (0. 05) k2 (0. 05) \n们(0 . 10) \n10 \n1. 01730 \n2. 91096 \n2. 56837 \n25 \n1. 21739 \n2. 29167 \n2. 13229 \n11 \n1. 04 127 \n2. 81499 \n2. 50262 \n26 \n1. 22.155 \n2. 27530 \n2. 12037 \n12 \n1. 06247 \n2. 7363,1 2.44825 \n27 \n1. 23 135 2. 26005 \n2. 109211 \n13 \n1. 08 J.ll \n2. 67050 \n2.40240 \n28 \n1. 23780 \n2. 21578 \n2. 0988 1 \n14 \n1. 09848 \n2. 61443 \n2. 363 11 \n29 \nl. 24395 \n2. 23241 \n2.08903 \n15 \n1. 11397 2. 56600 \n2. 32898 \n30 \n1. 24981 2. 2 1 98~ \n2.07982 \n16 \nl. 128 12 2. 52366 \n2.29900 \n31 \n1. 25540 2. 20800 \n2. 07113 \n]7 \n1. I cl 112 \n2.48626 \n2.272'10 \n32 \n1. 26075 \n2. 19682 \n2. 06292 \n18 \n1. 15:1Il 2. 45295 \n2. 24862 \n33 \n1. 26588 \n2. 18625 \n2.05511 \n19 \n]. 16423 \n2. 42304 \n2.22720 \n34 \n]. 27079 \n2. 17623 \n2. 04776 \n20 \nJ. 17458 \n2.39600 \n2. 20778 \n~5 \n1. 2755 1 2.1 6672 \n2. 04075 \n21 \n]. 18425 \n2.37142 \n2. 19007 \n36 \n1. 28004 \n2. 15768 \n2. 0:3407 \n22 \n1. 19330 \n2. 34896 \n2. 17385 \n37 \n1. 28,141 2. 14906 \n2. 02771 \n23 \nl. 20181 2. 32832 \n2. 15891 \n38 \n1. 28861 \n2.1 4085 \n2.02164 \n24 \n1. 20982 2. 30929 \n2. 14510 \n39 \n1. 29266 \n2. 13300 \n2.01583 \n17 ",
+      "clean_text": "附录A 推定区间系数表\nA.0.1 k l 宜为置信度为0 . 90 ,错判概率为0 . 05 条件下的限值\n系数;\nk z 宜为置信度为0 . 90 ,漏判概率为0 . 05 条件下的限值系\n数。\n当采用小直径芯样试件时,走l 可为置信度为O . 邸,\n!fr!i 判概\n率为0 . 05 条件下的限值系数;\nk z 可为置信度为0.85 ,漏判概率\n为O .\n1 0 条件下的限值系数。\nA.0.2 'ì式件数与上限值系数企1 、下限值系数儿的关系可按表\nA. O. 2 取值。\n表A.O.2\n上、下限值系数表\n试件数\n11 /'1 (0. 05) /'2(0. 05)\n走2 (0. 10) \ni式{牛敛\n11 /'1 (0. 05) k2 (0. 05)\n们(0 . 10) \n10 1. 01730\n2. 91096 \n2. 56837 \n25 1. 21739\n2. 29167 \n2. 13229 \n11 1. 04 127\n2. 81499 \n2. 50262 \n26 2. 12037\n1. 22.155 2. 27530\n12 1. 06247\n2. 7363,1 2.44825 \n27 1. 23 135 2. 26005\n2. 109211 \n13 1. 08 J.ll\n2. 67050 \n2.40240 \n28 1. 23780\n2. 21578 \n2. 0988 1 \n14 1. 09848\n2. 61443 \n2. 363 11 \n29 l. 24395\n2. 23241 \n2.08903 \n15 1. 11397 2. 56600\n2. 32898 \n30 1. 24981 2. 2 1 98~\n2.07982 \n16 l. 128 12 2. 52366\n2.29900 \n31 1. 25540 2. 20800\n2. 07113 \n]7 \n1. I cl 112 \n2.48626 \n2.272'10 \n32 1. 26075\n2. 19682 \n2. 06292 \n18 1. 15:1Il 2. 45295\n2. 24862 \n33 1. 26588\n2. 18625 \n2.05511 \n19 ]. 16423\n2. 42304 \n2.22720 \n34 ]. 27079\n2. 17623 \n2. 04776 \n20 J. 17458\n2.39600 \n2. 20778 \n~5 \n1. 2755 1 2.1 6672 \n2. 04075 \n21 ]. 18425\n2.37142 \n2. 19007 \n36 1. 28004\n2. 15768 \n2. 0:3407 \n1. 19330 \n2. 34896 \n2. 17385 \n1. 28,141 2. 14906 \n2. 02771 \nl. 20181 2. 32832 \n2. 15891 \n1. 28861 \n2.1 4085 \n2.02164 \n1. 20982 2. 30929 \n2. 14510 \n1. 29266 \n2. 13300 \n2.01583 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 26,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 837,
+      "unique_chars": 48,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 18,
+      "bbox": null,
+      "raw_text": "全失去A . O. 2 \nb汀' 1二数\n1/\nk , ((). ()~) k2((). OSJ \nk 2 (0. 10) \n试刊' 记( 1/ k , (0. (5) 走.，(0.05)\n;' 2 (0. 10) \n10 \n1. 2%37 \n2. 125.19 \n2. () 102ï \nI!)O \n1. 11 133 \n1. ~J265 4 \n1. 86 123 1 \n11 \n1. :1()()35 \n2. 11 8:n \n2 . 00 ' 1 日l \n11 0 \n1. 12121 \n1. 911 91 \n1. 830 17 \n12 \n1. :l11:l99 \n2. 11112 \n1. 9!l98:l \n120 \n1. .13289 \n1. 89029 \n1. 8 1059 1 \n13 \n1. 30752 \n2. 1048 1 \n1. 99,193 \n1:1O \n1. 14060 \n1. 88827 \n1. 83222 \n.14 \n1. 3 109.1 \n2 . 098~6 \n1. 9902 1 \n11 0 \n1. 11 750 \n1. 87852 \n1. 8248 1 \n15 \n1. ;, l 125 \n2.09235 \n1. 98567 \n1.50 \n1. 15372 \n1. 8698 1 \n1. 81820 \n,16 \n1. 317.16 \n2.08618 \n1. !)8 1:l1l \n160 \n1. 459:,8 \n1. 8620:1 \n1. 8 122:> \n47 \n1. 32038 \n2. 0808 1 \n1. 977()8 \n170 \n1. 161:;6 \n1. 85 197 \n]\n日()(i 86\n18 \n1. 3236 (1 \n2. 0753.ï \n1. 97302 \n180 \n1. \"6!J:lI \n1. 81 日5\n1\n1. 80 196 \n49 \n1. 3265:1 \n2. 07008 \n1. 96909 \nl!JO \n1. 1 Î:l70 \nJ. 8 1265 \n1. 797'16 \n50 \n1. 329:19 \n2. 06 199 \nJ. 96:;29 \n200 \n1. ,17777 \n1. 8372 1 \n1. 79332 \n60 \n1. 3S 112 \n2. 022 16 \n1. !):l:l27 \n250 \n1. 1!) 113 \n1. 8 1Ci'l 7 \n1. 77667 I \n70 \nJ. ~7:16 .1 \n1. 98987 \n1. !lO!)03 \n:100 \nJ. 50687 \n1. 79961 \n1. 7615~ I \n80 \n1. 38959 \n1. 96 111 \n1. 88988 \n100 \n1. 52 1:'3 \n1. 77776 \n1. 71 ï73 1 \n90 \n1. 10291 \n1. 9/1376 \n1. 87128 \n二00\n1. ;:;:,67 1 \n1. 7(;305 \n18 ",
+      "clean_text": "全失去A . O. 2 \nb汀' 1二数\n1/\nk , ((). ()~) k2((). OSJ \nk 2 (0. 10) \n试刊' 记( 1/ k , (0. (5) 走.,(0.05)\n;' 2 (0. 10) \n10 1. 2%37\n2. 125.19 2. () 102ï\nI!)O \n1. 11 133 \n1. ~J265 4 \n1. 86 123 1 \n11 1. :1()()35\n2. 11 8:n \n2 . 00 ' 1 日l \n11 0 \n1. 12121 \n1. 911 91 \n1. 830 17 \n12 1. :l11:l99\n2. 11112 \n1. 9!l98:l \n120 \n1. .13289 \n1. 89029 \n1. 8 1059 1 \n13 1. 30752\n2. 1048 1 \n1. 99,193 \n1:1O \n1. 14060 \n1. 88827 \n1. 83222 \n.14 \n1. 3 109.1 \n2 . 098~6 \n1. 9902 1 \n11 0 \n1. 11 750 \n1. 87852 \n1. 8248 1 \n15 1. ;, l 125\n2.09235 \n1. 98567 \n1.50 1. 15372\n1. 8698 1 \n1. 81820 \n,16 \n1. 317.16 2.08618\n1. !)8 1:l1l \n160 \n1. 459:,8 \n1. 8620:1 \n1. 8 122:> \n47 1. 32038\n2. 0808 1 \n1. 977()8 \n170 \n1. 161:;6 \n1. 85 197 \n]\n日()(i 86\n18 1. 3236 (1\n2. 0753.ï \n1. 97302 \n180 \n1. \"6!J:lI \n1. 81 日5\n1 1. 80 196\n49 1. 3265:1\n2. 07008 \n1. 96909 \nl!JO \n1. 1 Î:l70 \nJ. 8 1265 \n1. 797'16 \n50 1. 329:19\n2. 06 199 \nJ. 96:;29 \n200 \n1. ,17777 \n1. 8372 1 \n1. 79332 \n60 1. 3S 112\n2. 022 16 \n1. !):l:l27 \n250 \n1. 1!) 113 \n1. 8 1Ci'l 7 \n1. 77667 I \n70 J. ~7:16 .1\n1. 98987 \n1. !lO!)03 \n:100 \nJ. 50687 \n1. 79961 \n1. 7615~ I \n80 1. 38959\n1. 96 111 \n1. 88988 \n100 \n1. 52 1:'3 \n1. 77776 \n1. 71 ï73 1 \n90 1. 10291\n1. 9/1376 \n1. 87128 \n二00\n1. ;:;:,67 1 \n1. 7(;305 ",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 27,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 359,
+      "unique_chars": 154,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 19,
+      "bbox": null,
+      "raw_text": "附录B\n芯样试件抗折强度测试方法\nß.O.l \n芯样试件抗J斤强度测试方法可m 于测定芯样试件抗忻强\n度值。\nß. O. 2 \n)芯样试件除应符合本规程第4 章的有关规定夕|、.\n在民向\n中音1 1 1/ 3 区段内不得有表面直径超过\nJ mm 、深度超过2mm 的\n孔洞。\nß.0. 3 \n芯样试件抗折强度试验采用的试验设备( 陪I 13. O. 3) 和;J日\n荷速j支可战现行严| 家标准《普通混凝土力学性能试验方法标准》\nGB/ T 50081 1;-1抗折强度试验的相关J~定执行。\n寸\n|\n-\n4\n叫\n「\n|\n|\n-\n4\n100 \n川\n-\nm\n-\nm\n100 \n罔1:3 . 0 . 3\n抗折~j.\\验段备(1'(1 位\nmm )\nß. O. ~ \n)\n1巳;样试件的支座币。m 荷头应采川J 直径为\n2 0 mm ~40mm 、\n长度不小子\n1 00mm 的硬钢圆柱，且A 硬钢圆柱与心样i式件的接触\n点应稳定。\n8.0.5\n应记录芯样试件在试验破坏荷载作用下其\nF 边缘断裂\n位置。\n19 ",
+      "clean_text": "附录B 芯样试件抗折强度测试方法\nß.O.l \n芯样试件抗J斤强度测试方法可m 于测定芯样试件抗忻强\n度值。\nß. O. 2 \n)芯样试件除应符合本规程第4 章的有关规定夕|、.\n在民向\n中音1 1 1/ 3 区段内不得有表面直径超过\nJ mm 、深度超过2mm 的\n孔洞。\nß.0. 3 \n芯样试件抗折强度试验采用的试验设备( 陪I 13. O. 3) 和;J日\n荷速j支可战现行严| 家标准《普通混凝土力学性能试验方法标准》\nGB/ T 50081 1;-1抗折强度试验的相关J~定执行。\n寸\n|\n-\n4\n叫\n「\n|\n|\n-\n4\n100 \n川\n-\nm\n-\nm\n100 \n罔1:3 . 0 . 3\n抗折~j.\\验段备(1'(1 位\nmm )\nß. O. ~ \n)\n1巳;样试件的支座币。m 荷头应采川J 直径为\n2 0 mm ~40mm 、\n长度不小子\n1 00mm 的硬钢圆柱,且A 硬钢圆柱与心样i式件的接触\n点应稳定。\n8.0.5 应记录芯样试件在试验破坏荷载作用下其\nF 边缘断裂\n位置。",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "suspected_clause_number_pollution:13. O. 3"
+      ]
+    },
+    {
+      "physical_page": 28,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 300,
+      "unique_chars": 135,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 20,
+      "bbox": null,
+      "raw_text": "ß. O. 6 \n当芯样试件下边缘断裂位置处于两个集中荷载作用线之\n外，\n则该i式件试验无效;当芯样试件下边缘断裂位置处于两个集\n中荷载作用线之间，\n则芯样试件抗折强度值可按下式计算:\nfr.<,<)r = \n4卢r F r / Ar \nC 巳. O. 6) \n式巾\n:\nj'r . L'or一一，巳;样试件抗折强度值CMPa)\n. 精确至O .lMPa;\nFr一←一芯样试伺二fj[折试验的破坏荷载(N) ; \nA r- Je:~样试件抗折面面积Cmm\n2 ) ; \n卢「二J巳样试件强度挨算系数。\nß. O. 7 \n芯样试件强度换算系数β应为同条件养护同龄期1 50mrn X\n150 llliη X 600mrn 的棱柱体试件与芯样试件抗折强度的比值，应根\n据1昆凝土原材料和施工工艺情况通过试验确定。\n20 ",
+      "clean_text": "ß. O. 6 \n当芯样试件下边缘断裂位置处于两个集中荷载作用线之\n外,\n则该i式件试验无效;当芯样试件下边缘断裂位置处于两个集\n中荷载作用线之间,\n则芯样试件抗折强度值可按下式计算:\nfr.<,<)r = \n4卢r F r / Ar \nC 巳. O. 6) \n式巾\n:\nj'r . L'or一一,巳;样试件抗折强度值CMPa)\n. 精确至O .lMPa;\nFr一←一芯样试伺二fj[折试验的破坏荷载(N) ; \nA r- Je:~样试件抗折面面积Cmm\n2 ) ; \n卢「二J巳样试件强度挨算系数。\nß. O. 7 \n芯样试件强度换算系数β应为同条件养护同龄期1 50mrn X\n150 llliη X 600mrn 的棱柱体试件与芯样试件抗折强度的比值,应根\n据1昆凝土原材料和施工工艺情况通过试验确定。",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 29,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 260,
+      "unique_chars": 106,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 1,
+      "bbox": null,
+      "raw_text": "本规程用词说明\n1 \n为便于在执行本规程条文时区别别待，对要求严格程度\n不同的用词说明如下:\n1 )\n表示很严梢，才|二这样做不可的朋词:\n正「嗣同采J-H\n.. 必须\"，反而词采用\n\" 严禁\";\n2 ) 表1)\\严格. 在正常情况下均应这样做的用词:\n正「雨同采用\n\" 应\" ，\n反面词采用\"不应\"或\n.. 不饵\";\n3 ) 表1)\\ 允许稍有边择.\n在条件许可时芮先应这样做的\n用词:\n正面词采用\n\" 宜\"反面同采用\"不宜'气\n.t )表示有选挥，在一定条件下n f 以这样做的用同.\n采用\n可\n2 \n条文中指明应按其他有关标准执行的写法为\n..应符\n合…… 的规定\"或\"应按…… 执行\" 。\n21 ",
+      "clean_text": "本规程用词说明\n1 为便于在执行本规程条文时区别别待,对要求严格程度\n不同的用词说明如下:\n1 )\n表示很严梢,才|二这样做不可的朋词:\n正「嗣同采J-H\n.. 必须\",反而词采用\n\" 严禁\";\n2 ) 表1)\\严格. 在正常情况下均应这样做的用词:\n正「雨同采用\n\" 应\" ,\n反面词采用\"不应\"或\n.. 不饵\";\n3 ) 表1)\\ 允许稍有边择.\n在条件许可时芮先应这样做的\n用词:\n正面词采用\n\" 宜\"反面同采用\"不宜'气\n.t )表示有选挥,在一定条件下n f 以这样做的用同.\n采用\n可\n2 条文中指明应按其他有关标准执行的写法为\n..应符\n合...... 的规定\"或\"应按...... 执行\" 。",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 30,
+      "role": "appendix",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 75,
+      "unique_chars": 55,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 1,
+      "bbox": null,
+      "raw_text": "引用标准名录\n1 \n((普通混凝土力学性能试验方法标准)) GB/ T 50081 \n2 \n(( 数据的统计处理和| 解释正态样本离群值的判断和l 处理》\nG13/ T 4883 \n?? ",
+      "clean_text": "引用标准名录\n1 ((普通混凝土力学性能试验方法标准)) GB/ T 50081\n2 (( 数据的统计处理和| 解释正态样本离群值的判断和l 处理》\nG13/ T 4883 \n?? ",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 31,
+      "role": "explanation",
+      "extraction": "hybrid",
+      "readable": "ocr_suspect",
+      "char_count": 70,
+      "unique_chars": 45,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "中华人民共和国行业标准\n钻芯法检测混凝土强度技术规程\nJGJ /l、384 - 2016 \n条文说明\n钻世法检测混凝土强度技术规程\nJGJMT 384- 2016",
+      "clean_text": "中华人民共和国行业标准\n钻芯法检测混凝土强度技术规程\nJGJ /l、384 - 2016 \n条文说明\n钻世法检测混凝土强度技术规程\nJGJMT 384- 2016",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 32,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 317,
+      "unique_chars": 174,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 24,
+      "bbox": null,
+      "raw_text": "制订说明\nH，~ J e:~'ì:去检切i] IJ Y昆凝土强度技术规程>> JGJ j T 384 - 20 1 6\n，\n经住\n房和| 城乡建设部20 1 6 年6 月\n14 日以第11 43 号公告批准、发布。\n本舰在!编制过程中，编制组开展了大量试验研究.\n总结了工\n程实践经验.吸收了国内外有关科技成果，取得了钻心法检测恨\n凝土强度的童安技术参敛。\n为便于广大设计、施工、和| 研、学校等单位有关人员在使用\n本规程时能正确理解和l执行条文规定\n.\nHι e:~ 1去检切I] IJ 混凝土强度\n技术规程》编制组按章、节、条)11页序编制了本规程的条文说明\n，\n对条文规定的日的、依据以及执行巾需注意的有关事项进行了说\n明。但是. 木条文说明不具备与规程正文同等的法律效力\n.\n仅供\n使用者作为理解和把握规程规定的参考。\n24 ",
+      "clean_text": "制订说明\nH,~ J e:~'ì:去检切i] IJ Y昆凝土强度技术规程>> JGJ j T 384 - 20 1 6\n,\n经住\n房和| 城乡建设部20 1 6 年6 月\n14 日以第11 43 号公告批准、发布。\n本舰在!编制过程中,编制组开展了大量试验研究.\n总结了工\n程实践经验.吸收了国内外有关科技成果,取得了钻心法检测恨\n凝土强度的童安技术参敛。\n为便于广大设计、施工、和| 研、学校等单位有关人员在使用\n本规程时能正确理解和l执行条文规定\n.\nHι e:~ 1去检切I] IJ 混凝土强度\n技术规程》编制组按章、节、条)11页序编制了本规程的条文说明\n,\n对条文规定的日的、依据以及执行巾需注意的有关事项进行了说\n明。但是. 木条文说明不具备与规程正文同等的法律效力\n.\n仅供\n使用者作为理解和把握规程规定的参考。",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 33,
+      "role": "toc",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 895,
+      "unique_chars": 69,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 35,
+      "bbox": null,
+      "raw_text": "目\n次\nl \n总则……….................….........……….........…………. 26 \n3 \n检测设备..........................…........................………. 27 \n4 \n芯样钻取...............……. . ...... . ………………........ .. ……. 28 \n5 \n芯样力日工和试件….................……..........……….......... 29 \n6 \n抗原强度检测…..........................…………................ 30 \n6. I \n一般规定\n………………………………………………… 30 \n6. 2 芯样试件试验和抗压强度值计算……………………………\n30\n6. 3 \n泪凝土抗压强度推定值\n…………………………………… M \n6. 4 \n~ιι修正法…… ‘……………………………………………\n32\n7 \n劈梨抗拉强度检测. .. ... ..….........………… …… …....... ...\n34 \n7. 1 \n一般规定\n………………………………………………… 34 \n7. 2 \n芯样试件试验和劈裂抗扰强皮值计1T\n………………………\n34\n7. :l \n混凝土劈裂抗投强度;性定值… ………………………………\n34\n8 \n抗折强度检泪。….....................…..............….......……\n35\n25 ",
+      "clean_text": "目\n次\nl \n总则..................................................................... 26 \n3 检测设备............................................................... 27\n4 芯样钻取...................... . ...... . .......................... .. ....... 28\n5 芯样力日工和试件....................................................... 29\n6 抗原强度检测......................................................... 30\n6. I 一般规定\n......................................................... 30 \n6. 2 芯样试件试验和抗压强度值计算.................................\n30\n6. 3 泪凝土抗压强度推定值\n.......................................... M \n6. 4 ~ιι修正法...... ‘...................................................\n32\n7 劈梨抗拉强度检测. .. ... .......................... ...... .......... ...\n34 \n7. 1 一般规定\n......................................................... 34 \n7. 2 芯样试件试验和劈裂抗扰强皮值计1T\n...........................\n34\n7. :l \n混凝土劈裂抗投强度;性定值... ....................................\n34\n8 抗折强度检泪。.........................................................\n35",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 34,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 356,
+      "unique_chars": 164,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 1,
+      "bbox": null,
+      "raw_text": "1\n总\n则\n1. 0.1 \n本规程编制的宗旨是扩大钻芯法检测混凝土强度技术的\n应用范罔，捉高检测结果的可信程度。\n本J;l\\\\程引进了\nI SO 等国\n际组织提州的测量结果不确定度的概念，体现了检测结果的可信\n程度。\n1. O. 2 \n本规程编制l 组进行了立方体抗!王强度\n(\"11 为\n1 0 Mra~\n1 00 MPa 普通混凝土，巳样试件的i式验耐| 究. 基本覆盖我| 同常周混\n凝土强度的要求。\n' Ií 钻芯法与凹弹?去、\nj国卢法、超卢- [iïj 弹?去或\nj百装拔出?t_~等混凝土强度间J妥协!IJ试方法配合使用时\n. 可用;ι样抗\nn:强度{自对其他间接测出方法的结果进行修正。\n1. O. 3 \nY昆凝土强度的检验与评定应投现行同家标准\n《混凝土强\n度检验评定标准>) GB/ T 50 1 07 的规定执行，钻15 法检测11毛凝土\n强度不应代替|主| 家现行标附规定的?昆j疑'土强度检验评定方法。\n26 ",
+      "clean_text": "1 总\n则\n1. 0.1 本规程编制的宗旨是扩大钻芯法检测混凝土强度技术的\n应用范罔,捉高检测结果的可信程度。\n本J;l\\\\程引进了\nI SO 等国\n际组织提州的测量结果不确定度的概念,体现了检测结果的可信\n程度。\n1. O. 2 本规程编制l 组进行了立方体抗!王强度\n(\"11 为\n1 0 Mra~\n1 00 MPa 普通混凝土,巳样试件的i式验耐| 究. 基本覆盖我| 同常周混\n凝土强度的要求。\n' Ií 钻芯法与凹弹?去、\nj国卢法、超卢- [iïj 弹?去或\nj百装拔出?t_~等混凝土强度间J妥协!IJ试方法配合使用时\n. 可用;ι样抗\nn:强度{自对其他间接测出方法的结果进行修正。\n1. O. 3 Y昆凝土强度的检验与评定应投现行同家标准\n《混凝土强\n度检验评定标准>) GB/ T 50 1 07 的规定执行,钻15 法检测11毛凝土\n强度不应代替|主| 家现行标附规定的?昆j疑'土强度检验评定方法。",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:1. 0.1 本规程编制的宗旨是扩大钻芯法检测混凝土强度技术的",
+        "suspected_clause_number_pollution:1. O. 2",
+        "suspected_clause_number_pollution:1. O. 3"
+      ]
+    },
+    {
+      "physical_page": 35,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 347,
+      "unique_chars": 180,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 3,
+      "bbox": null,
+      "raw_text": "3\n检测设备\n3. O. 1-3. O. 5 \n'UÎ 7~; 机、\nîXï:切机等检测设备的技术性能_I~接影响\n到心样的质量.\n影响到心样试件强度样本的标准差\n.\n1天| 此每行设\n备均应有产品合格证井满足相应的要求。\n3. 0.6 \n钢筋探视IJ 仪在钻芯工作巾主要用于确定混凝土rl\n' 钢筋的\n位i12 . 避免钻芯过程中损伤钢筋，保证钻;r:~ l&样的顺利实施。\n目\n前11，1 产和ili 口的钢筋探测仪的性能基木t都能满足本条提:H 的技\n术要求，对探测位置偏差限值的要求与现行行业标阶\n((1昆凝土中\n钢筋检测技术规程>> JG.l / T 1 52 的规定一致。\n3.0.7 \n为了保证专lt JEL 机、锯切机等设备的正常工作，除应定期\n检修夕|、.\n每次钻芯-1二作结束后.\n应及时卸下钻头、!J长卡等零部\n件，仔细擦去污物水渍\n.\n:)下应在内条、导轨等处涂1111 防锈。\n27 ",
+      "clean_text": "3 检测设备\n3. O. 1-3. O. 5 \n'UÎ 7~; 机、\nîXï:切机等检测设备的技术性能_I~接影响\n到心样的质量.\n影响到心样试件强度样本的标准差\n.\n1天| 此每行设\n备均应有产品合格证井满足相应的要求。\n3. 0.6 钢筋探视IJ 仪在钻芯工作巾主要用于确定混凝土rl\n' 钢筋的\n位i12 . 避免钻芯过程中损伤钢筋,保证钻;r:~ l&样的顺利实施。\n目\n前11,1 产和ili 口的钢筋探测仪的性能基木t都能满足本条提:H 的技\n术要求,对探测位置偏差限值的要求与现行行业标阶\n((1昆凝土中\n钢筋检测技术规程>> JG.l / T 1 52 的规定一致。\n3.0.7 为了保证专lt JEL 机、锯切机等设备的正常工作,除应定期\n检修夕|、.\n每次钻芯-1二作结束后.\n应及时卸下钻头、!J长卡等零部\n件,仔细擦去污物水渍\n.\n:)下应在内条、导轨等处涂1111 防锈。",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "suspected_clause_number_pollution:3. O. 1",
+        "spaced_clause_number:3. 0.6 钢筋探视IJ 仪在钻芯工作巾主要用于确定混凝土rl"
+      ]
+    },
+    {
+      "physical_page": 36,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 601,
+      "unique_chars": 245,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 4,
+      "bbox": null,
+      "raw_text": "4\n芯样钻取\n-'.0.1 \n本条提出了在钻芯前需要了解的→些关于结构或构件?昆\n凝土质量的主要内容，以便为钻芯工作的顺利开展和后期准确换\n算心样~Æt度创造有矛IJ 条件。\n-'.0.2 \n合理选择钻心位置可减小测试误差，尽可能减小对结构\n造成损伤。\n-'.0. 3 \n对单个构件\n't，~i取多个芯样时，对取样的代表性提出要求。\n如可在构件的上部、中部或下部分别取样。\n4.0. 4 \n在钻芯过程中，如|否| 定不稳，钻心机容易发生晃动和位\n移，这不仅影响芯样质量，还会影响钻芯机和l 钻头的使用寿命，\n容易发生卡钻或芯样折断。\n4.0.5 \n在没有安装钻头之前，应先通电确认主轴旋转方向是否\n正确。如果先安♀，!ï头后通电试验，一旦方向相反则主轴与连接头\n变成堪扣旋转，容易把钻头甩掉而造成事故。\n4.0.6 \n钻Jti机必须通冷却水才能达到冷去11 钻头和排出?昆凝土碎\n屑的目的。在高温下会使金刚石钻头烧损，\n1昆凝土碎屑不能及时\n排除不仅会加速钻头的磨损，还会影响进钻速度和心样表面\n质量。\n4.0.7 \n采用较高的进钻速度会加大芯样的损伤，因此应控制进\n钻速度。\n4.0.8 \n本条强调对芯样应进行标记手1] 记录，防止芯样位置出现\n混乱，对结构或构件?昆凝土强度的评定造成影H向。\n-'.0.10 \n钻取芯样后的构件应及时对孔洞进行修补，以保证结构\n的工作性能。如设计有要求时，应按设计要求进行修补;如元特\n殊要求时，宜采用比该构件的混凝土设计强度等级高一个等级的\n膨胀细石?昆凝土进行修补。\n28 ",
+      "clean_text": "4 芯样钻取\n-'.0.1 \n本条提出了在钻芯前需要了解的→些关于结构或构件?昆\n凝土质量的主要内容,以便为钻芯工作的顺利开展和后期准确换\n算心样~Æt度创造有矛IJ 条件。\n-'.0.2 \n合理选择钻心位置可减小测试误差,尽可能减小对结构\n造成损伤。\n-'.0. 3 \n对单个构件\n't,~i取多个芯样时,对取样的代表性提出要求。\n如可在构件的上部、中部或下部分别取样。\n4.0. 4 在钻芯过程中,如|否| 定不稳,钻心机容易发生晃动和位\n移,这不仅影响芯样质量,还会影响钻芯机和l 钻头的使用寿命,\n容易发生卡钻或芯样折断。\n4.0.5 在没有安装钻头之前,应先通电确认主轴旋转方向是否\n正确。如果先安♀,!ï头后通电试验,一旦方向相反则主轴与连接头\n变成堪扣旋转,容易把钻头甩掉而造成事故。\n4.0.6 钻Jti机必须通冷却水才能达到冷去11 钻头和排出?昆凝土碎\n屑的目的。在高温下会使金刚石钻头烧损,\n1昆凝土碎屑不能及时\n排除不仅会加速钻头的磨损,还会影响进钻速度和心样表面\n质量。\n4.0.7 采用较高的进钻速度会加大芯样的损伤,因此应控制进\n钻速度。\n4.0.8 本条强调对芯样应进行标记手1] 记录,防止芯样位置出现\n混乱,对结构或构件?昆凝土强度的评定造成影H向。\n-'.0.10 \n钻取芯样后的构件应及时对孔洞进行修补,以保证结构\n的工作性能。如设计有要求时,应按设计要求进行修补;如元特\n殊要求时,宜采用比该构件的混凝土设计强度等级高一个等级的\n膨胀细石?昆凝土进行修补。",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 37,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 659,
+      "unique_chars": 246,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 5,
+      "bbox": null,
+      "raw_text": "5 \n芯样加工和试件\n5.0.1 \nY昆凝土芯样加-，二后的平整度、垂直度、端面处理情况等\n均会对心样强度产生影响.\n故木条强调了?昆凝土芯样的力1lT.应符\n合本规程要求。\n5.0.2 \n芯样试件高径比是根据对结构实体检测的两操作性并结\n合标准试件的尺寸综合确定的，本规程编制组通过大量的试验对\n其可靠性进行了验证。受检测构件尺寸影响，劈裂抗拉芯样试件\n的高径比可适当i 降低. 但最小不应小于] 。\n5.0.3 \n:tJL压心样试件内含有钢筋，往往会对Jt、样抗压强度值产\n生影响，故本条规定抗1f.芯样试件内不宜含有钢筋。但受现场条\n件限制，如构件钢筋较密、钢筋埋置较深、取芯位置受限等情\n况，取芯时很难完全避开钢筋。通过以往的比对试验分析，\n主与抗\n压;芯样试件内有一根直径不大于\nl O mm 的钢筋. 且钢筋应与JE、\n样试件的轴线垂直井离开端困\nl Omm 以上时\n.\n对芯样抗压强度\n值无明显影响。\n5.0.4 对芯样试件端困加工提出要求。锯切后心样的端面感观\n上比较平整. 但一般不能符合抗压试件的要求。\n山东省建筑科学\n研究院的试验研究表明，\n锯切J t、样的抗压强度比端面加工后:巴、样\n试件的抗压强度约降低\nl O% ~30 % 。\n5.0.5 \n钻JU过程中，由于受钻芯机振动、钻头偏摆等因素的影响，\n芯样的直径在各个方向并不十分均匀，战用平均直径表示。\n由于芯\n样高度对强度的影响与截而面积相比要小. 故精j支放宽到1. Omr口。\n5.0.6 \n对芯样试件提出相应要求，目的是减小测试偏差和样本\n的标准差。芯样中的缺边、掉角等小缺陷允许进行修补.\n但对于\n有裂缝或修补后的芯样强度损失难以估算时，不宜作为试验用的\n试件。\n29 ",
+      "clean_text": "5 芯样加工和试件\n5.0.1 Y昆凝土芯样加-,二后的平整度、垂直度、端面处理情况等\n均会对心样强度产生影响.\n故木条强调了?昆凝土芯样的力1lT.应符\n合本规程要求。\n5.0.2 芯样试件高径比是根据对结构实体检测的两操作性并结\n合标准试件的尺寸综合确定的,本规程编制组通过大量的试验对\n其可靠性进行了验证。受检测构件尺寸影响,劈裂抗拉芯样试件\n的高径比可适当i 降低. 但最小不应小于] 。\n5.0.3 :tJL压心样试件内含有钢筋,往往会对Jt、样抗压强度值产\n生影响,故本条规定抗1f.芯样试件内不宜含有钢筋。但受现场条\n件限制,如构件钢筋较密、钢筋埋置较深、取芯位置受限等情\n况,取芯时很难完全避开钢筋。通过以往的比对试验分析,\n主与抗\n压;芯样试件内有一根直径不大于\nl O mm 的钢筋. 且钢筋应与JE、\n样试件的轴线垂直井离开端困\nl Omm 以上时\n.\n对芯样抗压强度\n值无明显影响。\n5.0.4 对芯样试件端困加工提出要求。锯切后心样的端面感观\n上比较平整. 但一般不能符合抗压试件的要求。\n山东省建筑科学\n研究院的试验研究表明,\n锯切J t、样的抗压强度比端面加工后:巴、样\n试件的抗压强度约降低\nl O% ~30 % 。\n5.0.5 钻JU过程中,由于受钻芯机振动、钻头偏摆等因素的影响,\n芯样的直径在各个方向并不十分均匀,战用平均直径表示。\n由于芯\n样高度对强度的影响与截而面积相比要小. 故精j支放宽到1. Omr口。\n5.0.6 对芯样试件提出相应要求,目的是减小测试偏差和样本\n的标准差。芯样中的缺边、掉角等小缺陷允许进行修补.\n但对于\n有裂缝或修补后的芯样强度损失难以估算时,不宜作为试验用的\n试件。",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 38,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 649,
+      "unique_chars": 208,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 6,
+      "bbox": null,
+      "raw_text": "6 \n抗压强度检测\n6.1\n一般规定\n6. 1. 1 检测结果的不确定性(偏差)源于系统、随机和l检测操\n作=三个方面。钻;EL法检测?昆凝土抗压强度的系统偏差较小，而强\n度样本的标准差相对较大(随机性偏差与样本的容量少有关) 。\n间接检测方法可以获得较多检测数据，样本的标准差可能与检验\n批?昆凝土强度的实际情况比较接近。钻芯法与间接检测方法结合\n使用，有利于扬长避短，减少检测工作的不确定性。\n6. 1. 2 \n根据本规程编制组的大量试验研究和同内其他的试验研\n究数据，在抗压试验中，使用直径为\n1 00mm 的JE样试件样本的\n标准差相对较小，使用小直径芯样试件可能会造成样本的标准差\n增大，因此宜使用直径为\n1 00 mm 的芯样试件确定tf~凝土抗压强\n度值。编制组的试验结果表明\n. 直径70mm ~75mm 芯样试件抗\nj王强度值的平均值与\n1 00mm 的芯样试件抗压强度值的平均值基\n本相当。\n因此，当构件中钢筋较密、构件较小或钻孔孔径对构件\n工作性能有较大影H向时，允许使用小直径芯样试件。\n6.2 \n芯样试件试验和抗压强度值计算\n6.2. 1 \n芯样试件一般应在自然干燥的状态下进行试验。芯样试\n件的含水量对强度有一定影响，\n7号7](愈多则强度愈低。\n一般来\n说，强度等级高的?昆凝土强度降低较少，强度等级低的?昆凝土强\n度降低较多。\n因此建议自然干燥状态与湖温状态两手l'试验情况。\n6.2.2 \n芯样试件进行抗Fk试验时，对于压力机及压根的精度要\n求和试验步骤. 与立方体试件是一样的，应按现行同家标准\n《普\n通混凝土力学性能试验方法标准)) GB/ T 5008 1 中的立方体试件\n抗压试验方法进行。\n30 ",
+      "clean_text": "6 抗压强度检测\n6.1 一般规定\n6. 1. 1 检测结果的不确定性(偏差)源于系统、随机和l检测操\n作=三个方面。钻;EL法检测?昆凝土抗压强度的系统偏差较小,而强\n度样本的标准差相对较大(随机性偏差与样本的容量少有关) 。\n间接检测方法可以获得较多检测数据,样本的标准差可能与检验\n批?昆凝土强度的实际情况比较接近。钻芯法与间接检测方法结合\n使用,有利于扬长避短,减少检测工作的不确定性。\n6. 1. 2 根据本规程编制组的大量试验研究和同内其他的试验研\n究数据,在抗压试验中,使用直径为\n1 00mm 的JE样试件样本的\n标准差相对较小,使用小直径芯样试件可能会造成样本的标准差\n增大,因此宜使用直径为\n1 00 mm 的芯样试件确定tf~凝土抗压强\n度值。编制组的试验结果表明\n. 直径70mm ~75mm 芯样试件抗\nj王强度值的平均值与\n1 00mm 的芯样试件抗压强度值的平均值基\n本相当。\n因此,当构件中钢筋较密、构件较小或钻孔孔径对构件\n工作性能有较大影H向时,允许使用小直径芯样试件。\n6.2 芯样试件试验和抗压强度值计算\n6.2. 1 芯样试件一般应在自然干燥的状态下进行试验。芯样试\n件的含水量对强度有一定影响,\n7号7](愈多则强度愈低。\n一般来\n说,强度等级高的?昆凝土强度降低较少,强度等级低的?昆凝土强\n度降低较多。\n因此建议自然干燥状态与湖温状态两手l'试验情况。\n6.2.2 芯样试件进行抗Fk试验时,对于压力机及压根的精度要\n求和试验步骤. 与立方体试件是一样的,应按现行同家标准\n《普\n通混凝土力学性能试验方法标准)) GB/ T 5008 1 中的立方体试件\n抗压试验方法进行。",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:6. 1. 1 检测结果的不确定性(偏差)源于系统、随机和l检测操",
+        "spaced_clause_number:6. 1. 2 根据本规程编制组的大量试验研究和同内其他的试验研"
+      ]
+    },
+    {
+      "physical_page": 39,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 792,
+      "unique_chars": 238,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 31,
+      "bbox": null,
+      "raw_text": "6.2.3 \n根据本规程编制组的试验研究，直径为\n1 00mm 的芯样\n试件的抗Fk强度与同条件养护同龄期\n1 50mm 立方体试件的抗Æ\n强度基本相当，有时立方体试件的抗压强度略高，有时，巴样试件\n的抗压强度略高。关于小直径芯样试件，高径比为\n1 : ]时.\n且，\n径为70mm~75mm 芯样试件的抗Fk强度与直径为\n10 0mm 的4、\n样试件的抗压强度基本相当。\n因此本规程提出使用式( 6. 2. 3) \n的强度计a算公式。\n同内也有一些单位的研究表明: 有的小直径芯样的抗j王强度\n高，有的小直径芯样的抗斥强度低。本规程编制组认为，芯样试\n件的抗压强度与芯样钻取时?昆凝土的龄期和强度、\n?昆凝土的种\n类、原材料的种类、进钻洼度、试件加工的质量等多种因素有\n关。这类问题可按木规程第6.2 . 4 条的朋定处理。\n有些检测机构提出\n: 将计算强度除以\nO . 88 的系数得到标养\n立方体试件的抗压强度。本编制组的试验研究表明\n:\n同品种混凝\n土的标准养护立方体试件抗月二强度与自然养护构件rl:' 辛IS垠的白;径\n为100mm 的心样试件的抗斥强度之间没有固定的换算关系，有\n时前者11幅高.\n有时后者略高。\n6. 2.-' \n我国地域辽阔，混凝土品和l'较多，各检测单位芯样试件\n1m T水平不同.\nI天!此按照同一规律从棍凝土芯样打u王强度值得:H\n结构或构件、混凝土强度必然会出现系统不确定性较大的问题。因\n此本规程规定，当有可靠i式验依据时，方可对强度计算公式进行\n调整，得:-B 适合木地区的强度计算公式。此时，检测机构应事先\n向委托方明确所要使用的计算公式。\n6.3 \n混凝土抗压强度推定值\n6.3.1 \n根据本规程编制组的大量试验研究并结合工程实例，提\n出了直径为\n1 00mm 的芯样试件的最小样本容量，这与欧洲有关\n标准的规定相一致。合理划分检测批并确定合适的芯样试件数量\n是满足本规程第6 . 3. 2 条关于推定区间要求的重要保证。\n6.3.2 \n本条对检测才1t1昆凝土抗j王强度推定值的Tifíj 定进行了规定:\n31 ",
+      "clean_text": "6.2.3 根据本规程编制组的试验研究,直径为\n1 00mm 的芯样\n试件的抗Fk强度与同条件养护同龄期\n1 50mm 立方体试件的抗Æ\n强度基本相当,有时立方体试件的抗压强度略高,有时,巴样试件\n的抗压强度略高。关于小直径芯样试件,高径比为\n1 : ]时.\n且,\n径为70mm~75mm 芯样试件的抗Fk强度与直径为\n10 0mm 的4、\n样试件的抗压强度基本相当。\n因此本规程提出使用式( 6. 2. 3) \n的强度计a算公式。\n同内也有一些单位的研究表明: 有的小直径芯样的抗j王强度\n高,有的小直径芯样的抗斥强度低。本规程编制组认为,芯样试\n件的抗压强度与芯样钻取时?昆凝土的龄期和强度、\n?昆凝土的种\n类、原材料的种类、进钻洼度、试件加工的质量等多种因素有\n关。这类问题可按木规程第6.2 . 4 条的朋定处理。\n有些检测机构提出\n: 将计算强度除以\nO . 88 的系数得到标养\n立方体试件的抗压强度。本编制组的试验研究表明\n:\n同品种混凝\n土的标准养护立方体试件抗月二强度与自然养护构件rl:' 辛IS垠的白;径\n为100mm 的心样试件的抗斥强度之间没有固定的换算关系,有\n时前者11幅高.\n有时后者略高。\n6. 2.-' \n我国地域辽阔,混凝土品和l'较多,各检测单位芯样试件\n1m T水平不同.\nI天!此按照同一规律从棍凝土芯样打u王强度值得:H\n结构或构件、混凝土强度必然会出现系统不确定性较大的问题。因\n此本规程规定,当有可靠i式验依据时,方可对强度计算公式进行\n调整,得:-B 适合木地区的强度计算公式。此时,检测机构应事先\n向委托方明确所要使用的计算公式。\n6.3 混凝土抗压强度推定值\n6.3.1 根据本规程编制组的大量试验研究并结合工程实例,提\n出了直径为\n1 00mm 的芯样试件的最小样本容量,这与欧洲有关\n标准的规定相一致。合理划分检测批并确定合适的芯样试件数量\n是满足本规程第6 . 3. 2 条关于推定区间要求的重要保证。\n6.3.2 本条对检测才1t1昆凝土抗j王强度推定值的Tifíj 定进行了规定:",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 40,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 754,
+      "unique_chars": 235,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 1,
+      "bbox": null,
+      "raw_text": "1 \n检测批?昆凝土抗压强度的推定区间的确定方法。\n由于抽\n样检测必然存在着抽样不确定性，给出确定的推定值必然与检测。\n才1t1昆凝土强度值的真值存在偏差，\n~I 此给:-H 一个推定区间更为合\n理。推定区间是对检测批混凝土相应强度真值的估计区|词。按此\n规定给n~ 的推定区间应符合现行国家标准\n《建筑工程施t质量验\n收统一标准>) GB 50300 的相关规定。\n2 \n对推定区间进行控制，包括推定区间的置信度、上限值\n与下限值之差值队，\n.6k = (kz -\nk 1) \nS eu 。减小样本的标准差，\n合理确定芯样试件的数量是满足推定区间要求的两个因素。\n3 \n以检测批?昆凝土抗压强度推定区间的上限俏作为恨凝土\n工程施工质量的评定界限，应符合现行同家标准\n《建筑工程施工\n质量验收统一标准>> GB 5 03 00 关于锚要IJ 概率不大于\n0 . 05 的规\n定;芯样试件抗用强度值一般不会高出结构或构件棍凝土的实际\n强度，一般|咯低于实际强度。\n6.3.3 \n异常数据的舍弃应有-定的规则，\n本条提供了异常数据\n的舍弃标准。本规程编制组大量试验研究的结果表明:\n心样i式件\n抗压强度样本的标准差一般大于立方体试件的标准差，小直径芯\n样试刊才fL 门三强度样本的标准差更大。\n因此允许根据实际情况适当\n调整芯样试件抗压强度样本的标准差。但是调整要有试验依据.\n而且要事先将调整方法告知委托方。\n6.3.~ 本条对钻芯法确定单个构件混凝土抗j王强度推定值的最\n小芯样数量进行规定。综合考虑丁.程检测的可操作性和检测结果\n的可靠性，采用了目前较为常剧的以最小值作为推定值的评定\n方法。\n6.3.5 \n本条对钻4、法确定构件?昆凝土抗压强度代表值的4、样数\n量和方法进行规定。\n构件?昆凝土抗压强度代表值可刷于既有结构\n的构件承载力的评定，不用于1昆凝土强度的合格评定。\n6.4 \n钻芯修正法\n6.~. 1 \nr昆凝土强度修正一般有修正量和修正系数两种方法，本\n32 ",
+      "clean_text": "检测批?昆凝土抗压强度的推定区间的确定方法。\n由于抽\n样检测必然存在着抽样不确定性,给出确定的推定值必然与检测。\n才1t1昆凝土强度值的真值存在偏差,\n~I 此给:-H 一个推定区间更为合\n理。推定区间是对检测批混凝土相应强度真值的估计区|词。按此\n规定给n~ 的推定区间应符合现行国家标准\n《建筑工程施t质量验\n收统一标准>) GB 50300 的相关规定。\n2 对推定区间进行控制,包括推定区间的置信度、上限值\n与下限值之差值队,\n.6k = (kz -\nk 1) \nS eu 。减小样本的标准差,\n合理确定芯样试件的数量是满足推定区间要求的两个因素。\n3 以检测批?昆凝土抗压强度推定区间的上限俏作为恨凝土\n工程施工质量的评定界限,应符合现行同家标准\n《建筑工程施工\n质量验收统一标准>> GB 5 03 00 关于锚要IJ 概率不大于\n0 . 05 的规\n定;芯样试件抗用强度值一般不会高出结构或构件棍凝土的实际\n强度,一般|咯低于实际强度。\n6.3.3 异常数据的舍弃应有-定的规则,\n本条提供了异常数据\n的舍弃标准。本规程编制组大量试验研究的结果表明:\n心样i式件\n抗压强度样本的标准差一般大于立方体试件的标准差,小直径芯\n样试刊才fL 门三强度样本的标准差更大。\n因此允许根据实际情况适当\n调整芯样试件抗压强度样本的标准差。但是调整要有试验依据.\n而且要事先将调整方法告知委托方。\n6.3.~ 本条对钻芯法确定单个构件混凝土抗j王强度推定值的最\n小芯样数量进行规定。综合考虑丁.程检测的可操作性和检测结果\n的可靠性,采用了目前较为常剧的以最小值作为推定值的评定\n方法。\n6.3.5 本条对钻4、法确定构件?昆凝土抗压强度代表值的4、样数\n量和方法进行规定。\n构件?昆凝土抗压强度代表值可刷于既有结构\n的构件承载力的评定,不用于1昆凝土强度的合格评定。\n6.4 钻芯修正法\n6.~. 1 \nr昆凝土强度修正一般有修正量和修正系数两种方法,本",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 41,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 319,
+      "unique_chars": 146,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 33,
+      "bbox": null,
+      "raw_text": "条建议钻芯修正采川J修正量的方法。修正实际上是对成对观测的\n两个均值进行比较，修正量的概念与同家标准\n《数据的统计处理\n和解释\n在成对观测值情形下两个均值的比较)) GB 336 1 的概念\n相符。欧洲标准\n(( Assessment of concrete compressive strength \nin structures or in structural elements)) EN 1 379 1 也采取修正量\n的方法。修正量方法只对间接方法测得的?昆凝土强度的平均值进\n行修正，不修正标准差5山'因此可能更适合钻iiLJ 法的特点。\n6. 4. 2 \n本条提出钻芯修正所需芯样试件的数量要求，与现行国\n家标准\n《建筑结构检测技术标准)) GB/ T 50344 的要求一致;并\n对芯样钻取原则和部位提出要求。\n33 ",
+      "clean_text": "条建议钻芯修正采川J修正量的方法。修正实际上是对成对观测的\n两个均值进行比较,修正量的概念与同家标准\n《数据的统计处理\n和解释\n在成对观测值情形下两个均值的比较)) GB 336 1 的概念\n相符。欧洲标准\n(( Assessment of concrete compressive strength \nin structures or in structural elements)) EN 1 379 1 也采取修正量\n的方法。修正量方法只对间接方法测得的?昆凝土强度的平均值进\n行修正,不修正标准差5山'因此可能更适合钻iiLJ 法的特点。\n6. 4. 2 本条提出钻芯修正所需芯样试件的数量要求,与现行国\n家标准\n《建筑结构检测技术标准)) GB/ T 50344 的要求一致;并\n对芯样钻取原则和部位提出要求。",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:6. 4. 2 本条提出钻芯修正所需芯样试件的数量要求,与现行国"
+      ]
+    },
+    {
+      "physical_page": 42,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 578,
+      "unique_chars": 176,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 7,
+      "bbox": null,
+      "raw_text": "7 \n劈裂抗拉强度检测\n7. 1\n一般规定\n7. 1. 1 \n现行国家标准\n《棍凝土结构设计规范)) GB 500 1 0 提供的\n温凝土抗拉强度设计值是根据试验数据进行统计分析，由立方体\n抗压强度换算而来，但不同工程实体混凝土的这种换算关系存在\n较大差异。通过从结构实体巾钻取芯样直接进行试验获得的劈裂\n抗拉强度值将更加l 可靠。\n7. 1. 2 \n根据本规程编制组的大量试验研究数据，在劈裂抗拉试\n验中，使用直径为\n1 00mm 的芯样试件样本的标准差相对较小，\n试验结果稳定。\n7.2 \n芯样试件试验和劈裂抗拉强度值计算\n7.2.2 \n芯样试件进行劈裂抗拉试验时，试验设备、步骤及力u 荷\n方式等均应按现行国家标准\n《普通混凝土力学性能试验方法标\n准)) GB/ T 5 008 1 中的圆柱体试件劈裂抗拉试验方法进行。\n7.2.3 \n根据本规程编制组的大量鼠验研究数据，同条件养护同\n龄期\n1 50mm 立方体试块的劈裂抗拉强度与直径为\n10 0mm 的芯\n样i式件的劈裂抗拉强度的比值总体约为0.95 0\n因此本规程对立\n方体试块的劈裂抗拉强度计算公式中乘以强度换算系数0 . 95 ，\n作为直径为\n1 00 mm 的芯样试件的劈裂抗拉强度计算公式。\n7.3 \n混凝土劈裂抗拉强度推定值\n7.3.1 \n本条提出了芯样试件的最小样本容量。\n7.3.2 \n本条又忖金测批?昆凝土劈裂抗拉强度推定值的确定进行了规定。\n7.3.4 本条对钻芯法确定单个构件?昆凝土劈裂抗拉强度推定值\n的最小芯样数量和l方法进行规定。\n34 ",
+      "clean_text": "7 劈裂抗拉强度检测\n7. 1 一般规定\n7. 1. 1 现行国家标准\n《棍凝土结构设计规范)) GB 500 1 0 提供的\n温凝土抗拉强度设计值是根据试验数据进行统计分析,由立方体\n抗压强度换算而来,但不同工程实体混凝土的这种换算关系存在\n较大差异。通过从结构实体巾钻取芯样直接进行试验获得的劈裂\n抗拉强度值将更加l 可靠。\n7. 1. 2 根据本规程编制组的大量试验研究数据,在劈裂抗拉试\n验中,使用直径为\n1 00mm 的芯样试件样本的标准差相对较小,\n试验结果稳定。\n7.2 芯样试件试验和劈裂抗拉强度值计算\n7.2.2 芯样试件进行劈裂抗拉试验时,试验设备、步骤及力u 荷\n方式等均应按现行国家标准\n《普通混凝土力学性能试验方法标\n准)) GB/ T 5 008 1 中的圆柱体试件劈裂抗拉试验方法进行。\n7.2.3 根据本规程编制组的大量鼠验研究数据,同条件养护同\n龄期\n1 50mm 立方体试块的劈裂抗拉强度与直径为\n10 0mm 的芯\n样i式件的劈裂抗拉强度的比值总体约为0.95 0\n因此本规程对立\n方体试块的劈裂抗拉强度计算公式中乘以强度换算系数0 . 95 ,\n作为直径为\n1 00 mm 的芯样试件的劈裂抗拉强度计算公式。\n7.3 混凝土劈裂抗拉强度推定值\n7.3.1 本条提出了芯样试件的最小样本容量。\n7.3.2 本条又忖金测批?昆凝土劈裂抗拉强度推定值的确定进行了规定。\n7.3.4 本条对钻芯法确定单个构件?昆凝土劈裂抗拉强度推定值\n的最小芯样数量和l方法进行规定。",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:7. 1. 1 现行国家标准",
+        "spaced_clause_number:7. 1. 2 根据本规程编制组的大量试验研究数据,在劈裂抗拉试"
+      ]
+    },
+    {
+      "physical_page": 43,
+      "role": "explanation",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 255,
+      "unique_chars": 114,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": 8,
+      "bbox": null,
+      "raw_text": "8 \n抗折强度检测\n8. O. 1 \n目前结构实体的?昆凝土抗折强度一般是通过切割并加工\n为棱柱体试件进行试验确定，或通过劈裂抗拉强度进行换算得到\n抗折强度。直接取样进行棱柱体抗折试验较为困难，而由劈裂抗\n拉强度换算得到抗折强度存在较多的不确定性。故通过从结构实\n体中钻取芯样直接进行试验获得的抗折强度值将更加l 可靠。\n8.0.2 根据本规程编制组的大量试验研究数据，在抗折试验中，\n使用直径为\n1 00mm 的芯样试件的民验结果稳定，试验数据的相\n关性较好。\n8.0.5 \n本条对钻芯法确定单个构件混凝土抗折强度推定值的最\n小芯样数量和l方法进行规定。\n35 ",
+      "clean_text": "8 抗折强度检测\n8. O. 1 目前结构实体的?昆凝土抗折强度一般是通过切割并加工\n为棱柱体试件进行试验确定,或通过劈裂抗拉强度进行换算得到\n抗折强度。直接取样进行棱柱体抗折试验较为困难,而由劈裂抗\n拉强度换算得到抗折强度存在较多的不确定性。故通过从结构实\n体中钻取芯样直接进行试验获得的抗折强度值将更加l 可靠。\n8.0.2 根据本规程编制组的大量试验研究数据,在抗折试验中,\n使用直径为\n1 00mm 的芯样试件的民验结果稳定,试验数据的相\n关性较好。\n8.0.5 本条对钻芯法确定单个构件混凝土抗折强度推定值的最\n小芯样数量和l方法进行规定。",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "suspected_clause_number_pollution:8. O. 1"
+      ]
+    },
+    {
+      "physical_page": 44,
+      "role": "explanation",
+      "extraction": "hybrid",
+      "readable": "ocr_suspect",
+      "char_count": 34,
+      "unique_chars": 15,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.684,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "151 1 2 2 8 8 6 5 \n统一书号\n151 1 2 . 28865 \n定价:\n10.00\n元\n",
+      "clean_text": "151 1 2 2 8 8 6 5 \n统一书号\n151 1 2 . 28865 \n定价:\n10.00 元",
+      "normalization_notes": []
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "role": "cover",
+      "part": "",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 158,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 2,
+      "role": "cover",
+      "part": "",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 140,
+      "double_spread": false,
+      "book_page": 2016,
+      "clause_nos": []
+    },
+    {
+      "page": 3,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 335,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 4,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 178,
+      "double_spread": false,
+      "book_page": 3,
+      "clause_nos": []
+    },
+    {
+      "page": 5,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 455,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 6,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 129,
+      "double_spread": false,
+      "book_page": 5,
+      "clause_nos": []
+    },
+    {
+      "page": 7,
+      "role": "toc",
+      "part": "",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1335,
+      "double_spread": false,
+      "book_page": 6,
+      "clause_nos": []
+    },
+    {
+      "page": 8,
+      "role": "toc",
+      "part": "",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 1525,
+      "double_spread": false,
+      "book_page": 1,
+      "clause_nos": []
+    },
+    {
+      "page": 9,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 118,
+      "double_spread": false,
+      "book_page": 1,
+      "clause_nos": [
+        "1.0.1",
+        "1.0.2",
+        "1.0.3"
+      ]
+    },
+    {
+      "page": 10,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 605,
+      "double_spread": false,
+      "book_page": 2,
+      "clause_nos": [
+        "2.1.1",
+        "2.1.2",
+        "2.1.4",
+        "2.1.5",
+        "2.1.6",
+        "2.1.7",
+        "2.1.8",
+        "2.1.9"
+      ]
+    },
+    {
+      "page": 11,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 435,
+      "double_spread": false,
+      "book_page": 3,
+      "clause_nos": [
+        "2.1.10",
+        "2.1.9",
+        "2.2.1",
+        "2.2.2",
+        "2.2.3"
+      ]
+    },
+    {
+      "page": 12,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 379,
+      "double_spread": false,
+      "book_page": 3,
+      "clause_nos": [
+        "3.0.1",
+        "3.0.2",
+        "3.0.3",
+        "3.0.5",
+        "3.0.6",
+        "3.0.7"
+      ]
+    },
+    {
+      "page": 13,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 518,
+      "double_spread": false,
+      "book_page": 4,
+      "clause_nos": [
+        "4.0.1",
+        "4.0.7",
+        "4.0.9"
+      ]
+    },
+    {
+      "page": 14,
+      "role": "body",
+      "part": "正文",
+      "extraction": "hybrid",
+      "readable": "ocr_suspect",
+      "char_count": 122,
+      "double_spread": false,
+      "book_page": 6,
+      "clause_nos": [
+        "4.0.10",
+        "4.0.11"
+      ]
+    },
+    {
+      "page": 15,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 623,
+      "double_spread": false,
+      "book_page": 5,
+      "clause_nos": [
+        "5.0.1",
+        "5.0.2",
+        "5.0.3",
+        "5.0.4",
+        "5.0.5"
+      ]
+    },
+    {
+      "page": 16,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 303,
+      "double_spread": false,
+      "book_page": 4,
+      "clause_nos": [
+        "5.0.5",
+        "5.0.6"
+      ]
+    },
+    {
+      "page": 17,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 556,
+      "double_spread": false,
+      "book_page": 6,
+      "clause_nos": [
+        "6.1.1",
+        "6.1.2",
+        "6.2.1",
+        "6.2.2",
+        "6.2.3",
+        "6.2.4"
+      ]
+    },
+    {
+      "page": 18,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 547,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "6.3.2"
+      ]
+    },
+    {
+      "page": 19,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 739,
+      "double_spread": false,
+      "book_page": 11,
+      "clause_nos": [
+        "6.3.2",
+        "6.3.3",
+        "6.3.4",
+        "6.3.5",
+        "6.4.2"
+      ]
+    },
+    {
+      "page": 20,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 391,
+      "double_spread": false,
+      "book_page": 1,
+      "clause_nos": [
+        "6.4.2",
+        "6.4.3"
+      ]
+    },
+    {
+      "page": 21,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 523,
+      "double_spread": false,
+      "book_page": 7,
+      "clause_nos": [
+        "7.1.1",
+        "7.1.2",
+        "7.2.1",
+        "7.2.2",
+        "7.2.3",
+        "7.3.1"
+      ]
+    },
+    {
+      "page": 22,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 676,
+      "double_spread": false,
+      "book_page": 2,
+      "clause_nos": [
+        "7.3.1",
+        "7.3.2"
+      ]
+    },
+    {
+      "page": 23,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 329,
+      "double_spread": false,
+      "book_page": 4,
+      "clause_nos": [
+        "7.3.2",
+        "7.3.3",
+        "7.3.4",
+        "7.3.5"
+      ]
+    },
+    {
+      "page": 24,
+      "role": "body",
+      "part": "正文",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 339,
+      "double_spread": false,
+      "book_page": 8,
+      "clause_nos": [
+        "8.0.1",
+        "8.0.2",
+        "8.0.3",
+        "8.0.5",
+        "8.0.6"
+      ]
+    },
+    {
+      "page": 25,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 956,
+      "double_spread": false,
+      "book_page": 17,
+      "clause_nos": [
+        "1.22.155",
+        "A.0.1",
+        "A.0.2"
+      ]
+    },
+    {
+      "page": 26,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 837,
+      "double_spread": false,
+      "book_page": 18,
+      "clause_nos": [
+        "1.22.155",
+        "1.317.16",
+        "2.125.19"
+      ]
+    },
+    {
+      "page": 27,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 359,
+      "double_spread": false,
+      "book_page": 19,
+      "clause_nos": [
+        "8.0.5"
+      ]
+    },
+    {
+      "page": 28,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 300,
+      "double_spread": false,
+      "book_page": 20,
+      "clause_nos": [
+        "8.0.5"
+      ]
+    },
+    {
+      "page": 29,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 260,
+      "double_spread": false,
+      "book_page": 1,
+      "clause_nos": []
+    },
+    {
+      "page": 30,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 75,
+      "double_spread": false,
+      "book_page": 1,
+      "clause_nos": []
+    },
+    {
+      "page": 31,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "hybrid",
+      "readable": "ocr_suspect",
+      "char_count": 70,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 32,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 317,
+      "double_spread": false,
+      "book_page": 24,
+      "clause_nos": []
+    },
+    {
+      "page": 33,
+      "role": "toc",
+      "part": "",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 895,
+      "double_spread": false,
+      "book_page": 35,
+      "clause_nos": []
+    },
+    {
+      "page": 34,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 356,
+      "double_spread": false,
+      "book_page": 1,
+      "clause_nos": [
+        "1.0.1",
+        "1.0.2",
+        "1.0.3"
+      ]
+    },
+    {
+      "page": 35,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 347,
+      "double_spread": false,
+      "book_page": 3,
+      "clause_nos": [
+        "3.0.6",
+        "3.0.7"
+      ]
+    },
+    {
+      "page": 36,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 601,
+      "double_spread": false,
+      "book_page": 4,
+      "clause_nos": [
+        "4.0.4",
+        "4.0.5",
+        "4.0.6",
+        "4.0.7",
+        "4.0.8"
+      ]
+    },
+    {
+      "page": 37,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 659,
+      "double_spread": false,
+      "book_page": 5,
+      "clause_nos": [
+        "5.0.1",
+        "5.0.2",
+        "5.0.3",
+        "5.0.4",
+        "5.0.5",
+        "5.0.6"
+      ]
+    },
+    {
+      "page": 38,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 649,
+      "double_spread": false,
+      "book_page": 6,
+      "clause_nos": [
+        "6.1.1",
+        "6.1.2",
+        "6.2.1",
+        "6.2.2"
+      ]
+    },
+    {
+      "page": 39,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 792,
+      "double_spread": false,
+      "book_page": 31,
+      "clause_nos": [
+        "6.2.3",
+        "6.3.1",
+        "6.3.2"
+      ]
+    },
+    {
+      "page": 40,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 754,
+      "double_spread": false,
+      "book_page": 1,
+      "clause_nos": [
+        "6.3.2",
+        "6.3.3",
+        "6.3.5"
+      ]
+    },
+    {
+      "page": 41,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 319,
+      "double_spread": false,
+      "book_page": 33,
+      "clause_nos": [
+        "6.3.5",
+        "6.4.2"
+      ]
+    },
+    {
+      "page": 42,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 578,
+      "double_spread": false,
+      "book_page": 7,
+      "clause_nos": [
+        "7.1.1",
+        "7.1.2",
+        "7.2.2",
+        "7.2.3",
+        "7.3.1",
+        "7.3.2",
+        "7.3.4"
+      ]
+    },
+    {
+      "page": 43,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "text_layer",
+      "readable": "readable",
+      "char_count": 255,
+      "double_spread": false,
+      "book_page": 8,
+      "clause_nos": [
+        "8.0.1",
+        "8.0.2",
+        "8.0.5"
+      ]
+    },
+    {
+      "page": 44,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "hybrid",
+      "readable": "ocr_suspect",
+      "char_count": 34,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "8.0.5"
+      ]
+    }
+  ]
+}

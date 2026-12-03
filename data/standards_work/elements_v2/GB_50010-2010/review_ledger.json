@@ -1,0 +1,4157 @@
+{
+  "edition_id": "GB 50010-2010",
+  "standard_code": "GB 50010-2010",
+  "doc_type": "partial_revision",
+  "source_pdf_sha256": "17e89e9d7657cc7aa102e5ad9a156c09afe13e893a1173352af4f7d554cedeaf",
+  "page_count": 442,
+  "extractor_version": "v2.0.0",
+  "pages": [
+    {
+      "page": 1,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 2,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 3,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 4,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 5,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 6,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 7,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 8,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 9,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 10,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 11,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 12,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 13,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 14,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 15,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 16,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 17,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 18,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 19,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 20,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 21,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 22,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 23,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 24,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 25,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 26,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 27,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 28,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 29,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 30,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 31,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 32,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 33,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 34,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 35,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 36,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 37,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 38,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 39,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 40,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 41,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 42,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 43,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 44,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 45,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 46,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 47,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 48,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 49,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 50,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 51,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 52,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 53,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 54,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 55,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 56,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 57,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 58,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 59,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 60,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 61,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 62,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 63,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 64,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 65,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 66,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 67,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 68,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 69,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 70,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 71,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 72,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 73,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 74,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 75,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 76,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 77,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 78,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 79,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 80,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 81,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 82,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 83,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 84,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 85,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 86,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 87,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 88,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 89,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 90,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 91,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 92,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 93,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 94,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 95,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 96,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 97,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 98,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 99,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 100,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 101,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 102,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 103,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 104,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 105,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 106,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 107,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 108,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 109,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 110,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 111,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 112,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 113,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 114,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 115,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 116,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 117,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 118,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 119,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 120,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 121,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 122,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 123,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 124,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 125,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 126,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 127,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 128,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 129,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 130,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 131,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 132,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 133,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 134,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 135,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 136,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 137,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 138,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 139,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 140,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 141,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 142,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 143,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 144,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 145,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 146,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 147,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 148,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 149,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 150,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 151,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 152,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 153,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 154,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 155,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 156,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 157,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 158,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 159,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 160,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 161,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 162,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 163,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 164,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 165,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 166,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 167,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 168,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 169,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 170,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 171,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 172,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 173,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 174,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 175,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 176,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 177,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 178,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 179,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 180,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 181,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 182,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 183,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 184,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 185,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 186,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 187,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 188,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 189,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 190,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 191,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 192,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 193,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 194,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 195,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 196,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 197,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 198,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 199,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 200,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 201,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 202,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 203,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 204,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 205,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 206,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 207,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 208,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 209,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 210,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 211,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 212,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 213,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 214,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 215,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 216,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 217,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 218,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 219,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 220,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 221,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 222,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 223,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 224,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 225,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 226,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 227,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 228,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 229,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 230,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 231,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 232,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 233,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 234,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 235,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 236,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 237,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 238,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 239,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 240,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 241,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 242,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 243,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 244,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 245,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 246,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 247,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 248,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 249,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 250,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 251,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 252,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 253,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 254,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 255,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 256,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 257,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 258,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 259,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 260,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 261,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 262,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 263,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 264,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 265,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 266,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 267,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 268,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 269,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 270,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 271,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 272,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 273,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 274,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 275,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 276,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 277,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 278,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 279,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 280,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 281,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 282,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 283,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 284,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 285,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 286,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 287,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 288,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 289,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 290,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 291,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 292,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 293,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 294,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 295,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 296,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 297,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 298,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 299,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 300,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 301,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 302,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 303,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 304,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 305,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 306,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 307,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 308,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 309,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 310,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 311,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 312,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 313,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 314,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 315,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 316,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 317,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 318,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 319,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 320,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 321,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 322,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 323,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 324,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 325,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 326,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 327,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 328,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 329,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 330,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 331,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 332,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 333,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 334,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 335,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 336,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 337,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 338,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 339,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 340,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 341,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 342,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 343,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 344,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 345,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 346,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 347,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 348,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 349,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 350,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 351,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 352,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 353,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 354,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 355,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 356,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 357,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 358,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 359,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 360,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 361,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 362,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 363,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 364,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 365,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 366,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 367,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 368,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 369,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 370,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 371,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 372,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 373,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 374,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 375,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 376,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 377,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 378,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 379,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 380,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 381,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 382,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 383,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 384,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 385,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 386,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 387,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 388,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 389,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 390,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 391,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 392,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 393,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 394,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 395,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 396,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 397,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 398,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 399,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 400,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 401,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 402,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 403,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 404,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 405,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 406,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 407,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 408,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 409,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 410,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 411,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 412,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 413,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 414,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 415,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 416,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 417,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 418,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 419,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 420,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 421,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 422,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 423,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 424,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 425,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 426,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 427,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 428,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 429,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 430,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 431,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 432,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 433,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 434,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 435,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 436,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 437,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 438,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 439,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 440,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 441,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 442,
+      "state": "ocr_suspect",
+      "extraction": "ocr",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    }
+  ],
+  "clauses": [
+    {
+      "clause_no": "3.4.1",
+      "part": "局部修订",
+      "text_sha256": "a0363aff0c7c5efae264d9634882ebbeec81c9d99ded612e9262fa1171f67cec",
+      "page_from": 290,
+      "page_to": 307,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": "OCR 初稿，须对照原页图像人工核验"
+    },
+    {
+      "clause_no": "4.2.6",
+      "part": "局部修订",
+      "text_sha256": "ccd06396ad92ccf5edbceaabe186422655c08cde480f66226f7d3563ba4d55a4",
+      "page_from": 307,
+      "page_to": 332,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": "OCR 初稿，须对照原页图像人工核验"
+    },
+    {
+      "clause_no": "6.4.10",
+      "part": "局部修订",
+      "text_sha256": "ce5ff85fbf81ef1ed910cbda2ed37d793354f79803b79933c7925082814dc437",
+      "page_from": 332,
+      "page_to": 332,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": "OCR 初稿，须对照原页图像人工核验"
+    },
+    {
+      "clause_no": "6.4.11",
+      "part": "局部修订",
+      "text_sha256": "184a13ab4a9053b81c0b0aaaeb5ce954ca8f8a99523666b4e1a8ed8464621ef2",
+      "page_from": 332,
+      "page_to": 360,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": "OCR 初稿，须对照原页图像人工核验"
+    },
+    {
+      "clause_no": "8.5.2",
+      "part": "局部修订",
+      "text_sha256": "1260154ab3d2a195a52808cde8e023a2779f3fd72f62f148a056b78fb0f00765",
+      "page_from": 360,
+      "page_to": 360,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": "OCR 初稿，须对照原页图像人工核验"
+    },
+    {
+      "clause_no": "8.5.3",
+      "part": "局部修订",
+      "text_sha256": "c1dc3aa814552680e3865e16dc1808f46e8e3470572b657db04079fb2a496f18",
+      "page_from": 360,
+      "page_to": 362,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": "OCR 初稿，须对照原页图像人工核验"
+    },
+    {
+      "clause_no": "9.1.5",
+      "part": "局部修订",
+      "text_sha256": "562a1c6da34cf887b3de2ee056a9d68138b2338e846c2a160ed9a2114484989c",
+      "page_from": 362,
+      "page_to": 372,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": "OCR 初稿，须对照原页图像人工核验"
+    },
+    {
+      "clause_no": "9.4.5",
+      "part": "局部修订",
+      "text_sha256": "013ee172fa6c79fa3a641325598a976ac6c0a30b681c69c78b7f1d790747b253",
+      "page_from": 372,
+      "page_to": 376,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": "OCR 初稿，须对照原页图像人工核验"
+    },
+    {
+      "clause_no": "9.6.7",
+      "part": "局部修订",
+      "text_sha256": "009f3a6afe4fe0241b12ec9b562765178ff34e561f3fa86efca8445fb2140005",
+      "page_from": 376,
+      "page_to": 376,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": "OCR 初稿，须对照原页图像人工核验"
+    },
+    {
+      "clause_no": "9.6.8",
+      "part": "局部修订",
+      "text_sha256": "b45d129e8856e0f4437b6e99eb7153cbc5c529b34f99c9f27142603c8440dc11",
+      "page_from": 376,
+      "page_to": 402,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": "OCR 初稿，须对照原页图像人工核验"
+    },
+    {
+      "clause_no": "11.4.8",
+      "part": "局部修订",
+      "text_sha256": "d59f4cf106b8f9d8b18e130c5cfcf61c38b2ccb2ca74848fa069b661a818f482",
+      "page_from": 402,
+      "page_to": 419,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": "OCR 初稿，须对照原页图像人工核验"
+    },
+    {
+      "clause_no": "C.1.2",
+      "part": "局部修订",
+      "text_sha256": "0d31bbacbde5a19c05bdcff3a428921cb620dcfd01e49d3fb8de9d7a0018fe24",
+      "page_from": 419,
+      "page_to": 419,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": "OCR 初稿，须对照原页图像人工核验"
+    },
+    {
+      "clause_no": "C.1.3",
+      "part": "局部修订",
+      "text_sha256": "b285bcf467ce8f9ed6a4d2807b12256c00fe07ec1ec1719af5c716398ad05bfb",
+      "page_from": 419,
+      "page_to": 421,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": "OCR 初稿，须对照原页图像人工核验"
+    },
+    {
+      "clause_no": "C.2.5",
+      "part": "局部修订",
+      "text_sha256": "18c0f97d5fa5e6fde5ac03ccfab3550c77e095369d5a003cfe5a64647b9557dc",
+      "page_from": 421,
+      "page_to": 428,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": "OCR 初稿，须对照原页图像人工核验"
+    },
+    {
+      "clause_no": "G.0.9",
+      "part": "局部修订",
+      "text_sha256": "1e4b27db7b0f459212a082114cd5a18dfb6280f838e07f716e37653f372aa38c",
+      "page_from": 428,
+      "page_to": 442,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": "OCR 初稿，须对照原页图像人工核验"
+    }
+  ],
+  "verified_count": 0,
+  "ledger_sha256": "b60b1f41aef099ce56bc421c3ecd76b858fb057489a04c7e07d4f91626f88080"
+}

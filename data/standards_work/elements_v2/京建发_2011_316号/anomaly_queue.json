@@ -1,0 +1,16 @@
+{
+  "edition_id": "京建发〔2011〕316号",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "toc_missing",
+      "severity": "warn",
+      "detail": "未解析到目录条目，无法做目录与正文对账",
+      "part": "",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "确认目次页是否有可识别文本层或补 OCR",
+      "source": "extract"
+    }
+  ]
+}

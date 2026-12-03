@@ -363,6 +363,17 @@
       "source": "extract"
     },
     {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "6.3.3 文本层存在 OCR 污染字符：士",
+      "part": "条文说明",
+      "clause_no": "6.3.3",
+      "page": 50,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
       "type": "ocr_suspect",
       "severity": "warn",
       "detail": "第 1 页使用 OCR（mixed_scan），文本未经人工核验",

@@ -1,0 +1,2234 @@
+{
+  "edition_id": "JGJ/T 152-2019",
+  "page_count": 66,
+  "page_profiles": [
+    {
+      "physical_page": 1,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 150,
+      "unique_chars": 70,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "UDC\n4华人民共和国行业标准 可\nJGJZIT 1S2 - 2019\nP                                                    备案号丁794 - 2019\n混凝土中钢筋检测技术标准\nTechnical standard for test of reinforcing steel\nbar in concrete\n2019 -06-18 发布                    2020 -02 -01 实施\n中华人民共和国住房和城乡建设部 发布\n",
+      "clean_text": "UDC\n4华人民共和国行业标准 可\nJGJZIT 1S2 - 2019\nP                                                    备案号丁794 - 2019\n混凝土中钢筋检测技术标准\nTechnical standard for test of reinforcing steel\nbar in concrete\n2019 -06-18 发布                    2020 -02 -01 实施\n中华人民共和国住房和城乡建设部 发布",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 2,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 132,
+      "unique_chars": 64,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "中华人民共和国行业标准\n混凝土中钢筋检测技术标准\nTechnical standard for test of reinforcing stee]\n\nbar in concrete\nJGJ/LT 1S2 -2019\n批准部门: 中华人民共和国住房和城乡建设部\n施行日期: 2 0 2 0 年2 月1 日\n2019 北 京\n",
+      "clean_text": "中华人民共和国行业标准\n混凝土中钢筋检测技术标准\nTechnical standard for test of reinforcing stee]\nbar in concrete\nJGJ/LT 1S2 -2019\n批准部门: 中华人民共和国住房和城乡建设部\n施行日期: 2 0 2 0 年2 月1 日\n2019 北 京",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 3,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 244,
+      "unique_chars": 106,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "中华人民共和国住房和城乡建设部\n公告\n2019年 第163 号\n住房和城乡建设部关于发布行业标准\n《混凝土中钢筋检测技术标准》的公告\n\n现批准《混凝土中钢筋检测技术标准》为行业标准，编号为\nJGJ/工152-2019，自2020年2月1日起实施。原《混凝土中钢\n筋检测技术规程》JGJ/I 152 - 2008 同时废止。\n\n本标准在住房和城乡建设部门户网站\nCwww. mohurd. gov. cn) 公开，并由住房和城乡建设部标准定\n额研究所组织中国建筑工业出版社出版发行。\n\n中华人民共和国住房和城乡建设部\n2019年6月18日\n3\n",
+      "clean_text": "中华人民共和国住房和城乡建设部\n公告\n2019年 第163 号\n住房和城乡建设部关于发布行业标准\n《混凝土中钢筋检测技术标准》的公告\n现批准《混凝土中钢筋检测技术标准》为行业标准,编号为\nJGJ/工152-2019,自2020年2月1日起实施。原《混凝土中钢\n筋检测技术规程》JGJ/I 152 - 2008 同时废止。\n本标准在住房和城乡建设部门户网站\nCwww. mohurd. gov. cn) 公开,并由住房和城乡建设部标准定\n额研究所组织中国建筑工业出版社出版发行。\n中华人民共和国住房和城乡建设部\n2019年6月18日\n3",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 4,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 509,
+      "unique_chars": 201,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "前 井\n根据住房和城乡建设部《关于印发 〈2015 年工程建设标准\n规范制订、修订计划〉的通知》(建标 [2014] 189 号) 的要求，\n标准编制组经广泛调查研究，认真总结实践经验，参考有关国际\n标准和国外先进标准，并在广泛征求意见的基础上，修订了本\n标准。\n本标准的主要技术内容是: 1 总则;2 术语和符号; 3 基本\n规定; 4 混凝土保护层厚度和钢筋间距检测;5 钢筋公称直径检\n测; 6 钢筋力学性能检测; 7 钢筋锈蚀性状检测; 8 钢筋锈蚀性\n状监测;9 基桩钢筋党长度检测 。\n本次修订的主要技术内容是: 1 增加了取样称量法检测钢筋\n公称直径;2 取消了电磁感应法检测钢筋公称直径;3 增加了钢\n筋力学性能检测;4 增加了钢筋锈蚀性状监测;5 增加了磁测井\n法检测基桩钢筋笼长度。\n本标准由住房和城乡建设部负责管理，由中国建筑科学研究\n院负责具体技术内容的解释。执行过程中如有意见或建议，请寄\n送中国建筑科学研究院〈地址: 北京市北三环东路 30 号，邮政\n编码: 100013 ) 。\n本标准主编单位: 中国建筑科学研究院\n福州市一建建设股份有限公司\n\n本标准参编单位: 福建省建筑科学研究院\n安徽省 〈水利部淮河水利委员会) 水\n利科学研究院\n山东省建筑科学研究院\n台州市建设工程质量检测中心\n中交公路规划设计院有限公司\n\n4\n",
+      "clean_text": "前 井\n根据住房和城乡建设部《关于印发 〈2015 年工程建设标准\n规范制订、修订计划〉的通知》(建标 [2014] 189 号) 的要求,\n标准编制组经广泛调查研究,认真总结实践经验,参考有关国际\n标准和国外先进标准,并在广泛征求意见的基础上,修订了本\n标准。\n本标准的主要技术内容是: 1 总则;2 术语和符号; 3 基本\n规定; 4 混凝土保护层厚度和钢筋间距检测;5 钢筋公称直径检\n测; 6 钢筋力学性能检测; 7 钢筋锈蚀性状检测; 8 钢筋锈蚀性\n状监测;9 基桩钢筋党长度检测 。\n本次修订的主要技术内容是: 1 增加了取样称量法检测钢筋\n公称直径;2 取消了电磁感应法检测钢筋公称直径;3 增加了钢\n筋力学性能检测;4 增加了钢筋锈蚀性状监测;5 增加了磁测井\n法检测基桩钢筋笼长度。\n本标准由住房和城乡建设部负责管理,由中国建筑科学研究\n院负责具体技术内容的解释。执行过程中如有意见或建议,请寄\n送中国建筑科学研究院〈地址: 北京市北三环东路 30 号,邮政\n编码: 100013 ) 。\n本标准主编单位: 中国建筑科学研究院\n福州市一建建设股份有限公司\n本标准参编单位: 福建省建筑科学研究院\n安徽省 〈水利部淮河水利委员会) 水\n利科学研究院\n山东省建筑科学研究院\n台州市建设工程质量检测中心\n中交公路规划设计院有限公司\n4",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 5,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 188,
+      "unique_chars": 122,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "北京盛世伟业科技有限公司\n喜得利〈中国) 有限公司\n北京万兴建筑集团有限公司\n厦门鉴恒达建筑工程有限公司\n深圳中建院建筑科技有限公司\n\n本标准主要起草人员: 张仁瑜，徐接武 ”徐教字 陈 松\n崔德密“”崔士起 ”孙盛假”张新越\n何春山 ”刘俊杰 王景贤 叶 健\n许时敏”张今阳 成 勃 拖利平\n张鹏飞”杜建江 罗 滨 肖 疆\n黎郁杰”张仁俊 魏 华\n\n本标准主要审查人员: 黄政宇”童寿兴 冷发光 ”徐国孝\n黄可明 ”谭学民 王绍林 苏 军\n张亚挺”李孝成\n\n四\n",
+      "clean_text": "北京盛世伟业科技有限公司\n喜得利〈中国) 有限公司\n北京万兴建筑集团有限公司\n厦门鉴恒达建筑工程有限公司\n深圳中建院建筑科技有限公司\n本标准主要起草人员: 张仁瑜,徐接武 ”徐教字 陈 松\n崔德密“”崔士起 ”孙盛假”张新越\n何春山 ”刘俊杰 王景贤 叶 健\n许时敏”张今阳 成 勃 拖利平\n张鹏飞”杜建江 罗 滨 肖 疆\n黎郁杰”张仁俊 魏 华\n本标准主要审查人员: 黄政宇”童寿兴 冷发光 ”徐国孝\n黄可明 ”谭学民 王绍林 苏 军\n张亚挺”李孝成\n四",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 6,
+      "role": "toc",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 291,
+      "unique_chars": 63,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "目 次\n1 站则\n2 ”术语和符屋\n2. 1  术话 ooooooooeoooeeooeseeoooeoeeoooee。。oe。oe。。。。。。。。。。。。。。。。。。。。。。。。。。。。， 2\n4  混凝土保护层厚度和钢筋间距检测 oo\n4.3 仪吉性能要求 oooeoeesooooooesoseoeoesoeoeeoeeee。。。e。。。。。。。。。。。。。。。。。。。\n4. 5  雷达法 ooooeeooossoososeeoeooooosoeeeeoooesseeeeesese。。。。。。。。。。。。。。。。。。。。。 7\n5 钢筋公称直径检测 1]\n5.5 和检测结果评定 4\n6 钢筋力学性能检测，生pp 15\n6. 2 抽样规定 15\n6\n",
+      "clean_text": "目 次\n1 站则\n2 ”术语和符屋\n2. 1  术话 ooooooooeoooeeooeseeoooeoeeoooee。。oe。oe。。。。。。。。。。。。。。。。。。。。。。。。。。。。, 2\n4  混凝土保护层厚度和钢筋间距检测 oo\n4.3 仪吉性能要求 oooeoeesooooooesoseoeoesoeoeeoeeee。。。e。。。。。。。。。。。。。。。。。。。\n4. 5  雷达法 ooooeeooossoososeeoeooooosoeeeeoooesseeeeesese。。。。。。。。。。。。。。。。。。。。。 7\n5 钢筋公称直径检测 1]\n5.5 和检测结果评定 4\n6 钢筋力学性能检测,生pp 15\n6. 2 抽样规定 15\n6",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 7,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 76,
+      "unique_chars": 48,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "7.2 仪器性能要求及维搞 pp。 ]7\n\n7.4 检测结果评判 pp IO0\n\n8.2 仪器性能要求 pp II\n\n附录 A ”电磁感应法钢筋探测仪的校准方法 pp 28\n\n本标准用词说明 4\n7\n",
+      "clean_text": "7.2 仪器性能要求及维搞 pp。 ]7\n7.4 检测结果评判 pp IO0\n8.2 仪器性能要求 pp II\n附录 A ”电磁感应法钢筋探测仪的校准方法 pp 28\n本标准用词说明 4\n7",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 8,
+      "role": "toc",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 926,
+      "unique_chars": 54,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "Contents\n] General Provisiongs pp\n2 Termns and Symbols\n1] Termng\n2.2 Symbols 2\n3 Basic Requirements rr\n4 ， Measurements of Concrete Cover Depth\nand Rod Spacingg ee 5\n4. 1 (reneral Requirements  eeeeseoeseeeseseseesseeseseseeeeseeeeeeeeeeeeeeeeeeeee D\n4 2 Sampling Prescriptions 5\n4.3 ”Performance Requirements of IJnstruments  9\n4. 4  Ejlectromagnetic Test Method aeseeeeseeeseeeeseseeseeeeeeeeeoeeeeeeeseeeeeese  6\n4.5 Radar Test Method 9 7\n4.6 Direct Method 8\n4.7 Test Data Processing and Assessments of Results pe 9\n5 Nominal Diameter Test of Reinforcing Steel Bar “……… 11\n5 1 General Requirements 1\n5.2 Sampling Prescriptions\n5. 3 Sampling and Weighing Method seeeeseseeseeeoeeeeeeeeeeeeseeeeeeeee。 11\n5. 4  TDirect Method eeeeseeeeeseseseeeseeeseeseseeseeeseeeeeeeeeeeeseeseseeeeeeeeeeeeee 13\n5. 5 Assessments of Testing Results oo ll14\n6 ”Mechanics Performance Test of Reinforcing Steel Bar … 15\n6.1 General Requirements 和 15\n6.2 Sampling Prescriptigns ee 15\n6. 3 Assessments of Testing Results oo 16\n7 Corrosion Character Test of Reinforcing Steel Bar ………… 1\n8\n",
+      "clean_text": "Contents\n] General Provisiongs pp\n2 Termns and Symbols\n1] Termng\n2.2 Symbols 2\n3 Basic Requirements rr\n4 , Measurements of Concrete Cover Depth\nand Rod Spacingg ee 5\n4. 1 (reneral Requirements  eeeeseoeseeeseseseesseeseseseeeeseeeeeeeeeeeeeeeeeeeee D\n4 2 Sampling Prescriptions 5\n4.3 ”Performance Requirements of IJnstruments  9\n4. 4  Ejlectromagnetic Test Method aeseeeeseeeseeeeseseeseeeeeeeeeoeeeeeeeseeeeeese  6\n4.5 Radar Test Method 9 7\n4.6 Direct Method 8\n4.7 Test Data Processing and Assessments of Results pe 9\n5 Nominal Diameter Test of Reinforcing Steel Bar “......... 11\n5 1 General Requirements 1\n5.2 Sampling Prescriptions\n5. 3 Sampling and Weighing Method seeeeseseeseeeoeeeeeeeeeeeeseeeeeeeee。 11\n5. 4  TDirect Method eeeeseeeeeseseseeeseeeseeseseeseeeseeeeeeeeeeeeseeseseeeeeeeeeeeeee 13\n5. 5 Assessments of Testing Results oo ll14\n6 ”Mechanics Performance Test of Reinforcing Steel Bar ... 15\n6.1 General Requirements 和 15\n6.2 Sampling Prescriptigns ee 15\n6. 3 Assessments of Testing Results oo 16\n7 Corrosion Character Test of Reinforcing Steel Bar ............ 1\n8",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 9,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 879,
+      "unique_chars": 62,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "7. 1] (Ceneral Requirements eeeeeeseseeesseeseeeeeeeeseeseeseeseeeseseseseoeseeeses。oos 17\n7.2 Performance Requirements Maintenance of Instruments 。。。。…。，17\n7.3 Half-cell Potentials Test Method 。…………oo oo。 ]18\n7. 4 Judgment of Testing Results  eeeeeseeeeeeeeseeseseeeeeeseeseeeseeseeoe 20\n8 (Corrosion Character Monitoring on\nReinforcing Steel Bar pep。 29\n8. 1 General Requirements pe 29\n8. 2 Performance Requirements of Instruments 22\n8. 3 Corrosion Dynamic Monitoring Technology on\nReinforcing Steel Bar pp 03\n9 Length Dection of Steel Reinforcement Cage in\nFoundation Pile ps。 925\n9.1 General Requirements pp。 0256\n9.2” Device Requirements es。 26\n9.3 Magnetic Method pe 。 05\n9.4 Test Data Processing pe 06\nAppendix A_ Calibration Method of Reinforced Detector\nwith Electromagnetic Test Method 28\nAppendix 也 Radar Calibration Method pp。 30\nAppendix CConcrete Electrical Resistivity Test 32\n下xplanation of Wording in This Standard .34\nList of Quoted Standards ppp。 35\nAddition: 下xplanation of Provisions pp 37\n9\n",
+      "clean_text": "7. 1] (Ceneral Requirements eeeeeeseseeesseeseeeeeeeeseeseeseeseeeseseseseoeseeeses。oos 17\n7.2 Performance Requirements Maintenance of Instruments 。。。。...。,17\n7.3 Half-cell Potentials Test Method 。............oo oo。 ]18\n7. 4 Judgment of Testing Results  eeeeeseeeeeeeeseeseseeeeeeseeseeeseeseeoe 20\n8 (Corrosion Character Monitoring on\nReinforcing Steel Bar pep。 29\n8. 1 General Requirements pe 29\n8. 2 Performance Requirements of Instruments 22\n8. 3 Corrosion Dynamic Monitoring Technology on\nReinforcing Steel Bar pp 03\n9 Length Dection of Steel Reinforcement Cage in\nFoundation Pile ps。 925\n9.1 General Requirements pp。 0256\n9.2” Device Requirements es。 26\n9.3 Magnetic Method pe 。 05\n9.4 Test Data Processing pe 06\nAppendix A_ Calibration Method of Reinforced Detector\nwith Electromagnetic Test Method 28\nAppendix 也 Radar Calibration Method pp。 30\nAppendix CConcrete Electrical Resistivity Test 32\n下xplanation of Wording in This Standard .34\nList of Quoted Standards ppp。 35\nAddition: 下xplanation of Provisions pp 37\n9",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 10,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 140,
+      "unique_chars": 79,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "1 总 则\n1.0.1 为规范混凝土中钢筋的检测方法及检测结果评价，保证\n检测工作质量，制定本标准。\n1. 0.2 本标准适用于混凝土中钢筋的保护层厚度、间距、公称\n直径、力学性能、锈蚀性状以及基桩钢筋逢长度的现场检测。\n1.0.3 混凝土中钢筋检测除应符合本标准外，尚应符合国家现\n行有关标准的规定。\n\n了\n",
+      "clean_text": "1 总 则\n1.0.1 为规范混凝土中钢筋的检测方法及检测结果评价,保证\n检测工作质量,制定本标准。\n1. 0.2 本标准适用于混凝土中钢筋的保护层厚度、间距、公称\n直径、力学性能、锈蚀性状以及基桩钢筋逢长度的现场检测。\n1.0.3 混凝土中钢筋检测除应符合本标准外,尚应符合国家现\n行有关标准的规定。\n了",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:1. 0.2 本标准适用于混凝土中钢筋的保护层厚度、间距、公称"
+      ]
+    },
+    {
+      "physical_page": 11,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 524,
+      "unique_chars": 156,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "2 术语和符号\n2.1 术     语\n\n2.1.1 电磁感应法electromagnetic test method\n\n用电磁感应原理检测混凝土中钢筋间距、混凝土保护层厚度\n的方法。\n2.1.2 雷达法 radar test method\n\n通过发射和接收到的毫微秒级电磁波来检测混凝土中钢筋间\n距、混凝土保护层厚度的方法。\n2.1.3 半电池电位法 “half-cell potentials test method\n\n通过检测钢筋表面上某一点的电位，并与铜-硫酸铜参考电\n极的电位作比较，以此来确定钢筋锈蚀性状的方法。\n2.1.4 们测井法”magnetic method\n\n在桩中或桩侧成孔，通过测量井壁及周围介质的磁性参数来\n分析和判断钢筋笼长度的检测方法。\n2.1.5 混凝土电阻率法 concrete electrical resistivity method\n\n通过测量混凝土电阻率来判别混凝土中钢筋是否容易锈蚀的\n2.1.6 直接法 direct method\n\n混凝土吻凿后，直接测量钢筋的间距、直径、力学性能、锈\n蚀性状以及混凝土中钢筋保护层厚度的方法。\n2.1.7 取样称量法 sampling and weighing method\n\n混凝土剔凿后，截取部分钢筋，通过称量钢角重量，得出钢\n筋直径的方法。\n\n2.2 符 号\ncu 一一混凝土保护层厚度检测值;\n2\n",
+      "clean_text": "2 术语和符号\n2.1 术     语\n2.1.1 电磁感应法electromagnetic test method\n用电磁感应原理检测混凝土中钢筋间距、混凝土保护层厚度\n的方法。\n2.1.2 雷达法 radar test method\n通过发射和接收到的毫微秒级电磁波来检测混凝土中钢筋间\n距、混凝土保护层厚度的方法。\n2.1.3 半电池电位法 “half-cell potentials test method\n通过检测钢筋表面上某一点的电位,并与铜-硫酸铜参考电\n极的电位作比较,以此来确定钢筋锈蚀性状的方法。\n2.1.4 们测井法”magnetic method\n在桩中或桩侧成孔,通过测量井壁及周围介质的磁性参数来\n分析和判断钢筋笼长度的检测方法。\n2.1.5 混凝土电阻率法 concrete electrical resistivity method\n通过测量混凝土电阻率来判别混凝土中钢筋是否容易锈蚀的\n2.1.6 直接法 direct method\n混凝土吻凿后,直接测量钢筋的间距、直径、力学性能、锈\n蚀性状以及混凝土中钢筋保护层厚度的方法。\n2.1.7 取样称量法 sampling and weighing method\n混凝土剔凿后,截取部分钢筋,通过称量钢角重量,得出钢\n筋直径的方法。\n2.2 符 号\ncu 一一混凝土保护层厚度检测值;\n2",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 12,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 237,
+      "unique_chars": 85,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "cc一一混凝土保护层厚度修正量;\nc一一第;个测点的混凝土保护层厚度直接法实测值;\nc一一第;个测点的混凝土保护层厚度电磁感应法钢筋探测\n仪融示值;\nc一一探头垫块厚度;\n4一一钢筋直径;\n/一一测点距离孔口深度;\nCi一一钢筋试件实际重量;\ngo一一钢筋单位长度理论重量;\n/ 一一钢筋试件长度;\n 一一钢筋实际重量与理论重量偏差;\n了一一检测环境温度;\nVY一一多度修正后电位值;\n一一温度修正前电位值;\n5一一第;个钢筋间距，\n一一钢筋平均间距;\nww一一钢筋试件重量;\n2一一测点处磁场垂直分量强度值。\n]\n",
+      "clean_text": "cc一一混凝土保护层厚度修正量;\nc一一第;个测点的混凝土保护层厚度直接法实测值;\nc一一第;个测点的混凝土保护层厚度电磁感应法钢筋探测\n仪融示值;\nc一一探头垫块厚度;\n4一一钢筋直径;\n/一一测点距离孔口深度;\nCi一一钢筋试件实际重量;\ngo一一钢筋单位长度理论重量;\n/ 一一钢筋试件长度;\n 一一钢筋实际重量与理论重量偏差;\n了一一检测环境温度;\nVY一一多度修正后电位值;\n一一温度修正前电位值;\n5一一第;个钢筋间距,\n一一钢筋平均间距;\nww一一钢筋试件重量;\n2一一测点处磁场垂直分量强度值。\n]",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 13,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 284,
+      "unique_chars": 126,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "3 基本规定\n\n3.0.1 混凝土中钢筋检测可分为工程质量检测和结构性能检测 。\n3.0.2 检测用仪器设备性能应符合本标准的规定，并应在检定\n或校准有效周期内使用。检测前后宜对仪器设备进行核查。\n3.0.3 ”对混凝土中钢筋检测进行剔羡或取样时应确保结构安全，\n取样后应及时对破损构件进行修复或补强。\n3.0.4 检测前宜收集下列主要资料:\n\n1 工程概况;\n\n2 设计和施工技术资料;\n\n3 检测原因及委托方要求;\n\n4 其他需要收集的资料。\n3.0.5 根据检测目的、项目特点和条件，可按表 3. 0. 5 选择检\n测方法。\n\n表 3.0.5 ”检测方法\n3.0.6 混凝土中钢筋检测宜采用无损检测方法，可结合直接法\n对检测结果进行验证。\n4\n",
+      "clean_text": "3 基本规定\n3.0.1 混凝土中钢筋检测可分为工程质量检测和结构性能检测 。\n3.0.2 检测用仪器设备性能应符合本标准的规定,并应在检定\n或校准有效周期内使用。检测前后宜对仪器设备进行核查。\n3.0.3 ”对混凝土中钢筋检测进行剔羡或取样时应确保结构安全,\n取样后应及时对破损构件进行修复或补强。\n3.0.4 检测前宜收集下列主要资料:\n1 工程概况;\n2 设计和施工技术资料;\n3 检测原因及委托方要求;\n4 其他需要收集的资料。\n3.0.5 根据检测目的、项目特点和条件,可按表 3. 0. 5 选择检\n测方法。\n表 3.0.5 ”检测方法\n3.0.6 混凝土中钢筋检测宜采用无损检测方法,可结合直接法\n对检测结果进行验证。\n4",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 14,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 544,
+      "unique_chars": 150,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "4 混凝土保护层厚度和钢筋间距检测\n4.1 一般规定\n4.1.1 本和章所规定检测方法不适用于含有铁磁性物质的混凝土\n检测 ，当含有铁磁性物质时，可采用直接法进行检测 。\n4.1.2 检测面选择应便于仪器操作并应避开金属预埋件，检测\n面应清洁平整。\n4.1.3 进行混凝土保护层厚度检测时，检测部位应无饰面层，\n有饰面层时应清除，当进行钢筋间距检测时，检测部位宜选择无\n饰面层或饰面层影响较小的部位。\n4.1.4 混凝土保护层检测位置宜选择保护层要求较高的部位。\n4.1.5 检测所进行的钻孔、剔茧等不得损坏钢筋。混凝土保护\n层厚度的直接量测精度不应低于 0. 1mm。钢和钥间距的直接量测\n精度不应低于 1mm。\n4.2 抽样规定\n4.2.1 对混凝土结构进行工程质量检测时，混凝土保护层厚度\n检测抽样应符合现行国家标准《混凝土结构工程施工质量验收规\n范》GB 50204 的规定。\n4.2.2 对混凝土结构进行结构性能检测时，混凝土保护层厚度\n及钢筋间距的抽样可按现行国家标准《建筑结构检测技术标准》\nGB/工 50344 或《混族土结构现场检测技术标准》GB/T 50784\n的有关规定进行。当委托方有明确要求时，应按相关要求确定。\n4.3 仪器性能要求\n4.3.1 用于混凝土保护层厚度检测的仪器，当混凝土保护层厚\n度为 10mm ~ 50mm 时，保护层厚度检测的允许偏差应为\n",
+      "clean_text": "4 混凝土保护层厚度和钢筋间距检测\n4.1 一般规定\n4.1.1 本和章所规定检测方法不适用于含有铁磁性物质的混凝土\n检测 ,当含有铁磁性物质时,可采用直接法进行检测 。\n4.1.2 检测面选择应便于仪器操作并应避开金属预埋件,检测\n面应清洁平整。\n4.1.3 进行混凝土保护层厚度检测时,检测部位应无饰面层,\n有饰面层时应清除,当进行钢筋间距检测时,检测部位宜选择无\n饰面层或饰面层影响较小的部位。\n4.1.4 混凝土保护层检测位置宜选择保护层要求较高的部位。\n4.1.5 检测所进行的钻孔、剔茧等不得损坏钢筋。混凝土保护\n层厚度的直接量测精度不应低于 0. 1mm。钢和钥间距的直接量测\n精度不应低于 1mm。\n4.2 抽样规定\n4.2.1 对混凝土结构进行工程质量检测时,混凝土保护层厚度\n检测抽样应符合现行国家标准《混凝土结构工程施工质量验收规\n范》GB 50204 的规定。\n4.2.2 对混凝土结构进行结构性能检测时,混凝土保护层厚度\n及钢筋间距的抽样可按现行国家标准《建筑结构检测技术标准》\nGB/工 50344 或《混族土结构现场检测技术标准》GB/T 50784\n的有关规定进行。当委托方有明确要求时,应按相关要求确定。\n4.3 仪器性能要求\n4.3.1 用于混凝土保护层厚度检测的仪器,当混凝土保护层厚\n度为 10mm ~ 50mm 时,保护层厚度检测的允许偏差应为",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 15,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 630,
+      "unique_chars": 202,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "士lmm; 当混凝土保护层厚度大于 50mm 时，保护层厚度检测\n允许偏差应为士2mm。\n\n4.3.2 用于钢筋间距检测的仪器，当混凝土保护层厚度为\n10mm~50mm 时，钢筋间距的检测允许偏差应为士2mm。\n\n4.3.3 电磁感应法钢筋探测仪的校准应按本标准附录 A 的规定\n进行，雷达仪的校准应按本标准附录 B 的规定进行。仪硕的校\n准有效期可为1年，发生下列情况之一时，应对仪器进行校准:\n\n1 新仪右启用前;\n\n2 检测数据异帝，无法进行调整 ;\n\n3 ”经过维修或更换主要零配件。\n\n4.4 电磁感应法\n4.4.1 电磁感应法钢筋探测仪可用于检测混凝土构件中混凝土\n保护层厚度和钢筋的间距 。\n4.4.2 检测前，应进行下列准备工作:\n\n1 根据设计资料了解钢筋的直径和间距 。\n\n2 根据检测目的确定检测部位，检测部位应避开钢筋接头、\n绑丝及金属预埋件。检测部位的钢筋间距应符合电磁感应法钢筋\n探测仪的检测要求。\n\n3 根据所检钢筋的布置状况，确定垂直于所检钢筋轴线方\n向为探测方向，检测部位应平整光洁。\n\n4 应对仪器进行预热和调零，调零时探头应远离金属物体。\n4.4.3 检测前应进行预扫描，电磁感应法钢筋探测仪的探头在\n检测面上洛探测方向移动，直到仪器保护层厚度示值最小，此时\n探头中心线与钢筋轴线应重合，在相应位置做好标记，并初步了\n解钢筋埋设深度。重复上述步又将相邻的其他钢筋位置逐一\n标出。\n\n4.4.4 钢筋混凝土保护层厚度的检测应按下列步骤进行:\n\n1 应根据预扫描结果设定仪需量程范围，根据原位实测结\n果或设计资料设定仪器的钢筋直径参数。沿被测钢筋轴线选择相\n0\n",
+      "clean_text": "士lmm; 当混凝土保护层厚度大于 50mm 时,保护层厚度检测\n允许偏差应为士2mm。\n4.3.2 用于钢筋间距检测的仪器,当混凝土保护层厚度为\n10mm~50mm 时,钢筋间距的检测允许偏差应为士2mm。\n4.3.3 电磁感应法钢筋探测仪的校准应按本标准附录 A 的规定\n进行,雷达仪的校准应按本标准附录 B 的规定进行。仪硕的校\n准有效期可为1年,发生下列情况之一时,应对仪器进行校准:\n1 新仪右启用前;\n2 检测数据异帝,无法进行调整 ;\n3 ”经过维修或更换主要零配件。\n4.4 电磁感应法\n4.4.1 电磁感应法钢筋探测仪可用于检测混凝土构件中混凝土\n保护层厚度和钢筋的间距 。\n4.4.2 检测前,应进行下列准备工作:\n1 根据设计资料了解钢筋的直径和间距 。\n2 根据检测目的确定检测部位,检测部位应避开钢筋接头、\n绑丝及金属预埋件。检测部位的钢筋间距应符合电磁感应法钢筋\n探测仪的检测要求。\n3 根据所检钢筋的布置状况,确定垂直于所检钢筋轴线方\n向为探测方向,检测部位应平整光洁。\n4 应对仪器进行预热和调零,调零时探头应远离金属物体。\n4.4.3 检测前应进行预扫描,电磁感应法钢筋探测仪的探头在\n检测面上洛探测方向移动,直到仪器保护层厚度示值最小,此时\n探头中心线与钢筋轴线应重合,在相应位置做好标记,并初步了\n解钢筋埋设深度。重复上述步又将相邻的其他钢筋位置逐一\n标出。\n4.4.4 钢筋混凝土保护层厚度的检测应按下列步骤进行:\n1 应根据预扫描结果设定仪需量程范围,根据原位实测结\n果或设计资料设定仪器的钢筋直径参数。沿被测钢筋轴线选择相\n0",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 16,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 656,
+      "unique_chars": 203,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "邻钢筋影响较小的位置，在预扫描的基础上进行扫描探测 ，确定\n钢筋的准确位置，将探头放在与钢筋轴线重合的检测面上读取保\n护层厚度检测值。\n\n2 应对同一根钢筋同一处检测 2 次，读取的 2 个保护层厚\n度值相差不大于 lmm 时，取二次检测数据的平均值为保护层厚\n度值，精确至 lmm; 相差大于 lmm 时，该次检测数据无效，并\n应查明原因，在该处重新进行 2 次检测 ，仍不符合规定时，应该\n更换电磁感应法钢筋探测仪进行检测或采用直接法进行检测 。\n\n3 当实际保护层厚度值小于仪器最小示值时，应采用在探\n头下附加垫块的方法进行检测。垫块对仪器检测结果不应产生干\n扰，表面应光滑平整，其各方向厚度值偏差不应大于 0. 1mm。\n垫块应与探头紧密接触，不得有间隙。所加垫块厚度在计算保护\n层厚度时应了予扣除。\n\n4.4.5 钢筋间距的检测应按下列步骤进行;\n\n1 根据预扫描的结果，设定仪器量程范围，在预扫描的基\n础上进行扫描，确定钢筋的准确位置;\n\n2 检测钢筋间距时，应将检测范围内的设计间距相同的连\n续相邻钢筋逐一标出，并应逐个量测钢筋的间距。当同一构件检\n测的钢筋数量较多时，应对钢筋间距进行连续量测 ，且不宜少于\n6 个。\n\n4.4.6 遇到下列情况之一时，应采用直接法进行验证\n\n1 认为相邻钢筋对检测结果有影响;\n\n2 钢筋公称直径未知或有异议;\n\n3 钢筋实际根数、位置与设计有较大偏差;\n\n4 钢筋以及混凝土材质与校准试件有显著差异。\n\n4.4.7 当采用直接法验证时，应选取不少于 30%%的已测钢筋，\n且不应少于7 根，当实际检测数量小于 7 根时应全部抽取。\n4.5 雷 达 法\n4.S.1 雷达法宜用于结构或构件中钢筋间距和位置的大面积扫\n7\n",
+      "clean_text": "邻钢筋影响较小的位置,在预扫描的基础上进行扫描探测 ,确定\n钢筋的准确位置,将探头放在与钢筋轴线重合的检测面上读取保\n护层厚度检测值。\n2 应对同一根钢筋同一处检测 2 次,读取的 2 个保护层厚\n度值相差不大于 lmm 时,取二次检测数据的平均值为保护层厚\n度值,精确至 lmm; 相差大于 lmm 时,该次检测数据无效,并\n应查明原因,在该处重新进行 2 次检测 ,仍不符合规定时,应该\n更换电磁感应法钢筋探测仪进行检测或采用直接法进行检测 。\n3 当实际保护层厚度值小于仪器最小示值时,应采用在探\n头下附加垫块的方法进行检测。垫块对仪器检测结果不应产生干\n扰,表面应光滑平整,其各方向厚度值偏差不应大于 0. 1mm。\n垫块应与探头紧密接触,不得有间隙。所加垫块厚度在计算保护\n层厚度时应了予扣除。\n4.4.5 钢筋间距的检测应按下列步骤进行;\n1 根据预扫描的结果,设定仪器量程范围,在预扫描的基\n础上进行扫描,确定钢筋的准确位置;\n2 检测钢筋间距时,应将检测范围内的设计间距相同的连\n续相邻钢筋逐一标出,并应逐个量测钢筋的间距。当同一构件检\n测的钢筋数量较多时,应对钢筋间距进行连续量测 ,且不宜少于\n6 个。\n4.4.6 遇到下列情况之一时,应采用直接法进行验证\n1 认为相邻钢筋对检测结果有影响;\n2 钢筋公称直径未知或有异议;\n3 钢筋实际根数、位置与设计有较大偏差;\n4 钢筋以及混凝土材质与校准试件有显著差异。\n4.4.7 当采用直接法验证时,应选取不少于 30%%的已测钢筋,\n且不应少于7 根,当实际检测数量小于 7 根时应全部抽取。\n4.5 雷 达 法\n4.S.1 雷达法宜用于结构或构件中钢筋间距和位置的大面积扫\n7",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 17,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 608,
+      "unique_chars": 221,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "措检测以及多层钢筋的扫描检测，当检测精度符合本标准 4.3. 1\n条的规定时，也可用于混凝土保护层厚度检测。\n4.S.2 钢筋检测应按下列步骤进行:\n\n1 根据检测构件的钢筋位置选定合适的天线中心频率。天\n线中心频率的选定应在满足探测深度的前提下 ，使用较高分辨率\n天线的雷达仪。\n\n2 根据检测构件中钢筋的排列方向，雷达仪探头或天线汽\n垂直于选定的被测钢筋轴线方向扫描采集数据。场地允许的情况\n下，宣使用天线阵雷达进行网格状扫描。\n\n3 根据钢筋的反射回波在波幅及波形上的变化形成网像，\n来确定钢筋间距、位置和混凝土保护层厚度检测值，并可对被检\n测区域的钢筋进行三维立体显示。\n\n4.5.3 遇到下列情况之一时，宜采用直接法验证:\n\n1 认为相邻钢筋对检测结果有影响;\n\n2 无设计图纸时，需要确定钢筋根数和位置;\n\n3 ”当有设计图纸时，钢筋检测数量与设计不符或钢筋间距\n检测值超过相关标准允许的偶差;\n\n4 混凝土未达到表面风干状态;\n\ns 饰面层电磁性能与混凝土有较大差异。\n\n4.5.4 当采用直接法验证时，应选取不少于 30%%的已测钢筋且\n不应少于7 根，当实际检测数量不到 7 根时应全部抽取。\n\n4.6 直 接 法\n4.6.1 混凝土保护层厚度检测应按下列步又进行:\n\n1 采用无损检测方法确定被测钢筋位置;\n\n2 采用空心钻头钻孔或剔羡去除钢筋外层混凝土直至被测\n钢筋直径方向完全暴露，上且沿钢筋长度方向不宜小于 2 售钢筋\n直径 ;\n\n3 采用游标卡尺测量钢筋外轮廓至混凝土表面最小距离。\n4.6.2 钢筋间距的检测应按下列步又进行:\n\n6\n",
+      "clean_text": "措检测以及多层钢筋的扫描检测,当检测精度符合本标准 4.3. 1\n条的规定时,也可用于混凝土保护层厚度检测。\n4.S.2 钢筋检测应按下列步骤进行:\n1 根据检测构件的钢筋位置选定合适的天线中心频率。天\n线中心频率的选定应在满足探测深度的前提下 ,使用较高分辨率\n天线的雷达仪。\n2 根据检测构件中钢筋的排列方向,雷达仪探头或天线汽\n垂直于选定的被测钢筋轴线方向扫描采集数据。场地允许的情况\n下,宣使用天线阵雷达进行网格状扫描。\n3 根据钢筋的反射回波在波幅及波形上的变化形成网像,\n来确定钢筋间距、位置和混凝土保护层厚度检测值,并可对被检\n测区域的钢筋进行三维立体显示。\n4.5.3 遇到下列情况之一时,宜采用直接法验证:\n1 认为相邻钢筋对检测结果有影响;\n2 无设计图纸时,需要确定钢筋根数和位置;\n3 ”当有设计图纸时,钢筋检测数量与设计不符或钢筋间距\n检测值超过相关标准允许的偶差;\n4 混凝土未达到表面风干状态;\ns 饰面层电磁性能与混凝土有较大差异。\n4.5.4 当采用直接法验证时,应选取不少于 30%%的已测钢筋且\n不应少于7 根,当实际检测数量不到 7 根时应全部抽取。\n4.6 直 接 法\n4.6.1 混凝土保护层厚度检测应按下列步又进行:\n1 采用无损检测方法确定被测钢筋位置;\n2 采用空心钻头钻孔或剔羡去除钢筋外层混凝土直至被测\n钢筋直径方向完全暴露,上且沿钢筋长度方向不宜小于 2 售钢筋\n直径 ;\n3 采用游标卡尺测量钢筋外轮廓至混凝土表面最小距离。\n4.6.2 钢筋间距的检测应按下列步又进行:\n6",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 18,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 542,
+      "unique_chars": 153,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "1 在竺直于被测钢筋长度方向上对混凝土进行连续剔凿，\n直至钢筋直径方向完全暴露，暴露的连续分布且设计间距相同钢\n筋不宜少于6 根，当钢筋数量少于 6 根时，应全部易羡。\n\n2 采用钢卷太逐个量测钢筋的间距。\n\n4.7 检测数据处理及结果评定\n4.7.1 当采用直接法验证混凝土保护层厚度时，应先按下式计\n算混凝土保护层厚度的修正量:\n> (c 一cD)\ncu 一 一               (4.7.1)\n式中: c一一混凝土保护层厚度修正量 (mm) ，精确至 0. 1Immi\nc一一第:个测点的混凝土保护层厚度直接法实测值\n(mm)，精确至 0. 1mm;\n一一第:个测点的混凝土保护层厚度电磁感应法钢筋探\n测仪器示值 mm) ，精确至 1mnm;\n7一一钻孔、别间验证实测点数。\n4.7.2 混凝土保护层厚度测点检测值应按下式计算\n式中: 一一混凝土保护层厚度检测值 (mm) ，精确至 lmnmi\n和 、 2一一第1、2 次混凝土保护层厚度电磁感应法钢筋探测\n仪器示值 (mm) ，精确至 1mm;\nc一一混凝土保护层厚度修正量 (mm);， 当没有进行钻\n孔剔辫验证时，取 0;\nc 一一探头垫块厚度 (mm)，精确至 0. 1mm; 无热块时\n取 0。\n4.7.3 检测钢筋间距时，可根据实际需要采用绘图方式给出相\n邻钢筋间距，当同一构件检测钢筋为连续 6 个间距时，也可给出\n被测钢筋的最大间距、最小间距和平均间距，钢筋平均间距按下\n9\n",
+      "clean_text": "1 在竺直于被测钢筋长度方向上对混凝土进行连续剔凿,\n直至钢筋直径方向完全暴露,暴露的连续分布且设计间距相同钢\n筋不宜少于6 根,当钢筋数量少于 6 根时,应全部易羡。\n2 采用钢卷太逐个量测钢筋的间距。\n4.7 检测数据处理及结果评定\n4.7.1 当采用直接法验证混凝土保护层厚度时,应先按下式计\n算混凝土保护层厚度的修正量:\n> (c 一cD)\ncu 一 一               (4.7.1)\n式中: c一一混凝土保护层厚度修正量 (mm) ,精确至 0. 1Immi\nc一一第:个测点的混凝土保护层厚度直接法实测值\n(mm),精确至 0. 1mm;\n一一第:个测点的混凝土保护层厚度电磁感应法钢筋探\n测仪器示值 mm) ,精确至 1mnm;\n7一一钻孔、别间验证实测点数。\n4.7.2 混凝土保护层厚度测点检测值应按下式计算\n式中: 一一混凝土保护层厚度检测值 (mm) ,精确至 lmnmi\n和 、 2一一第1、2 次混凝土保护层厚度电磁感应法钢筋探测\n仪器示值 (mm) ,精确至 1mm;\nc一一混凝土保护层厚度修正量 (mm);, 当没有进行钻\n孔剔辫验证时,取 0;\nc 一一探头垫块厚度 (mm),精确至 0. 1mm; 无热块时\n取 0。\n4.7.3 检测钢筋间距时,可根据实际需要采用绘图方式给出相\n邻钢筋间距,当同一构件检测钢筋为连续 6 个间距时,也可给出\n被测钢筋的最大间距、最小间距和平均间距,钢筋平均间距按下\n9",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 19,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 219,
+      "unique_chars": 93,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "式计算:\n\nsu 一 本                   (4.7.3)\n式中: wm一一钢筋平均间距，精确至 1mmi\n\n5一第;个钢筋间距，精确至 1mm。\n4.7.4 工程质量检测时，混凝土保护层厚度的评定应符合设计\n及现行国家标准《混凝土结构工程施工质量验收规范》GB\n50204 的有关规定。\n4.7.5 对混凝土结构进行结构性能检测时，混凝土保护层厚度、\n钢筋间距的结果评定应符合现行国家标准《建筑结构检测技术标\n准》GB/T 50344 或《混凝土结构现场检测技术标准》GB/工\n50784 的规定。\n10\n",
+      "clean_text": "式计算:\nsu 一 本                   (4.7.3)\n式中: wm一一钢筋平均间距,精确至 1mmi\n5一第;个钢筋间距,精确至 1mm。\n4.7.4 工程质量检测时,混凝土保护层厚度的评定应符合设计\n及现行国家标准《混凝土结构工程施工质量验收规范》GB\n50204 的有关规定。\n4.7.5 对混凝土结构进行结构性能检测时,混凝土保护层厚度、\n钢筋间距的结果评定应符合现行国家标准《建筑结构检测技术标\n准》GB/T 50344 或《混凝土结构现场检测技术标准》GB/工\n50784 的规定。\n10",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 20,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 401,
+      "unique_chars": 127,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "ss 钢筋公称直径检测\nsS.1 一般规定\nS.1.1 钢筋公称直径的检测可采用直接法或取样称量法。\nS$.1.2 当出现下列情况之一时，应采用取样称量法进行检测\n1 仲裁性检测 ;\n2 对钢筋直径有争议;\n3 缺失钢筋资料;\n4 委托方有要求。\nsS.1.3 钢筋公称直径检测前应确定钢筋位置。\ns.2 抽样规定\nS$.2.1 当采用直接法检测钢筋公称直径时，钢筋抽样可按下列\n规定进行，\n1 单位工程建筑面积不大于 2000m 同牌号同规格的钢筋应\n作为一个检测批;\n2 工程质量检测时，每个检测批同牌号同规格的钢筋各抽\n检不应少于 1 根;\n3 结构性能检测时，每个检测批同牌号同规格的钢筋各抽\n检不应少于2 根，当图纸缺失时，选取钢筋应具有代表性。\nS.2.2 当采用取样称量法检测钢筋直径时，抽样应符合本标准\n第 6. 2 节的规定。\nS$.3 取样称量法\nS.3.1 采用取样称量法检测钢筋公称直径时，应符合下列规定;\n1 应沿钢筋走向凿开混凝土保护层;\n2 截取长度不宜小于 500mm;\n71\n",
+      "clean_text": "ss 钢筋公称直径检测\nsS.1 一般规定\nS.1.1 钢筋公称直径的检测可采用直接法或取样称量法。\nS$.1.2 当出现下列情况之一时,应采用取样称量法进行检测\n1 仲裁性检测 ;\n2 对钢筋直径有争议;\n3 缺失钢筋资料;\n4 委托方有要求。\nsS.1.3 钢筋公称直径检测前应确定钢筋位置。\ns.2 抽样规定\nS$.2.1 当采用直接法检测钢筋公称直径时,钢筋抽样可按下列\n规定进行,\n1 单位工程建筑面积不大于 2000m 同牌号同规格的钢筋应\n作为一个检测批;\n2 工程质量检测时,每个检测批同牌号同规格的钢筋各抽\n检不应少于 1 根;\n3 结构性能检测时,每个检测批同牌号同规格的钢筋各抽\n检不应少于2 根,当图纸缺失时,选取钢筋应具有代表性。\nS.2.2 当采用取样称量法检测钢筋直径时,抽样应符合本标准\n第 6. 2 节的规定。\nS$.3 取样称量法\nS.3.1 采用取样称量法检测钢筋公称直径时,应符合下列规定;\n1 应沿钢筋走向凿开混凝土保护层;\n2 截取长度不宜小于 500mm;\n71",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 21,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 423,
+      "unique_chars": 122,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "3 应清除钢筋表面的混凝土,用 12%%盐酸溶液进行酸洗，\n经清水漂净后，用石灰水中和，再以清水神洗干净;\n4 应调直钢筋，并对端部进行打麻平整，测量钢筋长度，\n精确至 1mmi\ns$ 钢筋表面上晾干后，应采用天平称重，精确至 lg。\ns$.3.2 钢筋直径应按下式进行计算 :\n4 一12.74 /了               (5. 3. 2)\n式中:，c一一钢筋直径 mm) ，精确至 0. Imm;\n一一钢筋试件重量 〈g) ，精确至 0. 1g;\n/一一钢筋试件长度 mm) ，精确至 1mm。\ns.3.3 钢筋实际重量与理论重量的偏差应按下式计算 :\n疡一包玫一可           (5. 3. 3)\n吕0\n式中: 一一钢筋实际重量与理论重量偏差 〈% );\nG 一一钢筋试件实际重量 〈(g) ，精确至 0. 1g;\n/ 一-一钢筋试件长度 (mm) ，精确至 1mm。\ns.3.4 钢筋实际重量与理论重量的允许偏差应符合表 5. 3. 4 的\n规定。\n表5.3.4 钢筋实际重量与理论重量的允许偏差\n国       、    、 -| 带肋钢筋实际重量   光圆钢筋实际重量\n(mmy)          (g/mm)\n(%)     (听)\n一\n一\n十6，一8       十6，一8\n了2\n",
+      "clean_text": "3 应清除钢筋表面的混凝土,用 12%%盐酸溶液进行酸洗,\n经清水漂净后,用石灰水中和,再以清水神洗干净;\n4 应调直钢筋,并对端部进行打麻平整,测量钢筋长度,\n精确至 1mmi\ns$ 钢筋表面上晾干后,应采用天平称重,精确至 lg。\ns$.3.2 钢筋直径应按下式进行计算 :\n4 一12.74 /了               (5. 3. 2)\n式中:,c一一钢筋直径 mm) ,精确至 0. Imm;\n一一钢筋试件重量 〈g) ,精确至 0. 1g;\n/一一钢筋试件长度 mm) ,精确至 1mm。\ns.3.3 钢筋实际重量与理论重量的偏差应按下式计算 :\n疡一包玫一可           (5. 3. 3)\n吕0\n式中: 一一钢筋实际重量与理论重量偏差 〈% );\nG 一一钢筋试件实际重量 〈(g) ,精确至 0. 1g;\n/ 一-一钢筋试件长度 (mm) ,精确至 1mm。\ns.3.4 钢筋实际重量与理论重量的允许偏差应符合表 5. 3. 4 的\n规定。\n表5.3.4 钢筋实际重量与理论重量的允许偏差\n国       、    、 -| 带肋钢筋实际重量   光圆钢筋实际重量\n(mmy)          (g/mm)\n(%)     (听)\n一\n一\n十6,一8       十6,一8\n了2",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 22,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 312,
+      "unique_chars": 119,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "带肋钢筋实际重量 | 光圆钢筋实际重量\n\n公称直径     六长度理论重量\n\n全称旧1   年位长度理论重时 | 与理论重量的偏差 与理论重量的偏差\n\n(mmy)      (g/mm)\n\n(0 )        (0 )\n十4，一6\n十4，一6\n十3，一5\nsS.4 直 接 法\n\nS$.4.1 本方法宜用于光圆钢筋和带肋钢筋。对于环氧涂层钢筋\n应清除环氧涂层。\nS. 4. 2   直接法检测混凝土中钢筋直径应符合下列规定:\n\n1 应史除混凝土保护层，露出钢筋，并将钢筋表面的残留\n混凝土清除干净 ;\n\n2 应用游标卡尺测量钢筋直径，测量精确到 0. Imm;\n\n3 同一部位应重复测量 3次,将 3 次测量结果的算术平均\n值作为该测点钢筋直径检测值。\nS.4.3 钢筋直径的测量应符合下列规定:\n\n1 对光圆钢筋，应测量不同方向的直径;\n\n2 对带肋钢筋，宜测量钢筋内径。\n\n13\n",
+      "clean_text": "带肋钢筋实际重量 | 光圆钢筋实际重量\n公称直径     六长度理论重量\n全称旧1   年位长度理论重时 | 与理论重量的偏差 与理论重量的偏差\n(mmy)      (g/mm)\n(0 )        (0 )\n十4,一6\n十4,一6\n十3,一5\nsS.4 直 接 法\nS$.4.1 本方法宜用于光圆钢筋和带肋钢筋。对于环氧涂层钢筋\n应清除环氧涂层。\nS. 4. 2   直接法检测混凝土中钢筋直径应符合下列规定:\n1 应史除混凝土保护层,露出钢筋,并将钢筋表面的残留\n混凝土清除干净 ;\n2 应用游标卡尺测量钢筋直径,测量精确到 0. Imm;\n3 同一部位应重复测量 3次,将 3 次测量结果的算术平均\n值作为该测点钢筋直径检测值。\nS.4.3 钢筋直径的测量应符合下列规定:\n1 对光圆钢筋,应测量不同方向的直径;\n2 对带肋钢筋,宜测量钢筋内径。\n13",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 23,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 218,
+      "unique_chars": 81,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "5$.5 检测结果评定\n\nS$.5.1 采用直接法检测时，光圆钢筋直径应符合现行国家标准\n《钢筋混凝土用钢 第 1 部分: 热轧光圆钢筋》GB 1499. 1 的规\n定; 带肋钢角内径允许偏差应符合现行国家标准《钢筋混凝土用\n钢 第2部分; 热轧带肋钢筋》GB 1499. 2 的规定，并应根据内\n径推定带肋钢筋的公称直径。\n\ns.S$.2 钢筋直径检测结果评定宜符合现行国家标准《建筑结构\n检测技术标准》GB/T 50344 和《混凝土结构现场检测技术标\n准》GB/T 50784 的规定。\n\n14\n",
+      "clean_text": "5$.5 检测结果评定\nS$.5.1 采用直接法检测时,光圆钢筋直径应符合现行国家标准\n《钢筋混凝土用钢 第 1 部分: 热轧光圆钢筋》GB 1499. 1 的规\n定; 带肋钢角内径允许偏差应符合现行国家标准《钢筋混凝土用\n钢 第2部分; 热轧带肋钢筋》GB 1499. 2 的规定,并应根据内\n径推定带肋钢筋的公称直径。\ns.S$.2 钢筋直径检测结果评定宜符合现行国家标准《建筑结构\n检测技术标准》GB/T 50344 和《混凝土结构现场检测技术标\n准》GB/T 50784 的规定。\n14",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 24,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 475,
+      "unique_chars": 156,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "6 钢筋力学性能检测\n6.1 一般规定\n6.1.1 当存在下列情况之一时，应进行钢筋力学性能检测 ;\n\n1 缺乏钢筋进场抽检试验报告;\n\n2 缺乏相关设计资料;\n\n3 对钢筋力学性能存在怀疑时。\n\n6.1.2 泥凝土中钢筋的力学性能应采用直接截取钢筋进行检测，\n检测项目应符合现行国家标准《钢筋混凝土用钢 第1部分，热\n轧光圆钢筋》GB 1499. 1 和《钢筋混凝土用钢 第 2 部分，热轧\n带肋钢筋》GB 1499. 2 的规定。\n6.1.3 截取钢筋前后，应对截取钢筋的构件采取防护和修复\n措施。\n\n6.2 抽样规定\n6.2.1 对构件内钢筋进行截取时，应符合下列规定;\n\n1 应选择受力较小的构件进行随机抽样，并应在抽样构件\n中受力较小的部位截取钢筋;\n\n2 每个染、柱构件上截取 1 根钢筋，墙、板构件每个受力\n方向截取 1 根钢筋;\n\n3 所选择的钢筋应表面完好，无明显锈蚀现象;\n\n4 钢筋的截断宜采用机械切割方式;\n\ns 截取的钢筋试件长度应符合钢筋力学性能试验的规定。\n0.2.2 工程质量检测时，钢筋的抽样数量应符合下列规定;\n\n1 当有钢筋材料进场记录时，根据钢筋材料进场记录确定\n检测批，当钢筋材料进场记录缺失时，应符合本标准第 6. 2. 3 条\n第 1 款的规定。\n\n15\n",
+      "clean_text": "6 钢筋力学性能检测\n6.1 一般规定\n6.1.1 当存在下列情况之一时,应进行钢筋力学性能检测 ;\n1 缺乏钢筋进场抽检试验报告;\n2 缺乏相关设计资料;\n3 对钢筋力学性能存在怀疑时。\n6.1.2 泥凝土中钢筋的力学性能应采用直接截取钢筋进行检测,\n检测项目应符合现行国家标准《钢筋混凝土用钢 第1部分,热\n轧光圆钢筋》GB 1499. 1 和《钢筋混凝土用钢 第 2 部分,热轧\n带肋钢筋》GB 1499. 2 的规定。\n6.1.3 截取钢筋前后,应对截取钢筋的构件采取防护和修复\n措施。\n6.2 抽样规定\n6.2.1 对构件内钢筋进行截取时,应符合下列规定;\n1 应选择受力较小的构件进行随机抽样,并应在抽样构件\n中受力较小的部位截取钢筋;\n2 每个染、柱构件上截取 1 根钢筋,墙、板构件每个受力\n方向截取 1 根钢筋;\n3 所选择的钢筋应表面完好,无明显锈蚀现象;\n4 钢筋的截断宜采用机械切割方式;\ns 截取的钢筋试件长度应符合钢筋力学性能试验的规定。\n0.2.2 工程质量检测时,钢筋的抽样数量应符合下列规定;\n1 当有钢筋材料进场记录时,根据钢筋材料进场记录确定\n检测批,当钢筋材料进场记录缺失时,应符合本标准第 6. 2. 3 条\n第 1 款的规定。\n15",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 25,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 667,
+      "unique_chars": 179,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "2 在一个检测批内，仅对有疑问的钢筋进行取样，相同牌\n号和规格的钢筋截取钢筋试件不应少于 2 根。\n6. 2.3 结构性能评价时，钢筋的抽样数量应符合下列规定:\n\n1 单位工程建筑面积不大于 3000m2 的钢筋应作为一个检\n测批;\n\n2 在一个检测批中，随机抽取同一种牌号和规格的钢筋，\n截取钢筋试件数量不应少于 2 根。\n\n6.2.4 评估损伤钢筋的力学性能时，应根据不同受损程度确定取\n样范围和数量。每类受损程度截取的钢筋试件数量不应少于2 根。\n6.3 检测结果评定\n6.3.1 色筋力学性能试验应符合现行国家标准《金属材料 “拉\n\n伸试验“弟1 部分: 室温试验方法》GB/T 228. 1 的规定。\n6.3.2 民蚀钢筋应按本标准第 5. 3 节取样称量法确定其损伤后\n钢筋的公栎直径 。\n\n6.3.3 工程质量 检测时，钢筋合格判定标准应按现行国家标\n准《钢筋混凝土用钢 ”第1部分: 热轧光圆钢筋》GB 1499. 1 和\n《钢筋混凝土用钢 “第 2 部分: 热轧带肋钢筋》GB 1499. 2 等的\n规定执行。\n\n6.3.4 结构性能评价时，各批受检钢筋力学性能评定值应近现\n行国家标准《混凝土结构现场检测技术标准》GB/工 50784 有关\n规定进行确定。当检测值离散程度超过其规定范围时，宜补充检\n测;，当不具备补充检测条件时，应以最小检测值作为该批钢筋力\n学性能检测值。\n\n6.3.5 “对损伤钢筋的力学性能评定，应取最低检测值作为该类\n损伤钢筋力学性能评定值。\n\n6.3.6 钢筋牌号可根据检测结果以及其他辅助试验，并根据现\n行国家标准《钢筋混凝土用钢 第 1 部分: 热轧光圆钢筋》GB\n1499. 1 和《钢筋混凝土用钢 第2 部分: 热轧带肋钢筋》GB\n1499. 2 等进行推定。\n\n16\n",
+      "clean_text": "2 在一个检测批内,仅对有疑问的钢筋进行取样,相同牌\n号和规格的钢筋截取钢筋试件不应少于 2 根。\n6. 2.3 结构性能评价时,钢筋的抽样数量应符合下列规定:\n1 单位工程建筑面积不大于 3000m2 的钢筋应作为一个检\n测批;\n2 在一个检测批中,随机抽取同一种牌号和规格的钢筋,\n截取钢筋试件数量不应少于 2 根。\n6.2.4 评估损伤钢筋的力学性能时,应根据不同受损程度确定取\n样范围和数量。每类受损程度截取的钢筋试件数量不应少于2 根。\n6.3 检测结果评定\n6.3.1 色筋力学性能试验应符合现行国家标准《金属材料 “拉\n伸试验“弟1 部分: 室温试验方法》GB/T 228. 1 的规定。\n6.3.2 民蚀钢筋应按本标准第 5. 3 节取样称量法确定其损伤后\n钢筋的公栎直径 。\n6.3.3 工程质量 检测时,钢筋合格判定标准应按现行国家标\n准《钢筋混凝土用钢 ”第1部分: 热轧光圆钢筋》GB 1499. 1 和\n《钢筋混凝土用钢 “第 2 部分: 热轧带肋钢筋》GB 1499. 2 等的\n规定执行。\n6.3.4 结构性能评价时,各批受检钢筋力学性能评定值应近现\n行国家标准《混凝土结构现场检测技术标准》GB/工 50784 有关\n规定进行确定。当检测值离散程度超过其规定范围时,宜补充检\n测;,当不具备补充检测条件时,应以最小检测值作为该批钢筋力\n学性能检测值。\n6.3.5 “对损伤钢筋的力学性能评定,应取最低检测值作为该类\n损伤钢筋力学性能评定值。\n6.3.6 钢筋牌号可根据检测结果以及其他辅助试验,并根据现\n行国家标准《钢筋混凝土用钢 第 1 部分: 热轧光圆钢筋》GB\n1499. 1 和《钢筋混凝土用钢 第2 部分: 热轧带肋钢筋》GB\n1499. 2 等进行推定。\n16",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:6. 2.3 结构性能评价时,钢筋的抽样数量应符合下列规定:"
+      ]
+    },
+    {
+      "physical_page": 26,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 556,
+      "unique_chars": 204,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "7 钢筋锈蚀性状检测\n7.1 一般规定\n\n7.1.1 本章规定的半电池电位法用于评估混凝土结构及构件中\n钢筋的锈蚀性状，不适用于带涂层的钢筋以及混凝土已饱水和接\n近饱水的构件中钢筋检测。\n7.1.2 钢筋的实际锈蚀状况宜采用直接法进行验证。\n7.1.3 当需要对混凝土中钢筋进行耐久性评估时，可检测混凝\n土的电阻率，并应结合半电池电位法检测结果进行综合评估。混\n凝土电阻率检测方法应符合本标准附录 C 的规定。\n\n7.2 仪器性能要求及维护\n7.2.1 钢筋锈蚀性状检测应采用半电池电位法钢筋锈蚀检测仪\n和电磁感应法钢筋探测仪等设备。电磁感应法钢筋探测仪的技术\n要求应符合本标准第 4. 3 节的规定。\n\n1 半电凶电位法钢筋任蚀检测仪应由铜-硫酸铜半电池 (图\n7.2.1)、电不计和导线构成。\n\n2 饱和硫酸铜溶液应采用分析纯硫酸铜试剂晶体溶解于蒸\n馏水中制备。应使透明刚性管的底部积有少量未溶解的硫酸铜结\n唱体，溶液应清澈且饱和。\n\n3 半电池的电连接垫应预先浸湿，多孔塞和混凝土构件表\n面应形成电通路。\n\n4 电压计应具有采集、显示和存储数据的功能，满量程不\n宜小于 1000mV。在满量程范围内的测试允许误差应为士3%。\n\ns 用于连接电压计与混凝土中钢筋的导线宜为铜导线，其\n总长度不宜超过 150m、截面面积宜大于 0. 75mm2 ，在使用长度\n内因电阻干扰所产生的测试回路电压降不应大于 0. 1mV。\n\n17\n",
+      "clean_text": "7 钢筋锈蚀性状检测\n7.1 一般规定\n7.1.1 本章规定的半电池电位法用于评估混凝土结构及构件中\n钢筋的锈蚀性状,不适用于带涂层的钢筋以及混凝土已饱水和接\n近饱水的构件中钢筋检测。\n7.1.2 钢筋的实际锈蚀状况宜采用直接法进行验证。\n7.1.3 当需要对混凝土中钢筋进行耐久性评估时,可检测混凝\n土的电阻率,并应结合半电池电位法检测结果进行综合评估。混\n凝土电阻率检测方法应符合本标准附录 C 的规定。\n7.2 仪器性能要求及维护\n7.2.1 钢筋锈蚀性状检测应采用半电池电位法钢筋锈蚀检测仪\n和电磁感应法钢筋探测仪等设备。电磁感应法钢筋探测仪的技术\n要求应符合本标准第 4. 3 节的规定。\n1 半电凶电位法钢筋任蚀检测仪应由铜-硫酸铜半电池 (图\n7.2.1)、电不计和导线构成。\n2 饱和硫酸铜溶液应采用分析纯硫酸铜试剂晶体溶解于蒸\n馏水中制备。应使透明刚性管的底部积有少量未溶解的硫酸铜结\n唱体,溶液应清澈且饱和。\n3 半电池的电连接垫应预先浸湿,多孔塞和混凝土构件表\n面应形成电通路。\n4 电压计应具有采集、显示和存储数据的功能,满量程不\n宜小于 1000mV。在满量程范围内的测试允许误差应为士3%。\ns 用于连接电压计与混凝土中钢筋的导线宜为铜导线,其\n总长度不宜超过 150m、截面面积宜大于 0. 75mm2 ,在使用长度\n内因电阻干扰所产生的测试回路电压降不应大于 0. 1mV。\n17",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 27,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 278,
+      "unique_chars": 137,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "3\nSA\n人    《\n和|日\n图7.2.1 铀-硫酸铜半电池痢面图\n1一电连接垫，2一饱和硫酸铜溶液 ;\n4--刚性管: 5 铜棒;6 少许\n硫酸铜结晶;7 - 多和孔塞或软木塞\n6 硫酸铜溶液配置达到 6 个月时宜给予更换，更换后宜采\n用廿示电极进行校准。在室温 〈22士1)人时，铀-硫酸铜电极与\n甘于电极之间的电位差应为 68士10) mV 。\n7.2.2 半电池电位法钢筋锈蚀检测仪使用后，应及时清洗刚性\n管、铜棒和多孔塞，并应密闭盖好多孔塞; 铀棒可采用黎释的盐\n酸溶液轻轻擦洗，并用蒸馏水清洗干净。不得用钢毛刷擦洗铜棒\n及刚性管。\n7.3 半电池电位法\n7.3.1 在混凝土结构及构件上可布置若干测区，测区面积不\n了15\n",
+      "clean_text": "3\nSA\n人    《\n和|日\n图7.2.1 铀-硫酸铜半电池痢面图\n1一电连接垫,2一饱和硫酸铜溶液 ;\n4--刚性管: 5 铜棒;6 少许\n硫酸铜结晶;7 - 多和孔塞或软木塞\n6 硫酸铜溶液配置达到 6 个月时宜给予更换,更换后宜采\n用廿示电极进行校准。在室温 〈22士1)人时,铀-硫酸铜电极与\n甘于电极之间的电位差应为 68士10) mV 。\n7.2.2 半电池电位法钢筋锈蚀检测仪使用后,应及时清洗刚性\n管、铜棒和多孔塞,并应密闭盖好多孔塞; 铀棒可采用黎释的盐\n酸溶液轻轻擦洗,并用蒸馏水清洗干净。不得用钢毛刷擦洗铜棒\n及刚性管。\n7.3 半电池电位法\n7.3.1 在混凝土结构及构件上可布置若干测区,测区面积不\n了15",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 28,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 655,
+      "unique_chars": 212,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "家大于5mx5m，并按确定的位置进行编号。每个测区应采\n用行、列布置测点，依据被测结构及构件的尺寸，宜用\n100mmX 100mm一500mmX色500mm 划分网格，网格的节点\n应为电位测点。每个结构或构件的半电池电位法测点数不应\n少于 30 个。\n7.3.2 当测区混凝土有绝缘涂层介质隔离时，应清除绝缘涂层\n介质。测点处混凝土表面应平整、清洁。不平整、清河的应采用\n砂轮或钢丝刷打磨，并应将粉尘等杂物清除。\n7.3.3 导线与钢筋的连接应按下列步骤进行，\n\n1 采用电磁感应法钢筋探测仪检测钢筋的分布情况，并应\n在适当位置剔凿出钢筋;\n\n2 导线一端应接于电压仪的负输入端，另一端应接于混凝\n土中钢筋上\n\n3 连接处的钢筋表面应除锈或清除污物，以保证导线与钢\n筋有效连接;\n\n4 测区内的钢筋必须与连接点的钢筋形成电通路。\n7.3.4 导线与铜-硫酸铜半电池的连接应按下列步骤进行;\n\n1 连接前应检查各种接口，接口接触应良好;\n\n2 导线一端应连接到铜-硫酸铜半电池接线插座上，另一端\n应连接到电压仪的正输入端。\n7.3.5 测区混凝土应预先充分浸湿。可在饮用水中加入 2上%液\n态洗涤剂配置成导电溶液,在测区混凝土表面喷洒，半电池的电\n连接垫与混凝土表面测点应有良好的耦合。\n7.3.6 铜-硫酸铜半电池检测系统稳定性应符合下列规定:\n\n1 在同一测点，用同一只铜-硫酸铜半电池重复 2 次测得该\n点的电位善值，其值应小于 10mV;\n\n2 在同一测点，用两只不同的铜-硫酸钢半电池重复 2 次测\n得该点的电位差值，其值应小于 20mV。\n7.3.7 铀-硫酸铜半电池电位的检测应按下列步骤进行;\n\n1 测量并记录环境温度;\n\n19\n",
+      "clean_text": "家大于5mx5m,并按确定的位置进行编号。每个测区应采\n用行、列布置测点,依据被测结构及构件的尺寸,宜用\n100mmX 100mm一500mmX色500mm 划分网格,网格的节点\n应为电位测点。每个结构或构件的半电池电位法测点数不应\n少于 30 个。\n7.3.2 当测区混凝土有绝缘涂层介质隔离时,应清除绝缘涂层\n介质。测点处混凝土表面应平整、清洁。不平整、清河的应采用\n砂轮或钢丝刷打磨,并应将粉尘等杂物清除。\n7.3.3 导线与钢筋的连接应按下列步骤进行,\n1 采用电磁感应法钢筋探测仪检测钢筋的分布情况,并应\n在适当位置剔凿出钢筋;\n2 导线一端应接于电压仪的负输入端,另一端应接于混凝\n土中钢筋上\n3 连接处的钢筋表面应除锈或清除污物,以保证导线与钢\n筋有效连接;\n4 测区内的钢筋必须与连接点的钢筋形成电通路。\n7.3.4 导线与铜-硫酸铜半电池的连接应按下列步骤进行;\n1 连接前应检查各种接口,接口接触应良好;\n2 导线一端应连接到铜-硫酸铜半电池接线插座上,另一端\n应连接到电压仪的正输入端。\n7.3.5 测区混凝土应预先充分浸湿。可在饮用水中加入 2上%液\n态洗涤剂配置成导电溶液,在测区混凝土表面喷洒,半电池的电\n连接垫与混凝土表面测点应有良好的耦合。\n7.3.6 铜-硫酸铜半电池检测系统稳定性应符合下列规定:\n1 在同一测点,用同一只铜-硫酸铜半电池重复 2 次测得该\n点的电位善值,其值应小于 10mV;\n2 在同一测点,用两只不同的铜-硫酸钢半电池重复 2 次测\n得该点的电位差值,其值应小于 20mV。\n7.3.7 铀-硫酸铜半电池电位的检测应按下列步骤进行;\n1 测量并记录环境温度;\n19",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 29,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 532,
+      "unique_chars": 190,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "2 应按测区编号，将铜-硫酸铜半电池依次放在各电位测点\n上，检测并记录各测点的电位值;\n\n3 检测时，应及时清除电连接垫表面的吸附物，铀-硫酸铀\n半电池多孔塞与混凝土表面应形成电通路;\n\n4 在水平方向和垂直方向上检测时，应保证铜-硫酸铜半电\n池刚性管中的饱和硫酸铜溶液同时与多孔塞和铜棒保持完全\n接触 ;\n\nS$ 检测时应避免外界各种因素产生的电流影响。\n7.3.8 当检测环境温度在 〈22士5)吕之外时，应按下列公式对\n测点的电位值进行温度修正:\n\n当T了之277C :\n\n内一有RX (ET一27.0)十VR       (7. 3.8-1)\n当了T<<170C:\n妈一RX(T 一17.0) 十       (7.3.8-2)\n式中: V一一温度修正后电位值 (mV)，精确至 1mV;\nVW一一温度修正前电位值 (mV)，精确至 lmV;\nT一一检测环境温度 〈C )，精确至 1] ;\nAR一一系数 (mV /CC ) 。\n7.4 检测结果评判\n7.4.1 半电池电位检测结果可采用电位等值线图 〈图 7.4.1)\n表示被测结构及构件中钢筋的锈蚀性状。宣按合适比例在结构及\n构件图上标出各测点的半电池电位值，可通过数值相等的各点或\n内搬等值的各点绘出电位等值线。电位等值线的最大间隅宜\n为 100mV。\n7.4.2 当采用半电池电位值评估钢筋锈蚀状态时，应根据表\n7. 4. 2 进行钢角锈蚀性状判断。\n20\n",
+      "clean_text": "2 应按测区编号,将铜-硫酸铜半电池依次放在各电位测点\n上,检测并记录各测点的电位值;\n3 检测时,应及时清除电连接垫表面的吸附物,铀-硫酸铀\n半电池多孔塞与混凝土表面应形成电通路;\n4 在水平方向和垂直方向上检测时,应保证铜-硫酸铜半电\n池刚性管中的饱和硫酸铜溶液同时与多孔塞和铜棒保持完全\n接触 ;\nS$ 检测时应避免外界各种因素产生的电流影响。\n7.3.8 当检测环境温度在 〈22士5)吕之外时,应按下列公式对\n测点的电位值进行温度修正:\n当T了之277C :\n内一有RX (ET一27.0)十VR       (7. 3.8-1)\n当了T<<170C:\n妈一RX(T 一17.0) 十       (7.3.8-2)\n式中: V一一温度修正后电位值 (mV),精确至 1mV;\nVW一一温度修正前电位值 (mV),精确至 lmV;\nT一一检测环境温度 〈C ),精确至 1] ;\nAR一一系数 (mV /CC ) 。\n7.4 检测结果评判\n7.4.1 半电池电位检测结果可采用电位等值线图 〈图 7.4.1)\n表示被测结构及构件中钢筋的锈蚀性状。宣按合适比例在结构及\n构件图上标出各测点的半电池电位值,可通过数值相等的各点或\n内搬等值的各点绘出电位等值线。电位等值线的最大间隅宜\n为 100mV。\n7.4.2 当采用半电池电位值评估钢筋锈蚀状态时,应根据表\n7. 4. 2 进行钢角锈蚀性状判断。\n20",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:7. 4. 2 进行钢角锈蚀性状判断。"
+      ]
+    },
+    {
+      "physical_page": 30,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 154,
+      "unique_chars": 71,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "]\n2\n[和\n呈              _S00\n         <志居\n人   0U[ 0(\n|           -400       [1\nN    _500\n-400\nNM       |\n5   -300      罗\n                 \\洒                NAN      -500\n一                           一400\n5            一200        一900\n图7.4.1 电位等值线示意\n1一半电池电位法钢筋锈蚀检测仪与钢筋连接点;\n2一钢筋，3一铀-硫酸铜半电池\n表7.4.2 半电池电位值评价钢筋锈蚀性状的判据\n电位水平 mV)                 钢筋锈蚀性状\n21\n",
+      "clean_text": "]\n2\n[和\n呈              _S00\n         <志居\n人   0U[ 0(\n|           -400       [1\nN    _500\n-400\nNM       |\n5   -300      罗\n                 \\洒                NAN      -500\n一                           一400\n5            一200        一900\n图7.4.1 电位等值线示意\n1一半电池电位法钢筋锈蚀检测仪与钢筋连接点;\n2一钢筋,3一铀-硫酸铜半电池\n表7.4.2 半电池电位值评价钢筋锈蚀性状的判据\n电位水平 mV)                 钢筋锈蚀性状\n21",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 31,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 338,
+      "unique_chars": 145,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "8 钢筋锈蚀性状监测\n8.1 一般规定\n8.1.1 钢筋锈蚀性状监测应预先在混凝土结构中埋设锈蚀传感\n器。对于既有钢筋混凝土结构可采用后装式锈蚀传感天。\n8.1.2 钢筋锈蚀性状监测过程中宜采用本标准第 7 章中的方法\n对钢筋锈蚀性状进行核查。\n8.2 仪器性能要求\n8.2.1 钢筋锈蚀性状监测系统应由中央探制器、总线接口、集\n线节点、锈蚀传感器、参比电极和电缆等构成。\n8. 2.2 ”中央控制器采样频率不宜小于 1000Hz。\n8.2.3 锈蚀传感器〈网 8.2.3) 应由一个阴极和奋十个阳极组\n8     |\n本卫关4  A  |\nER     1\nLE |\nRCR    0\n4 ， 4 司: 喇 Is国    7\n人 和 :坟 =  二 “     5\n(a) 预埋式                   (b) 后装式\n网 8.2.3 锈蚀传感器示意\n1- 阳极; 2.-基座; 3--钛金属网， 4-一阴极;5 钢筋，\n6 集线节点， 7。 密实填充物，8 ”混凝土\n22\n",
+      "clean_text": "8 钢筋锈蚀性状监测\n8.1 一般规定\n8.1.1 钢筋锈蚀性状监测应预先在混凝土结构中埋设锈蚀传感\n器。对于既有钢筋混凝土结构可采用后装式锈蚀传感天。\n8.1.2 钢筋锈蚀性状监测过程中宜采用本标准第 7 章中的方法\n对钢筋锈蚀性状进行核查。\n8.2 仪器性能要求\n8.2.1 钢筋锈蚀性状监测系统应由中央探制器、总线接口、集\n线节点、锈蚀传感器、参比电极和电缆等构成。\n8. 2.2 ”中央控制器采样频率不宜小于 1000Hz。\n8.2.3 锈蚀传感器〈网 8.2.3) 应由一个阴极和奋十个阳极组\n8     |\n本卫关4  A  |\nER     1\nLE |\nRCR    0\n4 , 4 司: 喇 Is国    7\n人 和 :坟 =  二 “     5\n(a) 预埋式                   (b) 后装式\n网 8.2.3 锈蚀传感器示意\n1- 阳极; 2.-基座; 3--钛金属网, 4-一阴极;5 钢筋,\n6 集线节点, 7。 密实填充物,8 ”混凝土\n22",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:8. 2.2 ”中央控制器采样频率不宜小于 1000Hz。"
+      ]
+    },
+    {
+      "physical_page": 32,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 472,
+      "unique_chars": 176,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "成。阳极宜采用与钢筋相同的材料制作，阴极宜为由钛金属网与\n二氧化锰参比电极组成。\n8.2.4 参比电极的正常工作温度宜为一10C一40C;， 在室温(23\n士2)C时，参比电极在饱和 Ca(COH);,溶液中与甘示电极比对，\n电位差不宜低于 170mV，且不宜高于 220mV。\n8.3 钢筋锈蚀动态监测技术\n8.3.1 预埋式锈蚀传感器安装 〈图 8. 3. 1) 应按下列规定进行，\n2\n1                       L___ 了     一一一\nNA ]    3      | 5 |  5\n 5\n                4               2\n4\n(a) 俯视图           (b) 侧视图\n图 8. 3.1 预埋式锈蚀传感器安装示意\n1 主筋，2 绑扎带，3“短筋，4- -参比电极，5一基座\n\n1 锈蚀传感器阳极安装至需要监测的位置。锈蚀传感器应\n安装牢问，当基座固定在钢筋网上时，应采用绝缘材料与钢筋网\n绝缘。\n\n2 测量并记录锈蚀传感器每个阳极外缘距被测钢筋的距离，\n精确至 1mm。\n\n3 将参比电极固定在锈蚀传感器附近的钢筋网上，参比电\n极表面应采用碱性无所凝胶封装。\n8. 3.2 后装式锈蚀传感器安装应按下列规定进行:\n\n1 采用电磁感应法钢筋探测仪探测钢筋的位置和保护层厚\n度，并在混凝土表面进行标记;\n\n2 根据保护层厚度的大小和需要监测的部位确定锈蚀传感\n\n23\n",
+      "clean_text": "成。阳极宜采用与钢筋相同的材料制作,阴极宜为由钛金属网与\n二氧化锰参比电极组成。\n8.2.4 参比电极的正常工作温度宜为一10C一40C;, 在室温(23\n士2)C时,参比电极在饱和 Ca(COH);,溶液中与甘示电极比对,\n电位差不宜低于 170mV,且不宜高于 220mV。\n8.3 钢筋锈蚀动态监测技术\n8.3.1 预埋式锈蚀传感器安装 〈图 8. 3. 1) 应按下列规定进行,\n2\n1                       L___ 了     一一一\nNA ]    3      | 5 |  5\n 5\n                4               2\n4\n(a) 俯视图           (b) 侧视图\n图 8. 3.1 预埋式锈蚀传感器安装示意\n1 主筋,2 绑扎带,3“短筋,4- -参比电极,5一基座\n1 锈蚀传感器阳极安装至需要监测的位置。锈蚀传感器应\n安装牢问,当基座固定在钢筋网上时,应采用绝缘材料与钢筋网\n绝缘。\n2 测量并记录锈蚀传感器每个阳极外缘距被测钢筋的距离,\n精确至 1mm。\n3 将参比电极固定在锈蚀传感器附近的钢筋网上,参比电\n极表面应采用碱性无所凝胶封装。\n8. 3.2 后装式锈蚀传感器安装应按下列规定进行:\n1 采用电磁感应法钢筋探测仪探测钢筋的位置和保护层厚\n度,并在混凝土表面进行标记;\n2 根据保护层厚度的大小和需要监测的部位确定锈蚀传感\n23",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:8. 3.2 后装式锈蚀传感器安装应按下列规定进行:"
+      ]
+    },
+    {
+      "physical_page": 33,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 224,
+      "unique_chars": 109,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "需的安装位置;\n3 ”阴极应安装于锈蚀传感器的中心位置，并将阴极与混凝\n\n土间的间隙填补密实。\n8.3.3 锈蚀传感器的阴极在安装过程中，应保证其不受粉全、\n液体、铁锈等的污染。\n\n8.3.4 应将各处的锈蚀传感器和阴极引出的电缆接人集线节损，\n采用串联的方式将各集线节点接人总线接口，将总线接口并入中\n央控制硕。\n\n8.3.5 应启动监测系统中央控制器，检查锈蚀传感器、总线接\n口和各集线节点等参数是否显示正确。\n\n8.3.6 应启动监测系统监测软件，并根据监测计划局动监测\n记录。\n\n24\n",
+      "clean_text": "需的安装位置;\n3 ”阴极应安装于锈蚀传感器的中心位置,并将阴极与混凝\n土间的间隙填补密实。\n8.3.3 锈蚀传感器的阴极在安装过程中,应保证其不受粉全、\n液体、铁锈等的污染。\n8.3.4 应将各处的锈蚀传感器和阴极引出的电缆接人集线节损,\n采用串联的方式将各集线节点接人总线接口,将总线接口并入中\n央控制硕。\n8.3.5 应启动监测系统中央控制器,检查锈蚀传感器、总线接\n口和各集线节点等参数是否显示正确。\n8.3.6 应启动监测系统监测软件,并根据监测计划局动监测\n记录。\n24",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 34,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 430,
+      "unique_chars": 168,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "9 基术钢筋笼长度检测\n9.1 一般规定\n9.1.1 基柱钢筋党长度可采用磁测井法检测 ，检测深度不宜超\n过 80m。\n9.1.2 检测前除应收集本标准 3.0.4 条所规定的资料，还应收\n集下列资料:\n1 周边环境情况;\n2 岩十工程勘察资料。\n9.2 设备要求\n9.2.1 和磁测井仪应包括主机、深度编码器、磁阻传感器、计数\n滑轮、计数电缆等。\n9.2.2 深度编码器应具备自动记录功能，其深度分辩率应小\n于 50mm。\n9.2.3 磁阻传感器测量范围应为一99999nT一十99999nT，分\n辨率宜小于 50n工，精度不应低于 150nT。\n9.2.4 磁阻传感器工作环境温度宜为 0C ~402 ，耐水压力应\n大于 1. 5MPa 。\n9.2.5 成孔钻孔机应符合现行行业标准《建筑基桩检测技术规\n范》JGJ 106 的有关规定。\n9.3 磁测井法\n9.3.1 检测应按规定的步骤进行 (图 9. 3. 1) 。\n9.3.2 剖孔分桩内成孔和桩侧成孔，测孔应符合下列规定:;\n1 柱侧成孔检测时，测试孔与受检桩外侧边缘间距不宜大\n于1.0m，并应尽量远离非受检桩;\n25\n",
+      "clean_text": "9 基术钢筋笼长度检测\n9.1 一般规定\n9.1.1 基柱钢筋党长度可采用磁测井法检测 ,检测深度不宜超\n过 80m。\n9.1.2 检测前除应收集本标准 3.0.4 条所规定的资料,还应收\n集下列资料:\n1 周边环境情况;\n2 岩十工程勘察资料。\n9.2 设备要求\n9.2.1 和磁测井仪应包括主机、深度编码器、磁阻传感器、计数\n滑轮、计数电缆等。\n9.2.2 深度编码器应具备自动记录功能,其深度分辩率应小\n于 50mm。\n9.2.3 磁阻传感器测量范围应为一99999nT一十99999nT,分\n辨率宜小于 50n工,精度不应低于 150nT。\n9.2.4 磁阻传感器工作环境温度宜为 0C ~402 ,耐水压力应\n大于 1. 5MPa 。\n9.2.5 成孔钻孔机应符合现行行业标准《建筑基桩检测技术规\n范》JGJ 106 的有关规定。\n9.3 磁测井法\n9.3.1 检测应按规定的步骤进行 (图 9. 3. 1) 。\n9.3.2 剖孔分桩内成孔和桩侧成孔,测孔应符合下列规定:;\n1 柱侧成孔检测时,测试孔与受检桩外侧边缘间距不宜大\n于1.0m,并应尽量远离非受检桩;\n25",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 35,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 471,
+      "unique_chars": 192,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "图9.3.1 检测步骤示意\n\n2 测试孔垂直度偏差不应大于 0.5 ;\n\n3 测试孔内径应大于传感器外径，测试孔孔底标高应低于\n被检测钢筋乱底设计标高 3. 0mi\n\n4 当孔中有铁磁性物体存在时，应进行清理，知无法清除\n时应重新布孔;\n\n$ 测试管应采用无磁性管;\n\n6 检查测试孔和测试管的通畅情况，并应进行孔口和管口\n保护，防止杂物进入测试孔和测试管，确保传感器在全程范围内\n升降顺畅 ;\n\n7 测试结束时，应对测试孔进行封财。\n\n9.3.3 当桩外单孔测试结果有异议时，可采用桩两侧对称成孔\n检测综合分析判别。\n9.3.4 磁场垂直分量强度的测量应符合下列规定:\n\n1 采样间距不宜大于 250mmy\n\n2 传感器移动速率不宜大于 250mmys;\n\n3 ”每孔检测不应少于 2 次, 曲线应具有良好的重复性;\n\n4 应记录和绘制磁场垂直分量-深度 〈27) 关系曲线;\n\nS 磁场垂直分量-深度 (2Q7) 关系曲线应能反映钢筋笼分\n节特征。\n\n9.4 检测数据处理\n9.4.1 应根据实测磁场垂直分量 (Z) 曲线下端平稳段的Q值\n来确定磁场垂直分量背景值Z,，(图 9.4. 1)。\n9.4.2 磁场垂直分量梯度值应按下式计算:\ndz/d王(2 一)/AA           (9. 4. 2)\n20\n",
+      "clean_text": "图9.3.1 检测步骤示意\n2 测试孔垂直度偏差不应大于 0.5 ;\n3 测试孔内径应大于传感器外径,测试孔孔底标高应低于\n被检测钢筋乱底设计标高 3. 0mi\n4 当孔中有铁磁性物体存在时,应进行清理,知无法清除\n时应重新布孔;\n$ 测试管应采用无磁性管;\n6 检查测试孔和测试管的通畅情况,并应进行孔口和管口\n保护,防止杂物进入测试孔和测试管,确保传感器在全程范围内\n升降顺畅 ;\n7 测试结束时,应对测试孔进行封财。\n9.3.3 当桩外单孔测试结果有异议时,可采用桩两侧对称成孔\n检测综合分析判别。\n9.3.4 磁场垂直分量强度的测量应符合下列规定:\n1 采样间距不宜大于 250mmy\n2 传感器移动速率不宜大于 250mmys;\n3 ”每孔检测不应少于 2 次, 曲线应具有良好的重复性;\n4 应记录和绘制磁场垂直分量-深度 〈27) 关系曲线;\nS 磁场垂直分量-深度 (2Q7) 关系曲线应能反映钢筋笼分\n节特征。\n9.4 检测数据处理\n9.4.1 应根据实测磁场垂直分量 (Z) 曲线下端平稳段的Q值\n来确定磁场垂直分量背景值Z,,(图 9.4. 1)。\n9.4.2 磁场垂直分量梯度值应按下式计算:\ndz/d王(2 一)/AA           (9. 4. 2)\n20",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 36,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 397,
+      "unique_chars": 118,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "Z(nT)\n280         2\n60\n0\ndzdp上|\n一全\n0      7.00      14.00     21.00      28.00   Am)\n图 9. 4. 1 ”磁场垂直分量 〈Z)\n及磁场垂直分量梯度 〈dz/dh) 随深度变化示意\n1 钢筋笼接头， 2钢筋笼端部，3 ”磁场垂直分量，4 “磁场垂直分量梯度\n式中:dz/dhn一一磁场垂直分量梯度 (CnTymy);\n和忆、必一一上下测点的实测磁场垂直分量强度值 (nT);\nAn一一上下测点的测点距 (my) 。\n9.4.3 钢筋笼底端深度应根据实测磁场垂直分量曲线和磁场垂\n直分量梯度曲线 (图 9.4.1) 进行综合判定，并应符合下列\n1 根据磁场垂直分量-次度 〈27 ) 昌线确定时，应取磁场\n竺直分量-深度 〈2QA ) 曲线深部由小于背景场的极小值转变成大\n于青景场值的拐点 〈和斜率最大处) 所对应的深度位置;\n2 根据磁场垂直分量梯度-深度 〈dz/dhi) 曲线确定时，\n应取磁场垂直分量梯度-深度 (dz/dhn-j) 曲线最深的明显极值点\n所对应的深度位置。\n27\n",
+      "clean_text": "Z(nT)\n280         2\n60\n0\ndzdp上|\n一全\n0      7.00      14.00     21.00      28.00   Am)\n图 9. 4. 1 ”磁场垂直分量 〈Z)\n及磁场垂直分量梯度 〈dz/dh) 随深度变化示意\n1 钢筋笼接头, 2钢筋笼端部,3 ”磁场垂直分量,4 “磁场垂直分量梯度\n式中:dz/dhn一一磁场垂直分量梯度 (CnTymy);\n和忆、必一一上下测点的实测磁场垂直分量强度值 (nT);\nAn一一上下测点的测点距 (my) 。\n9.4.3 钢筋笼底端深度应根据实测磁场垂直分量曲线和磁场垂\n直分量梯度曲线 (图 9.4.1) 进行综合判定,并应符合下列\n1 根据磁场垂直分量-次度 〈27 ) 昌线确定时,应取磁场\n竺直分量-深度 〈2QA ) 曲线深部由小于背景场的极小值转变成大\n于青景场值的拐点 〈和斜率最大处) 所对应的深度位置;\n2 根据磁场垂直分量梯度-深度 〈dz/dhi) 曲线确定时,\n应取磁场垂直分量梯度-深度 (dz/dhn-j) 曲线最深的明显极值点\n所对应的深度位置。\n27",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 37,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 509,
+      "unique_chars": 164,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "附录 A 电磁感应法钢筋探测仪的校准方法\nA.1 校准试件的制作\nA.1.1 制作校准试件的材料不得对仪器产生电磁干扰，可采用\n混凝土、木材、塑料、环氧树脂等。宜优先采用混凝土材料，且\n在混凝土龄期达到 28d 以后使用。\nA.1.2 制作校准试件时，宜将钢筋预埋在校准试件中，钢筋埋\n置时两端应露出试件，长度宜大于 50mm。试件表面应平整，钢\n筋轴线应平行于试件表面，从试件 4 个侧面量测其钢筋的埋置诬\n度应不相同，并且同一钢筋两外露端轴线至试件同一表面的垂直\n距离差不应大于 0. 5mm。\nA.1.3 校准试件的尺寸、钢筋公称直径和混凝土保护层厚度可\n根据电磁感应法钢筋探测仪的量程和工程中被检钢筋的设计参数\n进行设置。钢筋间距校准试件的制作可按本标准附录了第 B.1.2\n条进行。\nA.2 校准项目及指标要求\nA.2.1 应对钢筋间距和混凝土保护层厚度 2 个检测项目进行\n校准。\nA.2.2 校准项目的指标应符合本标准第 4. 3. 1 条和第 4. 3. 2 条\n的规定。\nA.3 校准步又\nA.3.1 应在试件各测试表面标记出钢筋的实际轴线位置，用游\n标卡尺量测两外露钢筋在各测试面上的实际保护层厚度值，取其\n平均值，精确至 0. 1mm。\nA.3.2 应采用游标卡尺量测钢筋直径，精确至 0. Imm，并通过\n28\n",
+      "clean_text": "附录 A 电磁感应法钢筋探测仪的校准方法\nA.1 校准试件的制作\nA.1.1 制作校准试件的材料不得对仪器产生电磁干扰,可采用\n混凝土、木材、塑料、环氧树脂等。宜优先采用混凝土材料,且\n在混凝土龄期达到 28d 以后使用。\nA.1.2 制作校准试件时,宜将钢筋预埋在校准试件中,钢筋埋\n置时两端应露出试件,长度宜大于 50mm。试件表面应平整,钢\n筋轴线应平行于试件表面,从试件 4 个侧面量测其钢筋的埋置诬\n度应不相同,并且同一钢筋两外露端轴线至试件同一表面的垂直\n距离差不应大于 0. 5mm。\nA.1.3 校准试件的尺寸、钢筋公称直径和混凝土保护层厚度可\n根据电磁感应法钢筋探测仪的量程和工程中被检钢筋的设计参数\n进行设置。钢筋间距校准试件的制作可按本标准附录了第 B.1.2\n条进行。\nA.2 校准项目及指标要求\nA.2.1 应对钢筋间距和混凝土保护层厚度 2 个检测项目进行\n校准。\nA.2.2 校准项目的指标应符合本标准第 4. 3. 1 条和第 4. 3. 2 条\n的规定。\nA.3 校准步又\nA.3.1 应在试件各测试表面标记出钢筋的实际轴线位置,用游\n标卡尺量测两外露钢筋在各测试面上的实际保护层厚度值,取其\n平均值,精确至 0. 1mm。\nA.3.2 应采用游标卡尺量测钢筋直径,精确至 0. Imm,并通过\n28",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 38,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 415,
+      "unique_chars": 132,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "现行国家标准《钢筋混凝土用钢 第 1 部分: 热轧光圆钢筋》GB\n1499. 1 和《钢筋混凝土用钢 第 2 部分: 热轧带肋钢筋》GB\n1499. 2 等查出其对应的公称直径。\nA.3.3 校准时，电磁感应法钢筋探测仪探头应在试件上进行扫\n描，并标记出仪器所指定的钢筋轴线，应采用直尺量测试件表面\n电磁感应法钢筋探测仪所测定的钢筋轴线与实际钢筋轴线之间的\n最大偏差。记录电磁感应法钢筋探测仪指示的保护层厚度检\n测值。\nA.3.4 电磁感应法钢筋探测仪检测值和实际量测值的偏差均符\n合本标准附录 A第A.2 节的规定时，应判定电磁感应法钢筋探\n测仪合格。当部分项目指标及一定量程范围内的检测值和试件量\n测值的偶差符合本标准附录 B第 B. 2 节的规定时，可判定其相\n应部分合格，但应限定电磁感应法钢筋探测仪的使用范围，并应\n指明其符合的项目和量程范围以及不符合的项目和量程范围。\nA.3.5 经过校准合格或部分合格的电磁感应法钢筋探测仪，应\n注明所采用的校准试件的钢筋牌号、规格以及校准试件材质。\n29\n",
+      "clean_text": "现行国家标准《钢筋混凝土用钢 第 1 部分: 热轧光圆钢筋》GB\n1499. 1 和《钢筋混凝土用钢 第 2 部分: 热轧带肋钢筋》GB\n1499. 2 等查出其对应的公称直径。\nA.3.3 校准时,电磁感应法钢筋探测仪探头应在试件上进行扫\n描,并标记出仪器所指定的钢筋轴线,应采用直尺量测试件表面\n电磁感应法钢筋探测仪所测定的钢筋轴线与实际钢筋轴线之间的\n最大偏差。记录电磁感应法钢筋探测仪指示的保护层厚度检\n测值。\nA.3.4 电磁感应法钢筋探测仪检测值和实际量测值的偏差均符\n合本标准附录 A第A.2 节的规定时,应判定电磁感应法钢筋探\n测仪合格。当部分项目指标及一定量程范围内的检测值和试件量\n测值的偶差符合本标准附录 B第 B. 2 节的规定时,可判定其相\n应部分合格,但应限定电磁感应法钢筋探测仪的使用范围,并应\n指明其符合的项目和量程范围以及不符合的项目和量程范围。\nA.3.5 经过校准合格或部分合格的电磁感应法钢筋探测仪,应\n注明所采用的校准试件的钢筋牌号、规格以及校准试件材质。\n29",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 39,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 565,
+      "unique_chars": 177,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "附录B 雷达仪校准方法\nB.1 校准试件的制作\nB.1.1 应选择当地常用的原材料及强度等级制作混凝土板，并\n宜采用同盘混凝土拌合物同时制作校正混凝土介电常数的素混凝\n土试块，其大小应符合雷达仪说明书的规定。当试件较多时，校\n准用混凝土板应和校正介电常数的试块一一对应。\nB.1.2 混凝土板应采用单层钢筋网，宜采用直径为 8mm一\n12mnm 的圆钢制作，其间距宜为 100mm一150mm，混凝土保护\n层厚度应覆盖 15mm、40mm、65mm、90mm 四个区段，每个混\n凝土保护层厚度的钢筋网至少应有 8 个间距。钢筋两端应外露，\n其两端保护层厚度差不应大于 0.5mm，两端的间距差不应大于\nlmm。也可根据工程实际制作相应的试件。\nB.1.3 制作混凝土试件的原材料均不得含有铁磁性原材料，试\n件浇筑后 7d 内应浇水并覆盖养护，7d 后采用自然养护，试件龄\n期应达到 28d 且在自然凡十后使用。\nB.2 校准项目及指标要求\nB.2.1 应对钢筋间距和混凝土保护层厚度 2 个项目进行校准。\nB. 2.2 校准项目的指标应符合本标准第 4. 3. 1 条和第 4. 3. 2 条\n的规定。\nB.3 校准步骤\nB.3.1 校准过程中应避免外界的电磁干扰。\nB.3.2 应先用校正介电常数的试块对雷达仪进行校正。\nB.3.3 在外圳钢筋的两端，应采用钢卷尺量测各段钢筋间距的\n长度，精确至 1Imm，取平均值，并作为钢筋的实际平均间距，\n30\n",
+      "clean_text": "附录B 雷达仪校准方法\nB.1 校准试件的制作\nB.1.1 应选择当地常用的原材料及强度等级制作混凝土板,并\n宜采用同盘混凝土拌合物同时制作校正混凝土介电常数的素混凝\n土试块,其大小应符合雷达仪说明书的规定。当试件较多时,校\n准用混凝土板应和校正介电常数的试块一一对应。\nB.1.2 混凝土板应采用单层钢筋网,宜采用直径为 8mm一\n12mnm 的圆钢制作,其间距宜为 100mm一150mm,混凝土保护\n层厚度应覆盖 15mm、40mm、65mm、90mm 四个区段,每个混\n凝土保护层厚度的钢筋网至少应有 8 个间距。钢筋两端应外露,\n其两端保护层厚度差不应大于 0.5mm,两端的间距差不应大于\nlmm。也可根据工程实际制作相应的试件。\nB.1.3 制作混凝土试件的原材料均不得含有铁磁性原材料,试\n件浇筑后 7d 内应浇水并覆盖养护,7d 后采用自然养护,试件龄\n期应达到 28d 且在自然凡十后使用。\nB.2 校准项目及指标要求\nB.2.1 应对钢筋间距和混凝土保护层厚度 2 个项目进行校准。\nB. 2.2 校准项目的指标应符合本标准第 4. 3. 1 条和第 4. 3. 2 条\n的规定。\nB.3 校准步骤\nB.3.1 校准过程中应避免外界的电磁干扰。\nB.3.2 应先用校正介电常数的试块对雷达仪进行校正。\nB.3.3 在外圳钢筋的两端,应采用钢卷尺量测各段钢筋间距的\n长度,精确至 1Imm,取平均值,并作为钢筋的实际平均间距,\n30",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 40,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 309,
+      "unique_chars": 121,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "精确至 lmm; 同时应用游标卡尺量测钢筋两外露端实际混凝土\n保护层厚度值，取其平均值，精确至 0. Imm。\nB.3.4 应根据雷达仪在坛件上的扫描结果，标记出雷达仪所指\n定的钢筋轴线，并应根据扫描结果计算钢筋平均间距及混凝土保\n护层厚度检测值。\nB.3.5 当雷达仪检测值和实际量测值的差值符合本标准附录第\nB. 2 节的规定时，应判定雷达仪合格。当部分项目指标以及一定\n量程范围内的检测值和实际量测值的差值符合本标准第 B. 2 节\n的规定时，可判定其相应部分合格，但应限定雷达仪的使用范\n围，并应指明其符合的项目和量程范围以及不符合的项目和量程\n泄围。\nB. 3.6 经过校准合格或部分合格的雷达仪，应注明所采用的校\n准试件的钢筋牌号、规格以及混凝土材质。\n\n31\n",
+      "clean_text": "精确至 lmm; 同时应用游标卡尺量测钢筋两外露端实际混凝土\n保护层厚度值,取其平均值,精确至 0. Imm。\nB.3.4 应根据雷达仪在坛件上的扫描结果,标记出雷达仪所指\n定的钢筋轴线,并应根据扫描结果计算钢筋平均间距及混凝土保\n护层厚度检测值。\nB.3.5 当雷达仪检测值和实际量测值的差值符合本标准附录第\nB. 2 节的规定时,应判定雷达仪合格。当部分项目指标以及一定\n量程范围内的检测值和实际量测值的差值符合本标准第 B. 2 节\n的规定时,可判定其相应部分合格,但应限定雷达仪的使用范\n围,并应指明其符合的项目和量程范围以及不符合的项目和量程\n泄围。\nB. 3.6 经过校准合格或部分合格的雷达仪,应注明所采用的校\n准试件的钢筋牌号、规格以及混凝土材质。\n31",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 41,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 602,
+      "unique_chars": 199,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "附录C 混凝土电阻率检测\nC.0.1 混凝土电阻率法检测应采用混凝土电阻率测试仪、标准\n块和电磁感应法钢筋探测仪等设备。钢筋探测仪的技术要求除应\n符合本标准第 4. 3 节的规定外，尚应符合下列规定:\n\n1 混凝土电阻率测试仪应包括主机、四电极探头、导电溶\n液等;\n\n2 混凝土电阻率测试仪量程宜为 0kKQ。 cm一2000kOQ。，cm，\n显示分辨率应为 0.1kQ. cm，准确度应为士IkO。cms;\n\n3 混凝土电阻率测试仪使用前宜用标准块进行校准。在校\n准规定的温度下，利用四电极探头测得的标准块上标准电阻的实\n测值与该标准电阻额定值的差值不应大于额定值的 5%。\n\nC.0.2 在混凝土构件上可布置若干测区，测区面积不宜大于\n5mXx5m，并按确定的位置编号。每个测区应采用行、列布置测\n点，依据被测结构及构件的尺寸 宜用 300mm x 300mm 一\n600mmX600mnm 划分网格，网格的节点应为混凝土电阻率测氮。\nC.0.3 当测区混凝土有绝缘涂层介质隔离时，应清除绝缘涂层\n介质。测区应清河、平整，不应有接颖、施工缝、蜂窒 、及面或\n孔洞等。\n\nC.0.4 混凝土电阻率检测应按下列步又进行:\n\n1 测量并记录环境温度;\n\n2 检测钢筋的分布情况，在混凝土表面作出标记;\n\n3 检测前应把海绵充分吸水后塞人电极中;\n\n4 应按测区编号，将四电极探头依次放在各测点上，检测\n并记录各测点的混凝土电阻率值;\n\nS$ 检测时，四电极探头应远离钢筋，并保证四电极探头海\n绵塞与混凝土表面测点有着良好的耦合。\n\n32\n",
+      "clean_text": "附录C 混凝土电阻率检测\nC.0.1 混凝土电阻率法检测应采用混凝土电阻率测试仪、标准\n块和电磁感应法钢筋探测仪等设备。钢筋探测仪的技术要求除应\n符合本标准第 4. 3 节的规定外,尚应符合下列规定:\n1 混凝土电阻率测试仪应包括主机、四电极探头、导电溶\n液等;\n2 混凝土电阻率测试仪量程宜为 0kKQ。 cm一2000kOQ。,cm,\n显示分辨率应为 0.1kQ. cm,准确度应为士IkO。cms;\n3 混凝土电阻率测试仪使用前宜用标准块进行校准。在校\n准规定的温度下,利用四电极探头测得的标准块上标准电阻的实\n测值与该标准电阻额定值的差值不应大于额定值的 5%。\nC.0.2 在混凝土构件上可布置若干测区,测区面积不宜大于\n5mXx5m,并按确定的位置编号。每个测区应采用行、列布置测\n点,依据被测结构及构件的尺寸 宜用 300mm x 300mm 一\n600mmX600mnm 划分网格,网格的节点应为混凝土电阻率测氮。\nC.0.3 当测区混凝土有绝缘涂层介质隔离时,应清除绝缘涂层\n介质。测区应清河、平整,不应有接颖、施工缝、蜂窒 、及面或\n孔洞等。\nC.0.4 混凝土电阻率检测应按下列步又进行:\n1 测量并记录环境温度;\n2 检测钢筋的分布情况,在混凝土表面作出标记;\n3 检测前应把海绵充分吸水后塞人电极中;\n4 应按测区编号,将四电极探头依次放在各测点上,检测\n并记录各测点的混凝土电阻率值;\nS$ 检测时,四电极探头应远离钢筋,并保证四电极探头海\n绵塞与混凝土表面测点有着良好的耦合。\n32",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 42,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 72,
+      "unique_chars": 51,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "C.0.5 混凝土电阻率测试仪使用后，应及时探干四电极探头上\n的金属部件，清洗四电极探头海绵塞，并挤干海绵内水分;若海\n绢塞损坏，应在使用时更换。\n\n33\n",
+      "clean_text": "C.0.5 混凝土电阻率测试仪使用后,应及时探干四电极探头上\n的金属部件,清洗四电极探头海绵塞,并挤干海绵内水分;若海\n绢塞损坏,应在使用时更换。\n33",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 43,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 198,
+      "unique_chars": 87,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "本标准用词说明\n1 为便于在执行本标准条文时区别对待，对要求严格程度\n不同的用词说明如下 :\n1) 表示很严格，非这样做不可的:\n正面词采用“必须\"，反面词采用“严茶”;\n2) 表示严格，在正常情况下均应这样做的:\n3) 表示允许稍有选择，在条件许可时首先应这样做的:\n正面词采用“宜”，反面词采用“不宜”，\n4) 表示有选择，在一定条件下可以这样做的，采用\n2 条文中指明应按其他有关标准执行的写法为:“应符合……\n了4\n",
+      "clean_text": "本标准用词说明\n1 为便于在执行本标准条文时区别对待,对要求严格程度\n不同的用词说明如下 :\n1) 表示很严格,非这样做不可的:\n正面词采用“必须\",反面词采用“严茶”;\n2) 表示严格,在正常情况下均应这样做的:\n3) 表示允许稍有选择,在条件许可时首先应这样做的:\n正面词采用“宜”,反面词采用“不宜”,\n4) 表示有选择,在一定条件下可以这样做的,采用\n2 条文中指明应按其他有关标准执行的写法为:“应符合......\n了4",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 44,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 187,
+      "unique_chars": 73,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "引用标准名录\n1 《混凝土结构工程施工质量验收规范》GB 50204\n2 《建筑结构检测技术标准》GB/T 50344\n3 《混凝土结构现场检测技术标准》GB/T 50784\n4 《人金属材料 拉伸试验 第1部分: 室温试验方法》GB/\n\n工 228\ns 《钢筋混凝土用钢 第 1 部分: 热轧光圆钢筋》GB 1499. 1\n6 《钢筋混凝土用钢 第 2 部分: 热轧带肋钢筋》GB 1499. 2\n7 《建筑基桩检测技术规范》JGJ 106\n35\n",
+      "clean_text": "引用标准名录\n1 《混凝土结构工程施工质量验收规范》GB 50204\n2 《建筑结构检测技术标准》GB/T 50344\n3 《混凝土结构现场检测技术标准》GB/T 50784\n4 《人金属材料 拉伸试验 第1部分: 室温试验方法》GB/\n工 228\ns 《钢筋混凝土用钢 第 1 部分: 热轧光圆钢筋》GB 1499. 1\n6 《钢筋混凝土用钢 第 2 部分: 热轧带肋钢筋》GB 1499. 2\n7 《建筑基桩检测技术规范》JGJ 106\n35",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 45,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 8,
+      "unique_chars": 7,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "“\n仿\n全\n人\n人\n倍 各\n并\n",
+      "clean_text": "“\n仿\n全\n人\n人\n倍 各\n并",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 46,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 42,
+      "unique_chars": 36,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "中华人民共和国行业标准\n混凝土中钢筋检测技术标准\nJGJMT 152 - 2019\n条 文 说明\n37\n",
+      "clean_text": "中华人民共和国行业标准\n混凝土中钢筋检测技术标准\nJGJMT 152 - 2019\n条 文 说明\n37",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 47,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 568,
+      "unique_chars": 233,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "编制说明\n\n《混凝土中钢筋检测技术标准》JGJ/T 152 - 2019，经住房和\n城乡建设部 2019 年6月18日以第 163 号公告批准、发布。\n\n本标准是在《混凝土中钢筋检测技术规程》JGJ/工 152 -\n2008 的基础上修订而成的，上一版主编单位是中国建筑科学人研\n究院，参编单位是福建省建筑科学研究院、安徽省水利科学研究\n院、山东省建筑科学研究院、欧美大地仪器设备中国有限公司、\n北京尤世伟业科技有限公司、喜利得 〈中国) 有限公司。主要起\n草人是: 张仁瑜、陈松、崔德密、鹤士起、叶健、何春凯、陈\n涛、李劲松、张今阳、成邦、徐山讯。\n\n本标准修订过程中，编制组进行了混凝土中钢筋检测现状的\n调查研究，总结了《混凝土中钢筋检测技术规程》JGJ/工 152 -\n2008 实施以来的实践经验、出现的问题，同时参考了国外先进\n检测技术、方法标准，通过调研、征求意见，对增加和修订的内\n容进行反复的讨论、分析、论证，开展专题研究和工程试验验证\n等工作，为本次标准修订提供了依据。\n\n为便于广大设计、和施工、科研、学校等单位的有关人员在使\n用本标准时能正确理解和执行条文规定, 《混凝土中钢筋检测拉\n术标准》编制组按章、节、条顺序编制了本标准的条文说明，对\n条文规定的目的、依据以及执行中需注意的有关事项进行了说\n明。但是，本条文说明不具备与标准正文同等的法律效力，仅供\n使用者作为理解和把握标准规定的参考。\n\n38\n",
+      "clean_text": "编制说明\n《混凝土中钢筋检测技术标准》JGJ/T 152 - 2019,经住房和\n城乡建设部 2019 年6月18日以第 163 号公告批准、发布。\n本标准是在《混凝土中钢筋检测技术规程》JGJ/工 152 -\n2008 的基础上修订而成的,上一版主编单位是中国建筑科学人研\n究院,参编单位是福建省建筑科学研究院、安徽省水利科学研究\n院、山东省建筑科学研究院、欧美大地仪器设备中国有限公司、\n北京尤世伟业科技有限公司、喜利得 〈中国) 有限公司。主要起\n草人是: 张仁瑜、陈松、崔德密、鹤士起、叶健、何春凯、陈\n涛、李劲松、张今阳、成邦、徐山讯。\n本标准修订过程中,编制组进行了混凝土中钢筋检测现状的\n调查研究,总结了《混凝土中钢筋检测技术规程》JGJ/工 152 -\n2008 实施以来的实践经验、出现的问题,同时参考了国外先进\n检测技术、方法标准,通过调研、征求意见,对增加和修订的内\n容进行反复的讨论、分析、论证,开展专题研究和工程试验验证\n等工作,为本次标准修订提供了依据。\n为便于广大设计、和施工、科研、学校等单位的有关人员在使\n用本标准时能正确理解和执行条文规定, 《混凝土中钢筋检测拉\n术标准》编制组按章、节、条顺序编制了本标准的条文说明,对\n条文规定的目的、依据以及执行中需注意的有关事项进行了说\n明。但是,本条文说明不具备与标准正文同等的法律效力,仅供\n使用者作为理解和把握标准规定的参考。\n38",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 48,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 297,
+      "unique_chars": 66,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "目 次\n4 混凝土保护层厚度和钢筋间距检测.pp 43\n4.5 雷达法45\n5 钢筋公称直径检测和pp 46\n5. 5 检测结果评定 ee。。。eeeeee和sosoooooesoosoeooeoosooesooeooeooeoooeoeooosooosoooooo。 46\n6 钢筋力学性能检测站pp 417\n7 钢筋锈蚀性状检测pp 18\n7. 2 仪器性能要求及维护 eeeee和eeeooeeseooeeoeeseseooeoeoooosoossosoos。。。。 48\n7. 3 半电池电位法 ee。。。e和eeeoeoeeeeoesoeeeeeooeooeoesosoeosooessoosoooooo。 49\n9 基桩钢筋笼长度检测pp 64\n了9\n",
+      "clean_text": "目 次\n4 混凝土保护层厚度和钢筋间距检测.pp 43\n4.5 雷达法45\n5 钢筋公称直径检测和pp 46\n5. 5 检测结果评定 ee。。。eeeeee和sosoooooesoosoeooeoosooesooeooeooeoooeoeooosooosoooooo。 46\n6 钢筋力学性能检测站pp 417\n7 钢筋锈蚀性状检测pp 18\n7. 2 仪器性能要求及维护 eeeee和eeeooeeseooeeoeeseseooeoeoooosoossosoos。。。。 48\n7. 3 半电池电位法 ee。。。e和eeeoeoeeeeoesoeeeeeooeooeoesosoeosooessoosoooooo。 49\n9 基桩钢筋笼长度检测pp 64\n了9",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 49,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 95,
+      "unique_chars": 37,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "9. 1  一般规定  vs D4\n9. 3 磁测井法  ooooosoosoooooosooooooeooooooeooos。oos。。oe。 es。。。。。 D4\n\n附录 A， 电磁感应法钢筋探测仪的校准方法 pp 59\n40\n",
+      "clean_text": "9. 1  一般规定  vs D4\n9. 3 磁测井法  ooooosoosoooooosooooooeooooooeooos。oos。。oe。 es。。。。。 D4\n附录 A, 电磁感应法钢筋探测仪的校准方法 pp 59\n40",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 50,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 383,
+      "unique_chars": 177,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "1 总 则\n\n1.0.1、1.0.2 混凝土结构通常由混凝土和置于混凝土内的钢筋\n组成。钢筋在混凝土结构中主要承受拉力并赋予结构以延性，补\n偿混凝土抗拉能力低下、容易开裂和脆断的缺陷，而混凝土则主\n要承受压力并保护内部的钢筋不致发生锈蚀。因此，混凝土中的\n钢筋直接关系到建筑物的结构安全和耐久性。混凝土中的钢筋已\n成为工程质量鉴定和验收所必检的项目，本标准的制定将规范混\n凝土中钢筋的检测技术及检测结果的评价方法，提高检测结果的\n可靠性和可比性。\n\n本次修订增加了一些内容。主要内容包括: 混凝土中钢筋的\n保护层厚度、间距、公称直径、锈蚀性状、力学性能和基桩钢筋\n党长度的现场检测及钢筋锈蚀性状的监测。采用的设备主要有电\n磁感应法钢筋探测仪、雷达仪和半电池电位法钢筋锈蚀检测仪、\n混凝土电阻率测试仪、磁测井仪。\n\n妨外，本标准中所指的混凝土中钢筋的保护层厚度是指被测\n钢筋外轮廓到混凝土表层的最小实际距离。\n\n41\n",
+      "clean_text": "1 总 则\n1.0.1、1.0.2 混凝土结构通常由混凝土和置于混凝土内的钢筋\n组成。钢筋在混凝土结构中主要承受拉力并赋予结构以延性,补\n偿混凝土抗拉能力低下、容易开裂和脆断的缺陷,而混凝土则主\n要承受压力并保护内部的钢筋不致发生锈蚀。因此,混凝土中的\n钢筋直接关系到建筑物的结构安全和耐久性。混凝土中的钢筋已\n成为工程质量鉴定和验收所必检的项目,本标准的制定将规范混\n凝土中钢筋的检测技术及检测结果的评价方法,提高检测结果的\n可靠性和可比性。\n本次修订增加了一些内容。主要内容包括: 混凝土中钢筋的\n保护层厚度、间距、公称直径、锈蚀性状、力学性能和基桩钢筋\n党长度的现场检测及钢筋锈蚀性状的监测。采用的设备主要有电\n磁感应法钢筋探测仪、雷达仪和半电池电位法钢筋锈蚀检测仪、\n混凝土电阻率测试仪、磁测井仪。\n妨外,本标准中所指的混凝土中钢筋的保护层厚度是指被测\n钢筋外轮廓到混凝土表层的最小实际距离。\n41",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 51,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 304,
+      "unique_chars": 146,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "3 基本规定\n\n3.0.1 混凝土中钢筋检测用于评估结构的性能和确定工程质量，\n两者的目的不同，在抽检的数量和结果的评定方面要求不同。\n3.0.3 ”钢筋混凝土保护层进行吻凿或钢筋截取削弱了构件截面\n受力性能，应对可能造成的风险进行评估，当有可能影响结构的\n安全时，应采取适当的结构加固措施，检测完成后应对破损部位\n和构件进行修复。\n3.0.6 无损检测方法对结构的损伤较少，现场操作便携高效，\n是检测的首选方法。但无损测试方法受测试原理局限性、现场环\n境、仪器设备、人员操作等诸多因素的影响，检测结果较直接法\n具有一定的不确定性。因此，为减少检测风险，提高检测结果的\n准确性，特别是对检测结果有疑义时，应结合直接法对检测结果\n进行验证。\n\n42\n",
+      "clean_text": "3 基本规定\n3.0.1 混凝土中钢筋检测用于评估结构的性能和确定工程质量,\n两者的目的不同,在抽检的数量和结果的评定方面要求不同。\n3.0.3 ”钢筋混凝土保护层进行吻凿或钢筋截取削弱了构件截面\n受力性能,应对可能造成的风险进行评估,当有可能影响结构的\n安全时,应采取适当的结构加固措施,检测完成后应对破损部位\n和构件进行修复。\n3.0.6 无损检测方法对结构的损伤较少,现场操作便携高效,\n是检测的首选方法。但无损测试方法受测试原理局限性、现场环\n境、仪器设备、人员操作等诸多因素的影响,检测结果较直接法\n具有一定的不确定性。因此,为减少检测风险,提高检测结果的\n准确性,特别是对检测结果有疑义时,应结合直接法对检测结果\n进行验证。\n42",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 52,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 571,
+      "unique_chars": 206,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "4 氟凝土保护层厚度和钢筋间距检测\n4.1 一般规定\n4.1.1 铁人磁性原材料主要指带有铁磁性的粗细骨料、摊合料或\n者金属纤维等，这些物质会对仪器产生和干扰，导致检测结果不准\n确或者出现错误的结果。\n4.1.3 在对既有建筑进行检测时，构件通常具有饰面层，在进\n行钢筋间距检测时，完全清除饰面层进行检测不仅没有必要，而\n且也无法体现非破损检测的优势。当饰面层较薄时，其钢筋定位\n的精度还是很高的。但是在进行混凝土保护层厚度检测时，饰面\n层会带来干扰，导致不准确的检测结果，此时必须清除饰面层。\n4.1.4 保护层要求较高的部位是指受力较大部位、施工中容易\n出现保护层厚度偏差及耐久性要求较高的部位。\n4.1.5 保护层厚度可采用游标卡尺进行测量，钢筋间距可采用\n钢卷太进行测量。\n4.3 仪器性能要求\n4.3.1 国家标准《混凝土结构工程施工质量验收规范》GB\n20204- 2015 附录王“结构实体钢筋保护层厚度检验”中，对混\n凝土保护层厚度的检测误差规定不应大于 lmm，考虑到通常混\n凝土保护层厚度设计值以及国家标准《混凝土结构工程施工质量\n验收规范》GB 50204 - 2015 所人允许的实际施工误差，因此提出\n在 10mm一50mm 范围内其检测的允许误差为 lmm，多数仪器在\n此量程范围内是可以满足要求的。\n4.3.3 校准是为了保证仪器的正常工作状态和检测精度。仪器\n的主要零配件包括探头、天线等。\n43\n",
+      "clean_text": "4 氟凝土保护层厚度和钢筋间距检测\n4.1 一般规定\n4.1.1 铁人磁性原材料主要指带有铁磁性的粗细骨料、摊合料或\n者金属纤维等,这些物质会对仪器产生和干扰,导致检测结果不准\n确或者出现错误的结果。\n4.1.3 在对既有建筑进行检测时,构件通常具有饰面层,在进\n行钢筋间距检测时,完全清除饰面层进行检测不仅没有必要,而\n且也无法体现非破损检测的优势。当饰面层较薄时,其钢筋定位\n的精度还是很高的。但是在进行混凝土保护层厚度检测时,饰面\n层会带来干扰,导致不准确的检测结果,此时必须清除饰面层。\n4.1.4 保护层要求较高的部位是指受力较大部位、施工中容易\n出现保护层厚度偏差及耐久性要求较高的部位。\n4.1.5 保护层厚度可采用游标卡尺进行测量,钢筋间距可采用\n钢卷太进行测量。\n4.3 仪器性能要求\n4.3.1 国家标准《混凝土结构工程施工质量验收规范》GB\n20204- 2015 附录王“结构实体钢筋保护层厚度检验”中,对混\n凝土保护层厚度的检测误差规定不应大于 lmm,考虑到通常混\n凝土保护层厚度设计值以及国家标准《混凝土结构工程施工质量\n验收规范》GB 50204 - 2015 所人允许的实际施工误差,因此提出\n在 10mm一50mm 范围内其检测的允许误差为 lmm,多数仪器在\n此量程范围内是可以满足要求的。\n4.3.3 校准是为了保证仪器的正常工作状态和检测精度。仪器\n的主要零配件包括探头、天线等。\n43",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 53,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 664,
+      "unique_chars": 230,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "4.4 电磁感应法\n\n4.4.2 本条规定了检测前所必须进行的准备工作。\n\n首先应根据设计图纸或者结构知识，了解所检测构件中可能\n的钢筋品种、排列方式，比如框架柱一般有纵筋、短筋，了解钢\n筋分布的目的在于确定适当的检测面。检测面宜避免布置在钢筋\n排列较为密集的部位，以免相邻钢筋对检测结果产生干扰。\n\n预热可以使仪器达到稳定的工作状态。对于电子仪器，使用\n中难免受到各种干扰导致读数漂移，为保证仪器读数的准确，应\n适时检查仪器是否偏离调零时的状态。\n4.4.3 用仪器在构件上预先扫描检测，了解其大致的位置，以\n便于在细测时尽可能避开钢筋间的相互干扰，即可根据最强信和号\n或者最小指示保护层厚度来判断钢筋轴线。\n4.4.4 对于电磁感应法钢筋探测仪，其基本原理是根据钢筋对\n仪器探头所发出的电磁场感应强度来判定钢筋的大小和距离，而\n钢筋公称直径和距离是相互关联的，对于同样强度的感应信和号，\n当钢筋直径较大时，其保护层厚度较大，因此，为了准确得到混\n凝土保护层厚度值，应该按照钢筋实际直径进行设定。\n\n当2 次检测混凝土保护层厚度示值的误差超过 lmm 时，表\n明其数据的重复性出现问题，原因可能是钢筋定位出现偏差，或\n者探头的 2 次扫描方向不一致，或者仪器偏离调零时的状态，应\n检查出现偏离的原因并采取相应的处理措施。当无法排查偶离\n时，应采用直接法量测混凝土保护层厚度值。\n\n当保护层厚度值过小时，有些电磁感应法钢筋探测仪无法进\n行检测或示值偏差较大，可采用在探头下附加垫块来人为增大保\n护层的检测值。\n4.4.5 本条第 2 款规定了检测钢筋间距时，一般情况下，需要\n检测 7 根钢筋的位置，得到 6 个间距。\n44\n",
+      "clean_text": "4.4 电磁感应法\n4.4.2 本条规定了检测前所必须进行的准备工作。\n首先应根据设计图纸或者结构知识,了解所检测构件中可能\n的钢筋品种、排列方式,比如框架柱一般有纵筋、短筋,了解钢\n筋分布的目的在于确定适当的检测面。检测面宜避免布置在钢筋\n排列较为密集的部位,以免相邻钢筋对检测结果产生干扰。\n预热可以使仪器达到稳定的工作状态。对于电子仪器,使用\n中难免受到各种干扰导致读数漂移,为保证仪器读数的准确,应\n适时检查仪器是否偏离调零时的状态。\n4.4.3 用仪器在构件上预先扫描检测,了解其大致的位置,以\n便于在细测时尽可能避开钢筋间的相互干扰,即可根据最强信和号\n或者最小指示保护层厚度来判断钢筋轴线。\n4.4.4 对于电磁感应法钢筋探测仪,其基本原理是根据钢筋对\n仪器探头所发出的电磁场感应强度来判定钢筋的大小和距离,而\n钢筋公称直径和距离是相互关联的,对于同样强度的感应信和号,\n当钢筋直径较大时,其保护层厚度较大,因此,为了准确得到混\n凝土保护层厚度值,应该按照钢筋实际直径进行设定。\n当2 次检测混凝土保护层厚度示值的误差超过 lmm 时,表\n明其数据的重复性出现问题,原因可能是钢筋定位出现偏差,或\n者探头的 2 次扫描方向不一致,或者仪器偏离调零时的状态,应\n检查出现偏离的原因并采取相应的处理措施。当无法排查偶离\n时,应采用直接法量测混凝土保护层厚度值。\n当保护层厚度值过小时,有些电磁感应法钢筋探测仪无法进\n行检测或示值偏差较大,可采用在探头下附加垫块来人为增大保\n护层的检测值。\n4.4.5 本条第 2 款规定了检测钢筋间距时,一般情况下,需要\n检测 7 根钢筋的位置,得到 6 个间距。\n44",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 54,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 225,
+      "unique_chars": 119,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "4.5 雷达法\n\n4.S.1 雷达法的特点是一次扫描后能形成被测部位的断面图像，\n因此可以进行快速、大面积的扫描检测 。因为雷达法需要利用雷\n达波“电磁波的一种) 在混凝土中的传播速度来推算其传播距\n离，而雷达波在混凝土中的传播速度和其介电常数有关。故为达\n到检测所需的精度要求，应根据检测结构或构件所采用的混凝土\n的相对介电常数，对雷达仪的检测数据进行校正。\n\n4.5S.3 本条第 5 款规定了饰面层材料与混凝土介电常数应相差\n不能过大，和否则会影响混凝土中钢筋的探测准确性。\n\n45\n",
+      "clean_text": "4.5 雷达法\n4.S.1 雷达法的特点是一次扫描后能形成被测部位的断面图像,\n因此可以进行快速、大面积的扫描检测 。因为雷达法需要利用雷\n达波“电磁波的一种) 在混凝土中的传播速度来推算其传播距\n离,而雷达波在混凝土中的传播速度和其介电常数有关。故为达\n到检测所需的精度要求,应根据检测结构或构件所采用的混凝土\n的相对介电常数,对雷达仪的检测数据进行校正。\n4.5S.3 本条第 5 款规定了饰面层材料与混凝土介电常数应相差\n不能过大,和否则会影响混凝土中钢筋的探测准确性。\n45",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 55,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 351,
+      "unique_chars": 153,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "S$ 钢筋公称直径检测\n\ns$.2 抽样规定\ns.2.1 现行国家标准《混凝土结构工程施工质量验收规范》GB\n50204 规定同牌号同规格的钢筋进场检验按 60t 划分一个批次，\n建筑工程每平方米用钢量大约为 30kg，本标准规定建筑面积\n2000m2建筑用钢量大约为 60t，考虑到实际建筑的配筋为多种规\n格，按此取样是适宜的，当用钢量偏大时，应加大取样数量。\n\ns$.3 取样称量法\nS.3.1 采用取样称量法检测钢筋公称直径，调直钢筋时不得延\n伸其长度。\nS$.3.4 钢筋实际重量与理论重量的允许偏差，考虑酸洗造成重\n量损失补偿，在产品标准的基础上进行适当调整。\n\nsS.5S 检测结果评定\nS$.S$.2 常用的月牙肋钢筋内径公称尺寸允许偏差如表 1 所示。\n\n表工 月牙肋钢筋内径公称尺寸允许偏差 〈mmy)\nTe\nEEC TREEOEOIOCOEOECS\nEEC\n46\n",
+      "clean_text": "S$ 钢筋公称直径检测\ns$.2 抽样规定\ns.2.1 现行国家标准《混凝土结构工程施工质量验收规范》GB\n50204 规定同牌号同规格的钢筋进场检验按 60t 划分一个批次,\n建筑工程每平方米用钢量大约为 30kg,本标准规定建筑面积\n2000m2建筑用钢量大约为 60t,考虑到实际建筑的配筋为多种规\n格,按此取样是适宜的,当用钢量偏大时,应加大取样数量。\ns$.3 取样称量法\nS.3.1 采用取样称量法检测钢筋公称直径,调直钢筋时不得延\n伸其长度。\nS$.3.4 钢筋实际重量与理论重量的允许偏差,考虑酸洗造成重\n量损失补偿,在产品标准的基础上进行适当调整。\nsS.5S 检测结果评定\nS$.S$.2 常用的月牙肋钢筋内径公称尺寸允许偏差如表 1 所示。\n表工 月牙肋钢筋内径公称尺寸允许偏差 〈mmy)\nTe\nEEC TREEOEOIOCOEOECS\nEEC\n46",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 56,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 359,
+      "unique_chars": 150,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "6 钢筋力学性能检测\n\n6.1 一般规定\n6.1.3 在构件上截取钢筋对其承载力会造成不同程度的影响，\n取样方案既要考虑代表性，又要避免对结构造成大的损伤。因此\n取样方案、防护措施和修复方案应由结构工程师进行确认。\n\n6.2 抽样规定\n6.2.1 针对房屋建筑的构件钢筋取样进行了规定，梁、柱包含\n了剪力墙中的暗梁和暗柱。\n6.2.2 钢筋是工业产品，同规格批次产品性能较为一致，且截\n取钢筋对结构有较大损伤，因此尽量减小取样数量。\n6.2.4 不同受损程度的钢筋应分开进行检测 ，便于确定受损程\n度和范围。钢筋损伤可分为火灾和腐蚀两类。火灾损伤宜根据钢\n筋所遭受的过火温度的不同进一步分类。腐蚀包括锈蚀和其他化\n学腐蚀。\n\n6.3 检测结果评定\n6.3.2 钢筋腐蚀后，截面面积会出现一定的损失，在确定其力\n学性能时应按实际受力面积计算，并在检测结果中注明实际截面\n面积。\n\n47\n",
+      "clean_text": "6 钢筋力学性能检测\n6.1 一般规定\n6.1.3 在构件上截取钢筋对其承载力会造成不同程度的影响,\n取样方案既要考虑代表性,又要避免对结构造成大的损伤。因此\n取样方案、防护措施和修复方案应由结构工程师进行确认。\n6.2 抽样规定\n6.2.1 针对房屋建筑的构件钢筋取样进行了规定,梁、柱包含\n了剪力墙中的暗梁和暗柱。\n6.2.2 钢筋是工业产品,同规格批次产品性能较为一致,且截\n取钢筋对结构有较大损伤,因此尽量减小取样数量。\n6.2.4 不同受损程度的钢筋应分开进行检测 ,便于确定受损程\n度和范围。钢筋损伤可分为火灾和腐蚀两类。火灾损伤宜根据钢\n筋所遭受的过火温度的不同进一步分类。腐蚀包括锈蚀和其他化\n学腐蚀。\n6.3 检测结果评定\n6.3.2 钢筋腐蚀后,截面面积会出现一定的损失,在确定其力\n学性能时应按实际受力面积计算,并在检测结果中注明实际截面\n面积。\n47",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 57,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 562,
+      "unique_chars": 212,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "7 钢筋锈蚀性状检测\n7.1 一般规定\n\n7.1.1 半电池电位法是一种电化学方法。考虑到在一般的建筑\n物中，混凝土结构及构件中钢筋腐蚀通常是由于自然电化学腐蚀\n引起的，因此采用测量电化学参数来进行判断。在本标准中，规\n定了一种半电池，即铜-硫酸铜半电池;同时将混凝土与混凝土\n中的钢筋看作是另一个半电池。测量时，将铜-硫酸钢半电池与\n钢筋混凝土相连接检测钢筋的电位，根据研究积累的经验来判断\n钢筋的锈蚀性状。所以这种方法适用于已硬化混凝土中钢筋的半\n电池电位的检测，它不受混凝土的构件尺寸和钢筋保护层厚度的\n限制 。\n7.1.2 半电池电位、混凝土电阻率所判定钢筋锈蚀性状的方法\n均为间接方法，包含了大量的工程实体检测经验积累，因而，现\n场检测钢筋的实际锈蚀状况时，仍然需要进行局部的验证。\n7.1.3 混凝土的碳化导致混凝土电阻率变化，通过混凝土电阻\n率的变化及半电池点位法检测结果可以综合评估混凝土中钢筋的\n耐久性。\n\n7.2 仪器性能要求及维护\n7.2.1 使用电磁感应法钢筋探测仪是要在检测前找到钢筋的位\n置，有利于提高工作的效率。本条规定了半电池点位法钢筋锈蚀\n检测仪应具备的性能参数。\n\n将预先浸湿的电连接垫安装在刚性管底端，以使多孔塞和混\n凝土构件表面形成电通路，从而在混凝土表面和半电池之间提供\n一个低电阻的液体桥路。\n\n多孔塞一般为软木蹇，一旦干燥收缩，将会产生很大变形，\n48\n",
+      "clean_text": "7 钢筋锈蚀性状检测\n7.1 一般规定\n7.1.1 半电池电位法是一种电化学方法。考虑到在一般的建筑\n物中,混凝土结构及构件中钢筋腐蚀通常是由于自然电化学腐蚀\n引起的,因此采用测量电化学参数来进行判断。在本标准中,规\n定了一种半电池,即铜-硫酸铜半电池;同时将混凝土与混凝土\n中的钢筋看作是另一个半电池。测量时,将铜-硫酸钢半电池与\n钢筋混凝土相连接检测钢筋的电位,根据研究积累的经验来判断\n钢筋的锈蚀性状。所以这种方法适用于已硬化混凝土中钢筋的半\n电池电位的检测,它不受混凝土的构件尺寸和钢筋保护层厚度的\n限制 。\n7.1.2 半电池电位、混凝土电阻率所判定钢筋锈蚀性状的方法\n均为间接方法,包含了大量的工程实体检测经验积累,因而,现\n场检测钢筋的实际锈蚀状况时,仍然需要进行局部的验证。\n7.1.3 混凝土的碳化导致混凝土电阻率变化,通过混凝土电阻\n率的变化及半电池点位法检测结果可以综合评估混凝土中钢筋的\n耐久性。\n7.2 仪器性能要求及维护\n7.2.1 使用电磁感应法钢筋探测仪是要在检测前找到钢筋的位\n置,有利于提高工作的效率。本条规定了半电池点位法钢筋锈蚀\n检测仪应具备的性能参数。\n将预先浸湿的电连接垫安装在刚性管底端,以使多孔塞和混\n凝土构件表面形成电通路,从而在混凝土表面和半电池之间提供\n一个低电阻的液体桥路。\n多孔塞一般为软木蹇,一旦干燥收缩,将会产生很大变形,\n48",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 58,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 602,
+      "unique_chars": 233,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "影响其使用寿命。\n\n7.3 半电池电位法\n7.3.1 为了便于操作，建议测区面积不宜大于 5mX5m。一般\n辜到扩才较大的结构及构件时，测区面积控制在 5mX5m，测点\n间距可取大值，如 500mm X 500mm; 而构件尺寸相对较小时，\n如梁、柱等，测区面积相应较小,测点间距可取小值，如\n100mm久100mm。\n7.3.2 当混凝土表面有绝缘涂层介质隔离时，为了能让 2 个半\n电池形成通路，应清除绝缘层介质。为了保证半电池的电连接垫\n与测点处混凝土有良好接触，测点处混凝土表面应平整、清洁。\n如条表面有水泥浮浆或其他杂物时，应用砂轮或钢丝刷打麻，将\n其清除掉。\n7.3.3 选定好被测构件后，用电磁感应法钢筋探测仪扫摘钢筋\n的分布情况，在合适的位置羡出 2 处钢筋。用万用表测量这 2 根\n钢筋是否连通，用以验证测区内的钢筋是否与连接点的钢筋形成\n通路。然后选择其中1根钢筋用于连接电压仪。\n\n7.4 检测结果评判\n7.4.1 采用电位等值线图后，可以较直观地反映不同锈蚀性状\n的钢筋分布情况。\n7.4.2 半电池电位法检测结果评判采用《Standard Test Meth-\nod for Half-Cell Potentials of Uncoated Reinforcing Steel in Con-\ncrete》ASTM C876-91 (Reapproved 1999) 中的判据。《混凝士\n中钢筋检测技术规程》JGJ/T 152 - 2008 实施 10 年来，经过大\n量工程检测实践，证明该评定方法是可行的。\n\n49\n",
+      "clean_text": "影响其使用寿命。\n7.3 半电池电位法\n7.3.1 为了便于操作,建议测区面积不宜大于 5mX5m。一般\n辜到扩才较大的结构及构件时,测区面积控制在 5mX5m,测点\n间距可取大值,如 500mm X 500mm; 而构件尺寸相对较小时,\n如梁、柱等,测区面积相应较小,测点间距可取小值,如\n100mm久100mm。\n7.3.2 当混凝土表面有绝缘涂层介质隔离时,为了能让 2 个半\n电池形成通路,应清除绝缘层介质。为了保证半电池的电连接垫\n与测点处混凝土有良好接触,测点处混凝土表面应平整、清洁。\n如条表面有水泥浮浆或其他杂物时,应用砂轮或钢丝刷打麻,将\n其清除掉。\n7.3.3 选定好被测构件后,用电磁感应法钢筋探测仪扫摘钢筋\n的分布情况,在合适的位置羡出 2 处钢筋。用万用表测量这 2 根\n钢筋是否连通,用以验证测区内的钢筋是否与连接点的钢筋形成\n通路。然后选择其中1根钢筋用于连接电压仪。\n7.4 检测结果评判\n7.4.1 采用电位等值线图后,可以较直观地反映不同锈蚀性状\n的钢筋分布情况。\n7.4.2 半电池电位法检测结果评判采用《Standard Test Method for Half-Cell Potentials of Uncoated Reinforcing Steel in Concrete》ASTM C876-91 (Reapproved 1999) 中的判据。《混凝士\n中钢筋检测技术规程》JGJ/T 152 - 2008 实施 10 年来,经过大\n量工程检测实践,证明该评定方法是可行的。\n49",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 59,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 559,
+      "unique_chars": 223,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "8 钢筋锈蚀性状监测\n8.1 一般规定\n8.1.1 在重要或重大工程中，特别是氯离子含量较高、受腐蚀\n影响较大或有设计要求的区域往往需要对钢筋锈蚀情况进行长期\n的动态监测。如果是新建工程，可以在钢筋绑扎时、筑混凝土\n前，将腐蚀传感器预埋在混凝土内部，将传感器的接线留出，用\n于后期的数据传输。对于既有的混凝土结构，可以在需要观测的\n地方钻孔，将腐蚀传感器埋人混凝土中，用于后期的观测。\n8.2 仪器性能要求\n8.2.3 钢筋锈蚀反应是监测的目标，阳极采用与钢筋相同的材\n料，可有效监测锈蚀当前发生的深度位置，以便于判定钢筋服役\n环境是否安全。钛金属网可与参比电极组成一个电位稳定的阴\n极，阳极电位的变化，可通过与阴极稳定的电位比对，换算成电\n位差，用于腐蚀监测评估。\n8.2.4 因混凝土本身呈弱碱性，故在校准时采用弱碱性环境与\n甘末电极比对。\n8.3 钢筋锈蚀动态监测技术\n\n8.3.1 本条规定了预埋式锈蚀传感器安装的基本要求。\n\n1 由于锈蚀传感器本身有一定的尺寸，所以安装位置应具\n有一定的保护层厚度，防止因保护层厚度太薄致使阳极外露。锈\n蚀传感器基座平面的法线方向应与钢筋可能最早脱钝的方向一\n致，即确保锈蚀传感器能准确监控到腐蚀的前锋，确保监控数据\n的意义。现场安装时，一般首先制备两根细长钢筋，如直径为\n10mm 左右，长度为 300mm一500mm 即可。然后将细长钢筋与\n50\n",
+      "clean_text": "8 钢筋锈蚀性状监测\n8.1 一般规定\n8.1.1 在重要或重大工程中,特别是氯离子含量较高、受腐蚀\n影响较大或有设计要求的区域往往需要对钢筋锈蚀情况进行长期\n的动态监测。如果是新建工程,可以在钢筋绑扎时、筑混凝土\n前,将腐蚀传感器预埋在混凝土内部,将传感器的接线留出,用\n于后期的数据传输。对于既有的混凝土结构,可以在需要观测的\n地方钻孔,将腐蚀传感器埋人混凝土中,用于后期的观测。\n8.2 仪器性能要求\n8.2.3 钢筋锈蚀反应是监测的目标,阳极采用与钢筋相同的材\n料,可有效监测锈蚀当前发生的深度位置,以便于判定钢筋服役\n环境是否安全。钛金属网可与参比电极组成一个电位稳定的阴\n极,阳极电位的变化,可通过与阴极稳定的电位比对,换算成电\n位差,用于腐蚀监测评估。\n8.2.4 因混凝土本身呈弱碱性,故在校准时采用弱碱性环境与\n甘末电极比对。\n8.3 钢筋锈蚀动态监测技术\n8.3.1 本条规定了预埋式锈蚀传感器安装的基本要求。\n1 由于锈蚀传感器本身有一定的尺寸,所以安装位置应具\n有一定的保护层厚度,防止因保护层厚度太薄致使阳极外露。锈\n蚀传感器基座平面的法线方向应与钢筋可能最早脱钝的方向一\n致,即确保锈蚀传感器能准确监控到腐蚀的前锋,确保监控数据\n的意义。现场安装时,一般首先制备两根细长钢筋,如直径为\n10mm 左右,长度为 300mm一500mm 即可。然后将细长钢筋与\n50",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 60,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 533,
+      "unique_chars": 211,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "锈蚀传感器基座平面接触的部位用绝缘胶带或橡皮、塑料管套预\n对阻隔，确保稳固并绝缘。使用绝缘线或胶带将锈蚀传感器固定\n到细长钢筋的绝缘部分。将细长钢筋绑扎到选定的安装部位，确\n保稳男，即在后续的混凝土浇筑过程中不至于引起位移。最终，\n应确保锈蚀传感器基座平面的法线与腐蚀前锋线推进梯度方向一\n致，一般指向保护层最小的混凝土表面即可，即基座平面与该混\n凝土表面平行。根据保护层厚度的大小，锈蚀传感器基座可以在\n被测钢筋外侧或内侧，使得最内侧的阳极略高于被测钢筋。\n2 每一个阳极距被测钢筋或混凝土表面的距离是锈蚀监测评\n佑的重要参数，混凝土保护层的失效是由表及里的，根据不同深度\n阳极的锈蚀发生程度，可判定当前锈蚀发生的前锋位置及推进速度，\n进而判断钢筋的服役环境是否安全，以达到锈蚀监测的目的。\n3 为保证参比电极长期服役的稳定性，应采用碱性无氯凝\n胶封装。\n8. 3.2 本条规定了后装式锈蚀传感器安装的基本要求。\n1 后装式锈蚀传感器安装过程需要预先成孔，因而应根据\n钢筋的分布情况，成孔时宜避开钢筋。\n2 安装位置的确定原则同预埋式锈蚀传感器。\n3 阴极位于中心位置，阳极分布于四周〈图 1) ，布局能有\n1       b12   风16\n1              普b 外\n氏B  3  生忆\n二 和 。 天\n和\n图 1 后装式锈蚀传感器安装布局示意\n]一混凝土;2一复合电极; 3一阳极\n51\n",
+      "clean_text": "锈蚀传感器基座平面接触的部位用绝缘胶带或橡皮、塑料管套预\n对阻隔,确保稳固并绝缘。使用绝缘线或胶带将锈蚀传感器固定\n到细长钢筋的绝缘部分。将细长钢筋绑扎到选定的安装部位,确\n保稳男,即在后续的混凝土浇筑过程中不至于引起位移。最终,\n应确保锈蚀传感器基座平面的法线与腐蚀前锋线推进梯度方向一\n致,一般指向保护层最小的混凝土表面即可,即基座平面与该混\n凝土表面平行。根据保护层厚度的大小,锈蚀传感器基座可以在\n被测钢筋外侧或内侧,使得最内侧的阳极略高于被测钢筋。\n2 每一个阳极距被测钢筋或混凝土表面的距离是锈蚀监测评\n佑的重要参数,混凝土保护层的失效是由表及里的,根据不同深度\n阳极的锈蚀发生程度,可判定当前锈蚀发生的前锋位置及推进速度,\n进而判断钢筋的服役环境是否安全,以达到锈蚀监测的目的。\n3 为保证参比电极长期服役的稳定性,应采用碱性无氯凝\n胶封装。\n8. 3.2 本条规定了后装式锈蚀传感器安装的基本要求。\n1 后装式锈蚀传感器安装过程需要预先成孔,因而应根据\n钢筋的分布情况,成孔时宜避开钢筋。\n2 安装位置的确定原则同预埋式锈蚀传感器。\n3 阴极位于中心位置,阳极分布于四周〈图 1) ,布局能有\n1       b12   风16\n1              普b 外\n氏B  3  生忆\n二 和 。 天\n和\n图 1 后装式锈蚀传感器安装布局示意\n]一混凝土;2一复合电极; 3一阳极\n51",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:8. 3.2 本条规定了后装式锈蚀传感器安装的基本要求。"
+      ]
+    },
+    {
+      "physical_page": 61,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 516,
+      "unique_chars": 224,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "效反映监测点位锈蚀前锋的推进情况，利于监测评佑。\n8.3.3 传感器阴极安装过程中受污染可能会引起灵敏度降低，\n更严重可能导致失效，如阴极安装过程受到酸性物质污染，有异\n于工作环境要求的弱碱性环境，会直接导致电极失效。\n8.3.5 若存在总线接口或集线节点未能正确显示，应排查相应\n的接口是否连接正确牢靠，电缆是否存在断路。\n8.3.6 应根据需要制订监测计划，根据监测计划设定系统的监\n测参数，比如监测频次，每次监测时长等，启用监测记录后，系\n统将会自动记录监测数据，需要调取监测数据时，可于数据库中\n相应时段进行找贝。\n需要对监测数据进行分析时，可根据锈蚀监测系统测试直接\n输出的锈蚀电位曲线来分析评估被测结构及构件混凝土中钢筋的\n锈蚀状况，见示例。监测期间应确保监测系统的正常运行，可根\n据阶段性的检测结果对监测系统进行参数更新，保持监测系统动\n态有效性。\n示例: 网 2 中四条曲线，分别表示四种不同的锈蚀传感郑埋\n置深度，到第七年左右，阳极 工出现拐点，经该点之后，曲线陡\n电位\n(mv)0    rr\n0\n|\n| 1 2IN3s\n-100 一一全一-让 一一气\n_700 本 -| ~、人-\n0              5               10              15              20\n时间 〈年)\n图 2 ”动态锈蚀监测系统时间-电位例图\n1一阳极 工，2一阳极工，3一阳极焉;4一阳极T\n02\n",
+      "clean_text": "效反映监测点位锈蚀前锋的推进情况,利于监测评佑。\n8.3.3 传感器阴极安装过程中受污染可能会引起灵敏度降低,\n更严重可能导致失效,如阴极安装过程受到酸性物质污染,有异\n于工作环境要求的弱碱性环境,会直接导致电极失效。\n8.3.5 若存在总线接口或集线节点未能正确显示,应排查相应\n的接口是否连接正确牢靠,电缆是否存在断路。\n8.3.6 应根据需要制订监测计划,根据监测计划设定系统的监\n测参数,比如监测频次,每次监测时长等,启用监测记录后,系\n统将会自动记录监测数据,需要调取监测数据时,可于数据库中\n相应时段进行找贝。\n需要对监测数据进行分析时,可根据锈蚀监测系统测试直接\n输出的锈蚀电位曲线来分析评估被测结构及构件混凝土中钢筋的\n锈蚀状况,见示例。监测期间应确保监测系统的正常运行,可根\n据阶段性的检测结果对监测系统进行参数更新,保持监测系统动\n态有效性。\n示例: 网 2 中四条曲线,分别表示四种不同的锈蚀传感郑埋\n置深度,到第七年左右,阳极 工出现拐点,经该点之后,曲线陡\n电位\n(mv)0    rr\n0\n|\n| 1 2IN3s\n-100 一一全一-让 一一气\n_700 本 -| ~、人-\n0              5               10              15              20\n时间 〈年)\n图 2 ”动态锈蚀监测系统时间-电位例图\n1一阳极 工,2一阳极工,3一阳极焉;4一阳极T\n02",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 62,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 97,
+      "unique_chars": 62,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "降，即可认为在该年份锈蚀前锋线推进到此深度位置， 曲线后续\n时间的下降段，可表示锈蚀进行的程度，到第十二年以后，曲线\n出现近似水平段，即表示，该深度处已进入到严重锈蚀阶段，其\n他三条曲线分析类似。\n\n053\n",
+      "clean_text": "降,即可认为在该年份锈蚀前锋线推进到此深度位置, 曲线后续\n时间的下降段,可表示锈蚀进行的程度,到第十二年以后,曲线\n出现近似水平段,即表示,该深度处已进入到严重锈蚀阶段,其\n他三条曲线分析类似。\n053",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 63,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 205,
+      "unique_chars": 93,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "9 基桩钢筋笼长度检测\n9.1 一般规定\n9.1.1 由于钻孔偏差，测试深度太长容易造成较大的误差。\n9.1.2 现场检测前，应考虑被测基桩周围环境磁场对检测的\n影响。\n9.3 和磁测井法\n9.3.1 桩内成孔检测和桩侧成孔检测见图 3。\n4                       4\nHH               <和>\n由   ，           上上一;\n中中可               四和台\n]                    1\nJ册.               有\n吉    |吕\n4    站      4\n(a) 探测孔位于桩身中               (b) 探测孔位于柑身外\n图3 磁测井法检测示意\n1一基桩钢筋笼; 2一基桩钢筋笼底; 3一探测孔; 4一探头;5一磁测井仪\n04\n",
+      "clean_text": "9 基桩钢筋笼长度检测\n9.1 一般规定\n9.1.1 由于钻孔偏差,测试深度太长容易造成较大的误差。\n9.1.2 现场检测前,应考虑被测基桩周围环境磁场对检测的\n影响。\n9.3 和磁测井法\n9.3.1 桩内成孔检测和桩侧成孔检测见图 3。\n4                       4\nHH               <和>\n由   ,           上上一;\n中中可               四和台\n]                    1\nJ册.               有\n吉    |吕\n4    站      4\n(a) 探测孔位于桩身中               (b) 探测孔位于柑身外\n图3 磁测井法检测示意\n1一基桩钢筋笼; 2一基桩钢筋笼底; 3一探测孔; 4一探头;5一磁测井仪\n04",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 64,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 192,
+      "unique_chars": 95,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "附录 A 电磁感应法钢筋探测仪的校准方法\nA. 1 校准试件的制作\nA.工1 对于电磁感应法钢筋探测仪，一般来说，用一定厚度的\n隔离材料进行校准即可，为了方便，此条不对试件的制作进行强\n行规定，而是提供参考，根据实际条件选择使用。试件的参考尺\n二主要考虑了保护层厚度测试精度的需要，可以根据实际条件加\n大尺寸。只要不对电磁感应法钢筋探测仪产生电磁干扰，多数电\n磁感应式仪器对隔离材料的材质是没有要求的。\n059\n",
+      "clean_text": "附录 A 电磁感应法钢筋探测仪的校准方法\nA. 1 校准试件的制作\nA.工1 对于电磁感应法钢筋探测仪,一般来说,用一定厚度的\n隔离材料进行校准即可,为了方便,此条不对试件的制作进行强\n行规定,而是提供参考,根据实际条件选择使用。试件的参考尺\n二主要考虑了保护层厚度测试精度的需要,可以根据实际条件加\n大尺寸。只要不对电磁感应法钢筋探测仪产生电磁干扰,多数电\n磁感应式仪器对隔离材料的材质是没有要求的。\n059",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 65,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 626,
+      "unique_chars": 220,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "附录C 混凝土电阻率检测\n\nC.0.2 ”为了便于操作，建议测区面积不宜大于 5mX5m。一般\n磁到尺寸较大的结构及构件时，测区面积控制在 5mX5m，测操\n间距可取大值，如 600mm X 600mm; 而构件尺寸相对较小时，\n如梁、柱等，测区面积相应较小， 测点间距可取小值，如\n300mm久300mm。\n\nC.0.3 ”当混凝土表面有绝缘涂层介质隔离时，为了能让四电极\n与混凝土表面形成通路，应清除绝缘层介质。为了保证电极与测\n点处混凝土有良好接触，测点处混凝土表面应平整、清洁。如本\n表面有水泥浮浆或其他杂物时，应该用砂轮或钢丝刷打磨，将其\nC.0.4 本条规定了采用四电极法检测混凝土电阻率的具体\n步又。\n\n1 环境温度对混凝土电阻率有一定影响，经冻融试验发现，\n混凝土的电阻率随着温度降低而增大，低于0OC时，由于混凝土\n内部水由液相转换成固相，会使混凝土电阻率增大梯度更为明\n显，而高于 40C时，由于水汽作用，会使混凝土电阻率减小棉\n度更为明显;四电极在 20C左右测试混凝土电阻率具有最好的\n准度，因而，需要记录好测试环境的温度，以便引入混凝土电阻\n率测试值的温度修正量。\n\ns 由于钢筋的电导率远高于混凝土,混凝土中表层钢筋的\n存在会导致混凝土电阻率测试值偏小，采用四电极测试时， 应尽\n量避免四电极中轴线与钢筋走向平行，当双向配筋无可避免时，\n应尽量使四电极中轴线远离钢筋正上方，以最大程度减小来自钢\n筋的影响。可采用与钢筋成对角线的方式进行测量，如图 4 所\n示。如果钢筋间距太过接近，无法避开，则可以与钢筋成直角进\n\n50\n",
+      "clean_text": "附录C 混凝土电阻率检测\nC.0.2 ”为了便于操作,建议测区面积不宜大于 5mX5m。一般\n磁到尺寸较大的结构及构件时,测区面积控制在 5mX5m,测操\n间距可取大值,如 600mm X 600mm; 而构件尺寸相对较小时,\n如梁、柱等,测区面积相应较小, 测点间距可取小值,如\n300mm久300mm。\nC.0.3 ”当混凝土表面有绝缘涂层介质隔离时,为了能让四电极\n与混凝土表面形成通路,应清除绝缘层介质。为了保证电极与测\n点处混凝土有良好接触,测点处混凝土表面应平整、清洁。如本\n表面有水泥浮浆或其他杂物时,应该用砂轮或钢丝刷打磨,将其\nC.0.4 本条规定了采用四电极法检测混凝土电阻率的具体\n步又。\n1 环境温度对混凝土电阻率有一定影响,经冻融试验发现,\n混凝土的电阻率随着温度降低而增大,低于0OC时,由于混凝土\n内部水由液相转换成固相,会使混凝土电阻率增大梯度更为明\n显,而高于 40C时,由于水汽作用,会使混凝土电阻率减小棉\n度更为明显;四电极在 20C左右测试混凝土电阻率具有最好的\n准度,因而,需要记录好测试环境的温度,以便引入混凝土电阻\n率测试值的温度修正量。\ns 由于钢筋的电导率远高于混凝土,混凝土中表层钢筋的\n存在会导致混凝土电阻率测试值偏小,采用四电极测试时, 应尽\n量避免四电极中轴线与钢筋走向平行,当双向配筋无可避免时,\n应尽量使四电极中轴线远离钢筋正上方,以最大程度减小来自钢\n筋的影响。可采用与钢筋成对角线的方式进行测量,如图 4 所\n示。如果钢筋间距太过接近,无法避开,则可以与钢筋成直角进\n50",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 66,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 75,
+      "unique_chars": 42,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.7071,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "行测量，如图 5 所示。\n且        和                    局\n        8              N 站\n-rrT7777T7T7 7     六T7TT7厂三三\nR      w              症  半\n二        二              克     局\nPTTTOCETTTTTTI IT三         LJ     由\n        |              国     四     晤\n图4                                图5\n7\n",
+      "clean_text": "行测量,如图 5 所示。\n且        和                    局\n        8              N 站\n-rrT7777T7T7 7     六T7TT7厂三三\nR      w              症  半\n二        二              克     局\nPTTTOCETTTTTTI IT三         LJ     由\n        |              国     四     晤\n图4                                图5\n7",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 150,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 2,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 132,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 3,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 244,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 4,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 509,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 5,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 188,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 6,
+      "role": "toc",
+      "part": "",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 291,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 7,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 76,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 8,
+      "role": "toc",
+      "part": "",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 926,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 9,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 879,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 10,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 140,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "1.0.1",
+        "1.0.2",
+        "1.0.3"
+      ]
+    },
+    {
+      "page": 11,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 524,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.1.5",
+        "2.1.6",
+        "2.1.7"
+      ]
+    },
+    {
+      "page": 12,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 237,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 13,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 284,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "3.0.1",
+        "3.0.2",
+        "3.0.3",
+        "3.0.4",
+        "3.0.5",
+        "3.0.6"
+      ]
+    },
+    {
+      "page": 14,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 544,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.1.1",
+        "4.1.2",
+        "4.1.3",
+        "4.1.4",
+        "4.1.5",
+        "4.2.1",
+        "4.2.2",
+        "4.3.1"
+      ]
+    },
+    {
+      "page": 15,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 630,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.3.1",
+        "4.3.2",
+        "4.3.3",
+        "4.4.1",
+        "4.4.2",
+        "4.4.3",
+        "4.4.4"
+      ]
+    },
+    {
+      "page": 16,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 656,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.4.4",
+        "4.4.5",
+        "4.4.6",
+        "4.4.7",
+        "4.5.1"
+      ]
+    },
+    {
+      "page": 17,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 608,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.5.1",
+        "4.5.2",
+        "4.5.3",
+        "4.5.4",
+        "4.6.1",
+        "4.6.2"
+      ]
+    },
+    {
+      "page": 18,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 542,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.6.2",
+        "4.7.1",
+        "4.7.2",
+        "4.7.3"
+      ]
+    },
+    {
+      "page": 19,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 219,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.7.3",
+        "4.7.4",
+        "4.7.5"
+      ]
+    },
+    {
+      "page": 20,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 401,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "5.1.1",
+        "5.1.2",
+        "5.1.3",
+        "5.2.1",
+        "5.2.2",
+        "5.3.1"
+      ]
+    },
+    {
+      "page": 21,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 423,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "5.3.1",
+        "5.3.2",
+        "5.3.3",
+        "5.3.4"
+      ]
+    },
+    {
+      "page": 22,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 312,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "5.3.4",
+        "5.4.1",
+        "5.4.2",
+        "5.4.3"
+      ]
+    },
+    {
+      "page": 23,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 218,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "5.4.3",
+        "5.5.1",
+        "5.5.2"
+      ]
+    },
+    {
+      "page": 24,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 475,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "6.1.1",
+        "6.1.2",
+        "6.1.3",
+        "6.2.1"
+      ]
+    },
+    {
+      "page": 25,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 667,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "6.2.1",
+        "6.2.3",
+        "6.2.4",
+        "6.3.1",
+        "6.3.2",
+        "6.3.3",
+        "6.3.4",
+        "6.3.5",
+        "6.3.6"
+      ]
+    },
+    {
+      "page": 26,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 556,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "7.1.1",
+        "7.1.2",
+        "7.1.3",
+        "7.2.1"
+      ]
+    },
+    {
+      "page": 27,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 278,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "7.2.1",
+        "7.2.2",
+        "7.3.1"
+      ]
+    },
+    {
+      "page": 28,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 655,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "7.3.1",
+        "7.3.2",
+        "7.3.3",
+        "7.3.4",
+        "7.3.5",
+        "7.3.6",
+        "7.3.7"
+      ]
+    },
+    {
+      "page": 29,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 532,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "7.3.7",
+        "7.3.8",
+        "7.4.1",
+        "7.4.2"
+      ]
+    },
+    {
+      "page": 30,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 154,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "7.4.2"
+      ]
+    },
+    {
+      "page": 31,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 338,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "8.1.1",
+        "8.1.2",
+        "8.2.1",
+        "8.2.2",
+        "8.2.3"
+      ]
+    },
+    {
+      "page": 32,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 472,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "8.2.3",
+        "8.2.4",
+        "8.3.1",
+        "8.3.2"
+      ]
+    },
+    {
+      "page": 33,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 224,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "8.3.2",
+        "8.3.3",
+        "8.3.4",
+        "8.3.5",
+        "8.3.6"
+      ]
+    },
+    {
+      "page": 34,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 430,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "9.1.1",
+        "9.1.2",
+        "9.2.1",
+        "9.2.2",
+        "9.2.3",
+        "9.2.4",
+        "9.2.5",
+        "9.3.1",
+        "9.3.2"
+      ]
+    },
+    {
+      "page": 35,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 471,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "9.3.2",
+        "9.3.3",
+        "9.3.4",
+        "9.4.1",
+        "9.4.2"
+      ]
+    },
+    {
+      "page": 36,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 397,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "9.4.2",
+        "9.4.3"
+      ]
+    },
+    {
+      "page": 37,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 509,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "A.1.1",
+        "A.1.2",
+        "A.1.3",
+        "A.2.1",
+        "A.2.2",
+        "A.3.1",
+        "A.3.2"
+      ]
+    },
+    {
+      "page": 38,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 415,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "A.3.2",
+        "A.3.3",
+        "A.3.4",
+        "A.3.5"
+      ]
+    },
+    {
+      "page": 39,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 565,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "B.1.1",
+        "B.1.2",
+        "B.1.3",
+        "B.2.1",
+        "B.2.2",
+        "B.3.1",
+        "B.3.2",
+        "B.3.3"
+      ]
+    },
+    {
+      "page": 40,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 309,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "B.3.3",
+        "B.3.4",
+        "B.3.5",
+        "B.3.6"
+      ]
+    },
+    {
+      "page": 41,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 602,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "C.0.1",
+        "C.0.2",
+        "C.0.3",
+        "C.0.4"
+      ]
+    },
+    {
+      "page": 42,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 72,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "C.0.5"
+      ]
+    },
+    {
+      "page": 43,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 198,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 44,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 187,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 45,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 8,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 46,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 42,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 47,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 568,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 48,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 297,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 49,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 95,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 50,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 383,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 51,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 304,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "3.0.1",
+        "3.0.3",
+        "3.0.6"
+      ]
+    },
+    {
+      "page": 52,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 571,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.1.1",
+        "4.1.3",
+        "4.1.4",
+        "4.1.5",
+        "4.3.1",
+        "4.3.3"
+      ]
+    },
+    {
+      "page": 53,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 664,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.4.2",
+        "4.4.3",
+        "4.4.4",
+        "4.4.5"
+      ]
+    },
+    {
+      "page": 54,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 225,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.5.1"
+      ]
+    },
+    {
+      "page": 55,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 351,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "5.2.1",
+        "5.3.1",
+        "5.3.4",
+        "5.5.2"
+      ]
+    },
+    {
+      "page": 56,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 359,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "6.1.3",
+        "6.2.1",
+        "6.2.2",
+        "6.2.4",
+        "6.3.2"
+      ]
+    },
+    {
+      "page": 57,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 562,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "7.1.1",
+        "7.1.2",
+        "7.1.3",
+        "7.2.1"
+      ]
+    },
+    {
+      "page": 58,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 602,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "7.2.1",
+        "7.3.1",
+        "7.3.2",
+        "7.3.3",
+        "7.4.1",
+        "7.4.2"
+      ]
+    },
+    {
+      "page": 59,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 559,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "8.1.1",
+        "8.2.3",
+        "8.2.4",
+        "8.3.1"
+      ]
+    },
+    {
+      "page": 60,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 533,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "8.3.1",
+        "8.3.2"
+      ]
+    },
+    {
+      "page": 61,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 516,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "8.3.2",
+        "8.3.3",
+        "8.3.5",
+        "8.3.6"
+      ]
+    },
+    {
+      "page": 62,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 97,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "8.3.6"
+      ]
+    },
+    {
+      "page": 63,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 205,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "9.1.1",
+        "9.1.2",
+        "9.3.1"
+      ]
+    },
+    {
+      "page": 64,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 192,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 65,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 626,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "C.0.2",
+        "C.0.3",
+        "C.0.4"
+      ]
+    },
+    {
+      "page": 66,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 75,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "C.0.4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1423 @@
+{
+  "edition_id": "GB 50003-2011",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "swallowed_clause",
+      "severity": "error",
+      "detail": "10.1.2 正文内出现污染条号「10. l. 2」，疑似吞条",
+      "part": "正文",
+      "clause_no": "10.1.2",
+      "page": 94,
+      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.5.3 → 6.5.5 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "6.5.5",
+      "page": 59,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.4.5 → 7.4.7 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "7.4.7",
+      "page": 73,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "2.1.7 → 2.1.12 跳号（缺 4 条）",
+      "part": "条文说明",
+      "clause_no": "2.1.12",
+      "page": 145,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "2.1.5 → 2.1.7 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "2.1.7",
+      "page": 145,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "3.2.3 → 3.2.5 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "3.2.5",
+      "page": 155,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.2.2 → 6.2.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "6.2.4",
+      "page": 165,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.2.4 → 6.2.6 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "6.2.6",
+      "page": 165,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.2.8 → 6.2.11 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "6.2.11",
+      "page": 166,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.2.6 → 6.2.8 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "6.2.8",
+      "page": 166,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.3.1 → 6.3.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "6.3.3",
+      "page": 166,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.4.2 → 6.4.5 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "6.4.5",
+      "page": 168,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.5.2 → 6.5.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "6.5.4",
+      "page": 170,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.1.3 → 7.1.6 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "7.1.6",
+      "page": 172,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.2.1 → 7.2.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "7.2.3",
+      "page": 172,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "8.2.2 → 8.2.7 跳号（缺 4 条）",
+      "part": "条文说明",
+      "clause_no": "8.2.7",
+      "page": 180,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "9.2.3 → 9.2.5 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "9.2.5",
+      "page": 181,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.2.4 → 10.2.6 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "10.2.6",
+      "page": 195,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.3.2 → 10.3.5 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "10.3.5",
+      "page": 196,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.3.5 → 10.3.7 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "10.3.7",
+      "page": 197,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.4.3 → 10.4.8 跳号（缺 4 条）",
+      "part": "条文说明",
+      "clause_no": "10.4.8",
+      "page": 197,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.4.9 → 10.4.11 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "10.4.11",
+      "page": 198,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "10.5.2 → 10.5.6 跳号（缺 3 条）",
+      "part": "条文说明",
+      "clause_no": "10.5.6",
+      "page": 199,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "第 12 页疑似污染条号：1. O. 2",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "对照原页确认条号，保留原文并登记差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "第 12 页疑似污染条号：1. O. 3",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "对照原页确认条号，保留原文并登记差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "第 12 页疑似污染条号：1. O. 4",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "对照原页确认条号，保留原文并登记差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "第 12 页疑似污染条号：1. O. 5",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "对照原页确认条号，保留原文并登记差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "1.0.2 条号原文存在污染写法「1. O. 2」，已正确切分",
+      "part": "正文",
+      "clause_no": "1.0.2",
+      "page": 12,
+      "suggested_action": "对照原页确认条号，保留原文并登记差异",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "正文",
+      "clause_no": "1.0.2",
+      "page": 12,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "1.0.3 条号原文存在污染写法「1. O. 3」，已正确切分",
+      "part": "正文",
+      "clause_no": "1.0.3",
+      "page": 12,
+      "suggested_action": "对照原页确认条号，保留原文并登记差异",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "正文",
+      "clause_no": "1.0.3",
+      "page": 12,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "1.0.4 条号原文存在污染写法「1. O. 4」，已正确切分",
+      "part": "正文",
+      "clause_no": "1.0.4",
+      "page": 12,
+      "suggested_action": "对照原页确认条号，保留原文并登记差异",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "正文",
+      "clause_no": "1.0.4",
+      "page": 12,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "1.0.5 条号原文存在污染写法「1. O. 5」，已正确切分",
+      "part": "正文",
+      "clause_no": "1.0.5",
+      "page": 12,
+      "suggested_action": "对照原页确认条号，保留原文并登记差异",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "正文",
+      "clause_no": "1.0.5",
+      "page": 12,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "第 95 页疑似污染条号：10. l. 2",
+      "part": "",
+      "clause_no": "",
+      "page": 95,
+      "suggested_action": "对照原页确认条号，保留原文并登记差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "第 143 页疑似污染条号：1. O. 2",
+      "part": "",
+      "clause_no": "",
+      "page": 143,
+      "suggested_action": "对照原页确认条号，保留原文并登记差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "第 144 页疑似污染条号：1. O. 3",
+      "part": "",
+      "clause_no": "",
+      "page": 144,
+      "suggested_action": "对照原页确认条号，保留原文并登记差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "第 156 页疑似污染条号：4. l. 5",
+      "part": "",
+      "clause_no": "",
+      "page": 156,
+      "suggested_action": "对照原页确认条号，保留原文并登记差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "4.1.5 条号原文存在污染写法「4. l. 5」，已正确切分",
+      "part": "条文说明",
+      "clause_no": "4.1.5",
+      "page": 156,
+      "suggested_action": "对照原页确认条号，保留原文并登记差异",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_normalized",
+      "severity": "warn",
+      "detail": "条文号含 OCR/排版污染字符，已按数值归一用于切分；原文保留在 raw_text",
+      "part": "条文说明",
+      "clause_no": "4.1.5",
+      "page": 156,
+      "suggested_action": "对照原页确认条号，必要时在 review_ledger 记录差异",
+      "source": "extract"
+    },
+    {
+      "type": "clause_number_out_of_order",
+      "severity": "warn",
+      "detail": "9.2.4 → 9.2.2 条号未递增",
+      "part": "条文说明",
+      "clause_no": "9.2.2",
+      "page": 181,
+      "suggested_action": "核对是否跨页/OCR 导致条号错位",
+      "source": "check"
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "4.1.5 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "4.1.5",
+      "page": 31,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "4.1.6 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "4.1.6",
+      "page": 33,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "4.3.3 文本层存在 OCR 污染字符：:;",
+      "part": "正文",
+      "clause_no": "4.3.3",
+      "page": 37,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "6.3.4 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "6.3.4",
+      "page": 54,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "7.1.3 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "7.1.3",
+      "page": 61,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "7.4.4 文本层存在 OCR 污染字符：飞",
+      "part": "正文",
+      "clause_no": "7.4.4",
+      "page": 71,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "7.4.5 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "7.4.5",
+      "page": 72,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "表 8.2.3 文本层存在 OCR 污染字符：;;、;;",
+      "part": "正文",
+      "clause_no": "",
+      "page": 77,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "8.2.7 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "8.2.7",
+      "page": 80,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "9.2.4 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "9.2.4",
+      "page": 83,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "9.4.6 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "9.4.6",
+      "page": 90,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "9.4.10 文本层存在 OCR 污染字符：~、~",
+      "part": "正文",
+      "clause_no": "9.4.10",
+      "page": 91,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "表 10.1.6 文本层存在 OCR 污染字符：~、~",
+      "part": "正文",
+      "clause_no": "",
+      "page": 97,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "表 10.5.10 文本层存在 OCR 污染字符：~、~",
+      "part": "正文",
+      "clause_no": "",
+      "page": 119,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "表 10.5.9-2 文本层存在 OCR 污染字符：~、~、~、~",
+      "part": "正文",
+      "clause_no": "",
+      "page": 119,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "10.5.13 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "10.5.13",
+      "page": 120,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "表 10.5.14 文本层存在 OCR 污染字符：~、~、~、~、~ 等 7 处",
+      "part": "正文",
+      "clause_no": "",
+      "page": 121,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "表 D.0.1-3 文本层存在 OCR 污染字符：;;",
+      "part": "附录",
+      "clause_no": "",
+      "page": 132,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "3.2.1 文本层存在 OCR 污染字符：~",
+      "part": "条文说明",
+      "clause_no": "3.2.1",
+      "page": 149,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "6.5.2 文本层存在 OCR 污染字符：~",
+      "part": "条文说明",
+      "clause_no": "6.5.2",
+      "page": 169,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "6.5.7 文本层存在 OCR 污染字符：~",
+      "part": "条文说明",
+      "clause_no": "6.5.7",
+      "page": 170,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "7.3.2 文本层存在 OCR 污染字符：飞",
+      "part": "条文说明",
+      "clause_no": "7.3.2",
+      "page": 172,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "7.3.10 文本层存在 OCR 污染字符：~、~",
+      "part": "条文说明",
+      "clause_no": "7.3.10",
+      "page": 177,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "8.1.2 文本层存在 OCR 污染字符：:;",
+      "part": "条文说明",
+      "clause_no": "8.1.2",
+      "page": 179,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "10.1.3 文本层存在 OCR 污染字符：~",
+      "part": "条文说明",
+      "clause_no": "10.1.3",
+      "page": 190,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "10.3.1 文本层存在 OCR 污染字符：飞",
+      "part": "条文说明",
+      "clause_no": "10.3.1",
+      "page": 196,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "10.5.9 文本层存在 OCR 污染字符：~、~",
+      "part": "条文说明",
+      "clause_no": "10.5.9",
+      "page": 200,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "3.2.3 正文行首出现独立条号「3.2.1」，疑似吞条",
+      "part": "正文",
+      "clause_no": "3.2.3",
+      "page": 28,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "8.2.8 正文行首出现独立条号「8.2.5」，疑似吞条",
+      "part": "正文",
+      "clause_no": "8.2.8",
+      "page": 80,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "9.2.2 正文行首出现独立条号「3.2.1」，疑似吞条",
+      "part": "正文",
+      "clause_no": "9.2.2",
+      "page": 83,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "10.1.11 正文行首出现独立条号「6.1.9」，疑似吞条",
+      "part": "正文",
+      "clause_no": "10.1.11",
+      "page": 99,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "10.2.2 正文行首出现独立条号「00.2.2」，疑似吞条",
+      "part": "正文",
+      "clause_no": "10.2.2",
+      "page": 102,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "10.4.11 正文行首出现独立条号「10.3.4」，疑似吞条",
+      "part": "正文",
+      "clause_no": "10.4.11",
+      "page": 114,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "10.5.4 正文行首出现独立条号「3.2.2」，疑似吞条",
+      "part": "正文",
+      "clause_no": "10.5.4",
+      "page": 116,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "2.1.5 正文行首出现独立条号「2.1.6」，疑似吞条",
+      "part": "条文说明",
+      "clause_no": "2.1.5",
+      "page": 145,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "4.1.5 正文行首出现独立条号「3.2.3」，疑似吞条",
+      "part": "条文说明",
+      "clause_no": "4.1.5",
+      "page": 156,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "9.4.11 正文行首出现独立条号「9.3.2」，疑似吞条",
+      "part": "条文说明",
+      "clause_no": "9.4.11",
+      "page": 187,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "10.3.2 正文行首出现独立条号「10.3.4」，疑似吞条",
+      "part": "条文说明",
+      "clause_no": "10.3.2",
+      "page": 196,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "10.5.8 正文行首出现独立条号「10.4.8」，疑似吞条",
+      "part": "条文说明",
+      "clause_no": "10.5.8",
+      "page": 200,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表3.2.2 采用:」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "3.2.2",
+      "page": 26,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表4.3.1」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "4.3.1",
+      "page": 36,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.2.5」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.5",
+      "page": 46,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表10.2.1」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.2.1",
+      "page": 102,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表10.2.2」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.2.2",
+      "page": 102,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表10.3.1」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.3.1",
+      "page": 107,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表10.3.4」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.3.4",
+      "page": 108,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 124 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 124,
+      "suggested_action": "补录表号或确认是否续表",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 124 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 124,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 124,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表D. 0.1-3 采用或按下列公式计」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "",
+      "page": 128,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 133 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 133,
+      "suggested_action": "补录表号或确认是否续表",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 133 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 133,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 133,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 3.2.2 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 27,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 3.2.5-1 第 6 行列数 4 ≠ 表头列数 5",
+      "part": "正文",
+      "clause_no": "",
+      "page": 28,
+      "suggested_action": "核对合并单元格/列对齐，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 4.3.1 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 37,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 9.2.5 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 86,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 10.1.2 第 8 行列数 13 ≠ 表头列数 15",
+      "part": "正文",
+      "clause_no": "",
+      "page": 94,
+      "suggested_action": "核对合并单元格/列对齐，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 10.3.4 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 109,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 124,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 B.0.2-5 缺少表题",
+      "part": "附录",
+      "clause_no": "",
+      "page": 125,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 133,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 4 标题不一致：目录「基本设计规定」/ 正文「毛料石、毛石砌体采用的砂浆强度等级」",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 2.2 标题不一致：目录「符号」/ 正文「符」",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 3.1 标题不一致：目录「材料强度等级 .11」/ 正文「材料强度等级」",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 6.2 标题不一致：目录「→般构造要求」/ 正文「一般构造要求」",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "appendix A 标题不一致：目录「石材的规格尺寸及其强度等级的确定方法」/ 正文「石材的规格尺寸及其」",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "appendix B 标题不一致：目录「各类砌体强度平均值的计算公式和强度标准值」/ 正文「各类砌体强度平均值的计算」",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "appendix D 标题不一致：目录「影响系数伊和弘」/ 正文「影响系数伊和伊n」",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 10.3 标题不一致：目录「t昆凝土砌块砌体构件」/ 正文「混凝土砌块砌体构件」",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 10.4 标题不一致：目录「底部框架抗震墙砌体房屋抗震构件」/ 正文「底部框架-抗震墙砌体房屋抗震构件」",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 10.5 标题不一致：目录「配筋砌块砌体抗震墙」/ 正文「节的规定」",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 7 标题不一致：目录「Ring Beams 、 Beams」/ 正文「圈梁、过梁、墙梁及挑梁」",
+      "part": "",
+      "clause_no": "",
+      "page": 9,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 10.2 标题不一致：目录「Brick Masonry Members」/ 正文「砖砌体构件」",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 7.2 标题不一致：目录「Lintels」/ 正文「过梁」",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 8.2 标题不一致：目录「Composite Brick Masonry Members」/ 正文「组合砖砌体构件」",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 4.1.4：按续行并入原条（第 31 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "4.1.4",
+      "page": 31,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 5.2.2：按续行并入原条（第 42 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "5.2.2",
+      "page": 43,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 6.5.7：按续行并入原条（第 59 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "6.5.7",
+      "page": 59,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 6.5.7：按续行并入原条（第 59 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "6.5.7",
+      "page": 60,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 7.3.3：按续行并入原条（第 64 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "7.3.3",
+      "page": 64,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 7.4.3：按续行并入原条（第 71 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "7.4.3",
+      "page": 71,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 7.4.4：按续行并入原条（第 71 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "7.4.4",
+      "page": 71,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 7.4.3：按续行并入原条（第 71 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "7.4.3",
+      "page": 72,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 7.4.4：按续行并入原条（第 71 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "7.4.4",
+      "page": 72,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 8.1.2：按续行并入原条（第 74 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "8.1.2",
+      "page": 74,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 8.1.2：按续行并入原条（第 74 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "8.1.2",
+      "page": 75,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 8.2.1：按续行并入原条（第 75 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "8.2.1",
+      "page": 76,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 9.2.5：按续行并入原条（第 85 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "9.2.5",
+      "page": 85,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 9.4.6：按续行并入原条（第 90 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "9.4.6",
+      "page": 91,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 9.4.13：按续行并入原条（第 93 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "9.4.13",
+      "page": 93,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 10.1.5：按续行并入原条（第 97 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "10.1.5",
+      "page": 97,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 10.3.2：按续行并入原条（第 107 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "10.3.2",
+      "page": 108,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 10.1.2：按续行并入原条（第 94 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "10.1.2",
+      "page": 110,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "条文说明重复条号 10.4.9：按续行并入原条（第 198 页起），未新建条文",
+      "part": "条文说明",
+      "clause_no": "10.4.9",
+      "page": 200,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "info",
+      "detail": "第 137 页为文本层 + OCR 混合来源",
+      "part": "",
+      "clause_no": "",
+      "page": 137,
+      "suggested_action": "",
+      "source": "extract"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 9.2「正截面受压承载力计算」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 82,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    }
+  ]
+}

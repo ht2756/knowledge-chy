@@ -1,0 +1,176 @@
+{
+  "edition_id": "JGJ/T 139-2001",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "table_incomplete",
+      "severity": "error",
+      "detail": "表 2 标记为续表但无数据行",
+      "part": "正文",
+      "clause_no": "",
+      "page": 45,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "error",
+      "detail": "表 ? 标记为续表但无数据行",
+      "part": "正文",
+      "clause_no": "",
+      "page": 45,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "doc_type_low_confidence",
+      "severity": "warn",
+      "detail": "文档类型路由证据不足，按 engineering_standard 解析：无明确路由证据，默认按工程标准解析",
+      "part": "",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "用 --doc-type 显式指定后重跑",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 45 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 45,
+      "suggested_action": "补录表号或确认是否续表",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 45 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 45,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 45,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 46 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 46,
+      "suggested_action": "补录表号或确认是否续表",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "第 46 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 46,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 46,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 2 无数据行",
+      "part": "正文",
+      "clause_no": "",
+      "page": 45,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 2 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 45,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 无数据行",
+      "part": "正文",
+      "clause_no": "",
+      "page": 45,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 45,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 无数据行",
+      "part": "正文",
+      "clause_no": "",
+      "page": 46,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 46,
+      "suggested_action": "",
+      "source": "check"
+    },
+    {
+      "type": "toc_missing",
+      "severity": "warn",
+      "detail": "未解析到目录条目，无法做目录与正文对账",
+      "part": "",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "确认目次页是否有可识别文本层或补 OCR",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "info",
+      "detail": "第 40 页为文本层 + OCR 混合来源",
+      "part": "",
+      "clause_no": "",
+      "page": 40,
+      "suggested_action": "",
+      "source": "extract"
+    }
+  ]
+}

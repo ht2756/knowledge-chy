@@ -1,0 +1,2222 @@
+{
+  "edition_id": "JGJ/T 23-2011",
+  "page_count": 35,
+  "page_profiles": [
+    {
+      "physical_page": 1,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 12,
+      "unique_chars": 10,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.6931,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        393.0,
+        567.0
+      ],
+      "raw_text": "TS 1          定  价:_ 4100 元\n",
+      "clean_text": "TS 1          定  价:_ 4100 元",
+      "normalization_notes": [
+        "double_spread_split:aspect_image"
+      ]
+    },
+    {
+      "physical_page": 1,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 179,
+      "unique_chars": 79,
+      "image_area_ratio": 0.4427,
+      "aspect_ratio": 0.6931,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        393.0,
+        0.0,
+        786.0,
+        567.0
+      ],
+      "raw_text": "UDC                                                           风\n中华人民共和国行业标准     吕d\n\n                                             JGJ/ZT 23-2011\n    四                                         备案号J115 -2011\n\n回弹法检测混凝土抗压强度技术规程\n\nTechnical specification for inspecting of concrete\ncompressive Strength by rebound method\n\n    2011 -05 -03 发布                   2011 -12 -01 实施\n    中华人民共和国住房和城乡建设部 发布\n",
+      "clean_text": "UDC                                                           风\n中华人民共和国行业标准     吕d\n                                             JGJ/ZT 23-2011\n    四                                         备案号J115 -2011\n回弹法检测混凝土抗压强度技术规程\nTechnical specification for inspecting of concrete\ncompressive Strength by rebound method\n    2011 -05 -03 发布                   2011 -12 -01 实施\n    中华人民共和国住房和城乡建设部 发布",
+      "normalization_notes": [
+        "double_spread_split:aspect_image"
+      ]
+    },
+    {
+      "physical_page": 2,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "unreadable",
+      "char_count": 1,
+      "unique_chars": 1,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.5496,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        311.6040609137056,
+        567.0
+      ],
+      "raw_text": "        四\n",
+      "clean_text": "        四",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 2,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 169,
+      "unique_chars": 79,
+      "image_area_ratio": 0.5482,
+      "aspect_ratio": 0.8384,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        311.6040609137056,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "                            中华人民共和国行业标准\n回弹法检测混凝土抗压强度技术规程\nTechnical specification for inspecting of concrete\ncompressive strength by rebound method\nJGJLT 23 -2011\n批准部门: 中华人民共和国住房和城乡建设部\n.   施行日期: 2 0 1 1 年1 2 月1日\n中国建筑工业出版社\n2011 北 京\n",
+      "clean_text": "                            中华人民共和国行业标准\n回弹法检测混凝土抗压强度技术规程\nTechnical specification for inspecting of concrete\ncompressive strength by rebound method\nJGJLT 23 -2011\n批准部门: 中华人民共和国住房和城乡建设部\n.   施行日期: 2 0 1 1 年1 2 月1日\n中国建筑工业出版社\n2011 北 京",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 3,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 356,
+      "unique_chars": 147,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.6095,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        345.56091370558374,
+        567.0
+      ],
+      "raw_text": "|\n|\n|\n                中华人民共和国行业标准\n                                   回弹法检测混凝土抗压强度技术规程\n\nTechnical specification for inspecting of concrete\n\ncompressive Strength by rebound method\nJGJVT 23 - 2011\n共\n中国建筑工业出版社出版、  发行〈北京西郊百万庄)\n各地新华书店、建筑书店经销\n北京红光制版公司制版\n化学工业出版社印刷厂印刷\n开本: 850X13168 毫米 1732   印张: 2X6 字数: 56 千字\n2011年7月第一版 2011 年7月第一次印刷\n定价: 11. 00 元\n统一书号,15112。17698\n版权所有”翻印必究\n如有印装质量问题，可寄本社退换\n(邮政编码 100037)\n本社网址: http://www. cabp. com. cn\n网上书店: http://www. china-buildqing. com. cn\n",
+      "clean_text": "                中华人民共和国行业标准\n                                   回弹法检测混凝土抗压强度技术规程\nTechnical specification for inspecting of concrete\ncompressive Strength by rebound method\nJGJVT 23 - 2011\n共\n中国建筑工业出版社出版、  发行〈北京西郊百万庄)\n各地新华书店、建筑书店经销\n北京红光制版公司制版\n化学工业出版社印刷厂印刷\n开本: 850X13168 毫米 1732   印张: 2X6 字数: 56 千字\n2011年7月第一版 2011 年7月第一次印刷\n定价: 11. 00 元\n统一书号,15112。17698\n版权所有”翻印必究\n如有印装质量问题,可寄本社退换\n(邮政编码 100037)\n本社网址: http://www. cabp. com. cn\n网上书店: http://www. china-buildqing. com. cn",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 3,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 204,
+      "unique_chars": 88,
+      "image_area_ratio": 0.5045,
+      "aspect_ratio": 0.7786,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        345.56091370558374,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "中华人民共和国住房和城乡建设部\n公告\n第 1000 号\n            关于发布行业标准《回弹法检测\n混凝土抗压强度技术规程》的公告\n现批准《回弹法检测混凝土抗压强度技术规程》为行业标\n准，编号为JGJ/T 23 -2011，自2011年12 月1 日起实施。原行\n业标准《回弹法检测混凝土抗压强度技术规程》JGJ/T 23 - 2001\n   则时废止。\n     本规程由我部标准定额研究所组织中国建筑工业出版社出版\n   发行。\n   中华人民共和国住房和城乡建设部\n2011年5月3日\n        3\n",
+      "clean_text": "中华人民共和国住房和城乡建设部\n公告\n第 1000 号\n            关于发布行业标准《回弹法检测\n混凝土抗压强度技术规程》的公告\n现批准《回弹法检测混凝土抗压强度技术规程》为行业标\n准,编号为JGJ/T 23 -2011,自2011年12 月1 日起实施。原行\n业标准《回弹法检测混凝土抗压强度技术规程》JGJ/T 23 - 2001\n   则时废止。\n     本规程由我部标准定额研究所组织中国建筑工业出版社出版\n   发行。\n   中华人民共和国住房和城乡建设部\n2011年5月3日\n        3",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 4,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 501,
+      "unique_chars": 206,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.7697,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        436.4454314720812,
+        567.0
+      ],
+      "raw_text": "               前   言\n     根据住房和城乡建设部《关于印发〈2008 年工程建设标准\n|      规范制订、修订计划 (第一批)〉 的通知》 〈建标 [2008] 102\n    号) 的要求，规程编制组经过广泛的调查研究 ，认真总结实践经\n    验，参考有关国际标准和国外先进标准，并在广泛征求意见的基\n    础上，修订了本规程。\n     本规程的主要技术内容是， 1. 总则，2. 术语和符号; 3. 回\n弹仪; 4. 检测技术; 5. 回弹值计算; 6. 测强曲线; 7. 混凝土强\n度的计算。\n修订的主要技术内容是;1. 增加了数字式回弹仪的技术要\n求; 2. 增加了和泵送混凝土测强曲线及测区强度换算表。\n本规程由住房和城乡建设部负责管理，陕西省建筑科学研究     |\n院负责具体技术内容的解释。执行过程中如有意见或建议，请寄\n    送陕西省建筑科学研究院〈地址: 西安市环城西路北段 272 号，\n      邮政编码;710082，E-mail，sjkwhw@126. com) 。\n本规程主编单位;陕西省建筑科学研究院\n浙江海天建设集团有限公司         |\n 本规程参编单位;浙江省建筑科学设计研究院有限公司\n                中国建筑科学研究院\n                乐陵市回弹仪厂\n                四川省建筑科学研究院\n                舟山市博远科技开发有限公司\n江苏省建筑科学研究院\n                贵州中建建筑科研设计院\n                浙江省建设工程检测协会\n四川华西混凝土工程有限公司\n",
+      "clean_text": "               前   言\n     根据住房和城乡建设部《关于印发〈2008 年工程建设标准\n|      规范制订、修订计划 (第一批)〉 的通知》 〈建标 [2008] 102\n    号) 的要求,规程编制组经过广泛的调查研究 ,认真总结实践经\n    验,参考有关国际标准和国外先进标准,并在广泛征求意见的基\n    础上,修订了本规程。\n     本规程的主要技术内容是, 1. 总则,2. 术语和符号; 3. 回\n弹仪; 4. 检测技术; 5. 回弹值计算; 6. 测强曲线; 7. 混凝土强\n度的计算。\n修订的主要技术内容是;1. 增加了数字式回弹仪的技术要\n求; 2. 增加了和泵送混凝土测强曲线及测区强度换算表。\n本规程由住房和城乡建设部负责管理,陕西省建筑科学研究     |\n院负责具体技术内容的解释。执行过程中如有意见或建议,请寄\n    送陕西省建筑科学研究院〈地址: 西安市环城西路北段 272 号,\n      邮政编码;710082,E-mail,sjkwhw@126. com) 。\n本规程主编单位;陕西省建筑科学研究院\n浙江海天建设集团有限公司         |\n 本规程参编单位;浙江省建筑科学设计研究院有限公司\n                中国建筑科学研究院\n                乐陵市回弹仪厂\n                四川省建筑科学研究院\n                舟山市博远科技开发有限公司\n江苏省建筑科学研究院\n                贵州中建建筑科研设计院\n                浙江省建设工程检测协会\n四川华西混凝土工程有限公司",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 4,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 156,
+      "unique_chars": 109,
+      "image_area_ratio": 0.3728,
+      "aspect_ratio": 0.6183,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        436.4454314720812,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "广州穗监工程质量安全检测中心\n山东省建筑科学研究院\n中出市建设工程质量检测中心\n”本规程主要起草人员: 文恒武 ”卢锡雷”魏超琪”徐国孝\n张仁瑜，王明堂 ”彭泽杨 应培新\n崔士起 周岳年”顾瑞南 朱艾路\n张 晓 诸华丰 马 林 郭 林\n吴福成 王金山 吴照海\n本规程主要审查人员: 罗草先”黄政宇 王福川”薛永武\n部挺宇 叶 健 童寿兴 和朱金根\n国天速 ”王文明 张荣成\n5\n罗\n",
+      "clean_text": "广州穗监工程质量安全检测中心\n山东省建筑科学研究院\n中出市建设工程质量检测中心\n”本规程主要起草人员: 文恒武 ”卢锡雷”魏超琪”徐国孝\n张仁瑜,王明堂 ”彭泽杨 应培新\n崔士起 周岳年”顾瑞南 朱艾路\n张 晓 诸华丰 马 林 郭 林\n吴福成 王金山 吴照海\n本规程主要审查人员: 罗草先”黄政宇 王福川”薛永武\n部挺宇 叶 健 童寿兴 和朱金根\n国天速 ”王文明 张荣成\n5\n罗",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 5,
+      "role": "toc",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 39,
+      "unique_chars": 31,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.6482,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        367.53299492385787,
+        567.0
+      ],
+      "raw_text": "目 次\n2 术语和符 ee\n2.1 术语和2\n附录 C，非水平方向检测时的回弹值修正值 7 33\n6\n",
+      "clean_text": "目 次\n2 术语和符 ee\n2.1 术语和2\n附录 C,非水平方向检测时的回弹值修正值 7 33\n6",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 5,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "unreadable",
+      "char_count": 2,
+      "unique_chars": 2,
+      "image_area_ratio": 0.4758,
+      "aspect_ratio": 0.7398,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        367.53299492385787,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "|                                              7\n",
+      "clean_text": "|                                              7",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 6,
+      "role": "toc",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 893,
+      "unique_chars": 53,
+      "image_area_ratio": 0.9998,
+      "aspect_ratio": 0.6464,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        366.53426395939084,
+        567.0
+      ],
+      "raw_text": "Contents\n1 General Provisions .pe 1\n2 Terms and Symbol pp 2\n2 1 Termns oo 2\n2.2 Symbol  0\n3 Rebound Hammer .pp\n3. 1   Technical Requirements seeeseesseeeeseesesesssesesseeesssesseseeseeseeeesee  4\n3. 2  Verification seesesesesesesssseeeeeseeesesssesssseseeeeeeeeseseesssseseee 4\n3.3 Maintenance oo 5\n4 Testing Technology pep\n4.1 General Requirements ee 7\n4.2 Rebound Value Measurement 9\n4. 3   Carbonation Depth Measurement  esessssesseseessesesesesseeeesese  10\n4. 4   Pumped Strength Concrete Testing  re  10\n5 _ Calculation of Rebound Value pp 11\n6 Testing Strength Curye pp 2\n6.1 General Requirements 12\n6.2” National Testing Strength Curve 2\n6.3 Testing Strength Curve for Regions and Special Projects 。……。 13\n7 Calculation of compressive Strength for Concrete ………… 14\nAppendix A Conversion Table of Compressive Strength\nof Concrete for Test Area 16\nAppendix 也 “Conversion Table of compressive Strength of\nPumped Concrete for Test Area ………………… 25\nAppendix C Modified Value of Rebound Value under\nNon-horizontal Testing .pp 33\n8\n",
+      "clean_text": "Contents\n1 General Provisions .pe 1\n2 Terms and Symbol pp 2\n2 1 Termns oo 2\n2.2 Symbol  0\n3 Rebound Hammer .pp\n3. 1   Technical Requirements seeeseesseeeeseesesesssesesseeesssesseseeseeseeeesee  4\n3. 2  Verification seesesesesesesssseeeeeseeesesssesssseseeeeeeeeseseesssseseee 4\n3.3 Maintenance oo 5\n4 Testing Technology pep\n4.1 General Requirements ee 7\n4.2 Rebound Value Measurement 9\n4. 3   Carbonation Depth Measurement  esessssesseseessesesesesseeeesese  10\n4. 4   Pumped Strength Concrete Testing  re  10\n5 _ Calculation of Rebound Value pp 11\n6 Testing Strength Curye pp 2\n6.1 General Requirements 12\n6.2” National Testing Strength Curve 2\n6.3 Testing Strength Curve for Regions and Special Projects 。......。 13\n7 Calculation of compressive Strength for Concrete ............ 14\nAppendix A Conversion Table of Compressive Strength\nof Concrete for Test Area 16\nAppendix 也 “Conversion Table of compressive Strength of\nPumped Concrete for Test Area ..................... 25\nAppendix C Modified Value of Rebound Value under\nNon-horizontal Testing .pp 33\n8",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 6,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 341,
+      "unique_chars": 56,
+      "image_area_ratio": 0.4824,
+      "aspect_ratio": 0.7416,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        366.53426395939084,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "Appendix D Modified Value of Rebound Value of\n                    Different Pouring Planes pp 35\nAppendix刁 ”Method of Formulating Testing Strength\n|                           Curve for Different Regionals and Project\n下ypeSs ee 36\n            Appendix匡Report for Testing of Concrete Compressive\nStrength by Rebound Method …P和PP 38\n           Explanation of Wording in This Specification pp 39\nList of Quoted Standards pp 40\n】        Addition: 正xplanation of Provisions “pe 14]\n9\n",
+      "clean_text": "Appendix D Modified Value of Rebound Value of\n                    Different Pouring Planes pp 35\nAppendix刁 ”Method of Formulating Testing Strength\n|                           Curve for Different Regionals and Project\n下ypeSs ee 36\n            Appendix匡Report for Testing of Concrete Compressive\nStrength by Rebound Method ...P和PP 38\n           Explanation of Wording in This Specification pp 39\nList of Quoted Standards pp 40\n】        Addition: 正xplanation of Provisions “pe 14]\n9",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 7,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "unreadable",
+      "char_count": 0,
+      "unique_chars": 0,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.5513,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        312.6027918781726,
+        567.0
+      ],
+      "raw_text": "",
+      "clean_text": "",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 7,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 187,
+      "unique_chars": 93,
+      "image_area_ratio": 0.5406,
+      "aspect_ratio": 0.8367,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        312.6027918781726,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "             1 总 则\n\n|   1. 0. 1 为统一使用回弹仪检测普通混凝土抗压强度的方法，保\n    证检测精度，制定本规程。\n   1. 0. 2 “本规程适用于普通混凝土抗压强度〈以下简称混凝土强\n    度) 的检测，不适用于表层与内部质量有明显差异或内部存在缺\n\n下    陷的混凝土强度检测。\n\n   1.0.3 ”使用回弹法进行检测的人员，应通过专门的技术培训。\n\n   1.0. 4 “回弹法检测混凝土强度除应符合本规程外，尚应符合国\n    家现行有关标准的规定。\n\n|                                                                                                                                                           了\n",
+      "clean_text": "             1 总 则\n|   1. 0. 1 为统一使用回弹仪检测普通混凝土抗压强度的方法,保\n    证检测精度,制定本规程。\n   1. 0. 2 “本规程适用于普通混凝土抗压强度〈以下简称混凝土强\n    度) 的检测,不适用于表层与内部质量有明显差异或内部存在缺\n下    陷的混凝土强度检测。\n   1.0.3 ”使用回弹法进行检测的人员,应通过专门的技术培训。\n   1.0. 4 “回弹法检测混凝土强度除应符合本规程外,尚应符合国\n    家现行有关标准的规定。\n|                                                                                                                                                           了",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized",
+        "spaced_clause_number:1. 0. 2 “本规程适用于普通混凝土抗压强度〈以下简称混凝土强"
+      ]
+    },
+    {
+      "physical_page": 8,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 443,
+      "unique_chars": 122,
+      "image_area_ratio": 0.9997,
+      "aspect_ratio": 0.6482,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        367.53299492385787,
+        567.0
+      ],
+      "raw_text": "下             NI\n|\n            2 术语和符号\n|           2.1.1 测区 test area\n\n检测构件混凝土强度时的一个检测单元。\n           2.1.2 测点 test point\n|   测区内的一个回弹检测点。\n\n2.1.3 测区混凝土强度换算值 ” conversion value of concrete\n\n           compressive Strength of test area\n\n由测区的平均回弹值和碳化深度值通过测强曲线或测区强度\n|    换算表得到的测区现龄期混凝土强度值。\n|           2.1.4 混凝土强度推定值  _ estimation value of strength\n            for concrete\n\n相应于强度换算值总体分布中保证率不低于 95%%的构件中\n    的混凝土强度值。\n                                         2.2 符 号\n|     dd 一一测区的平均碳化深度值。\n|     三，一一测区混凝土强度换算值。\n|    太一一芯样试件混凝土强度平均值。\n     放Lam 一-同条件立方体试块混凝土强度平均值。\n   六一对应于钼芯部位或同条件试块回弹测区混凝土强度\n         换算值的平均值。\n|     太一第;个混凝土芯样试件的抗压强度。\n     人。 一第;个混凝土立方体试块的抗压强度。\n    扩。一一修正前第 ;个测区的混凝土强度换算值。\n",
+      "clean_text": "下             NI\n            2 术语和符号\n|           2.1.1 测区 test area\n检测构件混凝土强度时的一个检测单元。\n           2.1.2 测点 test point\n|   测区内的一个回弹检测点。\n2.1.3 测区混凝土强度换算值 ” conversion value of concrete\n           compressive Strength of test area\n由测区的平均回弹值和碳化深度值通过测强曲线或测区强度\n|    换算表得到的测区现龄期混凝土强度值。\n|           2.1.4 混凝土强度推定值  _ estimation value of strength\n            for concrete\n相应于强度换算值总体分布中保证率不低于 95%%的构件中\n    的混凝土强度值。\n                                         2.2 符 号\n|     dd 一一测区的平均碳化深度值。\n|     三,一一测区混凝土强度换算值。\n|    太一一芯样试件混凝土强度平均值。\n     放Lam 一-同条件立方体试块混凝土强度平均值。\n   六一对应于钼芯部位或同条件试块回弹测区混凝土强度\n         换算值的平均值。\n|     太一第;个混凝土芯样试件的抗压强度。\n     人。 一第;个混凝土立方体试块的抗压强度。\n    扩。一一修正前第 ;个测区的混凝土强度换算值。",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 8,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 310,
+      "unique_chars": 67,
+      "image_area_ratio": 0.4831,
+      "aspect_ratio": 0.7398,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        367.53299492385787,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "    广 ，一一修正后第 ;个测区的混凝土强度换算值。\n产 一一构件中测区混凝土强度换算值的最小值。\n广。一一构件混凝土强度推定值。\n四  me 一-测区混凝土强度换算值的平均值。\nSe 一一构件测区混凝土强度换算值的标准差。\n有RR; 一一测区第;个测点的回弹值。\n     Ru 一一测区或试块的平均回弹值。\n     R。 -一回弹仪非水平方向检测时，测区的平均回弹值。\n    R': -一回弹仪在水平方向检测混凝土浇筑表面时，测区的\n         平均回弹值。\n    Re 一回弹仪在水平方向检测混凝土浇筑底面时，测区的\n         平均回弹值。\n      R: -一回弹仪检测混凝土浇筑表面时，回弹值的修正值。\nR 一回弹仪检测混凝土浇筑底面时，回弹值的修正值。\n     R.。 一-非水平方向检测时，回弹值的修正值。\n     Au -一测区混凝土强度修正量。\n3\n",
+      "clean_text": "    广 ,一一修正后第 ;个测区的混凝土强度换算值。\n产 一一构件中测区混凝土强度换算值的最小值。\n广。一一构件混凝土强度推定值。\n四  me 一-测区混凝土强度换算值的平均值。\nSe 一一构件测区混凝土强度换算值的标准差。\n有RR; 一一测区第;个测点的回弹值。\n     Ru 一一测区或试块的平均回弹值。\n     R。 -一回弹仪非水平方向检测时,测区的平均回弹值。\n    R': -一回弹仪在水平方向检测混凝土浇筑表面时,测区的\n         平均回弹值。\n    Re 一回弹仪在水平方向检测混凝土浇筑底面时,测区的\n         平均回弹值。\n      R: -一回弹仪检测混凝土浇筑表面时,回弹值的修正值。\nR 一回弹仪检测混凝土浇筑底面时,回弹值的修正值。\n     R.。 一-非水平方向检测时,回弹值的修正值。\n     Au -一测区混凝土强度修正量。\n3",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 9,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 450,
+      "unique_chars": 170,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.6482,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        367.53299492385787,
+        567.0
+      ],
+      "raw_text": "有                                                     RN\n外\n            3 回 弹 仪\n         3.1 技术要求\n‖   3.1.1 回弹仪可为数字式的，也可为指针直读式的。\n   3.1.2 回弹仪应具有产品合格证及计量检定证书，并应在回弹\n|   仪的明显位置上标注名称、型号、制造厂名 (或商标) 、出厂纺\n    号等，\n|       3.1.3 回弹仪除应符合现行国家标准《回弹仪》GB/T 9138 的\n    规定外，尚应符合下列规定:\n|     1 水平弹击时，在弹击锤脱钩瞬间，回弹仪的标称能量应\n中           为 2. 207J;\n     2 在弹击锤与弹击杆碰撞的瞬间，弹击拉簧应处于自由状\n    态，且弹击锤起跳点应位于指针指示刻度尺上的“0”处;\n     3 在洛氏硬度 HRC 为 60士2 的钢砧上，回弹仪的率定值\n|          应为 80士2;\n|    4 数字式回弹仪应带有指针直读示值系统，数字显示的回\n   弹值与指针直读示值相差不应超过 1 。\n        3.1.4 回弹仪使用时的环境温度应为(一4一40)C 。\n|   3.2.1 回弹仪检定周期为半年，当回弹仪具有下列情况之一时，\n   应由法定计量检定机构按现行行业标准《回弹仪》JJG 817 进行\n检定，\n，     1 新回弹仪启用前\n|     2超过检定有效期限;\n     3 数字式回弹仪数字显示的回弹值与指针直读示值相差大\n           于1;\n|\n",
+      "clean_text": "有                                                     RN\n外\n            3 回 弹 仪\n         3.1 技术要求\n‖   3.1.1 回弹仪可为数字式的,也可为指针直读式的。\n   3.1.2 回弹仪应具有产品合格证及计量检定证书,并应在回弹\n|   仪的明显位置上标注名称、型号、制造厂名 (或商标) 、出厂纺\n    号等,\n|       3.1.3 回弹仪除应符合现行国家标准《回弹仪》GB/T 9138 的\n    规定外,尚应符合下列规定:\n|     1 水平弹击时,在弹击锤脱钩瞬间,回弹仪的标称能量应\n中           为 2. 207J;\n     2 在弹击锤与弹击杆碰撞的瞬间,弹击拉簧应处于自由状\n    态,且弹击锤起跳点应位于指针指示刻度尺上的“0”处;\n     3 在洛氏硬度 HRC 为 60士2 的钢砧上,回弹仪的率定值\n|          应为 80士2;\n|    4 数字式回弹仪应带有指针直读示值系统,数字显示的回\n   弹值与指针直读示值相差不应超过 1 。\n        3.1.4 回弹仪使用时的环境温度应为(一4一40)C 。\n|   3.2.1 回弹仪检定周期为半年,当回弹仪具有下列情况之一时,\n   应由法定计量检定机构按现行行业标准《回弹仪》JJG 817 进行\n检定,\n,     1 新回弹仪启用前\n|     2超过检定有效期限;\n     3 数字式回弹仪数字显示的回弹值与指针直读示值相差大\n           于1;",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 9,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 549,
+      "unique_chars": 207,
+      "image_area_ratio": 0.4807,
+      "aspect_ratio": 0.7398,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        367.53299492385787,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "|     4 经保养后，在钢砧上的率定值不合格;\n5 遭受严重撞击或其他损害。\n   3.2.2 回弹仪的率定试验应符合下列规定;\n     1 率定试验应在室温为(5~35)\"C的条件下进行;\n2 ，钢砧表面应干燥、清洁，并应稳固地平放在刚度大的物\n    体上;\n3 回弹值应取连续向下弹击三次的稳定回弹结果的平均值;\n     4 率定试验应分四个方向进行，且每个方向弹击前，弹击\n   杆应旋转 90 度，每个方向的回弹平均值均应为 80士2。\n   3.2.3 回弹仪率定试验所用的钢砧应每 2 年送授权计量检定机\n|   构检定或校准。\n         3.3 保 养\n    3.3.1 当回弹仪存在下列情况之一时，应进行保养:\n|    1 回弹仪弹击超过 2000 次;\n     2 在钢砧上的率定值不合格;\n|     3 ”对检测值有怀疑。\n   3.3.2 回弹仪的保养应按下列步骤进行:\n     1 先将弹击锤脱钩，取出机芯，然后卸下弹击杆，取出里\n   面的缓冲压簧，并取出弹击锤、弹击拉簧和拉短座。\n2 清洁机芯各有零部件，并应重点清理中心导杆、弹击锤和\n弹击杆的内孔及冲击面。清理后，应在中心导杆上薄薄涂抹钟表\n|   油，其他零部件不得抹油。\n3 ”清理机壳内壁，外下刻度尺，检查指针，其摩擦力应为\n(0. 5一0.8)N。\n4 ”对于数字式回弹仪，还应按产品要求的维护程序进行\n维护。\n     5 保养时，不得旋转尾盖上已定位紧固的调零螺丝，不得\n    自制或更换零部件。\n6 保养后应按本规程第 3. 2. 2 条的规定进行率定。\nD\n",
+      "clean_text": "|     4 经保养后,在钢砧上的率定值不合格;\n5 遭受严重撞击或其他损害。\n   3.2.2 回弹仪的率定试验应符合下列规定;\n     1 率定试验应在室温为(5~35)\"C的条件下进行;\n2 ,钢砧表面应干燥、清洁,并应稳固地平放在刚度大的物\n    体上;\n3 回弹值应取连续向下弹击三次的稳定回弹结果的平均值;\n     4 率定试验应分四个方向进行,且每个方向弹击前,弹击\n   杆应旋转 90 度,每个方向的回弹平均值均应为 80士2。\n   3.2.3 回弹仪率定试验所用的钢砧应每 2 年送授权计量检定机\n|   构检定或校准。\n         3.3 保 养\n    3.3.1 当回弹仪存在下列情况之一时,应进行保养:\n|    1 回弹仪弹击超过 2000 次;\n     2 在钢砧上的率定值不合格;\n|     3 ”对检测值有怀疑。\n   3.3.2 回弹仪的保养应按下列步骤进行:\n     1 先将弹击锤脱钩,取出机芯,然后卸下弹击杆,取出里\n   面的缓冲压簧,并取出弹击锤、弹击拉簧和拉短座。\n2 清洁机芯各有零部件,并应重点清理中心导杆、弹击锤和\n弹击杆的内孔及冲击面。清理后,应在中心导杆上薄薄涂抹钟表\n|   油,其他零部件不得抹油。\n3 ”清理机壳内壁,外下刻度尺,检查指针,其摩擦力应为\n(0. 5一0.8)N。\n4 ”对于数字式回弹仪,还应按产品要求的维护程序进行\n维护。\n     5 保养时,不得旋转尾盖上已定位紧固的调零螺丝,不得\n    自制或更换零部件。\n6 保养后应按本规程第 3. 2. 2 条的规定进行率定。\nD",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 10,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 135,
+      "unique_chars": 82,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.65,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        368.53172588832484,
+        567.0
+      ],
+      "raw_text": "|\n\n串\n\n   3.3.3 ”回弹仪使用完毕，应使弹击杆伸出机壳，并应清除弹击\n|    杆、杆前端球面以及刻度尺表面和外壳上的污垢、和尘土。回弹仪\n，   不用时，应将弹击杆压人机壳内，经弹击后按下按钮，锁住机\n1    芯，然后装入仪器箱。仪器箱应平放在干燥阴凉处。当数字趟回\n|    弹仪长期不用时，应取出电池。\n\n|\n\n|\n\n中\n\n |\n\n|\n\n|\n\n                  6\n\n|\n",
+      "clean_text": "串\n   3.3.3 ”回弹仪使用完毕,应使弹击杆伸出机壳,并应清除弹击\n|    杆、杆前端球面以及刻度尺表面和外壳上的污垢、和尘土。回弹仪\n,   不用时,应将弹击杆压人机壳内,经弹击后按下按钮,锁住机\n1    芯,然后装入仪器箱。仪器箱应平放在干燥阴凉处。当数字趟回\n|    弹仪长期不用时,应取出电池。\n中\n                  6",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 10,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 548,
+      "unique_chars": 180,
+      "image_area_ratio": 0.4795,
+      "aspect_ratio": 0.738,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        368.53172588832484,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "                 4 检测技术\n      4.1 一般规定\n4.1.1 采用回弹法检测混凝土强度时，宜具有下列资料 :\n1 工程名称、设计单位、施工单位;\n     2 构件名称、数量及混凝土类型、强度等级;\n     3 水泥安定性，外加剂 、挫合料品种，混凝土配合比等;\n     4 施工模板，混凝土赔筑、养护情况及浇筑日期等\n     5 必要的设计图纸和施工记录;\n    6 检测原因 。\n   4.1.2 回弹仪在检测前后，均应在钢砧上做率定试验，并应符\n    合本规程第 3. 1. 3 条的规定。\n4.1.3 混族土强度可按单个构件或按批量进行检测 ，并应符合\n     下列规定:\n     1 单个构件的检测应符合本规程第 4. 1. 4 条的规定。\n2 ”对于混凝土生产工艺、强度等级相同，原材料、配合比、\n养护条件基本一致且龄期相近的一批同类构件的检测应采用批量\n|    检测 。按批量进行检测时，应随机抽取构件，抽检数量不宜少于\n|   同批构件总数的 30%且不宜少于 10 件。当检验批构件数量大于\n30 个时，抽样构件数量可适当调整，并不得少于国家现行有关\n标准规定的最少抽样数量。\n4.1.4 单个构件的检测应符合下列规定:\n1 对于一般构件，测区数不宜少于 10 个。当受检构件数量\n大于 30 个且不需提供单个构件推定强度或受检构件某一方向斥\n才不大于 4. 5m 且另一方向尺寸不大于 0. 3m 时，每个构件的测\n    区数量可适当减少，但不应少于 5 个。\n2 ，相邻两测区的间距不应大于2m，测区离构件端部或施工\n7\n",
+      "clean_text": "                 4 检测技术\n      4.1 一般规定\n4.1.1 采用回弹法检测混凝土强度时,宜具有下列资料 :\n1 工程名称、设计单位、施工单位;\n     2 构件名称、数量及混凝土类型、强度等级;\n     3 水泥安定性,外加剂 、挫合料品种,混凝土配合比等;\n     4 施工模板,混凝土赔筑、养护情况及浇筑日期等\n     5 必要的设计图纸和施工记录;\n    6 检测原因 。\n   4.1.2 回弹仪在检测前后,均应在钢砧上做率定试验,并应符\n    合本规程第 3. 1. 3 条的规定。\n4.1.3 混族土强度可按单个构件或按批量进行检测 ,并应符合\n     下列规定:\n     1 单个构件的检测应符合本规程第 4. 1. 4 条的规定。\n2 ”对于混凝土生产工艺、强度等级相同,原材料、配合比、\n养护条件基本一致且龄期相近的一批同类构件的检测应采用批量\n|    检测 。按批量进行检测时,应随机抽取构件,抽检数量不宜少于\n|   同批构件总数的 30%且不宜少于 10 件。当检验批构件数量大于\n30 个时,抽样构件数量可适当调整,并不得少于国家现行有关\n标准规定的最少抽样数量。\n4.1.4 单个构件的检测应符合下列规定:\n1 对于一般构件,测区数不宜少于 10 个。当受检构件数量\n大于 30 个且不需提供单个构件推定强度或受检构件某一方向斥\n才不大于 4. 5m 且另一方向尺寸不大于 0. 3m 时,每个构件的测\n    区数量可适当减少,但不应少于 5 个。\n2 ,相邻两测区的间距不应大于2m,测区离构件端部或施工\n7",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 11,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 615,
+      "unique_chars": 205,
+      "image_area_ratio": 0.9995,
+      "aspect_ratio": 0.6517,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        369.5304568527919,
+        567.0
+      ],
+      "raw_text": "， 。。 颖边缘的距离不宜大于 0. 5m，且不宜小于0. 2m。\n\n4     3 测区宜选在能使回弹仪处于水平方向的混凝土浇筑侧面。\n|    当不能满足这一要求时，也可选在使回弹仪处于非水平方向的混\n1    凝土浇筑表面或底面。\n\n|     4 测区宣布置在构件的两个对称的可测面上，当不能布置\n，    在对称的可测面上时，也可布置在同一可测面上，且应均匀分\n|   布。在构件的重要部位及薄弱部位应布置测区，并应避开巴\n    埋件。\n\n|     5 测区的面积不宜大于 0. 04mz。\n\n|     6 测区表面应为混凝土原浆面，并应清洁、平整，不应有\n|    朴松层、浮浆、油拍、涂层以及蜂窝、麻面。\n\n中     7 对于弹击时产生闸动的薄壁、小型构件，应进行固定。\n|   4.1.5 测区应标有清晰的编号，并宜在记录纸上绘制测区布置\n|    示意图和描述外观质量情况。\n\n|   4.1.6 “当检测条件与本规程第 6. 2. 1 条和第 6. 2. 2 条的适用条\n    件有较大差异时，可采用在构件上钻取的混凝土芯样或同条件斌\n|    块对测区混凝土强度换算值进行修正。对同一强度等级混凝土修\n|    正时，芯样数量不应少于 6 个，公称直径宜为 100mm，高径比\n|    应为 1。芯样应在测区内钻取，每个芯样应只加工一个试件。同\n1   条件试块修正时，试块数量不应少于 6 个，试块边长应为\n|    150mm。计算时，测区混凝土强度修正量及测区混凝土强度换\n    算值的修正应符合下列规定:\n\n|     1 修正量应按下列公式计算，\n\n|                                         Au =一捕。               (4.1.6-1)\n|                                          Au 一太mm一扩。                (4.1.6-2)\n|                   ra =-二忆和         (4.1. 6-3)\n|\n\n                                         大 一一 包 大，                   (4. 1. 6-4)\n|\n",
+      "clean_text": ", 。。 颖边缘的距离不宜大于 0. 5m,且不宜小于0. 2m。\n4     3 测区宜选在能使回弹仪处于水平方向的混凝土浇筑侧面。\n|    当不能满足这一要求时,也可选在使回弹仪处于非水平方向的混\n1    凝土浇筑表面或底面。\n|     4 测区宣布置在构件的两个对称的可测面上,当不能布置\n,    在对称的可测面上时,也可布置在同一可测面上,且应均匀分\n|   布。在构件的重要部位及薄弱部位应布置测区,并应避开巴\n    埋件。\n|     5 测区的面积不宜大于 0. 04mz。\n|     6 测区表面应为混凝土原浆面,并应清洁、平整,不应有\n|    朴松层、浮浆、油拍、涂层以及蜂窝、麻面。\n中     7 对于弹击时产生闸动的薄壁、小型构件,应进行固定。\n|   4.1.5 测区应标有清晰的编号,并宜在记录纸上绘制测区布置\n|    示意图和描述外观质量情况。\n|   4.1.6 “当检测条件与本规程第 6. 2. 1 条和第 6. 2. 2 条的适用条\n    件有较大差异时,可采用在构件上钻取的混凝土芯样或同条件斌\n|    块对测区混凝土强度换算值进行修正。对同一强度等级混凝土修\n|    正时,芯样数量不应少于 6 个,公称直径宜为 100mm,高径比\n|    应为 1。芯样应在测区内钻取,每个芯样应只加工一个试件。同\n1   条件试块修正时,试块数量不应少于 6 个,试块边长应为\n|    150mm。计算时,测区混凝土强度修正量及测区混凝土强度换\n    算值的修正应符合下列规定:\n|     1 修正量应按下列公式计算,\n|                                         Au =一捕。               (4.1.6-1)\n|                                          Au 一太mm一扩。                (4.1.6-2)\n|                   ra =-二忆和         (4.1. 6-3)\n                                         大 一一 包 大,                   (4. 1. 6-4)",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 11,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 572,
+      "unique_chars": 154,
+      "image_area_ratio": 0.4858,
+      "aspect_ratio": 0.7363,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        369.5304568527919,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "                            太一二关           (4.1.6-5)\n式中: Au 一一测区混凝土强度修正量 (MPa) ，精确到 0. 1]MPai\n|        放.一一芯样试件混凝土强度平均值 (MPa)，精确\n到 0. 1MPa;\n太= 一一150mm 同条件立方体试块混凝土强度平均值\n           (MPa) ，精确到 0. 1]MPai\n上请 一一对应于钻芯部位或同条件立方体试块回弹测区混\n|       肇土强度换算值的平均值 (MPa)，精确\n                        到 0. 1]MPa;\n      广,一一第;个混凝土芯样试件的抗压强度;\n      广; 一一第;个混凝土立方体试块的抗压强度;\n|                 乒 ,一对应于第:个芯样部位或同条件立方体试块测区\n         回弹值和碳化深度值的混凝土强度换算值，可按\n         本规程附录 A或附录 也取值;\n人       7 一一芯样或试块数量。\n     2 测区混凝土强度换算值的修正应按下式计算:\n 太一大 十Au      (4.1.6-6)\n    式中:, 大 。一一第;个测区修正前的混凝土强度换算值 (MPa)，\n           精确到 0. 1MPai\n           上太一一第;个测区修正后的混凝土强度换算值 (MPa)，\n           精确到 0. 1MPa。\n               4.2 回弹值测量\n   4.2.1 测量回弹值时，回弹仪的轴线应始终垂直于混凝土检测\n面，并应缓慢施压、准确读数、快速复位。\n4.2.2 每一测区应读取 16 个回弹值，每一测点的回弹值读数应\n” 精确至1。测点宜在测区范围内均匀分布，相邻两测点的净距离\n      不宜小于 20mmi 测点距外露钢筋、预埋件的距离不宜小于\n30mmi 测点不应在气孔或外露石子上，同一测点应只弹击\n9\n",
+      "clean_text": "                            太一二关           (4.1.6-5)\n式中: Au 一一测区混凝土强度修正量 (MPa) ,精确到 0. 1]MPai\n|        放.一一芯样试件混凝土强度平均值 (MPa),精确\n到 0. 1MPa;\n太= 一一150mm 同条件立方体试块混凝土强度平均值\n           (MPa) ,精确到 0. 1]MPai\n上请 一一对应于钻芯部位或同条件立方体试块回弹测区混\n|       肇土强度换算值的平均值 (MPa),精确\n                        到 0. 1]MPa;\n      广,一一第;个混凝土芯样试件的抗压强度;\n      广; 一一第;个混凝土立方体试块的抗压强度;\n|                 乒 ,一对应于第:个芯样部位或同条件立方体试块测区\n         回弹值和碳化深度值的混凝土强度换算值,可按\n         本规程附录 A或附录 也取值;\n人       7 一一芯样或试块数量。\n     2 测区混凝土强度换算值的修正应按下式计算:\n 太一大 十Au      (4.1.6-6)\n    式中:, 大 。一一第;个测区修正前的混凝土强度换算值 (MPa),\n           精确到 0. 1MPai\n           上太一一第;个测区修正后的混凝土强度换算值 (MPa),\n           精确到 0. 1MPa。\n               4.2 回弹值测量\n   4.2.1 测量回弹值时,回弹仪的轴线应始终垂直于混凝土检测\n面,并应缓慢施压、准确读数、快速复位。\n4.2.2 每一测区应读取 16 个回弹值,每一测点的回弹值读数应\n” 精确至1。测点宜在测区范围内均匀分布,相邻两测点的净距离\n      不宜小于 20mmi 测点距外露钢筋、预埋件的距离不宜小于\n30mmi 测点不应在气孔或外露石子上,同一测点应只弹击\n9",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 12,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 374,
+      "unique_chars": 134,
+      "image_area_ratio": 0.9986,
+      "aspect_ratio": 0.6324,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        358.54441624365484,
+        567.0
+      ],
+      "raw_text": "一次。\n\n4.3 碳化深度值测量\n4.3.1 右弹值测量完毕后，应在有代表性的测区上测量碳化深\n度值，测点数不应少于构件测区数的 30% ，应取其平均值作为\n该构件每个测区的碳化深度值。当碳化深度值极差大于 2. 0mm\n时，应在每一测区分别测量碳化深度值。\n4.3.2 碳化深度值的测量应符合下列规定:\n\n1 可采用工具在测区表面形成直径约 15mm 的孔洞，其深\n度应大于混凝土的碳化深度;\n\n2 应清除孔洞中的粉未和碎习，且不得用水擦洗;\n\n3 应采用浓度为 1%一2%%的酚栈酒精溶液滴在孔洞内壁的\n边缘处，当已碳化与未碳化界线清晰时，应采用碳化深度测量仪\n测量已碳化与未碳化混凝土交界面到混凝土表面的垂直距离，并\n应测量 3 次，每次读数应精确至 0. 25mmi\n\n4 应取三次测量的平均值作为检测结果，并应精确至 0. 5mm。\n\n4.4 泵送混凝土的检测\n4.4.1 检测泵送混凝土强度时，测区应选在混凝土浇筑侧面。\n10\n",
+      "clean_text": "一次。\n4.3 碳化深度值测量\n4.3.1 右弹值测量完毕后,应在有代表性的测区上测量碳化深\n度值,测点数不应少于构件测区数的 30% ,应取其平均值作为\n该构件每个测区的碳化深度值。当碳化深度值极差大于 2. 0mm\n时,应在每一测区分别测量碳化深度值。\n4.3.2 碳化深度值的测量应符合下列规定:\n1 可采用工具在测区表面形成直径约 15mm 的孔洞,其深\n度应大于混凝土的碳化深度;\n2 应清除孔洞中的粉未和碎习,且不得用水擦洗;\n3 应采用浓度为 1%一2%%的酚栈酒精溶液滴在孔洞内壁的\n边缘处,当已碳化与未碳化界线清晰时,应采用碳化深度测量仪\n测量已碳化与未碳化混凝土交界面到混凝土表面的垂直距离,并\n应测量 3 次,每次读数应精确至 0. 25mmi\n4 应取三次测量的平均值作为检测结果,并应精确至 0. 5mm。\n4.4 泵送混凝土的检测\n4.4.1 检测泵送混凝土强度时,测区应选在混凝土浇筑侧面。\n10",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 12,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 445,
+      "unique_chars": 105,
+      "image_area_ratio": 0.4888,
+      "aspect_ratio": 0.7557,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        358.54441624365484,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "5 回弹值计算\nS. 0.1 计算测区平均回弹值时，应从该测区的 16 个回弹值中易\n除 3 个最大值和 3 个最小值，其余的 10 个回弹值按下式计算:\n                                    Ro 一二0                  (5.0.1)\n|         式中: Ru一一测区平均回弹值，精确至 0. 1;\n       R一一第;个测点的回弹值。\n           S. 0.2 非水平方向检测混凝土效筑侧面时，测区的平均回弹值\n|           应按下式修正:\nR。 一 Ru 十民。           (5.0.2)\n       式中: Ra 一一非水平方向检测时测区的平均回弹值，精确\n至 0. 1;\nRs 一一非水平方向检测时了回弹值修正值，应按本规程附\n                               录C取值。\n|           5s. 0.3 水平方向检测混凝土并筑表面或岩筑底面时，测区的平\n                    均回弹值应按下列公式修正:\nRu 一民: 十及:                  (5.0. 3-1)\n                                         Ru一怀十本                 (5.0. 3-2)\n式中: RS 、R 一一水平方向检测混凝土浇筑表面、底面时，测\n                          区的平均回弹值，精确至 0. 1;\nR: 、R. 一一混凝土浇筑表面、底面回弹值的修正值，应\n按本规程附录 D 取值。\ns.0.4 当回弹仪为非水平方向且测试面为混凝土的非典筑侧面\n时，应先对回弹值进行角度修正，并应对修正后的回弹值进行浇\n            筑面修正。\n11\n",
+      "clean_text": "5 回弹值计算\nS. 0.1 计算测区平均回弹值时,应从该测区的 16 个回弹值中易\n除 3 个最大值和 3 个最小值,其余的 10 个回弹值按下式计算:\n                                    Ro 一二0                  (5.0.1)\n|         式中: Ru一一测区平均回弹值,精确至 0. 1;\n       R一一第;个测点的回弹值。\n           S. 0.2 非水平方向检测混凝土效筑侧面时,测区的平均回弹值\n|           应按下式修正:\nR。 一 Ru 十民。           (5.0.2)\n       式中: Ra 一一非水平方向检测时测区的平均回弹值,精确\n至 0. 1;\nRs 一一非水平方向检测时了回弹值修正值,应按本规程附\n                               录C取值。\n|           5s. 0.3 水平方向检测混凝土并筑表面或岩筑底面时,测区的平\n                    均回弹值应按下列公式修正:\nRu 一民: 十及:                  (5.0. 3-1)\n                                         Ru一怀十本                 (5.0. 3-2)\n式中: RS 、R 一一水平方向检测混凝土浇筑表面、底面时,测\n                          区的平均回弹值,精确至 0. 1;\nR: 、R. 一一混凝土浇筑表面、底面回弹值的修正值,应\n按本规程附录 D 取值。\ns.0.4 当回弹仪为非水平方向且测试面为混凝土的非典筑侧面\n时,应先对回弹值进行角度修正,并应对修正后的回弹值进行浇\n            筑面修正。\n11",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 13,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 488,
+      "unique_chars": 144,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.6341,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        359.5431472081218,
+        567.0
+      ],
+      "raw_text": "6 测强曲线\n6.1 一般规定\n6.1.1 混凝土强度换算值可采用下列测强曲线计算，\n1 统一测强曲线， 由全国有代表性的材料、成型工艺制作\n的混凝土试件，通过试验所建立的测强曲线。\n2 ”地区测强曲线: 由本地区常用的材料、成型工艺制作的\n混凝土试件，通过试验所建立的测强曲线。\n3 ”专用测强曲线: 由与构件混凝土相同的材料、成型养护\n工艺制作的混凝土试件，通过试验所建立的测强曲线。\n6.1.2 有条件的地区和部门，应制定本地区的测强曲线或专用\n测强曲线。检测单位宜按专用测强曲线、地区测强曲线、统一测\n强曲线的顺序选用测强曲线。\n6.2 ”统一测强曲线\n6.2.1 符合下列条件的非泵送混凝土，测区强度应按本规程附\n   录 A 进行强度换算，\n1 混凝土采用的水泥、砂石、外加剂、挫合料、拌合用水\n符合国家现行有关标准;\n2 ”采用普通成型工艺;\n3 ”采用符合国家标准规定的模板;\n4 蒸汽养护出池经自然养护 7d 以上，且混凝土表层为干燥\n状态;\nS 自然养护且龄期为(14一1000)d;\n6 抗压强度为(10. 0一60.0)MPa。\n6.2.2 符合本规程第 6. 2. 1 条的泵送混凝土，测区强度可按本\n规程附录 B 的曲线方程计算或按本规程附录 B 的规定进行强度\n了2\n",
+      "clean_text": "6 测强曲线\n6.1 一般规定\n6.1.1 混凝土强度换算值可采用下列测强曲线计算,\n1 统一测强曲线, 由全国有代表性的材料、成型工艺制作\n的混凝土试件,通过试验所建立的测强曲线。\n2 ”地区测强曲线: 由本地区常用的材料、成型工艺制作的\n混凝土试件,通过试验所建立的测强曲线。\n3 ”专用测强曲线: 由与构件混凝土相同的材料、成型养护\n工艺制作的混凝土试件,通过试验所建立的测强曲线。\n6.1.2 有条件的地区和部门,应制定本地区的测强曲线或专用\n测强曲线。检测单位宜按专用测强曲线、地区测强曲线、统一测\n强曲线的顺序选用测强曲线。\n6.2 ”统一测强曲线\n6.2.1 符合下列条件的非泵送混凝土,测区强度应按本规程附\n   录 A 进行强度换算,\n1 混凝土采用的水泥、砂石、外加剂、挫合料、拌合用水\n符合国家现行有关标准;\n2 ”采用普通成型工艺;\n3 ”采用符合国家标准规定的模板;\n4 蒸汽养护出池经自然养护 7d 以上,且混凝土表层为干燥\n状态;\nS 自然养护且龄期为(14一1000)d;\n6 抗压强度为(10. 0一60.0)MPa。\n6.2.2 符合本规程第 6. 2. 1 条的泵送混凝土,测区强度可按本\n规程附录 B 的曲线方程计算或按本规程附录 B 的规定进行强度\n了2",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 13,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 520,
+      "unique_chars": 152,
+      "image_area_ratio": 0.4868,
+      "aspect_ratio": 0.7539,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        359.5431472081218,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "换算 。\n\n6.2.3 测区混凝土强度换算表所依据的统一测强曲线，其强度\n       误差值应符合下列规定:\n\n1 平均相对误差(6)不应大于士15.0%%;\n2 相对标准差(e.)不应大于 18.0%%。\n\n6.2.4 当有下列情况之一时，测区混凝土强度不得按本规程附\n|    录 A或附录 B进行强度换算:\n|         1 非泵送混凝土粗骨料最大公称粒径大于 60mm，和泵送混\n|    凝土粗骨料最大公称粒径大于 31. 5mmi\n      2 特种成型工艺制作的混凝土;\n      3 检测部位曲率半径小于 250mm\n    4 潮湿或浸水混凝土。\n|            6.3 地区和专用测强曲线\n       6.3.1 地区和专用测强曲线的强度误差应符合下列规定:\n         1 地区测强曲线: 平均相对误差(6)不应大于士14.0% ，相\n     对标准差(e)不应大于 17. 0只。\n         2 专用测强曲线: 平均相对误差(6)不应大于士12.0%，相\n           对标准差(e)不应大于 14.0%%。\n         3 平均相对误差 〈0) 和相对标准差 〈e.) 的计算应符合本\n|       规程附录匡的规定。\n      6.3.2 地区和专用测强曲线应按本规程附录 了上 的方法制定。使\n\n用地区或专用测强曲线时，被检测的混凝土应与制定该类测强曲\n       线混凝土的适应条件相同，不得超出该类测强曲线的适应范围，\n\n并应每半年抽取一定数量的同条件试件进行校核，当存在显著差\n\n异时，应查找原因，不得继续使用。\n\n13\n",
+      "clean_text": "换算 。\n6.2.3 测区混凝土强度换算表所依据的统一测强曲线,其强度\n       误差值应符合下列规定:\n1 平均相对误差(6)不应大于士15.0%%;\n2 相对标准差(e.)不应大于 18.0%%。\n6.2.4 当有下列情况之一时,测区混凝土强度不得按本规程附\n|    录 A或附录 B进行强度换算:\n|         1 非泵送混凝土粗骨料最大公称粒径大于 60mm,和泵送混\n|    凝土粗骨料最大公称粒径大于 31. 5mmi\n      2 特种成型工艺制作的混凝土;\n      3 检测部位曲率半径小于 250mm\n    4 潮湿或浸水混凝土。\n|            6.3 地区和专用测强曲线\n       6.3.1 地区和专用测强曲线的强度误差应符合下列规定:\n         1 地区测强曲线: 平均相对误差(6)不应大于士14.0% ,相\n     对标准差(e)不应大于 17. 0只。\n         2 专用测强曲线: 平均相对误差(6)不应大于士12.0%,相\n           对标准差(e)不应大于 14.0%%。\n         3 平均相对误差 〈0) 和相对标准差 〈e.) 的计算应符合本\n|       规程附录匡的规定。\n      6.3.2 地区和专用测强曲线应按本规程附录 了上 的方法制定。使\n用地区或专用测强曲线时,被检测的混凝土应与制定该类测强曲\n       线混凝土的适应条件相同,不得超出该类测强曲线的适应范围,\n并应每半年抽取一定数量的同条件试件进行校核,当存在显著差\n异时,应查找原因,不得继续使用。\n13",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 14,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 469,
+      "unique_chars": 131,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.6341,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        359.5431472081218,
+        567.0
+      ],
+      "raw_text": "7 混凝土强度的计算\n7.0.1 构件第;个测区混凝土强度换算值，可按本规程第 5 章\n所求得的平均回弹值 CR。) 及按本规程第 4. 3 条所求得的平均\n碳化深度值 〈 do。 ) 由本规程附录 A、附录 也查表或计算得出。\n当有地区或专用测强曲线时，混凝土强度的换算值宜按地区测强\n曲线或专用测强曲线计算或查表得出。\n7.0.2 构件的测区混凝土强度平均值应根据各测区的混凝土强\n度换算值计算。当测区数为 10 个及以上时，还应计算强度标准\n差。平均值及标准差应按下列公式计算:\n2 太，\nmf 一 一             (7.0. 2-1)\n| 六和一mag 7\nSe =- 一    (7.0. 2-2)\n式中: me 一一构件测区混凝土强度换算值的平均值 (MPa)，\n精确至 0. 1MPa;\n7一一对于单个检测的构件，取该构件的测区数，对批\n量检测的构件，取所有被抽检构件测区数之和;\nSr 一一结构或构件测区混凝土强度换算值的标准差\n(MPa) ，精确至 0.01MPa。\n7.0.3 构件的现龄期混凝土强度推定值 (所,.) 应符合下列\n规定，\n1 当构件测区数少于 10 个时，应按下式计算，\n太一 am(7. 0. 3-1)\n式中: 扩 一一构件中最小的测区混凝土强度换算值。\n14\n",
+      "clean_text": "7 混凝土强度的计算\n7.0.1 构件第;个测区混凝土强度换算值,可按本规程第 5 章\n所求得的平均回弹值 CR。) 及按本规程第 4. 3 条所求得的平均\n碳化深度值 〈 do。 ) 由本规程附录 A、附录 也查表或计算得出。\n当有地区或专用测强曲线时,混凝土强度的换算值宜按地区测强\n曲线或专用测强曲线计算或查表得出。\n7.0.2 构件的测区混凝土强度平均值应根据各测区的混凝土强\n度换算值计算。当测区数为 10 个及以上时,还应计算强度标准\n差。平均值及标准差应按下列公式计算:\n2 太,\nmf 一 一             (7.0. 2-1)\n| 六和一mag 7\nSe =- 一    (7.0. 2-2)\n式中: me 一一构件测区混凝土强度换算值的平均值 (MPa),\n精确至 0. 1MPa;\n7一一对于单个检测的构件,取该构件的测区数,对批\n量检测的构件,取所有被抽检构件测区数之和;\nSr 一一结构或构件测区混凝土强度换算值的标准差\n(MPa) ,精确至 0.01MPa。\n7.0.3 构件的现龄期混凝土强度推定值 (所,.) 应符合下列\n规定,\n1 当构件测区数少于 10 个时,应按下式计算,\n太一 am(7. 0. 3-1)\n式中: 扩 一一构件中最小的测区混凝土强度换算值。\n14",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 14,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 396,
+      "unique_chars": 125,
+      "image_area_ratio": 0.4974,
+      "aspect_ratio": 0.7539,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        359.5431472081218,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "2 ，当构件的测区强度值中出现小于 10. 0MPa 时，应按下式\n确定:\n矿,。< 10.0MPa                (7. 0. 3-2)\n3 当构件测区数不少于 10 个时，应按下式计算;\n太一make 一1.645Se，           (7.0. 3-3)\n4 当批量检测时，应按下式计算，\nje一7r 一AS            (7. 0. 3-4)\n式中:&一一推定系数，宜取 1. 645。当需要进行推定强度区间\n时，可按国家现行有关标准的规定取值。\n注: 构件的混凝土强度推定值是指相应于强度换算值总体分布中保证\n率不低于 95%的构件中混凝土抗压强度值。\n- 于       7.0.4 对按批量检测的构件，当该批构件混凝土强度标准差出\n现下列情况之一时，该批构件应全部按单个构件检测 :\n1 当该批构件混凝土强度平均值小于 25MPa、Se 大于\n             4. 5MPa 时;\n2 当该批构件混凝土强度平均值不小于 25MPa 且不大于\n             60MPa、Se 大于 5. 5MPa 时。\n7.0.5 回弹法检测混凝土抗压强度报告可按本规程附录下 的格\n式编写。\n15\n",
+      "clean_text": "2 ,当构件的测区强度值中出现小于 10. 0MPa 时,应按下式\n确定:\n矿,。< 10.0MPa                (7. 0. 3-2)\n3 当构件测区数不少于 10 个时,应按下式计算;\n太一make 一1.645Se,           (7.0. 3-3)\n4 当批量检测时,应按下式计算,\nje一7r 一AS            (7. 0. 3-4)\n式中:&一一推定系数,宜取 1. 645。当需要进行推定强度区间\n时,可按国家现行有关标准的规定取值。\n注: 构件的混凝土强度推定值是指相应于强度换算值总体分布中保证\n率不低于 95%的构件中混凝土抗压强度值。\n- 于       7.0.4 对按批量检测的构件,当该批构件混凝土强度标准差出\n现下列情况之一时,该批构件应全部按单个构件检测 :\n1 当该批构件混凝土强度平均值小于 25MPa、Se 大于\n             4. 5MPa 时;\n2 当该批构件混凝土强度平均值不小于 25MPa 且不大于\n             60MPa、Se 大于 5. 5MPa 时。\n7.0.5 回弹法检测混凝土抗压强度报告可按本规程附录下 的格\n式编写。\n15",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 15,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 345,
+      "unique_chars": 68,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.6359,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        360.54187817258884,
+        567.0
+      ],
+      "raw_text": "附录A 测区混凝土强度换算表\n表A 测区混凝土强度换算表\n\n二国四因因国国国古国国国国\nE国四国四本加四可四四可目醒\nE思区四国轩本天醒目四可上本\nE加王国下本本四图目丁目本\nE3加王轿四国轩本四丁丁本四到\nE带王四下面下国析本四下四国\nE四正四焉加丁丁丁丁本醒目本\nE加四四西国四本下本四下四醒\nE台区带轿区西析加目下四醒\n区区西区丁丁加本轩本下目醒\n天国本四区区区古本丁目本下本\nE国允区区西区王本醒目下四醒\nE国区四四区区四区机四下四\n国医区加四区王区王区四本目一\n国国区区四区亚区区区着醒国国\nE国区四本区区四区还区四醒目醒\nE古区本区区区允苞玫四面罩本\nhealthadarlaalaal | 一\n国加区加攻区区区亚区轿焉攻醒\n加区王区区区区区本四区四国\n[esisshisthzahztizohrahraioshoiioi 一|\n16                   四\n",
+      "clean_text": "附录A 测区混凝土强度换算表\n表A 测区混凝土强度换算表\n二国四因因国国国古国国国国\nE国四国四本加四可四四可目醒\nE思区四国轩本天醒目四可上本\nE加王国下本本四图目丁目本\nE3加王轿四国轩本四丁丁本四到\nE带王四下面下国析本四下四国\nE四正四焉加丁丁丁丁本醒目本\nE加四四西国四本下本四下四醒\nE台区带轿区西析加目下四醒\n区区西区丁丁加本轩本下目醒\n天国本四区区区古本丁目本下本\nE国允区区西区王本醒目下四醒\nE国区四四区区四区机四下四\n国医区加四区王区王区四本目一\n国国区区四区亚区区区着醒国国\nE国区四本区区四区还区四醒目醒\nE古区本区区区允苞玫四面罩本\nhealthadarlaalaal | 一\n国加区加攻区区区亚区轿焉攻醒\n加区王区区区区区本四区四国\n[esisshisthzahztizohrahraioshoiioi 一|\n16                   四",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 15,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 19,
+      "unique_chars": 15,
+      "image_area_ratio": 0.4979,
+      "aspect_ratio": 0.7521,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        360.54187817258884,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "    |\n      续表 A\n回国而国国国国骆世思四局 乓和\n|\n了7\n",
+      "clean_text": "      续表 A\n回国而国国国国骆世思四局 乓和\n了7",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 16,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 22,
+      "unique_chars": 15,
+      "image_area_ratio": 0.9994,
+      "aspect_ratio": 0.6394,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        362.53934010152284,
+        567.0
+      ],
+      "raw_text": "1\n续表 A\n人\n因加国国本国加可加加加加中己\nJ8                                                   |\n",
+      "clean_text": "1\n续表 A\n人\n因加国国本国加可加加加加中己\nJ8                                                   |",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 16,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 6,
+      "unique_chars": 6,
+      "image_area_ratio": 0.4965,
+      "aspect_ratio": 0.7486,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        362.53934010152284,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "续表 人A\n了9\n",
+      "clean_text": "续表 人A\n了9",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 17,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 27,
+      "unique_chars": 14,
+      "image_area_ratio": 0.9996,
+      "aspect_ratio": 0.6394,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        362.53934010152284,
+        567.0
+      ],
+      "raw_text": "续表 A\n故国国国本加本加四\n加加本国医攻本丁丁区区区四\n20\n\n|\n",
+      "clean_text": "续表 A\n故国国国本加本加四\n加加本国医攻本丁丁区区区四\n20",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 17,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 19,
+      "unique_chars": 11,
+      "image_area_ratio": 0.4912,
+      "aspect_ratio": 0.7486,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        362.53934010152284,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "                                                              续表 A\n汪加国国国国国国国国轩本四四\n21\n",
+      "clean_text": "                                                              续表 A\n汪加国国国国国国国国轩本四四\n21",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 18,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 335,
+      "unique_chars": 51,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.6376,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        361.5406091370558,
+        567.0
+      ],
+      "raw_text": "续表 A\n\n了\n\n四攻国国国国国国攻加国四加\n区区区区到区王轿区区区区加\n站区加区加区轿轿区西区区国\nE硬区区区区王本四下亚区区国\n本区区区囊玖区区本亚丁相国\n站区四区区区而加区区区攻四\n国正区攻贡加区下区区区区王\nE国面区区区区区区区区下四加\n四天区区国王正面下亚王加国\n站区区区区区区区瑟区国\n四加区区攻王本区下亚亚西国\n上站面区区可区下下下西区区国\n上四面区四区区下下区匹区王国\n下面区区区区区区区区区本\nE同面下区区区区区区区王区本\nE四面目区国本于王匡王到到\nE症下下区区玫匡加正本到区5\n目下四区区区区下下下本王国\n园目天下区区区本区区区本区四\n0症下下区区区区王葡区到王国\n目下下区区区王下区区下四\n目下面罩区区攻本王区区王国\n基因男下下区国葡医男下区本E\n四四下四区区四区苞世区加四\n国画下面西四加本下四国E\n22\n",
+      "clean_text": "续表 A\n了\n四攻国国国国国国攻加国四加\n区区区区到区王轿区区区区加\n站区加区加区轿轿区西区区国\nE硬区区区区王本四下亚区区国\n本区区区囊玖区区本亚丁相国\n站区四区区区而加区区区攻四\n国正区攻贡加区下区区区区王\nE国面区区区区区区区区下四加\n四天区区国王正面下亚王加国\n站区区区区区区区瑟区国\n四加区区攻王本区下亚亚西国\n上站面区区可区下下下西区区国\n上四面区四区区下下区匹区王国\n下面区区区区区区区区区本\nE同面下区区区区区区区王区本\nE四面目区国本于王匡王到到\nE症下下区区玫匡加正本到区5\n目下四区区区区下下下本王国\n园目天下区区区本区区区本区四\n0症下下区区区区王葡区到王国\n目下下区区区王下区区下四\n目下面罩区区攻本王区区王国\n基因男下下区国葡医男下区本E\n四四下四区区四区苞世区加四\n国画下面西四加本下四国E\n22",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 18,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 373,
+      "unique_chars": 54,
+      "image_area_ratio": 0.4869,
+      "aspect_ratio": 0.7504,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        361.5406091370558,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "续表 A\n国国国国国国国国国国加加加加\nEE末国国下百区玫区区区区区本四\n全下四四四玫区区区区区区加五\n天国丁目目百亚加区可区区区加\n医末关国着目百区可区区区下加四\n天四国辐加本下区攻区区区区四\nEE困国国四四百区区区区区区区加\n加国国下四国王区区区亚区本四\n四国国四四丁目区区轿四区区四\n天四四四书目下区区区到区区呈苇\n站目目四四四区区区区区台呈\n天辐四目下百百攻罗国王区加国\n条关国关下丁目本区区区区区四\n本下站百目目下百区区区区区加四\n本四固百百析目下区区四区区CI届疙\n四国站下目下本丁丁区区区区区四\n四四目下百百百区区区区本5\n四四状下目下下四四下区区区区四\nEE下状因本下目下下下区区区加加\n全 E症目下目下下加下区区区区四\nEE末关因站下四四已下东区区区加\nE困下本天加下四目下四区亚区国\n下国国下下丁目四区下区四区国\nEE下辣因丁丁可百目目四区区区四\n站辣因四站四四局百区区草四\n-      23\n",
+      "clean_text": "续表 A\n国国国国国国国国国国加加加加\nEE末国国下百区玫区区区区区本四\n全下四四四玫区区区区区区加五\n天国丁目目百亚加区可区区区加\n医末关国着目百区可区区区下加四\n天四国辐加本下区攻区区区区四\nEE困国国四四百区区区区区区区加\n加国国下四国王区区区亚区本四\n四国国四四丁目区区轿四区区四\n天四四四书目下区区区到区区呈苇\n站目目四四四区区区区区台呈\n天辐四目下百百攻罗国王区加国\n条关国关下丁目本区区区区区四\n本下站百目目下百区区区区区加四\n本四固百百析目下区区四区区CI届疙\n四国站下目下本丁丁区区区区区四\n四四目下百百百区区区区本5\n四四状下目下下四四下区区区区四\nEE下状因本下目下下下区区区加加\n全 E症目下目下下加下区区区区四\nEE末关因站下四四已下东区区区加\nE困下本天加下四目下四区亚区国\n下国国下下丁目四区下区四区国\nEE下辣因丁丁可百目目四区区区四\n站辣因四站四四局百区区草四\n-      23",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 19,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 252,
+      "unique_chars": 72,
+      "image_area_ratio": 0.9975,
+      "aspect_ratio": 0.7363,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        417.4695431472081,
+        567.0
+      ],
+      "raw_text": "续表 A\n\n国国国国加四加加加古加目站而\nE国面目画国加男画四四区区芭 国生站\nEa醒天于回国加加面四区区区本国生坝\nE下辣天醒目四国画面罩区区区E\nE本加硬于加画加加画四区区区四\nE3国天国画加于男天于四四区四\nEg辣天天目目下可因罩加区区E\nE国天国目目目天本四斩区区Es\nE辣本国正画加加画轩四区区E\nE辣枯目下加国画天国四区区E\nE辣天国四目下天正罩目区区E3\nE下国画丁看四国画四天目区区七\nE3国画四天可加男画面罩百区茵\n本本国下面罩国面醒罩面区权\n注: 表中未注明的测区混凝土强度换算值为小于 10MPa 或大于 60MPa。\n\n，\n24      .\n",
+      "clean_text": "续表 A\n国国国国加四加加加古加目站而\nE国面目画国加男画四四区区芭 国生站\nEa醒天于回国加加面四区区区本国生坝\nE下辣天醒目四国画面罩区区区E\nE本加硬于加画加加画四区区区四\nE3国天国画加于男天于四四区四\nEg辣天天目目下可因罩加区区E\nE国天国目目目天本四斩区区Es\nE辣本国正画加加画轩四区区E\nE辣枯目下加国画天国四区区E\nE辣天国四目下天正罩目区区E3\nE下国画丁看四国画四天目区区七\nE3国画四天可加男画面罩百区茵\n本本国下面罩国面醒罩面区权\n注: 表中未注明的测区混凝土强度换算值为小于 10MPa 或大于 60MPa。\n,\n24      .",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 19,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 188,
+      "unique_chars": 59,
+      "image_area_ratio": 0.4097,
+      "aspect_ratio": 0.6517,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        417.4695431472081,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "附录B 和泵送混凝土测区强度换算表\n\n表B 泵送混凝土测区强度换算表            .\n国国四男硬国国国面西丁加已3\nE国于四面罩罩四下丁丁下百醒\n3国医村醒本四目下下本下百村\n本\n加国王西村四析百百本丁丁四\n王国王国区本面面相丁丁国国\n加国医国配丁丁百本相国昌国\n天四四区王匡轿本面相四目下\nds一\n加区玫上攻西西王王丁目四本\nE国国国本丁酉区本本本本下本\naalaalaaladaaaal-| 一\nsadhsaladl 一\n\n25\n",
+      "clean_text": "附录B 和泵送混凝土测区强度换算表\n表B 泵送混凝土测区强度换算表            .\n国国四男硬国国国面西丁加已3\nE国于四面罩罩四下丁丁下百醒\n3国医村醒本四目下下本下百村\n本\n加国王西村四析百百本丁丁四\n王国王国区本面面相丁丁国国\n加国医国配丁丁百本相国昌国\n天四四区王匡轿本面相四目下\nds一\n加区玫上攻西西王王丁目四本\nE国国国本丁酉区本本本本下本\naalaalaaladaaaal-| 一\nsadhsaladl 一\n25",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 20,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 30,
+      "unique_chars": 17,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.6852,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        388.50634517766497,
+        567.0
+      ],
+      "raw_text": "续表B\n本\nweoeoaaooe吕\n到国四区区区区区区区丁区加\n26\n",
+      "clean_text": "续表B\n本\nweoeoaaooe吕\n到国四区区区区区区区丁区加\n26",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 20,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 46,
+      "unique_chars": 19,
+      "image_area_ratio": 0.4596,
+      "aspect_ratio": 0.7028,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        388.50634517766497,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "续表也\n1\n加加国国国国国加辐国加辐回\nE王国医区区区国医区区国友\nE区区四区区区本区西区区国5\n27\n",
+      "clean_text": "续表也\n1\n加加国国国国国加辐国加辐回\nE王国医区区区国医区区国友\nE区区四区区区本区西区区国5\n27",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 21,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 19,
+      "unique_chars": 10,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.6817,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        386.50888324873097,
+        567.0
+      ],
+      "raw_text": "续表 也\n国国国国国国国因国加四四四可\n28\n",
+      "clean_text": "续表 也\n国国国国国国国因国加四四四可\n28",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 21,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 33,
+      "unique_chars": 17,
+      "image_area_ratio": 0.451,
+      "aspect_ratio": 0.7063,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        386.50888324873097,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "续表也\n放\n加国国国国国国国罗国轴四加\n加国玫本国医区本玫攻区本EE\n29\n",
+      "clean_text": "续表也\n放\n加国国国国国国国罗国轴四加\n加国玫本国医区本玫攻区本EE\n29",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 22,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 18,
+      "unique_chars": 10,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.6852,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        388.50634517766497,
+        567.0
+      ],
+      "raw_text": "续表BB\n国国国国国国国国加四目下\n30\n",
+      "clean_text": "续表BB\n国国国国国国国国加四目下\n30",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 22,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 341,
+      "unique_chars": 57,
+      "image_area_ratio": 0.4482,
+      "aspect_ratio": 0.7028,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        388.50634517766497,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "续表 BB\n加国国国国国故国国国加加相\n加国医本国西医王王男本区E\n国医因攻攻本本区天玫攻区5\n四区王国区区西区区区区英四\n站区国画区攻丁区区西西区四\n国状站王天区于匡攻区区区区四\nE亲站四王国区区西医攻区区区四\n国辣下目攻区区可区到丁丁王呈\n回国站下王国区本区本加本区四\n关目目区国罗可王王男相本加\n站国症百区要轿回区亚区区四\n站本百下攻国四区区区区区四\nEE国症四目下区开区区区区区四\n下国关国国国医区医攻区本四四\nE辣国国暂面看区玫区国区区本四\n四天国国国国四区国医攻区区四\nEE国下目下百百王攻本轿区本本\n开国下目下百百下攻焉轿攻亚枉\nE天国症目目百盏四区本项四区夯\nEE末四下四下看丁丁区加本区区瑟\nE国国醉下下下四区东区区四\n加国国本下百百下下区区区区四\n四国国目目目百百百百到下区国\n四国国状国国症四目下下本丁西国\n3了\n",
+      "clean_text": "续表 BB\n加国国国国国故国国国加加相\n加国医本国西医王王男本区E\n国医因攻攻本本区天玫攻区5\n四区王国区区西区区区区英四\n站区国画区攻丁区区西西区四\n国状站王天区于匡攻区区区区四\nE亲站四王国区区西医攻区区区四\n国辣下目攻区区可区到丁丁王呈\n回国站下王国区本区本加本区四\n关目目区国罗可王王男相本加\n站国症百区要轿回区亚区区四\n站本百下攻国四区区区区区四\nEE国症四目下区开区区区区区四\n下国关国国国医区医攻区本四四\nE辣国国暂面看区玫区国区区本四\n四天国国国国四区国医攻区区四\nEE国下目下百百王攻本轿区本本\n开国下目下百百下攻焉轿攻亚枉\nE天国症目目百盏四区本项四区夯\nEE末四下四下看丁丁区加本区区瑟\nE国国醉下下下四区东区区四\n加国国本下百百下下区区区区四\n四国国目目目百百百百到下区国\n四国国状国国症四目下下本丁西国\n3了",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 23,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 230,
+      "unique_chars": 90,
+      "image_area_ratio": 0.9983,
+      "aspect_ratio": 0.6764,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        383.51269035532994,
+        567.0
+      ],
+      "raw_text": "续表也                                                    .\n加加国国国因国国国四加加驯回\nE辐国画加四画罩画四区四区E5\nES加本于天天国画国画天下区四\nE国加天加画国男轩国画区王E\nER ETEIEEIEIEIEIEELCOEIES\nE加加加百辑加天画固画斩区芭\n4一|二|二|二二二|二[一[二|一[一加9可8\nE3国本古国四国画因本四画目四\n3本国国本四国画辐丁四固画加\n注， 表中未注册的测区混凝土强度换算值为小于 10MPa 或大于 60MPa;\n表中数值是根据曲线方程 = 0.034488R19400 10C0ol73am) 计算。\n32\n",
+      "clean_text": "续表也                                                    .\n加加国国国因国国国四加加驯回\nE辐国画加四画罩画四区四区E5\nES加本于天天国画国画天下区四\nE国加天加画国男轩国画区王E\nER ETEIEEIEIEIEIEELCOEIES\nE加加加百辑加天画固画斩区芭\n4一|二|二|二二二|二[一[二|一[一加9可8\nE3国本古国四国画因本四画目四\n3本国国本四国画辐丁四固画加\n注, 表中未注册的测区混凝土强度换算值为小于 10MPa 或大于 60MPa;\n表中数值是根据曲线方程 = 0.034488R19400 10C0ol73am) 计算。\n32",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 23,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 70,
+      "unique_chars": 29,
+      "image_area_ratio": 0.4576,
+      "aspect_ratio": 0.7116,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        383.51269035532994,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "附录 C，非水平方向检测时的回弹值修正值\n表C 非水平方向检测时的回弹值修正值\nAT\nCeTEEETEeEETE\nESOES ESEOESGEG\n33\nwii\n",
+      "clean_text": "附录 C,非水平方向检测时的回弹值修正值\n表C 非水平方向检测时的回弹值修正值\nAT\nCeTEEETEeEETE\nESOES ESEOESGEG\n33\nwii",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 24,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 76,
+      "unique_chars": 52,
+      "image_area_ratio": 0.9989,
+      "aspect_ratio": 0.6958,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        394.49873096446703,
+        567.0
+      ],
+      "raw_text": "| Ra\n续表 C\n[|\n注，1 ”Rue 小于 20 或大于 50 时，分别按 20 或 50 查表;\n2 ，表中未列和人的相应于 Re 的修正值 Re ，可用内插法求得，精确至 0. 1 。\n34                                                              -\n",
+      "clean_text": "| Ra\n续表 C\n[|\n注,1 ”Rue 小于 20 或大于 50 时,分别按 20 或 50 查表;\n2 ,表中未列和人的相应于 Re 的修正值 Re ,可用内插法求得,精确至 0. 1 。\n34                                                              -",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 24,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 209,
+      "unique_chars": 101,
+      "image_area_ratio": 0.471,
+      "aspect_ratio": 0.6922,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        394.49873096446703,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "，”，，， RN\n附录D 不同浇筑面的回弹值修正值\n表 D 不同浇筑面的回弹值修正什\n(及 )     (入。)            (〈尺，)     (天。)\n |\n 人\n 一\n 人\n IE\n 二\n EEC\n 2\n EN\n 一\n注, 1 Re 或Rb 小于 20或大于 50 时，分别按 20 或 50 查表;\n》 表中有关混凝土涪筑表面的修正系数，是指一般原奖抹面的修正值;\n。 # 表中有关混凝土浇筑底面的修正系数，是指构件底面与侧面采用同一类模\n板在正常浇筑情况下的修正值;\n       4 表中来列入相应于Re 或有 的R 和届 ，可用内插法求得，精确至0. 1 。\n35\n",
+      "clean_text": ",”,,, RN\n附录D 不同浇筑面的回弹值修正值\n表 D 不同浇筑面的回弹值修正什\n(及 )     (入。)            (〈尺,)     (天。)\n 人\n 一\n 人\n IE\n 二\n EEC\n 2\n EN\n 一\n注, 1 Re 或Rb 小于 20或大于 50 时,分别按 20 或 50 查表;\n》 表中有关混凝土涪筑表面的修正系数,是指一般原奖抹面的修正值;\n。 # 表中有关混凝土浇筑底面的修正系数,是指构件底面与侧面采用同一类模\n板在正常浇筑情况下的修正值;\n       4 表中来列入相应于Re 或有 的R 和届 ,可用内插法求得,精确至0. 1 。\n35",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 25,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 582,
+      "unique_chars": 198,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.6975,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        395.49746192893394,
+        567.0
+      ],
+      "raw_text": "附录王 ”地区和专用测强曲线的制定方法\n  .0.1 制定地区和专用测强曲线的试块应与欲测构件在原材料\n(会品种、规格) 、成型工艺、养护方法等方面条件相同。\n也 0.2 试块的制作、养护应符合下列规定，\n\n1 应按最佳配合比设计 5 个强度等级，且每一强度等级不\n同龄期应分别制作不少于 6 个 150mm 立方体试块;\n\n2 在成型 24h 后，应将试块移至与被测构件相同条件下养\n护，试块拆模日期宜与构件的拆模日期相同 。\n\n了.0.3 坛块的测试应按下列步骤进行，\n\n1 擦净试块表面，以将筑侧面的两个相对面置于压力机的\n上下承压板之间，加压(60~100)KN 〈低强度试件取低值);\n\n2 在试块保持压力下，采用符合本规程第 3. 1. 3 条规定的\n标准状态的回弹仪和本规程第 4. 2. 1 条规定的操作方法，在试块\n的两个侧面上分别弹击 8 个点;\n\n3 从每一坛块的 16 个回弹值中分别剔除 3 个最大值和 3 个\n最小值，以余下的 10 个回弹值的平均值〈计算精确至 0. 1) 作\n为该试块的平均回弹值 R。;\n\n4 将试块加荷直至破坏，计算试块的抗压强度值 六\n(MPa) ，精确至 0. 1MPai\n\n5 按本规程第 4. 3 节的规定在破坏后的试块边缘测量该斌\n块的平均碳化深度值。\n\nE. 0.4 地区和专用测强曲线的计算应符合下列规定，\n\n| 地区和专用测强曲线的回归方程式，应按每一试件测得\n的R。 、cdn 和 所 ，采用最小二乘法原理计算;\n\n2 回归方程宜采用以下函数关系式;\n\n及 一aR ，10吕          (E. 0. 4-1)\n36\n",
+      "clean_text": "附录王 ”地区和专用测强曲线的制定方法\n  .0.1 制定地区和专用测强曲线的试块应与欲测构件在原材料\n(会品种、规格) 、成型工艺、养护方法等方面条件相同。\n也 0.2 试块的制作、养护应符合下列规定,\n1 应按最佳配合比设计 5 个强度等级,且每一强度等级不\n同龄期应分别制作不少于 6 个 150mm 立方体试块;\n2 在成型 24h 后,应将试块移至与被测构件相同条件下养\n护,试块拆模日期宜与构件的拆模日期相同 。\n了.0.3 坛块的测试应按下列步骤进行,\n1 擦净试块表面,以将筑侧面的两个相对面置于压力机的\n上下承压板之间,加压(60~100)KN 〈低强度试件取低值);\n2 在试块保持压力下,采用符合本规程第 3. 1. 3 条规定的\n标准状态的回弹仪和本规程第 4. 2. 1 条规定的操作方法,在试块\n的两个侧面上分别弹击 8 个点;\n3 从每一坛块的 16 个回弹值中分别剔除 3 个最大值和 3 个\n最小值,以余下的 10 个回弹值的平均值〈计算精确至 0. 1) 作\n为该试块的平均回弹值 R。;\n4 将试块加荷直至破坏,计算试块的抗压强度值 六\n(MPa) ,精确至 0. 1MPai\n5 按本规程第 4. 3 节的规定在破坏后的试块边缘测量该斌\n块的平均碳化深度值。\nE. 0.4 地区和专用测强曲线的计算应符合下列规定,\n| 地区和专用测强曲线的回归方程式,应按每一试件测得\n的R。 、cdn 和 所 ,采用最小二乘法原理计算;\n2 回归方程宜采用以下函数关系式;\n及 一aR ,10吕          (E. 0. 4-1)\n36",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 25,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 295,
+      "unique_chars": 117,
+      "image_area_ratio": 0.4531,
+      "aspect_ratio": 0.6905,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        395.49746192893394,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "3 用下式计算回归方程式的强度平均相对误差 $ 和强度相\n对标准差e. ，且当9 和er 均符合本规程第 6. 3. 1 条规定时，可\n报请上级主管部门审批:\n               5二寺>， |全一直 xaoo    (E.0.4-2)\ne 一 | (乱-1) X100 (FE.0.4-3)\n式中: 0一一回归方程式的强度平均相对误差 (站)，精确\n至0.1;，\ne 一一回归方程式的强度相对标准差〈%%) ，精确至 0. 1;\n放.一一由第 ;个试抉抗压试验得出的混凝土抗压强度值\n(MPa) ，精确至 0. 1MPa;\n乒， 一由同一试块的平均回弹值 RR。 及平均碳化深度值 <&。\n。 按回归方程式算出的混凝土的强度换算值 (MPa)，\n`” ”精确至 0.1MPa;\n7一一制定回归方程式的试件数。\n37\n",
+      "clean_text": "3 用下式计算回归方程式的强度平均相对误差 $ 和强度相\n对标准差e. ,且当9 和er 均符合本规程第 6. 3. 1 条规定时,可\n报请上级主管部门审批:\n               5二寺>, |全一直 xaoo    (E.0.4-2)\ne 一 | (乱-1) X100 (FE.0.4-3)\n式中: 0一一回归方程式的强度平均相对误差 (站),精确\n至0.1;,\ne 一一回归方程式的强度相对标准差〈%%) ,精确至 0. 1;\n放.一一由第 ;个试抉抗压试验得出的混凝土抗压强度值\n(MPa) ,精确至 0. 1MPa;\n乒, 一由同一试块的平均回弹值 RR。 及平均碳化深度值 <&。\n。 按回归方程式算出的混凝土的强度换算值 (MPa),\n`” ”精确至 0.1MPa;\n7一一制定回归方程式的试件数。\n37",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 26,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 193,
+      "unique_chars": 108,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.6852,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        388.50634517766497,
+        567.0
+      ],
+      "raw_text": "上               RICE\n附录下“回弹法检测混凝土抗压强度报告\n。。。 表F 回弹法检测混凝土抗压强度报告\n编号( )第 号          第 页共 页\n委托单位         施 工 单 位\n工程名称 混凝土类型\n强度等级        洲 筑 日其\n检测原因 和检测依据\n环境温度 检测日期\n回弹仪型号 加弹仪检定证号\n检 测 结果\n\n 构件现齿期混凝土\n\n名称 | 编导 | 平均值 | 标准差 | 最小值 |\n和\n|\n国人国人和和\n人\n|\n《有需要说明的问题或表格不够请续页)\n\n批准，     审核，   国\n\n主检    上岗证书号    主检    上岗证号书\n\n报告日期 年 月 日\n\n38      -\n",
+      "clean_text": "上               RICE\n附录下“回弹法检测混凝土抗压强度报告\n。。。 表F 回弹法检测混凝土抗压强度报告\n编号( )第 号          第 页共 页\n委托单位         施 工 单 位\n工程名称 混凝土类型\n强度等级        洲 筑 日其\n检测原因 和检测依据\n环境温度 检测日期\n回弹仪型号 加弹仪检定证号\n检 测 结果\n 构件现齿期混凝土\n名称 | 编导 | 平均值 | 标准差 | 最小值 |\n和\n国人国人和和\n人\n《有需要说明的问题或表格不够请续页)\n批准,     审核,   国\n主检    上岗证书号    主检    上岗证号书\n报告日期 年 月 日\n38      -",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 26,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 241,
+      "unique_chars": 91,
+      "image_area_ratio": 0.4508,
+      "aspect_ratio": 0.7028,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        388.50634517766497,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "本规程用词说明\n1 为便于在执行本规程条文时区别对待，对于要求严格程\n度不同的用词说明如下，\n1) 表示很严格，非这样做不可的，\n正面词采用“必须\"反面词采用“严禁”\n2) 表示严格，在正常情况下均应这样做的;\n正面词采用“应”; 反面词采用“不应”或“不得”\n3) 表示允许稍有选择，在条件许可时首先应这样做的，\n正面词采用“宜”，反面词采用“不宜”;\n4) 表示有选择，在一定条件下可以这样做的，采用\n“可”。\n2条文中指明应按其他有关标准执行的写法为:“应按……\n执行”或“应符合……规定”。\n39\n",
+      "clean_text": "本规程用词说明\n1 为便于在执行本规程条文时区别对待,对于要求严格程\n度不同的用词说明如下,\n1) 表示很严格,非这样做不可的,\n正面词采用“必须\"反面词采用“严禁”\n2) 表示严格,在正常情况下均应这样做的;\n正面词采用“应”; 反面词采用“不应”或“不得”\n3) 表示允许稍有选择,在条件许可时首先应这样做的,\n正面词采用“宜”,反面词采用“不宜”;\n4) 表示有选择,在一定条件下可以这样做的,采用\n“可”。\n2条文中指明应按其他有关标准执行的写法为:“应按......\n执行”或“应符合......规定”。\n39",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 27,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 34,
+      "unique_chars": 24,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.6271,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        355.5482233502538,
+        567.0
+      ],
+      "raw_text": "|\n         引用标准名录\n|\n          1 《回弹仪》GB/T 9138\n          2 《回弹仪》JJG 817\n40\n",
+      "clean_text": "         引用标准名录\n          1 《回弹仪》GB/T 9138\n          2 《回弹仪》JJG 817\n40",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 27,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 43,
+      "unique_chars": 40,
+      "image_area_ratio": 0.5035,
+      "aspect_ratio": 0.7609,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        355.5482233502538,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "中华人民共和国行业标准\n回弹法检测混凝土抗压强度技术规程\nJGJMT 23 - 2011\n条文说明\n",
+      "clean_text": "中华人民共和国行业标准\n回弹法检测混凝土抗压强度技术规程\nJGJMT 23 - 2011\n条文说明",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 28,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 373,
+      "unique_chars": 163,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.687,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        389.50507614213194,
+        567.0
+      ],
+      "raw_text": "  修订 说明\n《回弹法检测混凝土抗压强度技术规程》JGJ/T 23 - 2011，\n经住房和城乡建设部 2011年5月3日以第1000 号公告批准、\n   发布。\n     本规程是在《回弹法检测混凝土抗讨强度技术规程》JGJ/T\n23- 2001 的基础上修订而成。本规程第一版于 1985 年颁布实\n施，主编单位是陕西省建筑科学研究院，参编单位是中国建筑科\n学研究院、浙江省建筑科学研究院、四川省建筑科学研究院、贵\n州中建建筑科学研究院、重庆市建建筑科学研究院、天津建筑仪\n器试验机公司。\n本规程经过 1992 年和 2001 年两次修订，本次为第三次\n修订。\n为便于广大设计、生产、施工、科研、学校等单位有关人员\n在使用本规程时能正确理解和执行条文规定，本规程编制组按\n章、节、条顺序编制了本规程的条文说明，供使用者参考。但\n是，本条文说明不具备与规程正文同等的法律效力，仅供使用者\n作为理解和把握规程规定的参考。\n42\n",
+      "clean_text": "  修订 说明\n《回弹法检测混凝土抗压强度技术规程》JGJ/T 23 - 2011,\n经住房和城乡建设部 2011年5月3日以第1000 号公告批准、\n   发布。\n     本规程是在《回弹法检测混凝土抗讨强度技术规程》JGJ/T\n23- 2001 的基础上修订而成。本规程第一版于 1985 年颁布实\n施,主编单位是陕西省建筑科学研究院,参编单位是中国建筑科\n学研究院、浙江省建筑科学研究院、四川省建筑科学研究院、贵\n州中建建筑科学研究院、重庆市建建筑科学研究院、天津建筑仪\n器试验机公司。\n本规程经过 1992 年和 2001 年两次修订,本次为第三次\n修订。\n为便于广大设计、生产、施工、科研、学校等单位有关人员\n在使用本规程时能正确理解和执行条文规定,本规程编制组按\n章、节、条顺序编制了本规程的条文说明,供使用者参考。但\n是,本条文说明不具备与规程正文同等的法律效力,仅供使用者\n作为理解和把握规程规定的参考。\n42",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 28,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 249,
+      "unique_chars": 41,
+      "image_area_ratio": 0.4505,
+      "aspect_ratio": 0.701,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        389.50507614213194,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "目 次\n4.1  一般规定  oooooooosoooooveeoeioovioovivsvo 9\n4. 2  回弹值测量pe 51\n4. 3  碳化深度值测量 aoeeeoeooooesesesooooeooiooooeooooooooooeooooooeooo。 51\n6. 2 统一测强曲线 eeeeeseseeosooeoosoeoooooeoooooosooseoeesoeeeeeoooooo。 D4\n6. 3 地区和专用测强曲线 eeoeeeeeeeoeoesoeesooosoooesooeooeooeoooeoosoooo。 5D6\n43\n",
+      "clean_text": "目 次\n4.1  一般规定  oooooooosoooooveeoeioovioovivsvo 9\n4. 2  回弹值测量pe 51\n4. 3  碳化深度值测量 aoeeeoeooooesesesooooeooiooooeooooooooooeooooooeooo。 51\n6. 2 统一测强曲线 eeeeeseseeosooeoosoeoooooeoooooosooseoeesoeeeeeoooooo。 D4\n6. 3 地区和专用测强曲线 eeoeeeeeeeoeoesoeesooosoooesooeooeooeoooeoosoooo。 5D6\n43",
+      "normalization_notes": [
+        "double_spread_split:image_gutter"
+      ]
+    },
+    {
+      "physical_page": 29,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 311,
+      "unique_chars": 171,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.6852,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        388.50634517766497,
+        567.0
+      ],
+      "raw_text": "|\n\n                                       1 总 则\n\n   1.0.1 统一回弹仪检测方法，保证检测精度是本规程制定的目\n\n   的。回弹法在我国已使用了几十年，应用非常广泛，为了保证检\n\n|   测的准确性和可靠性，就必须统一检测方法。\n\n   1.0.2 本条所指的普通混凝土系主要由水泥、砂、石、外加剂、\n摊合料和水配制的密度为 2000kg/ms一2800kgyma的混凝土。\n\n|  1.0.3 ”由于本规程规定的方法是处理混凝土质量问题的依据，\n若不进行统一培训，则会对同一构件混凝土强度的推定结果存在\n着因人而异的混乱现象，因此本条规定，凡从事本项检测的人员\n\n   应经过培训并持有相应的资格证书。\n1.0.4 凡本规程涉及的其他有关方面，例如钻芯取样，高空、\n深坊作业时的安全技术和劳动保护等，均应遵守相应的标准和\n规范。\n\n，             44\n",
+      "clean_text": "                                       1 总 则\n   1.0.1 统一回弹仪检测方法,保证检测精度是本规程制定的目\n   的。回弹法在我国已使用了几十年,应用非常广泛,为了保证检\n|   测的准确性和可靠性,就必须统一检测方法。\n   1.0.2 本条所指的普通混凝土系主要由水泥、砂、石、外加剂、\n摊合料和水配制的密度为 2000kg/ms一2800kgyma的混凝土。\n|  1.0.3 ”由于本规程规定的方法是处理混凝土质量问题的依据,\n若不进行统一培训,则会对同一构件混凝土强度的推定结果存在\n着因人而异的混乱现象,因此本条规定,凡从事本项检测的人员\n   应经过培训并持有相应的资格证书。\n1.0.4 凡本规程涉及的其他有关方面,例如钻芯取样,高空、\n深坊作业时的安全技术和劳动保护等,均应遵守相应的标准和\n规范。\n,             44",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 29,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 590,
+      "unique_chars": 223,
+      "image_area_ratio": 0.4505,
+      "aspect_ratio": 0.7028,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        388.50634517766497,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "3 回 弹 仪\n3.1 技术要求\n3.1.1 随着光电子技术在回弹仪上的应用，国内数字式回弹仪\n的技术水平有了很大的提高，技术上已经成熟，我国一些回弹仪\n企业生产的数字回弹仪性能已相当稳定。为了推广和应用先进技\n术，提高工作效率，减少人为产生的读数、记录、计算等过程出\n现差错，因此，本条规定可使用数字式回弹仪也可使用传统指针\n ， 直读式回弹仪。\n3.1.2 由于回弹仪为计量仪器，因此在回弹仪明显的位置上要\n标明名称、型号、制造厂名、生产编号及生产日期。\n3.1.3 回弹仪的质量及测试性能直接影响混凝土强度推定结果\n的准确性。根据多年对回弹仪的测试性能试验研究，编制组认\n为: 回弹仪的标准状态是统一仪器性能的基础，是使回弹法广泛\n应用于现场的关键所在; 只有采用质量统一，性能一致的回弹\n仪，才能保证测试结果的可靠性，并能在同一水平上进行比较。\n在此基础上，提出了下列回弹仪标准状态的各项具体指标，\n\n1 水平弹击时，对于中型回弹仪弹击锤脱钩的瞬间，回弹\n仪的标准能量 互，即中型回弹仪弹击拉簧恢复原始状态所作的\n功为;\n\n巨一 总KL 一 记 X784.532 又0.0752 一 2.207J] (3-1)\n式中: 天一一弹击拉簧的刚度系数 (Nmy)，\n工一一弹击拉筑工作时拉伸长度 (my) 。\n\n2 弹击锤与弹击杆碰撞瞬间，弹击拉簧应处于自由状态，\n此时弹击锤起跳点应相应于刻度尺上的“0”处，同时弹击锤应\n在相应于刻度尺上的“100”处脱钩，也即在“0”处起跳。\n\n45\n",
+      "clean_text": "3 回 弹 仪\n3.1 技术要求\n3.1.1 随着光电子技术在回弹仪上的应用,国内数字式回弹仪\n的技术水平有了很大的提高,技术上已经成熟,我国一些回弹仪\n企业生产的数字回弹仪性能已相当稳定。为了推广和应用先进技\n术,提高工作效率,减少人为产生的读数、记录、计算等过程出\n现差错,因此,本条规定可使用数字式回弹仪也可使用传统指针\n , 直读式回弹仪。\n3.1.2 由于回弹仪为计量仪器,因此在回弹仪明显的位置上要\n标明名称、型号、制造厂名、生产编号及生产日期。\n3.1.3 回弹仪的质量及测试性能直接影响混凝土强度推定结果\n的准确性。根据多年对回弹仪的测试性能试验研究,编制组认\n为: 回弹仪的标准状态是统一仪器性能的基础,是使回弹法广泛\n应用于现场的关键所在; 只有采用质量统一,性能一致的回弹\n仪,才能保证测试结果的可靠性,并能在同一水平上进行比较。\n在此基础上,提出了下列回弹仪标准状态的各项具体指标,\n1 水平弹击时,对于中型回弹仪弹击锤脱钩的瞬间,回弹\n仪的标准能量 互,即中型回弹仪弹击拉簧恢复原始状态所作的\n功为;\n巨一 总KL 一 记 X784.532 又0.0752 一 2.207J] (3-1)\n式中: 天一一弹击拉簧的刚度系数 (Nmy),\n工一一弹击拉筑工作时拉伸长度 (my) 。\n2 弹击锤与弹击杆碰撞瞬间,弹击拉簧应处于自由状态,\n此时弹击锤起跳点应相应于刻度尺上的“0”处,同时弹击锤应\n在相应于刻度尺上的“100”处脱钩,也即在“0”处起跳。\n45",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 30,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 740,
+      "unique_chars": 256,
+      "image_area_ratio": 0.9978,
+      "aspect_ratio": 0.687,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        389.50507614213194,
+        567.0
+      ],
+      "raw_text": "     试验表明，当弹击拉答的工作长度、拉伸长度及弹击锤的起\n   跳点不符合以上规定的要求，即不符合回弹仪工作的标准状态\n|   时，则各仪器在同一试块上测得的回弹值的极差高达 7. 82 分度\n   值，调为标准状态后，极差为 1. 72 分度值。\n     3 检验回弹仪的率定值是否符合 80土2 的作用是: 检验回\n弹仪的标称能量是否为 2. 207J; 回弹仪的测试性能是否稳定;\n机芯的滑动部分是否有污垢等。\n当钢砧率定值达不到规定值时，不允许用混凝土试块上的回\n弹值予以修正，更不允许旋转调零螺丝人为地使其达到率定值。\n试验表明上述方法不符合回弹仪测试性能，破坏了零点起跳亦即\n使回弹仪处于非标准状态。此时，可按本规程第 3. 3 节要求进行\n常规保养，若保养后仍不合格，可送检定单位检定。\n4 现有绝大多数数字式回弹仪都是在传统机械构造和标准\n技术参数的基础上实现回弹值的数字化采样的，即现有数字式回\n弹仪所得到的回弹值采样系统都是把回弹仪的指针示值实现数字\n化采样。也只有这种形式的数字回弹仪才符合现行回弹法技术规\n程的使用要求。\n市场上少数劣质数字回弹仪采样系统所采用的技术手段落\n后、器件质量耐久性差，工作不久就经常出现采样数据与实际指\n针回弹值发生偏差的故障。如早期机械接触式数显回弹仪，由于\n采样系统的电阻片耐久性差，容易发生低值区严重磨损出现率定\n值〈采样高值区) 正确而实际检测值 〈采样低值区) 严重失真的\n情况。\n保留人工直读示值系统能使数字回弹仪的操作者在实际检测\n过程中随时核对数字回弹仪所显示的采样值是否与指针示值相\n同，及时发现仪器采样系统的故障。\n如数字回弹仪不保留人工直读示值系统，检测单位或操作人\n员将难以及时发现和判断数字回弹仪采样系统的故障，极易造成\n检测结果错误，严重时将影响被测建筑物的安全性判断。\n因此，规定数字式回弹仪应带有指针直读系统，这是保证数\n46\n",
+      "clean_text": "     试验表明,当弹击拉答的工作长度、拉伸长度及弹击锤的起\n   跳点不符合以上规定的要求,即不符合回弹仪工作的标准状态\n|   时,则各仪器在同一试块上测得的回弹值的极差高达 7. 82 分度\n   值,调为标准状态后,极差为 1. 72 分度值。\n     3 检验回弹仪的率定值是否符合 80土2 的作用是: 检验回\n弹仪的标称能量是否为 2. 207J; 回弹仪的测试性能是否稳定;\n机芯的滑动部分是否有污垢等。\n当钢砧率定值达不到规定值时,不允许用混凝土试块上的回\n弹值予以修正,更不允许旋转调零螺丝人为地使其达到率定值。\n试验表明上述方法不符合回弹仪测试性能,破坏了零点起跳亦即\n使回弹仪处于非标准状态。此时,可按本规程第 3. 3 节要求进行\n常规保养,若保养后仍不合格,可送检定单位检定。\n4 现有绝大多数数字式回弹仪都是在传统机械构造和标准\n技术参数的基础上实现回弹值的数字化采样的,即现有数字式回\n弹仪所得到的回弹值采样系统都是把回弹仪的指针示值实现数字\n化采样。也只有这种形式的数字回弹仪才符合现行回弹法技术规\n程的使用要求。\n市场上少数劣质数字回弹仪采样系统所采用的技术手段落\n后、器件质量耐久性差,工作不久就经常出现采样数据与实际指\n针回弹值发生偏差的故障。如早期机械接触式数显回弹仪,由于\n采样系统的电阻片耐久性差,容易发生低值区严重磨损出现率定\n值〈采样高值区) 正确而实际检测值 〈采样低值区) 严重失真的\n情况。\n保留人工直读示值系统能使数字回弹仪的操作者在实际检测\n过程中随时核对数字回弹仪所显示的采样值是否与指针示值相\n同,及时发现仪器采样系统的故障。\n如数字回弹仪不保留人工直读示值系统,检测单位或操作人\n员将难以及时发现和判断数字回弹仪采样系统的故障,极易造成\n检测结果错误,严重时将影响被测建筑物的安全性判断。\n因此,规定数字式回弹仪应带有指针直读系统,这是保证数\n46",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 30,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 673,
+      "unique_chars": 253,
+      "image_area_ratio": 0.4506,
+      "aspect_ratio": 0.701,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        389.50507614213194,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "字式回弹仪的数字显示与指针显示一致性的基本要求。\n3.1.4 环境温度异常时，对回弹仪的性能有影响，故规定了其\n使用时的环境温度。\n3.2 检  定\n3.2.1 本条指出，检定混凝土回弹仪的单位应由主管部门授权，\n并按照国家计量检定规程《回弹仪》JJG 817〈新修订的计量检\n定规程将原《混凝土回弹仪》更名为《回弹仪为 进行。开展检\n定工作要备有回弹仪检定器、拉簧刚度测量仪等设备。目前有的\n地区或部门不具备检定回弹仪的资格及条件，甚至不懂得回弹仪\n的标准状态，进行调整调零螺丝以使其钢砧率定值达到 80士2 的\n错误做法，有的没有检定设备也开展检定工作，以至于影响了回\n弹法的正确推广应用。因此，有必要强调检定单位的资格和统一\n检定回弹仪的方法。\n目前，回弹仪生产不能完全保证每台新回弹仪均为标准状\n态，因此新回弹仪在使用前必须检定。回弹仪检定期限为半年，\n这样规定比较符合我国目前使用回弹仪的情况。原规程规定的\n6000 次，是参照国内外有关试验资料而定的。一般情况下，如\n不超过这一界限，正常质量的弹击拉簧不会产生显著的塑性变形\n而影响其工作性能。但是，6000 次如何具体定量，相对较困难，\n所以这次予以删除，用半年期限和其他参数控制。\n3.2.2 本条给出了回弹仪的率定方法。\n”3.2.3 钢砧的钢芯硬度和表面状态会随着弹击次数的增加而变\n化，故规定钢砧应每两年校验一次。\n3.3 保  养\n3.3.1 本条主要规定了回弹仪常规保养的要求。\n3.3.2 本条给出了回弹仪常规保养的步骤。进行常规保养时，\n必须先使弹击锤脱钩后再取出机芯，否则会使弹击杆突然伸出造\n成伤害。取机芯时要将指针轴向上轻轻抽出，以免造成指针片折\n47\n",
+      "clean_text": "字式回弹仪的数字显示与指针显示一致性的基本要求。\n3.1.4 环境温度异常时,对回弹仪的性能有影响,故规定了其\n使用时的环境温度。\n3.2 检  定\n3.2.1 本条指出,检定混凝土回弹仪的单位应由主管部门授权,\n并按照国家计量检定规程《回弹仪》JJG 817〈新修订的计量检\n定规程将原《混凝土回弹仪》更名为《回弹仪为 进行。开展检\n定工作要备有回弹仪检定器、拉簧刚度测量仪等设备。目前有的\n地区或部门不具备检定回弹仪的资格及条件,甚至不懂得回弹仪\n的标准状态,进行调整调零螺丝以使其钢砧率定值达到 80士2 的\n错误做法,有的没有检定设备也开展检定工作,以至于影响了回\n弹法的正确推广应用。因此,有必要强调检定单位的资格和统一\n检定回弹仪的方法。\n目前,回弹仪生产不能完全保证每台新回弹仪均为标准状\n态,因此新回弹仪在使用前必须检定。回弹仪检定期限为半年,\n这样规定比较符合我国目前使用回弹仪的情况。原规程规定的\n6000 次,是参照国内外有关试验资料而定的。一般情况下,如\n不超过这一界限,正常质量的弹击拉簧不会产生显著的塑性变形\n而影响其工作性能。但是,6000 次如何具体定量,相对较困难,\n所以这次予以删除,用半年期限和其他参数控制。\n3.2.2 本条给出了回弹仪的率定方法。\n”3.2.3 钢砧的钢芯硬度和表面状态会随着弹击次数的增加而变\n化,故规定钢砧应每两年校验一次。\n3.3 保  养\n3.3.1 本条主要规定了回弹仪常规保养的要求。\n3.3.2 本条给出了回弹仪常规保养的步骤。进行常规保养时,\n必须先使弹击锤脱钩后再取出机芯,否则会使弹击杆突然伸出造\n成伤害。取机芯时要将指针轴向上轻轻抽出,以免造成指针片折\n47",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 31,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 241,
+      "unique_chars": 143,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.6553,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        371.52791878172593,
+        567.0
+      ],
+      "raw_text": "    断。此外，各零部件清洗完后，不能在指针轴上抹油，和否则，使\n|    用中由于指针轴的油污折，将使指针摩氛力变化，直接影响检测\n|    结果。数字式回弹仪结构和原理较复杂，其厂商已提供了使用和\n|    维护手册，应按该手册的要求进行维护和保养。\n   3.3.3 回弹仪每次使用完毕后，应及时清除表面污垢。不用时，\n    应将弹击杆压人仪器内，必须经弹击后方可按下按钮锁住机芯，\n    如果未经弹击而锁住机芯，将使弹击拉筑在不工作时仍处于受拉\n|    状态，极易因疲劳而损坏。存放时回弹仪应平放在干燥阴凉处，\n    如存放地点潮湿将会使仪器锈蚀。\n|\n\n48\n",
+      "clean_text": "    断。此外,各零部件清洗完后,不能在指针轴上抹油,和否则,使\n|    用中由于指针轴的油污折,将使指针摩氛力变化,直接影响检测\n|    结果。数字式回弹仪结构和原理较复杂,其厂商已提供了使用和\n|    维护手册,应按该手册的要求进行维护和保养。\n   3.3.3 回弹仪每次使用完毕后,应及时清除表面污垢。不用时,\n    应将弹击杆压人仪器内,必须经弹击后方可按下按钮锁住机芯,\n    如果未经弹击而锁住机芯,将使弹击拉筑在不工作时仍处于受拉\n|    状态,极易因疲劳而损坏。存放时回弹仪应平放在干燥阴凉处,\n    如存放地点潮湿将会使仪器锈蚀。\n48",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 31,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 595,
+      "unique_chars": 238,
+      "image_area_ratio": 0.4785,
+      "aspect_ratio": 0.7328,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        371.52791878172593,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "4 检测技术\n\n4.1 一般规定\n4.1.1 本条列举的 1一6 项资料，是为了对被检测的构件有全\n面、系统的了解。此外，必须了解水泥的安定性。如水泥安定性\n不合格则不能检测 ，如不能确切提供水泥安定性合格与否则应在\n检测报告上说明，以免产生由于后期混凝土强度因水泥安定性不\n合格而降低或丧失所引起的事故责任不清的问题。另外，也应了\n解清楚混凝土成型日期，这样可以推算出检测时构件混凝土的\n龄期。\n4.1.2 本条是为了保证在使用中及时发现和纠正回弹仪的非标\n准状态。\n4.1.3 由于回弹法测试具有快速、简便的特点，能在短期内进\n行较多数量的检测，以取得代表性较高的总体混凝土强度数据，\n故规定: 按批进行检测的构件，抽检数量不得少于同批构件总数\n的 30%%且构件数量不得少于 10 个。当检验批构件数量过多时，\n抽检构件数量可按照《建筑结构检测技术标准》GB/T 50344 进\n行适当调整。\n\n此外，抽取试样应严格遵守“随机”的原则，并宣由建设单\n\n位、监理单位、施工单位会同检测单位共同商定抽样的范围、数\n量和方法。\n4.1.4 某一方向尺寸不大于 4. 5m 且另一方向尺寸不大于 0. 3m\n时，作为是否需要 10 个测区数的界线。另外，当受检构件数量\n较多且混凝土质量较均匀时，如果还按 10 个测区，检测工作量\n太大，可以适当减少测区数量，但不得少于 5 个测区。\n\n检测构件布置测区时，相邻两测区的间距及测区离构件端部\n或施工颖的臣离应遵守本条规定。布置测区时，宣选在构件两个\n\n49\n",
+      "clean_text": "4 检测技术\n4.1 一般规定\n4.1.1 本条列举的 1一6 项资料,是为了对被检测的构件有全\n面、系统的了解。此外,必须了解水泥的安定性。如水泥安定性\n不合格则不能检测 ,如不能确切提供水泥安定性合格与否则应在\n检测报告上说明,以免产生由于后期混凝土强度因水泥安定性不\n合格而降低或丧失所引起的事故责任不清的问题。另外,也应了\n解清楚混凝土成型日期,这样可以推算出检测时构件混凝土的\n龄期。\n4.1.2 本条是为了保证在使用中及时发现和纠正回弹仪的非标\n准状态。\n4.1.3 由于回弹法测试具有快速、简便的特点,能在短期内进\n行较多数量的检测,以取得代表性较高的总体混凝土强度数据,\n故规定: 按批进行检测的构件,抽检数量不得少于同批构件总数\n的 30%%且构件数量不得少于 10 个。当检验批构件数量过多时,\n抽检构件数量可按照《建筑结构检测技术标准》GB/T 50344 进\n行适当调整。\n此外,抽取试样应严格遵守“随机”的原则,并宣由建设单\n位、监理单位、施工单位会同检测单位共同商定抽样的范围、数\n量和方法。\n4.1.4 某一方向尺寸不大于 4. 5m 且另一方向尺寸不大于 0. 3m\n时,作为是否需要 10 个测区数的界线。另外,当受检构件数量\n较多且混凝土质量较均匀时,如果还按 10 个测区,检测工作量\n太大,可以适当减少测区数量,但不得少于 5 个测区。\n检测构件布置测区时,相邻两测区的间距及测区离构件端部\n或施工颖的臣离应遵守本条规定。布置测区时,宣选在构件两个\n49",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 32,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 759,
+      "unique_chars": 272,
+      "image_area_ratio": 0.9995,
+      "aspect_ratio": 0.657,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        372.5266497461929,
+        567.0
+      ],
+      "raw_text": "  对称的可测面上。当可测面的对称面无法检测时，也可在一个检\n测面上布置测区 。\n\n检测面应为混凝土原浆面，已经粉刷的构件应将粉刷层清除\n干净，不可将粉刷层当作混凝土原浆面进行检测。如果养护不\n当，混凝土表面会产生疏松层，尤其在气候干燥地区更应注意，\n应将朴松层清除后方可检测 ，否则会造成误判。\n\n对于薄壁小型构件，如果约束力不够，回弹时产生颤动，会\n\n造成回弹能量损失，使检测结果偏低。因此必须加以可靠支撑，\n使之有足够的约束力时方可检测。\n4.1.5 在记录纸上撒述测区在构件上的位置和外观质量 〈例如\n有无裂锋) ，目的是以备推定和分析处理构件混凝土强度时参考。\n4.1.6 当检测条件与测强曲线的适用条件有较大差异时，例如\n龄期、成型工艺、养护条件等有差异时，可以采用钴取混凝土芯\n样或同条件试块进行修正，修正时试件数量应不少于 6 个。芯样\n数量太少代表性不够，且离散较大。如果数量过大，则狂取芯工\n作量太大，有些构件又不宜取过多芯样，否则影响其结构安全\n性，因此，规定芯样数量不少于 6 个。考虑到芯样强度计算时，\n不同的规格修正会带来新的误差，因此规定芯样的直径宜为\n100mm，高径比为1。另外，需要指出的是，此处每一个钴取芯\n样的部位均应在回弹测区内，先测定测区回弹值、碳化深度值，\n然后再钻取芯样。不可以将较长芯样沿长度方向截取为几个芯样\n试件来计算修正值。芯样的钴取、加工、计算可参照中国工程建\n设标准化协会标准《钻芯法检测混凝土强度技术规程》CECS 03\n的规定执行。同样，同条件试块修正时，试块数量不少于 6 个，\n试块边长应为 150mm，避免试块尺寸不同进行换算时带来二次\n误差。\n\n为了更精确、合理的对测区混凝土强度进行修正，修订编制\n组经过反复讨论，推荐采用修正量方法对测区混凝土强度进行修\n正。具体理由如下:\n\n1 国家标准《建筑结构检测技术标准》GB/T 50344 - 2004\n50\n",
+      "clean_text": "  对称的可测面上。当可测面的对称面无法检测时,也可在一个检\n测面上布置测区 。\n检测面应为混凝土原浆面,已经粉刷的构件应将粉刷层清除\n干净,不可将粉刷层当作混凝土原浆面进行检测。如果养护不\n当,混凝土表面会产生疏松层,尤其在气候干燥地区更应注意,\n应将朴松层清除后方可检测 ,否则会造成误判。\n对于薄壁小型构件,如果约束力不够,回弹时产生颤动,会\n造成回弹能量损失,使检测结果偏低。因此必须加以可靠支撑,\n使之有足够的约束力时方可检测。\n4.1.5 在记录纸上撒述测区在构件上的位置和外观质量 〈例如\n有无裂锋) ,目的是以备推定和分析处理构件混凝土强度时参考。\n4.1.6 当检测条件与测强曲线的适用条件有较大差异时,例如\n龄期、成型工艺、养护条件等有差异时,可以采用钴取混凝土芯\n样或同条件试块进行修正,修正时试件数量应不少于 6 个。芯样\n数量太少代表性不够,且离散较大。如果数量过大,则狂取芯工\n作量太大,有些构件又不宜取过多芯样,否则影响其结构安全\n性,因此,规定芯样数量不少于 6 个。考虑到芯样强度计算时,\n不同的规格修正会带来新的误差,因此规定芯样的直径宜为\n100mm,高径比为1。另外,需要指出的是,此处每一个钴取芯\n样的部位均应在回弹测区内,先测定测区回弹值、碳化深度值,\n然后再钻取芯样。不可以将较长芯样沿长度方向截取为几个芯样\n试件来计算修正值。芯样的钴取、加工、计算可参照中国工程建\n设标准化协会标准《钻芯法检测混凝土强度技术规程》CECS 03\n的规定执行。同样,同条件试块修正时,试块数量不少于 6 个,\n试块边长应为 150mm,避免试块尺寸不同进行换算时带来二次\n误差。\n为了更精确、合理的对测区混凝土强度进行修正,修订编制\n组经过反复讨论,推荐采用修正量方法对测区混凝土强度进行修\n正。具体理由如下:\n1 国家标准《建筑结构检测技术标准》GB/T 50344 - 2004\n50",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 32,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 759,
+      "unique_chars": 275,
+      "image_area_ratio": 0.4814,
+      "aspect_ratio": 0.731,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        372.5266497461929,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "的第 4. 3. 3 条文为“采用钴芯修正法时，宜选用总体修正量的方\n法,”中国工程建设标准化协会标准《钻芯法检测混凝土强度技\n术规程》CECS 03: 2007 的第 3. 3. 1 条文为“对间接测强方法进\n行钻芯修正时，宜采用修正量的方法\"”。\n\n2 经过数学公式的推定及查阅国内相关的技术文章，得出\n统一结论,修正量方法对测区强度进行修正后，只修正混凝土测\n区强度值，不会改变同一构件或同批构件的标准差。\n\n3 根据 CECS 03，2007 的条文解释，修正量的概念与现行\n国家标准《数据的统计处理和解释 在成对观测值情形下两个均\n值的比较》GB/T 3361 的概念相符; 欧洲标准《Assessment of\nin-suit compressive strength in Structures and Precast concrete\ncomponents》BS EN 13791: 2007 也采取修正量的方法。\n\n4.2 回弹值测量\n4.2.1 检测时，应注意回弹仪的轴线应始终垂直于混凝土检测\n面，并且缓慢施压不能冲击，否则回弹值读数不准确。\n4.2.2 本条规定每一测区记取 16 点回弹值，它不包含弹击隐藏\n在薄薄一层水泥浆下的气孔或石子上的数值，这两种数值与该测\n区的正常回弹值偏差很大，很好判断。同一测点只多许弹击一\n次，若重复弹击则后者回弹值高于前者，这是因为经弹击后该局\n部位置较密实，再弹击时吸收的能量较小从而使回弹值偏高。\n4.3 ”碳化深度值测量\n4.3.1 本规程附录 A 中测区混凝土强度换算值由回弹值及碳化\n深度值两个因素确定，因此需要具体确定每一个测区的碳化深度\n值。当出现测区间碳化深度值极差大于 2. 0mm 情况时，可能天\n示该构件混凝土强度不均匀，因此要求每一测区应分别测量碳化\n深度值。\n4.3.2 由于现在所用水泥挫合料品种繁多，有些水泥水化后不\n能立即呈现碳化与未碳化的界线，需等待一段时间显现。因此本\n51\n",
+      "clean_text": "的第 4. 3. 3 条文为“采用钴芯修正法时,宜选用总体修正量的方\n法,”中国工程建设标准化协会标准《钻芯法检测混凝土强度技\n术规程》CECS 03: 2007 的第 3. 3. 1 条文为“对间接测强方法进\n行钻芯修正时,宜采用修正量的方法\"”。\n2 经过数学公式的推定及查阅国内相关的技术文章,得出\n统一结论,修正量方法对测区强度进行修正后,只修正混凝土测\n区强度值,不会改变同一构件或同批构件的标准差。\n3 根据 CECS 03,2007 的条文解释,修正量的概念与现行\n国家标准《数据的统计处理和解释 在成对观测值情形下两个均\n值的比较》GB/T 3361 的概念相符; 欧洲标准《Assessment of\nin-suit compressive strength in Structures and Precast concrete\ncomponents》BS EN 13791: 2007 也采取修正量的方法。\n4.2 回弹值测量\n4.2.1 检测时,应注意回弹仪的轴线应始终垂直于混凝土检测\n面,并且缓慢施压不能冲击,否则回弹值读数不准确。\n4.2.2 本条规定每一测区记取 16 点回弹值,它不包含弹击隐藏\n在薄薄一层水泥浆下的气孔或石子上的数值,这两种数值与该测\n区的正常回弹值偏差很大,很好判断。同一测点只多许弹击一\n次,若重复弹击则后者回弹值高于前者,这是因为经弹击后该局\n部位置较密实,再弹击时吸收的能量较小从而使回弹值偏高。\n4.3 ”碳化深度值测量\n4.3.1 本规程附录 A 中测区混凝土强度换算值由回弹值及碳化\n深度值两个因素确定,因此需要具体确定每一个测区的碳化深度\n值。当出现测区间碳化深度值极差大于 2. 0mm 情况时,可能天\n示该构件混凝土强度不均匀,因此要求每一测区应分别测量碳化\n深度值。\n4.3.2 由于现在所用水泥挫合料品种繁多,有些水泥水化后不\n能立即呈现碳化与未碳化的界线,需等待一段时间显现。因此本\n51",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 33,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 429,
+      "unique_chars": 175,
+      "image_area_ratio": 0.9994,
+      "aspect_ratio": 0.657,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        372.5266497461929,
+        567.0
+      ],
+      "raw_text": "条规定了量测碳化深度时，需竺碳化与未碳化界线清楚时再进行\n，     ”量测的内容。与回弹值一样，碳化深度值的测量准确与否，直接\n影响推定混凝土强度的准确性，因此在测量碳化深度值时应为垂\n直距离，并非孔洞中显现的非垂直距离。测量碳化深度值时应采\n用专用碳化深度测量仪，每个点测量 3 次，每次测量碳化深度可\n以精确到 0. 25mm，3 次测量结果取平均值，精确到 0. 5mm。当\n测区的碳化深度的极差大于 2.0mm 时，可能预示着该构件的混\n凝土强度不均久，因此要求每一个测区均需要测量碳化深度值。\n征求意见稿中有些专家提出“用 2%%的酚栈酒精溶液来显示碳化\n2%的酚酌酒精溶液差别不大，因此将原来规定的 1%%的酒精酚\n本溶液改为 1%一2上的酚本酒精溶液。对于因养护不当及酸性\n隔离剂等因素引起的异常碳化，可用其他方法对检测结果进行\n修正。\n4.4 泵送混凝土的检测\n4.4.1 和泵送混凝土的流动性大，其浇筑面的表面和底面性能相\n差较大，由于缺乏足够的具有说服力的实验数据，故规定测区应\n选在混凝土浇筑侧面。\n52                                       .\n",
+      "clean_text": "条规定了量测碳化深度时,需竺碳化与未碳化界线清楚时再进行\n,     ”量测的内容。与回弹值一样,碳化深度值的测量准确与否,直接\n影响推定混凝土强度的准确性,因此在测量碳化深度值时应为垂\n直距离,并非孔洞中显现的非垂直距离。测量碳化深度值时应采\n用专用碳化深度测量仪,每个点测量 3 次,每次测量碳化深度可\n以精确到 0. 25mm,3 次测量结果取平均值,精确到 0. 5mm。当\n测区的碳化深度的极差大于 2.0mm 时,可能预示着该构件的混\n凝土强度不均久,因此要求每一个测区均需要测量碳化深度值。\n征求意见稿中有些专家提出“用 2%%的酚栈酒精溶液来显示碳化\n2%的酚酌酒精溶液差别不大,因此将原来规定的 1%%的酒精酚\n本溶液改为 1%一2上的酚本酒精溶液。对于因养护不当及酸性\n隔离剂等因素引起的异常碳化,可用其他方法对检测结果进行\n修正。\n4.4 泵送混凝土的检测\n4.4.1 和泵送混凝土的流动性大,其浇筑面的表面和底面性能相\n差较大,由于缺乏足够的具有说服力的实验数据,故规定测区应\n选在混凝土浇筑侧面。\n52                                       .",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 33,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 289,
+      "unique_chars": 137,
+      "image_area_ratio": 0.4843,
+      "aspect_ratio": 0.731,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        372.5266497461929,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "S$ 回弹值计算\n\n5.0.1 本条规定的测区平均回弹值计算方法和建立测强曲线时\n的取舍方法一致，不会引进新的误差。\n5.0.2、5. 0.3 ”由于现场检测条件的限制，有时不能满足水平方\n向检测混凝土浇筑侧面的要求，需按照规定修正。本规程附录 C\n及附录 D系参考国外有关标准和国内试验资料而制定的。\n5.0.4 ，当检测时回弹仪为非水平方向且测试面为非混凝土的浇\n筑侧面时，应先按本规程附录 C 对回弹值进行角度修正，然后\n用上述按角度修正后的回弹值查本规程附录 D 再行修正，两次\n修正后的值可理解为水平方向检测混凝土浇筑侧面的回弹值。这\n种先后修正的顺序不能颠倒，更不允许分别修正后的值直接与原\n始回弹值相加减。\n\n53\n",
+      "clean_text": "S$ 回弹值计算\n5.0.1 本条规定的测区平均回弹值计算方法和建立测强曲线时\n的取舍方法一致,不会引进新的误差。\n5.0.2、5. 0.3 ”由于现场检测条件的限制,有时不能满足水平方\n向检测混凝土浇筑侧面的要求,需按照规定修正。本规程附录 C\n及附录 D系参考国外有关标准和国内试验资料而制定的。\n5.0.4 ,当检测时回弹仪为非水平方向且测试面为非混凝土的浇\n筑侧面时,应先按本规程附录 C 对回弹值进行角度修正,然后\n用上述按角度修正后的回弹值查本规程附录 D 再行修正,两次\n修正后的值可理解为水平方向检测混凝土浇筑侧面的回弹值。这\n种先后修正的顺序不能颠倒,更不允许分别修正后的值直接与原\n始回弹值相加减。\n53",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 34,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 549,
+      "unique_chars": 205,
+      "image_area_ratio": 0.9997,
+      "aspect_ratio": 0.6535,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        370.5291878172589,
+        567.0
+      ],
+      "raw_text": "6 测强曲线\n             6.1 一般规定\n\n6.1.1 我国地域辽益，气候差别很大，混凝土材料种类繁多，\n工程分散，施工和管理水平参差不齐。在全国工程中使用回弹法\n检测混凝土强度，除应统一仪器标准，统一测试技术，统一数据\n处理，统一强度推定方法外，还应尽力提高检测曲线的精度，发\n挥各地区的技术作用。各地区使用统一测强曲线外，也可以根据\n各地的气候和原材料特点，因地制宜地制定和采用专用测强曲线\n和地区测强曲线。\n6.1.2 对于有条件的地区如能建立本地区的测强区线或专用测\n强曲线，则可以提高该地区的检测精度。地区和专用测强曲线须\n经地方建设行政主管部门组织的审查和批准，方能实施。各地可\n以根据专用测强曲线、地区测强曲线、统一测强曲线的次序\n选用。\n\n6.2 统一测强曲线\n6.2.1 统一测强曲线经过了 20 多年的使用，对于非泵送混凝土\n效果良好，这次修订时予以保留。本条给出了全国统一测强曲线\n的适应条件。\n6.2.2 和对送混凝土在原材料、配合比、搅拌、运输、涯筑、振\n的、养护等环节与传统的混凝土都有很大的区别。为了适用混凝\n土技术的发展，提高回弹法检测的精度，这次把泵送混凝土进行\n单独回归。本次各参加实验单位共取得和泵送混凝土实验数据\n9843 个，按照最小二乘法的原理，通过回归而得到的朝函数曲\n\n了 一 0. 034488RL 9400 104-0.9173dm)\n\n54\n",
+      "clean_text": "6 测强曲线\n             6.1 一般规定\n6.1.1 我国地域辽益,气候差别很大,混凝土材料种类繁多,\n工程分散,施工和管理水平参差不齐。在全国工程中使用回弹法\n检测混凝土强度,除应统一仪器标准,统一测试技术,统一数据\n处理,统一强度推定方法外,还应尽力提高检测曲线的精度,发\n挥各地区的技术作用。各地区使用统一测强曲线外,也可以根据\n各地的气候和原材料特点,因地制宜地制定和采用专用测强曲线\n和地区测强曲线。\n6.1.2 对于有条件的地区如能建立本地区的测强区线或专用测\n强曲线,则可以提高该地区的检测精度。地区和专用测强曲线须\n经地方建设行政主管部门组织的审查和批准,方能实施。各地可\n以根据专用测强曲线、地区测强曲线、统一测强曲线的次序\n选用。\n6.2 统一测强曲线\n6.2.1 统一测强曲线经过了 20 多年的使用,对于非泵送混凝土\n效果良好,这次修订时予以保留。本条给出了全国统一测强曲线\n的适应条件。\n6.2.2 和对送混凝土在原材料、配合比、搅拌、运输、涯筑、振\n的、养护等环节与传统的混凝土都有很大的区别。为了适用混凝\n土技术的发展,提高回弹法检测的精度,这次把泵送混凝土进行\n单独回归。本次各参加实验单位共取得和泵送混凝土实验数据\n9843 个,按照最小二乘法的原理,通过回归而得到的朝函数曲\n了 一 0. 034488RL 9400 104-0.9173dm)\n54",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 34,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 899,
+      "unique_chars": 205,
+      "image_area_ratio": 0.4805,
+      "aspect_ratio": 0.7345,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        370.5291878172589,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "1     其强度误差值为，平均相对误差(8)士13. 89%，相对标准差\n】     (er)17. 24%;， 相关系数(r): 0. 878。\n-     得到的指数方程为;\n厂 -一 5。 1392e(0. 0535R-0. 0444d)\n其强度误差值为: 平均相对误差(0)十14. 31% ，相对标准差\n(er)17. 69%%; 相关系数(~) : 0. 870。\n通过分析比较，最后采用寡函数曲线方程作为泵送混凝土的\n测强曲线方程。该曲线方程与全国部分地方曲线方程相比，在混\n凝土抗压强度区间(10. 0一60. 0)MPa 范围内，各地的测强曲线\n中回弹值既有一定的差异，同时又比较接近，这就充分说明了本\n次修订的泵送混凝土的测强曲线具有广泛的适应性和可靠性。\n下面是全国部分地方曲线方程强度在(10.0一60. 0) MPa 范\n围内的回弹区间\n陕西省     回弹值 17. 0~48.6 强度值(MPa)10. 0一59.8\n山东省      回弹值 20. 6~45.8 强度值(MPa)9. 8一60. 1\n浙江省(碎石) ”回弹值 18. 2~47.6 强度值(MPa)13. 1一59.9\n浙江省(卵石) ”回弹值 20.0~48.0 强度值(MPa)10. 3一60. 0\n辽宁省      回弹值 20. 0一54.8 强度值(MPa)710. 0一60.0\n，       北京市      回弹值 20. 0一50.0 强度值(MPa)710. 9一60. 1\n唐山市(2003 年) 回弹值 20.0~47.6 强度值(MPa)14. 5~60.0\n成都市(1997 年) 回弹值 35. 0一43.6 强度值(MPa)31. 9一60. 2\n温州市(2003 年) 回弹值 27.0~-47. 2 强度值(MPa)17. 4一60. 2\n焦作市     回弹值 18. 6一46.6 强度值CMPa)10. 0一59. 5\n宁夏回族自治区 回弹值 21.0~46. 2 强度值(MPa)11. 2一60. 3\n本次修订的行标 回弹值 18. 6一46.8 强度值(MPa)10. 0一60.0\n6.2.3 本条给出了对统一测强曲线误差的基本要求。\n6.2.4 粗骨料最大公称粒径大于 60mm，已超出实验时试块及\n试件粗骨料的最大粒径，泵送混凝土粗骨料最大公称粒径大于\n31. 5mm 时已不能满足泵送的要求， 构件生产中，有的并非一般\n机械成型工艺可以完成，例如混凝土轨枕，上、下水管道等，就\n55\n",
+      "clean_text": "1     其强度误差值为,平均相对误差(8)士13. 89%,相对标准差\n】     (er)17. 24%;, 相关系数(r): 0. 878。\n-     得到的指数方程为;\n厂 -一 5。 1392e(0. 0535R-0. 0444d)\n其强度误差值为: 平均相对误差(0)十14. 31% ,相对标准差\n(er)17. 69%%; 相关系数(~) : 0. 870。\n通过分析比较,最后采用寡函数曲线方程作为泵送混凝土的\n测强曲线方程。该曲线方程与全国部分地方曲线方程相比,在混\n凝土抗压强度区间(10. 0一60. 0)MPa 范围内,各地的测强曲线\n中回弹值既有一定的差异,同时又比较接近,这就充分说明了本\n次修订的泵送混凝土的测强曲线具有广泛的适应性和可靠性。\n下面是全国部分地方曲线方程强度在(10.0一60. 0) MPa 范\n围内的回弹区间\n陕西省     回弹值 17. 0~48.6 强度值(MPa)10. 0一59.8\n山东省      回弹值 20. 6~45.8 强度值(MPa)9. 8一60. 1\n浙江省(碎石) ”回弹值 18. 2~47.6 强度值(MPa)13. 1一59.9\n浙江省(卵石) ”回弹值 20.0~48.0 强度值(MPa)10. 3一60. 0\n辽宁省      回弹值 20. 0一54.8 强度值(MPa)710. 0一60.0\n,       北京市      回弹值 20. 0一50.0 强度值(MPa)710. 9一60. 1\n唐山市(2003 年) 回弹值 20.0~47.6 强度值(MPa)14. 5~60.0\n成都市(1997 年) 回弹值 35. 0一43.6 强度值(MPa)31. 9一60. 2\n温州市(2003 年) 回弹值 27.0~-47. 2 强度值(MPa)17. 4一60. 2\n焦作市     回弹值 18. 6一46.6 强度值CMPa)10. 0一59. 5\n宁夏回族自治区 回弹值 21.0~46. 2 强度值(MPa)11. 2一60. 3\n本次修订的行标 回弹值 18. 6一46.8 强度值(MPa)10. 0一60.0\n6.2.3 本条给出了对统一测强曲线误差的基本要求。\n6.2.4 粗骨料最大公称粒径大于 60mm,已超出实验时试块及\n试件粗骨料的最大粒径,泵送混凝土粗骨料最大公称粒径大于\n31. 5mm 时已不能满足泵送的要求, 构件生产中,有的并非一般\n机械成型工艺可以完成,例如混凝土轨枕,上、下水管道等,就\n55",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 35,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 406,
+      "unique_chars": 185,
+      "image_area_ratio": 0.9995,
+      "aspect_ratio": 0.6588,
+      "double_spread": true,
+      "book_page_side": "left",
+      "book_page": null,
+      "bbox": [
+        0.0,
+        0.0,
+        373.5253807106599,
+        567.0
+      ],
+      "raw_text": "需采用加压振动或离心法成型工艺，超出了该测强曲线的使用范\n围，对于在非平面的构件上测得的回弹值与在平面上测得的回弹\n值关系，国内目前尚无试验资料，现参照国外资料，规定凡测试\n部位的曲率半径小于 250mm 的构件一律不能采用该测强曲线;\n混凝土表面湿度对回弹法测强影响很大，应等待混凝土表面干燥\n后再进行检测 。\n\n6.3 ”地区和专用测强曲线\n6.3.1 地区和专用测强曲线的强度误差值均应小于全国统一测\n强曲线，本条给出了地区和专用测强曲线的强度误差值要求。\n6.3.2 地区和专用测强曲线的制定应按本规程附录下进行并报\n主管部门批准实施，使用中应注意其使用范围，只能在制定曲线\n时的试件条件范围内，例如龄期、原材料、外加剂、强度区间\n等，不允许超出该使用范围。这些测强曲线均为经验公式制定，\n因此决不能根据测强公式而任意外推，以免得出错误的计算结\n果。此外，应经常抽取一定数量的同条件试块进行校核，如发现\n误差较大时，应停止使用并应及时查找原因。\n56\n",
+      "clean_text": "需采用加压振动或离心法成型工艺,超出了该测强曲线的使用范\n围,对于在非平面的构件上测得的回弹值与在平面上测得的回弹\n值关系,国内目前尚无试验资料,现参照国外资料,规定凡测试\n部位的曲率半径小于 250mm 的构件一律不能采用该测强曲线;\n混凝土表面湿度对回弹法测强影响很大,应等待混凝土表面干燥\n后再进行检测 。\n6.3 ”地区和专用测强曲线\n6.3.1 地区和专用测强曲线的强度误差值均应小于全国统一测\n强曲线,本条给出了地区和专用测强曲线的强度误差值要求。\n6.3.2 地区和专用测强曲线的制定应按本规程附录下进行并报\n主管部门批准实施,使用中应注意其使用范围,只能在制定曲线\n时的试件条件范围内,例如龄期、原材料、外加剂、强度区间\n等,不允许超出该使用范围。这些测强曲线均为经验公式制定,\n因此决不能根据测强公式而任意外推,以免得出错误的计算结\n果。此外,应经常抽取一定数量的同条件试块进行校核,如发现\n误差较大时,应停止使用并应及时查找原因。\n56",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 35,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 419,
+      "unique_chars": 170,
+      "image_area_ratio": 0.48,
+      "aspect_ratio": 0.7292,
+      "double_spread": true,
+      "book_page_side": "right",
+      "book_page": null,
+      "bbox": [
+        373.5253807106599,
+        0.0,
+        787.0,
+        567.0
+      ],
+      "raw_text": "7 混凝土强度的计算\n7.0.1 构件的每一测区的混凝土强度换算值，是由每一测区的\n平均回弹值及平均碳化深度值按照测强曲线计算或查表得出。\n7.0.2 此条给出了测区混凝土强度平均值及标准差的计算方法。\n需要说明的是，在计算标准关时，强度平均值应精确至\n0. 01MPa，和否则会因二次数据修约而增大计算误差。\n7.0.3 当测区数量这10 个时，为了保证构件的混凝土强度满足\n95闻的保证率，采用数理统计的公式计算强度推定值，当构件测\n区数一10 个时，因样本太少，取最小值作为强度推定值。此外，\n    当构件中出现测区强度无法查出 〈如 捕, 二10.0MPa 或 扩 >\n-60MPa) 时，因无法计算平均值及标准差，也只能以最小值作为\n该强度推定值。\n7.0.4 当测区间的标准差过大时，说明已有某些系统误差因素\n起作用，例如构件不是同一强度等级，龄期差异较大等，不属于\n同一母体，因此不能按批进行推定。\n7.0.5 检测报告是工程测试的最后结果，是处理混凝土质量问\n题的依据，宣按统一格式出具。\n57\n",
+      "clean_text": "7 混凝土强度的计算\n7.0.1 构件的每一测区的混凝土强度换算值,是由每一测区的\n平均回弹值及平均碳化深度值按照测强曲线计算或查表得出。\n7.0.2 此条给出了测区混凝土强度平均值及标准差的计算方法。\n需要说明的是,在计算标准关时,强度平均值应精确至\n0. 01MPa,和否则会因二次数据修约而增大计算误差。\n7.0.3 当测区数量这10 个时,为了保证构件的混凝土强度满足\n95闻的保证率,采用数理统计的公式计算强度推定值,当构件测\n区数一10 个时,因样本太少,取最小值作为强度推定值。此外,\n    当构件中出现测区强度无法查出 〈如 捕, 二10.0MPa 或 扩 >\n-60MPa) 时,因无法计算平均值及标准差,也只能以最小值作为\n该强度推定值。\n7.0.4 当测区间的标准差过大时,说明已有某些系统误差因素\n起作用,例如构件不是同一强度等级,龄期差异较大等,不属于\n同一母体,因此不能按批进行推定。\n7.0.5 检测报告是工程测试的最后结果,是处理混凝土质量问\n题的依据,宣按统一格式出具。\n57",
+      "normalization_notes": [
+        "double_spread_split:image_gutter",
+        "nfkc_normalized"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 191,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 2,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "unreadable",
+      "char_count": 170,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 3,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 560,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 4,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 657,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 5,
+      "role": "toc",
+      "part": "",
+      "extraction": "ocr",
+      "readable": "unreadable",
+      "char_count": 41,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 6,
+      "role": "toc",
+      "part": "",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 1234,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 7,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "unreadable",
+      "char_count": 187,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": [
+        "1.0.2",
+        "1.0.3",
+        "1.0.4"
+      ]
+    },
+    {
+      "page": 8,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 753,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": [
+        "1.0.4",
+        "2.1.2",
+        "2.1.3"
+      ]
+    },
+    {
+      "page": 9,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 999,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": [
+        "3.1.2",
+        "3.1.4",
+        "3.2.2",
+        "3.2.3",
+        "3.3.1",
+        "3.3.2"
+      ]
+    },
+    {
+      "page": 10,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 683,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": [
+        "3.3.2",
+        "3.3.3",
+        "4.1.1",
+        "4.1.2",
+        "4.1.3",
+        "4.1.4"
+      ]
+    },
+    {
+      "page": 11,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 1187,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": [
+        "4.1.4",
+        "4.2.1",
+        "4.2.2"
+      ]
+    },
+    {
+      "page": 12,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 819,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": [
+        "4.2.2",
+        "4.3.1",
+        "4.3.2",
+        "4.4.1",
+        "5.0.1",
+        "5.0.2",
+        "5.0.4"
+      ]
+    },
+    {
+      "page": 13,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 1008,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": [
+        "6.1.1",
+        "6.1.2",
+        "6.2.1",
+        "6.2.2",
+        "6.2.3",
+        "6.2.4",
+        "6.3.1",
+        "6.3.2"
+      ]
+    },
+    {
+      "page": 14,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 865,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": [
+        "7.0.1",
+        "7.0.2",
+        "7.0.3",
+        "7.0.5"
+      ]
+    },
+    {
+      "page": 15,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 364,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 16,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 28,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 17,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 46,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 18,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 708,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 19,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 440,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 20,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 76,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 21,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 52,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 22,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 359,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 23,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 300,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 24,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 285,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 25,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 877,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": [
+        "E.0.4"
+      ]
+    },
+    {
+      "page": 26,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 434,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": [
+        "E.0.4"
+      ]
+    },
+    {
+      "page": 27,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 77,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 28,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 622,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 29,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 901,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": [
+        "1.0.1",
+        "1.0.2",
+        "1.0.4",
+        "3.1.1",
+        "3.1.2",
+        "3.1.3"
+      ]
+    },
+    {
+      "page": 30,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 1413,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": [
+        "3.1.3",
+        "3.1.4",
+        "3.2.1",
+        "3.2.2",
+        "3.3.1",
+        "3.3.2"
+      ]
+    },
+    {
+      "page": 31,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 836,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": [
+        "3.3.2",
+        "3.3.3",
+        "4.1.1",
+        "4.1.2",
+        "4.1.3",
+        "4.1.4"
+      ]
+    },
+    {
+      "page": 32,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 1518,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": [
+        "4.1.4",
+        "4.1.5",
+        "4.1.6",
+        "4.2.1",
+        "4.2.2",
+        "4.3.1",
+        "4.3.2"
+      ]
+    },
+    {
+      "page": 33,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 718,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": [
+        "4.3.2",
+        "4.4.1",
+        "5.0.1"
+      ]
+    },
+    {
+      "page": 34,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 1448,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": [
+        "5.0.1",
+        "6.1.1",
+        "6.1.2",
+        "6.2.1",
+        "6.2.2",
+        "6.2.3",
+        "6.2.4"
+      ]
+    },
+    {
+      "page": 35,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 825,
+      "double_spread": true,
+      "book_page": null,
+      "clause_nos": [
+        "6.2.4",
+        "6.3.1",
+        "6.3.2",
+        "7.0.1",
+        "7.0.2",
+        "7.0.3",
+        "7.0.4",
+        "7.0.5"
+      ]
+    }
+  ]
+}

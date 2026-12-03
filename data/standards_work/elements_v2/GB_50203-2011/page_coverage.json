@@ -1,0 +1,3169 @@
+{
+  "edition_id": "GB 50203-2011",
+  "page_count": 92,
+  "page_profiles": [
+    {
+      "physical_page": 1,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 165,
+      "unique_chars": 77,
+      "image_area_ratio": 1.0,
+      "aspect_ratio": 0.7072,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "UDC\n@=\n             中华人民共和国国家标准               二\nP                          四            GB 50203-2011\n而体结构工程施工质量验收规范\n          Code for acceptance of constructional\n              quajity of masonry structures\n2011-02-18 发布          2012-0S-01 实施\n中华人民共和国住房和城乡建设部  和\n中华人民共和国国家质量监督检验检疫总局 “”\n",
+      "clean_text": "UDC\n@=\n             中华人民共和国国家标准               二\nP                          四            GB 50203-2011\n而体结构工程施工质量验收规范\n          Code for acceptance of constructional\n              quajity of masonry structures\n2011-02-18 发布          2012-0S-01 实施\n中华人民共和国住房和城乡建设部  和\n中华人民共和国国家质量监督检验检疫总局 “”",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 2,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 161,
+      "unique_chars": 78,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "中华人民共和国国家标准\n砌体结构工程施工质量验收规范\nCode for acceptance of constructional\nquality of masonry structures\nGB S0203- 2011\n主编部门: 陕西省住房和城乡建设厅\n批准部门: 中华人民共和国住房和城乡建设部\n施行日期: 2 0 1 2 年5 月1 日\n  中国建筑工业出版社\n2011 北 京\n",
+      "clean_text": "中华人民共和国国家标准\n砌体结构工程施工质量验收规范\nCode for acceptance of constructional\nquality of masonry structures\nGB S0203- 2011\n主编部门: 陕西省住房和城乡建设厅\n批准部门: 中华人民共和国住房和城乡建设部\n施行日期: 2 0 1 2 年5 月1 日\n  中国建筑工业出版社\n2011 北 京",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 3,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 333,
+      "unique_chars": 142,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "中华人民共和国国家标准\n砌体结构工程施工质量验收规范\nCode for acceptance of constructional\n                                 duality of masonry Structures\nGEB S0203 - 2011\n中国建筑工业出版社出版、发行〈北京西郊百万庄)\n各地新华书店、建筑书店经销\n北京红光制版公司制版\n化学工业出版社印刷厂 印刷\n开本: 850X1168 毫米 1/32 印张: 2肠   字数，77 于字\n2011年6月第-版 “2011年6月第一次印刷\n定价，141S. 00 元\n统一书号， 15112。20670\n版权所有 翻印必究\n如有印装质量问题，可寄本社退换\n(邮政编码 100037)\n本社网址;http: //www. cabp. com. cn\n                             网上书店 ，http，//www. china-building. com. cn\n",
+      "clean_text": "中华人民共和国国家标准\n砌体结构工程施工质量验收规范\nCode for acceptance of constructional\n                                 duality of masonry Structures\nGEB S0203 - 2011\n中国建筑工业出版社出版、发行〈北京西郊百万庄)\n各地新华书店、建筑书店经销\n北京红光制版公司制版\n化学工业出版社印刷厂 印刷\n开本: 850X1168 毫米 1/32 印张: 2肠   字数,77 于字\n2011年6月第-版 “2011年6月第一次印刷\n定价,141S. 00 元\n统一书号, 15112。20670\n版权所有 翻印必究\n如有印装质量问题,可寄本社退换\n(邮政编码 100037)\n本社网址;http: //www. cabp. com. cn\n                             网上书店 ,http,//www. china-building. com. cn",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 4,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 292,
+      "unique_chars": 104,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "中华人民共和国住房和城乡建设部\n公告\n第 936 号\n关于发布国家标准《砌体结构\n工程施工质量验收规范》的公告\n现批准《砌体结构工程施工质量验收规范》为国家标准，编\n号为GB 50203 - 2011，自 2012 年5月1日起实施。其中，第\n4.0.1 (1、2)、5.2.1、5.2.3、6.1.8、6.1.10、6.2.1、6. 2.3、\n7.1.10、7.2.1、8.2.1、8.2.2、10.0.4条 (款) 为强制性条文，\n必须严格执行。原《确体工程施工质量验收规范》GB 50203 - 2002\n同时废止。\n本规范由我部标准定额研究所组织中国建筑工业出版社出版\n发行。\n中华人民共和国住房和城乡建设部\n      2011年2月18日\n3\n",
+      "clean_text": "中华人民共和国住房和城乡建设部\n公告\n第 936 号\n关于发布国家标准《砌体结构\n工程施工质量验收规范》的公告\n现批准《砌体结构工程施工质量验收规范》为国家标准,编\n号为GB 50203 - 2011,自 2012 年5月1日起实施。其中,第\n4.0.1 (1、2)、5.2.1、5.2.3、6.1.8、6.1.10、6.2.1、6. 2.3、\n7.1.10、7.2.1、8.2.1、8.2.2、10.0.4条 (款) 为强制性条文,\n必须严格执行。原《确体工程施工质量验收规范》GB 50203 - 2002\n同时废止。\n本规范由我部标准定额研究所组织中国建筑工业出版社出版\n发行。\n中华人民共和国住房和城乡建设部\n      2011年2月18日\n3",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 5,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 523,
+      "unique_chars": 240,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "前 言\n\n根据住房和城乡建设部《关于印发 〈2008 年工程建设标准\n规范制订、修订计划 〈第一批)〉 的通知》 〈建标 [2008] 102\n号) 的要求，由陕西省建筑科学研究院和陕西建工集团总公司会\n同有关单位在原《砌体工程施工质量验收规范》GB 50203 -\n2002 的基础上修订完成的。\n\n本规范在编制过程中，编制组经广泛调查研究，认真总结实\n践经验，参考有关国际标准和国外先进标准，并在广泛征求意见\n的基础上，最后经审查定稿。\n\n本规范共分 11 章和 3 个附录，主要技术内容包括: 总则、\n术语、基本规定、磺筑砂浆、砖砌体工程、混凝土小型空心砌块\n砌体工程、石砌体工程、配筋砌体工程、填充墙砌体工程、冬期\n施工、子分部工程验收。\n\n本规范修订的主要内容是:\n\n1 增加砌体结构工程检验批的划分规定;\n\n2 增加“一般项目”检测值的最大超差值为允许偏差值的\n1.5 倍的规定;\n\n3 修改砌筑砂浆的合格验收条件;\n\n4 修改砌体轴线位移、墙面垂直度及构造柱太十验收的\n规定;\n\n5 增加填充墙与框架柱、梁之间的连接构造按照设计规定\n进行脱开连接或不脱开连接施工;\n\n6 增加填充墙与主体结构间连接钢筋采用植筋方法时的锁\n固拉拔力检测及验收规定;\n\n7 ”修改轻骨料混凝土小型空心砌块、蒸压加气混凝土砌块\n墙体墙底部砌筑其他块体或现庶混凝土坎台的规定;\n\n4\n",
+      "clean_text": "前 言\n根据住房和城乡建设部《关于印发 〈2008 年工程建设标准\n规范制订、修订计划 〈第一批)〉 的通知》 〈建标 [2008] 102\n号) 的要求,由陕西省建筑科学研究院和陕西建工集团总公司会\n同有关单位在原《砌体工程施工质量验收规范》GB 50203 -\n2002 的基础上修订完成的。\n本规范在编制过程中,编制组经广泛调查研究,认真总结实\n践经验,参考有关国际标准和国外先进标准,并在广泛征求意见\n的基础上,最后经审查定稿。\n本规范共分 11 章和 3 个附录,主要技术内容包括: 总则、\n术语、基本规定、磺筑砂浆、砖砌体工程、混凝土小型空心砌块\n砌体工程、石砌体工程、配筋砌体工程、填充墙砌体工程、冬期\n施工、子分部工程验收。\n本规范修订的主要内容是:\n1 增加砌体结构工程检验批的划分规定;\n2 增加“一般项目”检测值的最大超差值为允许偏差值的\n1.5 倍的规定;\n3 修改砌筑砂浆的合格验收条件;\n4 修改砌体轴线位移、墙面垂直度及构造柱太十验收的\n规定;\n5 增加填充墙与框架柱、梁之间的连接构造按照设计规定\n进行脱开连接或不脱开连接施工;\n6 增加填充墙与主体结构间连接钢筋采用植筋方法时的锁\n固拉拔力检测及验收规定;\n7 ”修改轻骨料混凝土小型空心砌块、蒸压加气混凝土砌块\n墙体墙底部砌筑其他块体或现庶混凝土坎台的规定;\n4",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 6,
+      "role": "body",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 424,
+      "unique_chars": 226,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "8 修改冬期施工中同条件养护砂浆试块的留置数量及试压\n龄期的规定;: 将氯盐砂浆法划入挫外加剂法;删除冻结法施工;\n\n9 附录中增加填充墙砌体植筋锚固力检验抽样判定;填充\n墙砌体植筋锚男力检测记录。\n\n本规范中以黑体字标志的条文为强制性条文，必须严格\n执行。\n\n本规范由住房和城乡建设部负责管理和对强制性条文的解\n释，由陕西省住房和城乡建设厅负责日常管理，陕西省建筑科学\n研究院负责具体技术内容的解释。执行过程中如有意见或建议，\n请寄送陕西省建筑科学研究院 〈地址: 西安市环城西路北段 272\n号，邮编: 710082) 。\n\n本规范主编单位: 陕西省建筑科学研究院\n\n陕西建工集团总公司\n\n本规范参编单位: 四川省建筑科学研究院\n\n辽宁省建设科学研究院\n\n天津市建工工程总承包公司\n\n中天建设集团有限公司\n\n中国建筑东北设计研究院\n\n过舍〈天津) 新型建材有限公司\n本规范主要起草人员: 张昌叙 ”高宗祺 吴 体 张书青\n\n郝宝林 张鸿助 刘斌 申京涛\n\n吴建军 侯涩欣 和 平王小院\n本规范主要审查人员: 王庆霖 周九仪 吴松勤 薛永武\n\n高连玉 金 睿 何益民 赵 瑞\n\n王华生\n\n9\n",
+      "clean_text": "8 修改冬期施工中同条件养护砂浆试块的留置数量及试压\n龄期的规定;: 将氯盐砂浆法划入挫外加剂法;删除冻结法施工;\n9 附录中增加填充墙砌体植筋锚固力检验抽样判定;填充\n墙砌体植筋锚男力检测记录。\n本规范中以黑体字标志的条文为强制性条文,必须严格\n执行。\n本规范由住房和城乡建设部负责管理和对强制性条文的解\n释,由陕西省住房和城乡建设厅负责日常管理,陕西省建筑科学\n研究院负责具体技术内容的解释。执行过程中如有意见或建议,\n请寄送陕西省建筑科学研究院 〈地址: 西安市环城西路北段 272\n号,邮编: 710082) 。\n本规范主编单位: 陕西省建筑科学研究院\n陕西建工集团总公司\n本规范参编单位: 四川省建筑科学研究院\n辽宁省建设科学研究院\n天津市建工工程总承包公司\n中天建设集团有限公司\n中国建筑东北设计研究院\n过舍〈天津) 新型建材有限公司\n本规范主要起草人员: 张昌叙 ”高宗祺 吴 体 张书青\n郝宝林 张鸿助 刘斌 申京涛\n吴建军 侯涩欣 和 平王小院\n本规范主要审查人员: 王庆霖 周九仪 吴松勤 薛永武\n高连玉 金 睿 何益民 赵 瑞\n王华生\n9",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 7,
+      "role": "toc",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 71,
+      "unique_chars": 15,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "目 次\n8. 3 一般项目  eseeeeeeeeeseseeessesseeeeeeeseeeeeaseeeaeseseoeesessseseea 29\n6\n",
+      "clean_text": "目 次\n8. 3 一般项目  eseeeeeeeeeseseeessesseeeeeeeseeeeeaseeeaeseseoeesessseseea 29\n6",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 8,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 46,
+      "unique_chars": 30,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "附录 B “填充墙砌体植筋锚固力检验抽样判定 9 40\n附录C 填充墙砌体植筋锚固力检测记录 pp， 41\n7\n",
+      "clean_text": "附录 B “填充墙砌体植筋锚固力检验抽样判定 9 40\n附录C 填充墙砌体植筋锚固力检测记录 pp, 41\n7",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 9,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 733,
+      "unique_chars": 53,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "Contents\n\n1 General Provisiong ooeeoeeoeeeeeeeoeeeeeeeoeeoeeeeeeeeseeoeoeseeeee 1\n2 Termngs oo\n3 ”Basic Requirements ee 4\n4 Masonry Mortar .ee 9\n5 Brick Masonry Engineering ee 3\n5.1 General Reguirements es， ]3\n5 2 Master Control ltemns oo 。， 11\n5 3 General ltemngs re。 1]5\n\n6 Masonry Engineetring for Small Holiow Block of\nConcrete oo 8\n6.1 General Requirements ee 8\n6.2 Master Control Ttemns ee。 ]9\n6.3 General ltemns ee。 020\n    7 Stone Masonry Engineering pe 2\n7.1 General Regquirements 2\n7.2 ”Master Control ltems ee 29\n7.3 General Ttems ee II\n8 Reinforced Masonry Engineering pp 24\n       8. 1  (Jeneral Requirements eeeeseeeseeeeseesesesseseeeeseaseeeeeesedseees 24\n8. 2 Master Control Items eeeaseaeeeehesees6eeeseseseeseeessseasseesaseas 24\n9 M asonry Engineering for Filler Wall pp 27\n9. 1 General Requirements oO\n9.2 Master Control ltems ee 8\n9.3 General Ttemns ee 。， 9529\n\n8\n",
+      "clean_text": "Contents\n1 General Provisiong ooeeoeeoeeeeeeeoeeeeeeeoeeoeeeeeeeeseeoeoeseeeee 1\n2 Termngs oo\n3 ”Basic Requirements ee 4\n4 Masonry Mortar .ee 9\n5 Brick Masonry Engineering ee 3\n5.1 General Reguirements es, ]3\n5 2 Master Control ltemns oo 。, 11\n5 3 General ltemngs re。 1]5\n6 Masonry Engineetring for Small Holiow Block of\nConcrete oo 8\n6.1 General Requirements ee 8\n6.2 Master Control Ttemns ee。 ]9\n6.3 General ltemns ee。 020\n    7 Stone Masonry Engineering pe 2\n7.1 General Regquirements 2\n7.2 ”Master Control ltems ee 29\n7.3 General Ttems ee II\n8 Reinforced Masonry Engineering pp 24\n       8. 1  (Jeneral Requirements eeeeseeeseeeeseesesesseseeeeseaseeeeeesedseees 24\n8. 2 Master Control Items eeeaseaeeeehesees6eeeseseseeseeessseasseesaseas 24\n9 M asonry Engineering for Filler Wall pp 27\n9. 1 General Requirements oO\n9.2 Master Control ltems ee 8\n9.3 General Ttemns ee 。, 9529\n8",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 10,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 393,
+      "unique_chars": 50,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "10 Winter Constructign rr 31\n11 Acceptance of Sub-divisional WorK pp 3\nAppendix A_ The Quality Acceptance Records of Inspection\nLot for Masonry Engineerling 和ppp 4\nAppendix BTesting Determination of Bonded Rebars\nAnchorage Force for Filler Wall Masonry ，…… 40\nAppendix C _ Testing Record of Bonded Rebars Anchorage\nForce for Filler Wall Masonry “pp 4\nExplanation of Wording in This Code 和ppp 4\nList of Quoted Standards ee 43\nAddition: Explanation of Provislons  5\n9\n",
+      "clean_text": "10 Winter Constructign rr 31\n11 Acceptance of Sub-divisional WorK pp 3\nAppendix A_ The Quality Acceptance Records of Inspection\nLot for Masonry Engineerling 和ppp 4\nAppendix BTesting Determination of Bonded Rebars\nAnchorage Force for Filler Wall Masonry ,...... 40\nAppendix C _ Testing Record of Bonded Rebars Anchorage\nForce for Filler Wall Masonry “pp 4\nExplanation of Wording in This Code 和ppp 4\nList of Quoted Standards ee 43\nAddition: Explanation of Provislons  5\n9",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 11,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 245,
+      "unique_chars": 91,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "          1 总 则\n1.0.1 为加强建筑工程的质量管理，统一砌体结构工程施工质\n量的验收，保证工程质量，制定本规范。\n1.0.2，本规范适用于建筑工程的砖、石、小砌块等砌体结构工\n程的施工质量验收。本规范不适用于铁路、公路和水工建筑等砌\n石工程。\n1.0.3 砌体结构工程施工中的技术文件和承包合同对施工质量\n验收的要求不得低于本规范的规定。\n1.0.4 本规范应与现行国家标准《建筑工程施工质量验收统一\n标准》GB 50300 配套使用。\n1.0.5 砌体结构工程施工质量的验收除应执行本规范外，尚应\n符合国家现行有关标准的规定。\n\n                                       ]\n",
+      "clean_text": "          1 总 则\n1.0.1 为加强建筑工程的质量管理,统一砌体结构工程施工质\n量的验收,保证工程质量,制定本规范。\n1.0.2,本规范适用于建筑工程的砖、石、小砌块等砌体结构工\n程的施工质量验收。本规范不适用于铁路、公路和水工建筑等砌\n石工程。\n1.0.3 砌体结构工程施工中的技术文件和承包合同对施工质量\n验收的要求不得低于本规范的规定。\n1.0.4 本规范应与现行国家标准《建筑工程施工质量验收统一\n标准》GB 50300 配套使用。\n1.0.5 砌体结构工程施工质量的验收除应执行本规范外,尚应\n符合国家现行有关标准的规定。\n                                       ]",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 12,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 592,
+      "unique_chars": 161,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "2 术语\n\n2.0.1 砌体结构”masonry structure\n\n由块体和砂浆砌筑而成的墙、柱作为建筑物主要受力构件的\n\n结构。是砖砌体、砌块砌体和石砌体结构的统称。\n\n2.0.2 配筋砌体 reinforced masonry\n\n由配置钢筋的砌体作为建筑物主要受力构件的结构。是网状\n配筋物体柱、水平配筋砌体墙、砖砌体和钢筋混凝土面层或钢筋\n砂浆面层组合砌体柱〈墙) 、砖砌体和钢筋混凝土构造柱组合墙\n和配筋小砌块砌体剪力墙结构的统称。\n2.0.3 块体 masonry units\n\n砌体所用各种砖、石、小砌块的总称。\n2.0.4 小型砌块 small biock\n\n块体主规格的高度大于 115mm 而又小于 380mm 的砌块，\n包括普通混凝土小型空心砌块、轻骨料混凝土小型空心砌块、蒸\n压加气混凝土砌块等。简称小砌块。\n2.0.5 产品龄期 products age\n\n烧结砖出密;，莹压砖、荧压加气混凝土砌块出你;混凝土\n砖、混凝土小型空心砌块成型后至某一日期的天数。\n2. 0.6 ”蒸压加气混凝土砌块专用砂浆 special mortar for auto-\nclaved aerated concrete block\n\n与蒸压加气混凝土性能相匹配的，能满足蒸压加气混凝土楼\n块砌体施工要求和砌体性能的砂浆，分为适用于薄灰砌筑法的雪\n压加气混凝土砌块粘结砂浆;适用于非薄灰砌筑法的蒸压加气混\n2.0.7 预拌砂浆 ”ready-mixed mortar\n\n由专业生产三生产的湿拌砂浆或王混砂浆。\n\n            2\n",
+      "clean_text": "2 术语\n2.0.1 砌体结构”masonry structure\n由块体和砂浆砌筑而成的墙、柱作为建筑物主要受力构件的\n结构。是砖砌体、砌块砌体和石砌体结构的统称。\n2.0.2 配筋砌体 reinforced masonry\n由配置钢筋的砌体作为建筑物主要受力构件的结构。是网状\n配筋物体柱、水平配筋砌体墙、砖砌体和钢筋混凝土面层或钢筋\n砂浆面层组合砌体柱〈墙) 、砖砌体和钢筋混凝土构造柱组合墙\n和配筋小砌块砌体剪力墙结构的统称。\n2.0.3 块体 masonry units\n砌体所用各种砖、石、小砌块的总称。\n2.0.4 小型砌块 small biock\n块体主规格的高度大于 115mm 而又小于 380mm 的砌块,\n包括普通混凝土小型空心砌块、轻骨料混凝土小型空心砌块、蒸\n压加气混凝土砌块等。简称小砌块。\n2.0.5 产品龄期 products age\n烧结砖出密;,莹压砖、荧压加气混凝土砌块出你;混凝土\n砖、混凝土小型空心砌块成型后至某一日期的天数。\n2. 0.6 ”蒸压加气混凝土砌块专用砂浆 special mortar for autoclaved aerated concrete block\n与蒸压加气混凝土性能相匹配的,能满足蒸压加气混凝土楼\n块砌体施工要求和砌体性能的砂浆,分为适用于薄灰砌筑法的雪\n压加气混凝土砌块粘结砂浆;适用于非薄灰砌筑法的蒸压加气混\n2.0.7 预拌砂浆 ”ready-mixed mortar\n由专业生产三生产的湿拌砂浆或王混砂浆。\n            2",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:2. 0.6 ”蒸压加气混凝土砌块专用砂浆 special mortar for"
+      ]
+    },
+    {
+      "physical_page": 13,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 516,
+      "unique_chars": 172,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "2.0.8 施工质量控制等级 category of constuction quality con-\ntrol\n\n按质量控制和质量保证若干要素对施工技术水平所作的\n2.0.9 频颖”blind seam\n\n砌体中相邻块体间无砌筑砂浆，又彼此接触的水平缝或竖\n向缝。\n2.0.10 假颖 suppositious seam\n\n为掩盖砌体灰缝内在质量缺陷，砌筑砌体时仅在靠近确体表\n面处抹有砂浆，而内部无砂浆的竖向灰缝。\n2.0.11 通缝 continuous seam\n\n砌体中上下皮块体搭接长度小于规定数值的紧向灰颖。\n2.0. 12 ”相对含水率 “ comparatively percentage of moisture\n\n含水率与吸水率的比值。\n2.0. 13 薄层砂浆砌筑法“the method of thin-layer mortar ma-\nsonry\n\n采用蒸压加气混凝土砌块粘结砂浆砌筑蒸压加气混凝土砌块\n墙体的施工方法，水平灰颖厚度和竖向灰颖宽度为 2mm一4mm。\n2.0.14 芯柱core column\n\n在小砌块墙体的孔洞内浇灌混凝土形成的柱，有素混凝土必\n2.0.1S$ 实体检测 in-situ inspection\n\n由有检测资质的检测单位采用标准的检验方法，在工程实体\n上进行原位检测或抽取试样在试验室进行检验的活动。\n\n了\n",
+      "clean_text": "2.0.8 施工质量控制等级 category of constuction quality control\n按质量控制和质量保证若干要素对施工技术水平所作的\n2.0.9 频颖”blind seam\n砌体中相邻块体间无砌筑砂浆,又彼此接触的水平缝或竖\n向缝。\n2.0.10 假颖 suppositious seam\n为掩盖砌体灰缝内在质量缺陷,砌筑砌体时仅在靠近确体表\n面处抹有砂浆,而内部无砂浆的竖向灰缝。\n2.0.11 通缝 continuous seam\n砌体中上下皮块体搭接长度小于规定数值的紧向灰颖。\n2.0. 12 ”相对含水率 “ comparatively percentage of moisture\n含水率与吸水率的比值。\n2.0. 13 薄层砂浆砌筑法“the method of thin-layer mortar masonry\n采用蒸压加气混凝土砌块粘结砂浆砌筑蒸压加气混凝土砌块\n墙体的施工方法,水平灰颖厚度和竖向灰颖宽度为 2mm一4mm。\n2.0.14 芯柱core column\n在小砌块墙体的孔洞内浇灌混凝土形成的柱,有素混凝土必\n2.0.1S$ 实体检测 in-situ inspection\n由有检测资质的检测单位采用标准的检验方法,在工程实体\n上进行原位检测或抽取试样在试验室进行检验的活动。\n了",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 14,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 478,
+      "unique_chars": 197,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "3 基本规定\n3. 0. 1 砌体结构工程所用的材料应有产品合格证书、产品性能\n型式检验报告，质量应符合国家现行有关标准的要求。块体、水\n泥、钢筋、外加剂尚应有材料主要性能的进场复验报告，并应符\n合设计要求。严禁使用国家明令淘汰的材料。\n3.0.2 砌体结构工程施工前，应编制砌体结构工程施工方案。\n3.0.3 盔体结构的标高、轴线，应引自基准控制点。\n3.0.4 砌筑基础前，应校核放线尺寸，人允许偏差应符合表\n3.0. 4 的规定。\n  表3.0.4 放线尺寸的允许偏差\n长度二、宽度 B     允许偏差     长度二、宽度 BB      允许偏差\n(my)       (mmy)       (my)        (mm)  -\n3.0.5 伸缩经、沉降颖、防震颖中的模板应拆除和干净，不得夹\n有砂浆、块体及碎酒等杂物。\n3.0.6 硝和贷顺序应符合下列规定，\n\n1 基底标高不同时，应从低处砌起，并应由高处向低处拱\n砌。当设计无要求时，搭接长度工 不应小于基础底的高差 刀，\n搭接长度范围内下层基础应扩大砌筑(图 3. 0. 6) ;\n\n2 和砌体的转角处和交接处应同时砌筑，当不能同时砌筑时，\n应按规定留权、接楼。\n\n3.0.7 砌筑墙体应设置皮数杆。\n3.0.8 在墙上留置临时施工洞口，其侧边离交接处墙面不应小\n芭\n",
+      "clean_text": "3 基本规定\n3. 0. 1 砌体结构工程所用的材料应有产品合格证书、产品性能\n型式检验报告,质量应符合国家现行有关标准的要求。块体、水\n泥、钢筋、外加剂尚应有材料主要性能的进场复验报告,并应符\n合设计要求。严禁使用国家明令淘汰的材料。\n3.0.2 砌体结构工程施工前,应编制砌体结构工程施工方案。\n3.0.3 盔体结构的标高、轴线,应引自基准控制点。\n3.0.4 砌筑基础前,应校核放线尺寸,人允许偏差应符合表\n3.0. 4 的规定。\n  表3.0.4 放线尺寸的允许偏差\n长度二、宽度 B     允许偏差     长度二、宽度 BB      允许偏差\n(my)       (mmy)       (my)        (mm)  -\n3.0.5 伸缩经、沉降颖、防震颖中的模板应拆除和干净,不得夹\n有砂浆、块体及碎酒等杂物。\n3.0.6 硝和贷顺序应符合下列规定,\n1 基底标高不同时,应从低处砌起,并应由高处向低处拱\n砌。当设计无要求时,搭接长度工 不应小于基础底的高差 刀,\n搭接长度范围内下层基础应扩大砌筑(图 3. 0. 6) ;\n2 和砌体的转角处和交接处应同时砌筑,当不能同时砌筑时,\n应按规定留权、接楼。\n3.0.7 砌筑墙体应设置皮数杆。\n3.0.8 在墙上留置临时施工洞口,其侧边离交接处墙面不应小\n芭",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:3. 0. 1 砌体结构工程所用的材料应有产品合格证书、产品性能"
+      ]
+    },
+    {
+      "physical_page": 15,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 468,
+      "unique_chars": 181,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": " 3.0.6 基底标高不同时的搭砌示意图(条形基础)\n1一混凝土垫层，2一基础扩大部分\n\n于 500mm，洞口净宽度不应超过 1m。抗震设防烈度为 9 度地区\n建筑物的临时施工洞口位置，应会同设计单位确定。临时施工洞\n口应做好补砌。\n3.0.9 不得在下列墙体或部位设置脚手眼，\n\n1 120mm 厚墙、清水墙、料石墙、独立柱和附墙柱;\n\n2 过梁上与过梁成 60\"角的三角形范围及过梁净跨度 1/2 的\n高度范围内;\n\n3 宽度小于 lm 的窗间墙;\n\n4 门窗洞口两侧石砌体 300mm，其他砌体 200mm 范围内;\n\n-” ”转角处石砌体 600mm，其他砌体 450mm 范围内;\n\ns 架或梁垫下及其左右 500mm 范围内;\n\n6 设计不允许设置脚手眼的部位;\n\n7 轻质墙体;\n\n8 夹心复合墙外叶墙。\n3.0.10 脚手眼补砌时，应清除脚手眼内掉落的砂浆、灰尘; 脚\n手眼处砖及填塞用砖应湿润，并应填实砂浆。.\n3.0.11 设计要求的洞口、沟构、管道应于砌筑时正确留出或预\n埋，未经设计同意，不得打羡墙体和在墙体上开溺水平沟梭。宽\n度超过 300mm 的洞口上部，应设置钢钥混凝土过梁。不应在截\n面长边小于 500mm 的承重墙体、独立柱内埋设管线。\n\n亲\n",
+      "clean_text": " 3.0.6 基底标高不同时的搭砌示意图(条形基础)\n1一混凝土垫层,2一基础扩大部分\n于 500mm,洞口净宽度不应超过 1m。抗震设防烈度为 9 度地区\n建筑物的临时施工洞口位置,应会同设计单位确定。临时施工洞\n口应做好补砌。\n3.0.9 不得在下列墙体或部位设置脚手眼,\n1 120mm 厚墙、清水墙、料石墙、独立柱和附墙柱;\n2 过梁上与过梁成 60\"角的三角形范围及过梁净跨度 1/2 的\n高度范围内;\n3 宽度小于 lm 的窗间墙;\n4 门窗洞口两侧石砌体 300mm,其他砌体 200mm 范围内;\n-” ”转角处石砌体 600mm,其他砌体 450mm 范围内;\ns 架或梁垫下及其左右 500mm 范围内;\n6 设计不允许设置脚手眼的部位;\n7 轻质墙体;\n8 夹心复合墙外叶墙。\n3.0.10 脚手眼补砌时,应清除脚手眼内掉落的砂浆、灰尘; 脚\n手眼处砖及填塞用砖应湿润,并应填实砂浆。.\n3.0.11 设计要求的洞口、沟构、管道应于砌筑时正确留出或预\n埋,未经设计同意,不得打羡墙体和在墙体上开溺水平沟梭。宽\n度超过 300mm 的洞口上部,应设置钢钥混凝土过梁。不应在截\n面长边小于 500mm 的承重墙体、独立柱内埋设管线。\n亲",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 16,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 492,
+      "unique_chars": 176,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "3.0.12 ”尚未施工楼面或屋面的墙或柱，其抗风允许自由高度不\n得超过表 3. 0. 12 的规定。如超过表中限值时，必须采用临时文\n撑等有效措施。\n表3.0.12 墙和柱的允许自由高度(m)\n砌体密度1600(kgyms )                砌体密度 1300一1600(kgyma )\n厚(mmy)\n0. 3        0.4        0.5        0. 3        0.4        0.5\n[生生玫醒可下下可开本\n了\n注: 1 本表适用于施工处相对标高 瓦在 10m 范围的情况。如 10m< 芝15m，\n15m<到五和20m 时，表中的允许自由高度应分别乘以0.9、0. 8 的系数;如     ”\n五>20m 时，应通过抗倾覆验算确定其允许自由高度;\n2 当所砌筑的墙有横墙或其他结构与其连接，而且间距小于表中相应墙、柱\n的允许自由高度的 2 倍时，砌筑高度可不受本表的限制;\n3 当友体密度小于 1300kg/ms 时，墙和柱的允许自由高度应另行验算确定。\n3.0.13 磺筑完基础或每一楼层后，应校核砌体的轴线和标高。\n在允许偏差范围内，轴线偏差可在基础顶面或楼面上校正，标高\n偏差宜通过调整上部砌体灰缝厚度校正。\n3.0.14 搁置预制粱、板的砌体顶面应平整，标高一致。\n   3.0.15 形体施工质量控制等级分为三级，并应按表 3.0. 15\n    划分。\n罗\n",
+      "clean_text": "3.0.12 ”尚未施工楼面或屋面的墙或柱,其抗风允许自由高度不\n得超过表 3. 0. 12 的规定。如超过表中限值时,必须采用临时文\n撑等有效措施。\n表3.0.12 墙和柱的允许自由高度(m)\n砌体密度1600(kgyms )                砌体密度 1300一1600(kgyma )\n厚(mmy)\n0. 3        0.4        0.5        0. 3        0.4        0.5\n[生生玫醒可下下可开本\n了\n注: 1 本表适用于施工处相对标高 瓦在 10m 范围的情况。如 10m< 芝15m,\n15m<到五和20m 时,表中的允许自由高度应分别乘以0.9、0. 8 的系数;如     ”\n五>20m 时,应通过抗倾覆验算确定其允许自由高度;\n2 当所砌筑的墙有横墙或其他结构与其连接,而且间距小于表中相应墙、柱\n的允许自由高度的 2 倍时,砌筑高度可不受本表的限制;\n3 当友体密度小于 1300kg/ms 时,墙和柱的允许自由高度应另行验算确定。\n3.0.13 磺筑完基础或每一楼层后,应校核砌体的轴线和标高。\n在允许偏差范围内,轴线偏差可在基础顶面或楼面上校正,标高\n偏差宜通过调整上部砌体灰缝厚度校正。\n3.0.14 搁置预制粱、板的砌体顶面应平整,标高一致。\n   3.0.15 形体施工质量控制等级分为三级,并应按表 3.0. 15\n    划分。\n罗",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 17,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 628,
+      "unique_chars": 224,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "表3.0.1S 施工质量控制等级\n必辣         施工质量控制等级\n项 目\n加\n监督检查制度健 | ”监督检查制度基\n全，并严格执行; | 本健全，并能执行;\n现场质量 | 施工方有在岗专业 | 施工方有在岗专业 AN\n管理 | 技术管理人员，人 | 技术管理人员，人 术秆天人民\n员齐全. 并持证|员齐全, 并持证|人人\n上岗      上岗\n四区 ，混是| ，试块按规定制作，| 。 试块按规定制作，| 。 试块按规定制作，\n二度  强度满足验收规定，| 强度满足验收规定，| 强度满足验收规定，\n”| 离散性小      离散性较小     离散性大\n由革且全  机械拌合; 配合| “机械拌合， 配合 | “机械或人工拌合;\n”| 比计量控制严格   比计量控制一般   配合比计量控制较差\n| 中级工以上, 其| 全 和四二二仆\n砌筑工人 | 中, 高级工不少 本  初级工以上\n注, 1砂浆、混凝土强度离散性大小根据强度标准差确定;\n2 配筋砌体不得为(级施工。\n3.0.16 砌体结构中钢筋 〈包括夹心复合墙内外叶墙间的拉结件\n或钢筋) 的防腐，应符合设计规定。\n3.0. 17 ”两天不宜在露天砌筑墙体，对下两当日砌筑的墙体应进\n行记盖。继续施工时，应复核墙体的垂直度，如果垂直度超过人允\n许偏差，应拆除重新砌筑。\n3.0.18 砌体施工时，楼面和屋面堆载不得超过楼板的允许荷载\n值。当施工层进料口处施工荷载较大时，楼板下宜采取临时支撑\n措施。\n3.0. 19 正常施工条件下，砖砌体、小砌块砌体每日砌筑高度宜\n控制在 1. 5m 或一步脚手架高度内; 石砌体不宜超过 1. 2m。\n3.0.20 砌体结构工程检验批的划分应同时符合下列规定，\n1 所用材料类型及同类型材料的强度等级相同;\n",
+      "clean_text": "表3.0.1S 施工质量控制等级\n必辣         施工质量控制等级\n项 目\n加\n监督检查制度健 | ”监督检查制度基\n全,并严格执行; | 本健全,并能执行;\n现场质量 | 施工方有在岗专业 | 施工方有在岗专业 AN\n管理 | 技术管理人员,人 | 技术管理人员,人 术秆天人民\n员齐全. 并持证|员齐全, 并持证|人人\n上岗      上岗\n四区 ,混是| ,试块按规定制作,| 。 试块按规定制作,| 。 试块按规定制作,\n二度  强度满足验收规定,| 强度满足验收规定,| 强度满足验收规定,\n”| 离散性小      离散性较小     离散性大\n由革且全  机械拌合; 配合| “机械拌合, 配合 | “机械或人工拌合;\n”| 比计量控制严格   比计量控制一般   配合比计量控制较差\n| 中级工以上, 其| 全 和四二二仆\n砌筑工人 | 中, 高级工不少 本  初级工以上\n注, 1砂浆、混凝土强度离散性大小根据强度标准差确定;\n2 配筋砌体不得为(级施工。\n3.0.16 砌体结构中钢筋 〈包括夹心复合墙内外叶墙间的拉结件\n或钢筋) 的防腐,应符合设计规定。\n3.0. 17 ”两天不宜在露天砌筑墙体,对下两当日砌筑的墙体应进\n行记盖。继续施工时,应复核墙体的垂直度,如果垂直度超过人允\n许偏差,应拆除重新砌筑。\n3.0.18 砌体施工时,楼面和屋面堆载不得超过楼板的允许荷载\n值。当施工层进料口处施工荷载较大时,楼板下宜采取临时支撑\n措施。\n3.0. 19 正常施工条件下,砖砌体、小砌块砌体每日砌筑高度宜\n控制在 1. 5m 或一步脚手架高度内; 石砌体不宜超过 1. 2m。\n3.0.20 砌体结构工程检验批的划分应同时符合下列规定,\n1 所用材料类型及同类型材料的强度等级相同;",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 18,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 277,
+      "unique_chars": 121,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "2 不超过 250m'” 砌体;\n\n3 主体结构砌体一个楼层〈基础砌体可按一个楼层计); 填\n充墙砌体量少时可多个楼层合并。\n3.0.21 砌体结构工程检验批验收时，其主控项目应全部符合本\n规范的规定; 一般项目应有 80%%及以上的抽检处符合本规范的\n规定;有人允许偏差的项目，最大超差值为允许偏差值的 1. 5 倍。\n3.0. 22 砌体结构分项工程中检验批抽检时，各抽检项目的样本\n最小容量除有特殊要求外，按不应小于 5 确定。\n3.0.23 在墙体砌筑过程中，当砌筑砂浆初凝后，块体被撞动或\n需移动时，应将砂浆清除后再铺浆砌筑。\n3.0.24 分项工程检验批质量验收可按本规范附录 A 各相应记\n录表填写。\n\n                      C\n",
+      "clean_text": "2 不超过 250m'” 砌体;\n3 主体结构砌体一个楼层〈基础砌体可按一个楼层计); 填\n充墙砌体量少时可多个楼层合并。\n3.0.21 砌体结构工程检验批验收时,其主控项目应全部符合本\n规范的规定; 一般项目应有 80%%及以上的抽检处符合本规范的\n规定;有人允许偏差的项目,最大超差值为允许偏差值的 1. 5 倍。\n3.0. 22 砌体结构分项工程中检验批抽检时,各抽检项目的样本\n最小容量除有特殊要求外,按不应小于 5 确定。\n3.0.23 在墙体砌筑过程中,当砌筑砂浆初凝后,块体被撞动或\n需移动时,应将砂浆清除后再铺浆砌筑。\n3.0.24 分项工程检验批质量验收可按本规范附录 A 各相应记\n录表填写。\n                      C",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 19,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 544,
+      "unique_chars": 186,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "4 砌贷砂奖\n4.0.1 水泥使用应符合下列规定:\n\n1 水泥进场时应对其品种、等级、包装或散装仓号、出厂\n日期等进行检查，并应对其强度、安定性进行复验，其质量必须\n符合现行国家标准《通用硅酸盐水泥》GB 17Ss 的有关规定。\n\n2 当在使用中对水泥质量有怀疑或水泥出厂超过三个月\n(快硬硅酸盐水泥超过一个月) 时，应复查试验，并按复验结果\n使用。\n\n3 不同品种的水泥，不得混合使用。\n\n抽检数量: 按同一生产厂家、同品种、同等级、同批号连续\n进场的水泥，袋装水泥不超过 200t 为一批，散装水泥不超过\n500t 为一批，每批抽样不少于一次。\n\n检验方法; 检查产品合格证、出厂检验报告和进场复验\n报告。\n\n4.0.2 砂浆用砂宜采用过得中砂，并应满足下列要求\n\n1 不应混有草根、树叶、树枝、塑料、煤块、炉渣等杂物;\n\n2 砂中含泥量、泥块含量、石粉含量、云母、轻物质、有\n机物、硫化物、硫酸盐及毛盐含量 〈配筋砌体砌筑用砂) 等应符\n合现行行业标准《普通混凝土用砂、石质量及检验方法标准》\nJGJ 52 的有关规定;\n\n3 人人工砂、出砂及特细砂，应经试配能满足砌筑砂浆技术\n条件要求。\n\n4.0.3 拌制水泥混合砂浆的粉煤灰、建筑生石灰、建筑生石灰\n粉及石灰膏应符合下列规定:   ，\n\n1 粉熔藉、建筑生石灰、建筑生石灰粉的品质指标应符合\n\n现行行业标准《粉煤灰在混凝土及砂浆中应用技术规程》JGj\n9\n",
+      "clean_text": "4 砌贷砂奖\n4.0.1 水泥使用应符合下列规定:\n1 水泥进场时应对其品种、等级、包装或散装仓号、出厂\n日期等进行检查,并应对其强度、安定性进行复验,其质量必须\n符合现行国家标准《通用硅酸盐水泥》GB 17Ss 的有关规定。\n2 当在使用中对水泥质量有怀疑或水泥出厂超过三个月\n(快硬硅酸盐水泥超过一个月) 时,应复查试验,并按复验结果\n使用。\n3 不同品种的水泥,不得混合使用。\n抽检数量: 按同一生产厂家、同品种、同等级、同批号连续\n进场的水泥,袋装水泥不超过 200t 为一批,散装水泥不超过\n500t 为一批,每批抽样不少于一次。\n检验方法; 检查产品合格证、出厂检验报告和进场复验\n报告。\n4.0.2 砂浆用砂宜采用过得中砂,并应满足下列要求\n1 不应混有草根、树叶、树枝、塑料、煤块、炉渣等杂物;\n2 砂中含泥量、泥块含量、石粉含量、云母、轻物质、有\n机物、硫化物、硫酸盐及毛盐含量 〈配筋砌体砌筑用砂) 等应符\n合现行行业标准《普通混凝土用砂、石质量及检验方法标准》\nJGJ 52 的有关规定;\n3 人人工砂、出砂及特细砂,应经试配能满足砌筑砂浆技术\n条件要求。\n4.0.3 拌制水泥混合砂浆的粉煤灰、建筑生石灰、建筑生石灰\n粉及石灰膏应符合下列规定:   ,\n1 粉熔藉、建筑生石灰、建筑生石灰粉的品质指标应符合\n现行行业标准《粉煤灰在混凝土及砂浆中应用技术规程》JGj\n9",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 20,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 516,
+      "unique_chars": 180,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "28、《建筑生石灰》JC/T 479、《建筑生石灰粉》JC/T 480 的有\n关规定;\n2 建筑生石灰、建筑生石灰粉熟化为石灰癌，其熟化时间\n分别不得少于7d 和 2d; 沉淀池中储存的石灰膏，应防止干燥、\n冻结和污染，严禁采用脱水硬化的石灰喜， 建筑生石灰粉、消石\n灰粉不得替代石灰膏配制水泥石灰砂浆;\n3 石灰襄的用量，应按稠度 120mm士5mm 计量，现场施\n工中石灰膏不同稠度的换算系数，可按表 4. 0. 3 确定。\n表 4.0.3 ”石灰谊不同稠度的换算系数\n本TaoTwTw ToTaTeTa\nEECOCOCOCOOOEICICOICO\n4.0.4 拌制砂浆用水的水质，应符合现行行业标准《混凝土用\n水标准》JGJ 63 的有关规定。\n4.0.5 砌筑砂浆应进行配合比设计。当砌筑砂桨的组成材料有\n变更时，其配合比应重新确定。砌筑砂浆的稠度宜按表 4.0. 5 的\n规定采用。\n表4.0.5 砌筑砂浆的稠度\nII国王了了IC\n1  Et\n普通混凝土小型空心砌块砌体             050一70\n蒸压灰砂砖砌体\n烧结多孔砖 、空心砖砌体\n蒸压加气混凝土砌块砌体\n7\n注, 1 采用薄灰砌筑法砌筑蒸压加气混凝土砌块形体时，加气混凝土粘结砂浆的\n加水量按照其产品说明书控制;\n  2 当砌筑其他块体时，其砌筑砂浆的稠度可根据块体吸水特性及气候条件\n          确定。\n四    10\n",
+      "clean_text": "28、《建筑生石灰》JC/T 479、《建筑生石灰粉》JC/T 480 的有\n关规定;\n2 建筑生石灰、建筑生石灰粉熟化为石灰癌,其熟化时间\n分别不得少于7d 和 2d; 沉淀池中储存的石灰膏,应防止干燥、\n冻结和污染,严禁采用脱水硬化的石灰喜, 建筑生石灰粉、消石\n灰粉不得替代石灰膏配制水泥石灰砂浆;\n3 石灰襄的用量,应按稠度 120mm士5mm 计量,现场施\n工中石灰膏不同稠度的换算系数,可按表 4. 0. 3 确定。\n表 4.0.3 ”石灰谊不同稠度的换算系数\n本TaoTwTw ToTaTeTa\nEECOCOCOCOOOEICICOICO\n4.0.4 拌制砂浆用水的水质,应符合现行行业标准《混凝土用\n水标准》JGJ 63 的有关规定。\n4.0.5 砌筑砂浆应进行配合比设计。当砌筑砂桨的组成材料有\n变更时,其配合比应重新确定。砌筑砂浆的稠度宜按表 4.0. 5 的\n规定采用。\n表4.0.5 砌筑砂浆的稠度\nII国王了了IC\n1  Et\n普通混凝土小型空心砌块砌体             050一70\n蒸压灰砂砖砌体\n烧结多孔砖 、空心砖砌体\n蒸压加气混凝土砌块砌体\n7\n注, 1 采用薄灰砌筑法砌筑蒸压加气混凝土砌块形体时,加气混凝土粘结砂浆的\n加水量按照其产品说明书控制;\n  2 当砌筑其他块体时,其砌筑砂浆的稠度可根据块体吸水特性及气候条件\n          确定。\n四    10",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 21,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 688,
+      "unique_chars": 220,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "4.0.6 施工中不应采用强度等级小于 M5 水泥砂浆奉代同强度\n等级水泥混合砂浆，如需替代，应将水泥砂浆提高一个强度\n等级。\n4.0.7 在砂浆中摊人的砌筑砂浆增塑剂、早强剂、组上凝剂、防\n冻剂、防水剂等砂浆外加剂，甚品种和用量应经有资质的检测单\n  位检验和试配确定。所用外加剂的技术性能应符合国家现行有关\n标准《砌筑砂浆增塑剂》JG/T 164、《混凝土外加剂》GB 8076、\n《砂浆、混凝土防水剂》JC 474 的质量要求。\n4.0.8 配制砌筑砂桨时，各组分材料应采用质量计量，水泥及\n各种外加剂配料的允许偏差为士2%; 砂、粉煤灰、石灰膏等配\n料的允许偏差为士5%% 。\n4.0.9 砌贷砂桨应采用机械搅拌，搅拌时间自投料完起算应符\n合下列规定;\n1 水泥砂浆和水泥混合砂浆不得少于 120s;\n2 水泥粉煤灰砂浆和挨用外加剂的砂浆不得少于 180s;\n3 挨增塑剂的砂浆，其搅拌方式、搅拌时间应符合现行行\n业标准《砌筑砂浆增塑剂》JG7ZT 164 的有关规定;\n4 干混砂浆及加气混凝土砌块专用砂浆宜按挫用外加剂的\n砂浆确定搅拌时间或按产品说明书采用。\n4.0.10 现场拌制的砂浆应随拌随用，拌制的砂浆应在 3h 内使\n用完毕; 当施工期间最高气温超过 30C 时，应在 2h 内使用完\n毕。预拌砂浆及蒸压加气混凝土砌块专用砂浆的使用时间应按照\n三方提供的说明书确定。\n4.0.11 砌体结构工程使用的湿拌砂浆 ，除直接使用外必须储存\n在不吸水的专用容器内，并根据气候条件采取遮阳、保温、防雨\n雪等措施，砂浆在储存过程中严禁随意加水。\n4.0.12 砌筑砂浆试块强度验收时其强度合格标准应符合下列\n规定:\n1 同一验收批砂浆试块强度平均值应大于或等于设计强度\n等级值的 1. 10 倍;\n7\n",
+      "clean_text": "4.0.6 施工中不应采用强度等级小于 M5 水泥砂浆奉代同强度\n等级水泥混合砂浆,如需替代,应将水泥砂浆提高一个强度\n等级。\n4.0.7 在砂浆中摊人的砌筑砂浆增塑剂、早强剂、组上凝剂、防\n冻剂、防水剂等砂浆外加剂,甚品种和用量应经有资质的检测单\n  位检验和试配确定。所用外加剂的技术性能应符合国家现行有关\n标准《砌筑砂浆增塑剂》JG/T 164、《混凝土外加剂》GB 8076、\n《砂浆、混凝土防水剂》JC 474 的质量要求。\n4.0.8 配制砌筑砂桨时,各组分材料应采用质量计量,水泥及\n各种外加剂配料的允许偏差为士2%; 砂、粉煤灰、石灰膏等配\n料的允许偏差为士5%% 。\n4.0.9 砌贷砂桨应采用机械搅拌,搅拌时间自投料完起算应符\n合下列规定;\n1 水泥砂浆和水泥混合砂浆不得少于 120s;\n2 水泥粉煤灰砂浆和挨用外加剂的砂浆不得少于 180s;\n3 挨增塑剂的砂浆,其搅拌方式、搅拌时间应符合现行行\n业标准《砌筑砂浆增塑剂》JG7ZT 164 的有关规定;\n4 干混砂浆及加气混凝土砌块专用砂浆宜按挫用外加剂的\n砂浆确定搅拌时间或按产品说明书采用。\n4.0.10 现场拌制的砂浆应随拌随用,拌制的砂浆应在 3h 内使\n用完毕; 当施工期间最高气温超过 30C 时,应在 2h 内使用完\n毕。预拌砂浆及蒸压加气混凝土砌块专用砂浆的使用时间应按照\n三方提供的说明书确定。\n4.0.11 砌体结构工程使用的湿拌砂浆 ,除直接使用外必须储存\n在不吸水的专用容器内,并根据气候条件采取遮阳、保温、防雨\n雪等措施,砂浆在储存过程中严禁随意加水。\n4.0.12 砌筑砂浆试块强度验收时其强度合格标准应符合下列\n规定:\n1 同一验收批砂浆试块强度平均值应大于或等于设计强度\n等级值的 1. 10 倍;\n7",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 22,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 535,
+      "unique_chars": 177,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "2 同一验收批砂浆试块抗压强度的最小一组平均值应大于\n或等于设计强度等级值的 85入 。\n注, 1 砌筑砂浆的验收批，同一类型、强度等级的砂浆试块不应少于\n3 组;同一验收批砂浆只有 1 组或 2 组试块时，每组试块抗压\n强度平均值应大于或等于设计强度等级值的 1. 10 倍;，对于建\n筑结构的安全等级为一级或设计使用年限为 50 年及以上的房\n屋，同一验收批砂浆试块的数量不得少于 3 组;\n2 ”砂浆强度应以标准养护，28d 龄期的试块抗压强度为准;\n3 ”制作砂浆试块的砂浆稠度应与配合比设计一致。\n抽检数量; 每一检验批且不超过 250m: 砌体的各类、各强\n度等级的普通砌筑砂浆，每台搅拌机应至少抽检一次。验收批的\n预拌砂浆、蒸压加气混凝土砌块专用砂浆，抽检可为 3组。\n检验方法: 在砂浆搅拌机出料口或在湿拌砂浆的储存容器出\n料口随机取样制作砂浆试块〈现场拌制的砂浆，同盘砂浆只应作\n1 组试块) ，试块标养 28d 后作强度试验。预拌砂浆中的湿拌砂\n浆稠度应在进场时取样检验。\n4.0.13 当施工中或验收时出现下列情况，可采用现场检验方法\n对砂浆或砌体强度进行实体检测 ，并判定其强度:\n1 砂浆试块缺乏代表性或试块数量不足;\n2 ”对砂浆试块的试验结果有怀疑或有争议;\n3 ”砂浆试块的试验结果，不能满足设计要求;\n4 发生工程事故，需要进一步分析事故原因。\n        12\n",
+      "clean_text": "2 同一验收批砂浆试块抗压强度的最小一组平均值应大于\n或等于设计强度等级值的 85入 。\n注, 1 砌筑砂浆的验收批,同一类型、强度等级的砂浆试块不应少于\n3 组;同一验收批砂浆只有 1 组或 2 组试块时,每组试块抗压\n强度平均值应大于或等于设计强度等级值的 1. 10 倍;,对于建\n筑结构的安全等级为一级或设计使用年限为 50 年及以上的房\n屋,同一验收批砂浆试块的数量不得少于 3 组;\n2 ”砂浆强度应以标准养护,28d 龄期的试块抗压强度为准;\n3 ”制作砂浆试块的砂浆稠度应与配合比设计一致。\n抽检数量; 每一检验批且不超过 250m: 砌体的各类、各强\n度等级的普通砌筑砂浆,每台搅拌机应至少抽检一次。验收批的\n预拌砂浆、蒸压加气混凝土砌块专用砂浆,抽检可为 3组。\n检验方法: 在砂浆搅拌机出料口或在湿拌砂浆的储存容器出\n料口随机取样制作砂浆试块〈现场拌制的砂浆,同盘砂浆只应作\n1 组试块) ,试块标养 28d 后作强度试验。预拌砂浆中的湿拌砂\n浆稠度应在进场时取样检验。\n4.0.13 当施工中或验收时出现下列情况,可采用现场检验方法\n对砂浆或砌体强度进行实体检测 ,并判定其强度:\n1 砂浆试块缺乏代表性或试块数量不足;\n2 ”对砂浆试块的试验结果有怀疑或有争议;\n3 ”砂浆试块的试验结果,不能满足设计要求;\n4 发生工程事故,需要进一步分析事故原因。\n        12",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 23,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 633,
+      "unique_chars": 204,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "S 传砌体工程\n\nS.1 一般规定\nS$.1.1 本章适用于烧结普通砖、烧结多孔砖、混凝土多孔砖、\n混凝土实心砖、蒸压灰砂砖、蒸压粉煤灰砖等砌体工程。\nS.1.2 用于清水墙、柱表面的砖，应边角整齐，色泽均匀。\ns.1.3 砌体砌筑时，混凝土多孔砖、混凝土实心砖、蒸压灰砂\n砖、营压粉煤灰砖等块体的产品龄期不应小于 28d。\ns$.1.4 有冻胀环境和条件的地区，地面以下或防潮层以下的确\n体，不应采用多和孔砖。\nS.1.5 不同品种的砖不得在同一楼层混砌。\ns$.1.6 磺筑烧结普通砖、烧结多孔砖、薰压灰砂砖、蒸压粉煤\n灰砖砌体时，砖应提前 1d一2d 适度湿润，严禁采用于砖或处于\n吸水饱和状态的砖砌筑，块体湿润程度宜符合下列规定;\n\n1 ”烧结类块体的相对含水率 60只一70%%;\n\n2 混凝土多孔砖及混凝土实心砖不需炭水湿润，但在气候\n干燥炎热的情况下，宣在砌筑前对其喷水湿润。其他非烧结类块\n体的相对含水率 40久一50斩。\n\ns.1.7 和采用铺浆法砌筑砌体，铺浆长度不得超过 750mm; 当施\n\n工期间气温超过 30C时，铺浆长度不得超过 500mm。\n\ns$.1.8 240mm 厚承重墙的每层墙的最上一皮砖，砖砌体的阶台\n\n水平面上及挑出层的外皮砖，应整砖丁砌。\n\nS.1.9 弧拱式及平拱式过深的灰缝应砌成攀形缝，拱底灰缝宽\n\n度不宜小于 5mm，拱顶灰缝宽度不应大于 15mm，拱体的纵向\n\n及横向灰缝应填实砂浆;，平拱式过深拱脚下面应伸人墙内不小于\n\n20mm; 砖砌平拱过梁底应有 1色的起拱。\n\n5.1.10 砖过染底部的模板及其支架拆除时，灰缝砂浆强度不应\n了3\n",
+      "clean_text": "S 传砌体工程\nS.1 一般规定\nS$.1.1 本章适用于烧结普通砖、烧结多孔砖、混凝土多孔砖、\n混凝土实心砖、蒸压灰砂砖、蒸压粉煤灰砖等砌体工程。\nS.1.2 用于清水墙、柱表面的砖,应边角整齐,色泽均匀。\ns.1.3 砌体砌筑时,混凝土多孔砖、混凝土实心砖、蒸压灰砂\n砖、营压粉煤灰砖等块体的产品龄期不应小于 28d。\ns$.1.4 有冻胀环境和条件的地区,地面以下或防潮层以下的确\n体,不应采用多和孔砖。\nS.1.5 不同品种的砖不得在同一楼层混砌。\ns$.1.6 磺筑烧结普通砖、烧结多孔砖、薰压灰砂砖、蒸压粉煤\n灰砖砌体时,砖应提前 1d一2d 适度湿润,严禁采用于砖或处于\n吸水饱和状态的砖砌筑,块体湿润程度宜符合下列规定;\n1 ”烧结类块体的相对含水率 60只一70%%;\n2 混凝土多孔砖及混凝土实心砖不需炭水湿润,但在气候\n干燥炎热的情况下,宣在砌筑前对其喷水湿润。其他非烧结类块\n体的相对含水率 40久一50斩。\ns.1.7 和采用铺浆法砌筑砌体,铺浆长度不得超过 750mm; 当施\n工期间气温超过 30C时,铺浆长度不得超过 500mm。\ns$.1.8 240mm 厚承重墙的每层墙的最上一皮砖,砖砌体的阶台\n水平面上及挑出层的外皮砖,应整砖丁砌。\nS.1.9 弧拱式及平拱式过深的灰缝应砌成攀形缝,拱底灰缝宽\n度不宜小于 5mm,拱顶灰缝宽度不应大于 15mm,拱体的纵向\n及横向灰缝应填实砂浆;,平拱式过深拱脚下面应伸人墙内不小于\n20mm; 砖砌平拱过梁底应有 1色的起拱。\n5.1.10 砖过染底部的模板及其支架拆除时,灰缝砂浆强度不应\n了3",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 24,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 671,
+      "unique_chars": 241,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "低于设计强度的 75%。\n5$.1.11 多和孔砖的孔洞应垂直于受压面砌筑。半盲孔多孔砖的封\n底面应朝上砌筑。\n5.1.12 竖向灰颖不应出现睹颖、透明颖和假缝。\n5.1.13 ”砖砌体施工临时间断处补彻时，必须将接楼处表面清理\n干净，洒水湿润，并填实砂浆，保持灰缝平直。\n$.1.14 严心复合墙的砌筑应符合下列规定:\n\n1 墙体砌筑时，应采取措施防止空腔内掉落砂浆和杂物;\n\n2 拉结件设置应符合设计要求，拉结件在叶墙上的搁置长\n度不应小于叶墙厚度的 2/3，并不应小于 60mm\n\n3 保温材料品种及性能应符合设计要求。保温材料的浇注\n压力不应对砌体强度、变形及外观质量产生不良影响。\n\n5$.2 主控项目\n\n5.2.1 砖和砂浆的强度等级必须符合设计要求。\n\n抽检数量; 每一生产厂家，烧结普通砖、混凝土实心砖每\n15 万块，烧结多孔砖、混凝土多孔砖、蒸压灰砂砖及蒸压粉煤\n灰砖每 10 万块各为一验收批，不足上述数量时按 1 批计;抽检\n数量为 1 组。砂浆试块的抽检数量执行本规范第 4. 0. 12 条的有\n关规定。\n\n检验方法， 查砖和砂浆试块试验报告。\n5$.2.2 砌体灰颖砂浆应密实饱满，砖墙水平灰颖的砂浆饱满度\n不得低于 80站;砖柱水平灰颖和坚向灰颖饱满度不得低于 90%%。\n\n抽检数量; 每检验批抽查不应少于 5 处。\n\n检验方法， 用百格网检查砖底面与砂浆的粘结痕迹面积，每\n处检测 3 块砖，取其平均值。\n5.2.3，”砖砌体的转角处和交接处应同时砌筑，严禁无可靠措施\n的内外墙分砌施工。在抗震设防烈度为 8 度及8 度以上地区，对\n不能同时砌筑而又必须留置的临时间断处应砌成斜梭，普通砖砌\n体斜树水平投影长度不应小于高度的 2/3，多孔砖砌体的斜楼长\n\n        14\n[\n",
+      "clean_text": "低于设计强度的 75%。\n5$.1.11 多和孔砖的孔洞应垂直于受压面砌筑。半盲孔多孔砖的封\n底面应朝上砌筑。\n5.1.12 竖向灰颖不应出现睹颖、透明颖和假缝。\n5.1.13 ”砖砌体施工临时间断处补彻时,必须将接楼处表面清理\n干净,洒水湿润,并填实砂浆,保持灰缝平直。\n$.1.14 严心复合墙的砌筑应符合下列规定:\n1 墙体砌筑时,应采取措施防止空腔内掉落砂浆和杂物;\n2 拉结件设置应符合设计要求,拉结件在叶墙上的搁置长\n度不应小于叶墙厚度的 2/3,并不应小于 60mm\n3 保温材料品种及性能应符合设计要求。保温材料的浇注\n压力不应对砌体强度、变形及外观质量产生不良影响。\n5$.2 主控项目\n5.2.1 砖和砂浆的强度等级必须符合设计要求。\n抽检数量; 每一生产厂家,烧结普通砖、混凝土实心砖每\n15 万块,烧结多孔砖、混凝土多孔砖、蒸压灰砂砖及蒸压粉煤\n灰砖每 10 万块各为一验收批,不足上述数量时按 1 批计;抽检\n数量为 1 组。砂浆试块的抽检数量执行本规范第 4. 0. 12 条的有\n关规定。\n检验方法, 查砖和砂浆试块试验报告。\n5$.2.2 砌体灰颖砂浆应密实饱满,砖墙水平灰颖的砂浆饱满度\n不得低于 80站;砖柱水平灰颖和坚向灰颖饱满度不得低于 90%%。\n抽检数量; 每检验批抽查不应少于 5 处。\n检验方法, 用百格网检查砖底面与砂浆的粘结痕迹面积,每\n处检测 3 块砖,取其平均值。\n5.2.3,”砖砌体的转角处和交接处应同时砌筑,严禁无可靠措施\n的内外墙分砌施工。在抗震设防烈度为 8 度及8 度以上地区,对\n不能同时砌筑而又必须留置的临时间断处应砌成斜梭,普通砖砌\n体斜树水平投影长度不应小于高度的 2/3,多孔砖砌体的斜楼长\n        14\n[",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 25,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 399,
+      "unique_chars": 159,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "高比不应小于 1/2。斜楼高度不得超过一步脚手架的高度。\n抽检数量: 每检验批抽查不应少于 5 处。\n检验方法: 观察检查。\n\nS$.2.4 非抗震设防及抗震设防烈度为6 度、7 度地区的临时间\n\n新处，当不能留斜权时，除转角处外，可留直树，但直杰必须做\n\n成凸权，且应加设拉结钢筋，拉结钢筋应符合下列规定\n1 每120mm 墙厚放置 1中6 拉结钢筋 〈120mm 厚墙应放\n\n置 2中6 拉结钢筋);\n\n2 间距沿墙高不应超过 500mm，且坚向间距偏差不应超\n\n过 100mm;\n\n3 埋和长度从留楼处算起每边均不应小于 500mm，对抗震\n设防烈度6度、7 度的地区 ，不应小于 1000mmy\n4 未端应有 90\"弯钩 〈(图5. 2.4)。\n区  3\nACEKK2琵\nSECZZGE\nNSQUAAAAA222 人和\nSG\n2\n图 5. 2. 4 直民处拉结钢筋示意图\n抽检数量: 每检验批抽查不应少于 5 处。\n检验方法;观察和尺量检查。\nsS.3 一般项目\n5$.3.1 砖砌体组砌方法应正确，内外搭形，上、下错颖。清水\n15\n",
+      "clean_text": "高比不应小于 1/2。斜楼高度不得超过一步脚手架的高度。\n抽检数量: 每检验批抽查不应少于 5 处。\n检验方法: 观察检查。\nS$.2.4 非抗震设防及抗震设防烈度为6 度、7 度地区的临时间\n新处,当不能留斜权时,除转角处外,可留直树,但直杰必须做\n成凸权,且应加设拉结钢筋,拉结钢筋应符合下列规定\n1 每120mm 墙厚放置 1中6 拉结钢筋 〈120mm 厚墙应放\n置 2中6 拉结钢筋);\n2 间距沿墙高不应超过 500mm,且坚向间距偏差不应超\n过 100mm;\n3 埋和长度从留楼处算起每边均不应小于 500mm,对抗震\n设防烈度6度、7 度的地区 ,不应小于 1000mmy\n4 未端应有 90\"弯钩 〈(图5. 2.4)。\n区  3\nACEKK2琵\nSECZZGE\nNSQUAAAAA222 人和\nSG\n2\n图 5. 2. 4 直民处拉结钢筋示意图\n抽检数量: 每检验批抽查不应少于 5 处。\n检验方法;观察和尺量检查。\nsS.3 一般项目\n5$.3.1 砖砌体组砌方法应正确,内外搭形,上、下错颖。清水\n15",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 26,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 385,
+      "unique_chars": 138,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "墙、窗间墙无通缝;混水墙中不得有长度大于 300mm 的通缝，\n长度 200mm一300mm 的通颖每间不超过 3 处，且不得位于同一\n面墙体上。砖柱不得采用包心砌法。\n抽检数量: 每检验批抽查不应少于5 处。\n检验方法: 观察检查。砌体组砌方法抽检每处应为 3m一5m。\ns$.3.2 砖砌体的灰颖应横平竖直，厚薄均匀，水平灰缝厚度及\n坚问灰缝宽度宜为 10mm，但不应小于 8mm，也不应大\n于 12mm。\n抽检数量: 每检验批抽查不应少于 5 处。\n检验方法: 水平灰缝厚度用尺量 10 皮砖砌体高度折算; 坚\n向灰缝宽度用尺量 2m 砌体长度折算。\nS.3.3 七砌体尺寸、位置的允许偏差及检验应符合表 5. 3. 3 的\n规定。\n表 5.3.3，”砖砌体尺寸、位置的允许偏差及检验\n册           用经纬仪和尺或用其| ”承重墙、柱全\n二辐民0\n站\n朵\n 3 | 垂直   <妇10m  10     、\n| <aom | 1 | j汪公、册积\n表面 用 2m 靠尺和机形塞\nER\n5                 拉 5m 线和尺检查   不应少于5处\n了|\n     16\n",
+      "clean_text": "墙、窗间墙无通缝;混水墙中不得有长度大于 300mm 的通缝,\n长度 200mm一300mm 的通颖每间不超过 3 处,且不得位于同一\n面墙体上。砖柱不得采用包心砌法。\n抽检数量: 每检验批抽查不应少于5 处。\n检验方法: 观察检查。砌体组砌方法抽检每处应为 3m一5m。\ns$.3.2 砖砌体的灰颖应横平竖直,厚薄均匀,水平灰缝厚度及\n坚问灰缝宽度宜为 10mm,但不应小于 8mm,也不应大\n于 12mm。\n抽检数量: 每检验批抽查不应少于 5 处。\n检验方法: 水平灰缝厚度用尺量 10 皮砖砌体高度折算; 坚\n向灰缝宽度用尺量 2m 砌体长度折算。\nS.3.3 七砌体尺寸、位置的允许偏差及检验应符合表 5. 3. 3 的\n规定。\n表 5.3.3,”砖砌体尺寸、位置的允许偏差及检验\n册           用经纬仪和尺或用其| ”承重墙、柱全\n二辐民0\n站\n朵\n 3 | 垂直   <妇10m  10     、\n| <aom | 1 | j汪公、册积\n表面 用 2m 靠尺和机形塞\nER\n5                 拉 5m 线和尺检查   不应少于5处\n了|\n     16",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 27,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 25,
+      "unique_chars": 23,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "续表 5. 3.3\n下二同四人攻-生全\n〈后塞口)\n站本\n                            17\n",
+      "clean_text": "续表 5. 3.3\n下二同四人攻-生全\n〈后塞口)\n站本\n                            17",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 28,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 635,
+      "unique_chars": 214,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "6 混凝土小型空心砌块砌体工程\n6.1 一般规定\n6. 1.1 本章适用于普通混凝土小型空心砌块和轻骨料混凝土小\n型空心砌块〈以下简称小砌块)》 等砌体工程。\n6.1.2 施工前，应按房屋设计图编绘小砌块平、立面排块图，\n施工中应按排块图施工。\n6.1.3 施工采用的小砌块的产品龄期不应小于 28d。\n6.1.4 砌搞小砌块时，应清除表面污物，剔除外观质量不合格\n的小砌块。\n6.1.5 砌筑小砌块砌体，宜选用专用小砌块砌筑砂浆。\n6.1.6 撒层室内地面以下或防潮层以下的砌体，应采用强度等\n级不低于C20 (或 Cb20) 的混凝土灌实小砌块的孔洞。\n6.1.7 砌筑普通混凝土小型空心砌块砌体，不需对小砌块浇水\n湿润，如遇天气干燥炎热，宜在砌筑前对其喷水湿润，对轻骨料\n混凝土小砌块，应提前浇水湿润，块体的相对含水率宜为40中一\n50%%。雨天及小砌块表面有浮水时，不得施工。\n6.1.8 承重墙体使用的小砌块应完整、无破损、无裂缝。\n6.1.9 小砌块墙体应孔对孔、肋对肋鲁缝搭砌。单排孔小砌块\n的挫接长度应为块体长度的 1/2; 多排孔小砌块的搭接长度可适\n当调整，但不宜小于小砌块长度的 1/3，且不应小于 90mm。墙\n体的个别部位不能满足上述要求时，应在灰颖中设置拉结钢筋或\n钢筋网片，但竖向通缝仍不得超过两皮小砌块。\n6.1. 10 小砌块应将生产时的底面朝上反砌于墙上。\n6.1. 11 小砌块墙体宜逐块坐 (铺) 浆砌筑。\n6.1.12 在散热器、厨房和卫生间等设备的卡具安装处砌筑的小\n磷块，宜在施工前用强度等级不低于 C20 (或 Cb20) 的混凝土\n    18\n",
+      "clean_text": "6 混凝土小型空心砌块砌体工程\n6.1 一般规定\n6. 1.1 本章适用于普通混凝土小型空心砌块和轻骨料混凝土小\n型空心砌块〈以下简称小砌块)》 等砌体工程。\n6.1.2 施工前,应按房屋设计图编绘小砌块平、立面排块图,\n施工中应按排块图施工。\n6.1.3 施工采用的小砌块的产品龄期不应小于 28d。\n6.1.4 砌搞小砌块时,应清除表面污物,剔除外观质量不合格\n的小砌块。\n6.1.5 砌筑小砌块砌体,宜选用专用小砌块砌筑砂浆。\n6.1.6 撒层室内地面以下或防潮层以下的砌体,应采用强度等\n级不低于C20 (或 Cb20) 的混凝土灌实小砌块的孔洞。\n6.1.7 砌筑普通混凝土小型空心砌块砌体,不需对小砌块浇水\n湿润,如遇天气干燥炎热,宜在砌筑前对其喷水湿润,对轻骨料\n混凝土小砌块,应提前浇水湿润,块体的相对含水率宜为40中一\n50%%。雨天及小砌块表面有浮水时,不得施工。\n6.1.8 承重墙体使用的小砌块应完整、无破损、无裂缝。\n6.1.9 小砌块墙体应孔对孔、肋对肋鲁缝搭砌。单排孔小砌块\n的挫接长度应为块体长度的 1/2; 多排孔小砌块的搭接长度可适\n当调整,但不宜小于小砌块长度的 1/3,且不应小于 90mm。墙\n体的个别部位不能满足上述要求时,应在灰颖中设置拉结钢筋或\n钢筋网片,但竖向通缝仍不得超过两皮小砌块。\n6.1. 10 小砌块应将生产时的底面朝上反砌于墙上。\n6.1. 11 小砌块墙体宜逐块坐 (铺) 浆砌筑。\n6.1.12 在散热器、厨房和卫生间等设备的卡具安装处砌筑的小\n磷块,宜在施工前用强度等级不低于 C20 (或 Cb20) 的混凝土\n    18",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:6. 1.1 本章适用于普通混凝土小型空心砌块和轻骨料混凝土小"
+      ]
+    },
+    {
+      "physical_page": 29,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 551,
+      "unique_chars": 191,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "将其孔洞灌实。\n6.1.13 每步架墙 (柱) 砌筑完后，应随即刊平墙体灰缝。\n6.1.14 芯柱处小砌块墙体砌筑应符合下列规定:\n\n1 每一楼层芯柱处第一皮砌块应采用开口小砌块;\n\n2 砌筑时应随砌随清除小砌块孔内的毛边，并将灰颖中挤\n出的砂浆刮净。\n6.1.1$ 世柱混凝土宜选用专用小砌块灌孔混北土。溢筑世柱混\n凝土应符合下列规定:\n\n1 每次连续浇筑的高度宜为半个楼层，但不应大于1. 8mi\n2 浇筑芯柱混凝土时，砌筑砂浆强度应大于 1MPal\n\n3 清除孔内掉沙的砂浆等杂物，并用水冲淋孔壁;\n\n4 浇筑芯柱混凝土前，应先注和人适量与芯柱混凝土成分相\n同的去石砂浆;\n\n$ 每浇筑 400mm一500mm 高度的实一次，或边洲筑边\n的实。\n6.1.16 小砌块复合夹心墙的砌筑应符合本规范第 5.1.14 条的\n规定。\n\n6.2 主控项目\n\n6.2.1 小砌块和芯柱混凝土、碘筑砂浆的强度等级必须符合设\n计要求。\n\n抽检数量: 每一生产厂家,每 1 万块小砌块为一验收批，不\n足 1 万块按一批计，抽检数量为 1 组，用于多层以上建筑的基础\n和底层的小砌块抽检数量不应少于 2 组。砂浆试块的抽检数量应\n执行本规范第 4. 0. 12 条的有关规定。\n\n检验方法: 检查小砌块和芯柱混凝土、确筑砂浆试块试验\n报告。\n6.2.2 砌体水平灰颖和竖向灰缝的砂浆饱满度，按净面积计算\n不得低于 90%% 。\n\n抽检数量: 每检验批抽查不应少于 5 处。\n\n19\n",
+      "clean_text": "将其孔洞灌实。\n6.1.13 每步架墙 (柱) 砌筑完后,应随即刊平墙体灰缝。\n6.1.14 芯柱处小砌块墙体砌筑应符合下列规定:\n1 每一楼层芯柱处第一皮砌块应采用开口小砌块;\n2 砌筑时应随砌随清除小砌块孔内的毛边,并将灰颖中挤\n出的砂浆刮净。\n6.1.1$ 世柱混凝土宜选用专用小砌块灌孔混北土。溢筑世柱混\n凝土应符合下列规定:\n1 每次连续浇筑的高度宜为半个楼层,但不应大于1. 8mi\n2 浇筑芯柱混凝土时,砌筑砂浆强度应大于 1MPal\n3 清除孔内掉沙的砂浆等杂物,并用水冲淋孔壁;\n4 浇筑芯柱混凝土前,应先注和人适量与芯柱混凝土成分相\n同的去石砂浆;\n$ 每浇筑 400mm一500mm 高度的实一次,或边洲筑边\n的实。\n6.1.16 小砌块复合夹心墙的砌筑应符合本规范第 5.1.14 条的\n规定。\n6.2 主控项目\n6.2.1 小砌块和芯柱混凝土、碘筑砂浆的强度等级必须符合设\n计要求。\n抽检数量: 每一生产厂家,每 1 万块小砌块为一验收批,不\n足 1 万块按一批计,抽检数量为 1 组,用于多层以上建筑的基础\n和底层的小砌块抽检数量不应少于 2 组。砂浆试块的抽检数量应\n执行本规范第 4. 0. 12 条的有关规定。\n检验方法: 检查小砌块和芯柱混凝土、确筑砂浆试块试验\n报告。\n6.2.2 砌体水平灰颖和竖向灰缝的砂浆饱满度,按净面积计算\n不得低于 90%% 。\n抽检数量: 每检验批抽查不应少于 5 处。\n19",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 30,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 405,
+      "unique_chars": 163,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "检验方法: 用专用百格网检测小砌块与砂浆粘结痕迹，每处\n检测 3 块小砌块，取其平均值。\n6.2.3 墙体转角处和纵横交接处应同时砌筑。痢时间断处应砌\n成斜梭，斜权水平投影长度不应小于斜栏高度。施工洞口可预留\n直楼，但在洞口砌筑和补砌时，应在直杰上下搭砌的小砌块孔洞\n内用强度等级不低于 C20 (或 Cb20) 的混凝土灌实。\n\n抽检数量: 每检验批抽查不应少于 5 处。\n\n检验方法: 观察检查。\n6.2.4 小砌块砌体的芯柱在楼盖处应贯通，不得削弱芯柱截面\n有斥寸; 芯柱混凝土不得漏灌。\n\n抽检数量,每检验批抽查不应少于 5 处。\n\n检验方法: 观察检查。\n\n6.3 一般项目\n\n6.3.1 砌体的水平灰颖厚度和竖向灰缝宽度宜为 10mm，但不\n应小于 8mm，也不应大于 12mm。\n\n抽检数量 每检验批抽查不应少于 5 处。\n\n检验方法: 水平灰缝厚度用尺量 5 皮小砌块的高度折算; 坚\n向灰缝宽度用尺量 2m 砌体长度折算。\n6.3.2 小砌块砌体太寸、位置的允许偏差应按本规范第 5. 3. 3\n条的规定执行。\n\n    20\nL\n",
+      "clean_text": "检验方法: 用专用百格网检测小砌块与砂浆粘结痕迹,每处\n检测 3 块小砌块,取其平均值。\n6.2.3 墙体转角处和纵横交接处应同时砌筑。痢时间断处应砌\n成斜梭,斜权水平投影长度不应小于斜栏高度。施工洞口可预留\n直楼,但在洞口砌筑和补砌时,应在直杰上下搭砌的小砌块孔洞\n内用强度等级不低于 C20 (或 Cb20) 的混凝土灌实。\n抽检数量: 每检验批抽查不应少于 5 处。\n检验方法: 观察检查。\n6.2.4 小砌块砌体的芯柱在楼盖处应贯通,不得削弱芯柱截面\n有斥寸; 芯柱混凝土不得漏灌。\n抽检数量,每检验批抽查不应少于 5 处。\n检验方法: 观察检查。\n6.3 一般项目\n6.3.1 砌体的水平灰颖厚度和竖向灰缝宽度宜为 10mm,但不\n应小于 8mm,也不应大于 12mm。\n抽检数量 每检验批抽查不应少于 5 处。\n检验方法: 水平灰缝厚度用尺量 5 皮小砌块的高度折算; 坚\n向灰缝宽度用尺量 2m 砌体长度折算。\n6.3.2 小砌块砌体太寸、位置的允许偏差应按本规范第 5. 3. 3\n条的规定执行。\n    20\nL",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 31,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 581,
+      "unique_chars": 187,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "7. 石砌体工程\n7.1 一般规定\n\n7.1.1 本章适用于毛石、毛料石、粗料石、细料石等砌体工程。\n7.1.2 石砌体采用的石材应质地坚实，无裂纹和无明显风化剥\n落; 用于清水墙、柱表面的石材，尚应色泽均匀;石材的放射性\n应经检验，其安全性应符合现行国家标准《建筑材料放射性核素\n限量》GB 6566 的有关规定。\n7.1.3 石材表面的泥垢、水锈等杂质，砌筑前应清除干净。\n7.1.4 砌筑毛石基础的第一皮石块应坐浆，并将大面向下; 砌\n筑料石基础的第一皮石块应用丁砌层坐浆砌筑。\n7.1.5 毛石砌体的第一皮及转角处、交接处和洞口处，应用较\n大的平毛石砌筑。每个楼层〈包括基础) 砌体的最上一皮，宜选\n用较大的毛石砌筑。\n7.1.6 毛石砌筑时，对石块间存在较大的缝险，应先向颖内填\n灌砂浆并揭实，然后再用小石块谷填，不得先填小石块后填灌砂\n浆，石块间不得出现无砂浆相互接触现象。\n7.1.7 砌贷毛石挡士墙应按分层高度砌筑，并应符合下列规定:\n\n1 每砌 3皮~4 皮为一个分层高度，每个分层高度应将顶\n层石块砌平;\n\n2 两个分层高度间分层处的错颖不得小于 80mm。\n7.1.8 料石挡士墙，当中间部分用毛石砌筑时，丁砌料石伸人\n毛石部分的长度不应小于 200mm。\n7.1.9 毛石、毛料石、粗料石、细料石砌体灰颖厚度应均匀，\n灰颖厚度应符合下列规定:\n\n1 毛石砌体外露面的灰颖厚度不宜大于 40mmi\n\n2 毛料石和粗料石的灰颖厚度不宜大于 20mm;\n\n21\n",
+      "clean_text": "7. 石砌体工程\n7.1 一般规定\n7.1.1 本章适用于毛石、毛料石、粗料石、细料石等砌体工程。\n7.1.2 石砌体采用的石材应质地坚实,无裂纹和无明显风化剥\n落; 用于清水墙、柱表面的石材,尚应色泽均匀;石材的放射性\n应经检验,其安全性应符合现行国家标准《建筑材料放射性核素\n限量》GB 6566 的有关规定。\n7.1.3 石材表面的泥垢、水锈等杂质,砌筑前应清除干净。\n7.1.4 砌筑毛石基础的第一皮石块应坐浆,并将大面向下; 砌\n筑料石基础的第一皮石块应用丁砌层坐浆砌筑。\n7.1.5 毛石砌体的第一皮及转角处、交接处和洞口处,应用较\n大的平毛石砌筑。每个楼层〈包括基础) 砌体的最上一皮,宜选\n用较大的毛石砌筑。\n7.1.6 毛石砌筑时,对石块间存在较大的缝险,应先向颖内填\n灌砂浆并揭实,然后再用小石块谷填,不得先填小石块后填灌砂\n浆,石块间不得出现无砂浆相互接触现象。\n7.1.7 砌贷毛石挡士墙应按分层高度砌筑,并应符合下列规定:\n1 每砌 3皮~4 皮为一个分层高度,每个分层高度应将顶\n层石块砌平;\n2 两个分层高度间分层处的错颖不得小于 80mm。\n7.1.8 料石挡士墙,当中间部分用毛石砌筑时,丁砌料石伸人\n毛石部分的长度不应小于 200mm。\n7.1.9 毛石、毛料石、粗料石、细料石砌体灰颖厚度应均匀,\n灰颖厚度应符合下列规定:\n1 毛石砌体外露面的灰颖厚度不宜大于 40mmi\n2 毛料石和粗料石的灰颖厚度不宜大于 20mm;\n21",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 32,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 529,
+      "unique_chars": 184,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "3 细料石的灰颖厚度不宜大于 5mm。\n7.1.10 挡士墙的泄水孔当设计无规定时，施工应符合下列\n规定:\n\n1 泄水孔应均匀设置，在每米高度上间隔 2m 左右设置一\n个泄水孔;\n\n2 泄水孔与土体间铺设长宽各为 300mm、厚 200mm 的鸭\n石或碎石作疏水层。\n\n  7.1.11 挡土墙内侧回填土必须分层夯填，分层松土厚度宜为\n300mm。墙项土面应有适当坡度使流水流向挡土墙外侧面。\n7.1.12 在毛石和实心砖的组合墙中，毛石砌体与砖砌体应同时\n砌筑，并每隔4皮一6 皮砖用2 皮一3 皮丁砖与毛石砌体拉结砌\n合; 两种砌体间的空际应填实砂浆。\n\n7.1.13 毛石墙和砖墙相接的转角处和交接处应同时砌筑。转角\n处、交接处应自纵墙 〈或横墙) 每隔4皮一6 皮砖高度引出不小\n于 120mm 与横墙 〈或纵墙) 相接。\n7.2 主控项目\n7.2.1 石材及砂浆强度等级必须符合设计要求。\n抽检数量: 同一产地的同类石材抽检不应少于 1 组。砂浆试\n块的抽检数量执行本规范第 4. 0. 12 条的有关规定。\n检验方法: 料石检查产品质量证明书，石材、砂浆检查试块\n试验报告。\n7.2.2 砌体灰颖的砂浆饱满度不应小于 80% 。\n抽检数量: 每检验批抽查不应少于 5 处。\n检验方法: 观察检查。\n7.3 一般项目\n7.3.1 石形体尺寸、位置的允许偏差及检验方法应符合表\n7. 3. 1 的规定。\n    22\n",
+      "clean_text": "3 细料石的灰颖厚度不宜大于 5mm。\n7.1.10 挡士墙的泄水孔当设计无规定时,施工应符合下列\n规定:\n1 泄水孔应均匀设置,在每米高度上间隔 2m 左右设置一\n个泄水孔;\n2 泄水孔与土体间铺设长宽各为 300mm、厚 200mm 的鸭\n石或碎石作疏水层。\n  7.1.11 挡土墙内侧回填土必须分层夯填,分层松土厚度宜为\n300mm。墙项土面应有适当坡度使流水流向挡土墙外侧面。\n7.1.12 在毛石和实心砖的组合墙中,毛石砌体与砖砌体应同时\n砌筑,并每隔4皮一6 皮砖用2 皮一3 皮丁砖与毛石砌体拉结砌\n合; 两种砌体间的空际应填实砂浆。\n7.1.13 毛石墙和砖墙相接的转角处和交接处应同时砌筑。转角\n处、交接处应自纵墙 〈或横墙) 每隔4皮一6 皮砖高度引出不小\n于 120mm 与横墙 〈或纵墙) 相接。\n7.2 主控项目\n7.2.1 石材及砂浆强度等级必须符合设计要求。\n抽检数量: 同一产地的同类石材抽检不应少于 1 组。砂浆试\n块的抽检数量执行本规范第 4. 0. 12 条的有关规定。\n检验方法: 料石检查产品质量证明书,石材、砂浆检查试块\n试验报告。\n7.2.2 砌体灰颖的砂浆饱满度不应小于 80% 。\n抽检数量: 每检验批抽查不应少于 5 处。\n检验方法: 观察检查。\n7.3 一般项目\n7.3.1 石形体尺寸、位置的允许偏差及检验方法应符合表\n7. 3. 1 的规定。\n    22",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:7. 3. 1 的规定。"
+      ]
+    },
+    {
+      "physical_page": 33,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 426,
+      "unique_chars": 126,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "表7.3.1 五砌体尺寸、位置的允许偏差及检验方法\n人允许偏差 〈mmy)\n              毛石砌体        料石砌体\n项次    项 目                     检验方法\n毛料石 | 粗料石 |细料石\n基础| 墙\n用经纬仪和\n尺检查，或用\n线位       15 | 20 1315 | 15     1\n1    轴线位置    20   5 | 20 | 315      10    0   其他测量仪器\n检查\n2   基础和渚砌体  士25|士15|士25|士15|士151士15」 士10    用水准仪和\n顶面标高                               尺检查\n一10     一10     一5| 一5\n每层          20         20         10 | 7        用经纬仪、\n，   墙面                                   吊线和尺检查\n垂直度                                  或用其他测量\n全高      30      30 | 一| 25 | 10 | 仪器检查\n清水     组料石用 2m\n墙、杜             20      10   9   靠尺和模形塞\n。 | 表面平 ，                   尺检查，其他\n”| 整度  混杰                  用两直尺垂直\n彤、柱          20     15      于灰缝拉 2m\n                     线和尺检查\n清水墙水平                                         10      。         拉 lom 线和\n灰缝平直度                              尺检查\n抽检数量; 每检验批抽查不应少于 5 处。\n7.3.2 石砌体的组砌形式应符合下列规定;\n  1 内外搭磺，上下错缝，拉结石、于砌石交错设置;\n2 毛石墙拉结石每 0. 7m: 墙面不应少于 1 块。\n检查数量: 每检验批抽查不应少于 5 处。\n检验方法,观察检查。\n23\n",
+      "clean_text": "表7.3.1 五砌体尺寸、位置的允许偏差及检验方法\n人允许偏差 〈mmy)\n              毛石砌体        料石砌体\n项次    项 目                     检验方法\n毛料石 | 粗料石 |细料石\n基础| 墙\n用经纬仪和\n尺检查,或用\n线位       15 | 20 1315 | 15     1\n1    轴线位置    20   5 | 20 | 315      10    0   其他测量仪器\n检查\n2   基础和渚砌体  士25|士15|士25|士15|士151士15」 士10    用水准仪和\n顶面标高                               尺检查\n一10     一10     一5| 一5\n每层          20         20         10 | 7        用经纬仪、\n,   墙面                                   吊线和尺检查\n垂直度                                  或用其他测量\n全高      30      30 | 一| 25 | 10 | 仪器检查\n清水     组料石用 2m\n墙、杜             20      10   9   靠尺和模形塞\n。 | 表面平 ,                   尺检查,其他\n”| 整度  混杰                  用两直尺垂直\n彤、柱          20     15      于灰缝拉 2m\n                     线和尺检查\n清水墙水平                                         10      。         拉 lom 线和\n灰缝平直度                              尺检查\n抽检数量; 每检验批抽查不应少于 5 处。\n7.3.2 石砌体的组砌形式应符合下列规定;\n  1 内外搭磺,上下错缝,拉结石、于砌石交错设置;\n2 毛石墙拉结石每 0. 7m: 墙面不应少于 1 块。\n检查数量: 每检验批抽查不应少于 5 处。\n检验方法,观察检查。\n23",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 34,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 512,
+      "unique_chars": 167,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "8 配钥砌体工程\n8.1 一般规定\n8.1.1 配筋砌体工程除应满足本章要求和规定外，尚应符合本\n规范第 5 章及第 6 章的要求和规定。\n8.1.2 施工配筋小砌块砌体剪力墙，应采用专用的小砌块砌筑\n砂浆砌筑，专用小砌块灌孔混凝土浇筑芯柱。\n8.1.3 设置在灰颖内的钢筋，应居中置于灰颖内，水平灰缝厚\n度应大于钢钥直径 4mm 以上。\n8.2 主控项目\n8.2.1 钢筋的品种、规格、数量和设置部位应符合设计要求。\n检验方法;检查钢筋的合格证书、钢筋性能复试试验报告、\n隐蔽工程记录。\n8.2.2， 构造柱、芯柱、组合砌体构件、配筋砌体剪力墙构件的\n混凝土及砂浆的强度等级应符合设计要求。\n\n抽检数量: 每检验批砌体，试块不应少于 1 组，验收批砌体\n试块不得少于 3 组。\n\n检验方法: 检查混凝土和砂浆试块试验报告。\n8. 2.3 ”构造柱与墙体的连接应符合下列规定:\n\n1 墙体应砌成马牙楼，马牙楼凹凸尺寸不宜小于 60mm，\n高度不应超过 300mm，马牙楼应先退后进，对称砌筑;马牙楼\n尺寸偏差每一构造柱不应超过 2 处;\n\n2 预留拉结钢筋的规格、尺寸、数量及位置应正确，拉结\n钢筋应沿墙高每隔 500mm 设 2 中 6，伸和人墙内不宜小于 600mm，\n钢筋的坚向移位不应超过 100mm，且坚向移位每一构造柱不得\n超过 2 处;\n\n24\n",
+      "clean_text": "8 配钥砌体工程\n8.1 一般规定\n8.1.1 配筋砌体工程除应满足本章要求和规定外,尚应符合本\n规范第 5 章及第 6 章的要求和规定。\n8.1.2 施工配筋小砌块砌体剪力墙,应采用专用的小砌块砌筑\n砂浆砌筑,专用小砌块灌孔混凝土浇筑芯柱。\n8.1.3 设置在灰颖内的钢筋,应居中置于灰颖内,水平灰缝厚\n度应大于钢钥直径 4mm 以上。\n8.2 主控项目\n8.2.1 钢筋的品种、规格、数量和设置部位应符合设计要求。\n检验方法;检查钢筋的合格证书、钢筋性能复试试验报告、\n隐蔽工程记录。\n8.2.2, 构造柱、芯柱、组合砌体构件、配筋砌体剪力墙构件的\n混凝土及砂浆的强度等级应符合设计要求。\n抽检数量: 每检验批砌体,试块不应少于 1 组,验收批砌体\n试块不得少于 3 组。\n检验方法: 检查混凝土和砂浆试块试验报告。\n8. 2.3 ”构造柱与墙体的连接应符合下列规定:\n1 墙体应砌成马牙楼,马牙楼凹凸尺寸不宜小于 60mm,\n高度不应超过 300mm,马牙楼应先退后进,对称砌筑;马牙楼\n尺寸偏差每一构造柱不应超过 2 处;\n2 预留拉结钢筋的规格、尺寸、数量及位置应正确,拉结\n钢筋应沿墙高每隔 500mm 设 2 中 6,伸和人墙内不宜小于 600mm,\n钢筋的坚向移位不应超过 100mm,且坚向移位每一构造柱不得\n超过 2 处;\n24",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:8. 2.3 ”构造柱与墙体的连接应符合下列规定:"
+      ]
+    },
+    {
+      "physical_page": 35,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 410,
+      "unique_chars": 146,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "3 施工中不得任意弯折拉结钢筋。\n抽检数量: 每检验批抽查不应少于5 处。\n检验方法: 观察检查和尺量检查。\n8.2.4 配筋砌体中受力钢筋的连接方式及锚固长度、搭接长度\n应符合设计要求。\n检查数量: 每检验批抽查不应少于5 处。\n   检验方法: 观察检查。\n8.3 一般项目\n8.3.1 构造柱一般尺寸允许偏差及检验方法应符合表 8. 3. 1 的\n规定。\n表8.3.1 构造柱一般尺寸允许偏差及检验方法\n          用经纬仪和尺检查或用其他测量\nat          用经纬仪和尺检查或用其他测量\n日本二生国本\n3 | 亚直度|  用经续仪、吊线和尺检查或用其\n 他测量仪器检查\n抽检数量: 每检验批抽查不应少于 5 处。\n8.3.2 设置在砌体灰颖中钢筋的防腐保护应符合本规范第\n3. 0. 16 条的规定，且钢筋防护层完好，不应有肉眼可见裂纹、\n剥落和扩痕等缺陷。\n抽检数量: 每检验批抽查不应少于 5 处。\n检验方法: 观察检查。\n8.3.3 网状配筋砖砌体中，钢筋网规格及放置间距应符合设计\n规定。每一构件钢筋网沿砌体高度位置超过设计规定一皮砖厚不\n25\n",
+      "clean_text": "3 施工中不得任意弯折拉结钢筋。\n抽检数量: 每检验批抽查不应少于5 处。\n检验方法: 观察检查和尺量检查。\n8.2.4 配筋砌体中受力钢筋的连接方式及锚固长度、搭接长度\n应符合设计要求。\n检查数量: 每检验批抽查不应少于5 处。\n   检验方法: 观察检查。\n8.3 一般项目\n8.3.1 构造柱一般尺寸允许偏差及检验方法应符合表 8. 3. 1 的\n规定。\n表8.3.1 构造柱一般尺寸允许偏差及检验方法\n          用经纬仪和尺检查或用其他测量\nat          用经纬仪和尺检查或用其他测量\n日本二生国本\n3 | 亚直度|  用经续仪、吊线和尺检查或用其\n 他测量仪器检查\n抽检数量: 每检验批抽查不应少于 5 处。\n8.3.2 设置在砌体灰颖中钢筋的防腐保护应符合本规范第\n3. 0. 16 条的规定,且钢筋防护层完好,不应有肉眼可见裂纹、\n剥落和扩痕等缺陷。\n抽检数量: 每检验批抽查不应少于 5 处。\n检验方法: 观察检查。\n8.3.3 网状配筋砖砌体中,钢筋网规格及放置间距应符合设计\n规定。每一构件钢筋网沿砌体高度位置超过设计规定一皮砖厚不\n25",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:3. 0. 16 条的规定,且钢筋防护层完好,不应有肉眼可见裂纹、"
+      ]
+    },
+    {
+      "physical_page": 36,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 291,
+      "unique_chars": 130,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "得多于一处。\n抽检数量: 每检验批抽查不应少于 5 处。\n检验方法: 通过钢筋网成品检查钢筋规格，钢筋网放置间距\n采用局部日颖观察 ，或用探针刺人灰缝内检查，或用钢筋位置测\n定仪测定。\n8.3.4 钢筋安装位置的允许偏差及检验方法应符合表 8. 3.4 的\n规定。\n表 8.3.4 钢筋安装位置的允许偏差和检验方法\n国中ET\n检查钢筋网成品，钢筋网放置位置\n_     网状配筋砌体 | 十10 | 局部吻缝观察，或用探针刺入灰颖内\n受刀鲍               检查，或用钢筋位置测定仪测定\n保护层厚度\n配筋小砚块开休  浇筑灌孔混凝土前观察与尺量检查\n配筋小砌块彻体墙四\n士1            连终三档，    又\n      条中水平钢入问中      0 “| 。钢尺量连续三档，取最大值\n抽检数量: 每检验批抽查不应少于 5 处。\n      26\n",
+      "clean_text": "得多于一处。\n抽检数量: 每检验批抽查不应少于 5 处。\n检验方法: 通过钢筋网成品检查钢筋规格,钢筋网放置间距\n采用局部日颖观察 ,或用探针刺人灰缝内检查,或用钢筋位置测\n定仪测定。\n8.3.4 钢筋安装位置的允许偏差及检验方法应符合表 8. 3.4 的\n规定。\n表 8.3.4 钢筋安装位置的允许偏差和检验方法\n国中ET\n检查钢筋网成品,钢筋网放置位置\n_     网状配筋砌体 | 十10 | 局部吻缝观察,或用探针刺入灰颖内\n受刀鲍               检查,或用钢筋位置测定仪测定\n保护层厚度\n配筋小砚块开休  浇筑灌孔混凝土前观察与尺量检查\n配筋小砌块彻体墙四\n士1            连终三档,    又\n      条中水平钢入问中      0 “| 。钢尺量连续三档,取最大值\n抽检数量: 每检验批抽查不应少于 5 处。\n      26",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 37,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 599,
+      "unique_chars": 164,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "9 填充墙砌体工程\n9.1 一般规定\n\n9.1.1 本章适用于烧结空心砖、蒸压加气混凝土砌块、轻骨料\n混凝土小型空心砌块等填充墙砌体工程。\n9%.1.2 砌筑填充墙时，轻骨料混凝土小型空心砌块和薰压加气\n混凝土砌块的产品龄期不应小于 28d4，蒸压加气混凝土砌块的含\n水率宜小于 30%% 。\n9.1.3 烧纺空心砖、蒸压加气混凝土砌块、轻骨料混凝土小型\n空心砌块等的运输、装卸过程中，严禁抛括和倾倒，进场后应按\n品种、规格堆放整齐，堆置高度不宜超过 2m。营压加气混凝土\n砌块在运输及堆放中应防止两淋。\n9.1.4 吸水率较小的轻骨料混凝土小型空心砌块及采用薄灰砌\n和贷法施工的蒸压加气混凝土砌块，砌筑前不应对其浇 〈喷) 水湿\n润; 在气候干燥炎热的情况下，对吸水率较小的轻骨料混凝土小\n型空心砌块宜在砌筑前暑水湿润。\n9.1.5 和采用普通砌筑砂浆砌筑填充墙时，人烧结空心砖、吸水率\n较大的轻骨料混凝土小型空心砌块应提前 1d一2d 崇 〈喷) 水湿\n润。花压加气混凝土砌块采用营压加气混凝土砌块砌筑砂浆或普\n通砌筑砂浆砌筑时，应在砌筑当天对砌块砌筑面喷水湿润。块体\n湿润程度宜符合下列规定，\n\n1 烧结空心砖的相对含水率 60中一70%%;\n\n2 上吸水率较大的轻骨料混凝土小型空心砌块、蒸压加气混\n凝土砌块的相对含水率 40中一50闻。\n9.1.6 在厨房、了卫生间、浴室等处采用轻骨料混凝土小型空心\n砌块、蒸压加气混凝土砌块砌筑墙体时，堵底部宜现淡混凝土坎\n台，  其高度宜为 150mm 。\n\n27\n",
+      "clean_text": "9 填充墙砌体工程\n9.1 一般规定\n9.1.1 本章适用于烧结空心砖、蒸压加气混凝土砌块、轻骨料\n混凝土小型空心砌块等填充墙砌体工程。\n9%.1.2 砌筑填充墙时,轻骨料混凝土小型空心砌块和薰压加气\n混凝土砌块的产品龄期不应小于 28d4,蒸压加气混凝土砌块的含\n水率宜小于 30%% 。\n9.1.3 烧纺空心砖、蒸压加气混凝土砌块、轻骨料混凝土小型\n空心砌块等的运输、装卸过程中,严禁抛括和倾倒,进场后应按\n品种、规格堆放整齐,堆置高度不宜超过 2m。营压加气混凝土\n砌块在运输及堆放中应防止两淋。\n9.1.4 吸水率较小的轻骨料混凝土小型空心砌块及采用薄灰砌\n和贷法施工的蒸压加气混凝土砌块,砌筑前不应对其浇 〈喷) 水湿\n润; 在气候干燥炎热的情况下,对吸水率较小的轻骨料混凝土小\n型空心砌块宜在砌筑前暑水湿润。\n9.1.5 和采用普通砌筑砂浆砌筑填充墙时,人烧结空心砖、吸水率\n较大的轻骨料混凝土小型空心砌块应提前 1d一2d 崇 〈喷) 水湿\n润。花压加气混凝土砌块采用营压加气混凝土砌块砌筑砂浆或普\n通砌筑砂浆砌筑时,应在砌筑当天对砌块砌筑面喷水湿润。块体\n湿润程度宜符合下列规定,\n1 烧结空心砖的相对含水率 60中一70%%;\n2 上吸水率较大的轻骨料混凝土小型空心砌块、蒸压加气混\n凝土砌块的相对含水率 40中一50闻。\n9.1.6 在厨房、了卫生间、浴室等处采用轻骨料混凝土小型空心\n砌块、蒸压加气混凝土砌块砌筑墙体时,堵底部宜现淡混凝土坎\n台,  其高度宜为 150mm 。\n27",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 38,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 668,
+      "unique_chars": 235,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "9.1.7 填充墙拉结筋处的下皮小砌块宜采用半育孔小砌块或用\n混凝土灌实孔洞的小砌块;》薄灰砌筑法施工的蒸压加气混凝土砌\n块砌体，拉结筋应放置在砌块上表面设置的沟槽内。\n9.1.8 薰压加气混凝土砌块、轻骨料混凝土小型空心砌块不应\n与其他块体混砌，不同强度等级的同类块体也不得混砌。\n注: 窗台处和因安装门窗需要,: 在门窗洞口处两侧填充墙上、中、下\n部可采用其他块体局部内砌; 对与框架柱、梁不脱开方法的填充\n墙，填塞填充墙顶部与梁之间缝孙可采用其他块体。\n9.1.9 填充墙砌体砌筑，应待承重主体结构检验批验收合格后\n进行。填充墙与承重主体结构间的空〈缝) 际部位施工，应在填\n充墙砌筑 14d 后进行。\n9.2 主控项目\n9%.2.1 烧结空心砖、小砌块和磺筑砂浆的强度等级应符合设计\n要求。\n抽检数量;烧结空心砖每 10 万块为一验收批，小砌块每 !\n万块为一验收批，不足上述数量时按一批计，抽检数量为 1组。\n砂浆试块的抽检数量执行本规范第 4. 0. 12 条的有关规定。\n检验方法: 查砖、小砌块进场复验报告和砂浆试块坛验，\n报告。\n9.2.2 填充墙砌体应与主体结构可靠连接，其连接构造应符合\n设计要求，未经设计同意，不得随意改变连接构造方法。每一填\n充墙与柱的拉结筋的位置超过一皮块体高度的数量不得多于\n一处。\n抽检数量: 每检验批抽查不应少于5 处。\n检验方法: 观察检查。\n9.2.3 填充墙与承重墙、柱、深的连接钢筋，当采用化学植钥\n  的连接方式时，应进行实体检测 。锚固钢筋拉拔试验的轴辐受拉\n”，非破坏承载力检验值应为 6.0kN。抽检钢筋在检验值作用下应\n    基材无裂颖、钢筋无滑移宏观裂损现象，持荷 2min 期间荷载值\n         28\n",
+      "clean_text": "9.1.7 填充墙拉结筋处的下皮小砌块宜采用半育孔小砌块或用\n混凝土灌实孔洞的小砌块;》薄灰砌筑法施工的蒸压加气混凝土砌\n块砌体,拉结筋应放置在砌块上表面设置的沟槽内。\n9.1.8 薰压加气混凝土砌块、轻骨料混凝土小型空心砌块不应\n与其他块体混砌,不同强度等级的同类块体也不得混砌。\n注: 窗台处和因安装门窗需要,: 在门窗洞口处两侧填充墙上、中、下\n部可采用其他块体局部内砌; 对与框架柱、梁不脱开方法的填充\n墙,填塞填充墙顶部与梁之间缝孙可采用其他块体。\n9.1.9 填充墙砌体砌筑,应待承重主体结构检验批验收合格后\n进行。填充墙与承重主体结构间的空〈缝) 际部位施工,应在填\n充墙砌筑 14d 后进行。\n9.2 主控项目\n9%.2.1 烧结空心砖、小砌块和磺筑砂浆的强度等级应符合设计\n要求。\n抽检数量;烧结空心砖每 10 万块为一验收批,小砌块每 !\n万块为一验收批,不足上述数量时按一批计,抽检数量为 1组。\n砂浆试块的抽检数量执行本规范第 4. 0. 12 条的有关规定。\n检验方法: 查砖、小砌块进场复验报告和砂浆试块坛验,\n报告。\n9.2.2 填充墙砌体应与主体结构可靠连接,其连接构造应符合\n设计要求,未经设计同意,不得随意改变连接构造方法。每一填\n充墙与柱的拉结筋的位置超过一皮块体高度的数量不得多于\n一处。\n抽检数量: 每检验批抽查不应少于5 处。\n检验方法: 观察检查。\n9.2.3 填充墙与承重墙、柱、深的连接钢筋,当采用化学植钥\n  的连接方式时,应进行实体检测 。锚固钢筋拉拔试验的轴辐受拉\n”,非破坏承载力检验值应为 6.0kN。抽检钢筋在检验值作用下应\n    基材无裂颖、钢筋无滑移宏观裂损现象,持荷 2min 期间荷载值\n         28",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 39,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 259,
+      "unique_chars": 103,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "降低不大于 5欠 。检验批验收可按本规范表 B. 0. 1 通过正常检验\n一次、二次抽样判定。填充墙砌体植筋锚固力检测记录可按本规\n范表 C.0. ] 填写。\n抽检数量: 按表 9. 2. 3 确定。\n检验方法: 原位试验检查。\n表 9.2.3 检验批抽检锚固钢筋样本最小容量\n本碟划国站本2\n    9.3 一般项目\n9.3.1 填充墙砌体斥寸、位置的允许偏差及检验方法应符合表\n9.3. 1 的规定。\n表9.3.1 填充墙砌体尺寸、位置的允许偏差及检验方法\n中国RE\n(mmy)\nET\n抽检数量: 每检验批抽查不应少于5处。\n9.3.2 填充墙砌体的砂浆饱满度及检验方法应符合表 9. 3. 2 的\n规定。\n29\n",
+      "clean_text": "降低不大于 5欠 。检验批验收可按本规范表 B. 0. 1 通过正常检验\n一次、二次抽样判定。填充墙砌体植筋锚固力检测记录可按本规\n范表 C.0. ] 填写。\n抽检数量: 按表 9. 2. 3 确定。\n检验方法: 原位试验检查。\n表 9.2.3 检验批抽检锚固钢筋样本最小容量\n本碟划国站本2\n    9.3 一般项目\n9.3.1 填充墙砌体斥寸、位置的允许偏差及检验方法应符合表\n9.3. 1 的规定。\n表9.3.1 填充墙砌体尺寸、位置的允许偏差及检验方法\n中国RE\n(mmy)\nET\n抽检数量: 每检验批抽查不应少于5处。\n9.3.2 填充墙砌体的砂浆饱满度及检验方法应符合表 9. 3. 2 的\n规定。\n29",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 40,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 563,
+      "unique_chars": 154,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "表 %.3.2 填充墙砌体的砂浆饱满度及检验方法\n王直 | 个得有透明锯、| ”采用百格网检查块体底面\n         路姻、假怠 或侧面砂浆的粘结彰迹面积\n燕压加气混凝土砌块、| 水平|  >>80%\n\n轻肯料混凝土小型宣心\n\n抽检数量: 每检验批抽查不应少于 5 处。\n9.3.3 填充墙留置的拉结钢筋或网片的位置应与块体皮数相符\n合。拉结钢筋或网片应置于灰颖中，埋置长度应符合设计要求，\n竖问位置偏差不应超过一皮高度。\n\n抽检数量: 每检验批抽查不应少于 5 处。\n\n检验方法: 观察和用斥量检查。\n9.3.4 砌和贷填充载时应错缝搭砌，蒸压加气混凝土砌块搭砌长\n度不应小于砌块长度的 1/3: 轻骨料混凝土小型空心砌块搭砌长\n度不应小于 90mm;，坚向通颖不应大于 2 皮。\n\n抽检数量: 每检验批抽查不应少于 5 处。\n\n检验方法: 观察检查。\n9.3.5 填充墙的水平灰缝厚度和坚回灰缝宽度应正确，烧结空\n心砖、轻骨料混凝土小型空心砌块砌体的灰缝应为 8mm一\n12mmj; 蒸压加气混凝土砌块砌体当采用水泥砂浆、水泥混合砂\n浆或蒸压加气混凝土砌块砌筑砂浆时，水平灰颖厚度和竖回灰缝\n宽度不应超过 15mm;， 当蒸压加气混北土砌块砌体采用蒸压加和气\n混北土砌块粘结砂浆时，水平灰颖厚度和竖问灰颖宽度宜为\n3mm一4mm。\n\n抽检数量: 每检验批抽查不应少于 5 处。\n\n检验方法: 水平灰缝厚度用尺量 5 皮小砌块的高度折算; 坚\n向灰缝宽度用尺量 2m 砌体长度折算。\n30\n",
+      "clean_text": "表 %.3.2 填充墙砌体的砂浆饱满度及检验方法\n王直 | 个得有透明锯、| ”采用百格网检查块体底面\n         路姻、假怠 或侧面砂浆的粘结彰迹面积\n燕压加气混凝土砌块、| 水平|  >>80%\n轻肯料混凝土小型宣心\n抽检数量: 每检验批抽查不应少于 5 处。\n9.3.3 填充墙留置的拉结钢筋或网片的位置应与块体皮数相符\n合。拉结钢筋或网片应置于灰颖中,埋置长度应符合设计要求,\n竖问位置偏差不应超过一皮高度。\n抽检数量: 每检验批抽查不应少于 5 处。\n检验方法: 观察和用斥量检查。\n9.3.4 砌和贷填充载时应错缝搭砌,蒸压加气混凝土砌块搭砌长\n度不应小于砌块长度的 1/3: 轻骨料混凝土小型空心砌块搭砌长\n度不应小于 90mm;,坚向通颖不应大于 2 皮。\n抽检数量: 每检验批抽查不应少于 5 处。\n检验方法: 观察检查。\n9.3.5 填充墙的水平灰缝厚度和坚回灰缝宽度应正确,烧结空\n心砖、轻骨料混凝土小型空心砌块砌体的灰缝应为 8mm一\n12mmj; 蒸压加气混凝土砌块砌体当采用水泥砂浆、水泥混合砂\n浆或蒸压加气混凝土砌块砌筑砂浆时,水平灰颖厚度和竖回灰缝\n宽度不应超过 15mm;, 当蒸压加气混北土砌块砌体采用蒸压加和气\n混北土砌块粘结砂浆时,水平灰颖厚度和竖问灰颖宽度宜为\n3mm一4mm。\n抽检数量: 每检验批抽查不应少于 5 处。\n检验方法: 水平灰缝厚度用尺量 5 皮小砌块的高度折算; 坚\n向灰缝宽度用尺量 2m 砌体长度折算。\n30",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 41,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 519,
+      "unique_chars": 197,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "10 冬期施工\n\n10.0.1 当室外日平均气温连续 5d 稳定低于 5C时，砌体工程\n应采取冬期施工措施。\n\n注: 1 气温根据当地气象资料确定;\n\n2 冬期施工期限以外，当日最低气温低于 OC时，也应按本章的\n规定执行。\n\n10.0.2 冬期施工的砌体工程质量验收除应符合本章要求外，尚\n应符合现行行业标准《建筑工程冬期施工规程》JGJ/T 104 的有\n关规定。\n10.0.3 砌体工程冬期施工应有完整的冬期施工方案。\n10.0.4 冬期施工所用材料应符合下列规定;\n\n1 石灰襄、电石襄等应防止受冻，如遭冻结，应经融化后\n使用;\n\n2 拌制砂浆用砂，不得含有冰块和大于 10mm 的冻结块;\n\n3 砌体用块体不得遭水浸冻。\n10.0.$ 冬期施工砂浆试块的留置，除应按常温规定要求外，尚\n应增加 1 组与砌体同条件养护的试块，用于检验转人常温 28d 的\n强度。如有特殊需要，可另外增加相应龄期的同条件养护的\n试块。\n10.0.6 地基土有冻胀性时，应在未冻的地基上砌筑，并应防止\n在施工期间和回填土前地基受冻。\n10.0.7 冬期施工中砖、小砌块谋 〈喷) 水湿润应符合下列\n\n1 烧结普通苇、烧结多孔砖、蒸压灰砂砖、蒸压粉煤灰砖、\n烧结空心砖、吸水率较大的轻骨料混凝土小型空心砌块在气温高\n于0C条件下砌筑时，应浇水湿润;在气温低于、等于 0名条件\n\n3\n",
+      "clean_text": "10 冬期施工\n10.0.1 当室外日平均气温连续 5d 稳定低于 5C时,砌体工程\n应采取冬期施工措施。\n注: 1 气温根据当地气象资料确定;\n2 冬期施工期限以外,当日最低气温低于 OC时,也应按本章的\n规定执行。\n10.0.2 冬期施工的砌体工程质量验收除应符合本章要求外,尚\n应符合现行行业标准《建筑工程冬期施工规程》JGJ/T 104 的有\n关规定。\n10.0.3 砌体工程冬期施工应有完整的冬期施工方案。\n10.0.4 冬期施工所用材料应符合下列规定;\n1 石灰襄、电石襄等应防止受冻,如遭冻结,应经融化后\n使用;\n2 拌制砂浆用砂,不得含有冰块和大于 10mm 的冻结块;\n3 砌体用块体不得遭水浸冻。\n10.0.$ 冬期施工砂浆试块的留置,除应按常温规定要求外,尚\n应增加 1 组与砌体同条件养护的试块,用于检验转人常温 28d 的\n强度。如有特殊需要,可另外增加相应龄期的同条件养护的\n试块。\n10.0.6 地基土有冻胀性时,应在未冻的地基上砌筑,并应防止\n在施工期间和回填土前地基受冻。\n10.0.7 冬期施工中砖、小砌块谋 〈喷) 水湿润应符合下列\n1 烧结普通苇、烧结多孔砖、蒸压灰砂砖、蒸压粉煤灰砖、\n烧结空心砖、吸水率较大的轻骨料混凝土小型空心砌块在气温高\n于0C条件下砌筑时,应浇水湿润;在气温低于、等于 0名条件\n3",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 42,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 416,
+      "unique_chars": 145,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "下砌筑时，可不沽水，但必须增大砂浆稠度;\n\n2 普通混凝土小型空心形块、混凝土多孔砖、混凝土实心\n砖及采用薄灰砌筑法的蒸压加气混北土砌块施工时，不应对其淡\n(喷) 水湿润;\n\n3 抗震设防烈度为 9 度的建筑物，当烧结普通砖、烧结多\n孔砖、蒸压粉煤灰砖、烧结空心砖无法涛水湿润时，如无特殊措\n施，不得砌筑。\n\n10. 0.8 拌合砂浆时水的温度不得超过 80 ，砂的温度不得超\n过40C 。\n10. 0.9 采用砂浆挫外加剂法、暖棚法施工时，砂浆使用温度不\n应低于 5C 。\n10. 0. 10 ”采用暖棚法施工，块体在砌筑时的温度不应低于 55C ，\n距离所砌的结构底面 0. 5m 处的棚内温度也不应低于 5 。\n10.0.11 在暖棚内的砌体养护时间，应根据暖棚内温度，按表\n10.0. 11 确定。\n表 10.0.11 有暖栅法砌体的养护时间\n\n10. 0. 12 ”采用外加剂法配制的砌筑砂浆，当设计无要求，且最\n低气温等于或低于一15C时，砂浆强度等级应较常温施工提高\n一级。\n10.0.13 配筋砌体不得采用挫氯盐的砂浆施工。\n\n     32\n",
+      "clean_text": "下砌筑时,可不沽水,但必须增大砂浆稠度;\n2 普通混凝土小型空心形块、混凝土多孔砖、混凝土实心\n砖及采用薄灰砌筑法的蒸压加气混北土砌块施工时,不应对其淡\n(喷) 水湿润;\n3 抗震设防烈度为 9 度的建筑物,当烧结普通砖、烧结多\n孔砖、蒸压粉煤灰砖、烧结空心砖无法涛水湿润时,如无特殊措\n施,不得砌筑。\n10. 0.8 拌合砂浆时水的温度不得超过 80 ,砂的温度不得超\n过40C 。\n10. 0.9 采用砂浆挫外加剂法、暖棚法施工时,砂浆使用温度不\n应低于 5C 。\n10. 0. 10 ”采用暖棚法施工,块体在砌筑时的温度不应低于 55C ,\n距离所砌的结构底面 0. 5m 处的棚内温度也不应低于 5 。\n10.0.11 在暖棚内的砌体养护时间,应根据暖棚内温度,按表\n10.0. 11 确定。\n表 10.0.11 有暖栅法砌体的养护时间\n10. 0. 12 ”采用外加剂法配制的砌筑砂浆,当设计无要求,且最\n低气温等于或低于一15C时,砂浆强度等级应较常温施工提高\n一级。\n10.0.13 配筋砌体不得采用挫氯盐的砂浆施工。\n     32",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:10. 0.8 拌合砂浆时水的温度不得超过 80 ,砂的温度不得超",
+        "spaced_clause_number:10. 0.9 采用砂浆挫外加剂法、暖棚法施工时,砂浆使用温度不",
+        "spaced_clause_number:10. 0. 10 ”采用暖棚法施工,块体在砌筑时的温度不应低于 55C ,",
+        "spaced_clause_number:10. 0. 12 ”采用外加剂法配制的砌筑砂浆,当设计无要求,且最"
+      ]
+    },
+    {
+      "physical_page": 43,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 430,
+      "unique_chars": 179,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "11 子分部工程验收\n\n11.0.1 磺体工程验收前，应提供下列文件和记录:\n\n1 设计变更文件;\n\n2 施工执行的技术标准;\n\n3 原材料出三合格证书、产品性能检测报告和进场复验\n报告;\n\n4 混凝土及砂浆配合比通知单;\n\ns$ 混凝土及砂浆试件抗压强度试验报告单;\n\n6 砌体工程施工记录\n\n7 隐蔽工程验收记录;\n\n8 分项工程检验批的主控项目、一般项目验收记录;\n\n9 填充墙砌体植筋锚固力检测记录;\n\n10 重大技术问题的处理方案和验收记录;\n\n11 其他必要的文件和记录。\n11.0.2 砌体子分部工程验收时，应对砌体工程的观感质量作出\n11.0.3 当砌体工程质量不符合要求时，应按现行国家标准《建\n筑工程施工质量验收统一标准》GB 50300 有关规定执行。\n11.0.4 有裂缝的砌体应按下列情况进行验收;\n\n1 对不影响结构安全性的砌体裂妖，应予以验收，对明显\n影响使用功能和观感质量的裂颖，应进行处理;\n\n2 对有可能影响结构安全性的砌体裂颖，应由有资质的检\n\n|       测单位检测鉴定，需返修或加固处理的，待返修或加固处理满足\n使用要求后进行二次验收。\n，                                            了3\n",
+      "clean_text": "11 子分部工程验收\n11.0.1 磺体工程验收前,应提供下列文件和记录:\n1 设计变更文件;\n2 施工执行的技术标准;\n3 原材料出三合格证书、产品性能检测报告和进场复验\n报告;\n4 混凝土及砂浆配合比通知单;\ns$ 混凝土及砂浆试件抗压强度试验报告单;\n6 砌体工程施工记录\n7 隐蔽工程验收记录;\n8 分项工程检验批的主控项目、一般项目验收记录;\n9 填充墙砌体植筋锚固力检测记录;\n10 重大技术问题的处理方案和验收记录;\n11 其他必要的文件和记录。\n11.0.2 砌体子分部工程验收时,应对砌体工程的观感质量作出\n11.0.3 当砌体工程质量不符合要求时,应按现行国家标准《建\n筑工程施工质量验收统一标准》GB 50300 有关规定执行。\n11.0.4 有裂缝的砌体应按下列情况进行验收;\n1 对不影响结构安全性的砌体裂妖,应予以验收,对明显\n影响使用功能和观感质量的裂颖,应进行处理;\n2 对有可能影响结构安全性的砌体裂颖,应由有资质的检\n|       测单位检测鉴定,需返修或加固处理的,待返修或加固处理满足\n使用要求后进行二次验收。\n,                                            了3",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 44,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 273,
+      "unique_chars": 103,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "附录 A 磺体工程检验批质量验收记录\nA.0.1 为统一砌体结构工程检验批质量验收记录用表，特列出\n表 A. 0. 1-1一表 A.0.1-5，以供质量验收采用。\nA.0.2 对配筋砌体工程检验批质量验收记录，除应采用表\nA.0.1-4外，尚应配合采用表 A. 0. 1-1 或表 A. 0. 1-2。\nA.0.3 对表 A. 0. 1-1一表 A.0. 1-5 中有数值要求的项目，应填\n   写检测数据。\n表 A.0. 1-1 砖砌体工程检验批质量验收记录\nET\n施工执行标准\nes\n1 as    施工单位  监理(建设)\n质量验收规范的规定      检查评定记录 | 单位验收记录\nET\nEC E国天天汪\n目\n5. 直楼拉结钢筋  _\n> |\n6. 砂浆饱满度\ntb |\n34\n",
+      "clean_text": "附录 A 磺体工程检验批质量验收记录\nA.0.1 为统一砌体结构工程检验批质量验收记录用表,特列出\n表 A. 0. 1-1一表 A.0.1-5,以供质量验收采用。\nA.0.2 对配筋砌体工程检验批质量验收记录,除应采用表\nA.0.1-4外,尚应配合采用表 A. 0. 1-1 或表 A. 0. 1-2。\nA.0.3 对表 A. 0. 1-1一表 A.0. 1-5 中有数值要求的项目,应填\n   写检测数据。\n表 A.0. 1-1 砖砌体工程检验批质量验收记录\nET\n施工执行标准\nes\n1 as    施工单位  监理(建设)\n质量验收规范的规定      检查评定记录 | 单位验收记录\nET\nEC E国天天汪\n目\n5. 直楼拉结钢筋  _\n> |\n6. 砂浆饱满度\ntb |\n34",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 45,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 315,
+      "unique_chars": 102,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "续表 A.0.1-1\n       施工单位  监理(建设)\n1 轴线位移 | <lom | | | | |\n2. 生直度(每层) | <smm | | | | | | |\n组)法 | 53]条 |\n二 水平大厚度 | 5 3.2条 | | | | | | | | | |\n5 坚向灰色宽度 | 5.3.2条 | | | | | | | | | |\n。 es]\n和          sa\n自\n|\n|\nan人 | <zomm || | |\n10. 水平灰弹平 | Srmm(清水 | | | | | | | | |\n直度   slommc混水) | | | | | | | |\n这| co |\n走颖          和\n项目专业质量检查员: ”项目专业质量(技术)负责人，\n施工单位检查\n评定结果\n年 月 日\n监理工程师(建设单位项目工程师)，\n监理(建设)单位\n验收结论\n年 月 日\n注， 本表由施工项目专业质量检查员填写，监理工程师(建设单位项目技术负责\n人)组织项目专业质量(技术)负责人等进行验收。\n35\n",
+      "clean_text": "续表 A.0.1-1\n       施工单位  监理(建设)\n1 轴线位移 | <lom | | | | |\n2. 生直度(每层) | <smm | | | | | | |\n组)法 | 53]条 |\n二 水平大厚度 | 5 3.2条 | | | | | | | | | |\n5 坚向灰色宽度 | 5.3.2条 | | | | | | | | | |\n。 es]\n和          sa\n自\n|\n|\nan人 | <zomm || | |\n10. 水平灰弹平 | Srmm(清水 | | | | | | | | |\n直度   slommc混水) | | | | | | | |\n这| co |\n走颖          和\n项目专业质量检查员: ”项目专业质量(技术)负责人,\n施工单位检查\n评定结果\n年 月 日\n监理工程师(建设单位项目工程师),\n监理(建设)单位\n验收结论\n年 月 日\n注, 本表由施工项目专业质量检查员填写,监理工程师(建设单位项目技术负责\n人)组织项目专业质量(技术)负责人等进行验收。\n35",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 46,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 447,
+      "unique_chars": 153,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "表 A.0.1-2 混凝土小型空心砌块砌体工程检验批质量验收记录\n施工执行标准                     明\n施工单位   监理(建设)\n质量验收规范的规定    检查评定记录 。 | 单位验收记录\n2 砂交强度等级 | 设计要求M |] |\nora | so TITTTT\nsame| ax |] |\n1轴线位移   sl0mm | | TD\n2. 垂直度(每层) | 入5mnm | | | |\n3. 水平灰颖厚度 | Smm~1lzmm | | | | | | | |\n4. 竖向灰颖宽度 | Smm~1l2mm | | | | | |\n一| 5. 顶面标高 | 十limm以内 | | | | |\n时|  。 表面?剖度[SSmm(清水 | | | | |\n目L      |过8mm(混水) | |\n| 了7. 门窗洞口 | 十10mm以内 | |\n8. 窗口偏移 | 过20mm | | | |\n9. 水平灰缝平直 | 和受7mm(清水) | | | | | |\n度       lommc&k) | | [|\n施工单位检查  项目专业质量检查员， ”项目专业质量(技术)负责人:\n评定结果                 年 月 日\n监理(建设)单位          监理工程师(建设单位项目工程师) ，\n验收结论                  年 月 日\n注: 本表由施工项目专业质量检查员填写，监理工程师(建设单位项目技术负责\n人)组织项目专业质量(技术)负责人等进行验收。\n      36\n",
+      "clean_text": "表 A.0.1-2 混凝土小型空心砌块砌体工程检验批质量验收记录\n施工执行标准                     明\n施工单位   监理(建设)\n质量验收规范的规定    检查评定记录 。 | 单位验收记录\n2 砂交强度等级 | 设计要求M |] |\nora | so TITTTT\nsame| ax |] |\n1轴线位移   sl0mm | | TD\n2. 垂直度(每层) | 入5mnm | | | |\n3. 水平灰颖厚度 | Smm~1lzmm | | | | | | | |\n4. 竖向灰颖宽度 | Smm~1l2mm | | | | | |\n一| 5. 顶面标高 | 十limm以内 | | | | |\n时|  。 表面?剖度[SSmm(清水 | | | | |\n目L      |过8mm(混水) | |\n| 了7. 门窗洞口 | 十10mm以内 | |\n8. 窗口偏移 | 过20mm | | | |\n9. 水平灰缝平直 | 和受7mm(清水) | | | | | |\n度       lommc&k) | | [|\n施工单位检查  项目专业质量检查员, ”项目专业质量(技术)负责人:\n评定结果                 年 月 日\n监理(建设)单位          监理工程师(建设单位项目工程师) ,\n验收结论                  年 月 日\n注: 本表由施工项目专业质量检查员填写,监理工程师(建设单位项目技术负责\n人)组织项目专业质量(技术)负责人等进行验收。\n      36",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 47,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 205,
+      "unique_chars": 85,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "表 A.0.1-3 石砌体工程检验批质量验收记录\nET\nET\n\n施工执行标准\n号\n症2\n施工单位              监理(建设)\n，\n| WA\nee | > TITTITT\n下\nam ra |\nam Ta |\n全\n1\nso\n6\n项目专业质量检查员: ”项目专业质量(技术)负责人:\n施工单位检查\n评定结果\n             年 月 日\n监理工程师(建设单位项目工程师)\n监理(建设)单位\n验收结论\n年 月 日\n注: 本表由施工项目专业质量检查员填写，监理工程师(建设单位项目技术负责\n人)组织项目专业质量(技术)负责人等进行验收。\n37\n",
+      "clean_text": "表 A.0.1-3 石砌体工程检验批质量验收记录\nET\nET\n施工执行标准\n号\n症2\n施工单位              监理(建设)\n,\n| WA\nee | > TITTITT\n下\nam ra |\nam Ta |\n全\n1\nso\n6\n项目专业质量检查员: ”项目专业质量(技术)负责人:\n施工单位检查\n评定结果\n             年 月 日\n监理工程师(建设单位项目工程师)\n监理(建设)单位\n验收结论\n年 月 日\n注: 本表由施工项目专业质量检查员填写,监理工程师(建设单位项目技术负责\n人)组织项目专业质量(技术)负责人等进行验收。\n37",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 48,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 415,
+      "unique_chars": 133,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "表A.0.1-4 配筋彻体工程检验批质量验收记录\n工程名称             | 份硕工程名称              验收部位| |\n施工单位                              项目经理|\n施工执行标准                     的\n      区\n有      施工单位      监理(建设)\n1. 钢筋品种、规\n格、数量和设置部     8.2.1条\n位\n吉\n3. 马牙楼尺寸“| 823条 | | | | | |\n4. 马牙楼拉结筋 | 8.2.3条 | | | | | |\n       | 5. 钢筋连接 | 824条 | | | | | | 1\n6. 钢筋锚固长度 | 8.2.4条 | | | | | |\nTCR\nom |\n位置      二\nso |\nes | <om |\n一 | (每层)\n艇| 4. 灰颖钢筋防腐 | 33.2条 | | | | |\n目| 5. 网状配锰规格 | 8.3.3条 | | | | | | 11\n6. 网状配筋位置 | 8.3.3条 | | | | | | |\n和|\n记           .3.4条\n8. 止槽中水平钢\n|条|\n施工单位认坦     项目专业质量检查员: “项目专业质量(技术)负责人，\n评定竺果                                年 月 日\n监理(建设)单位 | 监理工程师(建设单位项目工程师)，\n验收结论                                年 月 日\n注， 本表由施工项目专业质量检查员填写，监理工程师(建设单位项目技术负责\n人)组织项目专业质量(技术)负责人等进行验收。\n        38\n",
+      "clean_text": "表A.0.1-4 配筋彻体工程检验批质量验收记录\n工程名称             | 份硕工程名称              验收部位| |\n施工单位                              项目经理|\n施工执行标准                     的\n      区\n有      施工单位      监理(建设)\n1. 钢筋品种、规\n格、数量和设置部     8.2.1条\n位\n吉\n3. 马牙楼尺寸“| 823条 | | | | | |\n4. 马牙楼拉结筋 | 8.2.3条 | | | | | |\n       | 5. 钢筋连接 | 824条 | | | | | | 1\n6. 钢筋锚固长度 | 8.2.4条 | | | | | |\nTCR\nom |\n位置      二\nso |\nes | <om |\n一 | (每层)\n艇| 4. 灰颖钢筋防腐 | 33.2条 | | | | |\n目| 5. 网状配锰规格 | 8.3.3条 | | | | | | 11\n6. 网状配筋位置 | 8.3.3条 | | | | | | |\n和|\n记           .3.4条\n8. 止槽中水平钢\n|条|\n施工单位认坦     项目专业质量检查员: “项目专业质量(技术)负责人,\n评定竺果                                年 月 日\n监理(建设)单位 | 监理工程师(建设单位项目工程师),\n验收结论                                年 月 日\n注, 本表由施工项目专业质量检查员填写,监理工程师(建设单位项目技术负责\n人)组织项目专业质量(技术)负责人等进行验收。\n        38",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 49,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 412,
+      "unique_chars": 148,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "表 A.0.1-S$ 填充墙砌体工程检验批质量验收记录\n| 工程和称 | 和扮项工程名黎 |验收部位|\n| 施T单位 | |项目经理 |\n\n施工执行标准                               小下长\n和\nee\n\n，                施工单位      监理(建设)\n二 | 1 块体强度等级 | 设计要求MU | |\n控 | 2. 砂浆强度等级 | 设计要求M |\n接               .2.2条\n1. 轴线位移 | <lomm | | | | [|\n2. 墙面重 |入3m| <inm | | | | | |\n直度(每层，|>sm| <iomm | | |\n|\n4. 门窗酒口 | 十mm | | | | |\n5窗口俩移 | Smm | | | | |\n6. 水平缝砂浆饱      。\n| |\n轩| 度               .3.2条\n8. 拉结筋、网片\n本    ss |\n9. 拉结筋、网片\n0\n拓K度”| 954和 | |\nyt度| 9%35条 | |站\nxda | ws5# | [| [|\n施工单位检查     项目专业质量检查员: 项目专业质量(技术)负责人，\n评定结果                       年 月 日\n监理(建设)单位           监理工程师(建设单位项目工程师) ，\n验收结论                                 年 月 日\n注: 本表由施工项目专业质量检查员填写，监理工程师(建设单位项目技术负责\n\n人)组织项目专业质量(技术)负责人等进行验收。\n\n39\n",
+      "clean_text": "表 A.0.1-S$ 填充墙砌体工程检验批质量验收记录\n| 工程和称 | 和扮项工程名黎 |验收部位|\n| 施T单位 | |项目经理 |\n施工执行标准                               小下长\n和\nee\n,                施工单位      监理(建设)\n二 | 1 块体强度等级 | 设计要求MU | |\n控 | 2. 砂浆强度等级 | 设计要求M |\n接               .2.2条\n1. 轴线位移 | <lomm | | | | [|\n2. 墙面重 |入3m| <inm | | | | | |\n直度(每层,|>sm| <iomm | | |\n|\n4. 门窗酒口 | 十mm | | | | |\n5窗口俩移 | Smm | | | | |\n6. 水平缝砂浆饱      。\n| |\n轩| 度               .3.2条\n8. 拉结筋、网片\n本    ss |\n9. 拉结筋、网片\n0\n拓K度”| 954和 | |\nyt度| 9%35条 | |站\nxda | ws5# | [| [|\n施工单位检查     项目专业质量检查员: 项目专业质量(技术)负责人,\n评定结果                       年 月 日\n监理(建设)单位           监理工程师(建设单位项目工程师) ,\n验收结论                                 年 月 日\n注: 本表由施工项目专业质量检查员填写,监理工程师(建设单位项目技术负责\n人)组织项目专业质量(技术)负责人等进行验收。\n39",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 50,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 344,
+      "unique_chars": 107,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "过                 作        普川女妆\n附录 B 填充墙砌体植筋锚固力检验抽样判定\nB. 0.1 填充墙砌体植筋锚固力检验抽样判定应按表 B. 0.1、表\n\nB. 0. 2 判定。\n表B.0.1 正常一次性抽样的判定\n 合格判定数 |不合格判定壮| 样本容量“| 合格判定数 | 不合格判定数\n和和本人生生重庆汪\n人\n1\n表 B.0.2 正常二次性抽样的判定\n抽样次数与| 、     、，， | 抽样次数与| 、     机\n汪术全下| 合格判定数 |不合格关定狂| g本空间| 合格关定数 |不合格判定数\n《1) 一5      0        2      (1) 一20     1     ，   3\n《2) 一10        2     《2) 一40     3        4\n《1) 一8     0        2     (1) 一32     2        5\n   《2) 一16     工        2     《2) 一64     6        7\n(1) 一13     0        3      〈]1) 一50     3        6\n《2) 一26     3        4      《2) 一100     9        10\n注， 本表应用参照现行国家标准《建筑结构检测技术标准》GB/T 50344 - 2004 第\n3. 3. 14 条条文说明。\n40\n",
+      "clean_text": "过                 作        普川女妆\n附录 B 填充墙砌体植筋锚固力检验抽样判定\nB. 0.1 填充墙砌体植筋锚固力检验抽样判定应按表 B. 0.1、表\nB. 0. 2 判定。\n表B.0.1 正常一次性抽样的判定\n 合格判定数 |不合格判定壮| 样本容量“| 合格判定数 | 不合格判定数\n和和本人生生重庆汪\n人\n1\n表 B.0.2 正常二次性抽样的判定\n抽样次数与| 、     、,, | 抽样次数与| 、     机\n汪术全下| 合格判定数 |不合格关定狂| g本空间| 合格关定数 |不合格判定数\n《1) 一5      0        2      (1) 一20     1     ,   3\n《2) 一10        2     《2) 一40     3        4\n《1) 一8     0        2     (1) 一32     2        5\n   《2) 一16     工        2     《2) 一64     6        7\n(1) 一13     0        3      〈]1) 一50     3        6\n《2) 一26     3        4      《2) 一100     9        10\n注, 本表应用参照现行国家标准《建筑结构检测技术标准》GB/T 50344 - 2004 第\n3. 3. 14 条条文说明。\n40",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:3. 3. 14 条条文说明。"
+      ]
+    },
+    {
+      "physical_page": 51,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 207,
+      "unique_chars": 102,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "附录CC 填充增砌体植筋锚固力检测记录\nC. 0.1 填充墙砌体植筋错固力检测记录应按表 C. 0. 1 填写，\n表(C.0.1 填充墙砌体植筋锚固力检测记录\n共 页 第页\nET TIT\n|\n[评CTOINN\n       Ce | 钠。线 | 层 | 完好| 不符合要求情况\n和\n一一一一一一\n3                    国\n和\n一-一一一一\n加\n一一一一一\n和\n国人\n有\n监理 〈建设) 单位\n验收结论\n1. 植筋埋置深度 〈设计): mmi\n和    3. 基材混凝土设计强度等级为 (C\n4 锚固钢角拉拔承载力检验值，6. OKN。\n复核      检测;     记录，\n41\n",
+      "clean_text": "附录CC 填充增砌体植筋锚固力检测记录\nC. 0.1 填充墙砌体植筋错固力检测记录应按表 C. 0. 1 填写,\n表(C.0.1 填充墙砌体植筋锚固力检测记录\n共 页 第页\nET TIT\n|\n[评CTOINN\n       Ce | 钠。线 | 层 | 完好| 不符合要求情况\n和\n一一一一一一\n3                    国\n和\n一-一一一一\n加\n一一一一一\n和\n国人\n有\n监理 〈建设) 单位\n验收结论\n1. 植筋埋置深度 〈设计): mmi\n和    3. 基材混凝土设计强度等级为 (C\n4 锚固钢角拉拔承载力检验值,6. OKN。\n复核      检测;     记录,\n41",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 52,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 257,
+      "unique_chars": 94,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "本规范用词说明\n1 为便于在执行本规范条文时区别对待，对要求严格程度\n不同的用词说明如下;\n1) 表示很严格，非这样做不可的用词，\n正面词采用“必须*”，反面词采用“严禁”;\n2) 表示严格，在正常情况下均应这样做的用词;\n正面词采用“应”，反面词采用“不应”或“不得”;\n3) 表示人允许稍有选择，在条件许可时首先应这样做的\n正面采用“宜\"，反面词采用“不宜”;\n4) 表示有选择，在一定条件下可以这样做的用词，采用\n“可”。\n2 ”条文中指明应按其他有关标准、规范执行的写法为“应\n符合……规定 (或要求)”或“应按……执行”。\n42\n",
+      "clean_text": "本规范用词说明\n1 为便于在执行本规范条文时区别对待,对要求严格程度\n不同的用词说明如下;\n1) 表示很严格,非这样做不可的用词,\n正面词采用“必须*”,反面词采用“严禁”;\n2) 表示严格,在正常情况下均应这样做的用词;\n正面词采用“应”,反面词采用“不应”或“不得”;\n3) 表示人允许稍有选择,在条件许可时首先应这样做的\n正面采用“宜\",反面词采用“不宜”;\n4) 表示有选择,在一定条件下可以这样做的用词,采用\n“可”。\n2 ”条文中指明应按其他有关标准、规范执行的写法为“应\n符合......规定 (或要求)”或“应按......执行”。\n42",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 53,
+      "role": "appendix",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 238,
+      "unique_chars": 83,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "引用标准名录\n1 《建筑工程施工质量验收统一标准》GB 50300\n2 《通用硅酸盐水泥》GB 175\n3 《建筑材料放射性核素限量》GB 6566\n4 《混凝土外加剂》GB 8076\ns 《粉煤灰在混凝土及砂浆中应用技术规程》JGJ 28\n6 《普通混凝土用砂、石质量及检验方法标准》JGJ 52\n7 《混凝土用水标准》JGJ 63\n8 《建筑工程冬期施工规程》JGJ/T 104\n9 《砌筑砂浆增塑剂》JGVZT 164\n10 《砂浆、混凝土防水剂》JC 474\n11 《建筑生石灰》JC/T 479\n12 《建筑生石灰粉》JC/T 480\n\n43\n",
+      "clean_text": "引用标准名录\n1 《建筑工程施工质量验收统一标准》GB 50300\n2 《通用硅酸盐水泥》GB 175\n3 《建筑材料放射性核素限量》GB 6566\n4 《混凝土外加剂》GB 8076\ns 《粉煤灰在混凝土及砂浆中应用技术规程》JGJ 28\n6 《普通混凝土用砂、石质量及检验方法标准》JGJ 52\n7 《混凝土用水标准》JGJ 63\n8 《建筑工程冬期施工规程》JGJ/T 104\n9 《砌筑砂浆增塑剂》JGVZT 164\n10 《砂浆、混凝土防水剂》JC 474\n11 《建筑生石灰》JC/T 479\n12 《建筑生石灰粉》JC/T 480\n43",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 54,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 29,
+      "unique_chars": 27,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "中华人民共和国国家标准\n\n砌体结构工程施工质量验收规范\nGB 50203 - 2011\n条文 说明\n",
+      "clean_text": "中华人民共和国国家标准\n砌体结构工程施工质量验收规范\n条文 说明",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 55,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 587,
+      "unique_chars": 225,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "修订说明\n\n本规范是在《砌体工程施工质量验收规范》GB 50203 -\n2002 的基础上修订而成，上一版的主编单位是陕西省建筑科学\n研究设计院，参编单位是陕西省建筑工程总公司、四川省建筑科\n学研究院、天津建工集团总公司、辽宁省建设科学研究院、山东\n省潍坊市建筑工程质量监督站，主要起草人员是张昌叙、张鸿\n勋、候涩欣、佟贵森、张书香、赵瑞。\n\n本规范修订继续遵循“验评分离、强化验收、完善手段、过\n程控制”的指导原则。\n\n本规范修订过程中，编制组进行了大量调查研究，结合砌体\n结构“四新”的推广运用，丰富和完善了规范内容;， 通过5。12\n汶川大地震的震害调查，针对砌体结构施工质量的薄弱环节，充\n实了规范条文内容; 与正修订的《砌体结构设计规范》GB 50003、\n《建筑工程施工质量验收统一标准》GB 50300、《建筑工程冬期\n施工规程》JGJ 104 等标准进行了协调沟通。此外，还参考国外\n先进技术标准，对我国目前砌体结构工程施工质量现状进行分\n析，为科学、合理确定我国规范的质量控制参数提供了依据。\n\n为便于广大设计、施工、和科研、学校等单位有关人员在使用\n本规范时能正确理解和执行条文规定, 《砌体结构工程施工质量\n验收规范》编制组按章、节、条顺序编制了本规范的条文说明，\n对条文规定的目的、依据以及在执行中需注意的有关事项进行了\n说明。但是，本条文说明不具备与规范正文同等的法律效力，仅\n供使用者作为理解和把握规范规定的参考。\n\n46\n",
+      "clean_text": "修订说明\n本规范是在《砌体工程施工质量验收规范》GB 50203 -\n2002 的基础上修订而成,上一版的主编单位是陕西省建筑科学\n研究设计院,参编单位是陕西省建筑工程总公司、四川省建筑科\n学研究院、天津建工集团总公司、辽宁省建设科学研究院、山东\n省潍坊市建筑工程质量监督站,主要起草人员是张昌叙、张鸿\n勋、候涩欣、佟贵森、张书香、赵瑞。\n本规范修订继续遵循“验评分离、强化验收、完善手段、过\n程控制”的指导原则。\n本规范修订过程中,编制组进行了大量调查研究,结合砌体\n结构“四新”的推广运用,丰富和完善了规范内容;, 通过5。12\n汶川大地震的震害调查,针对砌体结构施工质量的薄弱环节,充\n实了规范条文内容; 与正修订的《砌体结构设计规范》GB 50003、\n《建筑工程施工质量验收统一标准》GB 50300、《建筑工程冬期\n施工规程》JGJ 104 等标准进行了协调沟通。此外,还参考国外\n先进技术标准,对我国目前砌体结构工程施工质量现状进行分\n析,为科学、合理确定我国规范的质量控制参数提供了依据。\n为便于广大设计、施工、和科研、学校等单位有关人员在使用\n本规范时能正确理解和执行条文规定, 《砌体结构工程施工质量\n验收规范》编制组按章、节、条顺序编制了本规范的条文说明,\n对条文规定的目的、依据以及在执行中需注意的有关事项进行了\n说明。但是,本条文说明不具备与规范正文同等的法律效力,仅\n供使用者作为理解和把握规范规定的参考。\n46",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 56,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 37,
+      "unique_chars": 28,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "目次\n5.1 一般规定 ee 61\n9 填充墙砌体工程 pe 5\n10 冬期施工相re 79\n           和7\n",
+      "clean_text": "目次\n5.1 一般规定 ee 61\n9 填充墙砌体工程 pe 5\n10 冬期施工相re 79\n           和7",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 57,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 357,
+      "unique_chars": 119,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "1 总 则\n\n1.0.1 制定本规范的目的，是为了统一砌体结构工程施工质量的\n验收，保证安全使用。\n1.0.2 本规范对砌体结构工程施工质量验收的适用范围作了\n规定。\n1.0.3 本规范是对砌体结构工程施工质量的最低要求，应严格\n遵守。因此，工程承包合同和施工技术文件〈如设计文件、企业\n标准、施工措施等) 对工程质量的要求均不得低于本规范的\n规定。\n\n当设计文件和工程承包合同对施工质量的要求高于本规范的\n规定时，验收时应以设计文件和工程承包合同为准。\n1.0.4 国家标准《建筑工程施工质量验收统一标准》GB 50300\n规定了房屋建筑各专业工程施工质量验收规范编制的统一原则和\n要求，故执行本规范时，尚应遵守该标准的相关规定。\n1.0.5s 砌体结构工程施工质量的验收综合性较强，涉及面较广，\n为了保证砌体结构工程的施工质量，必须全面执行国家现行有关\n标准。\n48\n",
+      "clean_text": "1 总 则\n1.0.1 制定本规范的目的,是为了统一砌体结构工程施工质量的\n验收,保证安全使用。\n1.0.2 本规范对砌体结构工程施工质量验收的适用范围作了\n规定。\n1.0.3 本规范是对砌体结构工程施工质量的最低要求,应严格\n遵守。因此,工程承包合同和施工技术文件〈如设计文件、企业\n标准、施工措施等) 对工程质量的要求均不得低于本规范的\n规定。\n当设计文件和工程承包合同对施工质量的要求高于本规范的\n规定时,验收时应以设计文件和工程承包合同为准。\n1.0.4 国家标准《建筑工程施工质量验收统一标准》GB 50300\n规定了房屋建筑各专业工程施工质量验收规范编制的统一原则和\n要求,故执行本规范时,尚应遵守该标准的相关规定。\n1.0.5s 砌体结构工程施工质量的验收综合性较强,涉及面较广,\n为了保证砌体结构工程的施工质量,必须全面执行国家现行有关\n标准。\n48",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 58,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 643,
+      "unique_chars": 188,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "3 基本规定\n3.0.1 在砌体结构工程中，采用不合格的材料不可能建造出符\n合质量要求的工程。材料的产品合格证书和产品性能检测报告是\n工程质量评定中必备的资料，因此特提出了要求。\n本次规范修订增加了“质量应符合国家现行标准的要求”，\n以强调对合格材料质量的要求。\n\n块体、水泥、钢筋、外加剂等产品质量应符合下列国家现行\n标准的要求 :\n1 块体:《烧结普通砖》GB 5101、《烧结多孔砖》GB 13544、\n\n《烧结空心砖和空心砌块》GB 13545、《混凝土实心砖》GB/T\n21144、《混凝土多孔砖》JC 943、《蒸压灰砂砖》GB 11945、《东\n压灰砂空心砖》JC/T 637、《粉煤灰砖》JC 239、《普通混凝土小\n型空心砌块》GB 8239、《轻集料混凝土小型空心砌块》GB/工\n\n15229、《蒸压加气混凝土砌块》GB 11968 等。\n\n2 水泥:《通用硅酸盐水泥》GB 175、《砌筑水泥》GB/T\n3183、《快硬硅酸盐水泥》JC 314 等。\n\n3 钢筋;， 《钢筋混凝土用钢 第1部分: 热轧光圆钢筋》\nGB 1499.1、《钢筋混凝土用钢 第2部分: 热轧带肋钢锰》\nGB 1499. 2 等。\n\n4 外加剂: 《混凝土外加剂》GB 8076、《和砂浆、混凝土防\n水剂》JC 474、《砌筑砂浆增塑剂》JCVT 164 等。\n3.0.2 砌体结构工程施工是一项系统工程，为有条不率地进行，\n确保施工安全，达到工程质量优、进度快、成本低，应在施工前\n编制施工方案。\n3.0.4 在砌体结构工程施工中，砌筑基础前放线是确定建筑乎\n面尺寸和位置的基础工作，通过校核放线尺寸，达到控制放线精\n\n49\n",
+      "clean_text": "3 基本规定\n3.0.1 在砌体结构工程中,采用不合格的材料不可能建造出符\n合质量要求的工程。材料的产品合格证书和产品性能检测报告是\n工程质量评定中必备的资料,因此特提出了要求。\n本次规范修订增加了“质量应符合国家现行标准的要求”,\n以强调对合格材料质量的要求。\n块体、水泥、钢筋、外加剂等产品质量应符合下列国家现行\n标准的要求 :\n1 块体:《烧结普通砖》GB 5101、《烧结多孔砖》GB 13544、\n《烧结空心砖和空心砌块》GB 13545、《混凝土实心砖》GB/T\n21144、《混凝土多孔砖》JC 943、《蒸压灰砂砖》GB 11945、《东\n压灰砂空心砖》JC/T 637、《粉煤灰砖》JC 239、《普通混凝土小\n型空心砌块》GB 8239、《轻集料混凝土小型空心砌块》GB/工\n15229、《蒸压加气混凝土砌块》GB 11968 等。\n2 水泥:《通用硅酸盐水泥》GB 175、《砌筑水泥》GB/T\n3183、《快硬硅酸盐水泥》JC 314 等。\n3 钢筋;, 《钢筋混凝土用钢 第1部分: 热轧光圆钢筋》\nGB 1499.1、《钢筋混凝土用钢 第2部分: 热轧带肋钢锰》\nGB 1499. 2 等。\n4 外加剂: 《混凝土外加剂》GB 8076、《和砂浆、混凝土防\n水剂》JC 474、《砌筑砂浆增塑剂》JCVT 164 等。\n3.0.2 砌体结构工程施工是一项系统工程,为有条不率地进行,\n确保施工安全,达到工程质量优、进度快、成本低,应在施工前\n编制施工方案。\n3.0.4 在砌体结构工程施工中,砌筑基础前放线是确定建筑乎\n面尺寸和位置的基础工作,通过校核放线尺寸,达到控制放线精\n49",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 59,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 732,
+      "unique_chars": 274,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "度的目的。\n3.0.5 本条系新增加条文。针对砌体结构房屋施工中较普遍存\n在的问题，强调了伸缩缝、沉降颖、防震颖的施工要求。\n3.0.6 基础高低台的合理搭接，对保证基础的整体性和受力至\n关重要。本次规范修订中补充了基底标高不同时的搭砌示意图，\n以便对条文的理解。\n砌体的转角处和交接处同时砌筑可以保证墙体的整体性，从\n而提高砌体结构的抗震性能。从震害调查看到，不少砌体结构建\n筑，由于砌体的转角处和交接处未同时砌筑，接搓不良导致外墙\n思出和砌体倒塌，因此必须重视砌体的转角处和交接处的砌筑。\n3.0.7 本条系新增加条文。使用皮数杆对保证克体灰颖的厚度\n芍义、平直和控制砌体高度及高度变化部位的位置十分重要。\n3.0.8 在墙上留置临时洞口系施工需要，但洞口位置不当或洞\n口过大，虽经补砸，但也会程度不同地削弱墙体的整体性。\n3.0.9 确体留置的脚手眼虽经补磺，但它对砌体的整体性能和\n使用功能或多或少会产生不良影响。因此，在一些受力不太有利\n和使用功能有特殊要求的部位对脚手眼设置作了规定。本次修订\n增加了不得在轻质墙体、夹心复合墙外叶墙设置脚手眼的规定，\n主要是考虑在这类墙体上安放脚手架不安全，也会造成墙体的\n” 损坏。\n3.0. 10 在实际工程中往往对脚手眼的补砌比较随意，忽视脚手\n眠的补砌质量，故提出脚手眼补砌的要求。\n3.0.11 建筑工程施工中，常存在各工种之间配合不好的问题，\n例如水电安装中的一些洞口、埋设管道等常在砌好的砌体上打\n首，往往对磺体造成较大损坏，特别是在墙体上开辫水平沟槽对\n墙体受力极为不利。\n本次规范修订时将过梁明确为钢筋混凝土过粱，补充规定不\n应在截面长边小于 500mm 的承重墙体、独立柱内埋设管线，以\n不影响结构受力。\n3.0.12 表3.0.12 的数值系根据 1956 年《建筑安装工程施工及\n50\n",
+      "clean_text": "度的目的。\n3.0.5 本条系新增加条文。针对砌体结构房屋施工中较普遍存\n在的问题,强调了伸缩缝、沉降颖、防震颖的施工要求。\n3.0.6 基础高低台的合理搭接,对保证基础的整体性和受力至\n关重要。本次规范修订中补充了基底标高不同时的搭砌示意图,\n以便对条文的理解。\n砌体的转角处和交接处同时砌筑可以保证墙体的整体性,从\n而提高砌体结构的抗震性能。从震害调查看到,不少砌体结构建\n筑,由于砌体的转角处和交接处未同时砌筑,接搓不良导致外墙\n思出和砌体倒塌,因此必须重视砌体的转角处和交接处的砌筑。\n3.0.7 本条系新增加条文。使用皮数杆对保证克体灰颖的厚度\n芍义、平直和控制砌体高度及高度变化部位的位置十分重要。\n3.0.8 在墙上留置临时洞口系施工需要,但洞口位置不当或洞\n口过大,虽经补砸,但也会程度不同地削弱墙体的整体性。\n3.0.9 确体留置的脚手眼虽经补磺,但它对砌体的整体性能和\n使用功能或多或少会产生不良影响。因此,在一些受力不太有利\n和使用功能有特殊要求的部位对脚手眼设置作了规定。本次修订\n增加了不得在轻质墙体、夹心复合墙外叶墙设置脚手眼的规定,\n主要是考虑在这类墙体上安放脚手架不安全,也会造成墙体的\n” 损坏。\n3.0. 10 在实际工程中往往对脚手眼的补砌比较随意,忽视脚手\n眠的补砌质量,故提出脚手眼补砌的要求。\n3.0.11 建筑工程施工中,常存在各工种之间配合不好的问题,\n例如水电安装中的一些洞口、埋设管道等常在砌好的砌体上打\n首,往往对磺体造成较大损坏,特别是在墙体上开辫水平沟槽对\n墙体受力极为不利。\n本次规范修订时将过梁明确为钢筋混凝土过粱,补充规定不\n应在截面长边小于 500mm 的承重墙体、独立柱内埋设管线,以\n不影响结构受力。\n3.0.12 表3.0.12 的数值系根据 1956 年《建筑安装工程施工及\n50",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 60,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 670,
+      "unique_chars": 256,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "验收暂行技术规范》第二篇中表一规定推算而得。验算时，为偏\n安全计，略去了墙或柱底部砂浆与楼板〈或下部墙体) 间的粘结\n作用，只考虑墙体的自重和风和荷载进行倾敢验算。经验算，安全\n系数在 1. 1一1. 5 之间。为了比较切合实际和方便查对，将原表\n中的风压值改为 0.3、0.4、0.5 kNym2: 三种，并列出风的相应\n级数。\n\n施工处标高可按下式计算:\n\n囊一 五, 十彤/2          (1)\n\n一一起始计算自由高度处的标高;\n\n/一一表 3. 0. 12 内相应的允许自由高度。\n\n对于设置钢筋混凝土圈染的墙或柱，其砌筑高度未达圈深位\n置时, 玉应从地面〈或楼面) 算起;超过圈梁时,，疡可从最近的\n一道圈深算起，但此时图梁混凝土的抗压强度应达到 5N/mm;\n以上。\n\n3.0.14 为保证混凝土结构工程施工中预制粱、板的安装施工质\n\n量而提出的相应规定。对原条文内容中的安装时应坐桨及砂浆的\n\n规定予以删除，原因是考虑该部分内容不属砌体结构工程施工的\n\n内容。\n\n3.0.1S 在采用以概率理论为基础的极限状态设计方法中，材料\n的强度设计值系由材料标准值除以材料性能分项系数确定，而材\n\n料性能分项系数与材料质量和施工水平相关。对于施工水平，由\n\n于在砌体的施工中存在大量的手工操作，所以，砌体结构的施工\n\n质量在很大程度上取决于人的因素。\n\n在国际标准中，施工水平按质量监督人员 、砂桨强度试验及\n搅拌、砌筑工人技术熟练程度等情况分为三级，材料性能分项系\n数也相应取为不同的数值。\n\n为与国际标准接轨，在 1998 年颁布实施的国家标准《砌体\n工程施工及验收规范》GB 50203 - 98 中就参照国际标准，已将\n施工质量控制等级纳入规范中。随后，国家标准《砌体结构设计\n\n5\n",
+      "clean_text": "验收暂行技术规范》第二篇中表一规定推算而得。验算时,为偏\n安全计,略去了墙或柱底部砂浆与楼板〈或下部墙体) 间的粘结\n作用,只考虑墙体的自重和风和荷载进行倾敢验算。经验算,安全\n系数在 1. 1一1. 5 之间。为了比较切合实际和方便查对,将原表\n中的风压值改为 0.3、0.4、0.5 kNym2: 三种,并列出风的相应\n级数。\n施工处标高可按下式计算:\n囊一 五, 十彤/2          (1)\n一一起始计算自由高度处的标高;\n/一一表 3. 0. 12 内相应的允许自由高度。\n对于设置钢筋混凝土圈染的墙或柱,其砌筑高度未达圈深位\n置时, 玉应从地面〈或楼面) 算起;超过圈梁时,,疡可从最近的\n一道圈深算起,但此时图梁混凝土的抗压强度应达到 5N/mm;\n以上。\n3.0.14 为保证混凝土结构工程施工中预制粱、板的安装施工质\n量而提出的相应规定。对原条文内容中的安装时应坐桨及砂浆的\n规定予以删除,原因是考虑该部分内容不属砌体结构工程施工的\n内容。\n3.0.1S 在采用以概率理论为基础的极限状态设计方法中,材料\n的强度设计值系由材料标准值除以材料性能分项系数确定,而材\n料性能分项系数与材料质量和施工水平相关。对于施工水平,由\n于在砌体的施工中存在大量的手工操作,所以,砌体结构的施工\n质量在很大程度上取决于人的因素。\n在国际标准中,施工水平按质量监督人员 、砂桨强度试验及\n搅拌、砌筑工人技术熟练程度等情况分为三级,材料性能分项系\n数也相应取为不同的数值。\n为与国际标准接轨,在 1998 年颁布实施的国家标准《砌体\n工程施工及验收规范》GB 50203 - 98 中就参照国际标准,已将\n施工质量控制等级纳入规范中。随后,国家标准《砌体结构设计\n5",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 61,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 394,
+      "unique_chars": 142,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "规范》GB 50003 - 2001 在砌体强度设计值的规定中，也考虑了\n砌体施工质量控制等级对砌体强度设计值的影响。\n砂浆和混凝土的施工〈生产) 质量，可按强度离散性大小分\n性小”~、“离散性较小”和“离散性大”三个等次，其划分系按照\n砂浆、混凝土强度标准差确定。根据现行行业标准《砌筑砂浆配\n合比设计规程》JGJ/T 98 及原国家标准《混凝土检验评定标准》\nGBJ 107- 87，砂浆、混凝土强度标准差可参见表 1 及表 2。\n          表1 砌筑砂浆质量水平\n强度标准差 、\\强度等级\nGYPa)            M5 | M7.5 | Ml0 | M]15 | M20 | M30\nEEC\n|\n表2 混凝土质量水平\n人\n强 度\n生    等              、\n位\n强度标准差\n(MPay)     集中搅拌\n混凝土的施 | 艺3.5 」 过4.0 | 委4.5 | 过5.5 | >>4.5 | 全5.5\n工现场\n强度等于     、\n或大于混北 er\n土强度等级    、        95       85        <85\n值的百分  搅拌混凝土\n率〔9%)    的施工现场\n对A级施工质量控制等级，砌筑工人中高级工的比例由原\n52\n",
+      "clean_text": "规范》GB 50003 - 2001 在砌体强度设计值的规定中,也考虑了\n砌体施工质量控制等级对砌体强度设计值的影响。\n砂浆和混凝土的施工〈生产) 质量,可按强度离散性大小分\n性小”~、“离散性较小”和“离散性大”三个等次,其划分系按照\n砂浆、混凝土强度标准差确定。根据现行行业标准《砌筑砂浆配\n合比设计规程》JGJ/T 98 及原国家标准《混凝土检验评定标准》\nGBJ 107- 87,砂浆、混凝土强度标准差可参见表 1 及表 2。\n          表1 砌筑砂浆质量水平\n强度标准差 、\\强度等级\nGYPa)            M5 | M7.5 | Ml0 | M]15 | M20 | M30\nEEC\n|\n表2 混凝土质量水平\n人\n强 度\n生    等              、\n位\n强度标准差\n(MPay)     集中搅拌\n混凝土的施 | 艺3.5 」 过4.0 | 委4.5 | 过5.5 | >>4.5 | 全5.5\n工现场\n强度等于     、\n或大于混北 er\n土强度等级    、        95       85        <85\n值的百分  搅拌混凝土\n率〔9%)    的施工现场\n对A级施工质量控制等级,砌筑工人中高级工的比例由原\n52",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 62,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 782,
+      "unique_chars": 257,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "规范“不少于 20%”提高到“不少于 30%”，是考虑为适应近年\n来砌体结构工程施工中的新结构、新材料、新工艺、新设备不断\n增加，保证施工质量的需要。\n\n3.0.16 从建筑物的耐久性考虑，现行国家标准《械体结构设计\n规范》GB 50003 根据确体结构的环境类别，对设置在砂浆中和\n混凝土中的钢筋规定了相应的防护措施。\n\n3.0.18 在楼面上进行砌筑施工时，常常出现以下几种超载现\n象: 一是集中堆载; 二是抢进度或遇停电时，提前多备料; 三是\n采用井架或门架上料时，接料平台高出楼面有坎，造成运料车对\n楼板产生较大的振动荷载。这些超载现象常使楼板底产生裂缝，\n严重时会导致安全事故。\n3.0.19 本条系新增加条文。对墙体砌筑每日砌筑高度的控制，\n其目的是保证砌体的砌筑质量和生产安全。\n\n3.0.20 本条系新增加条文。针对砌体结构工程的施工特点，将\n现行国家标准《建筑工程施工质量验收统一标准》GB 50300 对\n检验批的规定具体化。\n\n3.0.21 现行国家标准《建筑工程施工质量验收统一标准》\nGB 50300 在制定检验批抽样方案时，对生产方和使用方风险概\n率提出了明确的规定。该标准经修订后，对于计数抽样的主控项\n目、一般项目规定了正常检查一次、二次抽样判定规定。本规范\n根据上述标准并结合砌体工程的实际情况，采用一次抽样判定。\n其中，对主控项目应全部符合合格标准;对一般项目应有 80昕\n及以上的抽检处符合合格标准，均比国家标准《建筑工程施工质\n量验收统一标准》的要求略严，且便于操作。\n\n本条文补充了对一般项目中的最大超差值作了规定，其值为\n允许偶差值 1. 5 倍。这是从工程实际的现状考虑的，在这种施工\n侦差下 ，不会造成结构安全问题和影响使用功能及观感效果。\n3.0.22 本条为增加条文。为使砌体结构工程施工质量抽检更具\n有科学性，在本次规范修订中，遵照现行国家标准《建筑工程施\n工质量验收统一标准》GB 50300 的要求，对原规范条文抽检项\n\n53\n",
+      "clean_text": "规范“不少于 20%”提高到“不少于 30%”,是考虑为适应近年\n来砌体结构工程施工中的新结构、新材料、新工艺、新设备不断\n增加,保证施工质量的需要。\n3.0.16 从建筑物的耐久性考虑,现行国家标准《械体结构设计\n规范》GB 50003 根据确体结构的环境类别,对设置在砂浆中和\n混凝土中的钢筋规定了相应的防护措施。\n3.0.18 在楼面上进行砌筑施工时,常常出现以下几种超载现\n象: 一是集中堆载; 二是抢进度或遇停电时,提前多备料; 三是\n采用井架或门架上料时,接料平台高出楼面有坎,造成运料车对\n楼板产生较大的振动荷载。这些超载现象常使楼板底产生裂缝,\n严重时会导致安全事故。\n3.0.19 本条系新增加条文。对墙体砌筑每日砌筑高度的控制,\n其目的是保证砌体的砌筑质量和生产安全。\n3.0.20 本条系新增加条文。针对砌体结构工程的施工特点,将\n现行国家标准《建筑工程施工质量验收统一标准》GB 50300 对\n检验批的规定具体化。\n3.0.21 现行国家标准《建筑工程施工质量验收统一标准》\nGB 50300 在制定检验批抽样方案时,对生产方和使用方风险概\n率提出了明确的规定。该标准经修订后,对于计数抽样的主控项\n目、一般项目规定了正常检查一次、二次抽样判定规定。本规范\n根据上述标准并结合砌体工程的实际情况,采用一次抽样判定。\n其中,对主控项目应全部符合合格标准;对一般项目应有 80昕\n及以上的抽检处符合合格标准,均比国家标准《建筑工程施工质\n量验收统一标准》的要求略严,且便于操作。\n本条文补充了对一般项目中的最大超差值作了规定,其值为\n允许偶差值 1. 5 倍。这是从工程实际的现状考虑的,在这种施工\n侦差下 ,不会造成结构安全问题和影响使用功能及观感效果。\n3.0.22 本条为增加条文。为使砌体结构工程施工质量抽检更具\n有科学性,在本次规范修订中,遵照现行国家标准《建筑工程施\n工质量验收统一标准》GB 50300 的要求,对原规范条文抽检项\n53",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 63,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 335,
+      "unique_chars": 147,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "目的抽样方案作了修改，即将抽检数量按检验批的百分数 〈一般\n规定为10%) 抽取的方法修改为按现行国家标准《逐批检查计数\n抽样程序及抽样表》GB 2828 对抽样批的最小容量确定。抽样批\n的最小容量的规定引用现行国家标准《建筑结构检测技术标准》\nGB/T 50344 第 3. 3. 13 条表 3. 3. 13，但在本规范引用时作了以\n下考虑, 检验批的样本最小容量在检验批容量 90 及以下不再细\n分。针对砌体结构工程实际，检验项目的检验批容量一般不大于\n90，故各抽检项目的样本最小容量除有特殊要求〈如砖砌体和混\n凝土小型空心砌块砌体的承重墙、柱的轴线位移应全数检查; 外\n墙阳角数量小于 5 时，垂直度检查应为全部阳角;， 填充墙后植锚\n固钢筋的抽检最小容量规定等) 外，按不应小于 5 确定，以便于\n检验批的统计和质量判定。\n54\n",
+      "clean_text": "目的抽样方案作了修改,即将抽检数量按检验批的百分数 〈一般\n规定为10%) 抽取的方法修改为按现行国家标准《逐批检查计数\n抽样程序及抽样表》GB 2828 对抽样批的最小容量确定。抽样批\n的最小容量的规定引用现行国家标准《建筑结构检测技术标准》\nGB/T 50344 第 3. 3. 13 条表 3. 3. 13,但在本规范引用时作了以\n下考虑, 检验批的样本最小容量在检验批容量 90 及以下不再细\n分。针对砌体结构工程实际,检验项目的检验批容量一般不大于\n90,故各抽检项目的样本最小容量除有特殊要求〈如砖砌体和混\n凝土小型空心砌块砌体的承重墙、柱的轴线位移应全数检查; 外\n墙阳角数量小于 5 时,垂直度检查应为全部阳角;, 填充墙后植锚\n固钢筋的抽检最小容量规定等) 外,按不应小于 5 确定,以便于\n检验批的统计和质量判定。\n54",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 64,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 478,
+      "unique_chars": 202,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "4 砌筑砂浆\n4.0.1 水泥的强度及安定性是判定水泥质量是否合格的两项主\n要技术指标，因此在水泥使用前应进行复验。\n\n由于各种水泥成分不一，当不同水泥混合使用后有可能发生\n材性变化或强度降低现象，引起工程质量问题。\n\n本条文参照现行国家标准《混凝土结构工程施工质量验收规\n范》GB 50204 的相关规定对原规范条文进行了个别文字修改。\n4.0.2 砂中草根等杂物，含泥量、泥块含量、石粉含量过大，\n不但会降低砌筑砂桨的强度和均匀性，还导致砂浆的收缩值增\n大，耐久性降低，影响砌体质量。砂中氯离子超标，配制的砌筑\n砂浆、混凝土会对其中钢筋的耐久性产生不良影响。砂含泥量、\n泥块含量、石粉含量及云母、轻物质、有机物、硫化物、硫酸\n盐、毛盐含量应符合表 3 的规定。\n\n表3 砂杂质含量 (2%)\n厅   及硫酸盐 〈\n\n4.0.3 脱水硬化的石灰喜、消石灰粉不能起塑化作用又影响人砂\n浆强度，故不应使用。建筑生石灰粉由于其细度有限，在砂浆搅\n拌时直接干挨起不到改善砂浆和易性及保水的作用。建筑生石灰\n粉的细度依照现行行业标准《建筑生石灰粉》JC/T 480 列于表 4\n中，由表看出，建筑生石灰粉的细度远不及水泥的细度 〈0. 08mm\n\n59\n",
+      "clean_text": "4 砌筑砂浆\n4.0.1 水泥的强度及安定性是判定水泥质量是否合格的两项主\n要技术指标,因此在水泥使用前应进行复验。\n由于各种水泥成分不一,当不同水泥混合使用后有可能发生\n材性变化或强度降低现象,引起工程质量问题。\n本条文参照现行国家标准《混凝土结构工程施工质量验收规\n范》GB 50204 的相关规定对原规范条文进行了个别文字修改。\n4.0.2 砂中草根等杂物,含泥量、泥块含量、石粉含量过大,\n不但会降低砌筑砂桨的强度和均匀性,还导致砂浆的收缩值增\n大,耐久性降低,影响砌体质量。砂中氯离子超标,配制的砌筑\n砂浆、混凝土会对其中钢筋的耐久性产生不良影响。砂含泥量、\n泥块含量、石粉含量及云母、轻物质、有机物、硫化物、硫酸\n盐、毛盐含量应符合表 3 的规定。\n表3 砂杂质含量 (2%)\n厅   及硫酸盐 〈\n4.0.3 脱水硬化的石灰喜、消石灰粉不能起塑化作用又影响人砂\n浆强度,故不应使用。建筑生石灰粉由于其细度有限,在砂浆搅\n拌时直接干挨起不到改善砂浆和易性及保水的作用。建筑生石灰\n粉的细度依照现行行业标准《建筑生石灰粉》JC/T 480 列于表 4\n中,由表看出,建筑生石灰粉的细度远不及水泥的细度 〈0. 08mm\n59",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 65,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 579,
+      "unique_chars": 226,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "得的筛余不大于 10%%)。\n表4 建筑生石灰粉的细度\n国人\n项 目\n0.90mm 筛的筛余〈吧)\n细度\n上 吕DD吕\n\n为使石灰襄计量准确，根据原标准《砌体工程施工及验收规\n\n范》GB 50203 - 98 引入表 4. 0. 3。\n4.0.4 当水中含有有害物质时，将会影响水泥的正常凝结，并\n可能对钢筋产生锈蚀作用。\n4.0.5 砌筑砂浆通过配合比设计确定的配合比，是使施工中确\n筑砂浆达到设计强度等级，符合砂浆试块合格验收条件，减小砂\n浆强度离散性的重要保证。\n\n砌筑砂浆的稠度选择是否合适，将直接影响砌筑的难易和质\n量，表4. 0. 5 砌筑砂浆稠度范围的规定主要是考虑了块体吸水特\n性、铺砌面有无孔洞及气候条件的差异。\n\n4.0.6 该条内容系根据新修订的国家标准《磺体结构设计规范》\nGB 50003的下述规定编写 当砌体用强度等级小于 M5 的水泥\n砂浆砌筑时，砌体强度设计值应予降低，其中抗压强度值乘以\n0. 9 的调整系数;轴心抗拉、弯曲抗拉、抗剪强度值乘以 0. 8 的\n调整系数; 当砌筑砂桨强度等级大于和等于 M5 时，磺体强度设\n计值不予降低。\n\n4.0.7 由于在砌筑砂浆中挫用的砂浆增塑剂、早强剂、缓凝剂、\n防冻剂等产品种类繁多，人性能及质量也存在差异，为保证砌筑砂\n浆的性能和确体的砌筑质量，应对外加剂的品种和用量进行检验\n和试配， 符合要求后方可使用。对砌筑砂浆增塑剂，2004 年国\n家已发布、实施了行业标准《砌筑砂浆增塑剂》JGV/T 164，在\n50\n",
+      "clean_text": "得的筛余不大于 10%%)。\n表4 建筑生石灰粉的细度\n国人\n项 目\n0.90mm 筛的筛余〈吧)\n细度\n上 吕DD吕\n为使石灰襄计量准确,根据原标准《砌体工程施工及验收规\n范》GB 50203 - 98 引入表 4. 0. 3。\n4.0.4 当水中含有有害物质时,将会影响水泥的正常凝结,并\n可能对钢筋产生锈蚀作用。\n4.0.5 砌筑砂浆通过配合比设计确定的配合比,是使施工中确\n筑砂浆达到设计强度等级,符合砂浆试块合格验收条件,减小砂\n浆强度离散性的重要保证。\n砌筑砂浆的稠度选择是否合适,将直接影响砌筑的难易和质\n量,表4. 0. 5 砌筑砂浆稠度范围的规定主要是考虑了块体吸水特\n性、铺砌面有无孔洞及气候条件的差异。\n4.0.6 该条内容系根据新修订的国家标准《磺体结构设计规范》\nGB 50003的下述规定编写 当砌体用强度等级小于 M5 的水泥\n砂浆砌筑时,砌体强度设计值应予降低,其中抗压强度值乘以\n0. 9 的调整系数;轴心抗拉、弯曲抗拉、抗剪强度值乘以 0. 8 的\n调整系数; 当砌筑砂桨强度等级大于和等于 M5 时,磺体强度设\n计值不予降低。\n4.0.7 由于在砌筑砂浆中挫用的砂浆增塑剂、早强剂、缓凝剂、\n防冻剂等产品种类繁多,人性能及质量也存在差异,为保证砌筑砂\n浆的性能和确体的砌筑质量,应对外加剂的品种和用量进行检验\n和试配, 符合要求后方可使用。对砌筑砂浆增塑剂,2004 年国\n家已发布、实施了行业标准《砌筑砂浆增塑剂》JGV/T 164,在\n50",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 66,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 736,
+      "unique_chars": 263,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "技术性能的型式检验中，包括挨用该外加剂砂浆砌筑的砌体强度\n指标检验，使用时应遵照执行。\n本条文由原规范的强制性条文修改为非强制性条文，是为了\n更方便地执行该条文的要求。\n4.0.8 磺筑砂浆各组成材料计量不精确，将直接影响砂浆实际\n的配合比，导致砂浆强度误差和离散性加大，不利于砌体砌筑质\n量的控制和砂浆强度的验收。为确保砂浆各组分材料的计量精\n确，本条文增加了质量计量的允许偏差。\n4.0.9 为了降低劳动强度和克服人工拌制砂浆不易搅拌均匀的\n缺点，规定砌筑砂浆应采用机械抄拌。同时，为使物料充分拌\n 合，保证砂浆拌合质量，对不同品种砂浆分别规定了搅拌时间的\n要求。\n4.0. 10 根据以前规范编制组所进行的试验和收集的国内资料分\n析，在一般气候情况下 ，水泥砂浆和水泥混合砂浆在3h 和4h 使\n用完，砂浆强度降低一般不超过 20% ，虽然对砌体强度有所影\n啊，但降低幅度在 10引以内，又因为大部分砂浆已在之前使用\n完毕，故对整个砌体的影响只局限于很小的范围。当气温较高\n时，水泥凝结加速，砂浆拌制后的使用时间应予缩短。\n近年来，设计中对砌筑砂浆强度普遍提高，水泥用量增加，\n因此将砌筑砂浆拌合后的使用时间作了一些调整，统一按照水泥\n砂浆的使用时间进行控制，这对施工质量有利，又便于记忆和\n控制。\n4.0.12 我国近年颁布实施的现行国家标准《建筑结构可靠度设\n计标准》GB 50068 要求:“质量验收标准宜在统计理论的基础上\n制定>。现行国家标准《建筑工程施工质量验收统一标准》\nGB 50300 - 2001第 3.0.5 条规定，主控项目合格质量水平的生\n产方风险 〈或错判概率 c) 和使用方风险 〈或漏判概率 8B) 均不\n宜超过 5% 。这些要求和规定都是编制建筑工程施工质量验收规\n范应遵循的原则。\n国家标准《砌体工程施工质量验收规范》GB 50203 关于砌\n57\n",
+      "clean_text": "技术性能的型式检验中,包括挨用该外加剂砂浆砌筑的砌体强度\n指标检验,使用时应遵照执行。\n本条文由原规范的强制性条文修改为非强制性条文,是为了\n更方便地执行该条文的要求。\n4.0.8 磺筑砂浆各组成材料计量不精确,将直接影响砂浆实际\n的配合比,导致砂浆强度误差和离散性加大,不利于砌体砌筑质\n量的控制和砂浆强度的验收。为确保砂浆各组分材料的计量精\n确,本条文增加了质量计量的允许偏差。\n4.0.9 为了降低劳动强度和克服人工拌制砂浆不易搅拌均匀的\n缺点,规定砌筑砂浆应采用机械抄拌。同时,为使物料充分拌\n 合,保证砂浆拌合质量,对不同品种砂浆分别规定了搅拌时间的\n要求。\n4.0. 10 根据以前规范编制组所进行的试验和收集的国内资料分\n析,在一般气候情况下 ,水泥砂浆和水泥混合砂浆在3h 和4h 使\n用完,砂浆强度降低一般不超过 20% ,虽然对砌体强度有所影\n啊,但降低幅度在 10引以内,又因为大部分砂浆已在之前使用\n完毕,故对整个砌体的影响只局限于很小的范围。当气温较高\n时,水泥凝结加速,砂浆拌制后的使用时间应予缩短。\n近年来,设计中对砌筑砂浆强度普遍提高,水泥用量增加,\n因此将砌筑砂浆拌合后的使用时间作了一些调整,统一按照水泥\n砂浆的使用时间进行控制,这对施工质量有利,又便于记忆和\n控制。\n4.0.12 我国近年颁布实施的现行国家标准《建筑结构可靠度设\n计标准》GB 50068 要求:“质量验收标准宜在统计理论的基础上\n制定>。现行国家标准《建筑工程施工质量验收统一标准》\nGB 50300 - 2001第 3.0.5 条规定,主控项目合格质量水平的生\n产方风险 〈或错判概率 c) 和使用方风险 〈或漏判概率 8B) 均不\n宜超过 5% 。这些要求和规定都是编制建筑工程施工质量验收规\n范应遵循的原则。\n国家标准《砌体工程施工质量验收规范》GB 50203 关于砌\n57",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 67,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 730,
+      "unique_chars": 230,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "筑砂浆试块强度验收条件引自原《建筑安装工程质量检验评定标\n准 TJ 301- 74建筑工程》，并已执行多年。经分析发现，上述砌\n筑砂浆试块强度验收条件的确定较缺乏科学性，具体表现在以下\n几方面:\n1) 20 世纪 70 年代我国尚未采用极限状态设计方法，因\n此，对砌筑砂浆质量的评定也未考虑结构的可靠度\n原则。\n2) 当同一验收批砌筑砂浆试块抗压强度平均值等于设计\n强度等级所对应的立方体抗压强度时，其满足设计强\n度的概率太低，仅为 502%。\n3) 当砌筑砂浆试块强度等于设计强度等级所对应的立方\n体抗压强度的 75%时，砌体强度较设计值小 9狼一\n13如，这将对结构的安全使用产生不良影响。\n根据结构可靠度分析，当砌筑砂浆质量水平一般，即砂浆\n试块强度统计的变异系数为 0. 25，验收批彻筑砂浆试块抗压强\n度平均值为设计强度的 1. 10 倍时，砌筑砂浆强度达到和超过设\n计强度的统计概率为 65.5% ，砌体强度达到 95%%规范值的统计\n概率为 78.8%; 砌筑砂浆试块强度最小值为 85兴设计强度时，\n砌体强度值只较规范设计值降低 2色一8名，砌筑砂桨抗压强度\n”等于和大于 85%%设计强度的统计概率为 84. 1% 。还应指出，当\n砌筑砂浆试块改为带底试模制作后，砂浆试块强度统计的变异\n系数将较砖底试模减小，这对砌筑砂浆质量的提高和砌体质量\n是有利的。此外，磺体强度除与块体、砌筑砂桨强度直接相关\n外，尚与施工过程的质量控制有关，如砌筑砂浆的拌制质量及\n强度的离散性、块体砌筑前浇水湿润程度、砌筑手法、灰缝厚\n度及砂浆饱满度等。因此和欲保证砌体的强度，除应使块体和磺\n筑砂浆合格外，尚应加强施工过程控制，这是保证砌体施工质\n量的综合措施。\n鉴于上述分析，同时考虑砂浆拌制后到使用时存在的时间间\n隔对其强度的不利影响，本次规范修订中对砌筑砂浆试块抗压强\n58\n",
+      "clean_text": "筑砂浆试块强度验收条件引自原《建筑安装工程质量检验评定标\n准 TJ 301- 74建筑工程》,并已执行多年。经分析发现,上述砌\n筑砂浆试块强度验收条件的确定较缺乏科学性,具体表现在以下\n几方面:\n1) 20 世纪 70 年代我国尚未采用极限状态设计方法,因\n此,对砌筑砂浆质量的评定也未考虑结构的可靠度\n原则。\n2) 当同一验收批砌筑砂浆试块抗压强度平均值等于设计\n强度等级所对应的立方体抗压强度时,其满足设计强\n度的概率太低,仅为 502%。\n3) 当砌筑砂浆试块强度等于设计强度等级所对应的立方\n体抗压强度的 75%时,砌体强度较设计值小 9狼一\n13如,这将对结构的安全使用产生不良影响。\n根据结构可靠度分析,当砌筑砂浆质量水平一般,即砂浆\n试块强度统计的变异系数为 0. 25,验收批彻筑砂浆试块抗压强\n度平均值为设计强度的 1. 10 倍时,砌筑砂浆强度达到和超过设\n计强度的统计概率为 65.5% ,砌体强度达到 95%%规范值的统计\n概率为 78.8%; 砌筑砂浆试块强度最小值为 85兴设计强度时,\n砌体强度值只较规范设计值降低 2色一8名,砌筑砂桨抗压强度\n”等于和大于 85%%设计强度的统计概率为 84. 1% 。还应指出,当\n砌筑砂浆试块改为带底试模制作后,砂浆试块强度统计的变异\n系数将较砖底试模减小,这对砌筑砂浆质量的提高和砌体质量\n是有利的。此外,磺体强度除与块体、砌筑砂桨强度直接相关\n外,尚与施工过程的质量控制有关,如砌筑砂浆的拌制质量及\n强度的离散性、块体砌筑前浇水湿润程度、砌筑手法、灰缝厚\n度及砂浆饱满度等。因此和欲保证砌体的强度,除应使块体和磺\n筑砂浆合格外,尚应加强施工过程控制,这是保证砌体施工质\n量的综合措施。\n鉴于上述分析,同时考虑砂浆拌制后到使用时存在的时间间\n隔对其强度的不利影响,本次规范修订中对砌筑砂浆试块抗压强\n58",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 68,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 770,
+      "unique_chars": 242,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "度合格验收条件较原规范作了一定提高。砌筑砂浆拌制后随时间\n延续的强度变化规律是: 在一般气温〈低于 30 C) 情况下，砂\n奖拌制 2h一6h 后，强度降低 20儿一30欠，10h 降低 50%以上，\n24h 降低 70%以上。以上试验大多采用水泥混合砂浆。对水泥砂\n浆而言，由于水泥用量较多，砂浆的保水性又较水泥混合砂浆\n差，其影响程度会更大。当气温较高 (高于 30C) 情况下，砂\n浆强度下降幅度也将更大一些。\n\n当砂浆试块数量不足 3 组时，其强度的代表性较差，验收也\n存在较大风险，如只有 1 组试块时，其鲁判概率至少为 30%。\n因此，为确保砌体结构施工验收的可靠性，对重要房屋一个验收\n批砂浆试块的数量规定为不得少于3组。\n\n试验表明，砌筑砂浆的稠度对试块立方体抗压强度有一定影\n啊，特别是当采用带底试模时，这种影响将十分明显。为如实反\n映施工中砌筑砂浆的强度，制作砂桨试块的砂浆稠度应与配合比\n设计一致，在实际操作中应注意砌筑砂浆的用水量控制。此外，\n根据现行行业标准《预拌砂浆》JC/T 230 规定，预拌砂浆中的\n湿拌砂浆在交货时应进行稠度检验。\n\n对工厂生产的预拌砂浆、加气混凝土专用砂浆，由于其材料\n稳定，计量准确，砂浆质量较好，强度值离散性较小，故可适当\n减少现场砂浆试块的制作数量，但每验收批各类、各强度等级砂\n浆试块不应少于3 组。\n\n根据统计学原理，抽检子样容量越大则结果判定越准确。对\n砌体结构工程施工，通常在一个检验批留置的同类型、同强度等\n级的砂浆试块数量不多，故在砌筑砂浆试块抗压强度验收时，为\n使砂浆试块强度具有更好的代表性，减小强度评定风险，宜将多\n个检验批的同类型、同强度等级的砌筑砂桨作为一个验收批进行\n评定验收;当检验批的同类型、同强度等级砌筑砂浆试块组数较\n多时，砂浆强度验收也可按检验批进行，此时的砌筑砂浆验收批\n即等同于检验批。\n\n4.0.13 施工中，形筑砂桨强度直接关系砌体质量。因此，规定\n59\n",
+      "clean_text": "度合格验收条件较原规范作了一定提高。砌筑砂浆拌制后随时间\n延续的强度变化规律是: 在一般气温〈低于 30 C) 情况下,砂\n奖拌制 2h一6h 后,强度降低 20儿一30欠,10h 降低 50%以上,\n24h 降低 70%以上。以上试验大多采用水泥混合砂浆。对水泥砂\n浆而言,由于水泥用量较多,砂浆的保水性又较水泥混合砂浆\n差,其影响程度会更大。当气温较高 (高于 30C) 情况下,砂\n浆强度下降幅度也将更大一些。\n当砂浆试块数量不足 3 组时,其强度的代表性较差,验收也\n存在较大风险,如只有 1 组试块时,其鲁判概率至少为 30%。\n因此,为确保砌体结构施工验收的可靠性,对重要房屋一个验收\n批砂浆试块的数量规定为不得少于3组。\n试验表明,砌筑砂浆的稠度对试块立方体抗压强度有一定影\n啊,特别是当采用带底试模时,这种影响将十分明显。为如实反\n映施工中砌筑砂浆的强度,制作砂桨试块的砂浆稠度应与配合比\n设计一致,在实际操作中应注意砌筑砂浆的用水量控制。此外,\n根据现行行业标准《预拌砂浆》JC/T 230 规定,预拌砂浆中的\n湿拌砂浆在交货时应进行稠度检验。\n对工厂生产的预拌砂浆、加气混凝土专用砂浆,由于其材料\n稳定,计量准确,砂浆质量较好,强度值离散性较小,故可适当\n减少现场砂浆试块的制作数量,但每验收批各类、各强度等级砂\n浆试块不应少于3 组。\n根据统计学原理,抽检子样容量越大则结果判定越准确。对\n砌体结构工程施工,通常在一个检验批留置的同类型、同强度等\n级的砂浆试块数量不多,故在砌筑砂浆试块抗压强度验收时,为\n使砂浆试块强度具有更好的代表性,减小强度评定风险,宜将多\n个检验批的同类型、同强度等级的砌筑砂桨作为一个验收批进行\n评定验收;当检验批的同类型、同强度等级砌筑砂浆试块组数较\n多时,砂浆强度验收也可按检验批进行,此时的砌筑砂浆验收批\n即等同于检验批。\n4.0.13 施工中,形筑砂桨强度直接关系砌体质量。因此,规定\n59",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 69,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 51,
+      "unique_chars": 44,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "了在一些非正常情况下应测定工程实体中的砂浆或砌体的实际强\n实体检测以便于进行强度核算和结构加固处理。\n60\n",
+      "clean_text": "了在一些非正常情况下应测定工程实体中的砂浆或砌体的实际强\n实体检测以便于进行强度核算和结构加固处理。\n60",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 70,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 620,
+      "unique_chars": 235,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "S$ 砖砌体工程\n\nsS.1 一般规定\n5$.1.1 本条所列砖是指以传统标准砖基本斥寸 240mmX115mm\nX53mm 为基础，适当调整尺寸，采用烧结、蒸压养护或自然养\n护等工艺生产的长度不超过 240mm，宽度不超过 190mm，厚度\n不超过 115mnm 的实心或多孔 〈通孔、半言孔) 的主规格砖及其\n配砖。\n$.1.3 混凝土多孔砖、混凝土普通砖、蒸压灰砂砖、蒸压粉煤\n灰砖早期收缩值大，如果这时用于墙体上，很容易出现收缩裂\n缝。为有效控制墙体的这类裂缝产生，在砌筑时砖的产品龄期不\n应小于 28d，使其早期收缩值在此期间内完成大部分。实践证\n明，这是预防墙体早期开裂的一个重要技术措施。此外，混凝土\n多孔砖、混凝土普通砖的强度等级进场复验也需产品龄期\n为 28d。\n$.1.4 有冻胀环境和条件的地区，地面以下或防潮层以下的砌\n体，常处于潮湿的环境中，对多和孔砖砌体的耐久性能有不利影\n响。因此，现行国家标准《砌体结构设计规范》GB 50003 对多\n孔砖的使用作出了以下规定, “在冻胀地区，地面以下或防潮层\n以下的砌体，不宜采用多孔砖，如采用时，其孔洞应用水泥砂浆\n灌实。”鉴于多孔砖孔洞小且量大，施工中用水泥砂浆灌实费工、\n耗材、不易保证质量，故作本条规定。\n$.1.$ 不同品种砖的收缩特性的差异容易造成墙体收缩裂缝的\n产生。\n$.1.6 试验研究和工程实践证明，砖的湿润程度对砌体的施工\n质量影响较大: 干砖砌筑不仅不利于砂浆强度的正常增长，大大\n降低砌体强度，影响砌体的整体性，而且砌筑困难;吸水饱和的\n\n01\n",
+      "clean_text": "S$ 砖砌体工程\nsS.1 一般规定\n5$.1.1 本条所列砖是指以传统标准砖基本斥寸 240mmX115mm\nX53mm 为基础,适当调整尺寸,采用烧结、蒸压养护或自然养\n护等工艺生产的长度不超过 240mm,宽度不超过 190mm,厚度\n不超过 115mnm 的实心或多孔 〈通孔、半言孔) 的主规格砖及其\n配砖。\n$.1.3 混凝土多孔砖、混凝土普通砖、蒸压灰砂砖、蒸压粉煤\n灰砖早期收缩值大,如果这时用于墙体上,很容易出现收缩裂\n缝。为有效控制墙体的这类裂缝产生,在砌筑时砖的产品龄期不\n应小于 28d,使其早期收缩值在此期间内完成大部分。实践证\n明,这是预防墙体早期开裂的一个重要技术措施。此外,混凝土\n多孔砖、混凝土普通砖的强度等级进场复验也需产品龄期\n为 28d。\n$.1.4 有冻胀环境和条件的地区,地面以下或防潮层以下的砌\n体,常处于潮湿的环境中,对多和孔砖砌体的耐久性能有不利影\n响。因此,现行国家标准《砌体结构设计规范》GB 50003 对多\n孔砖的使用作出了以下规定, “在冻胀地区,地面以下或防潮层\n以下的砌体,不宜采用多孔砖,如采用时,其孔洞应用水泥砂浆\n灌实。”鉴于多孔砖孔洞小且量大,施工中用水泥砂浆灌实费工、\n耗材、不易保证质量,故作本条规定。\n$.1.$ 不同品种砖的收缩特性的差异容易造成墙体收缩裂缝的\n产生。\n$.1.6 试验研究和工程实践证明,砖的湿润程度对砌体的施工\n质量影响较大: 干砖砌筑不仅不利于砂浆强度的正常增长,大大\n降低砌体强度,影响砌体的整体性,而且砌筑困难;吸水饱和的\n01",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 71,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 803,
+      "unique_chars": 269,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "砖砌筑时，会使刚砌的砌体尺寸稳定性差，易出现墙体平面外弯\n曲，砂浆易流消，灰颖厚度不均，砌体强度降低。\n\n砖含水率对砌体抗压强度的影响，湖南大学曾通过试验研究\n得出两者之间的相关性，即砌体的抗压强度随砖含水率的增加而\n提高，反之亦然。根据砌体抗压强度影响系数公式得到，含水率\n为零的烧结夭土砖的砌体抗压强度仅为含水率为 15%砖的砌体\n抗压强度的 77%%。\n\n砖含水率对砌体抗剪强度的影响，国内外许多学者都进行过\n这方面的研究，试验资料较多，但结论并不完全相同。可以认\n为，各国〈地) 砖的性质不同，是试验结论不一致的主要原因。\n一般来说，砖砌体抗剪强度随着砖的湿润程度增加而提高，但是\n如果砖浇得过湿，砖表面的水膜将影响砖和砂浆间的粘结，对搞\n剪强度不利。美国 Robert 等在专著中指出: 砖的初始吸水速率\n是影响砌体抗剪强度的重要因素，并指出，初始吸水速率大的\n砖，必须在使用前预湿水，使其达到较佳范围时方能砌筑。前苏\n联学者认为，黏土砖的含水率对砌体粘结强度的影响还与砂浆的\n种类及砂浆稠度有关，砖含水率在一定范围时，砌体的抗剪强度\n得以提高。近年来，长沙理工大学等单位通过试验获取的数据和\n收集的国内诸多学者研究成果撰写的研究论文指出，非烧结砖的，\n\n”上墙含水率对砌体抗剪强度影响，存在着最佳相对含水率，其范\n\n围是 43%%一55外，并从试验结果看出，蒸压粉煤灰砖在绝干状\n态和吸水饱和状态时，抗剪强度均大大降低，约为最佳相对含水\n率的 30%一40听。\n\n鉴于上述分析，考虑各类砌筑用砖的吸水特性，如吸水率大\n小、吸水和失水速度快慢等的差异 〈有时存在十分明显的差异，\n例如从资料收集中得到，我国各地生产的烧结普通黏土砖的吸水\n率变化范围为 13. 2%%一21. 4只) ，砖砌筑时适宜的含水率也应有\n所不同。因此，需要在砌筑前对砖预湿的程度采用含水率控制是\n不适宜的，为了便于在施工中对适宜含水率有更清晰的了解和控\n制，块体砌筑时的适宜含水率宜采用相对含水率表示。根据国内\n62\n",
+      "clean_text": "砖砌筑时,会使刚砌的砌体尺寸稳定性差,易出现墙体平面外弯\n曲,砂浆易流消,灰颖厚度不均,砌体强度降低。\n砖含水率对砌体抗压强度的影响,湖南大学曾通过试验研究\n得出两者之间的相关性,即砌体的抗压强度随砖含水率的增加而\n提高,反之亦然。根据砌体抗压强度影响系数公式得到,含水率\n为零的烧结夭土砖的砌体抗压强度仅为含水率为 15%砖的砌体\n抗压强度的 77%%。\n砖含水率对砌体抗剪强度的影响,国内外许多学者都进行过\n这方面的研究,试验资料较多,但结论并不完全相同。可以认\n为,各国〈地) 砖的性质不同,是试验结论不一致的主要原因。\n一般来说,砖砌体抗剪强度随着砖的湿润程度增加而提高,但是\n如果砖浇得过湿,砖表面的水膜将影响砖和砂浆间的粘结,对搞\n剪强度不利。美国 Robert 等在专著中指出: 砖的初始吸水速率\n是影响砌体抗剪强度的重要因素,并指出,初始吸水速率大的\n砖,必须在使用前预湿水,使其达到较佳范围时方能砌筑。前苏\n联学者认为,黏土砖的含水率对砌体粘结强度的影响还与砂浆的\n种类及砂浆稠度有关,砖含水率在一定范围时,砌体的抗剪强度\n得以提高。近年来,长沙理工大学等单位通过试验获取的数据和\n收集的国内诸多学者研究成果撰写的研究论文指出,非烧结砖的,\n”上墙含水率对砌体抗剪强度影响,存在着最佳相对含水率,其范\n围是 43%%一55外,并从试验结果看出,蒸压粉煤灰砖在绝干状\n态和吸水饱和状态时,抗剪强度均大大降低,约为最佳相对含水\n率的 30%一40听。\n鉴于上述分析,考虑各类砌筑用砖的吸水特性,如吸水率大\n小、吸水和失水速度快慢等的差异 〈有时存在十分明显的差异,\n例如从资料收集中得到,我国各地生产的烧结普通黏土砖的吸水\n率变化范围为 13. 2%%一21. 4只) ,砖砌筑时适宜的含水率也应有\n所不同。因此,需要在砌筑前对砖预湿的程度采用含水率控制是\n不适宜的,为了便于在施工中对适宜含水率有更清晰的了解和控\n制,块体砌筑时的适宜含水率宜采用相对含水率表示。根据国内\n62",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 72,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 758,
+      "unique_chars": 290,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "外学者的试验研究成果和施工实践经验，以及国家标准《砌体工\n程施工质量验收规范》GB 50203 - 2002 的相关规定，本次规范\n修订按照块体吸水、失水速度快慢对烧结类、非烧结类块体的预\n湿程度采用相对含水率控制，并对适宜相对含水率范围分别作出\n了规定。\n$.1.7 巷砌体砌筑宜随铺砂浆随砌筑。采用铺浆法砌贷时，铺\n浆长度对砌体的抗前强度影响明显，陕西省建筑科学研究院的试\n验表明，在气温 15C时，铺浆后立即砌砖和铺浆后 3min 再砌\n砖，砌体的抗前强度相差 30%。气温较高时砖和砂浆中的水分\n蒸发较快，影响工人操作和砌筑质量，因而应缩短铺浆长度。\nS$.1.8 从有利于保证砌体的完整性、整体性和受力的合理性出\n发，强调本条所述部位应采用整砖丁砌。\nS$. 1.9 平拱式过深是弧拱式过深的一个特例，是矢高极小的一\n种拱形结构，拱底应有一定起拱量，从砖拱受力特点及施工工艺\n考虑，必须保证拱脚下面伸人墙内的长度，并保持枫形灰缝\n形态。\ns$.1. 10 过梁底部模板是砌筑过程中的承重结构，只有砂浆达到\n一定强度后，过梁部位砌体方能承受荷载作用，才能拆除底模。\n本次经修订的规范将砖过梁底部的模板及其支架拆除时对灰缝砂\n浆强度进行了提高，是为了更好地保证安全。\n$.1.11 多孔砖的孔洞垂直于受压面，能使砌体有较大的有效受\n压面积，有利于砂浆结合层进入上下砖块的孔洞中产生“销键”\n作用，提高砌体的抗前强度和砌体的整体性。此外，孔洞垂直于\n受压面砌筑也符合砌体强度试验时试件的砌贷方法。\nS.1.12 竖向灰颖砂浆的饱满度一般对砌体的抗压强度影响不\n大，但是对砌体的抗前强度影响明显。根据四川省建筑科学人研究\n院、南京新宁砖瓦厂等单位的试验结果得到: 当竖缝砂浆很不饱\n满甚至完全无砂浆时，其对角加载砌体的抗剪强度约降低 30久。\n此外,透明缝、瞪颖和假颖对房屋的使用功能也会产生不良\n影啊。\n\n63\n",
+      "clean_text": "外学者的试验研究成果和施工实践经验,以及国家标准《砌体工\n程施工质量验收规范》GB 50203 - 2002 的相关规定,本次规范\n修订按照块体吸水、失水速度快慢对烧结类、非烧结类块体的预\n湿程度采用相对含水率控制,并对适宜相对含水率范围分别作出\n了规定。\n$.1.7 巷砌体砌筑宜随铺砂浆随砌筑。采用铺浆法砌贷时,铺\n浆长度对砌体的抗前强度影响明显,陕西省建筑科学研究院的试\n验表明,在气温 15C时,铺浆后立即砌砖和铺浆后 3min 再砌\n砖,砌体的抗前强度相差 30%。气温较高时砖和砂浆中的水分\n蒸发较快,影响工人操作和砌筑质量,因而应缩短铺浆长度。\nS$.1.8 从有利于保证砌体的完整性、整体性和受力的合理性出\n发,强调本条所述部位应采用整砖丁砌。\nS$. 1.9 平拱式过深是弧拱式过深的一个特例,是矢高极小的一\n种拱形结构,拱底应有一定起拱量,从砖拱受力特点及施工工艺\n考虑,必须保证拱脚下面伸人墙内的长度,并保持枫形灰缝\n形态。\ns$.1. 10 过梁底部模板是砌筑过程中的承重结构,只有砂浆达到\n一定强度后,过梁部位砌体方能承受荷载作用,才能拆除底模。\n本次经修订的规范将砖过梁底部的模板及其支架拆除时对灰缝砂\n浆强度进行了提高,是为了更好地保证安全。\n$.1.11 多孔砖的孔洞垂直于受压面,能使砌体有较大的有效受\n压面积,有利于砂浆结合层进入上下砖块的孔洞中产生“销键”\n作用,提高砌体的抗前强度和砌体的整体性。此外,孔洞垂直于\n受压面砌筑也符合砌体强度试验时试件的砌贷方法。\nS.1.12 竖向灰颖砂浆的饱满度一般对砌体的抗压强度影响不\n大,但是对砌体的抗前强度影响明显。根据四川省建筑科学人研究\n院、南京新宁砖瓦厂等单位的试验结果得到: 当竖缝砂浆很不饱\n满甚至完全无砂浆时,其对角加载砌体的抗剪强度约降低 30久。\n此外,透明缝、瞪颖和假颖对房屋的使用功能也会产生不良\n影啊。\n63",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 73,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 732,
+      "unique_chars": 240,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "5.1.13 ”砖砌体的施工临时间断处的接楼部位是受力的薄弱点，\n为保证砌体的整体性，必须强调补砌时的要求。\ns$.2 主控项目\n\n5$.2.1 在正常施工条件下，砖砌体的强度取决于砖和砂浆的强\n度等级，为保证结构的受力性能和使用安全，砖和砂浆的强度等\n级必须符合设计要求。\n\n     烧结普通砖、混凝土实心砖检验批的数量，系参考砌体检验\n批划分的基本数量 〈250ms 砌体) 确定;伐结多孔砖、混凝土多\n孔砖、蒸压灰砂砖及蒸压粉煤灰砖检验批数量根据产品的特点并\n参考产品标准作了适当调整。\n5$. 2.2 ”水平灰缝砂浆饱满度不小于 80%%的规定沿用已入，根据\n四川省建筑科学研究院试验结果，当砂浆水平灰颖饱满度达到\n73%%时，则可达到设计规范所规定的砌体抗压强度值。砖柱为独\n立受力的重要构件，为保证其安全性，在本次规范修订中对水平\n灰颖砂浆饱满度的要求有所提高，并增加了对坚向灰缝亿满度的\n规定。\n5.2.3、5. 2.4 砖砌体转角处和交接处的砌筑和接楼质量，是保\n证砖砌体结构整体性能和抗震性能的关键之一，地震震害充分证\n\n”明了这一点。根据陕西省建筑科学研究院对交接处同时砌筑和不\n\n同留楼形式接楼部位连接性能的试验分析，同时砌筑的连接性能\n最佳; 留踏步楼 〈斜楼) 的次之;留直杰并按规定加拉结钢筋的\n再次之; 仅留直搓不加设拉结钢筋的最差。上述不同砌筑和留楼\n形式试件的水平抗拉力之比为 1.00、0.93、0.85、0.72。因此，\n对抗震设防烈度 8 度及8 度以上地区，不能同时砌筑时应留斜\n楼。对抗震设计烈度为6 度、7 度地区的临时间断处，人允许留直\n楼并按规定加设拉结钢筋，这主要是从实际出发，在保证施工质\n量的前提下，留直楼加设拉结钢钥时，其连接性能较留斜楼时降\n低有限，对抗震设计烈度不高的地区人允许采用留直楼加设拉结钢\n筋是可行的。\n04\n",
+      "clean_text": "5.1.13 ”砖砌体的施工临时间断处的接楼部位是受力的薄弱点,\n为保证砌体的整体性,必须强调补砌时的要求。\ns$.2 主控项目\n5$.2.1 在正常施工条件下,砖砌体的强度取决于砖和砂浆的强\n度等级,为保证结构的受力性能和使用安全,砖和砂浆的强度等\n级必须符合设计要求。\n     烧结普通砖、混凝土实心砖检验批的数量,系参考砌体检验\n批划分的基本数量 〈250ms 砌体) 确定;伐结多孔砖、混凝土多\n孔砖、蒸压灰砂砖及蒸压粉煤灰砖检验批数量根据产品的特点并\n参考产品标准作了适当调整。\n5$. 2.2 ”水平灰缝砂浆饱满度不小于 80%%的规定沿用已入,根据\n四川省建筑科学研究院试验结果,当砂浆水平灰颖饱满度达到\n73%%时,则可达到设计规范所规定的砌体抗压强度值。砖柱为独\n立受力的重要构件,为保证其安全性,在本次规范修订中对水平\n灰颖砂浆饱满度的要求有所提高,并增加了对坚向灰缝亿满度的\n规定。\n5.2.3、5. 2.4 砖砌体转角处和交接处的砌筑和接楼质量,是保\n证砖砌体结构整体性能和抗震性能的关键之一,地震震害充分证\n”明了这一点。根据陕西省建筑科学研究院对交接处同时砌筑和不\n同留楼形式接楼部位连接性能的试验分析,同时砌筑的连接性能\n最佳; 留踏步楼 〈斜楼) 的次之;留直杰并按规定加拉结钢筋的\n再次之; 仅留直搓不加设拉结钢筋的最差。上述不同砌筑和留楼\n形式试件的水平抗拉力之比为 1.00、0.93、0.85、0.72。因此,\n对抗震设防烈度 8 度及8 度以上地区,不能同时砌筑时应留斜\n楼。对抗震设计烈度为6 度、7 度地区的临时间断处,人允许留直\n楼并按规定加设拉结钢筋,这主要是从实际出发,在保证施工质\n量的前提下,留直楼加设拉结钢钥时,其连接性能较留斜楼时降\n低有限,对抗震设计烈度不高的地区人允许采用留直楼加设拉结钢\n筋是可行的。\n04",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 74,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 778,
+      "unique_chars": 263,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "多孔苇砌体斜杰长高比明确为不小于 1/2，是从多孔砖规格\n尺寸、组砌方法及施工实际出发考虑的。多孔砖砌体根据砖规格\n尺寸，留置斜杰的长高比一般为1:2。\n\n斜楼高度不得超过一步脚手架高度的规定，主要是为了尽量\n减少砌体的临时间断处对结构整体性的不利影响。\n\ns.3 一般项目\n$.3.1 本条是从确保砌体结构整体性和有利于结构承载出发，\n对组砌方法提出的基本要求，施工中应子满足。砖砌体的“通\n缝”系指相邻上下两皮砖搭接长度小于 25mm 的部位。本次规\n范修订对混水墙的最大通缝长度作了限制。此外，参考原国家标\n准《建筑工程质量检验评定标准》GHJ 301- 88第6.1.6条对砖\n砌体上下错颖的规定，将原规范“混水墙中长度大于或等于\n300mnm 的通缝每间不超过 3 处，且不得位于同一面墙体上”修\n改为“混水墙中不得有长度大于 300mm 的通缝，长度 200mm人~\n300mm 的通颖每间不得超过 3 处，且不得位于同一面墙体上?”。\n\n采用包心砌法的砖杜，质量难以控制和检查，往往会形成空\n心柱，降低了结构安全性。\n5$. 3.2 灰缝横平竖直，厚薄均匀，不仅使砌体表面美观，又使\n砌体的变形及传力均匀。此外，灰缝增厚砌体抗压强度降低，反\n之则砌体抗压强度提高;灰颖过薄将使块体间的粘结不良，产生\n局部挤压现象，也会降低砌体强度。湖南大学曾研究砌体灰缝厚\n度对砌体抗压强度的影响，经对国内外的一些试验数据进行回归\n分析后得出影响系数公式。根据该公式分析，对普通砖形体而\n言，与标准水平灰缝厚度 10mm 相比较，12mm 水平灰颖厚度砌\n体的抗压强度降低 5.4%; 8mnm 水平灰颖厚度砌体的抗压强度\n提高 6.1% 。对多和孔砖砌体，其变化幅度还要大些，与标准水平\n灰缝厚度 10mm 相比较，12mm 水平灰缝厚度砌体的抗压强度降\n低 9.1%; 8mm 水平灰缝厚度砌体的抗压强度提高 11. 1%。\n\n砌体竖向灰缝宽度过宽或过窑不仅影响观感质量，而且易造\n\n602\n",
+      "clean_text": "多孔苇砌体斜杰长高比明确为不小于 1/2,是从多孔砖规格\n尺寸、组砌方法及施工实际出发考虑的。多孔砖砌体根据砖规格\n尺寸,留置斜杰的长高比一般为1:2。\n斜楼高度不得超过一步脚手架高度的规定,主要是为了尽量\n减少砌体的临时间断处对结构整体性的不利影响。\ns.3 一般项目\n$.3.1 本条是从确保砌体结构整体性和有利于结构承载出发,\n对组砌方法提出的基本要求,施工中应子满足。砖砌体的“通\n缝”系指相邻上下两皮砖搭接长度小于 25mm 的部位。本次规\n范修订对混水墙的最大通缝长度作了限制。此外,参考原国家标\n准《建筑工程质量检验评定标准》GHJ 301- 88第6.1.6条对砖\n砌体上下错颖的规定,将原规范“混水墙中长度大于或等于\n300mnm 的通缝每间不超过 3 处,且不得位于同一面墙体上”修\n改为“混水墙中不得有长度大于 300mm 的通缝,长度 200mm人~\n300mm 的通颖每间不得超过 3 处,且不得位于同一面墙体上?”。\n采用包心砌法的砖杜,质量难以控制和检查,往往会形成空\n心柱,降低了结构安全性。\n5$. 3.2 灰缝横平竖直,厚薄均匀,不仅使砌体表面美观,又使\n砌体的变形及传力均匀。此外,灰缝增厚砌体抗压强度降低,反\n之则砌体抗压强度提高;灰颖过薄将使块体间的粘结不良,产生\n局部挤压现象,也会降低砌体强度。湖南大学曾研究砌体灰缝厚\n度对砌体抗压强度的影响,经对国内外的一些试验数据进行回归\n分析后得出影响系数公式。根据该公式分析,对普通砖形体而\n言,与标准水平灰缝厚度 10mm 相比较,12mm 水平灰颖厚度砌\n体的抗压强度降低 5.4%; 8mnm 水平灰颖厚度砌体的抗压强度\n提高 6.1% 。对多和孔砖砌体,其变化幅度还要大些,与标准水平\n灰缝厚度 10mm 相比较,12mm 水平灰缝厚度砌体的抗压强度降\n低 9.1%; 8mm 水平灰缝厚度砌体的抗压强度提高 11. 1%。\n砌体竖向灰缝宽度过宽或过窑不仅影响观感质量,而且易造\n602",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 75,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 561,
+      "unique_chars": 234,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "成灰颖砂浆饱满度较差，影响砌体的使用功能、整体性及降低确\n体的抗剪强度。因此，在本次规范修订中增加了砖砌体竖癌灰缝\n宽度的规定。\n\nS.3.3 本条所列砖砌体一般斥寸偏差，对整个建筑物的施工质\n量、建筑美观和确保有效使用面积均会产生影响，故施工中对其\n偏差应子以控制。\n\n对于钢锰混凝土楼、屋盖整体现浇的房屋，其结构整体性良\n好;对于装配整体式楼、屋盖结构，国家标准《砌体结构设计规\n范》GB 50003 - 2001 经修订后，加强了楼、屋盖结构的整体性\n规定: 在抗震设防地区，预制钢钥混凝土板板端应有伸出钢钥相\n互有效连接，并用混凝土浇筑成板带，其板端支夭长度不应小于\n60mm，板带宽不小于 80mm，混凝土强度等级不应低于 C20。\n另外，根据工程实践及调研结果看到，实际工程中砌体的轴线位\n置和墙面垂直度的偏差值均不大，但有时也会出现略大于《砌体\n工程施工质量验收规范》GB 50203 - 2002 允许偏差值的规定，\n这不符合主控项目的验收要求，如要返工将十分困难。鉴于上述\n分析，墙体轴线位置和墙面垂直度尺寸的最大偏差值按表中允许\n偏差控制施工质量 〈人允许有 20%%及以下的超差点的最大超差值\n为允许偏差值的1.5 倍) ，墙体的受力性能和楼、屋盖的安全性\n是能保证的。\n\n本次规范修订中，通过工程调查将门窗洞口高、宽〈后塞\n口) 的允许偏差由原规范的士5mm 增加为士10mm。\n\n66\n",
+      "clean_text": "成灰颖砂浆饱满度较差,影响砌体的使用功能、整体性及降低确\n体的抗剪强度。因此,在本次规范修订中增加了砖砌体竖癌灰缝\n宽度的规定。\nS.3.3 本条所列砖砌体一般斥寸偏差,对整个建筑物的施工质\n量、建筑美观和确保有效使用面积均会产生影响,故施工中对其\n偏差应子以控制。\n对于钢锰混凝土楼、屋盖整体现浇的房屋,其结构整体性良\n好;对于装配整体式楼、屋盖结构,国家标准《砌体结构设计规\n范》GB 50003 - 2001 经修订后,加强了楼、屋盖结构的整体性\n规定: 在抗震设防地区,预制钢钥混凝土板板端应有伸出钢钥相\n互有效连接,并用混凝土浇筑成板带,其板端支夭长度不应小于\n60mm,板带宽不小于 80mm,混凝土强度等级不应低于 C20。\n另外,根据工程实践及调研结果看到,实际工程中砌体的轴线位\n置和墙面垂直度的偏差值均不大,但有时也会出现略大于《砌体\n工程施工质量验收规范》GB 50203 - 2002 允许偏差值的规定,\n这不符合主控项目的验收要求,如要返工将十分困难。鉴于上述\n分析,墙体轴线位置和墙面垂直度尺寸的最大偏差值按表中允许\n偏差控制施工质量 〈人允许有 20%%及以下的超差点的最大超差值\n为允许偏差值的1.5 倍) ,墙体的受力性能和楼、屋盖的安全性\n是能保证的。\n本次规范修订中,通过工程调查将门窗洞口高、宽〈后塞\n口) 的允许偏差由原规范的士5mm 增加为士10mm。\n66",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 76,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 663,
+      "unique_chars": 256,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "6 混凝土小型空心砌块砌体工程\n6.1 一般规定\n\n6.1.2 编制小砌块平、立面排块图是施工准备的一项重要工作，\n也是保证小砌块墙体施工质量的重要技术措施。在编制时，宜由\n水电管线安装人员与土建施工人员共同商定。\n6.1.3 小砌块龄期达到 28d 之前，自身收缩速度较快，其后收\n缩速度减慢，且强度趋于稳定。为有效控制砌体收缩裂颖，检验\n小砌块的强度，规定砌体施工时所用的小砌块，产品龄期不应小\n于 28d。本次规范修订时，考虑到在施工中有时难于确定小砌块\n的生产日期，因此将本条文修改为非强制性条文。\n6.1.S 专用的小砌块砌筑砂桨是指符合现行行业标准《混凝土\n小型空心砌块和混凝土砖砌筑砂浆》JC 860 的砌筑砂浆，该砂\n浆可提高小砌块与砂浆间的粘结力，且施工性能好。\n6.1.6 用混北土填小砌块砌体一些部位的孔洞，属于构造措施，\n主要目的是提高砌体的耐久性及结构整体性。现行国家标准《砌\n体结构设计规范》GB 50003 有如下规定:“在冻胀地区，地面以\n下或防潮层以下的砌体……当采用混凝土砌块砌体时，其孔洞应\n采用强度等级不低于 Cb20 的混凝土灌实”。\n6.1.7 普通混凝土小砌块具有吸水率小和吸水、失水速度迟缓\n的特点，一般情况下砌墙时可不浇水。轻骨料混凝土小砌块的吸\n水率较大，吸水、失水速度较普通混凝土小砌块快，应提前对其\n涛水湿润。\n6.1.8 小砌块为薄壁、大孔且块体较大的建筑材料，单个块体\n如果存在破损、裂缝等质量缺陷，对砌体强度将产生不利影啊;\n小砌块的原有裂缝也容易发展并形成墙体新的裂颖。条文经改动\n 后较原规范和条文“承重墙体严禁使用断裂小砌块”更全面。\n\n67\n",
+      "clean_text": "6 混凝土小型空心砌块砌体工程\n6.1 一般规定\n6.1.2 编制小砌块平、立面排块图是施工准备的一项重要工作,\n也是保证小砌块墙体施工质量的重要技术措施。在编制时,宜由\n水电管线安装人员与土建施工人员共同商定。\n6.1.3 小砌块龄期达到 28d 之前,自身收缩速度较快,其后收\n缩速度减慢,且强度趋于稳定。为有效控制砌体收缩裂颖,检验\n小砌块的强度,规定砌体施工时所用的小砌块,产品龄期不应小\n于 28d。本次规范修订时,考虑到在施工中有时难于确定小砌块\n的生产日期,因此将本条文修改为非强制性条文。\n6.1.S 专用的小砌块砌筑砂桨是指符合现行行业标准《混凝土\n小型空心砌块和混凝土砖砌筑砂浆》JC 860 的砌筑砂浆,该砂\n浆可提高小砌块与砂浆间的粘结力,且施工性能好。\n6.1.6 用混北土填小砌块砌体一些部位的孔洞,属于构造措施,\n主要目的是提高砌体的耐久性及结构整体性。现行国家标准《砌\n体结构设计规范》GB 50003 有如下规定:“在冻胀地区,地面以\n下或防潮层以下的砌体......当采用混凝土砌块砌体时,其孔洞应\n采用强度等级不低于 Cb20 的混凝土灌实”。\n6.1.7 普通混凝土小砌块具有吸水率小和吸水、失水速度迟缓\n的特点,一般情况下砌墙时可不浇水。轻骨料混凝土小砌块的吸\n水率较大,吸水、失水速度较普通混凝土小砌块快,应提前对其\n涛水湿润。\n6.1.8 小砌块为薄壁、大孔且块体较大的建筑材料,单个块体\n如果存在破损、裂缝等质量缺陷,对砌体强度将产生不利影啊;\n小砌块的原有裂缝也容易发展并形成墙体新的裂颖。条文经改动\n 后较原规范和条文“承重墙体严禁使用断裂小砌块”更全面。\n67",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 77,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 744,
+      "unique_chars": 262,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "6.1.9、6.1.10 确保小砌块砌体的砌筑质量，可简单归纳为六\n个字: 对孔、错缝、反砌。所谓对孔，即在保证上下皮小砌块拱\n砌要求的前提下 ，使上皮小砌块的孔洞尽量对准下皮小砌块的孔\n洞，使上、下皮小砌块的壁、肋可较好传递紧向荷载，保证砌体\n的整体性及强度，所谓错颖，即上、下皮小砌块错开砌筑〈搭\n砌) ，以增强砌体的整体性，这属于砌筑工艺的基本要求; 所谓\n反砌，即小砌块生产时的底面朝上砌筑于墙体上，易于铺放砂浆\n和保证水平灰缝砂浆的饱满度，这也是确定砌体强度指标的试件\n的基本砌法。\n\n6.1.11 小砌块砌体相对于砖砌体，小砌块块体大，水平灰缝坐\n(铺) 浆面窗小，竖颖面积大，确筑一块费时多，为缩短坐〈铺)\n浆后的间隔时间，减少对砌筑质量的不良影响，特作此规定。\n6.1.13 灰缝经过刊平，将对表层砂浆起到压实作用，减少砂浆\n中水分的蒸发，有利于保证砂浆强度的增长。     |\n6.1.14 凡有芯柱之处均应设清扫口，一是用于清扫孔洞底撤落\n的杂物，二是便于上下芯柱钢筋连接。\n\n芯柱孔洞内壁的毛边、砂浆不仅使芯柱断面缩小，而且混人\n混凝土中还会影响其质量。\n\n6.1.15 小砌块灌孔混凝土系指符合现行行业标准《混凝土砌块\n” (砖)》确体用灌孔混凝土》JC 861 的专用混凝土，该混凝土性能\n好，对保证砌体施工质量和结构受力十分有利。\n\n5。12 汶川地震的震害表明，在遭遇地震时芯柱将发挥重要\n作用，在地震烈度较高的地区 ，芯柱破坏较为严重，而破坏的芯\n柱多数都存在将筑不密实的情况。由于芯柱混凝土较难以嵌筑密\n实,，因此，本次规范修订特别补充了芯柱的施工质量控制要求。\n\n6.2 主控项目\n6.2.1 在正常施工条件下，小砌块砌体的强度取决于小砌块和\n砌筑砂浆的强度等级; 芯柱混凝土强度等级也是砌体力学性能能\n否满足要求最基本的条件。因此，为保证结构的受力性能和使用\n68\n",
+      "clean_text": "6.1.9、6.1.10 确保小砌块砌体的砌筑质量,可简单归纳为六\n个字: 对孔、错缝、反砌。所谓对孔,即在保证上下皮小砌块拱\n砌要求的前提下 ,使上皮小砌块的孔洞尽量对准下皮小砌块的孔\n洞,使上、下皮小砌块的壁、肋可较好传递紧向荷载,保证砌体\n的整体性及强度,所谓错颖,即上、下皮小砌块错开砌筑〈搭\n砌) ,以增强砌体的整体性,这属于砌筑工艺的基本要求; 所谓\n反砌,即小砌块生产时的底面朝上砌筑于墙体上,易于铺放砂浆\n和保证水平灰缝砂浆的饱满度,这也是确定砌体强度指标的试件\n的基本砌法。\n6.1.11 小砌块砌体相对于砖砌体,小砌块块体大,水平灰缝坐\n(铺) 浆面窗小,竖颖面积大,确筑一块费时多,为缩短坐〈铺)\n浆后的间隔时间,减少对砌筑质量的不良影响,特作此规定。\n6.1.13 灰缝经过刊平,将对表层砂浆起到压实作用,减少砂浆\n中水分的蒸发,有利于保证砂浆强度的增长。     |\n6.1.14 凡有芯柱之处均应设清扫口,一是用于清扫孔洞底撤落\n的杂物,二是便于上下芯柱钢筋连接。\n芯柱孔洞内壁的毛边、砂浆不仅使芯柱断面缩小,而且混人\n混凝土中还会影响其质量。\n6.1.15 小砌块灌孔混凝土系指符合现行行业标准《混凝土砌块\n” (砖)》确体用灌孔混凝土》JC 861 的专用混凝土,该混凝土性能\n好,对保证砌体施工质量和结构受力十分有利。\n5。12 汶川地震的震害表明,在遭遇地震时芯柱将发挥重要\n作用,在地震烈度较高的地区 ,芯柱破坏较为严重,而破坏的芯\n柱多数都存在将筑不密实的情况。由于芯柱混凝土较难以嵌筑密\n实,,因此,本次规范修订特别补充了芯柱的施工质量控制要求。\n6.2 主控项目\n6.2.1 在正常施工条件下,小砌块砌体的强度取决于小砌块和\n砌筑砂浆的强度等级; 芯柱混凝土强度等级也是砌体力学性能能\n否满足要求最基本的条件。因此,为保证结构的受力性能和使用\n68",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 78,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 608,
+      "unique_chars": 242,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "安全，小砌块和芯柱混凝土、砌筑砂浆的强度等级必须符合设计\n6.2.2 小砌块砌体施工时对砂浆饱满度的要求，严于砖砌体的\n规定。究其原因: 一是由于小砌块壁较薄，肋较窗，小砌块与砂\n桨的烙结面不大;二是砂浆饱满度对砌体强度及墙体整体性影响\n远较传砌体大，其中，抗剪强度较低又是小砌块的一个弱点; 三\n征考虑了建筑物使用功能〈如防渗漏) 的需要。坚向灰缝人饱满度\n对防止墙体裂颖和渗水至关重要，故在本次修订中，将垂直灰颖\n的饱满度要求由原来的 80%%提高至 90%%。\n6.2.3 墙体转角处和纵横墙交接处同时砌筑可保证墙体结构整\n体性，其作用效果参见本规范 5. 2. 3 条文说明。由于受小砌块块\n体太二的影响，临时间断处斜楼长度与高度比例不同于砖砌体，\n故在修订时对斜楼的水平投影长度进行了调整。\n\n本次经修订的规范允许在施工洞口处预留直楼，但应在直楼\n处的两侧小砌块孔洞中灌实混凝土，以保证接楼处墙体的整体\n0.2.4 必柱在楼盖处不贯通将会大大削弱芯柱的抗震作用。芯\n柱混凝土淡筑质量对小砌块建筑的安全至关重要，根据5。12 汶\n川地震震害凋查分析，在小砌块建筑墙体中芯柱较普遍存在混凝\n土不密实的情况，甚至有的芯柱存在一段中缺失混凝土〈断柱)，\n从而导致墙体开裂、错位破坏较为严重。故在本次规范修订时增\n加了对芯柱混凝土浇筑质量的要求。\n\n6.3 一般项目\n6.3.1 小砌块水平灰颖厚度和竖向灰缝宽度的规定，可参阅本\n规范第 5. 3. 2 条说明，经多年施工经验表明，此规定是合适的。\n09\n",
+      "clean_text": "安全,小砌块和芯柱混凝土、砌筑砂浆的强度等级必须符合设计\n6.2.2 小砌块砌体施工时对砂浆饱满度的要求,严于砖砌体的\n规定。究其原因: 一是由于小砌块壁较薄,肋较窗,小砌块与砂\n桨的烙结面不大;二是砂浆饱满度对砌体强度及墙体整体性影响\n远较传砌体大,其中,抗剪强度较低又是小砌块的一个弱点; 三\n征考虑了建筑物使用功能〈如防渗漏) 的需要。坚向灰缝人饱满度\n对防止墙体裂颖和渗水至关重要,故在本次修订中,将垂直灰颖\n的饱满度要求由原来的 80%%提高至 90%%。\n6.2.3 墙体转角处和纵横墙交接处同时砌筑可保证墙体结构整\n体性,其作用效果参见本规范 5. 2. 3 条文说明。由于受小砌块块\n体太二的影响,临时间断处斜楼长度与高度比例不同于砖砌体,\n故在修订时对斜楼的水平投影长度进行了调整。\n本次经修订的规范允许在施工洞口处预留直楼,但应在直楼\n处的两侧小砌块孔洞中灌实混凝土,以保证接楼处墙体的整体\n0.2.4 必柱在楼盖处不贯通将会大大削弱芯柱的抗震作用。芯\n柱混凝土淡筑质量对小砌块建筑的安全至关重要,根据5。12 汶\n川地震震害凋查分析,在小砌块建筑墙体中芯柱较普遍存在混凝\n土不密实的情况,甚至有的芯柱存在一段中缺失混凝土〈断柱),\n从而导致墙体开裂、错位破坏较为严重。故在本次规范修订时增\n加了对芯柱混凝土浇筑质量的要求。\n6.3 一般项目\n6.3.1 小砌块水平灰颖厚度和竖向灰缝宽度的规定,可参阅本\n规范第 5. 3. 2 条说明,经多年施工经验表明,此规定是合适的。\n09",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 79,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 622,
+      "unique_chars": 236,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "7 石砌体工程\n\n7.1 一般规定\n7.1.2 对砌体所用石材的质量作出规定，以满足砌体的强度，\n耐久性及美观的要求。为了避免石材放射性物质对环境造成污染\n和人体造成的伤害，增加了对石材放射性进行检验的要求。\n7.1.4 为使毛石基础和料石基础与地基或基础热层结合紧密，\n保证传力均匀和石块平稳，故要求砌筑毛石基础时的第一皮石块\n应坐浆并将大面向下，砌筑料石基础时的第一皮石块应用丁砌层\n坐桨砌筑。\n7.1.5 毛石彻体中一些重要受力部位用较大的平毛石砌筑，是\n为了加强该部位砌体的整体性。同时，为使砌体传力均匀及搁置\n的梁、楼板 〈或屋面板) 平稳牢固，要求在每个楼层〈包括基\n础)砌体的顶面，选用较大的毛石砌贷。\n7.1.6 五砌体砌筑时砂浆是否饱满，是影响砌体整体性和砌体\n强度的一个重要因素。由于毛石形状不规则，棱角多，砌筑时容\n易形成空孙，为了保证确筑质量，施工中应特别注意防止石块间\n无浆直接接触或有空隙的现象。\n7.1.7 规定砌筑毛石挡土墙时，由于毛石大小和形状各异，因\n此应每砌 3 皮~4 皮石块作为一个分层高度，并通过对顶层石块\n的砌平，即大致平整 (为避免理解不准确，用“硝平”替代原规\n范的“找平”要求)，及时发现并纠正砌筑中的偏差，以你证工\n程质量。\n7.1.8 从挡士墙的整体性和稳定性考虑，对料石挡土墙，当设\n计未作具体要求时，从经济出发，中间部分可填砌毛石，但应使\n丁砌料石伸人毛石部分的长度不小于 200mm，以保证其整体性。\n7.1.9 五砌体的灰缝厚度按本条规定进行控制，经多年实践是\n\n70\n",
+      "clean_text": "7 石砌体工程\n7.1 一般规定\n7.1.2 对砌体所用石材的质量作出规定,以满足砌体的强度,\n耐久性及美观的要求。为了避免石材放射性物质对环境造成污染\n和人体造成的伤害,增加了对石材放射性进行检验的要求。\n7.1.4 为使毛石基础和料石基础与地基或基础热层结合紧密,\n保证传力均匀和石块平稳,故要求砌筑毛石基础时的第一皮石块\n应坐浆并将大面向下,砌筑料石基础时的第一皮石块应用丁砌层\n坐桨砌筑。\n7.1.5 毛石彻体中一些重要受力部位用较大的平毛石砌筑,是\n为了加强该部位砌体的整体性。同时,为使砌体传力均匀及搁置\n的梁、楼板 〈或屋面板) 平稳牢固,要求在每个楼层〈包括基\n础)砌体的顶面,选用较大的毛石砌贷。\n7.1.6 五砌体砌筑时砂浆是否饱满,是影响砌体整体性和砌体\n强度的一个重要因素。由于毛石形状不规则,棱角多,砌筑时容\n易形成空孙,为了保证确筑质量,施工中应特别注意防止石块间\n无浆直接接触或有空隙的现象。\n7.1.7 规定砌筑毛石挡土墙时,由于毛石大小和形状各异,因\n此应每砌 3 皮~4 皮石块作为一个分层高度,并通过对顶层石块\n的砌平,即大致平整 (为避免理解不准确,用“硝平”替代原规\n范的“找平”要求),及时发现并纠正砌筑中的偏差,以你证工\n程质量。\n7.1.8 从挡士墙的整体性和稳定性考虑,对料石挡土墙,当设\n计未作具体要求时,从经济出发,中间部分可填砌毛石,但应使\n丁砌料石伸人毛石部分的长度不小于 200mm,以保证其整体性。\n7.1.9 五砌体的灰缝厚度按本条规定进行控制,经多年实践是\n70",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 80,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 677,
+      "unique_chars": 242,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "可行的，既便于施工操作，又能满足确体强度和稳定性要求。本\n次规范修订中，增加的毛石砌体外露面的灰颖厚度规定，系根据\n原规范对毛石挡士墙的相应规定确定的。\n7.1.10 为了防止地面水渗入而造成挡土壤基础沉陷，或墙体受\n附加水压作用产生破坏或倒塌，因此要求挡土墙设置泄水孔，同\n时给出了泄水孔的玻水层的要求。\n7.1.11 挡土墙内侧回填土的质量是保证挡土墙可靠性的重要因\n素之一; 挡土墙顶部坡面便于排水，不会导致挡士墙内侧土含水\n量和墙的侧向土压力明显变化，以确保挡土墙的安全。\n7.1.12 据本条规定毛石和实心砖的组合墙中，毛石砌体与砖砌\n体应同时砌筑，是为了确保砌体的整体性。每隔4皮一6 皮砖用\n2 皮~3 皮丁砖与毛石砌体拉结砌合。这样既可保证拉结良好，\n又便于砌筑。\n7.1.13 据调查，一些地区有时为了就地取材和适应建筑要求，\n而采用砖和毛石两种材料分别砌筑纵墙和横墙。为了加强墙体的\n整体性和便于施工，故参照砖墙的留楼规定和本规范 7. 1.12 条\n对毛石和实心砖的组合墙的连接要求, 作出本条规定。\n7.2 主控项目\n7.2.1 在正常施工条件下，石砌体的强度取决于石材和砌筑砂\n浆强度等级，为保证结构的受力性能和使用安全，石材和砌筑砂\n浆的强度等级必须符合设计要求。\n7.2.2 砌体灰缝砂浆的饱满度，将直接影响石砌体的力学性能、\n整体性能和耐久性能。\n7.3 一般项目\n7.3.1 根据工程实践及调研结果，将原规范主挖项目中的轴线\n位置和墙面垂直度尺寸允许偏差检验纳入本和条文，条文说明参阅\n本规范第 5. 3. 3 条。砌体厚度项目中的毛石基础、毛料石基础和\n粗料石基础的一般尺十允许偏差下限为“0”控制，即不允许出\n71\n",
+      "clean_text": "可行的,既便于施工操作,又能满足确体强度和稳定性要求。本\n次规范修订中,增加的毛石砌体外露面的灰颖厚度规定,系根据\n原规范对毛石挡士墙的相应规定确定的。\n7.1.10 为了防止地面水渗入而造成挡土壤基础沉陷,或墙体受\n附加水压作用产生破坏或倒塌,因此要求挡土墙设置泄水孔,同\n时给出了泄水孔的玻水层的要求。\n7.1.11 挡土墙内侧回填土的质量是保证挡土墙可靠性的重要因\n素之一; 挡土墙顶部坡面便于排水,不会导致挡士墙内侧土含水\n量和墙的侧向土压力明显变化,以确保挡土墙的安全。\n7.1.12 据本条规定毛石和实心砖的组合墙中,毛石砌体与砖砌\n体应同时砌筑,是为了确保砌体的整体性。每隔4皮一6 皮砖用\n2 皮~3 皮丁砖与毛石砌体拉结砌合。这样既可保证拉结良好,\n又便于砌筑。\n7.1.13 据调查,一些地区有时为了就地取材和适应建筑要求,\n而采用砖和毛石两种材料分别砌筑纵墙和横墙。为了加强墙体的\n整体性和便于施工,故参照砖墙的留楼规定和本规范 7. 1.12 条\n对毛石和实心砖的组合墙的连接要求, 作出本条规定。\n7.2 主控项目\n7.2.1 在正常施工条件下,石砌体的强度取决于石材和砌筑砂\n浆强度等级,为保证结构的受力性能和使用安全,石材和砌筑砂\n浆的强度等级必须符合设计要求。\n7.2.2 砌体灰缝砂浆的饱满度,将直接影响石砌体的力学性能、\n整体性能和耐久性能。\n7.3 一般项目\n7.3.1 根据工程实践及调研结果,将原规范主挖项目中的轴线\n位置和墙面垂直度尺寸允许偏差检验纳入本和条文,条文说明参阅\n本规范第 5. 3. 3 条。砌体厚度项目中的毛石基础、毛料石基础和\n粗料石基础的一般尺十允许偏差下限为“0”控制,即不允许出\n71",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 81,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 119,
+      "unique_chars": 79,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "现负偏差，这一规定将有利于基础工程的安全可靠性。本次规范\n修订中考虑毛石墙砌体表面平整度难于检验，故删去了人允许偶差\n的规定。毛石墙砌体表面平整情况可通过规感检查作出评价。\n7.3.2 本条规定是为了加强砌体内部的拉结作用，保证砌体的\n整体性。\n\n72\n",
+      "clean_text": "现负偏差,这一规定将有利于基础工程的安全可靠性。本次规范\n修订中考虑毛石墙砌体表面平整度难于检验,故删去了人允许偶差\n的规定。毛石墙砌体表面平整情况可通过规感检查作出评价。\n7.3.2 本条规定是为了加强砌体内部的拉结作用,保证砌体的\n整体性。\n72",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 82,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 544,
+      "unique_chars": 211,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "8 配筋砌体工程\n\n8.1 一般规定\n8.1.1 为避免重复，本章在“一般规定”,“主控项目*, “一般\n项目”的条文内容上，尚应符合本规范第 5 章及第 6 章的规定。\n8.1.2 人参抑本规范第 6.1.5条及6.1.15 条文说明。\n8.1.3 磺体水平灰终中钢筋居中放置有两个目的; 一是对钢筋\n有较好的保护;二是有利于钢筋的锚固。\n\n8.2 主控项目\n8.2.1、8.2.2 配筋砌体中的钢筋品种、规格、数量和混凝土、\n砂浆的强度直接影响砌体的结构性能，因此应符合设计要求。\n8.2.3 构造柱是房屋抗震设防的重要措施，为保证构造柱与墙\n体的可靠连接，使构造柱能充分发挥其作用而提出了施工要求。\n外露的拉结钢筋有时会妨碍施工，必要时进行弯折是可以的，但\n不应随意弯折，以免钢筋在灰颖中产生松动和不平直，影响其锚\n固性能。\n8.2.4 本条文为原规范第 8. 1.3、8. 3. 5 条条文的合并及修改，\n因受力钢筋的连接方式及锚固、搭接长度对其受力至关重要，为\n保证配筋砌体的结构性能将该修改条文纳入主挖项目。\n\n8.3 一般项目\n8.3.1 构造柱位置及矢直度的允许偏差系根据《设置钢筋混凝\n土构造柱多层砖房抗震技术规范》JGJ/T 13 的规定而确定的，\n经多年工程实践，证明其尺寸允许偏差是适宜的。因构造柱位置\n及和对直度在允许偏益情况下不会明显影响结构安全，故将其由原\n\n73\n",
+      "clean_text": "8 配筋砌体工程\n8.1 一般规定\n8.1.1 为避免重复,本章在“一般规定”,“主控项目*, “一般\n项目”的条文内容上,尚应符合本规范第 5 章及第 6 章的规定。\n8.1.2 人参抑本规范第 6.1.5条及6.1.15 条文说明。\n8.1.3 磺体水平灰终中钢筋居中放置有两个目的; 一是对钢筋\n有较好的保护;二是有利于钢筋的锚固。\n8.2 主控项目\n8.2.1、8.2.2 配筋砌体中的钢筋品种、规格、数量和混凝土、\n砂浆的强度直接影响砌体的结构性能,因此应符合设计要求。\n8.2.3 构造柱是房屋抗震设防的重要措施,为保证构造柱与墙\n体的可靠连接,使构造柱能充分发挥其作用而提出了施工要求。\n外露的拉结钢筋有时会妨碍施工,必要时进行弯折是可以的,但\n不应随意弯折,以免钢筋在灰颖中产生松动和不平直,影响其锚\n固性能。\n8.2.4 本条文为原规范第 8. 1.3、8. 3. 5 条条文的合并及修改,\n因受力钢筋的连接方式及锚固、搭接长度对其受力至关重要,为\n保证配筋砌体的结构性能将该修改条文纳入主挖项目。\n8.3 一般项目\n8.3.1 构造柱位置及矢直度的允许偏差系根据《设置钢筋混凝\n土构造柱多层砖房抗震技术规范》JGJ/T 13 的规定而确定的,\n经多年工程实践,证明其尺寸允许偏差是适宜的。因构造柱位置\n及和对直度在允许偏益情况下不会明显影响结构安全,故将其由原\n73",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 83,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 69,
+      "unique_chars": 53,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "规范“主控项目”修改为“一般项目”进行质量验收。\n8.3.4 本条项目内容系引用现行国家标准《砌体结构设计规范》\n          GB 50003 的相关规定。\n74\n",
+      "clean_text": "规范“主控项目”修改为“一般项目”进行质量验收。\n8.3.4 本条项目内容系引用现行国家标准《砌体结构设计规范》\n          GB 50003 的相关规定。\n74",
+      "normalization_notes": []
+    },
+    {
+      "physical_page": 84,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 679,
+      "unique_chars": 235,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "9 填充墙砌体工程\n9.1 一般规定\n\n9.1.2 轻骨料混凝土小型空心砌块，为水泥胶凝增强的块体，\n以 28d 强度为标准设计强度，且龄期达到 28d 之前，自身收缩较\n快;! 葵压加气混凝土砌块出釜后虽然强度已达到要求，但出釜时\n含水率大多在 35%%一40欠，根据有关实验和资料介绍，在短期\n(Ci0d一30d) 制品的含水率下降一般不会超过 10%，特别是在大\n气湿度较高地区。为有效控制蒸压加气混凝土砌块上墙时的含水\n率和墙体收缩裂颖，对砌筑时的产品龄期进行了规定。\n\n胃外，现行行业标准《蒸压加气混凝土建筑应用技术规程》\nJGJ/工17-2008 第 3.0.4条规定“加气混凝土制品砌筑或安装\n时的含水率宜小于 30%”，本规范对此条规定予以引用。\n\n9. 1.3 用于填充墙的空心砖、葵压加气混凝土砌块、轻骨料混\n效土小型空心砌块强度不高，碰撞易碎，应在运输、装卸中做到\n文明装卸，以减少损耗和提高砌体外观质量。蒸压加气混凝土砌\n块吸水率可达 70加，为降低蒸压加气混凝土彻块砌筑时的含水\n率，减少墙体的收缩，有效控制收缩裂缝产生，蒸压加气混凝土\n砌块出釜后堆放及运输中应采取防雨措施。\n\n9.1.4、9.1.5 块体砌筑前浇水湿润，是为了增强与砌筑砂浆的\n粘结和砌筑砂浆强度增长的需要。\n\n本条系修改条文，主要修改内容为: 一是对原规范条文中\n“蒸压加气混凝土彻块砌筑时，应向砌筑面适量嵌水”的规定分\n为薄灰彻贷法砌筑和普通砌筑砂浆砌筑或蒸压加气混凝土砌块砌\n筑砂浆两种情况。其中，当采用薄灰砌筑法施工时，由于使用与\n其配套的专用砂浆，故不需对砌块浇 〈喷) 水湿润;，当采用普通\n砌贷砂浆或荧压加气混凝土砌块砌筑砂浆砌筑时，应在砌筑当天\n\n             75\n",
+      "clean_text": "9 填充墙砌体工程\n9.1 一般规定\n9.1.2 轻骨料混凝土小型空心砌块,为水泥胶凝增强的块体,\n以 28d 强度为标准设计强度,且龄期达到 28d 之前,自身收缩较\n快;! 葵压加气混凝土砌块出釜后虽然强度已达到要求,但出釜时\n含水率大多在 35%%一40欠,根据有关实验和资料介绍,在短期\n(Ci0d一30d) 制品的含水率下降一般不会超过 10%,特别是在大\n气湿度较高地区。为有效控制蒸压加气混凝土砌块上墙时的含水\n率和墙体收缩裂颖,对砌筑时的产品龄期进行了规定。\n胃外,现行行业标准《蒸压加气混凝土建筑应用技术规程》\nJGJ/工17-2008 第 3.0.4条规定“加气混凝土制品砌筑或安装\n时的含水率宜小于 30%”,本规范对此条规定予以引用。\n9. 1.3 用于填充墙的空心砖、葵压加气混凝土砌块、轻骨料混\n效土小型空心砌块强度不高,碰撞易碎,应在运输、装卸中做到\n文明装卸,以减少损耗和提高砌体外观质量。蒸压加气混凝土砌\n块吸水率可达 70加,为降低蒸压加气混凝土彻块砌筑时的含水\n率,减少墙体的收缩,有效控制收缩裂缝产生,蒸压加气混凝土\n砌块出釜后堆放及运输中应采取防雨措施。\n9.1.4、9.1.5 块体砌筑前浇水湿润,是为了增强与砌筑砂浆的\n粘结和砌筑砂浆强度增长的需要。\n本条系修改条文,主要修改内容为: 一是对原规范条文中\n“蒸压加气混凝土彻块砌筑时,应向砌筑面适量嵌水”的规定分\n为薄灰彻贷法砌筑和普通砌筑砂浆砌筑或蒸压加气混凝土砌块砌\n筑砂浆两种情况。其中,当采用薄灰砌筑法施工时,由于使用与\n其配套的专用砂浆,故不需对砌块浇 〈喷) 水湿润;,当采用普通\n砌贷砂浆或荧压加气混凝土砌块砌筑砂浆砌筑时,应在砌筑当天\n             75",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:9. 1.3 用于填充墙的空心砖、葵压加气混凝土砌块、轻骨料混"
+      ]
+    },
+    {
+      "physical_page": 85,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 739,
+      "unique_chars": 244,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "对砌块砌筑面喷水湿润。二是考虑轻骨料小型空心砌块种类多，\n吸水率有大有小，因此对吸水率大的小砌块应提前浇〈喷) 水湿\n润。三是砌筑前对块体浇喷水湿润程度作出规定，并用块体的相\n对含水率表示，这更为明确和便于控制。\n9.1.6 经多年的工程实践，当采用轻骨料混凝土小型空心砌块\n或蒸压加气混凝土填充墙施工时，除多水房间外可不需要在墙确\n部另砌烧结普通砖或多孔砖、普通混凝土小型空心砌块、现浇混\n凝土坎台等，因此本次规范修订将原规范条文进行了修改。\n浇筑一定高度混凝土坎台的目的，主要是考虑有利于提高多\n水房间填充墙墙底的防水效果。混凝土坎台高度由原规范“不宜\n小于 200mm”的规定修改为“宜为 150mm”，是考虑踢脚线\n(板) 便于遮盖填充墙底有可能产生的收缩裂缝。\n9.1.8 在填充墙中，由于荧压加气混凝土砌块砌体，轻骨料混\n凝土小型空心砌块砌体的收缩较大，强度不高，为防止或控制砌\n体干缩裂颖的产生，作出不应混砌的规定，以免不同性质的块体\n组砌在一起易引起收缩裂缝产生。对于窗台处和因构造需要，在\n填充墙底、项部及填充墙门窗洞口两侧上、中、下局部处，采用\n其他块体内砌和填塞时，由于这些部位的特殊性，不会对载体裂\n缝产生附加的不利影响。\n\n”9.1.9 本条文中“填充墙砌体的施工应待承重主体结构检验批\n验收合格后进行”系增加要求，这既是从施工实际出发，又对施\n工质量有保证;填充墙砌筑完成到与承重主体结构间的空〈缝)\n隙进行处理的间踊时间由至少 7d 修改为 14d。这些要求有利于\n承重主体结构施工质量不合格的处理，减少混凝土收缩对填充雯\n砌体的不利影响。\n\n9.2 主控项目\n9.2.1 为加强质量控制和验收，将原规范条文对砖、砌块的强\n度等级只检查产品合格证书、产品性能检测报告修改为查砖、小\n砌块强度等级的进场复验报告，并规定了抽检数量。\n/0\n",
+      "clean_text": "对砌块砌筑面喷水湿润。二是考虑轻骨料小型空心砌块种类多,\n吸水率有大有小,因此对吸水率大的小砌块应提前浇〈喷) 水湿\n润。三是砌筑前对块体浇喷水湿润程度作出规定,并用块体的相\n对含水率表示,这更为明确和便于控制。\n9.1.6 经多年的工程实践,当采用轻骨料混凝土小型空心砌块\n或蒸压加气混凝土填充墙施工时,除多水房间外可不需要在墙确\n部另砌烧结普通砖或多孔砖、普通混凝土小型空心砌块、现浇混\n凝土坎台等,因此本次规范修订将原规范条文进行了修改。\n浇筑一定高度混凝土坎台的目的,主要是考虑有利于提高多\n水房间填充墙墙底的防水效果。混凝土坎台高度由原规范“不宜\n小于 200mm”的规定修改为“宜为 150mm”,是考虑踢脚线\n(板) 便于遮盖填充墙底有可能产生的收缩裂缝。\n9.1.8 在填充墙中,由于荧压加气混凝土砌块砌体,轻骨料混\n凝土小型空心砌块砌体的收缩较大,强度不高,为防止或控制砌\n体干缩裂颖的产生,作出不应混砌的规定,以免不同性质的块体\n组砌在一起易引起收缩裂缝产生。对于窗台处和因构造需要,在\n填充墙底、项部及填充墙门窗洞口两侧上、中、下局部处,采用\n其他块体内砌和填塞时,由于这些部位的特殊性,不会对载体裂\n缝产生附加的不利影响。\n”9.1.9 本条文中“填充墙砌体的施工应待承重主体结构检验批\n验收合格后进行”系增加要求,这既是从施工实际出发,又对施\n工质量有保证;填充墙砌筑完成到与承重主体结构间的空〈缝)\n隙进行处理的间踊时间由至少 7d 修改为 14d。这些要求有利于\n承重主体结构施工质量不合格的处理,减少混凝土收缩对填充雯\n砌体的不利影响。\n9.2 主控项目\n9.2.1 为加强质量控制和验收,将原规范条文对砖、砌块的强\n度等级只检查产品合格证书、产品性能检测报告修改为查砖、小\n砌块强度等级的进场复验报告,并规定了抽检数量。\n/0",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 86,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 718,
+      "unique_chars": 261,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "9.2.2 汶川5. 12大地震震害表明: 当填充墙与主体结构间无\n连接或连接不牢，墙体在水平地震荷载作用下极易破坏和倒塌;\n填充墙与主体结构间的连接不合理，例如当设计中不考虑填充墙\n参与水平地震力作用，但由于施工原因导致填充墙与主体结构共\n同工作，使框架柱常产生柱上部的短柱剪切破坏，进而危及房屋\n结构的安全。\n\n经修订的现行国家标准《磺体结构设计规范》GB 50003 规\n定，填充墙与框架柱、梁的连接构造分为脱开方法和不脱开方法\n两类。鉴于此，本次规范修订时对条文进行了相应修改。\n9.2.3 近年来，填充墙与承重墙、柱、梁、板之间的拉结钢筋，\n施工中常采用后植筋，这种施工方法虽然方便，但常常因锚回胶\n或灌浆料质量问题，钻孔、清孔、注胶或灌浆操作不规范, 使钢\n筋锚固不牢，起不到应有的拉结作用。同时，对填充增植筋的锚\n固力检测的抽检数量及施工验收无相关规定，从而使填充墙后植\n拉结筋的施工质量验收流于形式。因此，在本次规范修订中修编\n组从确保工程质量考虑，增加应对填充墙的后植拉结钢筋进行现\n场非破坏性检验。检验荷载值系根据现行行业标准《混凝土结构\n后锚固技术规程》JGJ 145 确定，并按下式计算:\n\nNi 一0.904.                       (2)\n式中:，N一一后植筋锚固承载力谷载检验值;\n4.一一锚筋截面面积〈以钢筋直径 6emm 计);\n及一一锚筋屈服强度标准值。\n\n填充墙与承重墙、柱、梁、板之间的拉结钢筋锚固质量的判\n定，系参照现行国家标准《建筑结构检测技术标准》GB/T 50344\n计数抽样检测时对主控项目的检测判定规定。\n\n9.3 一般项目\n9.3.1 本次规范修订中，通过工程调查将门窗洞口高、宽〈后\n塞口) 的允许偏差由原规范的十mm 增加为士10mm。\n9.3.2 填充墙体的砂浆饱满度虽不会涉及结构的重大安全，但\n77\n",
+      "clean_text": "9.2.2 汶川5. 12大地震震害表明: 当填充墙与主体结构间无\n连接或连接不牢,墙体在水平地震荷载作用下极易破坏和倒塌;\n填充墙与主体结构间的连接不合理,例如当设计中不考虑填充墙\n参与水平地震力作用,但由于施工原因导致填充墙与主体结构共\n同工作,使框架柱常产生柱上部的短柱剪切破坏,进而危及房屋\n结构的安全。\n经修订的现行国家标准《磺体结构设计规范》GB 50003 规\n定,填充墙与框架柱、梁的连接构造分为脱开方法和不脱开方法\n两类。鉴于此,本次规范修订时对条文进行了相应修改。\n9.2.3 近年来,填充墙与承重墙、柱、梁、板之间的拉结钢筋,\n施工中常采用后植筋,这种施工方法虽然方便,但常常因锚回胶\n或灌浆料质量问题,钻孔、清孔、注胶或灌浆操作不规范, 使钢\n筋锚固不牢,起不到应有的拉结作用。同时,对填充增植筋的锚\n固力检测的抽检数量及施工验收无相关规定,从而使填充墙后植\n拉结筋的施工质量验收流于形式。因此,在本次规范修订中修编\n组从确保工程质量考虑,增加应对填充墙的后植拉结钢筋进行现\n场非破坏性检验。检验荷载值系根据现行行业标准《混凝土结构\n后锚固技术规程》JGJ 145 确定,并按下式计算:\nNi 一0.904.                       (2)\n式中:,N一一后植筋锚固承载力谷载检验值;\n4.一一锚筋截面面积〈以钢筋直径 6emm 计);\n及一一锚筋屈服强度标准值。\n填充墙与承重墙、柱、梁、板之间的拉结钢筋锚固质量的判\n定,系参照现行国家标准《建筑结构检测技术标准》GB/T 50344\n计数抽样检测时对主控项目的检测判定规定。\n9.3 一般项目\n9.3.1 本次规范修订中,通过工程调查将门窗洞口高、宽〈后\n塞口) 的允许偏差由原规范的十mm 增加为士10mm。\n9.3.2 填充墙体的砂浆饱满度虽不会涉及结构的重大安全,但\n77",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 87,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 250,
+      "unique_chars": 124,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "会对墙体的使用功能产生影响，应予规定。砂浆饱满度的具体规\n定是参照本规范第 5 章、第 6 章的规定确定的。\n\n9.3.4 错缝搭砌及竖向通颖长度的限制是增强砌体整体性的\n需要。\n\n9.3.5 蒸压加气混凝土砌块尺寸比空心砖、轻骨料混凝土小型\n空心砌块大，故当其采用普通砌筑砂浆时，砌体水平灰颖厚度和\n坚向灰缝宽度的规定要稍大一些。灰颖过厚和过宽，不仅浪费友\n筑砂浆，而且砌体灰颖的收缩也将加大，不利于确体裂缝的控\n制。当蒸压加气混凝土砌块砌体采用加气混凝土粘结砂浆进行薄\n其砌筑法施工时，水平灰颖厚度和竖向灰缝宽度可以大大减薄。\n78\n",
+      "clean_text": "会对墙体的使用功能产生影响,应予规定。砂浆饱满度的具体规\n定是参照本规范第 5 章、第 6 章的规定确定的。\n9.3.4 错缝搭砌及竖向通颖长度的限制是增强砌体整体性的\n需要。\n9.3.5 蒸压加气混凝土砌块尺寸比空心砖、轻骨料混凝土小型\n空心砌块大,故当其采用普通砌筑砂浆时,砌体水平灰颖厚度和\n坚向灰缝宽度的规定要稍大一些。灰颖过厚和过宽,不仅浪费友\n筑砂浆,而且砌体灰颖的收缩也将加大,不利于确体裂缝的控\n制。当蒸压加气混凝土砌块砌体采用加气混凝土粘结砂浆进行薄\n其砌筑法施工时,水平灰颖厚度和竖向灰缝宽度可以大大减薄。\n78",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 88,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 638,
+      "unique_chars": 232,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "10 冬期施工\n10.0.1 室外日平均气温连续 5d 稳定低于 5C时，作为划定冬\n期施工的界限，其技术效果和经济效果均比较好。若冬期施工期\n规定得太短，或者应采取冬期施工措施时没有采取，都会导致技\n术上的失误，造成工程质量事故; 若冬期施工期规定得太长，将\n增加冬期施工费用和工程造价，并给施工带来不必要的厅烦。\n10.0.2 砌体工程冬期施工，由于气温低，必须采取一些必要的\n冬期施工措施来确保工程质量，同时又要保证常温施工情况下的\n一些工程质量要求。因此，质量验收除应符合本章规定外，尚应\n符合本规范前面各章的要求及现行行业标准《建筑工程冬期施工\n规程》JGJ/TI 104 的规定。\n10.0.3 砌体工程在冬期施工过程中，只有加强管理，制定完整\n的冬期施工方案，才能保证冬期施工技术措施的落实和工程\n质量。\n10.0.4 石灰膏、电石膏等若受冻使用，将直接影响砂浆强度。\n\n砂中含有冰块和大于 10mm 的冻结块，将影响砂浆的均匀\n性、强度增长和砌体灰缝厚度的控制。\n\n遭水浸冻的砖或其他块体，使用时将降低它们与砂浆的粘结\n强度，并因它们的温度较低而影响砂浆强度的增长，因此规定砌\n体用块体不得遭水浸冻。\n\n10.0.5 为了解冬期施工措施 〈如挫用防冻剂或其他措施) 的效\n\n果及砌筑砂浆的质量，应增留与砌体同条件养护的砂浆试块，测\n\n试检验所需龄期和转人常温 28d 的强度。\n\n10.0.6 实践证明，在冻胀基土上砌筑基础，待基土解冻时会因\n\n不均匀沉降造成基础和上部结构破坏; 施工期间和回填十前如地\n\n基受冻，会因地基冻胀造成砌体胀裂或因地基土解冻造成砌体\n79\n",
+      "clean_text": "10 冬期施工\n10.0.1 室外日平均气温连续 5d 稳定低于 5C时,作为划定冬\n期施工的界限,其技术效果和经济效果均比较好。若冬期施工期\n规定得太短,或者应采取冬期施工措施时没有采取,都会导致技\n术上的失误,造成工程质量事故; 若冬期施工期规定得太长,将\n增加冬期施工费用和工程造价,并给施工带来不必要的厅烦。\n10.0.2 砌体工程冬期施工,由于气温低,必须采取一些必要的\n冬期施工措施来确保工程质量,同时又要保证常温施工情况下的\n一些工程质量要求。因此,质量验收除应符合本章规定外,尚应\n符合本规范前面各章的要求及现行行业标准《建筑工程冬期施工\n规程》JGJ/TI 104 的规定。\n10.0.3 砌体工程在冬期施工过程中,只有加强管理,制定完整\n的冬期施工方案,才能保证冬期施工技术措施的落实和工程\n质量。\n10.0.4 石灰膏、电石膏等若受冻使用,将直接影响砂浆强度。\n砂中含有冰块和大于 10mm 的冻结块,将影响砂浆的均匀\n性、强度增长和砌体灰缝厚度的控制。\n遭水浸冻的砖或其他块体,使用时将降低它们与砂浆的粘结\n强度,并因它们的温度较低而影响砂浆强度的增长,因此规定砌\n体用块体不得遭水浸冻。\n10.0.5 为了解冬期施工措施 〈如挫用防冻剂或其他措施) 的效\n果及砌筑砂浆的质量,应增留与砌体同条件养护的砂浆试块,测\n试检验所需龄期和转人常温 28d 的强度。\n10.0.6 实践证明,在冻胀基土上砌筑基础,待基土解冻时会因\n不均匀沉降造成基础和上部结构破坏; 施工期间和回填十前如地\n基受冻,会因地基冻胀造成砌体胀裂或因地基土解冻造成砌体\n79",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 89,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 729,
+      "unique_chars": 270,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "损坏。\n10.0.7 烧结普通砖、烧结多孔砖、蒸压灰砂砖、蒸压粉煤灰\n砖、人烧结空心砖、表压加气混凝土砌块、吸水率较大的轻骨料混\n凝土小型空心砌块的湿润程度对砌体强度的影响较大，特别对搞\n剪强度的影响更为明显，故规定在气温高于 0*C 条件下砌筑时，\n应浇水湿润。在气温低于、等于 0C条件下砌筑时如再浇水，水\n将在块体表面结成冰薄膜，会降低与砂浆的粘结，同时也给施工\n操作带来诸多不便。此时，应适当增加砂浆稠度，以便施工操\n作、保证砂浆强度和增强砂浆与块体间的粘结效果。普通混凝土\n小型空心砌块、混凝土砖因吸水率小和初始吸水速度慢在砌筑施\n工中不需浇 〈距) 水湿润。\n\n抗震设防烈度为 9 度的地区，因地震时产生的地震反应十分\n强烈，故对施工提出严格要求。\n10.0.8 这是为了避免砂浆拌合时因水和砂过热造成水泥假凝而\n影响施工。\n10. 0.9 根据国家现有经济和技术水平，北方地区已极少采用冻\n结法施工，因此，正在修订的行业标准《建筑工程冬期施工规\n程》JGJ/ZTIT 104 取消了砌体冻结施工。所以，本规范也相应删去\n砌体冻结法施工的内容。\n\n修订的行业标准《建筑工程冬期施工规程》JGJ/T 104 将毛\n盐砂浆法纳入外加剂法，为了统一，不再单提氯盐砂浆法。\n\n砂浆使用温度的规定主要是考虑在砌筑过程中砂浆能保持良\n好的流动性，从而保证灰颖砂浆的饱满度和粘结强度。\n10.0.10 主要目的是保证砌体中砂浆具有一定温度以利其强度\n增长。\n10. 0.11 ”为有利于砌体强度的增长 ，暖棚内应保持一定的温度。\n表中最少养护期是根据砂浆强度和养护温度之间的关系确定的。\n砂浆强度达到设计强度的 30% ，即达到砂浆允许受冻临界强度\n值后，拆除暖棚后遇到负温度也不会引起强度损失。\n10. 0.12 ”本条文根据修订的行业标准《建筑工程冬期施工规程》\n80\n",
+      "clean_text": "损坏。\n10.0.7 烧结普通砖、烧结多孔砖、蒸压灰砂砖、蒸压粉煤灰\n砖、人烧结空心砖、表压加气混凝土砌块、吸水率较大的轻骨料混\n凝土小型空心砌块的湿润程度对砌体强度的影响较大,特别对搞\n剪强度的影响更为明显,故规定在气温高于 0*C 条件下砌筑时,\n应浇水湿润。在气温低于、等于 0C条件下砌筑时如再浇水,水\n将在块体表面结成冰薄膜,会降低与砂浆的粘结,同时也给施工\n操作带来诸多不便。此时,应适当增加砂浆稠度,以便施工操\n作、保证砂浆强度和增强砂浆与块体间的粘结效果。普通混凝土\n小型空心砌块、混凝土砖因吸水率小和初始吸水速度慢在砌筑施\n工中不需浇 〈距) 水湿润。\n抗震设防烈度为 9 度的地区,因地震时产生的地震反应十分\n强烈,故对施工提出严格要求。\n10.0.8 这是为了避免砂浆拌合时因水和砂过热造成水泥假凝而\n影响施工。\n10. 0.9 根据国家现有经济和技术水平,北方地区已极少采用冻\n结法施工,因此,正在修订的行业标准《建筑工程冬期施工规\n程》JGJ/ZTIT 104 取消了砌体冻结施工。所以,本规范也相应删去\n砌体冻结法施工的内容。\n修订的行业标准《建筑工程冬期施工规程》JGJ/T 104 将毛\n盐砂浆法纳入外加剂法,为了统一,不再单提氯盐砂浆法。\n砂浆使用温度的规定主要是考虑在砌筑过程中砂浆能保持良\n好的流动性,从而保证灰颖砂浆的饱满度和粘结强度。\n10.0.10 主要目的是保证砌体中砂浆具有一定温度以利其强度\n增长。\n10. 0.11 ”为有利于砌体强度的增长 ,暖棚内应保持一定的温度。\n表中最少养护期是根据砂浆强度和养护温度之间的关系确定的。\n砂浆强度达到设计强度的 30% ,即达到砂浆允许受冻临界强度\n值后,拆除暖棚后遇到负温度也不会引起强度损失。\n10. 0.12 ”本条文根据修订的行业标准《建筑工程冬期施工规程》\n80",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:10. 0.9 根据国家现有经济和技术水平,北方地区已极少采用冻",
+        "spaced_clause_number:10. 0.11 ”为有利于砌体强度的增长 ,暖棚内应保持一定的温度。",
+        "spaced_clause_number:10. 0.12 ”本条文根据修订的行业标准《建筑工程冬期施工规程》"
+      ]
+    },
+    {
+      "physical_page": 90,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 117,
+      "unique_chars": 83,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "JGJ/T 104 相应规定进行了修改，以保证工程质量。有关研究表\n明，当气温等于或低于一15C时，砂浆受冻后强度损失约为\n10上一30上。\n10. 0. 13 ”挨毛盐的砂浆氯离子含量较大，为避免氯离子对钢筋\n的腐蚀，确保结构的耐久性，作此规定。\n\n81\n",
+      "clean_text": "JGJ/T 104 相应规定进行了修改,以保证工程质量。有关研究表\n明,当气温等于或低于一15C时,砂浆受冻后强度损失约为\n10上一30上。\n10. 0. 13 ”挨毛盐的砂浆氯离子含量较大,为避免氯离子对钢筋\n的腐蚀,确保结构的耐久性,作此规定。\n81",
+      "normalization_notes": [
+        "nfkc_normalized",
+        "spaced_clause_number:10. 0. 13 ”挨毛盐的砂浆氯离子含量较大,为避免氯离子对钢筋"
+      ]
+    },
+    {
+      "physical_page": 91,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 75,
+      "unique_chars": 56,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "11 了于分部工程验收\n11.0.4 砌体中的裂缝常有发生，上且又涉及工程质量的验收。因\n此，本条分两种情况，对裂缝是否影响结构安全性作了不同的验\n收规定。\n62\n",
+      "clean_text": "11 了于分部工程验收\n11.0.4 砌体中的裂缝常有发生,上且又涉及工程质量的验收。因\n此,本条分两种情况,对裂缝是否影响结构安全性作了不同的验\n收规定。\n62",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    },
+    {
+      "physical_page": 92,
+      "role": "explanation",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 45,
+      "unique_chars": 24,
+      "image_area_ratio": 0.9139,
+      "aspect_ratio": 0.7069,
+      "double_spread": false,
+      "book_page_side": "none",
+      "book_page": null,
+      "bbox": null,
+      "raw_text": "sa\n            as\nss                  统一书号，15112 .20670\n1511220670  手机发送忆JJ 男         定   价，  1  元\n",
+      "clean_text": "sa\n            as\nss                  统一书号,15112 .20670\n1511220670  手机发送忆JJ 男         定   价,  1  元",
+      "normalization_notes": [
+        "nfkc_normalized"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 165,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 2,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 161,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 3,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 333,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 4,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 292,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 5,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 523,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 6,
+      "role": "body",
+      "part": "正文",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 424,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 7,
+      "role": "toc",
+      "part": "",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 71,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 8,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 46,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 9,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 733,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 10,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 393,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 11,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 245,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "1.0.1",
+        "1.0.3",
+        "1.0.4",
+        "1.0.5"
+      ]
+    },
+    {
+      "page": 12,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 592,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "2.0.1",
+        "2.0.2",
+        "2.0.3",
+        "2.0.4",
+        "2.0.5",
+        "2.0.6",
+        "2.0.7"
+      ]
+    },
+    {
+      "page": 13,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 516,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "2.0.10",
+        "2.0.11",
+        "2.0.12",
+        "2.0.13",
+        "2.0.14",
+        "2.0.8",
+        "2.0.9"
+      ]
+    },
+    {
+      "page": 14,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 478,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "3.0.1",
+        "3.0.2",
+        "3.0.3",
+        "3.0.4",
+        "3.0.5",
+        "3.0.6",
+        "3.0.7",
+        "3.0.8"
+      ]
+    },
+    {
+      "page": 15,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 468,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "3.0.10",
+        "3.0.11",
+        "3.0.6",
+        "3.0.9"
+      ]
+    },
+    {
+      "page": 16,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 492,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "3.0.12",
+        "3.0.13",
+        "3.0.14",
+        "3.0.15"
+      ]
+    },
+    {
+      "page": 17,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 628,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "3.0.15",
+        "3.0.16",
+        "3.0.17",
+        "3.0.18",
+        "3.0.19",
+        "3.0.20"
+      ]
+    },
+    {
+      "page": 18,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 277,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "3.0.20",
+        "3.0.21",
+        "3.0.22",
+        "3.0.23",
+        "3.0.24"
+      ]
+    },
+    {
+      "page": 19,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 544,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.0.1",
+        "4.0.2",
+        "4.0.3"
+      ]
+    },
+    {
+      "page": 20,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 516,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.0.3",
+        "4.0.4",
+        "4.0.5"
+      ]
+    },
+    {
+      "page": 21,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 688,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.0.10",
+        "4.0.11",
+        "4.0.12",
+        "4.0.6",
+        "4.0.7",
+        "4.0.8",
+        "4.0.9"
+      ]
+    },
+    {
+      "page": 22,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 535,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.0.12",
+        "4.0.13"
+      ]
+    },
+    {
+      "page": 23,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 633,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "5.1.1",
+        "5.1.10",
+        "5.1.2",
+        "5.1.3",
+        "5.1.4",
+        "5.1.5",
+        "5.1.6",
+        "5.1.7",
+        "5.1.8",
+        "5.1.9"
+      ]
+    },
+    {
+      "page": 24,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 671,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "5.1.10",
+        "5.1.12",
+        "5.1.13",
+        "5.1.14",
+        "5.2.1"
+      ]
+    },
+    {
+      "page": 25,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 399,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "5.2.1",
+        "5.2.4"
+      ]
+    },
+    {
+      "page": 26,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 385,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "5.2.4",
+        "5.3.2",
+        "5.3.3"
+      ]
+    },
+    {
+      "page": 27,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 25,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "5.3.3"
+      ]
+    },
+    {
+      "page": 28,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 635,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "6.1.1",
+        "6.1.10",
+        "6.1.11",
+        "6.1.12",
+        "6.1.2",
+        "6.1.3",
+        "6.1.4",
+        "6.1.5",
+        "6.1.6",
+        "6.1.7",
+        "6.1.8",
+        "6.1.9"
+      ]
+    },
+    {
+      "page": 29,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 551,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "6.1.12",
+        "6.1.13",
+        "6.1.14",
+        "6.1.16",
+        "6.2.1",
+        "6.2.2"
+      ]
+    },
+    {
+      "page": 30,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 405,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "6.2.2",
+        "6.2.3",
+        "6.2.4",
+        "6.3.1",
+        "6.3.2"
+      ]
+    },
+    {
+      "page": 31,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 581,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "6.3.2",
+        "7.1.1",
+        "7.1.2",
+        "7.1.3",
+        "7.1.4",
+        "7.1.5",
+        "7.1.6",
+        "7.1.7",
+        "7.1.8",
+        "7.1.9"
+      ]
+    },
+    {
+      "page": 32,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 529,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "7.1.10",
+        "7.1.11",
+        "7.1.12",
+        "7.1.13",
+        "7.1.9",
+        "7.2.1",
+        "7.2.2",
+        "7.3.1"
+      ]
+    },
+    {
+      "page": 33,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 426,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "7.3.1",
+        "7.3.2"
+      ]
+    },
+    {
+      "page": 34,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 512,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "7.3.2",
+        "8.1.1",
+        "8.1.2",
+        "8.1.3",
+        "8.2.1",
+        "8.2.3"
+      ]
+    },
+    {
+      "page": 35,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 410,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "8.2.3",
+        "8.2.4",
+        "8.3.1",
+        "8.3.2",
+        "8.3.3"
+      ]
+    },
+    {
+      "page": 36,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 291,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "8.3.3",
+        "8.3.4"
+      ]
+    },
+    {
+      "page": 37,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 599,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "8.3.4",
+        "9.1.1",
+        "9.1.3",
+        "9.1.4",
+        "9.1.5",
+        "9.1.6"
+      ]
+    },
+    {
+      "page": 38,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 668,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "9.1.7",
+        "9.1.8",
+        "9.1.9",
+        "9.2.2",
+        "9.2.3"
+      ]
+    },
+    {
+      "page": 39,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 259,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "9.2.3",
+        "9.3.1",
+        "9.3.2"
+      ]
+    },
+    {
+      "page": 40,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 563,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "9.3.2",
+        "9.3.3",
+        "9.3.4",
+        "9.3.5"
+      ]
+    },
+    {
+      "page": 41,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 519,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "10.0.1",
+        "10.0.2",
+        "10.0.3",
+        "10.0.4",
+        "10.0.5",
+        "10.0.6",
+        "10.0.7",
+        "9.3.5"
+      ]
+    },
+    {
+      "page": 42,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 416,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "10.0.10",
+        "10.0.11",
+        "10.0.12",
+        "10.0.13",
+        "10.0.7",
+        "10.0.8",
+        "10.0.9"
+      ]
+    },
+    {
+      "page": 43,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 430,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "10.0.13",
+        "11.0.1",
+        "11.0.2",
+        "11.0.3",
+        "11.0.4"
+      ]
+    },
+    {
+      "page": 44,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 273,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "A.0.1",
+        "A.0.2",
+        "A.0.3"
+      ]
+    },
+    {
+      "page": 45,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 315,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "A.0.3"
+      ]
+    },
+    {
+      "page": 46,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 447,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "A.0.3"
+      ]
+    },
+    {
+      "page": 47,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 205,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "A.0.3"
+      ]
+    },
+    {
+      "page": 48,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 415,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "A.0.3"
+      ]
+    },
+    {
+      "page": 49,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 412,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "A.0.3"
+      ]
+    },
+    {
+      "page": 50,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 344,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "A.0.3",
+        "B.0.1",
+        "B.0.2"
+      ]
+    },
+    {
+      "page": 51,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 207,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "C.0.1"
+      ]
+    },
+    {
+      "page": 52,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 257,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 53,
+      "role": "appendix",
+      "part": "附录",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 238,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 54,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 29,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 55,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 587,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 56,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 37,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": []
+    },
+    {
+      "page": 57,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 357,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "1.0.1",
+        "1.0.2",
+        "1.0.3",
+        "1.0.4"
+      ]
+    },
+    {
+      "page": 58,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 643,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "1.0.4",
+        "3.0.1",
+        "3.0.2",
+        "3.0.4"
+      ]
+    },
+    {
+      "page": 59,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 732,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "3.0.10",
+        "3.0.11",
+        "3.0.12",
+        "3.0.4",
+        "3.0.5",
+        "3.0.6",
+        "3.0.7",
+        "3.0.8",
+        "3.0.9"
+      ]
+    },
+    {
+      "page": 60,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 670,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "3.0.12",
+        "3.0.14"
+      ]
+    },
+    {
+      "page": 61,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 394,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "3.0.14"
+      ]
+    },
+    {
+      "page": 62,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 782,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "3.0.14",
+        "3.0.16",
+        "3.0.18",
+        "3.0.19",
+        "3.0.20",
+        "3.0.21",
+        "3.0.22"
+      ]
+    },
+    {
+      "page": 63,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 335,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "3.0.22"
+      ]
+    },
+    {
+      "page": 64,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 478,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "3.0.22",
+        "4.0.1",
+        "4.0.2",
+        "4.0.3"
+      ]
+    },
+    {
+      "page": 65,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 579,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.0.3",
+        "4.0.4",
+        "4.0.5",
+        "4.0.6",
+        "4.0.7"
+      ]
+    },
+    {
+      "page": 66,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 736,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.0.10",
+        "4.0.12",
+        "4.0.7",
+        "4.0.8",
+        "4.0.9"
+      ]
+    },
+    {
+      "page": 67,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 730,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.0.12"
+      ]
+    },
+    {
+      "page": 68,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 770,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.0.12",
+        "4.0.13"
+      ]
+    },
+    {
+      "page": 69,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 51,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.0.13"
+      ]
+    },
+    {
+      "page": 70,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 620,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "4.0.13",
+        "5.1.3",
+        "5.1.4",
+        "5.1.5",
+        "5.1.6"
+      ]
+    },
+    {
+      "page": 71,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 803,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "5.1.6"
+      ]
+    },
+    {
+      "page": 72,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 758,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "5.1.10",
+        "5.1.11",
+        "5.1.12",
+        "5.1.6",
+        "5.1.7",
+        "5.1.8",
+        "5.1.9"
+      ]
+    },
+    {
+      "page": 73,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 732,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "5.1.13"
+      ]
+    },
+    {
+      "page": 74,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 778,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "5.1.13",
+        "5.3.1"
+      ]
+    },
+    {
+      "page": 75,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 561,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "5.3.1",
+        "5.3.3"
+      ]
+    },
+    {
+      "page": 76,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 663,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "5.3.3",
+        "6.1.2",
+        "6.1.3",
+        "6.1.5",
+        "6.1.6",
+        "6.1.7",
+        "6.1.8"
+      ]
+    },
+    {
+      "page": 77,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 744,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "6.1.11",
+        "6.1.13",
+        "6.1.14",
+        "6.1.15",
+        "6.1.8",
+        "6.2.1"
+      ]
+    },
+    {
+      "page": 78,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 608,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "6.2.1",
+        "6.2.2",
+        "6.2.3",
+        "6.3.1"
+      ]
+    },
+    {
+      "page": 79,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 622,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "6.3.1",
+        "7.1.2",
+        "7.1.4",
+        "7.1.5",
+        "7.1.6",
+        "7.1.7",
+        "7.1.8",
+        "7.1.9"
+      ]
+    },
+    {
+      "page": 80,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 677,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "7.1.10",
+        "7.1.11",
+        "7.1.12",
+        "7.1.13",
+        "7.1.9",
+        "7.2.1",
+        "7.2.2",
+        "7.3.1"
+      ]
+    },
+    {
+      "page": 81,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 119,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "7.3.1",
+        "7.3.2"
+      ]
+    },
+    {
+      "page": 82,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 544,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "7.3.2",
+        "8.1.1",
+        "8.1.2",
+        "8.1.3",
+        "8.2.3",
+        "8.2.4",
+        "8.3.1"
+      ]
+    },
+    {
+      "page": 83,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 69,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "8.3.1",
+        "8.3.4"
+      ]
+    },
+    {
+      "page": 84,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 679,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "8.3.4",
+        "9.1.2",
+        "9.1.3"
+      ]
+    },
+    {
+      "page": 85,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 739,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "9.1.3",
+        "9.1.6",
+        "9.1.8",
+        "9.2.1"
+      ]
+    },
+    {
+      "page": 86,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 718,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "9.2.2",
+        "9.2.3",
+        "9.3.1",
+        "9.3.2"
+      ]
+    },
+    {
+      "page": 87,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 250,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "9.3.2",
+        "9.3.4",
+        "9.3.5"
+      ]
+    },
+    {
+      "page": 88,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 638,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "10.0.1",
+        "10.0.2",
+        "10.0.3",
+        "10.0.4",
+        "10.0.5",
+        "10.0.6",
+        "9.3.5"
+      ]
+    },
+    {
+      "page": 89,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 729,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "10.0.10",
+        "10.0.11",
+        "10.0.12",
+        "10.0.6",
+        "10.0.7",
+        "10.0.8",
+        "10.0.9"
+      ]
+    },
+    {
+      "page": 90,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 117,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "10.0.12",
+        "10.0.13"
+      ]
+    },
+    {
+      "page": 91,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 75,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "10.0.13",
+        "11.0.4"
+      ]
+    },
+    {
+      "page": 92,
+      "role": "explanation",
+      "part": "条文说明",
+      "extraction": "ocr",
+      "readable": "ocr_suspect",
+      "char_count": 45,
+      "double_spread": false,
+      "book_page": null,
+      "clause_nos": [
+        "11.0.4"
+      ]
+    }
+  ]
+}

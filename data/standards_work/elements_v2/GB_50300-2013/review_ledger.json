@@ -1,0 +1,1549 @@
+{
+  "edition_id": "GB 50300-2013",
+  "standard_code": "GB 50300-2013",
+  "doc_type": "engineering_standard",
+  "source_pdf_sha256": "601d66445bcfaed9adae5efd1030230ccb379972e73acdd4714069b2bd1eaf24",
+  "page_count": 63,
+  "extractor_version": "v2.0.0",
+  "pages": [
+    {
+      "page": 1,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 2,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 3,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 4,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 5,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 6,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 7,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 8,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 9,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 10,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 11,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 12,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 13,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 14,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 15,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 16,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 17,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 18,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 19,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 20,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 21,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 22,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 23,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 24,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 25,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 26,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 27,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 28,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 29,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 30,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 31,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 32,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 33,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 34,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 35,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 36,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 37,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 38,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 39,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 40,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 41,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 42,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 43,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 44,
+      "state": "ocr_suspect",
+      "extraction": "hybrid",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 45,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 46,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 47,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 48,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 49,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 50,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 51,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 52,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 53,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 54,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 55,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 56,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 57,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 58,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 59,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 60,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 61,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 62,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "page": 63,
+      "state": "readable",
+      "extraction": "text_layer",
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    }
+  ],
+  "clauses": [
+    {
+      "clause_no": "1.0.1",
+      "part": "正文",
+      "text_sha256": "01b9e68848aad3f58012c5fd502d7d172947388f0f29a7d87eaf2c1e57f2fa06",
+      "page_from": 8,
+      "page_to": 8,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "1.0.2",
+      "part": "正文",
+      "text_sha256": "08212bc05f2f216786f0cdfce409947fc83b8ead5c2dff872cde6605b7e34d79",
+      "page_from": 8,
+      "page_to": 8,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "1.0.3",
+      "part": "正文",
+      "text_sha256": "8b77ca207b85b633cef1ae7dbaca15c4e0abb283dca1e5a849a58362dfff4fd4",
+      "page_from": 8,
+      "page_to": 8,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.0.1",
+      "part": "正文",
+      "text_sha256": "4814ee39eb9ae4a34684459a1a5d6ab64b2d1b289a21724380c4101fb55c97ed",
+      "page_from": 9,
+      "page_to": 10,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.0.2",
+      "part": "正文",
+      "text_sha256": "673330a993ceddba5ee92eece0d50298432420ade882c89824e6a3f787557cff",
+      "page_from": 9,
+      "page_to": 9,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.0.3",
+      "part": "正文",
+      "text_sha256": "41cde42b672707d5299de76f2b04848818d22a3c07b418b72bc019fa49f66707",
+      "page_from": 9,
+      "page_to": 9,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.0.4",
+      "part": "正文",
+      "text_sha256": "6cacadcf66f9d6895cf3e8bd89e5803a5702a18c072ebb66b3cbad28893eb622",
+      "page_from": 9,
+      "page_to": 9,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.0.5",
+      "part": "正文",
+      "text_sha256": "1e389571bda7b0e8d0630c78c918f7db31c5104b2688a51f9b199cecebfb7436",
+      "page_from": 9,
+      "page_to": 9,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.0.6",
+      "part": "正文",
+      "text_sha256": "b8cf52bc236fe46e39fc42bb8c2968ece91074722b1f32ab3f98201d81cc056b",
+      "page_from": 9,
+      "page_to": 9,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.0.7",
+      "part": "正文",
+      "text_sha256": "828e08320394a8529b19eb0cf591e49437e7490062b3fb8519b724bfff2e829e",
+      "page_from": 9,
+      "page_to": 10,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.0.8",
+      "part": "正文",
+      "text_sha256": "53d7c33ec687cdfcdd94f7e8bab845112f70e63a63b5d0de44d3e59c55de9a8d",
+      "page_from": 10,
+      "page_to": 10,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.0.9",
+      "part": "正文",
+      "text_sha256": "ce1dd24c112f68d932b5f6d3ed7388bf557fe3ed052f884e21a56cc70c664c43",
+      "page_from": 10,
+      "page_to": 10,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.0.11",
+      "part": "正文",
+      "text_sha256": "c749a62bc13e69e1b640c14fac40853462bda2b8f0202add19fd4a30f2251801",
+      "page_from": 10,
+      "page_to": 10,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.0.12",
+      "part": "正文",
+      "text_sha256": "f8f80f7c772ad5206222fd514ef25e52080c4381c95623e251a2fc2086c89d1a",
+      "page_from": 10,
+      "page_to": 10,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.0.13",
+      "part": "正文",
+      "text_sha256": "bfa4f9914768e1ff59ab1b9ff8fb0d800d8713178c4b32d10157b2528d5bc0f7",
+      "page_from": 10,
+      "page_to": 10,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.0.14",
+      "part": "正文",
+      "text_sha256": "b2224a75f5324f1647970abcd1fdc1d6c355573ae65a1a44bb541790ea7ba19a",
+      "page_from": 10,
+      "page_to": 10,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.0.15",
+      "part": "正文",
+      "text_sha256": "2929fb0fd633a9f15adb932f135e373fa28ad076306336ec2d01dc739df795f5",
+      "page_from": 10,
+      "page_to": 10,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.0.16",
+      "part": "正文",
+      "text_sha256": "5426f6ccd6d8a4ad771daf6f27e9ee88eda0919b0e916b2adf7515efe0c072ce",
+      "page_from": 10,
+      "page_to": 10,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.0.17",
+      "part": "正文",
+      "text_sha256": "ffd0bc141920bb077fe077395eb7ee16ac520b5748552b8bc8b1ec982640a742",
+      "page_from": 10,
+      "page_to": 10,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.1",
+      "part": "正文",
+      "text_sha256": "ef7deaf74580345adda26ab136522d5c81d1634b3b880e2080c9144b9cce09b8",
+      "page_from": 11,
+      "page_to": 11,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.2",
+      "part": "正文",
+      "text_sha256": "1c85f1fa073d22a69756e7bfa3624addda17686f8cbb28e3ec276199fbd67b91",
+      "page_from": 11,
+      "page_to": 11,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.3",
+      "part": "正文",
+      "text_sha256": "029ade8c5c1f81d86fe37bf40fc1039c78ea665d91eb45a2cec3b8e15b251cab",
+      "page_from": 11,
+      "page_to": 11,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.4",
+      "part": "正文",
+      "text_sha256": "732afeb031ee0d1331049618147cbf4cf3c23c9fa56bd8554258cb24d48aa7c5",
+      "page_from": 11,
+      "page_to": 11,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.5",
+      "part": "正文",
+      "text_sha256": "434fbfe96123bb44f82352951a767b55cc5600603f6ab25e4f25ce0fb2f0b7b0",
+      "page_from": 12,
+      "page_to": 12,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.6",
+      "part": "正文",
+      "text_sha256": "b8aff3f6c1e52668d38b359f774b5dbb2db85a4611b41c994aa12df5f0ba20a5",
+      "page_from": 12,
+      "page_to": 12,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.7",
+      "part": "正文",
+      "text_sha256": "1b1572fa317b87dc9233cdb08299a60eda5dc5258234703cce89314539a4f8e0",
+      "page_from": 12,
+      "page_to": 12,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.8",
+      "part": "正文",
+      "text_sha256": "52f3055d737cb6500c63d4a55678dbe4e29ce41f882592010efd18421f47cf83",
+      "page_from": 12,
+      "page_to": 12,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.9",
+      "part": "正文",
+      "text_sha256": "303c062df520606192bd4b6c0440e677713cbed5b2e165f896006b0a568a4774",
+      "page_from": 12,
+      "page_to": 13,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.10",
+      "part": "正文",
+      "text_sha256": "77461e10b7b63855a82e870d77af397ae951bbcb53f7ecc2ae0056b29c092e5d",
+      "page_from": 13,
+      "page_to": 13,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "4.0.1",
+      "part": "正文",
+      "text_sha256": "6f76ec5023ea7f8408bcb5ec2ca9db0fef3e2b618f5bb23309a5a6d8b2cabe7d",
+      "page_from": 14,
+      "page_to": 14,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "4.0.2",
+      "part": "正文",
+      "text_sha256": "6dad2bbacbb68beabe80f93b3cef2716be313296ec49605f9d28e36497666007",
+      "page_from": 14,
+      "page_to": 14,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "4.0.3",
+      "part": "正文",
+      "text_sha256": "7b366b2b477489ab6f9b9115f31bf985f5a0bb6b5842459495ab55bbe461942f",
+      "page_from": 14,
+      "page_to": 14,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "4.0.4",
+      "part": "正文",
+      "text_sha256": "9ed98fc0342fb37548d13769ec40738a7be8c7fbf77cae1a21e7e92e44d89951",
+      "page_from": 14,
+      "page_to": 14,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "4.0.5",
+      "part": "正文",
+      "text_sha256": "129df6c58e9d789e6f38f7d611d8147028ab2dae378bf33e56e038f7d39ce382",
+      "page_from": 14,
+      "page_to": 14,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "4.0.6",
+      "part": "正文",
+      "text_sha256": "1fa8a0cc477e458a9307c0c9f12888bda182d50dfd3185725ecb670bc5b177c8",
+      "page_from": 14,
+      "page_to": 14,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "4.0.7",
+      "part": "正文",
+      "text_sha256": "67f40cfc9cb4ee2005863086ae5a2b0f324544d473fd38664d43cbd32d484aa7",
+      "page_from": 14,
+      "page_to": 14,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "4.0.8",
+      "part": "正文",
+      "text_sha256": "8918e7cf2fbf07a4b0fe43a25457d44e83a945d645b7076e8d4f8e481c3eb11a",
+      "page_from": 14,
+      "page_to": 14,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "5.0.1",
+      "part": "正文",
+      "text_sha256": "79cba79826706f4b6d191b7030085970626e897ea2b6a16b2c49d807f96fbddb",
+      "page_from": 15,
+      "page_to": 15,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "5.0.2",
+      "part": "正文",
+      "text_sha256": "514bb56012dfdada99315476156bc022904e9f1daf143038edbef705be9f60aa",
+      "page_from": 15,
+      "page_to": 15,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "5.0.3",
+      "part": "正文",
+      "text_sha256": "61dff833b9a5f37350e07046740f4f578d594253c8188bb8a734ca3beb7012d3",
+      "page_from": 15,
+      "page_to": 15,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "5.0.4",
+      "part": "正文",
+      "text_sha256": "fefaeec5f62e12eebd9097dc25f618d38544560fe8a115a2f2e865f27b29955e",
+      "page_from": 15,
+      "page_to": 15,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "5.0.5",
+      "part": "正文",
+      "text_sha256": "866ddd837fa6b6cff4c3a4fb2ba6cc7b2a2ac6ceb8667ec13b78d25d10564806",
+      "page_from": 15,
+      "page_to": 16,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "5.0.6",
+      "part": "正文",
+      "text_sha256": "3f1bd5de5d6c7c68b5faeb1928d859f8666b27956367350e0c76ff954f279f78",
+      "page_from": 16,
+      "page_to": 16,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "5.0.7",
+      "part": "正文",
+      "text_sha256": "d0126e6b6168ce66be0636c11dbbc3cbd26634dc2b78259a7e8dcb7d0bf62a65",
+      "page_from": 16,
+      "page_to": 16,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "5.0.8",
+      "part": "正文",
+      "text_sha256": "47f4b4e23390688d57070fce8f05300de7f5086e13004b8bc0d7263fc3e88901",
+      "page_from": 16,
+      "page_to": 16,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "6.0.1",
+      "part": "正文",
+      "text_sha256": "e7b3d6a47849a8a2ba24a475ca5013c23c3a3fabba6e8db1370ba4fd7c42dde8",
+      "page_from": 17,
+      "page_to": 17,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "6.0.2",
+      "part": "正文",
+      "text_sha256": "7b19356c0cc9b733fe0fb624f5fdb5191ddcc5d19a34c86680e9f90ca252ac3f",
+      "page_from": 17,
+      "page_to": 17,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "6.0.3",
+      "part": "正文",
+      "text_sha256": "cf328776b73f434b3bec45b4fb82ab1f9d3495b70e2eeb69b672290ce268e67d",
+      "page_from": 17,
+      "page_to": 17,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "6.0.4",
+      "part": "正文",
+      "text_sha256": "e16f5d5d6c756f4faa87a50cadbe290a8bd9ffcb81c539930c862efc856ac132",
+      "page_from": 17,
+      "page_to": 17,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "6.0.5",
+      "part": "正文",
+      "text_sha256": "af9eb3d8f9c8a41ad8bd4d022073ac51c78cc304f987b7bf3bc18a042184a21f",
+      "page_from": 17,
+      "page_to": 17,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "6.0.6",
+      "part": "正文",
+      "text_sha256": "47cb81f33296a734f1bba7d724978b027ba2e7314968336e2fcc92cc788908d7",
+      "page_from": 17,
+      "page_to": 17,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "H.0.1",
+      "part": "附录",
+      "text_sha256": "0971da1e9ac5d33d6704e12aa99c28c9f0aa7d08a5b070baf1056a9a4cc0871b",
+      "page_from": 34,
+      "page_to": 34,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "H.0.2",
+      "part": "附录",
+      "text_sha256": "12bf08353a0e590a57ba85b8b41929f866446f3e4d04b1082432467745b67ece",
+      "page_from": 34,
+      "page_to": 42,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "1.0.1",
+      "part": "条文说明",
+      "text_sha256": "387e7e367bd3547cbee625ba645f167c897798270088147e0d9726517a0500e6",
+      "page_from": 47,
+      "page_to": 47,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "1.0.2",
+      "part": "条文说明",
+      "text_sha256": "a7c1806e6ef349498c43e37332e156b15a98603739b3d663db725a2db155e92d",
+      "page_from": 47,
+      "page_to": 47,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "1.0.3",
+      "part": "条文说明",
+      "text_sha256": "d5f8a3c251860adc37b026e5efb8e5f917cd9b39e39d205fc4f0527b2b474db6",
+      "page_from": 47,
+      "page_to": 48,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.1",
+      "part": "条文说明",
+      "text_sha256": "ccf8fb9a5204e31ae7e192e5a978e2ef1da64bbb3d95fca9dfb1b46363780735",
+      "page_from": 49,
+      "page_to": 49,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.2",
+      "part": "条文说明",
+      "text_sha256": "b42bef3d5cb09f91f9f74c4acda8a4b9f2a603e6bdf51ea938fb8f4123aef643",
+      "page_from": 49,
+      "page_to": 49,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.3",
+      "part": "条文说明",
+      "text_sha256": "5d049d8fbb8b0c69702bdd8d2654ecfbed58559f3d14004784ee9e58b41eea47",
+      "page_from": 49,
+      "page_to": 50,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.4",
+      "part": "条文说明",
+      "text_sha256": "2a17edc33412772d86f357733c53015161b59d64919cce3b4c8b011c17d8a309",
+      "page_from": 50,
+      "page_to": 51,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.5",
+      "part": "条文说明",
+      "text_sha256": "68bf3a30c6a491ebfb6f989f92e1805e7a639a511ab2126216832adaeae2501a",
+      "page_from": 51,
+      "page_to": 51,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.6",
+      "part": "条文说明",
+      "text_sha256": "29fad4e1686361bcb0361cbbf49f9c28c42f5053ff2626e1f94b2aaecab20fc9",
+      "page_from": 51,
+      "page_to": 51,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.7",
+      "part": "条文说明",
+      "text_sha256": "7c9966a72340a7c916cb4620e246ee1d78cba111448cc986589ab511ac0d6f17",
+      "page_from": 51,
+      "page_to": 52,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.8",
+      "part": "条文说明",
+      "text_sha256": "34d4f35aff1e9b9877a2faa48a6e984df08c772cadd128a178c7e62580a1f20b",
+      "page_from": 52,
+      "page_to": 52,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.9",
+      "part": "条文说明",
+      "text_sha256": "5f1b4c89eb83fb5f4c85836316cd3a32b34ca1ba1c35088452e41ab99df4762c",
+      "page_from": 52,
+      "page_to": 52,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.0.10",
+      "part": "条文说明",
+      "text_sha256": "364a518e0acac0d546bc94916b63b97f8ea232c623a6cee1d939e9f981150692",
+      "page_from": 52,
+      "page_to": 53,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "4.0.1",
+      "part": "条文说明",
+      "text_sha256": "696588520d91f62c02e486e2ccb0ecc4ae872f196365cbe00ef0af29d4f5d2d9",
+      "page_from": 54,
+      "page_to": 54,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "4.0.2",
+      "part": "条文说明",
+      "text_sha256": "a24a7d720a9b5419ff89e03ffc6e1c4c0ff522aed2afceb970bfcd570aea1bfd",
+      "page_from": 54,
+      "page_to": 54,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "4.0.3",
+      "part": "条文说明",
+      "text_sha256": "ced0436ffc00c4c1c85fe14e787aac931a8c925424bccd0614c8a0c535ec591b",
+      "page_from": 54,
+      "page_to": 54,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "4.0.4",
+      "part": "条文说明",
+      "text_sha256": "58cd60ad41bfccdf969d3240ec4fdbcec98d6be73517db596dab6cf77d5d0991",
+      "page_from": 54,
+      "page_to": 54,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "4.0.5",
+      "part": "条文说明",
+      "text_sha256": "b33fe5b114bea2b263dc378dc1a2bd1d7f6f294e214c038d64b2acd4d5acb963",
+      "page_from": 54,
+      "page_to": 55,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "4.0.6",
+      "part": "条文说明",
+      "text_sha256": "7436f08446421697d76aa19338fd9619e33f52d87edaf8af66132aa5aa4387d1",
+      "page_from": 55,
+      "page_to": 55,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "4.0.7",
+      "part": "条文说明",
+      "text_sha256": "36714405cc2499eb47424a278a6fdb8f946bb77bdab77a1ff0f431a3dad73023",
+      "page_from": 55,
+      "page_to": 55,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "4.0.8",
+      "part": "条文说明",
+      "text_sha256": "81ebcad3e03a7470c49d8c05ae964d8903cb25744520b9cf50750e6f333bac17",
+      "page_from": 55,
+      "page_to": 55,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "5.0.1",
+      "part": "条文说明",
+      "text_sha256": "ceead7f4d0ded53219c9296c5ade191653d677d294d346a6be31dd69577717cd",
+      "page_from": 56,
+      "page_to": 57,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "5.0.2",
+      "part": "条文说明",
+      "text_sha256": "11fed81213694545e31e14432b22e1eac998123f8de759acd0d9c79bda9a4278",
+      "page_from": 57,
+      "page_to": 57,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "5.0.3",
+      "part": "条文说明",
+      "text_sha256": "f22db7e295f6c5540bfb07a9f87db1d7d6bcca623fd17ab01a71a1fc4c1fd37a",
+      "page_from": 57,
+      "page_to": 58,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "5.0.4",
+      "part": "条文说明",
+      "text_sha256": "af03664999dae6e4b11a5e3205a6c7a8481ed8be0f65d14573f09286fcba6953",
+      "page_from": 58,
+      "page_to": 58,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "5.0.5",
+      "part": "条文说明",
+      "text_sha256": "82079ce9041c7f9fd162b63abdaa43fccbe2727d6bb7229b7dec10da4b09b6ac",
+      "page_from": 58,
+      "page_to": 59,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "5.0.6",
+      "part": "条文说明",
+      "text_sha256": "67684553d1a6389255ece35d72cab6c9da1260b715766bebe3a6974b8aa8b421",
+      "page_from": 59,
+      "page_to": 60,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "5.0.7",
+      "part": "条文说明",
+      "text_sha256": "4a0eca7d0084b677333e40fc273441e51b5534ec5c79654035e97c70ea745cb1",
+      "page_from": 60,
+      "page_to": 60,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "5.0.8",
+      "part": "条文说明",
+      "text_sha256": "d069c1120d22c46c29e5f357597cf0f71453132e5a52b7cb261200122145e760",
+      "page_from": 60,
+      "page_to": 60,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "6.0.1",
+      "part": "条文说明",
+      "text_sha256": "63721743957ddfd0d0f13853c0e139c06992dd07e22cb143a9f0c91c41d116d7",
+      "page_from": 61,
+      "page_to": 61,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "6.0.2",
+      "part": "条文说明",
+      "text_sha256": "df50084c82221a88ca0f84ce5e4805ceb268f71235bc945ff87c7090c57f6694",
+      "page_from": 61,
+      "page_to": 61,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "6.0.3",
+      "part": "条文说明",
+      "text_sha256": "7c1d75930b1943e95be4417512876afc28731ed5663758a490b4afe0e7cc38cf",
+      "page_from": 61,
+      "page_to": 62,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "6.0.4",
+      "part": "条文说明",
+      "text_sha256": "026bcb391716be2113acec9d8ceecebc2c0481441aef2f0c277ccd8a39204868",
+      "page_from": 62,
+      "page_to": 62,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "6.0.5",
+      "part": "条文说明",
+      "text_sha256": "e532554f94b91b9e15900a69cd1259d12fa2802f52f013523549f8ca4f47c643",
+      "page_from": 62,
+      "page_to": 62,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "6.0.6",
+      "part": "条文说明",
+      "text_sha256": "320b6526025b3faf3493b609c6b427326c54afe3f440b74dd552a38d07694f38",
+      "page_from": 62,
+      "page_to": 63,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    }
+  ],
+  "verified_count": 0,
+  "ledger_sha256": "127f40a32296fd043a9b5b583aead294e689fa1089c2e8e6ff360df6b1ec3772"
+}

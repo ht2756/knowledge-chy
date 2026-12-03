@@ -1,0 +1,46 @@
+{
+  "edition_id": "GB/T 21431-2023",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "structure_error",
+      "severity": "error",
+      "detail": "零条文：结构拆分未产出任何条文/块",
+      "part": "",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "检查 doc_type 路由与正文起始页，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "doc_type_low_confidence",
+      "severity": "warn",
+      "detail": "文档类型路由证据不足，按 engineering_standard 解析：无明确路由证据，默认按工程标准解析",
+      "part": "",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "用 --doc-type 显式指定后重跑",
+      "source": "extract"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 appendix I「」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 62,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 appendix J「」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 63,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    }
+  ]
+}

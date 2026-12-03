@@ -1,0 +1,1178 @@
+{
+  "metadata": {
+    "edition_id": "北京市人民政府令第229号",
+    "standard_code": "北京市人民政府令第229号",
+    "name_zh": "北京市房屋建筑使用安全管理办法",
+    "version": null,
+    "status": "superseded",
+    "source_pdf": "data/standards/pdfs/北京市人民政府令第229号_北京市房屋建筑使用安全管理办法.pdf",
+    "source_pdf_sha256": "a79afc912dfedac1800dc906267b4c4ee6dd7704b3e9d7a35106d36804f5fa52",
+    "page_count": 6,
+    "doc_type": "policy_notice",
+    "extractor_version": "v2.0.0",
+    "ocr_engine_version": "tesseract 5.5.2",
+    "publish_date": "2011-01-26",
+    "implement_date": "2011-05-01",
+    "part_boundaries": {
+      "body_start_page": 1,
+      "explanation_start_page": null,
+      "explanation_source": null,
+      "drafting_note_start_page": null,
+      "explanation_body_start_page": null
+    },
+    "toc_pages": []
+  },
+  "chapters": [],
+  "appendices": [],
+  "clauses": [
+    {
+      "clause_no": "第一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "为了加强房屋建筑使用安全管理,保障居住和使用安全,制定本办法。",
+      "raw_text": "第一条 为了加强房屋建筑使用安全管理，保障居住和使用安全，制定本办法。",
+      "clean_text": "第一条 为了加强房屋建筑使用安全管理,保障居住和使用安全,制定本办法。",
+      "text_sha256": "848a23c8db8d7904d3740d300dd657ddc90741224061e4774bed6c3e671d7254",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            95.8,
+            325.5,
+            506.8,
+            342.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "本市行政区域内依法建造或者登记的各类房屋建筑及其附属构筑物和配",
+      "raw_text": "第二条 本市行政区域内依法建造或者登记的各类房屋建筑及其附属构筑物和配\n套设施设备的使用安全管理，适用本办法。\n其他法律法规对配套设施设备使用安全管理另有规定的，从其规定。",
+      "clean_text": "第二条 本市行政区域内依法建造或者登记的各类房屋建筑及其附属构筑物和配\n套设施设备的使用安全管理,适用本办法。\n其他法律法规对配套设施设备使用安全管理另有规定的,从其规定。",
+      "text_sha256": "beaeb280f1baaa8087ee7422fc7b04b443518d456f011f5d28d9a9186bd0cd14",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            95.8,
+            351.8,
+            516.2,
+            415.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "市和区县住房城乡建设行政主管部门负责房屋建筑使用安全的监督管",
+      "raw_text": "第三条 市和区县住房城乡建设行政主管部门负责房屋建筑使用安全的监督管\n理。\n规划、质量技术监督、市政市容、卫生、气象、农村工作、人民防空、安全生\n产、公安等部门应当按照各自职责，做好房屋建筑使用安全的相关监督管理工\n作。",
+      "clean_text": "第三条 市和区县住房城乡建设行政主管部门负责房屋建筑使用安全的监督管\n理。\n规划、质量技术监督、市政市容、卫生、气象、农村工作、人民防空、安全生\n产、公安等部门应当按照各自职责,做好房屋建筑使用安全的相关监督管理工\n作。",
+      "text_sha256": "0b5992ce4db09fa9ae709f0db93545b08341b5387e3790b8af14d4bbb1faa97b",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            95.8,
+            425.3,
+            516.2,
+            529.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "房屋建筑使用安全责任由房屋建筑所有权人承担。",
+      "raw_text": "第四条 房屋建筑使用安全责任由房屋建筑所有权人承担。\n所有权人对房屋建筑使用安全可以自行管理，也可以委托物业服务企业以及其他\n单位、个人管理，受托管理人应当按照规定和约定承担房屋建筑使用安全管理责\n任。\n自行管理的单位和受托管理的物业服务企业应当配备房屋建筑安全管理员。安全\n管理员应当具备房屋建筑结构和设施设备安全管理的专业知识。",
+      "clean_text": "第四条 房屋建筑使用安全责任由房屋建筑所有权人承担。\n所有权人对房屋建筑使用安全可以自行管理,也可以委托物业服务企业以及其他\n单位、个人管理,受托管理人应当按照规定和约定承担房屋建筑使用安全管理责\n任。\n自行管理的单位和受托管理的物业服务企业应当配备房屋建筑安全管理员。安全\n管理员应当具备房屋建筑结构和设施设备安全管理的专业知识。",
+      "text_sha256": "85f65c75ef4c0669c66c71baebd1f79553c6df00e29022be098527dc727d9c3b",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            95.8,
+            538.5,
+            516.2,
+            669.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "房屋建筑使用人应当安全使用房屋建筑,及时向所有权人、受托管理人",
+      "raw_text": "第五条 房屋建筑使用人应当安全使用房屋建筑，及时向所有权人、受托管理人\n报告发现的安全问题，配合开展对房屋建筑的检查维护、安全评估、安全鉴定、\n抗震鉴定、安全问题治理等活动。",
+      "clean_text": "第五条 房屋建筑使用人应当安全使用房屋建筑,及时向所有权人、受托管理人\n报告发现的安全问题,配合开展对房屋建筑的检查维护、安全评估、安全鉴定、\n抗震鉴定、安全问题治理等活动。",
+      "text_sha256": "f3ef71037878a2845784d379c5e148e5980c2dd8fb59f37edee3d9d06a203f13",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            95.8,
+            679.5,
+            516.2,
+            736.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "房屋建筑工程交付使用时,建设单位应当提交质量保证书、使用说明",
+      "raw_text": "第六条 房屋建筑工程交付使用时，建设单位应当提交质量保证书、使用说明\n书，明示房屋建筑的性能指标、使用维护保养要求，并按照规定和约定承担保修\n责任。\n房屋建筑工程的勘察、设计、施工、监理单位依法承担相应的质量安全责任。",
+      "clean_text": "第六条 房屋建筑工程交付使用时,建设单位应当提交质量保证书、使用说明\n书,明示房屋建筑的性能指标、使用维护保养要求,并按照规定和约定承担保修\n责任。\n房屋建筑工程的勘察、设计、施工、监理单位依法承担相应的质量安全责任。",
+      "text_sha256": "f697ed07597ea97e7638d59d4c6a8b6499687b38ea6f982b8d31fd933cb445b6",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            113.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第七条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "房屋建筑所有权人或者受托管理人应当对房屋建筑进行检查维护,发现",
+      "raw_text": "第七条 房屋建筑所有权人或者受托管理人应当对房屋建筑进行检查维护，发现\n危及房屋建筑使用安全的问题时，应当及时向住房城乡建设行政主管部门报告，\n并有权对危害房屋建筑使用安全的行为进行制止。\n自行管理的单位和受托管理的物业服务企业应当按照住房城乡建设行政主管部门\n的规定建立房屋建筑使用安全管理档案。",
+      "clean_text": "第七条 房屋建筑所有权人或者受托管理人应当对房屋建筑进行检查维护,发现\n危及房屋建筑使用安全的问题时,应当及时向住房城乡建设行政主管部门报告,\n并有权对危害房屋建筑使用安全的行为进行制止。\n自行管理的单位和受托管理的物业服务企业应当按照住房城乡建设行政主管部门\n的规定建立房屋建筑使用安全管理档案。",
+      "text_sha256": "8f10ba1301e50d9fdc0079d67422eae49bdcf4655834e6cde83b6143692ccfc0",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            123.0,
+            516.2,
+            227.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第八条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "禁止下列影响房屋建筑使用安全的行为:",
+      "raw_text": "第八条 禁止下列影响房屋建筑使用安全的行为：\n(一)擅自变动房屋建筑主体和承重结构；\n(二)违法存放爆炸性、毒害性、放射性、腐蚀性等危险物品；\n(三)超过设计使用荷载使用房屋建筑；\n(四)损坏、挪用或者擅自拆除、停用消防设施、器材；\n(五)占用、堵塞、封闭房屋建筑的疏散通道、安全出口以及其他妨碍安全疏散的\n行为；\n(六)在人员密集场所门窗上设置障碍物；\n(七)损坏或者擅自拆改供水、排水、供电、供气、供热、防雷装置、电梯等设施\n设备；\n(八)其他违反法律、法规、规章的行为。",
+      "clean_text": "第八条 禁止下列影响房屋建筑使用安全的行为:\n(一)擅自变动房屋建筑主体和承重结构;\n(二)违法存放爆炸性、毒害性、放射性、腐蚀性等危险物品;\n(三)超过设计使用荷载使用房屋建筑;\n(四)损坏、挪用或者擅自拆除、停用消防设施、器材;\n(五)占用、堵塞、封闭房屋建筑的疏散通道、安全出口以及其他妨碍安全疏散的\n行为;\n(六)在人员密集场所门窗上设置障碍物;\n(七)损坏或者擅自拆改供水、排水、供电、供气、供热、防雷装置、电梯等设施\n设备;\n(八)其他违反法律、法规、规章的行为。",
+      "text_sha256": "64e2f159e0721bd3bf3725841ad8fb59d34cd09c9b46e03e39546d1f4fead31d",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            237.0,
+            516.2,
+            505.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第九条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "区分所有权的房屋建筑主体和承重结构属于房屋建筑的共有部分,进行",
+      "raw_text": "第九条 区分所有权的房屋建筑主体和承重结构属于房屋建筑的共有部分，进行\n装饰装修活动需要变动建筑主体和承重结构的，须经全体所有权人共同决定后，\n方可委托具有相应资质的设计单位出具设计方案，装饰装修企业应当按照设计方\n案进行施工。",
+      "clean_text": "第九条 区分所有权的房屋建筑主体和承重结构属于房屋建筑的共有部分,进行\n装饰装修活动需要变动建筑主体和承重结构的,须经全体所有权人共同决定后,\n方可委托具有相应资质的设计单位出具设计方案,装饰装修企业应当按照设计方\n案进行施工。",
+      "text_sha256": "18acc7932c27e14cde3595ba8fa22d697b325a9ae5538e85f24a614d77ec25c5",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            515.3,
+            516.2,
+            592.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "房屋建筑所有权人应当根据房屋建筑的类型、设计使用年限、使用时间",
+      "raw_text": "第十条 房屋建筑所有权人应当根据房屋建筑的类型、设计使用年限、使用时间\n等情况，按照规定定期委托房屋安全鉴定机构对房屋建筑进行安全评估。建设单\n位、设计单位应当按照规定履行定期告知的义务。",
+      "clean_text": "第十条 房屋建筑所有权人应当根据房屋建筑的类型、设计使用年限、使用时间\n等情况,按照规定定期委托房屋安全鉴定机构对房屋建筑进行安全评估。建设单\n位、设计单位应当按照规定履行定期告知的义务。",
+      "text_sha256": "9aa30c09f1b5404d6d2b05afbf47eaaa9e18a5b452c82e5bbe05f96d60b5ec52",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            603.0,
+            516.2,
+            660.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "房屋建筑有下列情形之一的,房屋建筑所有权人应当委托房屋安全鉴",
+      "raw_text": "第十一条 房屋建筑有下列情形之一的，房屋建筑所有权人应当委托房屋安全鉴\n定机构进行安全鉴定：\n(一)出现开裂、变形等结构损伤的；\n(二)出现地基不均匀沉降的；\n(三)因自然灾害或者事故可能导致结构损伤的；\n(四)未按照规定变动建筑主体和承重结构的；\n(五)进行结构改造或者改变使用用途可能影响房屋建筑安全的；\n(六)毗邻的建设工程施工可能影响房屋建筑使用安全的；\n(七)经安全评估发现房屋建筑存在安全隐患需要进行安全鉴定的；\n(八)其他依法应当进行安全鉴定的。\n有关行政部门根据公共利益的需要可以委托房屋安全鉴定机构进行安全鉴定。",
+      "clean_text": "第十一条 房屋建筑有下列情形之一的,房屋建筑所有权人应当委托房屋安全鉴\n定机构进行安全鉴定:\n(一)出现开裂、变形等结构损伤的;\n(二)出现地基不均匀沉降的;\n(三)因自然灾害或者事故可能导致结构损伤的;\n(四)未按照规定变动建筑主体和承重结构的;\n(五)进行结构改造或者改变使用用途可能影响房屋建筑安全的;\n(六)毗邻的建设工程施工可能影响房屋建筑使用安全的;\n(七)经安全评估发现房屋建筑存在安全隐患需要进行安全鉴定的;\n(八)其他依法应当进行安全鉴定的。\n有关行政部门根据公共利益的需要可以委托房屋安全鉴定机构进行安全鉴定。",
+      "text_sha256": "d582ae6db64b755a089eeaf086bdda0697907580dae80a5d422e9f2e396968ec",
+      "page_from": 2,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            669.8,
+            516.2,
+            760.1
+          ]
+        },
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            29.3,
+            503.8,
+            204.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "房屋建筑有下列情形的,房屋建筑所有权人应当委托进行抗震鉴定:",
+      "raw_text": "第十二条 房屋建筑有下列情形的，房屋建筑所有权人应当委托进行抗震鉴定：\n(一)达到设计使用年限需要继续使用的；\n(二)未采取抗震设防措施或者达不到现行抗震设防类别、烈度的；\n(三)进行结构改造或者改变使用用途可能影响抗震性能的；\n(四)其他依法应当进行抗震鉴定的。\n出具抗震鉴定报告依据的房屋建筑现状检查检测数据，应当由依法取得计量认证\n的单位提供。",
+      "clean_text": "第十二条 房屋建筑有下列情形的,房屋建筑所有权人应当委托进行抗震鉴定:\n(一)达到设计使用年限需要继续使用的;\n(二)未采取抗震设防措施或者达不到现行抗震设防类别、烈度的;\n(三)进行结构改造或者改变使用用途可能影响抗震性能的;\n(四)其他依法应当进行抗震鉴定的。\n出具抗震鉴定报告依据的房屋建筑现状检查检测数据,应当由依法取得计量认证\n的单位提供。",
+      "text_sha256": "992ac018a68a50f3bd195f5fec3ba9fc0da55810f9e631ff23a4da6b07c13ff8",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            213.8,
+            516.2,
+            382.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "房屋安全鉴定机构从事房屋建筑安全评估、安全鉴定活动应当向市住",
+      "raw_text": "第十三条 房屋安全鉴定机构从事房屋建筑安全评估、安全鉴定活动应当向市住\n房城乡建设行政主管部门备案，并提交下列材料：\n(一)房屋安全鉴定机构设立的相关证明文件，或者工程质量检测机构的检测资质\n证书及具备建设工程结构检查能力的证明文件；\n(二)经过计量检定的检测仪器、设备清单；\n(三)技术负责人的土建类高级技术职称证书，鉴定负责人的土建类中级以上技术\n职称证书；\n(四)管理制度及质量控制措施。\n上述内容发生变更的，房屋安全鉴定机构应当在30日内办理变更备案。",
+      "clean_text": "第十三条 房屋安全鉴定机构从事房屋建筑安全评估、安全鉴定活动应当向市住\n房城乡建设行政主管部门备案,并提交下列材料:\n(一)房屋安全鉴定机构设立的相关证明文件,或者工程质量检测机构的检测资质\n证书及具备建设工程结构检查能力的证明文件;\n(二)经过计量检定的检测仪器、设备清单;\n(三)技术负责人的土建类高级技术职称证书,鉴定负责人的土建类中级以上技术\n职称证书;\n(四)管理制度及质量控制措施。\n上述内容发生变更的,房屋安全鉴定机构应当在30日内办理变更备案。",
+      "text_sha256": "97b0a19f6ff0d46fa816ea332ea7630a7ce1300717f7fe6c1ab206d9a00a30b6",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            393.0,
+            516.2,
+            602.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "房屋安全鉴定机构进行房屋建筑安全评估、安全鉴定活动,应当有两",
+      "raw_text": "第十四条 房屋安全鉴定机构进行房屋建筑安全评估、安全鉴定活动，应当有两\n名以上鉴定人员参加，并按照国家和本市相关规定和技术标准进行评估与鉴定，\n及时、准确、真实地向委托人出具房屋建筑安全评估、安全鉴定报告，同时报送\n住房城乡建设行政主管部门。对鉴定为危险房屋的，房屋安全鉴定机构应当在作\n出鉴定结论后24小时内书面通知委托人，同时报告住房城乡建设行政主管部门。",
+      "clean_text": "第十四条 房屋安全鉴定机构进行房屋建筑安全评估、安全鉴定活动,应当有两\n名以上鉴定人员参加,并按照国家和本市相关规定和技术标准进行评估与鉴定,\n及时、准确、真实地向委托人出具房屋建筑安全评估、安全鉴定报告,同时报送\n住房城乡建设行政主管部门。对鉴定为危险房屋的,房屋安全鉴定机构应当在作\n出鉴定结论后24小时内书面通知委托人,同时报告住房城乡建设行政主管部门。",
+      "text_sha256": "9df4a788bda46ae900f208b323aba8464144739d14d78d4423fa953b6aa31240",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            612.0,
+            516.2,
+            710.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "房屋建筑安全鉴定报告应当由鉴定负责人、技术负责人、机构负责人",
+      "raw_text": "第十五条 房屋建筑安全鉴定报告应当由鉴定负责人、技术负责人、机构负责人\n签字。房屋安全鉴定机构及相关负责人对出具的报告依法承担法律责任。\n房屋建筑安全鉴定报告涉及结构体系计算的，应当由具备相应资格的注册结构工\n程师出具计算书，涉及结构实体检测的，应当由经过相应计量认证的单位出具检\n测数据。\n本市采用统一的房屋建筑安全鉴定报告文本，由市住房城乡建设行政主管部门制\n发并免费提供。",
+      "clean_text": "第十五条 房屋建筑安全鉴定报告应当由鉴定负责人、技术负责人、机构负责人\n签字。房屋安全鉴定机构及相关负责人对出具的报告依法承担法律责任。\n房屋建筑安全鉴定报告涉及结构体系计算的,应当由具备相应资格的注册结构工\n程师出具计算书,涉及结构实体检测的,应当由经过相应计量认证的单位出具检\n测数据。\n本市采用统一的房屋建筑安全鉴定报告文本,由市住房城乡建设行政主管部门制\n发并免费提供。",
+      "text_sha256": "45c9cd8ef499774631924c22db7cb0eb721e1c07810c45669f539a71345bbd23",
+      "page_from": 3,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            720.0,
+            516.2,
+            757.1
+          ]
+        },
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            133.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "房屋安全鉴定机构不得出具虚假的安全评估、安全鉴定报告。",
+      "raw_text": "第十六条 房屋安全鉴定机构不得出具虚假的安全评估、安全鉴定报告。\n任何单位和个人不得干涉正常的安全评估、安全鉴定活动，不得伪造、变造安全\n评估、安全鉴定报告。",
+      "clean_text": "第十六条 房屋安全鉴定机构不得出具虚假的安全评估、安全鉴定报告。\n任何单位和个人不得干涉正常的安全评估、安全鉴定活动,不得伪造、变造安全\n评估、安全鉴定报告。",
+      "text_sha256": "eaec9b1e18be9378fd0148b66ce62e6bd361f0c69fc7febdc2ae4d3488fd8fd4",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            143.3,
+            516.2,
+            206.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十七条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "委托人及利害关系人对房屋建筑安全鉴定结论有异议的,可以向市房",
+      "raw_text": "第十七条 委托人及利害关系人对房屋建筑安全鉴定结论有异议的，可以向市房\n屋安全鉴定管理机构申请重新鉴定，市房屋安全鉴定管理机构可以组织重新鉴\n定。",
+      "clean_text": "第十七条 委托人及利害关系人对房屋建筑安全鉴定结论有异议的,可以向市房\n屋安全鉴定管理机构申请重新鉴定,市房屋安全鉴定管理机构可以组织重新鉴\n定。",
+      "text_sha256": "c4265eeb91628e110d56516fa7071d7b86f7783cbb2d1c62bc8e114ad129d805",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            216.8,
+            516.2,
+            274.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十八条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "房屋建筑所有权人应当根据鉴定报告的处理建议对房屋建筑采取修",
+      "raw_text": "第十八条 房屋建筑所有权人应当根据鉴定报告的处理建议对房屋建筑采取修\n缮、拆除以及其他解除危险的安全治理措施并承担相应的治理费用。",
+      "clean_text": "第十八条 房屋建筑所有权人应当根据鉴定报告的处理建议对房屋建筑采取修\n缮、拆除以及其他解除危险的安全治理措施并承担相应的治理费用。",
+      "text_sha256": "d456151fa780b357e53ea88e97fa3d1f291c1cbdedca2084b239312836bbea29",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            283.5,
+            516.2,
+            320.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第十九条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "经鉴定为危险房屋的,应当根据鉴定报告的处理建议使用或者停止使",
+      "raw_text": "第十九条 经鉴定为危险房屋的，应当根据鉴定报告的处理建议使用或者停止使\n用房屋建筑：\n(一)鉴定为观察使用的，应当按照鉴定报告注明的观察使用时限使用；\n(二)鉴定为处理使用的，使用人应当按照鉴定报告限制使用的要求搬出危险部\n位，房屋建筑所有权人应当委托原设计单位或者具有相应资质等级的设计单位出\n具解危技术措施方案，并按照设计单位确定的后续使用年限使用；\n(三)鉴定为停止使用、整体拆除的，使用人应当停止使用，立即搬出。\n使用人拒不按照前款规定搬出的，住房城乡建设行政主管部门应当书面责令使用\n人搬出，情况紧急危及公共安全的，区县人民政府可以责成有关部门组织强制搬\n出，并妥善安置。",
+      "clean_text": "第十九条 经鉴定为危险房屋的,应当根据鉴定报告的处理建议使用或者停止使\n用房屋建筑:\n(一)鉴定为观察使用的,应当按照鉴定报告注明的观察使用时限使用;\n(二)鉴定为处理使用的,使用人应当按照鉴定报告限制使用的要求搬出危险部\n位,房屋建筑所有权人应当委托原设计单位或者具有相应资质等级的设计单位出\n具解危技术措施方案,并按照设计单位确定的后续使用年限使用;\n(三)鉴定为停止使用、整体拆除的,使用人应当停止使用,立即搬出。\n使用人拒不按照前款规定搬出的,住房城乡建设行政主管部门应当书面责令使用\n人搬出,情况紧急危及公共安全的,区县人民政府可以责成有关部门组织强制搬\n出,并妥善安置。",
+      "text_sha256": "ef37ac6d1ac8ce7aeed7030fca669a8c54ed987db6190b35db924631a5c054a8",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            330.0,
+            516.2,
+            554.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "使用人搬出的危险房屋为其唯一居住用房的,可以向房屋所在地区县",
+      "raw_text": "第二十条 使用人搬出的危险房屋为其唯一居住用房的，可以向房屋所在地区县\n人民政府申请临时安置住房。危险房屋治理结束后，使用人应当搬出临时安置住\n房。",
+      "clean_text": "第二十条 使用人搬出的危险房屋为其唯一居住用房的,可以向房屋所在地区县\n人民政府申请临时安置住房。危险房屋治理结束后,使用人应当搬出临时安置住\n房。",
+      "text_sha256": "578fe12ed51c9a94b33bbe3bbe5592a19eb3daacd6c494d608c9ef498d08c5bc",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            564.0,
+            516.2,
+            622.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "低收入家庭承担危险房屋治理费用有困难,或者在危险房屋治理期",
+      "raw_text": "第二十一条 低收入家庭承担危险房屋治理费用有困难，或者在危险房屋治理期\n间支付临时安置住房租金有困难的，可以申请补助，具体补助办法由区县人民政\n府制定。",
+      "clean_text": "第二十一条 低收入家庭承担危险房屋治理费用有困难,或者在危险房屋治理期\n间支付临时安置住房租金有困难的,可以申请补助,具体补助办法由区县人民政\n府制定。",
+      "text_sha256": "9178326884e18bb81f9dd6e5d5a281fbc287a6116e7bb3956f80608059893351",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            631.5,
+            516.2,
+            688.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "对房屋建筑进行应急抢险应当按照国家和本市应对突发事件的有关",
+      "raw_text": "第二十二条 对房屋建筑进行应急抢险应当按照国家和本市应对突发事件的有关\n规定执行。对危险房屋的修缮工程，相关行政部门应当及时办理审批手续；需要\n紧急抢修的，可以先行抢修。",
+      "clean_text": "第二十二条 对房屋建筑进行应急抢险应当按照国家和本市应对突发事件的有关\n规定执行。对危险房屋的修缮工程,相关行政部门应当及时办理审批手续;需要\n紧急抢修的,可以先行抢修。",
+      "text_sha256": "798c44cef0a3fc4aad07fc5430af2817d98c8c155d25ac04c27426329aa7c448",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            698.3,
+            516.2,
+            756.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "住房城乡建设行政主管部门及有关部门应当建立房屋建筑使用安全",
+      "raw_text": "第二十三条 住房城乡建设行政主管部门及有关部门应当建立房屋建筑使用安全\n信息通报和信息共享制度，实现对房屋建筑使用安全的综合治理。\n市住房城乡建设行政主管部门应当建立房屋安全鉴定机构信用信息管理系统，记\n载并公布备案和监督管理信息。",
+      "clean_text": "第二十三条 住房城乡建设行政主管部门及有关部门应当建立房屋建筑使用安全\n信息通报和信息共享制度,实现对房屋建筑使用安全的综合治理。\n市住房城乡建设行政主管部门应当建立房屋安全鉴定机构信用信息管理系统,记\n载并公布备案和监督管理信息。",
+      "text_sha256": "f66c75fc88ce3305c150c57e5d237c3e2795aba1504ddad8cdf57866f862ded6",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            113.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "住房城乡建设行政主管部门建立房屋建筑安全信息档案,记载房屋",
+      "raw_text": "第二十四条 住房城乡建设行政主管部门建立房屋建筑安全信息档案，记载房屋\n建筑安全的相关信息。发现下列情况时应当及时记载并予以公布：\n(一)擅自变动建筑主体和承重结构的；\n(二)应当进行安全鉴定未鉴定的；\n(三)经鉴定为危险房屋未治理的。\n房屋登记部门在办理房屋转移登记时应当告知受让人查询房屋建筑使用安全信息\n档案。",
+      "clean_text": "第二十四条 住房城乡建设行政主管部门建立房屋建筑安全信息档案,记载房屋\n建筑安全的相关信息。发现下列情况时应当及时记载并予以公布:\n(一)擅自变动建筑主体和承重结构的;\n(二)应当进行安全鉴定未鉴定的;\n(三)经鉴定为危险房屋未治理的。\n房屋登记部门在办理房屋转移登记时应当告知受让人查询房屋建筑使用安全信息\n档案。",
+      "text_sha256": "00f6bd804a2d3f67de97479eb1d83d9ef9f59a88d20d6c5ba4a47420335b5252",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            123.0,
+            516.2,
+            286.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "房屋建筑所有权人未按照规定进行安全鉴定、抗震鉴定或者房屋建",
+      "raw_text": "第二十五条 房屋建筑所有权人未按照规定进行安全鉴定、抗震鉴定或者房屋建\n筑经鉴定为危险房屋未及时治理的，住房城乡建设、规划等行政主管部门应当按\n照各自职责督促所有权人及时履责；拒不履责的，行政主管部门可以指定有关单\n位代为履行，所需费用由所有权人承担。",
+      "clean_text": "第二十五条 房屋建筑所有权人未按照规定进行安全鉴定、抗震鉴定或者房屋建\n筑经鉴定为危险房屋未及时治理的,住房城乡建设、规划等行政主管部门应当按\n照各自职责督促所有权人及时履责;拒不履责的,行政主管部门可以指定有关单\n位代为履行,所需费用由所有权人承担。",
+      "text_sha256": "c747c025f9bdc323c99777e7d227697de8de0e7c41cbc65d5382d8df85e99cdd",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            295.5,
+            516.2,
+            373.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "学校、幼儿园、医院、体育场馆、商场、图书馆、公共娱乐场所、",
+      "raw_text": "第二十六条 学校、幼儿园、医院、体育场馆、商场、图书馆、公共娱乐场所、\n宾馆、饭店以及客运车站候车厅、机场候机厅等人员密集的公共建筑，应当每5\n年进行一次安全评估；达到设计使用年限需要继续使用的，应当每2年进行一次\n安全评估。\n住房城乡建设行政主管部门应当会同相关行业主管部门定期对人员密集的公共建\n筑进行巡查，对未按照规定进行安全评估、安全鉴定、抗震鉴定或者未按照鉴定\n报告的处理建议及时治理的，应当督促所有权人及时履责，拒不履责的，可以指\n定有关单位代为履行，费用由所有权人承担。",
+      "clean_text": "第二十六条 学校、幼儿园、医院、体育场馆、商场、图书馆、公共娱乐场所、\n宾馆、饭店以及客运车站候车厅、机场候机厅等人员密集的公共建筑,应当每5\n年进行一次安全评估;达到设计使用年限需要继续使用的,应当每2年进行一次\n安全评估。\n住房城乡建设行政主管部门应当会同相关行业主管部门定期对人员密集的公共建\n筑进行巡查,对未按照规定进行安全评估、安全鉴定、抗震鉴定或者未按照鉴定\n报告的处理建议及时治理的,应当督促所有权人及时履责,拒不履责的,可以指\n定有关单位代为履行,费用由所有权人承担。",
+      "text_sha256": "b346f8adcc8412a1fb99b8e528265b495192044e036c2cd7e1583bd3ad478260",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            383.3,
+            516.2,
+            548.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十七条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "行政主管部门办理相关证照依法查验经营场所时,应当核实房屋建",
+      "raw_text": "第二十七条 行政主管部门办理相关证照依法查验经营场所时，应当核实房屋建\n筑的相关情况，对以危险房屋作为经营场所的，不得办理相关证照。",
+      "clean_text": "第二十七条 行政主管部门办理相关证照依法查验经营场所时,应当核实房屋建\n筑的相关情况,对以危险房屋作为经营场所的,不得办理相关证照。",
+      "text_sha256": "b71791c093150a7be0f82f530f427e2fdd52bbcf358a242e29271fef4ef7afbe",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            558.0,
+            516.2,
+            595.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十八条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "违反本办法第四条第三款规定,自行管理的单位或者受托管理的物",
+      "raw_text": "第二十八条 违反本办法第四条第三款规定，自行管理的单位或者受托管理的物\n业服务企业未配备安全管理员的，由住房城乡建设行政主管部门责令限期改正；\n拒不改正的，处1万元以上3万元以下罚款。",
+      "clean_text": "第二十八条 违反本办法第四条第三款规定,自行管理的单位或者受托管理的物\n业服务企业未配备安全管理员的,由住房城乡建设行政主管部门责令限期改正;\n拒不改正的,处1万元以上3万元以下罚款。",
+      "text_sha256": "54dca0653469270802ee02199835f211e43bdcf76488c09ec085d12bea76306e",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            605.3,
+            516.2,
+            662.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第二十九条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "违反本办法第七条规定,未按照规定建立房屋建筑使用安全管理档",
+      "raw_text": "第二十九条 违反本办法第七条规定，未按照规定建立房屋建筑使用安全管理档\n案并如实记录的，由住房城乡建设行政主管部门责令限期改正；并可以处1万元\n以上3万元以下罚款。",
+      "clean_text": "第二十九条 违反本办法第七条规定,未按照规定建立房屋建筑使用安全管理档\n案并如实记录的,由住房城乡建设行政主管部门责令限期改正;并可以处1万元\n以上3万元以下罚款。",
+      "text_sha256": "014ebb0c28f1da10030fd69822f3bbbbcc481593ac8e6b53524d20d2d1d59ba5",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            672.0,
+            516.2,
+            730.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "违反本办法第八条第(三)项规定,超过设计使用荷载使用房屋建筑的,",
+      "raw_text": "第三十条 违反本办法第八条第(三)项规定，超过设计使用荷载使用房屋建筑的，\n由住房城乡建设行政主管部门责令限期改正；拒不改正的，处1万元以上3万元以\n下罚款。",
+      "clean_text": "第三十条 违反本办法第八条第(三)项规定,超过设计使用荷载使用房屋建筑的,\n由住房城乡建设行政主管部门责令限期改正;拒不改正的,处1万元以上3万元以\n下罚款。",
+      "text_sha256": "05934073b7b0d55a252439377926d0cf04c53296710ccb1000d409b26af7d004",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            86.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十一条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "违反本办法第十四条、第十五条、第十六条规定,房屋安全鉴定机",
+      "raw_text": "第三十一条 违反本办法第十四条、第十五条、第十六条规定，房屋安全鉴定机\n构有下列行为的，由市住房城乡建设行政主管部门责令限期改正，计入房屋安全\n鉴定机构信用信息管理系统，并处5万元以上10万元以下罚款：\n(一)出具虚假鉴定报告的；\n(二)鉴定结论存在严重错误的；\n(三)未及时将危险房屋鉴定结论通知委托人导致责任人未及时履责发生事故的。",
+      "clean_text": "第三十一条 违反本办法第十四条、第十五条、第十六条规定,房屋安全鉴定机\n构有下列行为的,由市住房城乡建设行政主管部门责令限期改正,计入房屋安全\n鉴定机构信用信息管理系统,并处5万元以上10万元以下罚款:\n(一)出具虚假鉴定报告的;\n(二)鉴定结论存在严重错误的;\n(三)未及时将危险房屋鉴定结论通知委托人导致责任人未及时履责发生事故的。",
+      "text_sha256": "97e1ebb52e3e8e2eb26d07d7dc58bee5ac10bfbae0d64bd076366223479ecb52",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            96.8,
+            516.2,
+            233.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十二条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "违反本办法第二十六条规定,人员密集的公共建筑的所有权人未按",
+      "raw_text": "第三十二条 违反本办法第二十六条规定，人员密集的公共建筑的所有权人未按\n照规定进行安全评估、安全鉴定、抗震鉴定或者未按照鉴定报告的处理建议及时\n治理的，由住房城乡建设行政主管部门责令限期改正；拒不改正的，处10万元以\n下罚款。\n人员密集的公共建筑经鉴定为危险房屋，生产经营单位以其为经营场所，不具备\n安全生产条件的，负有安全生产监督管理职责的部门应当按照《北京市安全生产\n条例》的规定，责令限期改正，逾期未改正的，责令停产停业整顿，经停产停业\n整顿仍不符合安全生产条件的，予以关闭。",
+      "clean_text": "第三十二条 违反本办法第二十六条规定,人员密集的公共建筑的所有权人未按\n照规定进行安全评估、安全鉴定、抗震鉴定或者未按照鉴定报告的处理建议及时\n治理的,由住房城乡建设行政主管部门责令限期改正;拒不改正的,处10万元以\n下罚款。\n人员密集的公共建筑经鉴定为危险房屋,生产经营单位以其为经营场所,不具备\n安全生产条件的,负有安全生产监督管理职责的部门应当按照《北京市安全生产\n条例》的规定,责令限期改正,逾期未改正的,责令停产停业整顿,经停产停业\n整顿仍不符合安全生产条件的,予以关闭。",
+      "text_sha256": "5218a81e0b46af0bdd348c6f581739433f7f013b09d07e8a3f1dc3c3248fdcee",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            243.0,
+            516.2,
+            408.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十三条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "阻碍国家机关工作人员依法履行房屋建筑使用安全监管职责,违反",
+      "raw_text": "第三十三条 阻碍国家机关工作人员依法履行房屋建筑使用安全监管职责，违反\n《中华人民共和国治安管理处罚法》的，由公安机关给予治安处罚；构成犯罪\n的，依法追究刑事责任。",
+      "clean_text": "第三十三条 阻碍国家机关工作人员依法履行房屋建筑使用安全监管职责,违反\n《中华人民共和国治安管理处罚法》的,由公安机关给予治安处罚;构成犯罪\n的,依法追究刑事责任。",
+      "text_sha256": "6e907aeebb90a02779da0b6ccc990c874f9e92840546dba06e6f4365507b216e",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            417.8,
+            516.2,
+            475.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十四条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "房屋建筑所有权人下落不明或者权属不明的,本办法规定的房屋建",
+      "raw_text": "第三十四条 房屋建筑所有权人下落不明或者权属不明的，本办法规定的房屋建\n筑所有权人责任由实际占有人承担。",
+      "clean_text": "第三十四条 房屋建筑所有权人下落不明或者权属不明的,本办法规定的房屋建\n筑所有权人责任由实际占有人承担。",
+      "text_sha256": "181ac832ed2769ec0761c0865651ef257b3982fe008f74fbf189d3d8f8dd03f6",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            485.3,
+            516.2,
+            522.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十五条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "农村村民自建住宅的使用安全管理由区县人民政府参照本办法制定",
+      "raw_text": "第三十五条 农村村民自建住宅的使用安全管理由区县人民政府参照本办法制定\n具体办法；市住房城乡建设、规划、农村工作等行政主管部门负责对农村村民自\n建住宅的监督管理工作进行指导。",
+      "clean_text": "第三十五条 农村村民自建住宅的使用安全管理由区县人民政府参照本办法制定\n具体办法;市住房城乡建设、规划、农村工作等行政主管部门负责对农村村民自\n建住宅的监督管理工作进行指导。",
+      "text_sha256": "503a668b5f557f067dbf2e57b5142a9f924bce3a94112b2856dddb44cf25aec9",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            531.8,
+            516.2,
+            589.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "第三十六条",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "",
+      "heading": "本办法自2011年5月1日起施行。1991年1月5日北京市人民政府批准,",
+      "raw_text": "第三十六条 本办法自2011年5月1日起施行。1991年1月5日北京市人民政府批准，\n1991年3月9日原北京市房地产管理局发布，根据2004年6月1日北京市人民政府第\n150号令修改的《北京市实施〈城市危险房屋管理规定〉的若干规定》同时废\n止。\n官网标注有效性为“否”。",
+      "clean_text": "第三十六条 本办法自2011年5月1日起施行。1991年1月5日北京市人民政府批准,\n1991年3月9日原北京市房地产管理局发布,根据2004年6月1日北京市人民政府第\n150号令修改的《北京市实施〈城市危险房屋管理规定〉的若干规定》同时废\n止。\n官网标注有效性为“否”。",
+      "text_sha256": "1169a70cbafe25d226f9372ed76ef5205af2965e74328629783381b5dde9ef1a",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            599.3,
+            516.2,
+            750.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    }
+  ],
+  "tables": [],
+  "terms": [],
+  "referenced_standards": [],
+  "formulas": [],
+  "toc": {
+    "pages": [],
+    "entries": []
+  },
+  "preamble": [
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "北京市房屋建筑使用安全管理办法"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "北京市人民政府令第229号  发文机构:北京市人民政府"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "北京市人民政府令"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "第229号"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "《北京市房屋建筑使用安全管理办法》已经2011年1月4日市人民政府第82次常务"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "会议审议通过,现予公布,自2011年5月1日起施行。"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "市长 郭金龙"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "二〇一一年一月二十六日"
+    }
+  ],
+  "partial_revision": null
+}

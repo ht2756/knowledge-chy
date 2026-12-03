@@ -1,0 +1,5972 @@
+{
+  "metadata": {
+    "edition_id": "DB11/T 1100-2014",
+    "standard_code": "GB/T 1.1-2009",
+    "name_zh": "城市附属绿地设计规范",
+    "version": "2009",
+    "status": "unknown",
+    "source_pdf": "data/standards/pdfs/DB11_T 1100-2014_城市附属绿地设计规范.pdf",
+    "source_pdf_sha256": "ca064501d1a44bfd8f272ef444b99a10a01a588ab1506024c398c89f96df2b09",
+    "page_count": 20,
+    "doc_type": "engineering_standard",
+    "extractor_version": "v2.0.0",
+    "ocr_engine_version": "tesseract 5.5.2",
+    "publish_date": "2014-06-25",
+    "implement_date": "2014-10-01",
+    "part_boundaries": {
+      "body_start_page": 4,
+      "explanation_start_page": null,
+      "explanation_source": null,
+      "drafting_note_start_page": null,
+      "explanation_body_start_page": null
+    },
+    "toc_pages": [
+      2
+    ]
+  },
+  "chapters": [
+    {
+      "level": "chapter",
+      "id": "1",
+      "title": "范围",
+      "part": "正文",
+      "toc_page": 1,
+      "toc_physical_page": 2,
+      "body_page": 4,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "2",
+      "title": "规范性引用文件",
+      "part": "正文",
+      "toc_page": 1,
+      "toc_physical_page": 2,
+      "body_page": 4,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "3",
+      "title": "一般规定",
+      "part": "正文",
+      "toc_page": 1,
+      "toc_physical_page": 2,
+      "body_page": 4,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "3.1",
+      "title": "附属绿地规划布局",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 4,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "3.2",
+      "title": "附属绿地内现状植物保护",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 5,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "3.3",
+      "title": "附属绿地竖向设计",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 6,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "3.4",
+      "title": "附属绿地内的园路及铺装场地设计",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 6,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "3.5",
+      "title": "附属绿地种植设计",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 6,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "3.6",
+      "title": "附属绿地园林设施设计",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 8,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "4",
+      "title": "居住用地附属绿地",
+      "part": "正文",
+      "toc_page": 5,
+      "toc_physical_page": 2,
+      "body_page": 8,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "5",
+      "title": "公共管理与公共服务用地附属绿地",
+      "part": "正文",
+      "toc_page": 5,
+      "toc_physical_page": 2,
+      "body_page": 8,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "5.1",
+      "title": "行政办公用地附属绿地",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 8,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "5.2",
+      "title": "文化设施用地附属绿地",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 8,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "5.3",
+      "title": "教育科研用地附属绿地",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 8,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "5.4",
+      "title": "体育用地附属绿地",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 9,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "5.5",
+      "title": "医疗卫生用地附属绿地",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 9,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "5.6",
+      "title": "社会福利设施用地附属绿地",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 9,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "6",
+      "title": "商业服务业设施用地附属绿地",
+      "part": "正文",
+      "toc_page": 7,
+      "toc_physical_page": 2,
+      "body_page": 10,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "6.1",
+      "title": "商业、商务、娱乐康体设施用地附属绿地",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 10,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "6.2",
+      "title": "公用设施商业网点用地及其他服务设施附属绿地",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 10,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "7",
+      "title": "工业用地附属绿地",
+      "part": "正文",
+      "toc_page": 7,
+      "toc_physical_page": 2,
+      "body_page": 10,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "8",
+      "title": "物流仓储用地附属绿地",
+      "part": "正文",
+      "toc_page": 8,
+      "toc_physical_page": 2,
+      "body_page": 11,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "9",
+      "title": "道路与交通设施用地附属绿地",
+      "part": "正文",
+      "toc_page": 8,
+      "toc_physical_page": 2,
+      "body_page": 11,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "9.2",
+      "title": "交通枢纽用地、交通场站用地附属绿地",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 11,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "10",
+      "title": "公用设施用地附属绿地",
+      "part": "正文",
+      "toc_page": 8,
+      "toc_physical_page": 2,
+      "body_page": 11,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "10.1",
+      "title": "供应设施用地附属绿地",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 11,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "10.2",
+      "title": "环境设施用地附属绿地",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 11,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "10.3",
+      "title": "安全设施用地附属绿地",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 12,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "11",
+      "title": "城市规划建设附属绿地推荐指标",
+      "part": "正文",
+      "toc_page": 9,
+      "toc_physical_page": 2,
+      "body_page": 12,
+      "synthetic_id": false
+    }
+  ],
+  "appendices": [
+    {
+      "level": "appendix",
+      "id": "A",
+      "title": "",
+      "part": "附录",
+      "toc_page": 10,
+      "toc_physical_page": 2,
+      "body_page": 13,
+      "synthetic_id": false,
+      "normative": null
+    },
+    {
+      "level": "appendix",
+      "id": "B",
+      "title": "",
+      "part": "附录",
+      "toc_page": 11,
+      "toc_physical_page": 2,
+      "body_page": 14,
+      "synthetic_id": false,
+      "normative": null
+    },
+    {
+      "level": "appendix",
+      "id": "C",
+      "title": "",
+      "part": "附录",
+      "toc_page": 12,
+      "toc_physical_page": 2,
+      "body_page": 15,
+      "synthetic_id": false,
+      "normative": null
+    },
+    {
+      "level": "appendix",
+      "id": "D",
+      "title": "",
+      "part": "附录",
+      "toc_page": 13,
+      "toc_physical_page": 2,
+      "body_page": 16,
+      "synthetic_id": false,
+      "normative": null
+    },
+    {
+      "level": "appendix",
+      "id": "E",
+      "title": "",
+      "part": "附录",
+      "toc_page": 15,
+      "toc_physical_page": 2,
+      "body_page": 18,
+      "synthetic_id": false,
+      "normative": null
+    },
+    {
+      "level": "appendix",
+      "id": "F",
+      "title": "",
+      "part": "附录",
+      "toc_page": 16,
+      "toc_physical_page": 2,
+      "body_page": 19,
+      "synthetic_id": false,
+      "normative": null
+    }
+  ],
+  "clauses": [
+    {
+      "clause_no": "3.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "附属绿地规划设计应根据用地性质,准确定位,合理布局。",
+      "raw_text": "3.1.1 附属绿地规划设计应根据用地性质，准确定位，合理布局。 ",
+      "clean_text": "3.1.1 附属绿地规划设计应根据用地性质,准确定位,合理布局。 ",
+      "text_sha256": "db24329cb2ce36d2a3eee68238289c59f7b42ef427a1167412668a9a17d4bcdd",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": 1,
+      "book_page_to": 1,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            70.9,
+            750.6,
+            386.0,
+            761.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "对于改建、扩建的附属绿地进行绿化设计时,应充分利用原有的地形、地貌及现状植物。用地",
+      "raw_text": "3.1.2 对于改建、扩建的附属绿地进行绿化设计时，应充分利用原有的地形、地貌及现状植物。用地\n内古树名木应予以保护，同时应保留有价值的现状其他树木。 ",
+      "clean_text": "3.1.2 对于改建、扩建的附属绿地进行绿化设计时,应充分利用原有的地形、地貌及现状植物。用地\n内古树名木应予以保护,同时应保留有价值的现状其他树木。 ",
+      "text_sha256": "6cd7dd9da579114af6eee7e29c6368dfba330e2f52aa41b5298c9bffd60d7594",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            70.9,
+            87.1,
+            538.4,
+            113.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "城市建设用地按照抗震防灾规划作为紧急避难场所的,应按照GB 50413、DB11/T 794 中的选址",
+      "raw_text": "3.1.3 城市建设用地按照抗震防灾规划作为紧急避难场所的，应按照GB 50413、DB11/T 794 中的选址\n要求设置紧急避难场地，并应按照要求在附属绿地中合理安排应急避难设施。 ",
+      "clean_text": "3.1.3 城市建设用地按照抗震防灾规划作为紧急避难场所的,应按照GB 50413、DB11/T 794 中的选址\n要求设置紧急避难场地,并应按照要求在附属绿地中合理安排应急避难设施。 ",
+      "text_sha256": "cb6c0332b83d40b7646756e209f75c4098b233cb4a7ba4c2633359de496e8b22",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            70.9,
+            118.3,
+            538.8,
+            144.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "城市建设用地内应充分绿化,条件允许情况下,应进行立体绿化。屋顶花园或场地内地下设施",
+      "raw_text": "3.1.4 城市建设用地内应充分绿化，条件允许情况下，应进行立体绿化。屋顶花园或场地内地下设施\n顶部覆土绿化应首先根据建筑结构提供的荷载要求，执行DB11/T 281 中种植土厚度；防水、排水、阻\n根措施应符合JGJ 155 的相关要求。 ",
+      "clean_text": "3.1.4 城市建设用地内应充分绿化,条件允许情况下,应进行立体绿化。屋顶花园或场地内地下设施\n顶部覆土绿化应首先根据建筑结构提供的荷载要求,执行DB11/T 281 中种植土厚度;防水、排水、阻\n根措施应符合JGJ 155 的相关要求。 ",
+      "text_sha256": "ea0acfb1b678d4741c15ad435c7f3d3f02772eb29436e3f6fb27a13085fb0ffa",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            70.9,
+            149.5,
+            538.4,
+            191.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.2",
+      "heading": "附属绿地内古树名木不应砍伐或移植,并应采取保护措施。古树名木保护及范围的划定应符合",
+      "raw_text": "3.2.1 附属绿地内古树名木不应砍伐或移植，并应采取保护措施。古树名木保护及范围的划定应符合\n下列要求： \n——成林地带外缘树树正常冠垂直投影以外5m 所围合的范围； \n——单株树同时满足树正常冠垂直投影及其外侧5m 宽和距树干基部外缘水平距离为胸径20 倍以\n内； \n——保护范围内，不得损坏表土层和改变地表高程，除保护及加固设施外，不得设置建筑物、构筑\n物及架（埋）设各种过境管线，不得栽植缠绕古树名木的藤本植物； \n——保护范围附近，不得设置造成古树名木处于阴影下的高大物体和排泄危及古树名木的有害水、\n气的设施； \n——采取有效的工程技术措施和创造良好的生态环境，维护其正常生长。 ",
+      "clean_text": "3.2.1 附属绿地内古树名木不应砍伐或移植,并应采取保护措施。古树名木保护及范围的划定应符合\n下列要求: \n——成林地带外缘树树正常冠垂直投影以外5m 所围合的范围; \n——单株树同时满足树正常冠垂直投影及其外侧5m 宽和距树干基部外缘水平距离为胸径20 倍以\n内; \n——保护范围内,不得损坏表土层和改变地表高程,除保护及加固设施外,不得设置建筑物、构筑\n物及架(埋)设各种过境管线,不得栽植缠绕古树名木的藤本植物; \n——保护范围附近,不得设置造成古树名木处于阴影下的高大物体和排泄危及古树名木的有害水、\n气的设施; \n——采取有效的工程技术措施和创造良好的生态环境,维护其正常生长。 ",
+      "text_sha256": "c2bef77d37a0ff54b7cb3fcf33ecc17352faa448a044a6c49ef30018c244e896",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            70.9,
+            227.5,
+            543.8,
+            378.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.2",
+      "heading": "原有健壮的乔木、灌木和藤本植物应保留利用。在现状保留树木附近设置建筑物、构筑物和工",
+      "raw_text": "3.2.2 原有健壮的乔木、灌木和藤本植物应保留利用。在现状保留树木附近设置建筑物、构筑物和工\n程管线，应符合下列表1 和表2 的规定： \n表1 新建建筑物、构筑物与现状保留树木最小水平距离 \n单位为米 \n名称 \n乔木 \n灌木或绿篱外缘 \n测量水准点 \n2.00 \n1.00 \n地面杆柱 \n2.00 \n- \n挡土墙 \n3.00 \n0.50 \n楼房 \n5.00 \n1.50 \n平房 \n5.00 \n- \n围墙（高度小于2m） \n2.00 \n0.75 \n排水明沟 \n1.00 \n0.50 \n注：乔木最小平均距离是指乔木树干基部的外缘与建筑物、构筑物外缘的净距离。灌木最小平均距离是指灌木地表处\n分蘖枝干中最外的枝干基部的外缘与建筑物、构筑物的净距离。 \n表2 新建地下管线外缘与现状保留树木最小水平距离 \n单位为米 \n名称 \n乔木 \n灌木或绿篱外缘 \n电力电缆 \n3.50 \n0.50 \n通讯电缆 \n3.50 \n0.50 \n给水管道 \n2.00 \n- \n排水管道（雨水、污水） \n3.00 \n- \n表2 新建地下管线外缘与现状保留树木最小水平距离（续） \n单位为米 \n名称 \n乔木 \n灌木或绿篱外缘 \n排水盲沟 \n3.00 \n- \n消防龙头 \n2.00 \n1.20 \n燃气管道（低中压） \n3.00 \n1.00 \n热力管道 \n5.00 \n2.00 \n注：乔木最小平均距离是指乔木树干基部的外缘与地下管线外缘的净距离。灌木最小平均距离是指灌木地表处分蘖枝\n干中最外的枝干基部的外缘与地下管线外缘的净距离。 ",
+      "clean_text": "3.2.2 原有健壮的乔木、灌木和藤本植物应保留利用。在现状保留树木附近设置建筑物、构筑物和工\n程管线,应符合下列表1 和表2 的规定: \n表1 新建建筑物、构筑物与现状保留树木最小水平距离 \n单位为米 \n表2 新建地下管线外缘与现状保留树木最小水平距离 \n单位为米 \n表2 新建地下管线外缘与现状保留树木最小水平距离(续) \n单位为米 ",
+      "text_sha256": "b6698a35445330d8209b6b134dfcb40eb3e6a216e77e764c7dcb0e69595a08bd",
+      "page_from": 5,
+      "page_to": 6,
+      "book_page_from": 2,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            70.9,
+            383.5,
+            543.1,
+            743.9
+          ]
+        },
+        {
+          "page": 6,
+          "bbox": [
+            70.9,
+            98.2,
+            543.8,
+            235.6
+          ]
+        }
+      ],
+      "tables": [
+        "1",
+        "2"
+      ],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "1"
+        },
+        {
+          "type": "table",
+          "target": "2"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "附属绿地地表排水坡度应满足表3 的要求。",
+      "raw_text": "3.3.1 附属绿地地表排水坡度应满足表3 的要求。 \n表3 附属绿地地表排水坡度 \n地表类型 \n最大坡度 \n% \n最小坡度 \n% \n最适坡度 \n% \n草地 \n33.0 \n1.0 1.5～10.0\n运动草地 \n2.0 \n0.5 \n1.0 \n栽植地表 \n66.0 \n50.0（土壤回填坡）\n0.5 3.0～5.0（排水）\n5.0～20.0（景观）\n铺装 \n场地 \n平原地区 \n2.0 \n0.3 \n1.0 \n丘陵山区 \n3.0 \n0.3 -",
+      "clean_text": "3.3.1 附属绿地地表排水坡度应满足表3 的要求。 \n表3 附属绿地地表排水坡度 ",
+      "text_sha256": "6ab874d948e6301d73ea185d9e06e0b614774df55ef73d61e093f2ef8f6eb5bc",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            70.9,
+            273.2,
+            533.9,
+            441.9
+          ]
+        }
+      ],
+      "tables": [
+        "3"
+      ],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "3"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "竖向设计宜根据绿地的布局、高程、土壤质地和植物种类,合理布局有利于雨水引入绿地滞蓄",
+      "raw_text": "3.3.2 竖向设计宜根据绿地的布局、高程、土壤质地和植物种类，合理布局有利于雨水引入绿地滞蓄\n的竖向。 ",
+      "clean_text": "3.3.2 竖向设计宜根据绿地的布局、高程、土壤质地和植物种类,合理布局有利于雨水引入绿地滞蓄\n的竖向。 ",
+      "text_sha256": "a53c1ce827a3117c5c75faf0785b69ead612aa57939882362cab64e04ba90bcc",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            70.9,
+            448.3,
+            538.4,
+            474.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "场地周边绿地应为下凹式,下凹式绿地面积宜大于总绿地面积的50%;仓储、交通、市政设施",
+      "raw_text": "3.3.3 场地周边绿地应为下凹式，下凹式绿地面积宜大于总绿地面积的50%；仓储、交通、市政设施\n等附属绿地宜采用下凹式绿地。 ",
+      "clean_text": "3.3.3 场地周边绿地应为下凹式,下凹式绿地面积宜大于总绿地面积的50%;仓储、交通、市政设施\n等附属绿地宜采用下凹式绿地。 ",
+      "text_sha256": "9e1fe8ba1f95478e24846215b7c508c380d9c7ed1f27bb94259113630c2c7c27",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            70.9,
+            479.5,
+            535.8,
+            505.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.3.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.3",
+      "heading": "下凹绿地应满足雨水收集、处理、贮存回用、入渗和调蓄排放功能,合理处理内涝与植物生存",
+      "raw_text": "3.3.4 下凹绿地应满足雨水收集、处理、贮存回用、入渗和调蓄排放功能，合理处理内涝与植物生存\n的关系，用于滞留雨水的绿地应当低于周围路面50mm～100mm；设于绿地内的雨水口，其顶面标高应当\n高于绿地20mm～50mm。 ",
+      "clean_text": "3.3.4 下凹绿地应满足雨水收集、处理、贮存回用、入渗和调蓄排放功能,合理处理内涝与植物生存\n的关系,用于滞留雨水的绿地应当低于周围路面50mm~100mm;设于绿地内的雨水口,其顶面标高应当\n高于绿地20mm~50mm。 ",
+      "text_sha256": "3cb7f441d7b1c5d585bdb88fea5a803863b295f3aed431c488dffa47cc7fb666",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            70.9,
+            510.7,
+            538.8,
+            552.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.4.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.4",
+      "heading": "附属绿地中的园路及铺装场地应顺畅,应符合使用者的行为规律,并应按照JGJ 50 中的规定安",
+      "raw_text": "3.4.1 附属绿地中的园路及铺装场地应顺畅，应符合使用者的行为规律，并应按照JGJ 50 中的规定安\n排无障碍设施。 ",
+      "clean_text": "3.4.1 附属绿地中的园路及铺装场地应顺畅,应符合使用者的行为规律,并应按照JGJ 50 中的规定安\n排无障碍设施。 ",
+      "text_sha256": "fa3ee6c1b6240fda2ec1a2098f786ce8e59ab4f4f70970b15877b9ee3596e8a0",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            70.9,
+            588.7,
+            538.8,
+            614.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.4.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.4",
+      "heading": "附属绿地中园路、铺装场地及服务设施不应超过绿地面积的30%,且宜布置于林下;停车场、",
+      "raw_text": "3.4.2 附属绿地中园路、铺装场地及服务设施不应超过绿地面积的30%，且宜布置于林下；停车场、\n人行道、自行车道和庭院的透水铺装率不小于70%。 ",
+      "clean_text": "3.4.2 附属绿地中园路、铺装场地及服务设施不应超过绿地面积的30%,且宜布置于林下;停车场、\n人行道、自行车道和庭院的透水铺装率不小于70%。 ",
+      "text_sha256": "95c239f720ec19b11ff0447ee43558d7318e5657655eacc60c9558acfc884210",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            70.9,
+            619.9,
+            535.8,
+            646.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.5.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.5",
+      "heading": "附属绿地种植方式应以乔木、灌木及地被相结合为主,多种植乔木,乔木覆盖率应占到绿地面",
+      "raw_text": "3.5.1 附属绿地种植方式应以乔木、灌木及地被相结合为主，多种植乔木，乔木覆盖率应占到绿地面\n积的50%以上，纯种植面积应大于70%。 ",
+      "clean_text": "3.5.1 附属绿地种植方式应以乔木、灌木及地被相结合为主,多种植乔木,乔木覆盖率应占到绿地面\n积的50%以上,纯种植面积应大于70%。 ",
+      "text_sha256": "44fa1f413c61f198a7e065cabe9bc8150a40901d331f305d1b6a55a462bfcee6",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            70.9,
+            682.3,
+            538.4,
+            708.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.5.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.5",
+      "heading": "城市建设用地内道路周边绿地的种植设计应按照CJJ 75 执行,保证视距内视线通透、行车安全,",
+      "raw_text": "3.5.2 城市建设用地内道路周边绿地的种植设计应按照CJJ 75 执行，保证视距内视线通透、行车安全，\n停车视距、会车视距、交叉口停车视距的要求，按照CJJ 37 及GBJ 22—1987 中2.3.5 条执行，当平曲\n线处视线不符合规定时，只能种植对视线妨碍不大的稀疏乔木，同时应满足GBJ 22 消防的要求。 ",
+      "clean_text": "3.5.2 城市建设用地内道路周边绿地的种植设计应按照CJJ 75 执行,保证视距内视线通透、行车安全,\n停车视距、会车视距、交叉口停车视距的要求,按照CJJ 37 及GBJ 22—1987 中2.3.5 条执行,当平曲\n线处视线不符合规定时,只能种植对视线妨碍不大的稀疏乔木,同时应满足GBJ 22 消防的要求。 ",
+      "text_sha256": "6419af8ffabf965daad1ea7c8fa1f3cf1bc7680d74986ef438ecd73c69747e3c",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": 3,
+      "book_page_to": 3,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            70.9,
+            713.5,
+            544.0,
+            755.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.5.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.5",
+      "heading": "计入附属绿地的林荫停车场应充分绿化,应以落叶乔木为主,有条件的地方做到乔、灌、草相",
+      "raw_text": "3.5.3 计入附属绿地的林荫停车场应充分绿化，应以落叶乔木为主，有条件的地方做到乔、灌、草相\n结合；停车场内可设置停车位隔离绿化带，宽度应大于1.5m；停车场庇荫乔木枝下净空标准：小型汽\n车应大于2.5m；中型汽车应大于3.5m；大型汽车应大于4.0m。停车场的植物应选用遮荫能力强的植物，\n推荐适宜停车场的乔木见附录A；不应选用产生污染物的植物，如易出树脂的松树、枫树，有果实污染\n的植物，如银杏（♀）、柿树等。 ",
+      "clean_text": "3.5.3 计入附属绿地的林荫停车场应充分绿化,应以落叶乔木为主,有条件的地方做到乔、灌、草相\n结合;停车场内可设置停车位隔离绿化带,宽度应大于1.5m;停车场庇荫乔木枝下净空标准:小型汽\n车应大于2.5m;中型汽车应大于3.5m;大型汽车应大于4.0m。停车场的植物应选用遮荫能力强的植物,\n推荐适宜停车场的乔木见附录A;不应选用产生污染物的植物,如易出树脂的松树、枫树,有果实污染\n的植物,如银杏(♀)、柿树等。 ",
+      "text_sha256": "16e99a5f4b5c4b60bc229ac11e2568d3b2ee8705d35b8c07edfb93d31713b810",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            70.9,
+            87.1,
+            544.1,
+            160.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "appendix",
+          "target": "A"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.5.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.5",
+      "heading": "植物选择应适地适树,符合植物的生态习性;应选用抗性强、易管理、生长健壮、少飞絮的植",
+      "raw_text": "3.5.4 植物选择应适地适树，符合植物的生态习性；应选用抗性强、易管理、生长健壮、少飞絮的植\n物，与人接触较近特别是儿童活动的地方，植物不得选用有毒、有刺和有刺激性气味的品种。一般\n情况不宜使用超大规格树木，落叶大乔木胸径不宜超过15cm，最大不得超过20cm，常绿乔木高度不宜\n超过6m。 ",
+      "clean_text": "3.5.4 植物选择应适地适树,符合植物的生态习性;应选用抗性强、易管理、生长健壮、少飞絮的植\n物,与人接触较近特别是儿童活动的地方,植物不得选用有毒、有刺和有刺激性气味的品种。一般\n情况不宜使用超大规格树木,落叶大乔木胸径不宜超过15cm,最大不得超过20cm,常绿乔木高度不宜\n超过6m。 ",
+      "text_sha256": "097c06370842d6496569bfbda8ef68c8c2cfd9a781defa60a01f481025fe88a3",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            70.9,
+            165.1,
+            538.7,
+            222.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.5.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.5",
+      "heading": "植物种植间距应考虑到植物的生长,合理种植,不可过密。",
+      "raw_text": "3.5.5 植物种植间距应考虑到植物的生长，合理种植，不可过密。 ",
+      "clean_text": "3.5.5 植物种植间距应考虑到植物的生长,合理种植,不可过密。 ",
+      "text_sha256": "66df073c822f8540afd1f3fd9b6b7f84544a99f17ca565ab7cb783be50f2744a",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            70.9,
+            227.5,
+            386.0,
+            238.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.5.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.5",
+      "heading": "附属绿地的绿化土壤应符合DB11/T 864 要求,如不符合应按照要求进行改良。",
+      "raw_text": "3.5.6 附属绿地的绿化土壤应符合DB11/T 864 要求，如不符合应按照要求进行改良。 ",
+      "clean_text": "3.5.6 附属绿地的绿化土壤应符合DB11/T 864 要求,如不符合应按照要求进行改良。 ",
+      "text_sha256": "ddb76900cfe24b5ae3a14edbb77c8da7ba506a5c1c546dd1ba18e24422d2a649",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            70.9,
+            243.1,
+            475.3,
+            253.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.5.7",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.5",
+      "heading": "附属绿地中新植树木不应影响地面建筑物、构筑物和地下管线,与地面建筑物、构筑物和地下",
+      "raw_text": "3.5.7 附属绿地中新植树木不应影响地面建筑物、构筑物和地下管线，与地面建筑物、构筑物和地下\n管线外缘最小水平距离应符合表4、表5 的规定。 \n表4 新植树木与地面建筑物、构筑物外缘最小水平距离 \n单位为米 \n名称 \n乔木 \n灌木或绿篱外缘 \n测量水准点 \n2.00 \n1.00 \n地面杆柱 \n2.00 \n- \n挡土墙 \n1.00 \n0.50 \n楼房 \n5.00 \n1.50 \n平房 \n2.00 \n- \n围墙（高度小于2m） \n1.00 \n0.75 \n排水明沟 \n1.00 \n0.50 \n注：乔木最小平均距离是指乔木树干基部的外缘与建筑物、构筑物外缘的净距离。灌木最小平均距离是指灌木地表处\n分蘖枝干中最外的枝干基部的外缘与建筑物、构筑物的净距离。 \n表5 新植树木与地下管线外缘最小水平距离 \n单位为米 \n名称 \n乔木 \n灌木或绿篱外缘 \n电力电缆 \n1.50 \n0.50 \n通讯电缆 \n1.50 \n0.50 \n给水管道 \n1.50 \n- \n排水管道（雨水、污水） \n1.50 \n- \n排水盲沟 \n1.00 \n- \n消防龙头 \n1.20 \n1.20 \n燃气管道（低中压） \n1.20 \n1.00 \n热力管道 \n2.00 \n2.00 \n注：乔木最小平均距离是指乔木树干基部的外缘与地下管线外缘的净距离。灌木最小平均距离是指灌木地表处分蘖枝\n干中最外的枝干基部的外缘与地下管线外缘的净距离。 ",
+      "clean_text": "3.5.7 附属绿地中新植树木不应影响地面建筑物、构筑物和地下管线,与地面建筑物、构筑物和地下\n管线外缘最小水平距离应符合表4、表5 的规定。 \n表4 新植树木与地面建筑物、构筑物外缘最小水平距离 \n单位为米 \n表5 新植树木与地下管线外缘最小水平距离 \n单位为米 ",
+      "text_sha256": "43ec7d24f16e7ae490f0c936da37c3ebedc9ac6ca597b0d8cb387b6524c102a5",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            70.9,
+            258.7,
+            543.1,
+            715.2
+          ]
+        }
+      ],
+      "tables": [
+        "4",
+        "5"
+      ],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "4"
+        },
+        {
+          "type": "table",
+          "target": "5"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.5.8",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.5",
+      "heading": "在架空电力线路保护区范围内不得种植可能危及电力设施安全的植物,保护区的范围见表6;",
+      "raw_text": "3.5.8 在架空电力线路保护区范围内不得种植可能危及电力设施安全的植物，保护区的范围见表6；\n对影响架空电力线路安全运行的树木，应当修剪，并保持今后树木自然生长最终高度和架空电力线路导\n线之间的距离符合安全距离的要求，最大弧垂与树木的安全距离应符合表7。 \n表6 架空电力线路保护区            \n电压（KV） \n1～10 \n35～110 \n154～330 \n500 \n电力线路保护区（m）\n5.00 \n10.00 \n15.00 \n20.00 \n注：架空电力线路保护区为导线边线向外侧水平延伸并垂直与地面所形成的两条平行线内的区域。 \n表7 架空电力线路导线与树木之间最小垂直距离 \n电压（KV） \n<1 \n1～10 \n35～110 \n220 \n330 \n最小垂直距离（m）\n1.00 \n1.50 \n3.00 \n3.50 \n4.50 \n注：最小垂直距离为各级导线在最大弧垂处与树木的垂直安全距离。 ",
+      "clean_text": "3.5.8 在架空电力线路保护区范围内不得种植可能危及电力设施安全的植物,保护区的范围见表6;\n对影响架空电力线路安全运行的树木,应当修剪,并保持今后树木自然生长最终高度和架空电力线路导\n线之间的距离符合安全距离的要求,最大弧垂与树木的安全距离应符合表7。 \n表6 架空电力线路保护区            \n表7 架空电力线路导线与树木之间最小垂直距离 ",
+      "text_sha256": "104822b2403802c33ee76c0519cada5b36d8b83331ca16728c1ea1fe263bdd49",
+      "page_from": 7,
+      "page_to": 8,
+      "book_page_from": 4,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            70.9,
+            721.7,
+            538.8,
+            763.4
+          ]
+        },
+        {
+          "page": 8,
+          "bbox": [
+            70.9,
+            98.2,
+            520.3,
+            243.9
+          ]
+        }
+      ],
+      "tables": [
+        "6",
+        "7"
+      ],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "6"
+        },
+        {
+          "type": "table",
+          "target": "7"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.6.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.6",
+      "heading": "绿地灌溉宜采用节水灌溉手段,如滴灌、渗灌、微喷等,具体设计应符合GB/T 50085、GB/T 50363",
+      "raw_text": "3.6.1 绿地灌溉宜采用节水灌溉手段，如滴灌、渗灌、微喷等，具体设计应符合GB/T 50085、GB/T 50363\n相关规定。 ",
+      "clean_text": "3.6.1 绿地灌溉宜采用节水灌溉手段,如滴灌、渗灌、微喷等,具体设计应符合GB/T 50085、GB/T 50363\n相关规定。 ",
+      "text_sha256": "b40150cd367dcdccb36176511d2175d59fb8f0d3da5585b8d68a116e9d84f606",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            70.9,
+            281.5,
+            538.7,
+            307.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.6.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.6",
+      "heading": "景观照明应符合JGJ/T 163 的相关规定。",
+      "raw_text": "3.6.2 景观照明应符合JGJ/T 163 的相关规定。 ",
+      "clean_text": "3.6.2 景观照明应符合JGJ/T 163 的相关规定。 ",
+      "text_sha256": "f3e0c5e1f0965ead4ab66f5eb1963aca94e3962cd27d13049646901e7511643e",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            70.9,
+            312.7,
+            301.9,
+            323.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.1",
+      "heading": "行政办公用地绿地和办公建筑、广场、道路关系要统筹考虑,合理布局,设计风格宜简洁、明",
+      "raw_text": "5.1.1 行政办公用地绿地和办公建筑、广场、道路关系要统筹考虑，合理布局，设计风格宜简洁、明\n快，重点突出；绿地范围内可设计休憩场所，适当安排休息设施。 ",
+      "clean_text": "5.1.1 行政办公用地绿地和办公建筑、广场、道路关系要统筹考虑,合理布局,设计风格宜简洁、明\n快,重点突出;绿地范围内可设计休憩场所,适当安排休息设施。 ",
+      "text_sha256": "5280b1c73c1da57c711b92506753572aab9dae895eb85079b3b9f2e1496fd4e3",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            70.9,
+            460.9,
+            538.4,
+            487.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.1",
+      "heading": "楼前绿化及基础绿化应相对规整;中庭及内庭院园林绿化设计手法可多样;休憩场所应考虑林",
+      "raw_text": "5.1.2 楼前绿化及基础绿化应相对规整；中庭及内庭院园林绿化设计手法可多样；休憩场所应考虑林\n荫。 ",
+      "clean_text": "5.1.2 楼前绿化及基础绿化应相对规整;中庭及内庭院园林绿化设计手法可多样;休憩场所应考虑林\n荫。 ",
+      "text_sha256": "774c534342ba0d0a40ba234fbef782179b41941f20fd7a508bb0588c7f82c50a",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            70.9,
+            492.1,
+            538.4,
+            518.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.1",
+      "heading": "树木应选择树形丰满、规整乔灌木,充分考虑色彩及季相变化,花灌木及草本花卉宜选择观赏",
+      "raw_text": "5.1.3 树木应选择树形丰满、规整乔灌木，充分考虑色彩及季相变化，花灌木及草本花卉宜选择观赏\n性较强的植物种类。 ",
+      "clean_text": "5.1.3 树木应选择树形丰满、规整乔灌木,充分考虑色彩及季相变化,花灌木及草本花卉宜选择观赏\n性较强的植物种类。 ",
+      "text_sha256": "116de13a551854614b70186a425ee041355e6296ab434088a7f9c794e3817b7d",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            70.9,
+            523.3,
+            538.4,
+            549.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.2",
+      "heading": "文化设施前广场布局应充分考虑人流集散、休息、候场等因素,应提供足够的林荫广场。",
+      "raw_text": "5.2.1 文化设施前广场布局应充分考虑人流集散、休息、候场等因素，应提供足够的林荫广场。 ",
+      "clean_text": "5.2.1 文化设施前广场布局应充分考虑人流集散、休息、候场等因素,应提供足够的林荫广场。 ",
+      "text_sha256": "a7be8c5350521d52c1aee79372d2c7901306800be5dbc803549ea02b27df1745",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            70.9,
+            585.7,
+            522.6,
+            596.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.2",
+      "heading": "图书馆、档案馆、博物馆、青少年(老年)活动中心用地,楼前种植应结合建筑功能,充分考",
+      "raw_text": "5.2.2 图书馆、档案馆、博物馆、青少年（老年）活动中心用地，楼前种植应结合建筑功能，充分考\n虑光照、防污染、降噪及安全的要求，应符合JGJ 38、JGJ 25、JGJ 66、JGJ 41 的要求。 ",
+      "clean_text": "5.2.2 图书馆、档案馆、博物馆、青少年(老年)活动中心用地,楼前种植应结合建筑功能,充分考\n虑光照、防污染、降噪及安全的要求,应符合JGJ 38、JGJ 25、JGJ 66、JGJ 41 的要求。 ",
+      "text_sha256": "9dc63379ed95c25926434d51d810f0416df7ae40fcdf46d6b7380b8afb1faa49",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            70.9,
+            601.3,
+            538.4,
+            627.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.2",
+      "heading": "用地内庭院设计应结合地形地貌及建筑功能分区的需要合理布置休息活动场地,场地宜布置在",
+      "raw_text": "5.2.3 用地内庭院设计应结合地形地貌及建筑功能分区的需要合理布置休息活动场地，场地宜布置在\n背风向阳的地方，且应方便到达。 ",
+      "clean_text": "5.2.3 用地内庭院设计应结合地形地貌及建筑功能分区的需要合理布置休息活动场地,场地宜布置在\n背风向阳的地方,且应方便到达。 ",
+      "text_sha256": "9f44a39af8607a667d82b6b7c4d775cecba34d4fcfaa2cae5ad8fcf7036b3f04",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            70.9,
+            632.5,
+            538.4,
+            658.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.2",
+      "heading": "植物选择应选用具有滞尘能力、净化空气的植物,推荐植物参见附录B。",
+      "raw_text": "5.2.4 植物选择应选用具有滞尘能力、净化空气的植物，推荐植物参见附录B。  ",
+      "clean_text": "5.2.4 植物选择应选用具有滞尘能力、净化空气的植物,推荐植物参见附录B。  ",
+      "text_sha256": "2e5aef17b1d031ba079f3a1be6946cf9bf81ec19b065477b26bb80e8a537e62e",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            70.9,
+            663.7,
+            451.7,
+            674.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "appendix",
+          "target": "B"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.3",
+      "heading": "学校的绿地布置应与学校的用地功能分区及交通流线相协调;校园内应充分利用边角绿化。",
+      "raw_text": "5.3.1 学校的绿地布置应与学校的用地功能分区及交通流线相协调；校园内应充分利用边角绿化。 ",
+      "clean_text": "5.3.1 学校的绿地布置应与学校的用地功能分区及交通流线相协调;校园内应充分利用边角绿化。 ",
+      "text_sha256": "9fc6f8e2903d00b32f7f43a7b2069fa8a5a820edde1b7774c601f375fa70981e",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            70.9,
+            710.5,
+            533.2,
+            721.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.3",
+      "heading": "学校附属绿地:平均每名中小学生最小面积1 m2;大学生每生不宜超过6 m2。",
+      "raw_text": "5.3.2 学校附属绿地：平均每名中小学生最小面积1 ㎡；大学生每生不宜超过6 ㎡。 ",
+      "clean_text": "5.3.2 学校附属绿地:平均每名中小学生最小面积1 m2;大学生每生不宜超过6 m2。 ",
+      "text_sha256": "3c0a99519d09500f7d473f4f10032d3dfb481f99b0dd45d752b1abcc4edd2aeb",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            70.9,
+            726.1,
+            470.2,
+            736.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.3",
+      "heading": "办公区建筑周边可按本标准5.1 条进行基础种植。",
+      "raw_text": "5.3.3 办公区建筑周边可按本标准5.1 条进行基础种植。 ",
+      "clean_text": "5.3.3 办公区建筑周边可按本标准5.1 条进行基础种植。 ",
+      "text_sha256": "2eb43d572021d92be78c051456f969f348d03581ca566e52e2377eab110201d4",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": 5,
+      "book_page_to": 5,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            70.9,
+            741.7,
+            344.0,
+            752.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.3.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.3",
+      "heading": "教学区的绿化要兼顾好室内的采光及减噪的功能。",
+      "raw_text": "5.3.4 教学区的绿化要兼顾好室内的采光及减噪的功能。 ",
+      "clean_text": "5.3.4 教学区的绿化要兼顾好室内的采光及减噪的功能。 ",
+      "text_sha256": "cb2f9f373fb1c7c8f0b2591e2e2efa5be30a04b3a48d34fb9b51f030a317e195",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            87.1,
+            344.0,
+            97.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.3.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.3",
+      "heading": "生活区、宿舍区宜安排集中的绿化休息、活动场地。",
+      "raw_text": "5.3.5 生活区、宿舍区宜安排集中的绿化休息、活动场地。 ",
+      "clean_text": "5.3.5 生活区、宿舍区宜安排集中的绿化休息、活动场地。 ",
+      "text_sha256": "a8b93a1ddcb13b92dc7eb0bfe3d5ca2ef5b768b85c37fddd4180356a5d303296",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            102.7,
+            354.6,
+            113.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.3.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.3",
+      "heading": "运动场周边应有减噪的防护隔离林带。",
+      "raw_text": "5.3.6 运动场周边应有减噪的防护隔离林带。 ",
+      "clean_text": "5.3.6 运动场周边应有减噪的防护隔离林带。 ",
+      "text_sha256": "9be161e3353a53095e0b8eb9afde94e906eab4d0b40375944a0003f69df32e17",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            118.3,
+            291.5,
+            128.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.3.7",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.3",
+      "heading": "新建中小学中应按照GB 50099,特殊教育学校应按照JGJ 76 设置包括教学使用的植物种植园",
+      "raw_text": "5.3.7 新建中小学中应按照GB 50099，特殊教育学校应按照JGJ 76 设置包括教学使用的植物种植园\n地及小动物饲养园在内的集中绿地。 ",
+      "clean_text": "5.3.7 新建中小学中应按照GB 50099,特殊教育学校应按照JGJ 76 设置包括教学使用的植物种植园\n地及小动物饲养园在内的集中绿地。 ",
+      "text_sha256": "243577b45b46590c2cbce9f35fa0837aa1c86f4c64478d78b9bc3c826d00656a",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            133.9,
+            535.7,
+            160.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.3.8",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.3",
+      "heading": "特殊教育学校设计室外小品、构筑物、绿地等设施时,应符合JGJ 76 的特殊要求。",
+      "raw_text": "5.3.8 特殊教育学校设计室外小品、构筑物、绿地等设施时，应符合JGJ 76 的特殊要求。 ",
+      "clean_text": "5.3.8 特殊教育学校设计室外小品、构筑物、绿地等设施时,应符合JGJ 76 的特殊要求。 ",
+      "text_sha256": "af537f3205fa6e834909e06ab78030bd9d4a8ecb289010df76b569ce83f9a0c9",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            165.1,
+            496.3,
+            175.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.3.9",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.3",
+      "heading": "科研用地在满足其专业对环境的要求外,其余应执行第5.1 条;科研楼附近应安排整齐、简洁、",
+      "raw_text": "5.3.9 科研用地在满足其专业对环境的要求外，其余应执行第5.1 条；科研楼附近应安排整齐、简洁、\n美观、安静的绿化环境，植物选择见附录B。 ",
+      "clean_text": "5.3.9 科研用地在满足其专业对环境的要求外,其余应执行第5.1 条;科研楼附近应安排整齐、简洁、\n美观、安静的绿化环境,植物选择见附录B。 ",
+      "text_sha256": "db8f561b22fb4422e7c46f5d63d44e274f7e351010453a808d1fef20e1b73158",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            180.7,
+            544.0,
+            206.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "clause",
+          "target": "5.1"
+        },
+        {
+          "type": "appendix",
+          "target": "B"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.3.10",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.3",
+      "heading": "校园中的植物可根据特有的小气候环境,品种宜多样和有特色。",
+      "raw_text": "5.3.10 校园中的植物可根据特有的小气候环境，品种宜多样和有特色。 ",
+      "clean_text": "5.3.10 校园中的植物可根据特有的小气候环境,品种宜多样和有特色。 ",
+      "text_sha256": "54dab383b8768d1a6d4f928cd377075d3e393aa672c74750fc3b5d8c85299323",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            211.9,
+            412.3,
+            222.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.3.11",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.3",
+      "heading": "结合科普教育可通过悬挂植物名牌,进行植物品种及习性的认知。",
+      "raw_text": "5.3.11 结合科普教育可通过悬挂植物名牌，进行植物品种及习性的认知。 ",
+      "clean_text": "5.3.11 结合科普教育可通过悬挂植物名牌,进行植物品种及习性的认知。 ",
+      "text_sha256": "d04cf54055e3024011db82acce80c54cce61577aa233c890192666528e47651f",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            227.5,
+            422.9,
+            238.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.4.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.4",
+      "heading": "体育用地范围内在绿地条件允许的地方,应设计隔离绿化带,利用复层种植,降低噪音污染;",
+      "raw_text": "5.4.1 体育用地范围内在绿地条件允许的地方，应设计隔离绿化带，利用复层种植，降低噪音污染；\n用地内庭院设计应结合地形地貌及功能分区要求，布置室外活动休息场地及园林小品。 ",
+      "clean_text": "5.4.1 体育用地范围内在绿地条件允许的地方,应设计隔离绿化带,利用复层种植,降低噪音污染;\n用地内庭院设计应结合地形地貌及功能分区要求,布置室外活动休息场地及园林小品。 ",
+      "text_sha256": "9808b665ad6cbabb9b6957a198ba7f6ffe73bd04512829664927f345f2eb8f20",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            274.3,
+            538.4,
+            300.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.4.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.4",
+      "heading": "体育场馆主入口广场应充分考虑人流集散,安排林荫广场式种植,应适当安排休息设施,满足",
+      "raw_text": "5.4.2 体育场馆主入口广场应充分考虑人流集散，安排林荫广场式种植，应适当安排休息设施，满足\n非赛事活动期间市民的休息活动集散需求。 ",
+      "clean_text": "5.4.2 体育场馆主入口广场应充分考虑人流集散,安排林荫广场式种植,应适当安排休息设施,满足\n非赛事活动期间市民的休息活动集散需求。 ",
+      "text_sha256": "c98677114a8ffca96779b514134e79e266e99595e74ec0c7c2641d58fa5c3f28",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            305.5,
+            538.4,
+            331.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.4.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.4",
+      "heading": "乔木宜选择冠大荫浓与主体建筑及周边环境风格相协调的树种,中下层灌木及草本花卉宜成片",
+      "raw_text": "5.4.3 乔木宜选择冠大荫浓与主体建筑及周边环境风格相协调的树种，中下层灌木及草本花卉宜成片\n种植，尺度适宜。 ",
+      "clean_text": "5.4.3 乔木宜选择冠大荫浓与主体建筑及周边环境风格相协调的树种,中下层灌木及草本花卉宜成片\n种植,尺度适宜。 ",
+      "text_sha256": "2eb7402e57b86d4f3fe1535a8d90521b98e82de39372d51f7002527c388f6fa0",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            336.7,
+            538.4,
+            362.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.5.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.5",
+      "heading": "医疗卫生用地内绿地布置应与用地功能分区及交通流线相协调。",
+      "raw_text": "5.5.1 医疗卫生用地内绿地布置应与用地功能分区及交通流线相协调。 ",
+      "clean_text": "5.5.1 医疗卫生用地内绿地布置应与用地功能分区及交通流线相协调。 ",
+      "text_sha256": "559da0970f8d1e55cdb6424d6df77b3a8f1e64ec2883c29512bc0d301bc5c694",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            399.1,
+            407.0,
+            409.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.5.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.5",
+      "heading": "医院庭院设计应按照JGJ 49 要求;疗养院庭院设计应按照JGJ 40 要求,在用地范围内应设计",
+      "raw_text": "5.5.2 医院庭院设计应按照JGJ 49 要求；疗养院庭院设计应按照JGJ 40 要求，在用地范围内应设计\n具有减噪、降尘、杀菌的防护林带，同时应满足建筑室内光照要求。 ",
+      "clean_text": "5.5.2 医院庭院设计应按照JGJ 49 要求;疗养院庭院设计应按照JGJ 40 要求,在用地范围内应设计\n具有减噪、降尘、杀菌的防护林带,同时应满足建筑室内光照要求。 ",
+      "text_sha256": "7d2b0e4284e786f4afa8da0b55899cf7e22a817402abdccc91de64df70961a32",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            414.7,
+            538.2,
+            440.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.5.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.5",
+      "heading": "根据医院人员的数量,设置紧急避险区域,面积应按照GB 50413 要求。",
+      "raw_text": "5.5.3 根据医院人员的数量，设置紧急避险区域，面积应按照GB 50413 要求。 ",
+      "clean_text": "5.5.3 根据医院人员的数量,设置紧急避险区域,面积应按照GB 50413 要求。 ",
+      "text_sha256": "10502e782a56d6bcfe470097d991d32f4a2e7ac69f92353d3339b5361c3b026e",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            445.9,
+            443.8,
+            456.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.5.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.5",
+      "heading": "应合理安排背风向阳的休息空间,方便到达,并应配置足够的休息设施。",
+      "raw_text": "5.5.4 应合理安排背风向阳的休息空间，方便到达，并应配置足够的休息设施。 ",
+      "clean_text": "5.5.4 应合理安排背风向阳的休息空间,方便到达,并应配置足够的休息设施。 ",
+      "text_sha256": "625964473ebb7e28bd77d03e4954b6d9632e4d8eda0a598c0dee6dac5392d637",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            461.5,
+            449.0,
+            472.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.5.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.5",
+      "heading": "特殊医疗用地应符合其功能要求,设计时应按照医院本身需求,进行合理景观配置及防护隔离",
+      "raw_text": "5.5.5 特殊医疗用地应符合其功能要求，设计时应按照医院本身需求，进行合理景观配置及防护隔离\n林带的设置。 ",
+      "clean_text": "5.5.5 特殊医疗用地应符合其功能要求,设计时应按照医院本身需求,进行合理景观配置及防护隔离\n林带的设置。 ",
+      "text_sha256": "2b331d2e7fae0783b6d7e8019204650319bb180f526dbb34d8182ccb4e0af94e",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            477.1,
+            538.4,
+            503.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.5.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.5",
+      "heading": "种植应适当密植,以提供更强的防护功能及观赏效果,避免栽植具有过敏源的植物,植物选择",
+      "raw_text": "5.5.6 种植应适当密植，以提供更强的防护功能及观赏效果，避免栽植具有过敏源的植物，植物选择\n参考附录C。 ",
+      "clean_text": "5.5.6 种植应适当密植,以提供更强的防护功能及观赏效果,避免栽植具有过敏源的植物,植物选择\n参考附录C。 ",
+      "text_sha256": "27f58fb1dbedc60a7abab7a67182f7ab48b1c53e01d06bcf72348ce77d1bca2b",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            508.3,
+            538.4,
+            534.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "appendix",
+          "target": "C"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.6.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.6",
+      "heading": "老年人福利院应考虑老年人活动的需求,为老年人提供便利的服务活动设施,应符合GB/T",
+      "raw_text": "5.6.1 老年人福利院应考虑老年人活动的需求，为老年人提供便利的服务活动设施，应符合GB/T \n50340。 ",
+      "clean_text": "5.6.1 老年人福利院应考虑老年人活动的需求,为老年人提供便利的服务活动设施,应符合GB/T \n50340。 ",
+      "text_sha256": "c2ee4798f09d31b18de25b61ca3d23d77f9c6846a70d216ba9ab6e4cbaa7ed4e",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            570.7,
+            525.4,
+            596.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.6.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.6",
+      "heading": "儿童福利院应考虑儿童特点,根据分区布置适宜绿地,室外运动及教育设施应符合JGJ 76 的要",
+      "raw_text": "5.6.2 儿童福利院应考虑儿童特点，根据分区布置适宜绿地，室外运动及教育设施应符合JGJ 76 的要\n求。 ",
+      "clean_text": "5.6.2 儿童福利院应考虑儿童特点,根据分区布置适宜绿地,室外运动及教育设施应符合JGJ 76 的要\n求。 ",
+      "text_sha256": "723b387686c3e5df9698220790aa97b36db9ece37c5b3e523dad224db9ccce05",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            601.9,
+            538.8,
+            628.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.6.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.6",
+      "heading": "应合理安排足够的室外背风向阳的林下休息空间,集中的小游园空间,安排便于儿童及老年人",
+      "raw_text": "5.6.3 应合理安排足够的室外背风向阳的林下休息空间，集中的小游园空间，安排便于儿童及老年人\n参与的园艺场所，养老院应安排足够的散步锻炼的林地。 ",
+      "clean_text": "5.6.3 应合理安排足够的室外背风向阳的林下休息空间,集中的小游园空间,安排便于儿童及老年人\n参与的园艺场所,养老院应安排足够的散步锻炼的林地。 ",
+      "text_sha256": "9e92031312422a889d66ac6cc287b96a3e7d12dfd7d2b8b981df764b4689b543",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            633.1,
+            538.4,
+            659.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.6.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.6",
+      "heading": "植物种植要考虑建筑通风釆光的要求,活动场地宜种植冠大荫浓的乔木。",
+      "raw_text": "5.6.4 植物种植要考虑建筑通风釆光的要求，活动场地宜种植冠大荫浓的乔木。 ",
+      "clean_text": "5.6.4 植物种植要考虑建筑通风釆光的要求,活动场地宜种植冠大荫浓的乔木。 ",
+      "text_sha256": "08288fbbe288c73cf924fcf0fe702a7c8355cfe572881be8e0cb1b168745abda",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            664.3,
+            449.0,
+            674.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.6.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.6",
+      "heading": "在有盲人、智障儿童的福利院及老人院中,运用园艺疗法,应种植一些可触摸、有芳香的花草。",
+      "raw_text": "5.6.5 在有盲人、智障儿童的福利院及老人院中，运用园艺疗法，应种植一些可触摸、有芳香的花草。 \n5.7 外事用地、宗教设施用地附属绿地 \n外事用地、宗教设施用地应根据使用方的要求及工作习惯进行布局，并应根据适地适树的原则选择\n植物种类。 ",
+      "clean_text": "5.6.5 在有盲人、智障儿童的福利院及老人院中,运用园艺疗法,应种植一些可触摸、有芳香的花草。 \n5.7 外事用地、宗教设施用地附属绿地 \n外事用地、宗教设施用地应根据使用方的要求及工作习惯进行布局,并应根据适地适树的原则选择\n植物种类。 ",
+      "text_sha256": "de0254876610f2e9fad0c369ff1352e2de8873c93ef3244ae56af45523b8d75b",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": 6,
+      "book_page_to": 6,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            70.9,
+            679.9,
+            544.0,
+            752.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.1",
+      "heading": "商业、商务设施用地绿地应结合不同商业、商务用地特点,充分考虑人流、车流、休息停留场",
+      "raw_text": "6.1.1 商业、商务设施用地绿地应结合不同商业、商务用地特点，充分考虑人流、车流、休息停留场\n地，考虑与邻近道路分隔，宜统一规划布局，绿地集中使用。 ",
+      "clean_text": "6.1.1 商业、商务设施用地绿地应结合不同商业、商务用地特点,充分考虑人流、车流、休息停留场\n地,考虑与邻近道路分隔,宜统一规划布局,绿地集中使用。 ",
+      "text_sha256": "314c568276cc2f8adcb5cc9bb89627a61c741c5c902dcf44be793f2ae882336d",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            70.9,
+            152.8,
+            538.4,
+            178.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.1",
+      "heading": "商业用地室外广场应充分绿化,在人流量较大的商业场地及大型游乐设施用地应考虑为行人提",
+      "raw_text": "6.1.2 商业用地室外广场应充分绿化，在人流量较大的商业场地及大型游乐设施用地应考虑为行人提\n供林荫，应多种植冠大荫浓的优良乔木，树下可安排座椅和树池箅子；集中绿地应乔、灌、草、花结合\n种植。 ",
+      "clean_text": "6.1.2 商业用地室外广场应充分绿化,在人流量较大的商业场地及大型游乐设施用地应考虑为行人提\n供林荫,应多种植冠大荫浓的优良乔木,树下可安排座椅和树池箅子;集中绿地应乔、灌、草、花结合\n种植。 ",
+      "text_sha256": "e571422f5e8c3c15b98c8f228215085b0256dd7c5aa126bd09b6538a5639de89",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            70.9,
+            184.0,
+            538.7,
+            225.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.1",
+      "heading": "宾馆、旅馆、度假村等用地内庭院的景观营造及植物选择应具有特色,自然舒适;康体用地按",
+      "raw_text": "6.1.3 宾馆、旅馆、度假村等用地内庭院的景观营造及植物选择应具有特色，自然舒适；康体用地按\n照其用地特殊性安排好运动场地后应充分绿化，以隔离、防护、减噪为主，兼顾景观。 ",
+      "clean_text": "6.1.3 宾馆、旅馆、度假村等用地内庭院的景观营造及植物选择应具有特色,自然舒适;康体用地按\n照其用地特殊性安排好运动场地后应充分绿化,以隔离、防护、减噪为主,兼顾景观。 ",
+      "text_sha256": "8ce6d04d86fc3c6002cec5d19996e5236cca0c45891fc1d386c54e0903b636c9",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            70.9,
+            230.8,
+            538.4,
+            256.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.2",
+      "heading": "零售加油、加气站营业网点考虑到安全需要,不应种植油性植物和易造成可燃气体积聚的种植",
+      "raw_text": "6.2.1 零售加油、加气站营业网点考虑到安全需要，不应种植油性植物和易造成可燃气体积聚的种植\n形式，如绿篱及茂密灌木。 ",
+      "clean_text": "6.2.1 零售加油、加气站营业网点考虑到安全需要,不应种植油性植物和易造成可燃气体积聚的种植\n形式,如绿篱及茂密灌木。 ",
+      "text_sha256": "4a7ee8c0e82054aaea9140997dfdd7aca2d08981f9feabb58997b397f3a7db7b",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            70.9,
+            293.2,
+            538.4,
+            319.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.2",
+      "heading": "殡仪设施用地内环境设计应根据用地条件,结合各功能区的特点,充分绿化;广场宜布置成林",
+      "raw_text": "6.2.2 殡仪设施用地内环境设计应根据用地条件，结合各功能区的特点，充分绿化；广场宜布置成林\n荫广场。 ",
+      "clean_text": "6.2.2 殡仪设施用地内环境设计应根据用地条件,结合各功能区的特点,充分绿化;广场宜布置成林\n荫广场。 ",
+      "text_sha256": "8719a586981575b9ad69aed1ea9cc52e6578e15ed3411bd76081ff768e8e2ae1",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            70.9,
+            324.4,
+            538.4,
+            350.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.2",
+      "heading": "火葬场的卫生防护林带宽度应按照GB 18081 执行。植物选择参见附录B。",
+      "raw_text": "6.2.3 火葬场的卫生防护林带宽度应按照GB 18081 执行。植物选择参见附录B。 ",
+      "clean_text": "6.2.3 火葬场的卫生防护林带宽度应按照GB 18081 执行。植物选择参见附录B。 ",
+      "text_sha256": "d552b1d963556dc4fd6433772aefdaa542ec85672a40d5b26d8510c59d2aedd8",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            70.9,
+            355.6,
+            451.6,
+            366.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "appendix",
+          "target": "B"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.2",
+      "heading": "绿化种植宜以乔木为主,常绿、落叶相结合,殡仪馆周边种植宜简洁,应以松柏类常绿乔木为",
+      "raw_text": "6.2.4 绿化种植宜以乔木为主，常绿、落叶相结合，殡仪馆周边种植宜简洁，应以松柏类常绿乔木为\n主。 ",
+      "clean_text": "6.2.4 绿化种植宜以乔木为主,常绿、落叶相结合,殡仪馆周边种植宜简洁,应以松柏类常绿乔木为\n主。 ",
+      "text_sha256": "cb1d3560d01bc72632aaa63e882e5986dc3a94606f37db9f73a200fcecfb57d4",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": 7,
+      "book_page_to": 7,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            70.9,
+            371.2,
+            538.4,
+            397.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "9.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "9.2",
+      "heading": "交通枢纽用地、交通场站用地内在保证行车安全的前提下,应充分绿化。",
+      "raw_text": "9.2.1 交通枢纽用地、交通场站用地内在保证行车安全的前提下，应充分绿化。 ",
+      "clean_text": "9.2.1 交通枢纽用地、交通场站用地内在保证行车安全的前提下,应充分绿化。 ",
+      "text_sha256": "60951e5e384abc3dab91d90c3a1e257210cdc353ffada91f9479402f0be5faa5",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            70.9,
+            391.3,
+            449.0,
+            401.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "9.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "9.2",
+      "heading": "人行通道地方应考虑树木遮荫,在出入口处种植不得遮挡视线。",
+      "raw_text": "9.2.2 人行通道地方应考虑树木遮荫，在出入口处种植不得遮挡视线。 ",
+      "clean_text": "9.2.2 人行通道地方应考虑树木遮荫,在出入口处种植不得遮挡视线。 ",
+      "text_sha256": "b75be4f49f573d5e669bbce790cd29a7564ba9d88d17083a301111809e6b06e3",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            70.9,
+            406.9,
+            407.0,
+            417.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "9.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "9.2",
+      "heading": "多种植物以减少汽车、铁路、飞机产生的尾气、噪音等对人体的影响,但应避免种植蜜源植物",
+      "raw_text": "9.2.3 多种植物以减少汽车、铁路、飞机产生的尾气、噪音等对人体的影响，但应避免种植蜜源植物\n和鸟嗜植物。 ",
+      "clean_text": "9.2.3 多种植物以减少汽车、铁路、飞机产生的尾气、噪音等对人体的影响,但应避免种植蜜源植物\n和鸟嗜植物。 ",
+      "text_sha256": "26a65ab947825ea53533a08a616a8903109571f24989b4336830c7e21c916b12",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            70.9,
+            422.5,
+            538.4,
+            448.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "9.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "9.2",
+      "heading": "集中成片绿地内应乔、灌、草复层种植。",
+      "raw_text": "9.2.4 集中成片绿地内应乔、灌、草复层种植。 ",
+      "clean_text": "9.2.4 集中成片绿地内应乔、灌、草复层种植。 ",
+      "text_sha256": "84df0d74ce1888d35e05ee94472c01d8e209b0bd8bbf7435d1738029c33b4d33",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            70.9,
+            453.7,
+            302.0,
+            464.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "9.2.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "9.2",
+      "heading": "地下停车库应考虑顶板覆土绿化。",
+      "raw_text": "9.2.5 地下停车库应考虑顶板覆土绿化。 ",
+      "clean_text": "9.2.5 地下停车库应考虑顶板覆土绿化。 ",
+      "text_sha256": "8e9c22730b418daa5521c50914467b0019b33d2542d271f9ab6510b5a95b6d14",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            70.9,
+            469.3,
+            270.5,
+            479.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "9.2.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "9.2",
+      "heading": "多层停车库上提倡屋顶简式绿化和侧方垂直绿化,要求见DB11/T 281。",
+      "raw_text": "9.2.6 多层停车库上提倡屋顶简式绿化和侧方垂直绿化，要求见DB11/T 281。 ",
+      "clean_text": "9.2.6 多层停车库上提倡屋顶简式绿化和侧方垂直绿化,要求见DB11/T 281。 ",
+      "text_sha256": "6e7d279def9ea2115f8f19fe1ea6313e5c53dd2156e4d170195f10a2a4a0bbb9",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            70.9,
+            484.9,
+            441.1,
+            495.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.1",
+      "heading": "供应设施用地内行政管理区绿化应作为重点,执行第5.1 条。",
+      "raw_text": "10.1.1 供应设施用地内行政管理区绿化应作为重点，执行第5.1 条。 ",
+      "clean_text": "10.1.1 供应设施用地内行政管理区绿化应作为重点,执行第5.1 条。 ",
+      "text_sha256": "9a01438c952df9b799c8abfbb690ff3c3cf0b97509d6cfff35acf62d04ee2380",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            70.9,
+            570.7,
+            401.9,
+            581.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "clause",
+          "target": "5.1"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.1",
+      "heading": "供应设施用地应根据供水、供电、供燃气和供热等不同的总平面布局,在满足其功能的前提下,",
+      "raw_text": "10.1.2 供应设施用地应根据供水、供电、供燃气和供热等不同的总平面布局，在满足其功能的前提下，\n充分利用用地内建筑物的周边、道路两侧、围墙周边及其他空闲地进行绿化。 ",
+      "clean_text": "10.1.2 供应设施用地应根据供水、供电、供燃气和供热等不同的总平面布局,在满足其功能的前提下,\n充分利用用地内建筑物的周边、道路两侧、围墙周边及其他空闲地进行绿化。 ",
+      "text_sha256": "af124c447592f89aed911d301f0aca50a8a2b223623c86b2788532ccd93e6a60",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            70.9,
+            586.3,
+            544.0,
+            612.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.1",
+      "heading": "屋外配电装置内绿化应以草坪、花卉等地被类植物为主,也可种植少量灌木,但应满足带电安",
+      "raw_text": "10.1.3 屋外配电装置内绿化应以草坪、花卉等地被类植物为主，也可种植少量灌木，但应满足带电安\n全距离的要求。 ",
+      "clean_text": "10.1.3 屋外配电装置内绿化应以草坪、花卉等地被类植物为主,也可种植少量灌木,但应满足带电安\n全距离的要求。 ",
+      "text_sha256": "24c32c6f673a439fdf98138ee5e20e84298cd649048024b9730ac34393211790",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            70.9,
+            617.5,
+            538.8,
+            643.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.1.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.1",
+      "heading": "植物应选择滞尘能力强、污染物少的植物,变压器室附近不应种植有飞絮的植物参见附录B。",
+      "raw_text": "10.1.4 植物应选择滞尘能力强、污染物少的植物，变压器室附近不应种植有飞絮的植物参见附录B。 ",
+      "clean_text": "10.1.4 植物应选择滞尘能力强、污染物少的植物,变压器室附近不应种植有飞絮的植物参见附录B。 ",
+      "text_sha256": "4103f710ce8d75faf1ca03657fd81b23654073b992d748e93f3d5001f2dd9e29",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            70.9,
+            648.7,
+            543.8,
+            659.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "appendix",
+          "target": "B"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.2",
+      "heading": "环境设施用地内行政办公、生产服务区应作为重点绿化区域,应在充分考虑职工休息活动的空",
+      "raw_text": "10.2.1 环境设施用地内行政办公、生产服务区应作为重点绿化区域，应在充分考虑职工休息活动的空\n间的前提下，重点突出美化。 ",
+      "clean_text": "10.2.1 环境设施用地内行政办公、生产服务区应作为重点绿化区域,应在充分考虑职工休息活动的空\n间的前提下,重点突出美化。 ",
+      "text_sha256": "b1f060a12f030adfe2c5298a88b4d78af2a50df85106b34a471c93897dfc90f6",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            70.9,
+            695.5,
+            538.8,
+            721.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.2",
+      "heading": "雨水、污水处理用地内在满足其功能的前提下应充分绿化,污水处理厂周边应种植防护隔离林",
+      "raw_text": "10.2.2 雨水、污水处理用地内在满足其功能的前提下应充分绿化，污水处理厂周边应种植防护隔离林\n带；宜复层种植，不得种植有飞絮、有污染的植物。 ",
+      "clean_text": "10.2.2 雨水、污水处理用地内在满足其功能的前提下应充分绿化,污水处理厂周边应种植防护隔离林\n带;宜复层种植,不得种植有飞絮、有污染的植物。 ",
+      "text_sha256": "6988b9902effdf2f66a3632bdb3b9c258f32871df58e0b21e1d989a796384637",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": 8,
+      "book_page_to": 8,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            70.9,
+            726.7,
+            538.8,
+            752.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.2",
+      "heading": "生活垃圾处理用地内绿化隔离带宽度不应小于20m,并沿周边设置;应种植具有吸尘滞污、抗",
+      "raw_text": "10.2.3 生活垃圾处理用地内绿化隔离带宽度不应小于20m，并沿周边设置；应种植具有吸尘滞污、抗\n病能力强的植物，并宜适当点植污染敏感植物。 ",
+      "clean_text": "10.2.3 生活垃圾处理用地内绿化隔离带宽度不应小于20m,并沿周边设置;应种植具有吸尘滞污、抗\n病能力强的植物,并宜适当点植污染敏感植物。 ",
+      "text_sha256": "662a68543d1d63506c673a81b8881270227b50305237effa2be115c6c37ea0fb",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 9,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            70.9,
+            98.2,
+            538.8,
+            124.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.3",
+      "heading": "防洪设施用地内应在保证不影响行洪安全的前提下,充分绿化。",
+      "raw_text": "10.3.1 防洪设施用地内应在保证不影响行洪安全的前提下，充分绿化。 ",
+      "clean_text": "10.3.1 防洪设施用地内应在保证不影响行洪安全的前提下,充分绿化。 ",
+      "text_sha256": "89cdb25ae6420da4423310882598ba265bef3d356579ad2cb1fbba065f4b47ff",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 9,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            70.9,
+            160.6,
+            412.3,
+            171.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.3",
+      "heading": "护堤林带应栽种在背水侧的护堤地范围内,种植宽度、植株密度和树种,应根据堤防背水侧护",
+      "raw_text": "10.3.2 护堤林带应栽种在背水侧的护堤地范围内，种植宽度、植株密度和树种，应根据堤防背水侧护\n堤地范围内的土壤、气候条件以及防治风沙、涵养水土环境因素确定。 ",
+      "clean_text": "10.3.2 护堤林带应栽种在背水侧的护堤地范围内,种植宽度、植株密度和树种,应根据堤防背水侧护\n堤地范围内的土壤、气候条件以及防治风沙、涵养水土环境因素确定。 ",
+      "text_sha256": "37aa686a4d65e384f196c74bb0b95c48f6530096716bdb6c136a87e5c4fad17f",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 9,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            70.9,
+            176.2,
+            538.8,
+            202.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.3",
+      "heading": "根据防洪等级所设堤防内,不得种植影响行洪的大型乔木和灌木。除一级堤外,堤面应采用草",
+      "raw_text": "10.3.3 根据防洪等级所设堤防内，不得种植影响行洪的大型乔木和灌木。除一级堤外，堤面应采用草\n皮或低矮小型灌木护坡。 ",
+      "clean_text": "10.3.3 根据防洪等级所设堤防内,不得种植影响行洪的大型乔木和灌木。除一级堤外,堤面应采用草\n皮或低矮小型灌木护坡。 ",
+      "text_sha256": "df35a13f05dc20b31bdae338eedb5bb7e598fcc43ab4747e258bde2a5a407071",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 9,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            70.9,
+            207.4,
+            538.8,
+            233.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.3.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.3",
+      "heading": "有条件的岸、滩应采取植树、植草等生物防护措施,可设置防浪林台、防浪林带、草皮护坡等。",
+      "raw_text": "10.3.4 有条件的岸、滩应采取植树、植草等生物防护措施，可设置防浪林台、防浪林带、草皮护坡等。\n防浪林台及林带的宽度，树的行距、株距应根据水势、水位、流速、风浪情况确定并应满足消浪、促淤、\n固土保堤等要求。 ",
+      "clean_text": "10.3.4 有条件的岸、滩应采取植树、植草等生物防护措施,可设置防浪林台、防浪林带、草皮护坡等。\n防浪林台及林带的宽度,树的行距、株距应根据水势、水位、流速、风浪情况确定并应满足消浪、促淤、\n固土保堤等要求。 ",
+      "text_sha256": "6cea0521793bd4846e31084346d7058139501d39772fe3de84775c157b0c0e85",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 9,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            70.9,
+            238.6,
+            544.1,
+            280.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.3.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.3",
+      "heading": "巡河路两侧应充分绿化。",
+      "raw_text": "10.3.5 巡河路两侧应充分绿化。 ",
+      "clean_text": "10.3.5 巡河路两侧应充分绿化。 ",
+      "text_sha256": "aaf4b9d2235a0ef8f631321bfb5dad1ba9b6941397c515023d0bb98b56590178",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 9,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            70.9,
+            285.4,
+            233.8,
+            295.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.3.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.3",
+      "heading": "护坡、护滩用的植物应选用适宜当地土壤和气候条件、耐干旱、耐盐碱、耐潮湿、枝叶繁茂、",
+      "raw_text": "10.3.6 护坡、护滩用的植物应选用适宜当地土壤和气候条件、耐干旱、耐盐碱、耐潮湿、枝叶繁茂、\n根系发达、生命力强、抗冲、抗淹的植物。 ",
+      "clean_text": "10.3.6 护坡、护滩用的植物应选用适宜当地土壤和气候条件、耐干旱、耐盐碱、耐潮湿、枝叶繁茂、\n根系发达、生命力强、抗冲、抗淹的植物。 ",
+      "text_sha256": "94be97eafd8f68a780f0836e2050a890f0894d290772ee75b05a1499f98f5511",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 9,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            70.9,
+            301.0,
+            543.6,
+            327.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "11.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "11",
+      "heading": "本标准中的绿地率指标作为推荐指标,城市规划建设用地附属绿地指标具体数据根据绿地系统",
+      "raw_text": "11.1.1 本标准中的绿地率指标作为推荐指标，城市规划建设用地附属绿地指标具体数据根据绿地系统\n规划和控制性详细规划确定。各类用地绿地率推荐指标参见附录F。 ",
+      "clean_text": "11.1.1 本标准中的绿地率指标作为推荐指标,城市规划建设用地附属绿地指标具体数据根据绿地系统\n规划和控制性详细规划确定。各类用地绿地率推荐指标参见附录F。 ",
+      "text_sha256": "2b06d5612c2f08aa2cf629098673f61fa86c4e7eeda8983d424d7f968eb2d72a",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": 9,
+      "book_page_to": 9,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            70.9,
+            379.0,
+            538.8,
+            405.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "appendix",
+          "target": "F"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "11.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "11",
+      "heading": "绿化用地中园林设施占地(如园路、座椅、花架、小型景观构筑物、小型景观水体等)计算为",
+      "raw_text": "11.1.2 绿化用地中园林设施占地（如园路、座椅、花架、小型景观构筑物、小型景观水体等）计算为\n绿化用地，非园林设施的占地不计算为绿化用地。 \nA  \nA ",
+      "clean_text": "11.1.2 绿化用地中园林设施占地(如园路、座椅、花架、小型景观构筑物、小型景观水体等)计算为\n绿化用地,非园林设施的占地不计算为绿化用地。 \nA  \nA ",
+      "text_sha256": "9722d9f9ec02b2805b82d63df2e168ea9576a2466256e1605f5017a9947cf822",
+      "page_from": 12,
+      "page_to": 13,
+      "book_page_from": 9,
+      "book_page_to": 10,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            70.9,
+            410.2,
+            538.8,
+            436.3
+          ]
+        },
+        {
+          "page": 13,
+          "bbox": [
+            302.5,
+            75.5,
+            321.7,
+            88.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    }
+  ],
+  "tables": [
+    {
+      "table_no": "1",
+      "title": "新建建筑物、构筑物与现状保留树木最小水平距离",
+      "parent_clause_no": "3.2.2",
+      "part": "正文",
+      "page_from": 5,
+      "page_to": 5,
+      "headers": [
+        [
+          "名称",
+          "乔木",
+          "灌木或绿篱外缘"
+        ]
+      ],
+      "rows_json": [
+        [
+          "测量水准点",
+          "2.00",
+          "1.00"
+        ],
+        [
+          "地面杆柱",
+          "2.00",
+          "-"
+        ],
+        [
+          "挡土墙",
+          "3.00",
+          "0.50"
+        ],
+        [
+          "楼房",
+          "5.00",
+          "1.50"
+        ],
+        [
+          "平房",
+          "5.00",
+          "-"
+        ],
+        [
+          "围墙（高度小于2m）",
+          "2.00",
+          "0.75"
+        ],
+        [
+          "排水明沟",
+          "1.00",
+          "0.50"
+        ],
+        [
+          "注：乔木最小平均距离是指乔木树干基部的外缘与建筑物、构筑物外缘的净距离。灌木最小平均距离是指灌木地表处 分蘖枝干中最外的枝干基部的外缘与建筑物、构筑物的净距离。",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| 名称 | 乔木 | 灌木或绿篱外缘 |\n| --- | --- | --- |\n| 测量水准点 | 2.00 | 1.00 |\n| 地面杆柱 | 2.00 | - |\n| 挡土墙 | 3.00 | 0.50 |\n| 楼房 | 5.00 | 1.50 |\n| 平房 | 5.00 | - |\n| 围墙（高度小于2m） | 2.00 | 0.75 |\n| 排水明沟 | 1.00 | 0.50 |\n| 注：乔木最小平均距离是指乔木树干基部的外缘与建筑物、构筑物外缘的净距离。灌木最小平均距离是指灌木地表处 分蘖枝干中最外的枝干基部的外缘与建筑物、构筑物的净距离。 |  |  |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        65.5,
+        459.1,
+        538.7,
+        619.9
+      ],
+      "page_bboxes": {
+        "5": [
+          65.5,
+          459.1,
+          538.7,
+          619.9
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 3,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "2",
+      "title": "新建地下管线外缘与现状保留树木最小水平距离",
+      "parent_clause_no": "3.2.2",
+      "part": "正文",
+      "page_from": 5,
+      "page_to": 6,
+      "headers": [
+        [
+          "名称",
+          "乔木",
+          "灌木或绿篱外缘"
+        ]
+      ],
+      "rows_json": [
+        [
+          "电力电缆",
+          "3.50",
+          "0.50"
+        ],
+        [
+          "通讯电缆",
+          "3.50",
+          "0.50"
+        ],
+        [
+          "给水管道",
+          "2.00",
+          "-"
+        ],
+        [
+          "排水管道（雨水、污水）",
+          "3.00",
+          "-"
+        ],
+        [
+          "排水盲沟",
+          "3.00",
+          "-"
+        ],
+        [
+          "消防龙头",
+          "2.00",
+          "1.20"
+        ],
+        [
+          "燃气管道（低中压）",
+          "3.00",
+          "1.00"
+        ],
+        [
+          "热力管道",
+          "5.00",
+          "2.00"
+        ],
+        [
+          "注：乔木最小平均距离是指乔木树干基部的外缘与地下管线外缘的净距离。灌木最小平均距离是指灌木地表处分蘖枝 干中最外的枝干基部的外缘与地下管线外缘的净距离。",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| 名称 | 乔木 | 灌木或绿篱外缘 |\n| --- | --- | --- |\n| 电力电缆 | 3.50 | 0.50 |\n| 通讯电缆 | 3.50 | 0.50 |\n| 给水管道 | 2.00 | - |\n| 排水管道（雨水、污水） | 3.00 | - |\n| 排水盲沟 | 3.00 | - |\n| 消防龙头 | 2.00 | 1.20 |\n| 燃气管道（低中压） | 3.00 | 1.00 |\n| 热力管道 | 5.00 | 2.00 |\n| 注：乔木最小平均距离是指乔木树干基部的外缘与地下管线外缘的净距离。灌木最小平均距离是指灌木地表处分蘖枝 干中最外的枝干基部的外缘与地下管线外缘的净距离。 |  |  |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        65.5,
+        667.0,
+        538.7,
+        747.6
+      ],
+      "page_bboxes": {
+        "5": [
+          65.5,
+          667.0,
+          538.7,
+          747.6
+        ],
+        "6": [
+          65.5,
+          127.0,
+          538.7,
+          239.4
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [
+        6
+      ],
+      "column_count": 3,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "3",
+      "title": "附属绿地地表排水坡度",
+      "parent_clause_no": "3.3.1",
+      "part": "正文",
+      "page_from": 6,
+      "page_to": 6,
+      "headers": [
+        [
+          "地表类型",
+          "",
+          "最大坡度 %",
+          "最小坡度 %",
+          "最适坡度 %"
+        ]
+      ],
+      "rows_json": [
+        [
+          "草地",
+          "",
+          "33.0",
+          "1.0",
+          "1.5～10.0"
+        ],
+        [
+          "运动草地",
+          "",
+          "2.0",
+          "0.5",
+          "1.0"
+        ],
+        [
+          "栽植地表",
+          "",
+          "66.0 50.0（土壤回填坡）",
+          "0.5",
+          "3.0～5.0（排水） 5.0～20.0（景观）"
+        ],
+        [
+          "铺装 场地",
+          "平原地区",
+          "2.0",
+          "0.3",
+          "1.0"
+        ],
+        [
+          "",
+          "丘陵山区",
+          "3.0",
+          "0.3",
+          "-"
+        ]
+      ],
+      "markdown": "| 地表类型 |  | 最大坡度 % | 最小坡度 % | 最适坡度 % |\n| --- | --- | --- | --- | --- |\n| 草地 |  | 33.0 | 1.0 | 1.5～10.0 |\n| 运动草地 |  | 2.0 | 0.5 | 1.0 |\n| 栽植地表 |  | 66.0 50.0（土壤回填坡） | 0.5 | 3.0～5.0（排水） 5.0～20.0（景观） |\n| 铺装 场地 | 平原地区 | 2.0 | 0.3 | 1.0 |\n|  | 丘陵山区 | 3.0 | 0.3 | - |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        65.5,
+        317.7,
+        538.7,
+        445.6
+      ],
+      "page_bboxes": {
+        "6": [
+          65.5,
+          317.7,
+          538.7,
+          445.6
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 5,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "4",
+      "title": "新植树木与地面建筑物、构筑物外缘最小水平距离",
+      "parent_clause_no": "3.5.7",
+      "part": "正文",
+      "page_from": 7,
+      "page_to": 7,
+      "headers": [
+        [
+          "名称",
+          "乔木",
+          "灌木或绿篱外缘"
+        ]
+      ],
+      "rows_json": [
+        [
+          "测量水准点",
+          "2.00",
+          "1.00"
+        ],
+        [
+          "地面杆柱",
+          "2.00",
+          "-"
+        ],
+        [
+          "挡土墙",
+          "1.00",
+          "0.50"
+        ],
+        [
+          "楼房",
+          "5.00",
+          "1.50"
+        ],
+        [
+          "平房",
+          "2.00",
+          "-"
+        ],
+        [
+          "围墙（高度小于2m）",
+          "1.00",
+          "0.75"
+        ],
+        [
+          "排水明沟",
+          "1.00",
+          "0.50"
+        ],
+        [
+          "注：乔木最小平均距离是指乔木树干基部的外缘与建筑物、构筑物外缘的净距离。灌木最小平均距离是指灌木地表处 分蘖枝干中最外的枝干基部的外缘与建筑物、构筑物的净距离。",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| 名称 | 乔木 | 灌木或绿篱外缘 |\n| --- | --- | --- |\n| 测量水准点 | 2.00 | 1.00 |\n| 地面杆柱 | 2.00 | - |\n| 挡土墙 | 1.00 | 0.50 |\n| 楼房 | 5.00 | 1.50 |\n| 平房 | 2.00 | - |\n| 围墙（高度小于2m） | 1.00 | 0.75 |\n| 排水明沟 | 1.00 | 0.50 |\n| 注：乔木最小平均距离是指乔木树干基部的外缘与建筑物、构筑物外缘的净距离。灌木最小平均距离是指灌木地表处 分蘖枝干中最外的枝干基部的外缘与建筑物、构筑物的净距离。 |  |  |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        65.5,
+        334.3,
+        538.7,
+        495.1
+      ],
+      "page_bboxes": {
+        "7": [
+          65.5,
+          334.3,
+          538.7,
+          495.1
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 3,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "5",
+      "title": "新植树木与地下管线外缘最小水平距离",
+      "parent_clause_no": "3.5.7",
+      "part": "正文",
+      "page_from": 7,
+      "page_to": 7,
+      "headers": [
+        [
+          "名称",
+          "乔木",
+          "灌木或绿篱外缘"
+        ]
+      ],
+      "rows_json": [
+        [
+          "电力电缆",
+          "1.50",
+          "0.50"
+        ],
+        [
+          "通讯电缆",
+          "1.50",
+          "0.50"
+        ],
+        [
+          "给水管道",
+          "1.50",
+          "-"
+        ],
+        [
+          "排水管道（雨水、污水）",
+          "1.50",
+          "-"
+        ],
+        [
+          "排水盲沟",
+          "1.00",
+          "-"
+        ],
+        [
+          "消防龙头",
+          "1.20",
+          "1.20"
+        ],
+        [
+          "燃气管道（低中压）",
+          "1.20",
+          "1.00"
+        ],
+        [
+          "热力管道",
+          "2.00",
+          "2.00"
+        ],
+        [
+          "注：乔木最小平均距离是指乔木树干基部的外缘与地下管线外缘的净距离。灌木最小平均距离是指灌木地表处分蘖枝 干中最外的枝干基部的外缘与地下管线外缘的净距离。",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| 名称 | 乔木 | 灌木或绿篱外缘 |\n| --- | --- | --- |\n| 电力电缆 | 1.50 | 0.50 |\n| 通讯电缆 | 1.50 | 0.50 |\n| 给水管道 | 1.50 | - |\n| 排水管道（雨水、污水） | 1.50 | - |\n| 排水盲沟 | 1.00 | - |\n| 消防龙头 | 1.20 | 1.20 |\n| 燃气管道（低中压） | 1.20 | 1.00 |\n| 热力管道 | 2.00 | 2.00 |\n| 注：乔木最小平均距离是指乔木树干基部的外缘与地下管线外缘的净距离。灌木最小平均距离是指灌木地表处分蘖枝 干中最外的枝干基部的外缘与地下管线外缘的净距离。 |  |  |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        65.5,
+        542.2,
+        538.7,
+        719.0
+      ],
+      "page_bboxes": {
+        "7": [
+          65.5,
+          542.2,
+          538.7,
+          719.0
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 3,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "6",
+      "title": "架空电力线路保护区",
+      "parent_clause_no": "3.5.8",
+      "part": "正文",
+      "page_from": 8,
+      "page_to": 8,
+      "headers": [
+        [
+          "电压（KV）",
+          "1～10",
+          "35～110",
+          "154～330",
+          "500"
+        ]
+      ],
+      "rows_json": [
+        [
+          "电力线路保护区（m）",
+          "5.00",
+          "10.00",
+          "15.00",
+          "20.00"
+        ],
+        [
+          "注：架空电力线路保护区为导线边线向外侧水平延伸并垂直与地面所形成的两条平行线内的区域。",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| 电压（KV） | 1～10 | 35～110 | 154～330 | 500 |\n| --- | --- | --- | --- | --- |\n| 电力线路保护区（m） | 5.00 | 10.00 | 15.00 | 20.00 |\n| 注：架空电力线路保护区为导线边线向外侧水平延伸并垂直与地面所形成的两条平行线内的区域。 |  |  |  |  |",
+      "units": [
+        "KV"
+      ],
+      "footnotes": [],
+      "bbox": [
+        65.5,
+        119.2,
+        545.0,
+        167.7
+      ],
+      "page_bboxes": {
+        "8": [
+          65.5,
+          119.2,
+          545.0,
+          167.7
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 5,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "7",
+      "title": "架空电力线路导线与树木之间最小垂直距离",
+      "parent_clause_no": "3.5.8",
+      "part": "正文",
+      "page_from": 8,
+      "page_to": 8,
+      "headers": [
+        [
+          "电压（KV）",
+          "<1",
+          "1～10",
+          "35～110",
+          "220",
+          "330"
+        ]
+      ],
+      "rows_json": [
+        [
+          "最小垂直距离（m）",
+          "1.00",
+          "1.50",
+          "3.00",
+          "3.50",
+          "4.50"
+        ],
+        [
+          "注：最小垂直距离为各级导线在最大弧垂处与树木的垂直安全距离。",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| 电压（KV） | <1 | 1～10 | 35～110 | 220 | 330 |\n| --- | --- | --- | --- | --- | --- |\n| 最小垂直距离（m） | 1.00 | 1.50 | 3.00 | 3.50 | 4.50 |\n| 注：最小垂直距离为各级导线在最大弧垂处与树木的垂直安全距离。 |  |  |  |  |  |",
+      "units": [
+        "KV"
+      ],
+      "footnotes": [],
+      "bbox": [
+        65.5,
+        199.2,
+        545.0,
+        247.6
+      ],
+      "page_bboxes": {
+        "8": [
+          65.5,
+          199.2,
+          545.0,
+          247.6
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 6,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "A.1",
+      "title": "北京地区停车场绿化推荐落叶乔木种类",
+      "parent_clause_no": "",
+      "part": "附录",
+      "page_from": 13,
+      "page_to": 13,
+      "headers": [
+        [
+          "名称",
+          "植物特性",
+          "名称",
+          "植物特性"
+        ]
+      ],
+      "rows_json": [
+        [
+          "国槐",
+          "阳性；观树形、花",
+          "柳树（♂）",
+          "阳性，耐旱；观树形"
+        ],
+        [
+          "绒毛白蜡",
+          "阳性；观树形、秋叶",
+          "臭椿",
+          "阳性，耐旱；观树形"
+        ],
+        [
+          "栾树",
+          "阳性；稍耐荫；观树形、花",
+          "毛白杨（♂）",
+          "阳性，耐旱；观树形"
+        ],
+        [
+          "千头椿",
+          "阳性，耐旱；观树形",
+          "楸树",
+          "阳性；观树形、花"
+        ],
+        [
+          "银杏（♂）",
+          "阳性，耐旱；观树形、秋叶",
+          "杜仲",
+          "阳性；观树形"
+        ]
+      ],
+      "markdown": "| 名称 | 植物特性 | 名称 | 植物特性 |\n| --- | --- | --- | --- |\n| 国槐 | 阳性；观树形、花 | 柳树（♂） | 阳性，耐旱；观树形 |\n| 绒毛白蜡 | 阳性；观树形、秋叶 | 臭椿 | 阳性，耐旱；观树形 |\n| 栾树 | 阳性；稍耐荫；观树形、花 | 毛白杨（♂） | 阳性，耐旱；观树形 |\n| 千头椿 | 阳性，耐旱；观树形 | 楸树 | 阳性；观树形、花 |\n| 银杏（♂） | 阳性，耐旱；观树形、秋叶 | 杜仲 | 阳性；观树形 |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        65.5,
+        241.4,
+        544.1,
+        338.0
+      ],
+      "page_bboxes": {
+        "13": [
+          65.5,
+          241.4,
+          544.1,
+          338.0
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 4,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "B.1",
+      "title": "滞尘作用强的植物选择",
+      "parent_clause_no": "",
+      "part": "附录",
+      "page_from": 14,
+      "page_to": 14,
+      "headers": [
+        [
+          "植物类别",
+          "首选",
+          "可选"
+        ]
+      ],
+      "rows_json": [
+        [
+          "常绿乔木",
+          "桧柏、侧柏、洒金柏",
+          "油松、华山松、雪松、白皮松"
+        ],
+        [
+          "落叶乔木",
+          "槐树、元宝枫、银杏、绒毛白蜡、构树、毛泡桐",
+          "栾树、臭椿、合欢"
+        ],
+        [
+          "常绿灌木",
+          "—",
+          "矮紫杉、沙地柏、大叶黄杨、小叶黄杨"
+        ],
+        [
+          "落叶灌木",
+          "榆叶梅、紫丁香、天目琼花、锦带花",
+          "金银木、珍珠梅、紫薇，紫荆、丰花月季、海州 常山、太平花、棣棠、鸡麻、迎春"
+        ],
+        [
+          "草坪地被",
+          "早熟禾、崂峪苔草、麦冬",
+          "野牛草"
+        ]
+      ],
+      "markdown": "| 植物类别 | 首选 | 可选 |\n| --- | --- | --- |\n| 常绿乔木 | 桧柏、侧柏、洒金柏 | 油松、华山松、雪松、白皮松 |\n| 落叶乔木 | 槐树、元宝枫、银杏、绒毛白蜡、构树、毛泡桐 | 栾树、臭椿、合欢 |\n| 常绿灌木 | — | 矮紫杉、沙地柏、大叶黄杨、小叶黄杨 |\n| 落叶灌木 | 榆叶梅、紫丁香、天目琼花、锦带花 | 金银木、珍珠梅、紫薇，紫荆、丰花月季、海州 常山、太平花、棣棠、鸡麻、迎春 |\n| 草坪地被 | 早熟禾、崂峪苔草、麦冬 | 野牛草 |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        65.5,
+        252.7,
+        544.1,
+        366.0
+      ],
+      "page_bboxes": {
+        "14": [
+          65.5,
+          252.7,
+          544.1,
+          366.0
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 3,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "C.1",
+      "title": "适用于医院的园林植物选择",
+      "parent_clause_no": "",
+      "part": "附录",
+      "page_from": 15,
+      "page_to": 15,
+      "headers": [
+        [
+          "植物类别",
+          "首选",
+          "可选"
+        ]
+      ],
+      "rows_json": [
+        [
+          "常绿乔木",
+          "油松、洒金柏、白皮松",
+          "桧柏、雪松、华山松、粗榧"
+        ],
+        [
+          "落叶乔木",
+          "核桃、槐树、栾树、臭椿、黄栌、杜仲",
+          "毛泡桐、银杏、馒头柳、桑树、绦柳、元宝枫"
+        ],
+        [
+          "常绿灌木",
+          "—",
+          "大叶黄杨、矮紫杉、小叶黄杨、早园竹"
+        ],
+        [
+          "落叶灌木",
+          "碧桃、金银木、紫丁香、紫穗槐",
+          "珍珠梅、海州常山、丰花月季、平枝栒子、黄刺 玫、金叶女贞"
+        ],
+        [
+          "草坪地被",
+          "—",
+          "鸢尾、早熟禾、崂峪苔草、麦冬、萱草"
+        ]
+      ],
+      "markdown": "| 植物类别 | 首选 | 可选 |\n| --- | --- | --- |\n| 常绿乔木 | 油松、洒金柏、白皮松 | 桧柏、雪松、华山松、粗榧 |\n| 落叶乔木 | 核桃、槐树、栾树、臭椿、黄栌、杜仲 | 毛泡桐、银杏、馒头柳、桑树、绦柳、元宝枫 |\n| 常绿灌木 | — | 大叶黄杨、矮紫杉、小叶黄杨、早园竹 |\n| 落叶灌木 | 碧桃、金银木、紫丁香、紫穗槐 | 珍珠梅、海州常山、丰花月季、平枝栒子、黄刺 玫、金叶女贞 |\n| 草坪地被 | — | 鸢尾、早熟禾、崂峪苔草、麦冬、萱草 |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        65.5,
+        241.6,
+        544.1,
+        354.9
+      ],
+      "page_bboxes": {
+        "15": [
+          65.5,
+          241.6,
+          544.1,
+          354.9
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 3,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "D.1",
+      "title": "植物对SO2的抗性等级",
+      "parent_clause_no": "",
+      "part": "附录",
+      "page_from": 16,
+      "page_to": 16,
+      "headers": [
+        [
+          "植物类别",
+          "抗性等级",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rows_json": [
+        [
+          "",
+          "强（90～100）",
+          "较强（70～89）",
+          "中（50～69）",
+          "弱（<50）"
+        ],
+        [
+          "常绿乔木",
+          "龙柏、白杄、蜀桧",
+          "侧柏、桧柏、华山松、西安桧、雪 松",
+          "白皮松",
+          "油松"
+        ],
+        [
+          "落叶乔木",
+          "毛泡桐、杜仲",
+          "银杏、悬铃木、火炬树、臭椿、构 树、绦柳、刺槐、毛白杨、榆树、 元宝枫、合欢、栾树、龙爪槐、杂 交马褂木、黄栌、紫叶李",
+          "洋白蜡、馒头柳、桑 树、新疆杨、槐树、 香椿、柿树、核桃、 海棠、樱花",
+          "加杨、北京杨、枣树、 玉兰、山楂"
+        ],
+        [
+          "常绿灌木",
+          "大叶黄杨、雀舌黄 杨、凤尾兰、铺地 柏、粗榧",
+          "小叶黄杨、早园竹、矮紫杉",
+          "箬竹",
+          "—"
+        ],
+        [
+          "落叶灌木",
+          "棣棠、海仙花、金 钟花、花石榴、红 帽子丰花月季",
+          "海州常山、紫叶小檗、杏花村丰花 月季、野蔷薇、腊梅、碧桃、樱桃、 紫穗槐、珍珠梅、黄刺玫、金银木、 紫薇、小叶女贞、平枝栒子、鸡麻、 金叶女贞、猬实",
+          "枸杞、裂叶丁香、木 槿、贴梗海棠、紫丁 香、迎春、连翘、太 平花、锦带花、郁李、 玫瑰、梅花",
+          "牡丹、紫荆、红瑞木、 锦鸡儿、榆叶梅、黄 刺玫、天目琼花"
+        ],
+        [
+          "藤本",
+          "—",
+          "美国地锦、紫藤",
+          "金银花、中国地锦、 山葡萄",
+          "南蛇藤"
+        ],
+        [
+          "注：抗性“强”的植物，在工厂相对于污染源等距离的情况下，不出现受害症状或受害症状不明显；抗性“中等” 的植物，叶片出现不同程度的明显受害症状，但能恢复生长，仍具有一定的绿化效果；抗性“较强”的植物 的表现，介于抗性“强”和抗性“中等”之间；抗性“弱”的植物，叶片受害严重，变形变色或提前脱落， 恢复生长能力弱，绿化效果差。",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| 植物类别 | 抗性等级 |  |  |  |\n| --- | --- | --- | --- | --- |\n|  | 强（90～100） | 较强（70～89） | 中（50～69） | 弱（<50） |\n| 常绿乔木 | 龙柏、白杄、蜀桧 | 侧柏、桧柏、华山松、西安桧、雪 松 | 白皮松 | 油松 |\n| 落叶乔木 | 毛泡桐、杜仲 | 银杏、悬铃木、火炬树、臭椿、构 树、绦柳、刺槐、毛白杨、榆树、 元宝枫、合欢、栾树、龙爪槐、杂 交马褂木、黄栌、紫叶李 | 洋白蜡、馒头柳、桑 树、新疆杨、槐树、 香椿、柿树、核桃、 海棠、樱花 | 加杨、北京杨、枣树、 玉兰、山楂 |\n| 常绿灌木 | 大叶黄杨、雀舌黄 杨、凤尾兰、铺地 柏、粗榧 | 小叶黄杨、早园竹、矮紫杉 | 箬竹 | — |\n| 落叶灌木 | 棣棠、海仙花、金 钟花、花石榴、红 帽子丰花月季 | 海州常山、紫叶小檗、杏花村丰花 月季、野蔷薇、腊梅、碧桃、樱桃、 紫穗槐、珍珠梅、黄刺玫、金银木、 紫薇、小叶女贞、平枝栒子、鸡麻、 金叶女贞、猬实 | 枸杞、裂叶丁香、木 槿、贴梗海棠、紫丁 香、迎春、连翘、太 平花、锦带花、郁李、 玫瑰、梅花 | 牡丹、紫荆、红瑞木、 锦鸡儿、榆叶梅、黄 刺玫、天目琼花 |\n| 藤本 | — | 美国地锦、紫藤 | 金银花、中国地锦、 山葡萄 | 南蛇藤 |\n| 注：抗性“强”的植物，在工厂相对于污染源等距离的情况下，不出现受害症状或受害症状不明显；抗性“中等” 的植物，叶片出现不同程度的明显受害症状，但能恢复生长，仍具有一定的绿化效果；抗性“较强”的植物 的表现，介于抗性“强”和抗性“中等”之间；抗性“弱”的植物，叶片受害严重，变形变色或提前脱落， 恢复生长能力弱，绿化效果差。 |  |  |  |  |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        82.9,
+        252.4,
+        526.6,
+        552.9
+      ],
+      "page_bboxes": {
+        "16": [
+          82.9,
+          252.4,
+          526.6,
+          552.9
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 5,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "D.2",
+      "title": "植物对Cl2的抗性等级",
+      "parent_clause_no": "",
+      "part": "附录",
+      "page_from": 17,
+      "page_to": 17,
+      "headers": [
+        [
+          "植物类别",
+          "抗性等级",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "rows_json": [
+        [
+          "",
+          "强（90～100）",
+          "较强（70～89）",
+          "中（50～69）",
+          "弱（<50）"
+        ],
+        [
+          "常绿乔木",
+          "龙柏、白皮松、金叶 桧、白杄",
+          "侧柏、广玉兰、华山松、 蜀桧",
+          "桧柏、油松",
+          "—"
+        ],
+        [
+          "落叶乔木",
+          "",
+          "银杏、杜仲、毛白杨、 毛泡桐、臭椿、构树、 元宝枫、龙爪槐",
+          "馒头柳、桑树、加杨、合欢、 绦柳、刺槐、槐树、枣树、榆 树、洋白蜡、黄栌、山桃、海 棠花",
+          "栾树、杂交马褂木、 樱花、山楂"
+        ],
+        [
+          "常绿灌木",
+          "大叶黄杨、铺地柏、 早园竹、矮紫杉",
+          "小叶黄杨",
+          "箬竹、粗榧",
+          "—"
+        ],
+        [
+          "落叶灌木",
+          "腊梅、紫穗槐、金叶 女贞",
+          "雪柳、连翘、红帽子丰 花月季、小桃红、平枝 栒子",
+          "珍珠梅、木槿、牡丹、碧桃、 野蔷薇、玫瑰、紫丁香、红瑞 木、榆叶梅、鸡麻",
+          "紫薇、黄刺玫、紫荆、 梅花、猬实、锦带花"
+        ],
+        [
+          "藤本",
+          "",
+          "金银花、紫藤、扶芳藤",
+          "中国地锦、葡萄",
+          "南蛇藤"
+        ],
+        [
+          "注：抗性“强”的植物，在工厂相对于污染源等距离的情况下，不出现受害症状或受害症状不明显；抗性“中等” 的植物，叶片出现不同程度的明显受害症状，但能恢复生长，仍具有一定的绿化效果；抗性“较强”的植物的 表现，介于抗性“强”和抗性“中等”之间；抗性“弱”的植物，叶片受害严重，变形变色或提前脱落，恢复 生长能力弱，绿化效果差。",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "markdown": "| 植物类别 | 抗性等级 |  |  |  |\n| --- | --- | --- | --- | --- |\n|  | 强（90～100） | 较强（70～89） | 中（50～69） | 弱（<50） |\n| 常绿乔木 | 龙柏、白皮松、金叶 桧、白杄 | 侧柏、广玉兰、华山松、 蜀桧 | 桧柏、油松 | — |\n| 落叶乔木 |  | 银杏、杜仲、毛白杨、 毛泡桐、臭椿、构树、 元宝枫、龙爪槐 | 馒头柳、桑树、加杨、合欢、 绦柳、刺槐、槐树、枣树、榆 树、洋白蜡、黄栌、山桃、海 棠花 | 栾树、杂交马褂木、 樱花、山楂 |\n| 常绿灌木 | 大叶黄杨、铺地柏、 早园竹、矮紫杉 | 小叶黄杨 | 箬竹、粗榧 | — |\n| 落叶灌木 | 腊梅、紫穗槐、金叶 女贞 | 雪柳、连翘、红帽子丰 花月季、小桃红、平枝 栒子 | 珍珠梅、木槿、牡丹、碧桃、 野蔷薇、玫瑰、紫丁香、红瑞 木、榆叶梅、鸡麻 | 紫薇、黄刺玫、紫荆、 梅花、猬实、锦带花 |\n| 藤本 |  | 金银花、紫藤、扶芳藤 | 中国地锦、葡萄 | 南蛇藤 |\n| 注：抗性“强”的植物，在工厂相对于污染源等距离的情况下，不出现受害症状或受害症状不明显；抗性“中等” 的植物，叶片出现不同程度的明显受害症状，但能恢复生长，仍具有一定的绿化效果；抗性“较强”的植物的 表现，介于抗性“强”和抗性“中等”之间；抗性“弱”的植物，叶片受害严重，变形变色或提前脱落，恢复 生长能力弱，绿化效果差。 |  |  |  |  |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        80.9,
+        162.8,
+        528.6,
+        411.2
+      ],
+      "page_bboxes": {
+        "17": [
+          80.9,
+          162.8,
+          528.6,
+          411.2
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 5,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "E.1",
+      "title": "抗污、吸污能力强的植物选择",
+      "parent_clause_no": "",
+      "part": "附录",
+      "page_from": 18,
+      "page_to": 18,
+      "headers": [
+        [
+          "植物类别",
+          "首选",
+          "可选"
+        ]
+      ],
+      "rows_json": [
+        [
+          "常绿乔木",
+          "侧柏、白杄、蜀桧、桧柏、华山松",
+          "白皮松、龙柏"
+        ],
+        [
+          "落叶乔木",
+          "毛泡桐、银杏、臭椿、毛白杨、元宝枫、构树、 栾树、榆树",
+          "馒头柳、槐树、杜仲、桑树"
+        ],
+        [
+          "常绿灌木",
+          "—",
+          "大叶黄杨、小叶黄杨、矮紫杉、铺地柏"
+        ],
+        [
+          "落叶灌木",
+          "棣棠、海洲常山、金叶女贞、丰花月季、紫穗槐、 珍珠梅、金银木、紫薇，平枝栒子、鸡麻、猬实",
+          "紫丁香、碧桃、连翘、太平花"
+        ],
+        [
+          "藤本",
+          "—",
+          "美国地锦、紫藤"
+        ]
+      ],
+      "markdown": "| 植物类别 | 首选 | 可选 |\n| --- | --- | --- |\n| 常绿乔木 | 侧柏、白杄、蜀桧、桧柏、华山松 | 白皮松、龙柏 |\n| 落叶乔木 | 毛泡桐、银杏、臭椿、毛白杨、元宝枫、构树、 栾树、榆树 | 馒头柳、槐树、杜仲、桑树 |\n| 常绿灌木 | — | 大叶黄杨、小叶黄杨、矮紫杉、铺地柏 |\n| 落叶灌木 | 棣棠、海洲常山、金叶女贞、丰花月季、紫穗槐、 珍珠梅、金银木、紫薇，平枝栒子、鸡麻、猬实 | 紫丁香、碧桃、连翘、太平花 |\n| 藤本 | — | 美国地锦、紫藤 |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        65.5,
+        252.7,
+        544.1,
+        381.6
+      ],
+      "page_bboxes": {
+        "18": [
+          65.5,
+          252.7,
+          544.1,
+          381.6
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 3,
+      "has_note_marker": false
+    },
+    {
+      "table_no": "F.1",
+      "title": "城市规划建设用地附属绿地推荐指标",
+      "parent_clause_no": "",
+      "part": "附录",
+      "page_from": 19,
+      "page_to": 19,
+      "headers": [
+        [
+          "类别",
+          "建议指标",
+          "备注"
+        ]
+      ],
+      "rows_json": [
+        [
+          "居住用地附属绿地",
+          "新区建设不应低于30%，旧区改建不宜 低于25%",
+          ""
+        ],
+        [
+          "行政办公用地附属绿地",
+          "宜不小于30%",
+          ""
+        ],
+        [
+          "文化设施用地附属绿地",
+          "宜不小于30%",
+          ""
+        ],
+        [
+          "教育科研用地附属绿地",
+          "学校及教育科研用地绿地率宜不小于 35%",
+          "不含校园操场面积"
+        ],
+        [
+          "体育用地附属绿地",
+          "宜不小于30%",
+          "不含足球场草地面积"
+        ],
+        [
+          "医疗卫生用地附属绿地",
+          "宜不小于35%",
+          ""
+        ],
+        [
+          "社会福利设施用地附属绿地",
+          "宜大于35%",
+          ""
+        ],
+        [
+          "外事用地、宗教设施用地附属绿地",
+          "宜不小于30%",
+          ""
+        ],
+        [
+          "商业设施用地附属绿地",
+          "宜不小于25%",
+          ""
+        ],
+        [
+          "商务设施用地附属绿地",
+          "宜不小于25%",
+          ""
+        ],
+        [
+          "娱乐康体设施用地附属绿地",
+          "宜不小于30%",
+          ""
+        ],
+        [
+          "其他服务设施用地附属绿地",
+          "殡仪馆用地内绿地率宜大于35%",
+          "其他不规定"
+        ],
+        [
+          "工业用地附属绿地",
+          "宜不小于30%",
+          "以工业（开发）区或集中连片工业用地 为单位统一核算绿地率，在总体绿地率 不低于30%的前提下（不含城市绿化隔 离带），工业用地绿地率一般不高于 15%"
+        ],
+        [
+          "物流仓储用地附属绿地",
+          "宜不小于30%",
+          ""
+        ],
+        [
+          "城市道路用地附属绿地",
+          "宜大于20%，有条件的执行CJJ 75 标 准；城市快速路不宜小于25%～30%",
+          "行道树绿带按 1.5m 宽度统计在绿带 中。"
+        ],
+        [
+          "交通枢纽用地附属绿地",
+          "宜不小于20%",
+          ""
+        ],
+        [
+          "交通场站用地附属绿地",
+          "宜不小于20%",
+          ""
+        ],
+        [
+          "供应设施用地附属绿地",
+          "宜不小于 30%；火力发电站宜不大于 20%",
+          ""
+        ],
+        [
+          "环境设施用地附属绿地",
+          "宜不小于30%",
+          ""
+        ]
+      ],
+      "markdown": "| 类别 | 建议指标 | 备注 |\n| --- | --- | --- |\n| 居住用地附属绿地 | 新区建设不应低于30%，旧区改建不宜 低于25% |  |\n| 行政办公用地附属绿地 | 宜不小于30% |  |\n| 文化设施用地附属绿地 | 宜不小于30% |  |\n| 教育科研用地附属绿地 | 学校及教育科研用地绿地率宜不小于 35% | 不含校园操场面积 |\n| 体育用地附属绿地 | 宜不小于30% | 不含足球场草地面积 |\n| 医疗卫生用地附属绿地 | 宜不小于35% |  |\n| 社会福利设施用地附属绿地 | 宜大于35% |  |\n| 外事用地、宗教设施用地附属绿地 | 宜不小于30% |  |\n| 商业设施用地附属绿地 | 宜不小于25% |  |\n| 商务设施用地附属绿地 | 宜不小于25% |  |\n| 娱乐康体设施用地附属绿地 | 宜不小于30% |  |\n| 其他服务设施用地附属绿地 | 殡仪馆用地内绿地率宜大于35% | 其他不规定 |\n| 工业用地附属绿地 | 宜不小于30% | 以工业（开发）区或集中连片工业用地 为单位统一核算绿地率，在总体绿地率 不低于30%的前提下（不含城市绿化隔 离带），工业用地绿地率一般不高于 15% |\n| 物流仓储用地附属绿地 | 宜不小于30% |  |\n| 城市道路用地附属绿地 | 宜大于20%，有条件的执行CJJ 75 标 准；城市快速路不宜小于25%～30% | 行道树绿带按 1.5m 宽度统计在绿带 中。 |\n| 交通枢纽用地附属绿地 | 宜不小于20% |  |\n| 交通场站用地附属绿地 | 宜不小于20% |  |\n| 供应设施用地附属绿地 | 宜不小于 30%；火力发电站宜不大于 20% |  |\n| 环境设施用地附属绿地 | 宜不小于30% |  |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        65.5,
+        209.6,
+        543.5,
+        657.3
+      ],
+      "page_bboxes": {
+        "19": [
+          65.5,
+          209.6,
+          543.5,
+          657.3
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 3,
+      "has_note_marker": false
+    }
+  ],
+  "terms": [],
+  "referenced_standards": [
+    {
+      "code": "CJJ/T 85-2002",
+      "name": "",
+      "first_page": 20
+    },
+    {
+      "code": "GB 50137-2011",
+      "name": "",
+      "first_page": 20
+    },
+    {
+      "code": "GB 50187-2012",
+      "name": "",
+      "first_page": 20
+    },
+    {
+      "code": "GB 50286-1998",
+      "name": "",
+      "first_page": 20
+    },
+    {
+      "code": "GB 50293-1999",
+      "name": "",
+      "first_page": 20
+    }
+  ],
+  "formulas": [],
+  "toc": {
+    "pages": [
+      2
+    ],
+    "entries": [
+      {
+        "level": "chapter",
+        "id": "1",
+        "title": "范围",
+        "book_page": 1,
+        "physical_page": 2
+      },
+      {
+        "level": "chapter",
+        "id": "2",
+        "title": "规范性引用文件",
+        "book_page": 1,
+        "physical_page": 2
+      },
+      {
+        "level": "chapter",
+        "id": "3",
+        "title": "一般规定",
+        "book_page": 1,
+        "physical_page": 2
+      },
+      {
+        "level": "chapter",
+        "id": "4",
+        "title": "居住用地附属绿地",
+        "book_page": 5,
+        "physical_page": 2
+      },
+      {
+        "level": "chapter",
+        "id": "5",
+        "title": "公共管理与公共服务用地附属绿地",
+        "book_page": 5,
+        "physical_page": 2
+      },
+      {
+        "level": "chapter",
+        "id": "6",
+        "title": "商业服务业设施用地附属绿地",
+        "book_page": 7,
+        "physical_page": 2
+      },
+      {
+        "level": "chapter",
+        "id": "7",
+        "title": "工业用地附属绿地",
+        "book_page": 7,
+        "physical_page": 2
+      },
+      {
+        "level": "chapter",
+        "id": "8",
+        "title": "物流仓储用地附属绿地",
+        "book_page": 8,
+        "physical_page": 2
+      },
+      {
+        "level": "chapter",
+        "id": "9",
+        "title": "道路与交通设施用地附属绿地",
+        "book_page": 8,
+        "physical_page": 2
+      },
+      {
+        "level": "chapter",
+        "id": "10",
+        "title": "公用设施用地附属绿地",
+        "book_page": 8,
+        "physical_page": 2
+      },
+      {
+        "level": "chapter",
+        "id": "11",
+        "title": "城市规划建设附属绿地推荐指标",
+        "book_page": 9,
+        "physical_page": 2
+      },
+      {
+        "level": "appendix",
+        "id": "A",
+        "title": "北京地区停车场绿化推荐落叶乔木种类",
+        "book_page": 10,
+        "physical_page": 2
+      },
+      {
+        "level": "appendix",
+        "id": "B",
+        "title": "滞尘作用强的园林植物",
+        "book_page": 11,
+        "physical_page": 2
+      },
+      {
+        "level": "appendix",
+        "id": "C",
+        "title": "适用于医院的园林植物",
+        "book_page": 12,
+        "physical_page": 2
+      },
+      {
+        "level": "appendix",
+        "id": "D",
+        "title": "园林植物对SO2、Cl2抗性分类等级",
+        "book_page": 13,
+        "physical_page": 2
+      },
+      {
+        "level": "appendix",
+        "id": "E",
+        "title": "抗污、吸污能力强的园林植物",
+        "book_page": 15,
+        "physical_page": 2
+      },
+      {
+        "level": "appendix",
+        "id": "F",
+        "title": "城市规划建设用地附属绿地推荐指标",
+        "book_page": 16,
+        "physical_page": 2
+      }
+    ]
+  },
+  "preamble": [
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "城市附属绿地设计规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "本标准规定了北京市城市规划建设用地附属绿地规划设计的原则和基本要求。"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "本标准适用于北京市新建、改建、扩建的城市规划建设用地中的附属绿地的规划、设计和建设管理。"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "下列文件对于本文件的应用是必不可少的。凡是注日期的引用文件,仅所注日期的版本适用于本文"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "件。凡是不注日期的引用文件,其最新版本(包括所有的修改单)适用于本文件。"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "GB 18081   火葬场卫生防护距离标准"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "GB/T 50085   喷灌工程技术规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "GB 50099   中小学校建筑设计规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "GB/T 50340   老年人居住建筑设计标准"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "GB/T 50363   节水灌溉工程技术规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "GB 50413    城市抗震防灾规划标准"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "GBJ 22—1987    厂矿道路设计规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "CJJ 37   城市道路设计规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "CJJ 75   城市道路绿化规划与设计规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "CJJ 129   城市快速路设计规程"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "JGJ 25   档案馆建筑设计规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "JGJ 38  图书馆建筑设计规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "JGJ 40   疗养院建筑设计规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "JGJ 41   文化馆建筑设计规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "JGJ 49  综合医院建筑设计规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "JGJ 66   博物馆建筑设计规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "JGJ 76   特殊教育学校建筑设计规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "JGJ 155   种植屋面工程技术规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "JGJ/T 163  城市夜景照明设计规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "DB11/T 214   居住区绿地设计规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "DB11/T 281   屋顶绿化规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "DB11/T 794   公园绿地应急避难功能设计规范"
+    },
+    {
+      "part": "正文",
+      "page": 4,
+      "text": "DB11/T 864   园林绿化种植土壤"
+    },
+    {
+      "part": "正文",
+      "page": 8,
+      "text": "居住区绿地设计应按照DB11/T 214的规定执行。"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "7.1 工业用地内绿化应充分考虑各种工业流程的需要,应与各自建筑厂房、道路、场地、停车场相协"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "调;应充分利用厂区非建筑地段及零星空地进行绿化,提倡立体绿化。"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "7.2 主要出入口、主要道路两侧、生产管理区、研发区、居住区、厂区生活设施周围、洁净度要求高"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "的生产车间及装置等建筑物、构筑物周围,散发有害气体、粉尘及产生高噪声的生产车间及装置等建筑"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "物、构筑物,堆场周围,受西晒的生产车间及建筑物,受雨水冲刷的地段,应作为绿化重点。"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "7.3 主要出入口、生产管理区、研发区、居住区,根据用地实际情况宜设置可进入的休憩绿地,植物"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "选择应具有较好的观赏价值。"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "7.4 具有易燃、易爆的生产、贮存及装卸设施附近,应布置枝叶茂密、含水分大、防爆及防火效果好"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "的大乔木及灌木,不得种植含油脂较多的植物。"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "7.5 散发液化石油气及比重大于0.7 的可燃气体和可燃蒸汽的生产、贮存及装卸设施附近,绿化布置"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "应注意通风,不宜布置不利于重气体扩散的绿篱及茂密灌木。"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "7.6 产生高噪声的生产车间及装置周边应设置具有减噪功能的防护林带,应乔木灌木结合,常绿树、"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "落叶树结合,密植,常绿:落叶宜为1:1。"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "7.7 对空气洁净度要求高的生产车间、装置及建筑物附近,不应种植散发花絮、纤维质及带绒毛果实"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "的植物。"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "7.8 循环水系统区域内宜选择喜水湿的植物,绿化布置不应影响冷却塔装置的冷却效果,不应污染水"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "体。"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "7.9 植物应选择抗SO2、Cl2能力强、抗污性和耐污性强、吸收并转移同化污染物能力强、滞尘和减噪"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "性能好的、病虫害少、污染物少的树种。绿地中植物的种植应满足防火、安全、卫生、通风的要求。植"
+    },
+    {
+      "part": "正文",
+      "page": 10,
+      "text": "物参见附录B、附录D、附录E。"
+    },
+    {
+      "part": "正文",
+      "page": 11,
+      "text": "8.1 仓储用地范围内应充分绿化,应按照不同仓库类型及物流中心的总平面布局,满足其功能需要。"
+    },
+    {
+      "part": "正文",
+      "page": 11,
+      "text": "8.2 行政管理区绿化应作为重点,可参照第5.1 条设计。"
+    },
+    {
+      "part": "正文",
+      "page": 11,
+      "text": "8.3 独立设置的仓库及堆场与相邻居民区、工厂、交通线间应满足防火间距的要求,并在防火间距内"
+    },
+    {
+      "part": "正文",
+      "page": 11,
+      "text": "应考虑防火林带,应选择水分大、树脂少,有阻火蔓延作用的植物。"
+    },
+    {
+      "part": "正文",
+      "page": 11,
+      "text": "8.4 散发有害气体的仓库及堆场附近,应选择抗性强和耐性强的植物。"
+    },
+    {
+      "part": "正文",
+      "page": 11,
+      "text": "8.5 有灰尘散发的仓库及堆场附近,应选择滞尘力强的植物,参见附录B。"
+    },
+    {
+      "part": "正文",
+      "page": 11,
+      "text": "8.6 库区的实体围墙及仓库墙面宜垂直绿化。"
+    },
+    {
+      "part": "正文",
+      "page": 11,
+      "text": "8.7 根据监控设施的类型和安全要求,选择树种、设计种植距离。"
+    },
+    {
+      "part": "正文",
+      "page": 11,
+      "text": "8.8 绿地中植物的种植应满足防火、安全、卫生、通风的要求,植物种类参见附录B。"
+    },
+    {
+      "part": "正文",
+      "page": 11,
+      "text": "9.1 城市道路用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 11,
+      "text": "城市主干路、次干路、支路等用地的绿化规划与设计应符合CJJ 75的规定;城市快速路用地的绿地"
+    },
+    {
+      "part": "正文",
+      "page": 11,
+      "text": "规划设计应按照CJJ 129中的规定执行。"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "(资料性附录)"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "北京地区停车场绿化推荐落叶乔木种类"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "停车场种植的植物应遮荫能力强,不产生污染物,推荐适合北京地区停车场绿化的落叶乔木见表"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "A.1。"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "名称"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "植物特性"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "名称"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "植物特性"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "国槐"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "阳性;观树形、花"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "柳树(♂)"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "阳性,耐旱;观树形"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "绒毛白蜡"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "阳性;观树形、秋叶"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "臭椿"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "阳性,耐旱;观树形"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "栾树"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "阳性;稍耐荫;观树形、花"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "毛白杨(♂)"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "阳性,耐旱;观树形"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "千头椿"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "阳性,耐旱;观树形"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "楸树"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "阳性;观树形、花"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "银杏(♂)"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "阳性,耐旱;观树形、秋叶"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "杜仲"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "阳性;观树形"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "B"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "B"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "(资料性附录)"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "滞尘作用强的园林植物"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "以园林植物的滞尘作用为主要指标,结合植物的吸收CO2、降温增湿作用等测定指标,选择适于减"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "尘型绿地的园林植物见表B.1。"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "植物类别"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "首选"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "可选"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "常绿乔木"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "桧柏、侧柏、洒金柏"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "油松、华山松、雪松、白皮松"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "落叶乔木"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "槐树、元宝枫、银杏、绒毛白蜡、构树、毛泡桐"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "栾树、臭椿、合欢"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "常绿灌木"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "—"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "矮紫杉、沙地柏、大叶黄杨、小叶黄杨"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "落叶灌木"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "榆叶梅、紫丁香、天目琼花、锦带花"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "金银木、珍珠梅、紫薇,紫荆、丰花月季、海州"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "常山、太平花、棣棠、鸡麻、迎春"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "草坪地被"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "早熟禾、崂峪苔草、麦冬"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "野牛草"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "C"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "C"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "(资料性附录)"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "适用于医院的园林植物"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "以园林植物的杀菌特性为主要评价指标,结合植物的吸收、降温增湿、滞尘以及耐荫性等测定指标,"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "选择适用于医院型绿地的园林植物种类见表C.1。"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "植物类别"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "首选"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "可选"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "常绿乔木"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "油松、洒金柏、白皮松"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "桧柏、雪松、华山松、粗榧"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "落叶乔木"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "核桃、槐树、栾树、臭椿、黄栌、杜仲"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "毛泡桐、银杏、馒头柳、桑树、绦柳、元宝枫"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "常绿灌木"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "—"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "大叶黄杨、矮紫杉、小叶黄杨、早园竹"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "落叶灌木"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "碧桃、金银木、紫丁香、紫穗槐"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "珍珠梅、海州常山、丰花月季、平枝栒子、黄刺"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "玫、金叶女贞"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "草坪地被"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "—"
+    },
+    {
+      "part": "正文",
+      "page": 15,
+      "text": "鸢尾、早熟禾、崂峪苔草、麦冬、萱草"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "D"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "D"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "(资料性附录)"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "园林植物对SO2、Cl2抗性分类等级"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "根据园林植物对SO2污染的抵抗能力进行分级,在SO2污染严重的地方有选择的使用园林植物,抗性"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "等级见表D.1。"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "植物类别"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "抗性等级"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "强(90~100)"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "较强(70~89)"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "中(50~69)"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "弱(<50)"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "常绿乔木"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "龙柏、白杄、蜀桧侧柏、桧柏、华山松、西安桧、雪"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "松"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "白皮松"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "油松"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "落叶乔木"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "毛泡桐、杜仲"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "银杏、悬铃木、火炬树、臭椿、构"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "树、绦柳、刺槐、毛白杨、榆树、"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "元宝枫、合欢、栾树、龙爪槐、杂"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "交马褂木、黄栌、紫叶李"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "洋白蜡、馒头柳、桑"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "树、新疆杨、槐树、"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "香椿、柿树、核桃、"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "海棠、樱花"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "加杨、北京杨、枣树、"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "玉兰、山楂"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "常绿灌木"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "大叶黄杨、雀舌黄"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "杨、凤尾兰、铺地"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "柏、粗榧"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "小叶黄杨、早园竹、矮紫杉"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "箬竹"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "—"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "落叶灌木"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "棣棠、海仙花、金"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "钟花、花石榴、红"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "帽子丰花月季"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "海州常山、紫叶小檗、杏花村丰花"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "月季、野蔷薇、腊梅、碧桃、樱桃、"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "紫穗槐、珍珠梅、黄刺玫、金银木、"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "紫薇、小叶女贞、平枝栒子、鸡麻、"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "金叶女贞、猬实"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "枸杞、裂叶丁香、木"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "槿、贴梗海棠、紫丁"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "香、迎春、连翘、太"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "平花、锦带花、郁李、"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "玫瑰、梅花"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "牡丹、紫荆、红瑞木、"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "锦鸡儿、榆叶梅、黄"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "刺玫、天目琼花"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "藤本"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "—"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "美国地锦、紫藤"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "金银花、中国地锦、"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "山葡萄"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "南蛇藤"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "注:抗性“强”的植物,在工厂相对于污染源等距离的情况下,不出现受害症状或受害症状不明显;抗性“中等”"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "的植物,叶片出现不同程度的明显受害症状,但能恢复生长,仍具有一定的绿化效果;抗性“较强”的植物"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "的表现,介于抗性“强”和抗性“中等”之间;抗性“弱”的植物,叶片受害严重,变形变色或提前脱落,"
+    },
+    {
+      "part": "正文",
+      "page": 16,
+      "text": "恢复生长能力弱,绿化效果差。"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "根据园林植物对Cl2的抵抗能力进行分级,在Cl2污染严重的地方有选择的使用园林植物,抗性等级"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "见表D.2。"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "植物类别"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "抗性等级"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "强(90~100)"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "较强(70~89)"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "中(50~69)"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "弱(<50)"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "常绿乔木"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "龙柏、白皮松、金叶"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "桧、白杄"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "侧柏、广玉兰、华山松、"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "蜀桧"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "桧柏、油松"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "—"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "落叶乔木"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "银杏、杜仲、毛白杨、"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "毛泡桐、臭椿、构树、"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "元宝枫、龙爪槐"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "馒头柳、桑树、加杨、合欢、"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "绦柳、刺槐、槐树、枣树、榆"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "树、洋白蜡、黄栌、山桃、海"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "棠花"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "栾树、杂交马褂木、"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "樱花、山楂"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "常绿灌木"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "大叶黄杨、铺地柏、"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "早园竹、矮紫杉"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "小叶黄杨"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "箬竹、粗榧"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "—"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "落叶灌木"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "腊梅、紫穗槐、金叶"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "女贞"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "雪柳、连翘、红帽子丰"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "花月季、小桃红、平枝"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "栒子"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "珍珠梅、木槿、牡丹、碧桃、"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "野蔷薇、玫瑰、紫丁香、红瑞"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "木、榆叶梅、鸡麻"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "紫薇、黄刺玫、紫荆、"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "梅花、猬实、锦带花"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "藤本"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "金银花、紫藤、扶芳藤中国地锦、葡萄"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "南蛇藤"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "注:抗性“强”的植物,在工厂相对于污染源等距离的情况下,不出现受害症状或受害症状不明显;抗性“中等”"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "的植物,叶片出现不同程度的明显受害症状,但能恢复生长,仍具有一定的绿化效果;抗性“较强”的植物的"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "表现,介于抗性“强”和抗性“中等”之间;抗性“弱”的植物,叶片受害严重,变形变色或提前脱落,恢复"
+    },
+    {
+      "part": "正文",
+      "page": 17,
+      "text": "生长能力弱,绿化效果差。"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "E"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "E"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "(资料性附录)"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "抗污、吸污能力强的园林植物"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "以园林植物的抗污染特性为主要评价指标,结合植物的光合作用、蒸腾作用、吸收污染物特性等测"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "定指标,进行分析,选择出适于污染区绿地的园林植物见表E.1。"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "植物类别"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "首选"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "可选"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "常绿乔木"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "侧柏、白杄、蜀桧、桧柏、华山松"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "白皮松、龙柏"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "落叶乔木"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "毛泡桐、银杏、臭椿、毛白杨、元宝枫、构树、"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "栾树、榆树"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "馒头柳、槐树、杜仲、桑树"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "常绿灌木"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "—"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "大叶黄杨、小叶黄杨、矮紫杉、铺地柏"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "落叶灌木"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "棣棠、海洲常山、金叶女贞、丰花月季、紫穗槐、"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "珍珠梅、金银木、紫薇,平枝栒子、鸡麻、猬实"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "紫丁香、碧桃、连翘、太平花"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "藤本"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "—"
+    },
+    {
+      "part": "正文",
+      "page": 18,
+      "text": "美国地锦、紫藤"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "F"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "F"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "(资料性附录)"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "城市规划建设用地附属绿地推荐指标"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "城市规划建设用地附属绿地的指标应当按照绿地系统规划和详细规划确定的附属绿地率执行,表"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "F.1为推荐性指标。"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "类别"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "建议指标"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "备注"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "居住用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "新区建设不应低于30%,旧区改建不宜"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "低于25%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "行政办公用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "宜不小于30%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "文化设施用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "宜不小于30%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "教育科研用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "学校及教育科研用地绿地率宜不小于"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "35%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "不含校园操场面积"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "体育用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "宜不小于30%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "不含足球场草地面积"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "医疗卫生用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "宜不小于35%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "社会福利设施用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "宜大于35%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "外事用地、宗教设施用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "宜不小于30%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "商业设施用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "宜不小于25%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "商务设施用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "宜不小于25%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "娱乐康体设施用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "宜不小于30%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "其他服务设施用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "殡仪馆用地内绿地率宜大于35%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "其他不规定"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "工业用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "宜不小于30%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "以工业(开发)区或集中连片工业用地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "为单位统一核算绿地率,在总体绿地率"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "不低于30%的前提下(不含城市绿化隔"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "离带),工业用地绿地率一般不高于"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "15%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "物流仓储用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "宜不小于30%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "城市道路用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "宜大于20%,有条件的执行CJJ 75 标"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "准;城市快速路不宜小于25%~30%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "行道树绿带按1.5m 宽度统计在绿带"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "中。"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "交通枢纽用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "宜不小于20%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "交通场站用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "宜不小于20%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "供应设施用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "宜不小于30%;火力发电站宜不大于"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "20%"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "环境设施用地附属绿地"
+    },
+    {
+      "part": "正文",
+      "page": 19,
+      "text": "宜不小于30%"
+    },
+    {
+      "part": "正文",
+      "page": 20,
+      "text": "参 考 文 献"
+    },
+    {
+      "part": "正文",
+      "page": 20,
+      "text": "[1] GB 50137—2011  城市用地分类与规划建设用地标准"
+    },
+    {
+      "part": "正文",
+      "page": 20,
+      "text": "[2] GB 50286—1998  堤防工程设计规范"
+    },
+    {
+      "part": "正文",
+      "page": 20,
+      "text": "[3] GB 50293—1999  城市电力规划规范"
+    },
+    {
+      "part": "正文",
+      "page": 20,
+      "text": "[4] GB 50187—2012  工业企业总平面设计规范"
+    },
+    {
+      "part": "正文",
+      "page": 20,
+      "text": "[5] CJJ 48  公园设计规范"
+    },
+    {
+      "part": "正文",
+      "page": 20,
+      "text": "[6] CJJ/T 85—2002  城市绿地分类标准"
+    },
+    {
+      "part": "正文",
+      "page": 20,
+      "text": "[7] 中华人民共和国国务院令(第239 号)1998 年1 月7 日  电力设施保护条例"
+    },
+    {
+      "part": "正文",
+      "page": 20,
+      "text": "[8] 北京市绿地系统规划——中心城绿地系统规划说明2004-2020"
+    },
+    {
+      "part": "正文",
+      "page": 20,
+      "text": "[9] 城市绿化规划建设指标的规定 建城字第784 号"
+    },
+    {
+      "part": "正文",
+      "page": 20,
+      "text": "[10] 普通高等学校建筑规划面积指标 建标【1992】245号"
+    },
+    {
+      "part": "正文",
+      "page": 20,
+      "text": "[11] 北京市人民政府办公厅 2008 年3 月24 日  北京市城市建设节约用地标准"
+    },
+    {
+      "part": "正文",
+      "page": 20,
+      "text": "[12] 北京城市园林绿化生态效益的研究4"
+    },
+    {
+      "part": "正文",
+      "page": 20,
+      "text": "_________________________________"
+    }
+  ],
+  "partial_revision": null
+}

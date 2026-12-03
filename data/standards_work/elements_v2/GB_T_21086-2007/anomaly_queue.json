@@ -1,0 +1,2072 @@
+{
+  "edition_id": "GB/T 21086-2007",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.2.1.6 → 7.2.1.8 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "7.2.1.8",
+      "page": 20,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "C.2.4 → C.2.6 跳号（缺 1 条）",
+      "part": "附录",
+      "clause_no": "C.2.6",
+      "page": 44,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "E.2.1 → E.2.3 跳号（缺 1 条）",
+      "part": "附录",
+      "clause_no": "E.2.3",
+      "page": 46,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "E.4.1 → E.4.3 跳号（缺 1 条）",
+      "part": "附录",
+      "clause_no": "E.4.3",
+      "page": 46,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "6.3.2.3 文本层存在 OCR 污染字符：士",
+      "part": "正文",
+      "clause_no": "6.3.2.3",
+      "page": 15,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "6.3.3.1 文本层存在 OCR 污染字符：多",
+      "part": "正文",
+      "clause_no": "6.3.3.1",
+      "page": 16,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "9.3.1.2 文本层存在 OCR 污染字符：士",
+      "part": "正文",
+      "clause_no": "9.3.1.2",
+      "page": 26,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "10.4.1 文本层存在 OCR 污染字符：士",
+      "part": "正文",
+      "clause_no": "10.4.1",
+      "page": 29,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "11.4.1 文本层存在 OCR 污染字符：士",
+      "part": "正文",
+      "clause_no": "11.4.1",
+      "page": 30,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "F.2.2 文本层存在 OCR 污染字符：士、士",
+      "part": "附录",
+      "clause_no": "F.2.2",
+      "page": 47,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 1 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 1,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 2 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 2,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 3 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 3,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 4 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 5 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 6 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 6,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 7 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 8 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 9 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 9,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 10 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 11 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 11,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 12 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 13 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 13,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 14 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 14,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 15 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 15,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 16 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 16,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 17 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 17,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 18 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 18,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 19 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 19,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 20 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 20,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 21 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 21,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 22 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 22,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 23 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 23,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 24 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 24,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 25 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 25,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 26 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 26,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 27 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 27,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 28 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 28,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 29 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 29,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 30 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 30,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 31 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 31,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 32 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 32,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 33 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 33,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 34 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 34,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 35 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 35,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 36 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 36,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 37 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 37,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 38 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 38,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 39 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 39,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 40 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 40,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 41 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 41,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 42 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 42,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 43 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 43,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 44 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 44,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 45 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 45,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 46 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 46,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 47 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 47,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 48 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 48,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 49 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 49,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 50 页使用 OCR（watermark_only），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 50,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表1 建筑幕墙主要支承结构形式分类及标记代号」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "4.1.1",
+      "page": 7,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表2 幕场密闭形式分类及标记代号」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "4.1.2",
+      "page": 7,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表3 金属板面板材料分类及标记代号」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "4.1.3.1",
+      "page": 7,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 4 人造极材材料分类及标记代号」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "4.1.3.2",
+      "page": 7,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5 构件式玻璃莫墙面板支承形式分类及标记代号」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "4.1.4.1",
+      "page": 7,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6 石材幕墙.人造板材幕雯面板支承形式分类及标记代号」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "4.1.4.2",
+      "page": 7,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表7 单元式幕墙单元部件间接口形式分类及标记代号」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "4.1.4.3",
+      "page": 7,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表8 点支承玻璃幕墙面板支承形式分类及标记代号」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "4.1.4.4",
+      "page": 8,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表9 全玻幕墙面板支承形式分类及标记代号」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "4.1.4.5",
+      "page": 8,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 10 双层幕墙通风方式分类及标记代号」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "4.1.5",
+      "page": 8,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 11 幕墙支承续构 .面板相对兵度和和绝对兵度要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.1.1.2",
+      "page": 9,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 12 建筑厌墙抗风压性能分级」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.1.1.4",
+      "page": 9,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 13 建筑幕培水密性能分级」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.1.2.2",
+      "page": 9,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 14 建筑幕墙气密性能设计指标一般规定」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.1.3.1",
+      "page": 10,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表15 建筑幕墙开启部分气密性能分级」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.1.3.2",
+      "page": 10,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 16 建筑幕墙整体气密性能分级」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.1.3.3",
+      "page": 10,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 17 建筑幕墙传热系数分级」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.1.4.5",
+      "page": 10,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 18 玻璃幕培遮阳系数分级」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.1.4.6",
+      "page": 11,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 19 建筑幕墙空气声隔声性能分级」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.1.5.2",
+      "page": 11,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 20 主体结构楼层最大弹性层间位移角」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.1.6.2",
+      "page": 11,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 21 建筑幕墙平面内变形性能分级」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.1.6.2",
+      "page": 11,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 22 建筑幕墙耐撞击性能分级」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.1.7.2",
+      "page": 12,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 23 建筑幕墙采光性能分级」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.1.8.2",
+      "page": 12,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 24 铝合金型材表面处理要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.3.2.1",
+      "page": 13,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 25 ”和幕均框架坚向构件和横向构件的尺寸允许偏差         单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.1",
+      "page": 14,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 26 玻璃面板边长尺寸允许偏差                 单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.2.1",
+      "page": 14,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 27 ”玻璃面板对角线允许偏差                 单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.2.1",
+      "page": 15,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表28 钢化玻璃与半钢化玻璃面板弯曲度」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.2.2",
+      "page": 15,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 29 ”夹层玻璃板边长允许偏差                 单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.2.3",
+      "page": 15,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 30 夹层玻璃对角线允许偏差                 单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.2.3",
+      "page": 15,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 32 ”中空玻璃面板厚度尺寸允许偏差              单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.2.4",
+      "page": 15,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 33 ”中空玻璃面板对角线允许偏差               单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.2.4",
+      "page": 15,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 34 热谊玻璃面板高度允许偏差                单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.2.5",
+      "page": 16,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 35 热弯玻璃面板驱长允许偏差                单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.2.5",
+      "page": 16,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 36 热论玻璃面板级长吻合度                 单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.2.5",
+      "page": 16,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 37 ”热谢玻璃引面这曲偏差                  单位为训米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.2.5",
+      "page": 16,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 38 热弯玻璃驱面扭曲偏差                  单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.2.5",
+      "page": 16,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 39 单层玻璃.夹层玻璃与档吕的配合尺寸            单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.3.1",
+      "page": 16,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 40 ”中空玻璃与槽只的配合尺寸                单位为训米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.3.1",
+      "page": 17,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 41 隐框玻璃幕墙玻璃组件的尺寸偏差             单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.3.4.2",
+      "page": 18,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 42 ”幕墙竖向和横向构件的组装允许偏差             单位为训米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.4.1",
+      "page": 18,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 42 (组)                            单位为训米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.4.1",
+      "page": 19,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 43 ”幕墙组效就位后允许偏差                 单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.4.2",
+      "page": 19,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 44 每平方洲玻璃的表面质量」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.5.2",
+      "page": 19,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 45 ”一个分格铝合金型材表面质量」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.5.3",
+      "page": 19,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表46 石材面板的弯昌强度、 吸水率、 最小厚度和单块面积要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.2.1.5",
+      "page": 20,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表47 石材面板外形尺寸允许误差                 单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.3.1.1",
+      "page": 20,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表48 每顽板材正面外观缺陷的要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.3.1.2",
+      "page": 21,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 49 “石材面板孔加工尺寸及允许误差              单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.3.1.3",
+      "page": 21,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 50 石材面板通槽(短平槽、弧形短槽) 、 短槽和矶形背卡槽允许偏差 单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.3.1.3",
+      "page": 21,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 50(〈续)                                 单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.3.1.3",
+      "page": 22,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 51 石材面板挂装系统安装允许偏差              单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.4.1",
+      "page": 22,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 52 细面和镜面板材正面质量的要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.5.1",
+      "page": 23,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 53 扩瓷涂层钢板用钢板主要化学成分」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.2.1.7",
+      "page": 23,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 54 扩资涂层钢板外表搞瓷瓷层厚度」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.2.1.7",
+      "page": 24,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表55 锌合金板化学成分(质量分数)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.2.1.8",
+      "page": 24,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 56 金属板幕墙组件装配尺寸允许偏差              单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.3.1",
+      "page": 24,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 57 ”金属板幕墙组件平面度允许偏盖」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.3.9",
+      "page": 25,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 58 金属面板表面的处理层厚度                单位为微米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.5.1",
+      "page": 25,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 59 装饰表面划伤和擦伤的允许范围」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.5.2",
+      "page": 25,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 60 人造板材物理指标值」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "9.2.1.5",
+      "page": 26,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 61 人造板材 尺寸要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "9.3.1.1",
+      "page": 26,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 62 人造板材尺寸偏差」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "9.3.1.2",
+      "page": 26,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 63 人造板材正面外观缺陷允许值」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "9.3.1.3",
+      "page": 27,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 64 瓷板槽加工尺寸及允许偏差                单位为训米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "9.3.1.4",
+      "page": 27,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 65 微晶璃璃.痪板孔加工人允许偶卷               单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "9.3.1.5",
+      "page": 27,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 66 ”人造板材幕墙组装就位后允许偏差」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "9.4.2",
+      "page": 27,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 68 单元框架组件装配尺寸允许偏差              单位为训米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.3.1.3",
+      "page": 28,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 67 人造板材幕墙每平方米外露表面质量」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "9.5.2",
+      "page": 28,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 69 单元部件和单板组件装配尺寸允许偏差            单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.3.4",
+      "page": 29,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 70 单元式幕墙组效就位后允许偏差」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.4.3",
+      "page": 29,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 71 单睛玻璃边长允许偏差                  单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "11.4.1",
+      "page": 30,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 72 ”中空玻璃的边长允许偏差                 单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "11.4.1",
+      "page": 31,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 73 ”夹层玻璃的边长允许偏差                 单位为毫米」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "11.4.1",
+      "page": 31,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表74 构件加工允许偏差」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "11.4.2",
+      "page": 31,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表75 点支承幕墙、全玻幕墙组装就位后允许偏差」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "11.5.1",
+      "page": 31,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 75 (续)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "11.5.1",
+      "page": 32,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 76 支承装置安装要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "11.5.3",
+      "page": 32,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 77 ”检验项目综合表」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "",
+      "page": 35,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 77 (续)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "",
+      "page": 36,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 77 (续)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "",
+      "page": 37,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 78 抽样检验的最小样本容量」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "15.4.2.3",
+      "page": 38,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 79 抽样结果的判定」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "15.4.3.1",
+      "page": 38,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 B.1 采光项金属屋面构件的挠度要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "B.2.1.1",
+      "page": 42,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表 C.2 试验数据及其对数」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "C.2.7",
+      "page": 44,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表C.1 系数天的取值」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "C.2.7",
+      "page": 44,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "warn",
+      "detail": "正文 14 个章级标题中有 10 个未出现在目录：['4', '5', '7', '8', '9', '10', '11', '14']",
+      "part": "",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "确认目录是否漏项或正文章号是否 OCR 误读",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 12 标题不一致：目录「全玻幕墙专项要求 pp」/ 正文「全玻幕墙专项要求」",
+      "part": "",
+      "clause_no": "",
+      "page": 2,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 13 标题不一致：目录「双层幕墙专项要求 pe」/ 正文「双层幕墙专项要求」",
+      "part": "",
+      "clause_no": "",
+      "page": 2,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 15 标题不一致：目录「检验规则 pp」/ 正文「检验规则」",
+      "part": "",
+      "clause_no": "",
+      "page": 2,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 4「产品分类和标记」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 4.1「分类和标记」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 5「建筑幕墙通用要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 5.1「性能及分级」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 6.2「材料」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 14,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 6.3「组件制作工艺质量要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 14,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 6.4「组件组装质量要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 18,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 6.5「外观质量」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 19,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 7「石材幕墙专项要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 20,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 7.2「材料」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 20,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 7.3「组件制作工艺质量要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 20,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 7.4「组件组装质量要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 22,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 8「金属板幕培专项要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 23,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 7.5「外观质量」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 23,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.2「材料」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 23,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.3「组件制作工艺质量要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 24,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 9「人造板材幕墙专项要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 25,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.4「组件组装质量要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 25,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.5「外观质量」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 25,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 9.2「材料」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 25,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 9.3「组件制作工艺质量要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 26,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 9.4「组件组装质量要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 27,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 10「单元式幕墙专项要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 28,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 10.1「性能」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 28,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 10.3「组件装配工艺质量要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 28,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 9.5「外观质量」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 28,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 10.4「组件组装质量要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 29,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 10.5「外观质量」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 29,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 11「操支承玻璃幕墙专项要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 30,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 11.2「材料」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 30,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 11.3「组装件要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 30,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 11.4「组件制作工艺质量要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 30,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 11.5「组件组装质量要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 31,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 11.6「外观质量」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 32,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 12.2「材料」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 32,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 12.3「组闭件要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 32,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 12.5「组件组装质量要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 33,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 13.1「性能」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 33,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 13.2「材料」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 33,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 13.4「组装工艺质量要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 33,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 13.5「组件组装质量要求」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 33,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 14「试验方法」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 34,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 13.6「外观质量」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 34,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 15.3「型式检验」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 37,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 15.4「中间检验」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 37,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 15.5「交收检验」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 38,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 16「标志、使用说明书」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 39,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 17「包装、运输.贮存」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 39,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 17.1「包装」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 39,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 17.2「运输」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 39,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 17.3「了赃存」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 39,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 appendix C「」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 44,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section C.2「符号和定义」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 44,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 appendix D「」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 45,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section D.3「试验步聂」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 45,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section D.4「修补和再测试」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 45,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    }
+  ]
+}

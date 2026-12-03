@@ -1,0 +1,5497 @@
+{
+  "metadata": {
+    "edition_id": "京建发〔2011〕316号",
+    "standard_code": null,
+    "name_zh": "北京市房屋建筑安全评估技术导则",
+    "version": "2011",
+    "status": "unknown",
+    "source_pdf": "data/standards/pdfs/京建发〔2011〕316号_北京市房屋建筑安全评估技术导则.pdf",
+    "source_pdf_sha256": "d0884c8a8061dd6614d526a9d3ef60878731337ffbfb5657073e6c1dd60b4213",
+    "page_count": 14,
+    "doc_type": "engineering_standard",
+    "extractor_version": "v2.0.0",
+    "ocr_engine_version": "tesseract 5.5.2",
+    "publish_date": null,
+    "implement_date": null,
+    "part_boundaries": {
+      "body_start_page": 2,
+      "explanation_start_page": null,
+      "explanation_source": null,
+      "drafting_note_start_page": null,
+      "explanation_body_start_page": null
+    },
+    "toc_pages": [
+      1
+    ]
+  },
+  "chapters": [
+    {
+      "level": "chapter",
+      "id": "1",
+      "title": "总则",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 2,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "2",
+      "title": "术语",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 2,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "3",
+      "title": "基本规定",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 3,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "3.1",
+      "title": "房屋建筑安全评估工作程序和分类",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 3,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "3.2",
+      "title": "现场检查和安全评估",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 3,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "4",
+      "title": "地基基础",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 4,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "5",
+      "title": "砌体结构",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 4,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "5.1",
+      "title": "一般规定",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 4,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "5.2",
+      "title": "砌体结构安全评估",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 4,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "6",
+      "title": "混凝土结构",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 5,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "6.1",
+      "title": "一般规定",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 5,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "6.2",
+      "title": "混凝土结构安全评估",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 5,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "7",
+      "title": "钢结构",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 5,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "7.1",
+      "title": "一般规定",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 5,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "7.2",
+      "title": "钢结构安全评估",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 5,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "8",
+      "title": "砖木结构",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 6,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "8.1",
+      "title": "一般规定",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 6,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "9",
+      "title": "建筑构件与部件",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 7,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "9.1",
+      "title": "一般规定",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 7,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "9.2",
+      "title": "非承重墙体",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 7,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "9.3",
+      "title": "栏杆和扶手",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 7,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "9.4",
+      "title": "附属广告牌",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 7,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "9.5",
+      "title": "安全评估结论",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 7,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "10",
+      "title": "构筑物",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 8,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "10.1",
+      "title": "一般规定",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 8,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "10.2",
+      "title": "砌体构筑物",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 8,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "10.3",
+      "title": "混凝土构筑物",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 8,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "10.4",
+      "title": "其他材料构成的构筑物",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 8,
+      "synthetic_id": false
+    },
+    {
+      "level": "section",
+      "id": "10.5",
+      "title": "安全评估结论",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 8,
+      "synthetic_id": false
+    }
+  ],
+  "appendices": [
+    {
+      "level": "appendix",
+      "id": "A",
+      "title": "房屋建筑资料与现场状况初步检查记录表",
+      "part": "附录",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 13,
+      "synthetic_id": false,
+      "normative": null
+    }
+  ],
+  "clauses": [
+    {
+      "clause_no": "1.0.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "1",
+      "heading": "为规范北京市房屋建筑安全评估的内容,统一技术要求,确保安全评估质量,制定本导则。",
+      "raw_text": "1.0.1 为规范北京市房屋建筑安全评估的内容，统一技术要求，确保安全评估质量，制定本导则。",
+      "clean_text": "1.0.1 为规范北京市房屋建筑安全评估的内容,统一技术要求,确保安全评估质量,制定本导则。",
+      "text_sha256": "ea05dc8e66847cc93f7b8650bc74b86237b5433d2b2688d4d3c83eec198fbd2a",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            31.8,
+            491.1,
+            369.8,
+            500.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.0.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "1",
+      "heading": "本导则适用于北京市行政区域内依法建造或者登记的各类房屋建筑及其附属构筑物和配套设施设备的安全评估。",
+      "raw_text": "1.0.2 本导则适用于北京市行政区域内依法建造或者登记的各类房屋建筑及其附属构筑物和配套设施设备的安全评估。",
+      "clean_text": "1.0.2 本导则适用于北京市行政区域内依法建造或者登记的各类房屋建筑及其附属构筑物和配套设施设备的安全评估。",
+      "text_sha256": "c5f80d10fd96fa1051d6ac0a5bf3420602c037a8a2718973f81b4834dab0db54",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            31.8,
+            502.1,
+            441.8,
+            511.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.0.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "1",
+      "heading": "北京市房屋建筑的安全评估,除应符合本导则的规定外,尚应符合国家、北京市和行业现行有关标准的规定。",
+      "raw_text": "1.0.3 北京市房屋建筑的安全评估，除应符合本导则的规定外，尚应符合国家、北京市和行业现行有关标准的规定。",
+      "clean_text": "1.0.3 北京市房屋建筑的安全评估,除应符合本导则的规定外,尚应符合国家、北京市和行业现行有关标准的规定。",
+      "text_sha256": "d19243e7212b9fcd98e2cf0b230930bf3e618720201431dd77b722670893cc87",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            31.8,
+            513.1,
+            433.8,
+            522.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.0.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2",
+      "heading": "房屋建筑安全评估",
+      "raw_text": "2.0.1 房屋建筑安全评估   \n专业技术人员通过核查资料、现场检查和必要的简单测试，对房屋建筑的地基基础、主体结构、建筑构件与部件、建筑装饰装修、建筑设施设备及系统可\n能存在的使用安全隐患进行分析判断，对房屋建筑的使用安全做出综合评价的活动。",
+      "clean_text": "2.0.1 房屋建筑安全评估   \n专业技术人员通过核查资料、现场检查和必要的简单测试,对房屋建筑的地基基础、主体结构、建筑构件与部件、建筑装饰装修、建筑设施设备及系统可\n能存在的使用安全隐患进行分析判断,对房屋建筑的使用安全做出综合评价的活动。",
+      "text_sha256": "ebeecd3dff7ce99e76b6fcdf8e31949d8c2e580d63dfd4c743e88773e692031d",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            31.8,
+            685.1,
+            579.8,
+            715.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.0.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2",
+      "heading": "建筑设施设备及系统",
+      "raw_text": "2.0.2建筑设施设备及系统 \n房屋建筑公共燃气、供电、给排水、供热及空调公共系统、公共照明、建筑防火与防雷系统、建筑特种设备及系统等的总称。",
+      "clean_text": "2.0.2建筑设施设备及系统 \n房屋建筑公共燃气、供电、给排水、供热及空调公共系统、公共照明、建筑防火与防雷系统、建筑特种设备及系统等的总称。",
+      "text_sha256": "4e133c71059004efa233f5fdc59234e35bd969a49c4579a4fbffe335097f229d",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            31.8,
+            718.1,
+            487.8,
+            737.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.0.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2",
+      "heading": "房屋建筑使用安全",
+      "raw_text": "2.0.3房屋建筑使用安全 \n房屋建筑的结构构件、建筑构件与部件、附属构筑物以及建筑设施设备及系统满足正常使用和功能的要求，不存在使用安全隐患。",
+      "clean_text": "2.0.3房屋建筑使用安全 \n房屋建筑的结构构件、建筑构件与部件、附属构筑物以及建筑设施设备及系统满足正常使用和功能的要求,不存在使用安全隐患。",
+      "text_sha256": "ff5b0bf1a7b85a55258667598577d662715a9c70e675a3cb8fb261cefefbbeb4",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            31.8,
+            740.1,
+            503.8,
+            759.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.0.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2",
+      "heading": "房屋建筑日常检查",
+      "raw_text": "2.0.4房屋建筑日常检查  \n房屋建筑所有权人或受其委托的管理人对房屋建筑地基基础、结构构件、建筑构件与部件、附属构筑物的现状和容易出现安全隐患部位，以及建筑设施\n设备的完好性和运行情况的日常巡检。",
+      "clean_text": "2.0.4房屋建筑日常检查  \n房屋建筑所有权人或受其委托的管理人对房屋建筑地基基础、结构构件、建筑构件与部件、附属构筑物的现状和容易出现安全隐患部位,以及建筑设施\n设备的完好性和运行情况的日常巡检。",
+      "text_sha256": "5ca47d6ffa5b1b778d536952b2abe109e0014e0b7b0db5e3e2e0e60f1478878b",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            31.8,
+            29.1,
+            579.8,
+            59.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.0.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2",
+      "heading": "房屋建筑特定检查",
+      "raw_text": "2.0.5房屋建筑特定检查  \n房屋建筑所有权人或受其委托的管理人在采暖季、雨季以及大风、大雪天气到来前，对可能造成建筑结构、构件、部件、建筑设施设备安全性和运行隐患\n的部位或系统进行检查。",
+      "clean_text": "2.0.5房屋建筑特定检查  \n房屋建筑所有权人或受其委托的管理人在采暖季、雨季以及大风、大雪天气到来前,对可能造成建筑结构、构件、部件、建筑设施设备安全性和运行隐患\n的部位或系统进行检查。",
+      "text_sha256": "99c2d422f2aab229494dfe1d4eef6c786537f2f5c34d6924bc6e5571d7560d22",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            31.8,
+            62.1,
+            579.8,
+            92.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.0.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2",
+      "heading": "建筑小品",
+      "raw_text": "2.0.6建筑小品 \n既有功能要求，又具有点缀、装饰和美化作用的、从属于某一建筑空间环境的小体量建筑、游憩观赏设施和指示性标志物等的统称。",
+      "clean_text": "2.0.6建筑小品 \n既有功能要求,又具有点缀、装饰和美化作用的、从属于某一建筑空间环境的小体量建筑、游憩观赏设施和指示性标志物等的统称。",
+      "text_sha256": "beb724850c3fb8c384b49a6357ed26f06a24be50b30ef29d33abb6f764aa8cb8",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            31.8,
+            95.1,
+            511.8,
+            114.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "房屋建筑安全评估工作程序,宜按图3.1.1进行。",
+      "raw_text": "3.1.1  房屋建筑安全评估工作程序，宜按图3.1.1进行。\n    图3.1.1 房屋建筑安全评估工作程序框图",
+      "clean_text": "3.1.1  房屋建筑安全评估工作程序,宜按图3.1.1进行。\n    图3.1.1 房屋建筑安全评估工作程序框图",
+      "text_sha256": "45a67f2e0b0e9ab0900161863e7648f480d636e82c202452051c46c6240588f7",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            31.8,
+            148.1,
+            378.8,
+            277.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "房屋建筑安全评估的资料与现场状况查看应包括下列基本工作内容:",
+      "raw_text": "3.1.2 房屋建筑安全评估的资料与现场状况查看应包括下列基本工作内容：\n　  （1）了解房屋建筑的基本情况和房屋建筑相关建设及维修责任主体。包括房屋建筑名称、地址、建造年代、设计用途等；所有权人、受托管理人、使用\n人、勘察单位、设计单位、施工单位、监理单位、质量监督单位、维修单位等；\n（2）核查资料。包括房屋建筑权属证明或实际占有人合法使用的证明（区分所有权的住宅，可以用业主共同决定进行安全评估的证明替代）、岩土工程\n勘察报告、设计变更记录、施工变更记录、竣工图、竣工质检及验收文件，历次维修、改造、用途变更、使用条件改变以及受灾等情况的记录，以及合同约\n定的其余有关技术、档案资料等；\n（3）所有权人或受托管理人对房屋建筑日常检查、特定检查的资料；\n（4）房屋建筑状况和损伤的调查与初步检查。向房屋建筑所有权人、受托管理人和使用人调查房屋建筑结构、建筑设施设备使用和运行情况，查看地基\n基础、主体结构、建筑构件与部件、构筑物出现的明显变形、裂缝、构件损伤以及损伤程度、部位；查看各类建筑设施设备的运行和维护情况以及出现的明\n显老化、锈蚀和其他损伤。\n房屋建筑资料与现场状况初步检查记录表可按附录A填写。",
+      "clean_text": "3.1.2 房屋建筑安全评估的资料与现场状况查看应包括下列基本工作内容:\n   (1)了解房屋建筑的基本情况和房屋建筑相关建设及维修责任主体。包括房屋建筑名称、地址、建造年代、设计用途等;所有权人、受托管理人、使用\n人、勘察单位、设计单位、施工单位、监理单位、质量监督单位、维修单位等;\n(2)核查资料。包括房屋建筑权属证明或实际占有人合法使用的证明(区分所有权的住宅,可以用业主共同决定进行安全评估的证明替代)、岩土工程\n勘察报告、设计变更记录、施工变更记录、竣工图、竣工质检及验收文件,历次维修、改造、用途变更、使用条件改变以及受灾等情况的记录,以及合同约\n定的其余有关技术、档案资料等;\n(3)所有权人或受托管理人对房屋建筑日常检查、特定检查的资料;\n(4)房屋建筑状况和损伤的调查与初步检查。向房屋建筑所有权人、受托管理人和使用人调查房屋建筑结构、建筑设施设备使用和运行情况,查看地基\n基础、主体结构、建筑构件与部件、构筑物出现的明显变形、裂缝、构件损伤以及损伤程度、部位;查看各类建筑设施设备的运行和维护情况以及出现的明\n显老化、锈蚀和其他损伤。\n房屋建筑资料与现场状况初步检查记录表可按附录A填写。",
+      "text_sha256": "fdcc5534ab1da9ea94c413175562943457bdba954a186e275d0ddb2f0df6b738",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            31.8,
+            287.1,
+            579.8,
+            406.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "appendix",
+          "target": "A"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "房屋建筑的第一次安全评估,应依据资料的完整性和房屋建筑的状况分为以下两类,建筑物状况可按表3.1.1的描述区分。",
+      "raw_text": "3.1.3房屋建筑的第一次安全评估，应依据资料的完整性和房屋建筑的状况分为以下两类，建筑物状况可按表3.1.1的描述区分。\nI类：（1）具有有效的竣工图，房屋建筑使用用途与设计相符，房屋建筑状况较好或一般；\n（2）具有有效的竣工图，房屋建筑改变了使用用途或主体结构进行过改造，房屋建筑状况较好。\nⅡ类：（1）无有效的竣工图；\n（2）虽然有有效的竣工图，但是房屋建筑的状况较差；\n（3）曾进行过结构或建筑设施设备、线路、管道改造，或改变房屋建筑使用用途及擅自变动建筑主体和承重结构，房屋建筑状况一般；\n（4）毗邻建设工程施工现场，房屋建筑使用安全可能或者已经受到影响；\n（5）遭受自然灾害影响及火灾、爆炸、碰撞、振动等外部事故影响，出现结构或建筑设施设备、线路、管道损伤等。\n表 3.1.1   房屋建筑状况的区分\n状况类别\n状况情况\n状况较好\n未出现明显地基变形和基础不均匀沉降现象、结构构件及建筑构件与部件外观完好，未出现裂缝；未发现建筑设施设备有影响使用的老化或\n腐蚀现象\n状况一般\n未出现明显地基变形和基础不均匀沉降现象、结构构件外观基本完好，建筑构件与部件有少量非受力裂缝，但未出现受力裂缝；未发现建筑\n设施设备有影响使用的老化现象但局部出现腐蚀\n状况较差\n出现明显地基变形或基础不均匀沉降现象、结构构件出现受力裂缝，或建筑构件与部件出现较多裂缝；或建筑设施设备出现部分老化、腐蚀",
+      "clean_text": "3.1.3房屋建筑的第一次安全评估,应依据资料的完整性和房屋建筑的状况分为以下两类,建筑物状况可按表3.1.1的描述区分。\nI类:(1)具有有效的竣工图,房屋建筑使用用途与设计相符,房屋建筑状况较好或一般;\n(2)具有有效的竣工图,房屋建筑改变了使用用途或主体结构进行过改造,房屋建筑状况较好。\nII类:(1)无有效的竣工图;\n(2)虽然有有效的竣工图,但是房屋建筑的状况较差;\n(3)曾进行过结构或建筑设施设备、线路、管道改造,或改变房屋建筑使用用途及擅自变动建筑主体和承重结构,房屋建筑状况一般;\n(4)毗邻建设工程施工现场,房屋建筑使用安全可能或者已经受到影响;\n(5)遭受自然灾害影响及火灾、爆炸、碰撞、振动等外部事故影响,出现结构或建筑设施设备、线路、管道损伤等。\n表 3.1.1   房屋建筑状况的区分",
+      "text_sha256": "00edbceb8b69e8d1d14e6dae511996497497802523a870acb24e6a59375383b8",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            31.8,
+            408.1,
+            576.8,
+            572.6
+          ]
+        }
+      ],
+      "tables": [
+        "3.1.1"
+      ],
+      "cross_refs": [
+        {
+          "type": "table",
+          "target": "3.1.1"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "房屋建筑安全评估应按下列要求进行:",
+      "raw_text": "3.1.4 房屋建筑安全评估应按下列要求进行：\n（1）确定为Ⅰ类的房屋建筑，应在收集资料、向房屋建筑所有权人、受托管理人和使用人调查、查看现场的基础上，按本导则对地基基础、主体结构、建\n筑部件与构件的要求分别进行过检查和必要的简单量测；对建筑设施设备的日常检查和特定检查资料进行核查和对现状损伤情况进行检查；对安全评估期内\n进行改造的房屋，应核查检测鉴定和改造验收的完整资料。依据检查和简单量测结果综合给出房屋建筑安全评估结论。当所收集的资料和检查项目还不足以\n做出评估结论时，应补充检查和再进行必要的补充量测。\n（2）确定为Ⅱ类的建筑物，宜进行专项检测鉴定，并根据检测鉴定结果进行相应的处理。",
+      "clean_text": "3.1.4 房屋建筑安全评估应按下列要求进行:\n(1)确定为I类的房屋建筑,应在收集资料、向房屋建筑所有权人、受托管理人和使用人调查、查看现场的基础上,按本导则对地基基础、主体结构、建\n筑部件与构件的要求分别进行过检查和必要的简单量测;对建筑设施设备的日常检查和特定检查资料进行核查和对现状损伤情况进行检查;对安全评估期内\n进行改造的房屋,应核查检测鉴定和改造验收的完整资料。依据检查和简单量测结果综合给出房屋建筑安全评估结论。当所收集的资料和检查项目还不足以\n做出评估结论时,应补充检查和再进行必要的补充量测。\n(2)确定为II类的建筑物,宜进行专项检测鉴定,并根据检测鉴定结果进行相应的处理。",
+      "text_sha256": "6224549c481c1316cb500574c7ffe6e7a5d8b6c2109015a0fd9d928bc76cbeda",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            31.8,
+            578.6,
+            579.8,
+            642.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.1.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.1",
+      "heading": "房屋建筑第二次及其以后的安全评估,应依据前一次的安全评估资料和日常检查维修资料等进行现场状况检查,可不进行结构体系、结构布置和构造的",
+      "raw_text": "3.1.5房屋建筑第二次及其以后的安全评估，应依据前一次的安全评估资料和日常检查维修资料等进行现场状况检查，可不进行结构体系、结构布置和构造的\n检查；但在安全评估周期内进行过改造的房屋建筑，应对改造所涉及结构和设备部分等按第一次的安全评估要求进行，并应重点进行下列方面检查：\n（1）结构变更与设备改造应有经过专业鉴定机构进行检测鉴定资料、专业设计与施工验收的完整资料，并核查结构变更竣工图与实际情况的符合性和设\n备运行情况； \n（2）结构遭受灾害后，应有经过专业鉴定机构进行检测鉴定和正规加固设计与施工验收的完整资料，并核查结构竣工图与实际情况的符合性；\n（3）未经原设计单位或者具有相应资质等级的设计单位出具同意改变使用用途文件，擅自改变房屋建筑使用用途的，检查核实使用荷载的大小和分布，\n包括原设计荷载和因变更用途引起实际荷载的改变情况。",
+      "clean_text": "3.1.5房屋建筑第二次及其以后的安全评估,应依据前一次的安全评估资料和日常检查维修资料等进行现场状况检查,可不进行结构体系、结构布置和构造的\n检查;但在安全评估周期内进行过改造的房屋建筑,应对改造所涉及结构和设备部分等按第一次的安全评估要求进行,并应重点进行下列方面检查:\n(1)结构变更与设备改造应有经过专业鉴定机构进行检测鉴定资料、专业设计与施工验收的完整资料,并核查结构变更竣工图与实际情况的符合性和设\n备运行情况; \n(2)结构遭受灾害后,应有经过专业鉴定机构进行检测鉴定和正规加固设计与施工验收的完整资料,并核查结构竣工图与实际情况的符合性;\n(3)未经原设计单位或者具有相应资质等级的设计单位出具同意改变使用用途文件,擅自改变房屋建筑使用用途的,检查核实使用荷载的大小和分布,\n包括原设计荷载和因变更用途引起实际荷载的改变情况。",
+      "text_sha256": "16cf1afeea4ab7efa3370810dfe89f7105fa0341a066dfc51551a5fb51697195",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            31.8,
+            644.6,
+            579.8,
+            718.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.2",
+      "heading": "对建筑物进行安全评估,应关注下列内容:由于个别构件发生失效而引发大范围连续倒塌的可能性;建筑物的悬挑构件、女儿墙、外墙饰面砖等附属构",
+      "raw_text": "3.2.1对建筑物进行安全评估，应关注下列内容：由于个别构件发生失效而引发大范围连续倒塌的可能性；建筑物的悬挑构件、女儿墙、外墙饰面砖等附属构\n件以及幕墙等损伤而引发部分坠落的可能性；在紧急事件发生时建筑物布局是否有利于人员疏散逃生；建筑消防与防雷系统是否有效、建筑设施设备及系统\n的运行是否正常，以及特种设备定期检验与维护的实施情况等。",
+      "clean_text": "3.2.1对建筑物进行安全评估,应关注下列内容:由于个别构件发生失效而引发大范围连续倒塌的可能性;建筑物的悬挑构件、女儿墙、外墙饰面砖等附属构\n件以及幕墙等损伤而引发部分坠落的可能性;在紧急事件发生时建筑物布局是否有利于人员疏散逃生;建筑消防与防雷系统是否有效、建筑设施设备及系统\n的运行是否正常,以及特种设备定期检验与维护的实施情况等。",
+      "text_sha256": "9cf9bee61c2b551e040e4ca1e1c955ce0eccb0c5e7d60a33f5d88c1672582cc3",
+      "page_from": 3,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            31.8,
+            738.6,
+            579.8,
+            758.1
+          ]
+        },
+        {
+          "page": 4,
+          "bbox": [
+            31.8,
+            29.1,
+            255.8,
+            37.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.2",
+      "heading": "房屋建筑的安全评估,应按本导则相应章节规定的检查内容和评价标准,对地基基础、主体结构、建筑构件与部件、建筑装饰装修、建筑设施设备及系",
+      "raw_text": "3.2.2房屋建筑的安全评估，应按本导则相应章节规定的检查内容和评价标准，对地基基础、主体结构、建筑构件与部件、建筑装饰装修、建筑设施设备及系\n统分别进行整理分析、综合判断，并做出房屋建筑安全评估结论。房屋建筑安全评估结论可分为以下类别：      \n（1）未发现使用安全隐患的房屋建筑；\n（2）存在使用安全隐患的房屋建筑。",
+      "clean_text": "3.2.2房屋建筑的安全评估,应按本导则相应章节规定的检查内容和评价标准,对地基基础、主体结构、建筑构件与部件、建筑装饰装修、建筑设施设备及系\n统分别进行整理分析、综合判断,并做出房屋建筑安全评估结论。房屋建筑安全评估结论可分为以下类别:      \n(1)未发现使用安全隐患的房屋建筑;\n(2)存在使用安全隐患的房屋建筑。",
+      "text_sha256": "f1df128dcc299cfb041257b6b460adf759895590157ce03ba1ee75c0e46a6f44",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            31.8,
+            40.1,
+            579.8,
+            82.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.2",
+      "heading": "具备下列情况的可评为未发现使用安全隐患的房屋建筑:",
+      "raw_text": "3.2.3具备下列情况的可评为未发现使用安全隐患的房屋建筑：\n（1）地基基础、主体结构、建筑构件与部件、建筑装饰装修、附属构筑物状况较好；\n（2）建筑设施设备及系统日常检查资料完整且运行完好；\n（3）特种设备和防火防雷设施年检资料完整且其状况较好。",
+      "clean_text": "3.2.3具备下列情况的可评为未发现使用安全隐患的房屋建筑:\n(1)地基基础、主体结构、建筑构件与部件、建筑装饰装修、附属构筑物状况较好;\n(2)建筑设施设备及系统日常检查资料完整且运行完好;\n(3)特种设备和防火防雷设施年检资料完整且其状况较好。",
+      "text_sha256": "fa068305e49a3fd6d0e9c56ba2b3f6285dd1292763fc71f06c0a6b78af45b50e",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            31.8,
+            84.1,
+            351.8,
+            126.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.2",
+      "heading": "发现下列情况之一时,应评为存在使用安全隐患的房屋建筑,安全评估机构应在评估报告中对存在使用安全的问题和应采取的处理措施予以明示,必要",
+      "raw_text": "3.2.4发现下列情况之一时，应评为存在使用安全隐患的房屋建筑，安全评估机构应在评估报告中对存在使用安全的问题和应采取的处理措施予以明示，必要\n时还应建议所有权人进行相关的专项检测鉴定：\n（1）建筑构件与部件、建筑装饰装修存在影响使用安全的损伤；\n（2）附属构筑物存在损伤；\n（3）建筑设施设备存在严重老化、腐蚀、缺陷或损伤；\n（4）特种设备和防火防雷设施年检记录缺失，其他建筑设施设备日常检查资料缺失或不完整；\n（5）地基基础出现不均匀沉降引起的裂缝或出现受周围深基坑施工影响的变形；\n（6）结构构件出现较大变形或损伤。",
+      "clean_text": "3.2.4发现下列情况之一时,应评为存在使用安全隐患的房屋建筑,安全评估机构应在评估报告中对存在使用安全的问题和应采取的处理措施予以明示,必要\n时还应建议所有权人进行相关的专项检测鉴定:\n(1)建筑构件与部件、建筑装饰装修存在影响使用安全的损伤;\n(2)附属构筑物存在损伤;\n(3)建筑设施设备存在严重老化、腐蚀、缺陷或损伤;\n(4)特种设备和防火防雷设施年检记录缺失,其他建筑设施设备日常检查资料缺失或不完整;\n(5)地基基础出现不均匀沉降引起的裂缝或出现受周围深基坑施工影响的变形;\n(6)结构构件出现较大变形或损伤。",
+      "text_sha256": "ca9cce495eabfa093ec429e3d0142ff3977001cd13f977b08c7bf7997bf06c05",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            31.8,
+            128.1,
+            579.8,
+            214.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "3.2.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "3.2",
+      "heading": "对于建筑结构和建筑设施设备及系统存在严重使用安全隐患的房屋建筑,尚应给出应急处理的措施。",
+      "raw_text": "3.2.5对于建筑结构和建筑设施设备及系统存在严重使用安全隐患的房屋建筑，尚应给出应急处理的措施。",
+      "clean_text": "3.2.5对于建筑结构和建筑设施设备及系统存在严重使用安全隐患的房屋建筑,尚应给出应急处理的措施。",
+      "text_sha256": "88f59ca2d85c74cea9573a878c67563e3878d59e7e1ffbca0d48b34a1b5f2083",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            31.8,
+            216.1,
+            399.8,
+            225.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.0.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "房屋建筑的地基基础安全评估,应包括下列内容:",
+      "raw_text": "4.0.1房屋建筑的地基基础安全评估，应包括下列内容：\n（1）房屋建筑岩土工程勘察和基础设计、施工验收等资料核查以及有关地震液化、震陷与处理措施的资料核查；\n（2）房屋建筑室外散水与主体结构之间、主体结构或填充墙体中因地基基础不均匀沉降出现的裂缝，以及建筑倾斜与不均匀沉降等检查；\n（3）对建在河涌、水渠、山坡、采空区等危险地段的房屋建筑，应检查建筑结构损伤和地基滑坡、变形等状况；\n根据以上检查结果，对地基基础存在的缺陷与损伤进行综合评价。",
+      "clean_text": "4.0.1房屋建筑的地基基础安全评估,应包括下列内容:\n(1)房屋建筑岩土工程勘察和基础设计、施工验收等资料核查以及有关地震液化、震陷与处理措施的资料核查;\n(2)房屋建筑室外散水与主体结构之间、主体结构或填充墙体中因地基基础不均匀沉降出现的裂缝,以及建筑倾斜与不均匀沉降等检查;\n(3)对建在河涌、水渠、山坡、采空区等危险地段的房屋建筑,应检查建筑结构损伤和地基滑坡、变形等状况;\n根据以上检查结果,对地基基础存在的缺陷与损伤进行综合评价。",
+      "text_sha256": "6c16a63d8bdabb770cad8e21c67545404a430fb5c73385277f02e74ae6540e50",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            31.8,
+            244.1,
+            531.8,
+            296.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "4.0.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "根据地基基础资料核查与现场调查、检查结果,地基基础部分安全评估可做出如下结论:",
+      "raw_text": "4.0.2根据地基基础资料核查与现场调查、检查结果，地基基础部分安全评估可做出如下结论：\n（1）房屋建筑未发现因地基不均匀沉降引起的裂缝、倾斜等缺陷，其地基基础可评为满足要求；\n（2）房屋建筑存在地基不均匀沉降引起的细微裂缝，不影响正常使用，且基础沉降已经稳定，其地基基础可评为基本满足要求；\n（3）房屋建筑存在较严重地基不均匀沉降引起的裂缝、倾斜时，应评为地基基础存在使用安全隐患，并建议所有权人委托有资质的单位进行检测鉴定。\n房屋建筑的地基不均匀沉降引起的严重裂缝或倾斜快速发展时，还应提出立即采取处理措施的建议。处于河涌、水渠、山坡、采空区等地质灾害影响范\n围内并出现建筑结构损伤状况的，还应建议房屋建筑所有权人委托相关单位进行地质灾害的调查、监测与评估。",
+      "clean_text": "4.0.2根据地基基础资料核查与现场调查、检查结果,地基基础部分安全评估可做出如下结论:\n(1)房屋建筑未发现因地基不均匀沉降引起的裂缝、倾斜等缺陷,其地基基础可评为满足要求;\n(2)房屋建筑存在地基不均匀沉降引起的细微裂缝,不影响正常使用,且基础沉降已经稳定,其地基基础可评为基本满足要求;\n(3)房屋建筑存在较严重地基不均匀沉降引起的裂缝、倾斜时,应评为地基基础存在使用安全隐患,并建议所有权人委托有资质的单位进行检测鉴定。\n房屋建筑的地基不均匀沉降引起的严重裂缝或倾斜快速发展时,还应提出立即采取处理措施的建议。处于河涌、水渠、山坡、采空区等地质灾害影响范\n围内并出现建筑结构损伤状况的,还应建议房屋建筑所有权人委托相关单位进行地质灾害的调查、监测与评估。",
+      "text_sha256": "2c481652a24a8592ed49dbd93c5939bd6803c1cf08354ef84951a6a715a89825",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            31.8,
+            299.1,
+            579.8,
+            362.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.1",
+      "heading": "本章适用于多层砌体结构房屋建筑的安全评估。",
+      "raw_text": "5.1.1 本章适用于多层砌体结构房屋建筑的安全评估。",
+      "clean_text": "5.1.1 本章适用于多层砌体结构房屋建筑的安全评估。",
+      "text_sha256": "76500c5ce1ee4c6aa57a576fde7f1c5c3b4793023458f004139ed7f02d092592",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            31.8,
+            396.1,
+            217.8,
+            405.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.1",
+      "heading": "砌体结构房屋建筑的资料核查和状况检查应包括下列内容:",
+      "raw_text": "5.1.2 砌体结构房屋建筑的资料核查和状况检查应包括下列内容：\n（1）结构体系与结构布置，房屋高度、层数和层高，承重墙体厚度及楼梯间位置等；\n（2）房屋整体性连接和构造措施；\n（3）房屋装修变动主体结构情况；\n（4）结构构件变形和损伤，包括构件的开裂、变形、钢筋锈蚀、墙体风化碱蚀等。",
+      "clean_text": "5.1.2 砌体结构房屋建筑的资料核查和状况检查应包括下列内容:\n(1)结构体系与结构布置,房屋高度、层数和层高,承重墙体厚度及楼梯间位置等;\n(2)房屋整体性连接和构造措施;\n(3)房屋装修变动主体结构情况;\n(4)结构构件变形和损伤,包括构件的开裂、变形、钢筋锈蚀、墙体风化碱蚀等。",
+      "text_sha256": "059aa6cb6c37eb0e6dce5517273f6c832d2435f8f219075796c1626d80204738",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            31.8,
+            407.1,
+            347.8,
+            460.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.1",
+      "heading": "砌体结构房屋建筑的整体性连接构造措施中,应着重检查墙体布置与纵横墙连接、构造柱及圈梁布置与连接、楼屋盖形式与连接、房屋建筑中易引起局",
+      "raw_text": "5.1.3 砌体结构房屋建筑的整体性连接构造措施中，应着重检查墙体布置与纵横墙连接、构造柱及圈梁布置与连接、楼屋盖形式与连接、房屋建筑中易引起局\n部倒塌的构件及连接情况。",
+      "clean_text": "5.1.3 砌体结构房屋建筑的整体性连接构造措施中,应着重检查墙体布置与纵横墙连接、构造柱及圈梁布置与连接、楼屋盖形式与连接、房屋建筑中易引起局\n部倒塌的构件及连接情况。",
+      "text_sha256": "271483885cf6b19b6252ec0efb39744fcf0fb0bf412b081cc66ab63f4b49ed04",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            31.8,
+            462.1,
+            579.8,
+            481.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.2",
+      "heading": "砌体结构房屋建筑的结构体系与结构布置应按下列规定检查:",
+      "raw_text": "5.2.1砌体结构房屋建筑的结构体系与结构布置应按下列规定检查：\n    （1）房屋总高度和总层数应符合现行国家标准《建筑抗震鉴定标准》GB50023的规定；\n    （2）墙体平面布置宜对称或基本对称；\n（3）墙体布置在平面内应闭合，不应存在未闭合的开口墙或整开间为阳台且横墙端部未设置构造柱情况；\n（4）墙体布置应沿竖向上下连续，底部几层不宜有抽掉墙体的大开间，也不应有对结构墙体的拆改；\n（5）最大横墙间距不宜大于15m，纵向墙体的窗间墙的高度与宽度之比不应大于1.0；\n（6）楼梯间不宜布置在房屋尽端和转角处。",
+      "clean_text": "5.2.1砌体结构房屋建筑的结构体系与结构布置应按下列规定检查:\n    (1)房屋总高度和总层数应符合现行国家标准《建筑抗震鉴定标准》GB50023的规定;\n    (2)墙体平面布置宜对称或基本对称;\n(3)墙体布置在平面内应闭合,不应存在未闭合的开口墙或整开间为阳台且横墙端部未设置构造柱情况;\n(4)墙体布置应沿竖向上下连续,底部几层不宜有抽掉墙体的大开间,也不应有对结构墙体的拆改;\n(5)最大横墙间距不宜大于15m,纵向墙体的窗间墙的高度与宽度之比不应大于1.0;\n(6)楼梯间不宜布置在房屋尽端和转角处。",
+      "text_sha256": "74d498871f1709761e548e543852465834a4c18245c5604c4ca36b01a938b2b0",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            31.8,
+            501.1,
+            419.8,
+            576.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.2",
+      "heading": "砌体结构房屋的整体性连接和构造措施,应通过图纸等资料核查和现场简单必要量测进行下列项目检查:",
+      "raw_text": "5.2.2砌体结构房屋的整体性连接和构造措施，应通过图纸等资料核查和现场简单必要量测进行下列项目检查：\n（1）装配式楼（屋）盖房屋和砖拱楼（屋）盖房屋应布置圈梁，圈梁位置和间距应符合现行国家标准《建筑抗震鉴定标准》GB50023的规定；\n（2）纵横墙交接处应咬槎砌筑或有水平拉结筋；\n（3）房屋中易引起局部倒塌的构件与结构之间有可靠连接；其局部尺寸和连接宜符合现行国家标准《建筑抗震鉴定标准》GB50023的规定。",
+      "clean_text": "5.2.2砌体结构房屋的整体性连接和构造措施,应通过图纸等资料核查和现场简单必要量测进行下列项目检查:\n(1)装配式楼(屋)盖房屋和砖拱楼(屋)盖房屋应布置圈梁,圈梁位置和间距应符合现行国家标准《建筑抗震鉴定标准》GB50023的规定;\n(2)纵横墙交接处应咬槎砌筑或有水平拉结筋;\n(3)房屋中易引起局部倒塌的构件与结构之间有可靠连接;其局部尺寸和连接宜符合现行国家标准《建筑抗震鉴定标准》GB50023的规定。",
+      "text_sha256": "e140235ec36555ee235ce9efc44fedaabb40dfa6e6336184631c86ca2e65c18d",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            31.8,
+            578.1,
+            542.9,
+            620.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.2",
+      "heading": "多层砌体结构构件变形和损伤,应符合下列要求:",
+      "raw_text": "5.2.3多层砌体结构构件变形和损伤，应符合下列要求：\n（1）砌体结构墙体不应出现明显倾斜，墙柱不应出现明显的受压裂缝；\n（2）砌体结构墙体出现的温度或收缩引起的裂缝，其裂缝宽度不得大于2mm；\n（3）砌体结构墙体不应出现明显歪闪，不应出现严重的风化、粉化、酥碱和面层脱落；\n（4）阳台板等悬挑构件不应出现明显下垂，与墙体交接的部位不应出现开裂；\n（5）板、梁等混凝土构件不应出现明显开裂和下垂，不应出现混凝土局部剥落、钢筋明显外露及钢筋严重锈蚀；\n（6）砖过梁中部不应出现明显竖向裂缝，端部不应出现明显水平裂缝。\n5.3安全评估结论",
+      "clean_text": "5.2.3多层砌体结构构件变形和损伤,应符合下列要求:\n(1)砌体结构墙体不应出现明显倾斜,墙柱不应出现明显的受压裂缝;\n(2)砌体结构墙体出现的温度或收缩引起的裂缝,其裂缝宽度不得大于2mm;\n(3)砌体结构墙体不应出现明显歪闪,不应出现严重的风化、粉化、酥碱和面层脱落;\n(4)阳台板等悬挑构件不应出现明显下垂,与墙体交接的部位不应出现开裂;\n(5)板、梁等混凝土构件不应出现明显开裂和下垂,不应出现混凝土局部剥落、钢筋明显外露及钢筋严重锈蚀;\n(6)砖过梁中部不应出现明显竖向裂缝,端部不应出现明显水平裂缝。\n5.3安全评估结论",
+      "text_sha256": "cc58bb80ca330321a902087d5ca7313e09e3a121858341b1e9e34d0e2bea1ee6",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            31.8,
+            622.1,
+            443.8,
+            711.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.2",
+      "heading": "符合如下情况的砌体结构房屋建筑,可评为未发现使用安全隐患的房屋建筑:",
+      "raw_text": "5.3.1符合如下情况的砌体结构房屋建筑，可评为未发现使用安全隐患的房屋建筑：\n（1）结构体系和结构布置符合本导则第5.2.1条的要求；\n（2）整体性连接和构造措施符合本导则第5.2.2条的要求；\n（3）结构构件未出现变形和损伤。",
+      "clean_text": "5.3.1符合如下情况的砌体结构房屋建筑,可评为未发现使用安全隐患的房屋建筑:\n(1)结构体系和结构布置符合本导则第5.2.1条的要求;\n(2)整体性连接和构造措施符合本导则第5.2.2条的要求;\n(3)结构构件未出现变形和损伤。",
+      "text_sha256": "33745d012f65aef80f9ab9672fd578c43d647ae8357c7330c1463222f67590de",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            31.8,
+            716.1,
+            319.8,
+            758.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "clause",
+          "target": "5.2.1"
+        },
+        {
+          "type": "clause",
+          "target": "5.2.2"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.2",
+      "heading": "符合如下情况的砌体结构房屋建筑,可评为存在局部使用安全隐患的房屋建筑,应注明隐患部位,并提出处理建议:",
+      "raw_text": "5.3.2 符合如下情况的砌体结构房屋建筑，可评为存在局部使用安全隐患的房屋建筑，应注明隐患部位，并提出处理建议：\n（1）结构体系和结构布置基本符合本导则第5.2.1条的要求； \n（2）整体性连接和构造措施基本符合本导则第5.2.2条的要求；\n（3）结构构件出现变形和损伤较轻，符合本导则第5.2.3条的要求。",
+      "clean_text": "5.3.2 符合如下情况的砌体结构房屋建筑,可评为存在局部使用安全隐患的房屋建筑,应注明隐患部位,并提出处理建议:\n(1)结构体系和结构布置基本符合本导则第5.2.1条的要求; \n(2)整体性连接和构造措施基本符合本导则第5.2.2条的要求;\n(3)结构构件出现变形和损伤较轻,符合本导则第5.2.3条的要求。",
+      "text_sha256": "95bff3707b2e08b70e3e3fda17698e844fbd1e0035525ed444b013fe398336e9",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            31.8,
+            29.1,
+            457.8,
+            71.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "clause",
+          "target": "5.2.1"
+        },
+        {
+          "type": "clause",
+          "target": "5.2.2"
+        },
+        {
+          "type": "clause",
+          "target": "5.2.3"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "5.2",
+      "heading": "符合如下情况之一的砌体结构房屋建筑,可评为存在使用安全隐患的房屋建筑,应建议所有权人委托有资质的单位进行检测鉴定,对存在严重使用安全",
+      "raw_text": "5.3.3符合如下情况之一的砌体结构房屋建筑，可评为存在使用安全隐患的房屋建筑，应建议所有权人委托有资质的单位进行检测鉴定，对存在严重使用安全\n隐患的房屋建筑，尚应提出采取的应急措施：\n（1）既不符合本导则第5.3.1条的评定标准，又不符合本导则第5.3.2条的评定标准，经过检查尚不能确认影响结构使用安全的程度；\n（2）实际结构体系、结构布置与竣工图或施工图纸不符合；\n（3）结构使用功能、使用环境有较大变动，或使用荷载超出设计规定，或底部砌体墙垛出现受压裂缝、悬挑构件根部出现较宽的裂缝等。",
+      "clean_text": "5.3.3符合如下情况之一的砌体结构房屋建筑,可评为存在使用安全隐患的房屋建筑,应建议所有权人委托有资质的单位进行检测鉴定,对存在严重使用安全\n隐患的房屋建筑,尚应提出采取的应急措施:\n(1)既不符合本导则第5.3.1条的评定标准,又不符合本导则第5.3.2条的评定标准,经过检查尚不能确认影响结构使用安全的程度;\n(2)实际结构体系、结构布置与竣工图或施工图纸不符合;\n(3)结构使用功能、使用环境有较大变动,或使用荷载超出设计规定,或底部砌体墙垛出现受压裂缝、悬挑构件根部出现较宽的裂缝等。",
+      "text_sha256": "6f2c40c644ec115cb841d97f111a95753cc7b0b25c00af874164108b2ef528a2",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            31.8,
+            73.1,
+            579.8,
+            126.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "clause",
+          "target": "5.3.1"
+        },
+        {
+          "type": "clause",
+          "target": "5.3.2"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.1",
+      "heading": "本章适用于多层和高层钢筋混凝土结构房屋建筑的安全评估。",
+      "raw_text": "6.1.1本章适用于多层和高层钢筋混凝土结构房屋建筑的安全评估。",
+      "clean_text": "6.1.1本章适用于多层和高层钢筋混凝土结构房屋建筑的安全评估。",
+      "text_sha256": "9b9f98a5a1fd37a8b3ee50922a3a601fce124102b94c358198a8b6014687d2d9",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            31.8,
+            159.1,
+            265.5,
+            168.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.1",
+      "heading": "混凝土结构房屋建筑现场的资料核查和状况检查,应包括下列内容:",
+      "raw_text": "6.1.2混凝土结构房屋建筑现场的资料核查和状况检查，应包括下列内容：\n（1）结构体系与结构布置、结构高度、层数和层高、楼梯间位置、楼屋盖形式；\n（2）结构构件尺寸、结构整体性连接构造措施，填充墙与结构构件的连接构造措施；\n（3）结构构件变形与缺陷、损伤。",
+      "clean_text": "6.1.2混凝土结构房屋建筑现场的资料核查和状况检查,应包括下列内容:\n(1)结构体系与结构布置、结构高度、层数和层高、楼梯间位置、楼屋盖形式;\n(2)结构构件尺寸、结构整体性连接构造措施,填充墙与结构构件的连接构造措施;\n(3)结构构件变形与缺陷、损伤。",
+      "text_sha256": "52743581f7e88bc2478269d4eff5a1d89739ff7d29b8e18be296dd3fdbe3dec5",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            31.8,
+            170.1,
+            347.8,
+            212.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.1",
+      "heading": "混凝土结构房屋建筑现场检查的重点,应包括结构体系与结构布置的合理性,影响建筑结构整体性能的关键部位,易导致局部倒塌或掉落伤人的构件",
+      "raw_text": "6.1.3混凝土结构房屋建筑现场检查的重点，应包括结构体系与结构布置的合理性，影响建筑结构整体性能的关键部位，易导致局部倒塌或掉落伤人的构件\n和部位。",
+      "clean_text": "6.1.3混凝土结构房屋建筑现场检查的重点,应包括结构体系与结构布置的合理性,影响建筑结构整体性能的关键部位,易导致局部倒塌或掉落伤人的构件\n和部位。",
+      "text_sha256": "a5ed1a6a817da0ebf25b9a20187fedf87ba3c05ff69f933c2978939e6d0d3a7f",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            31.8,
+            214.1,
+            579.7,
+            233.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.2",
+      "heading": "混凝土结构房屋建筑的结构体系与结构布置宜按下列规定检查:",
+      "raw_text": "6.2.1混凝土结构房屋建筑的结构体系与结构布置宜按下列规定检查：\n（1）主要结构构件和填充墙的平面布置宜对称或基本对称，结构构件的竖向布置宜上下连续，构件中线宜重合；\n（2）不同结构形式的混凝土结构房屋分别符合下列要求：\n框架结构非单跨或单向框架，装配式框架节点为整浇；\n框架－抗震墙结构的抗震墙宜双向设置，房屋建筑较长时，纵向抗震墙不应设置在端开间；\n抗震墙结构中较长的抗震墙宜分成较均匀的若干墙段，较大洞口位置上下基本对齐；\n底部框支结构的落地抗震墙间距不大于四开间和24m的较小值。",
+      "clean_text": "6.2.1混凝土结构房屋建筑的结构体系与结构布置宜按下列规定检查:\n(1)主要结构构件和填充墙的平面布置宜对称或基本对称,结构构件的竖向布置宜上下连续,构件中线宜重合;\n(2)不同结构形式的混凝土结构房屋分别符合下列要求:\n框架结构非单跨或单向框架,装配式框架节点为整浇;\n框架-抗震墙结构的抗震墙宜双向设置,房屋建筑较长时,纵向抗震墙不应设置在端开间;\n抗震墙结构中较长的抗震墙宜分成较均匀的若干墙段,较大洞口位置上下基本对齐;\n底部框支结构的落地抗震墙间距不大于四开间和24m的较小值。",
+      "text_sha256": "b1c31c0ff7767a185119f5b250f6dbd0040ae9ce25989036e958145cc138962d",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            31.8,
+            253.1,
+            443.8,
+            328.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.2",
+      "heading": "混凝土结构房屋建筑的整体牢固性构造措施应从下列方面进行检查:",
+      "raw_text": "6.2.2混凝土结构房屋建筑的整体牢固性构造措施应从下列方面进行检查：\n（1）框架柱与填充墙的拉结构造措施；\n（2）构件截面尺寸与构件剪跨比。",
+      "clean_text": "6.2.2混凝土结构房屋建筑的整体牢固性构造措施应从下列方面进行检查:\n(1)框架柱与填充墙的拉结构造措施;\n(2)构件截面尺寸与构件剪跨比。",
+      "text_sha256": "e903c7c37b44615ba36702d1858ff70f3683e85bc79a3de7fda678ee0ae79a92",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            31.8,
+            330.1,
+            287.8,
+            361.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.2",
+      "heading": "对混凝土结构房屋建筑的裂缝、损伤和缺陷的检查,应包括裂缝、损伤和缺陷的部位、裂缝形态和大小、损伤和缺陷的程度,对较严重的裂缝、损伤和",
+      "raw_text": "6.2.3对混凝土结构房屋建筑的裂缝、损伤和缺陷的检查，应包括裂缝、损伤和缺陷的部位、裂缝形态和大小、损伤和缺陷的程度，对较严重的裂缝、损伤和\n缺陷应检查其形成原因。混凝土结构或构件出现下列情形，应视为对结构安全构成影响：\n（1）承重构件受压区混凝土有压坏迹象；\n（2）柱类构件、楼梯梁出现受力裂缝或影响承载能力的非受力裂缝；或悬挑构件根部出现裂缝；或梁构件受拉区宽度超过0.5mm的受力裂缝或剪切裂\n缝；\n（3）结构构件出现对承载能力构成影响的混凝土孔洞、脱落、疏松、腐蚀及钢筋锈蚀等损伤和缺陷；\n（4）结构构件出现不适于继续承载的横向位移或倾斜。\n6.3安全评估结论",
+      "clean_text": "6.2.3对混凝土结构房屋建筑的裂缝、损伤和缺陷的检查,应包括裂缝、损伤和缺陷的部位、裂缝形态和大小、损伤和缺陷的程度,对较严重的裂缝、损伤和\n缺陷应检查其形成原因。混凝土结构或构件出现下列情形,应视为对结构安全构成影响:\n(1)承重构件受压区混凝土有压坏迹象;\n(2)柱类构件、楼梯梁出现受力裂缝或影响承载能力的非受力裂缝;或悬挑构件根部出现裂缝;或梁构件受拉区宽度超过0.5mm的受力裂缝或剪切裂\n缝;\n(3)结构构件出现对承载能力构成影响的混凝土孔洞、脱落、疏松、腐蚀及钢筋锈蚀等损伤和缺陷;\n(4)结构构件出现不适于继续承载的横向位移或倾斜。\n6.3安全评估结论",
+      "text_sha256": "e630ce6f32e763b56ed132514762e5fafe135acd8c5451c87657011f6ce36338",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            31.8,
+            363.1,
+            579.8,
+            452.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.2",
+      "heading": "符合如下情况的混凝土结构房屋建筑,可评为未发现存在使用安全隐患的房屋建筑:",
+      "raw_text": "6.3.1符合如下情况的混凝土结构房屋建筑，可评为未发现存在使用安全隐患的房屋建筑：\n（1）结构体系和结构布置合理，抗震构造措施满足现行国家标准《建筑抗震鉴定标准》GB50023的规定；\n（2）不存在6.2.3条规定的对结构安全构成影响的裂缝、损伤、缺陷和过大变形以及其他影响结构安全性的问题。",
+      "clean_text": "6.3.1符合如下情况的混凝土结构房屋建筑,可评为未发现存在使用安全隐患的房屋建筑:\n(1)结构体系和结构布置合理,抗震构造措施满足现行国家标准《建筑抗震鉴定标准》GB50023的规定;\n(2)不存在6.2.3条规定的对结构安全构成影响的裂缝、损伤、缺陷和过大变形以及其他影响结构安全性的问题。",
+      "text_sha256": "2b871992e3c9312d39da3aaf5b797edf21adf2f480d84c74c559a5e87603daa3",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            31.8,
+            457.1,
+            439.8,
+            488.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.2",
+      "heading": "符合如下情况的混凝土结构房屋建筑,可评为存在局部使用安全隐患的房屋建筑,应注明隐患部位,并提出处理建议:",
+      "raw_text": "6.3.2符合如下情况的混凝土结构房屋建筑，可评为存在局部使用安全隐患的房屋建筑，应注明隐患部位，并提出处理建议：\n（1）结构体系和结构布置以及结构构造满足第6.3.1条第1款要求；\n（2）结构和主要结构构件未出现整体性倾斜；\n（3）不存在6.2.3条规定的对结构安全构成影响的裂缝、损伤、缺陷和过大变形以及其他影响结构安全性的问题，但允许梁、板构件或填充墙出现非受力\n裂缝，且梁板裂缝宽度小于0.5mm。",
+      "clean_text": "6.3.2符合如下情况的混凝土结构房屋建筑,可评为存在局部使用安全隐患的房屋建筑,应注明隐患部位,并提出处理建议:\n(1)结构体系和结构布置以及结构构造满足第6.3.1条第1款要求;\n(2)结构和主要结构构件未出现整体性倾斜;\n(3)不存在6.2.3条规定的对结构安全构成影响的裂缝、损伤、缺陷和过大变形以及其他影响结构安全性的问题,但允许梁、板构件或填充墙出现非受力\n裂缝,且梁板裂缝宽度小于0.5mm。",
+      "text_sha256": "ca470b6baf3af2fcf82ca95d679af061bb579fce5b530f5ecf05a262c73be71a",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            31.8,
+            490.1,
+            579.8,
+            543.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "clause",
+          "target": "6.3.1"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "6.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "6.2",
+      "heading": "符合如下情况之一的混凝土结构房屋建筑,可评为存在使用安全隐患的房屋建筑,应建议所有权人委托有资质的单位进行检测鉴定,对存在严重使用安",
+      "raw_text": "6.3.3符合如下情况之一的混凝土结构房屋建筑，可评为存在使用安全隐患的房屋建筑，应建议所有权人委托有资质的单位进行检测鉴定，对存在严重使用安\n全隐患的房屋建筑，尚应提出采取的应急措施。\n（1）房屋结构体系和结构布置存在严重缺陷，或框架柱、抗震墙等结构构件和其节点的主要抗震构造措施不满足现行国家标准《建筑抗震鉴定标准》\nGB50023规定；\n（2）实际结构体系或结构布置与竣工图纸或改造图纸不符合；\n（3）房屋建筑使用功能、使用环境有较大变动，或使用荷载超出设计规定；\n（4）存在本导则6.2.3条规定的对结构安全构成影响的裂缝、损伤、缺陷、过大变形或构件主筋出现锈蚀及悬挑构件根部出现裂缝等。",
+      "clean_text": "6.3.3符合如下情况之一的混凝土结构房屋建筑,可评为存在使用安全隐患的房屋建筑,应建议所有权人委托有资质的单位进行检测鉴定,对存在严重使用安\n全隐患的房屋建筑,尚应提出采取的应急措施。\n(1)房屋结构体系和结构布置存在严重缺陷,或框架柱、抗震墙等结构构件和其节点的主要抗震构造措施不满足现行国家标准《建筑抗震鉴定标准》\nGB50023规定;\n(2)实际结构体系或结构布置与竣工图纸或改造图纸不符合;\n(3)房屋建筑使用功能、使用环境有较大变动,或使用荷载超出设计规定;\n(4)存在本导则6.2.3条规定的对结构安全构成影响的裂缝、损伤、缺陷、过大变形或构件主筋出现锈蚀及悬挑构件根部出现裂缝等。",
+      "text_sha256": "be312384faa764b219e30531aafca75193c9cea3af51bb055892a51ac7469bc7",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            31.8,
+            545.1,
+            579.8,
+            620.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.1",
+      "heading": "本章适用于钢结构房屋建筑的安全评估。",
+      "raw_text": "7.1.1 本章适用于钢结构房屋建筑的安全评估。",
+      "clean_text": "7.1.1 本章适用于钢结构房屋建筑的安全评估。",
+      "text_sha256": "5c8fa102748545b68aade291e0fea3af728fe2665e10f14fb56d16ab2c67b16a",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            31.8,
+            653.1,
+            193.8,
+            662.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.1",
+      "heading": "钢结构房屋建筑现场的资料核查和状况检查,应包括结构体系、结构布置、构造和连接、结构构件变形及损伤等内容。",
+      "raw_text": "7.1.2 钢结构房屋建筑现场的资料核查和状况检查，应包括结构体系、结构布置、构造和连接、结构构件变形及损伤等内容。",
+      "clean_text": "7.1.2 钢结构房屋建筑现场的资料核查和状况检查,应包括结构体系、结构布置、构造和连接、结构构件变形及损伤等内容。",
+      "text_sha256": "cd03702b16b19718671eacefa7537f4e96802545cd2145e358df1196c966f3fb",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            31.8,
+            664.1,
+            465.8,
+            673.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.1",
+      "heading": "钢结构房屋建筑的构造和连接,应着重检查构件长细比、梁柱构件截面宽厚比、焊缝质量和螺栓连接质量等。",
+      "raw_text": "7.1.3 钢结构房屋建筑的构造和连接，应着重检查构件长细比、梁柱构件截面宽厚比、焊缝质量和螺栓连接质量等。",
+      "clean_text": "7.1.3 钢结构房屋建筑的构造和连接,应着重检查构件长细比、梁柱构件截面宽厚比、焊缝质量和螺栓连接质量等。",
+      "text_sha256": "dce93cf591b7b98e8849ee1dd22e953bdc479d9e14cc62c3e662c97cf01274f3",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            31.8,
+            675.1,
+            433.8,
+            684.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.2",
+      "heading": "钢结构房屋建筑的结构体系、结构布置、构造措施的安全评估应包括以下内容:",
+      "raw_text": "7.2.1 钢结构房屋建筑的结构体系、结构布置、构造措施的安全评估应包括以下内容：\n（1）结构体系或传力系统布置，主要构件形式；\n（2）支撑系统布置；\n（3）结构平面布置的对称性、结构布置的均匀性；\n（4）结构体系中主要传力路径上的构件和节点的布置与构造措施；\n（5）主要传力支座、柱脚及与之相连的受力构件的布置与构造措施。",
+      "clean_text": "7.2.1 钢结构房屋建筑的结构体系、结构布置、构造措施的安全评估应包括以下内容:\n(1)结构体系或传力系统布置,主要构件形式;\n(2)支撑系统布置;\n(3)结构平面布置的对称性、结构布置的均匀性;\n(4)结构体系中主要传力路径上的构件和节点的布置与构造措施;\n(5)主要传力支座、柱脚及与之相连的受力构件的布置与构造措施。",
+      "text_sha256": "e743f6fdc6735b8d52f3785a7836a243d2c40246df6bcb0a07a3960d46cca39d",
+      "page_from": 5,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            31.8,
+            703.1,
+            329.8,
+            756.0
+          ]
+        },
+        {
+          "page": 6,
+          "bbox": [
+            47.8,
+            29.1,
+            291.8,
+            38.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.2",
+      "heading": "焊缝连接的检查,应符合下列要求:",
+      "raw_text": "7.2.2 焊缝连接的检查，应符合下列要求：\n（1）对于角焊缝应检查外观质量、焊缝长度、焊脚尺寸、焊缝余高等；\n（2）对于对接焊缝应检查外观质量、焊缝长度、焊缝余高、焊缝错边等； \n（3）焊缝的外观质量包括裂纹、未焊满、根部收缩、表面气孔、咬边、电弧擦伤、接头不良、表面夹渣等项目。 ",
+      "clean_text": "7.2.2 焊缝连接的检查,应符合下列要求:\n(1)对于角焊缝应检查外观质量、焊缝长度、焊脚尺寸、焊缝余高等;\n(2)对于对接焊缝应检查外观质量、焊缝长度、焊缝余高、焊缝错边等; \n(3)焊缝的外观质量包括裂纹、未焊满、根部收缩、表面气孔、咬边、电弧擦伤、接头不良、表面夹渣等项目。 ",
+      "text_sha256": "e6a313a791868dd80555bc9860ce70e2bd2f5f7f3e8b277764cf8a4ca61185b8",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            31.8,
+            40.1,
+            447.2,
+            82.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.2",
+      "heading": "螺栓连接的检查,应符合下列要求:",
+      "raw_text": "7.2.3 螺栓连接的检查，应符合下列要求：\n（1）应检查连接板尺寸、螺栓的布置和外观状态。外观状态包括螺栓断裂、松动、脱落、螺杆弯曲、螺纹外露丝扣数、连接零件是否齐全、连接板变形\n和锈蚀程度； \n（2）应检查连接板是否有变形；预埋件是否变形或锈蚀； \n（3）对于高强螺栓的连接，尚应目视连接部位是否发生滑移。",
+      "clean_text": "7.2.3 螺栓连接的检查,应符合下列要求:\n(1)应检查连接板尺寸、螺栓的布置和外观状态。外观状态包括螺栓断裂、松动、脱落、螺杆弯曲、螺纹外露丝扣数、连接零件是否齐全、连接板变形\n和锈蚀程度; \n(2)应检查连接板是否有变形;预埋件是否变形或锈蚀; \n(3)对于高强螺栓的连接,尚应目视连接部位是否发生滑移。",
+      "text_sha256": "4a5b5cd0341631b7756dacf340c9d3d3f0174493c0be9b64075b19b62f6b2881",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            31.8,
+            84.1,
+            579.8,
+            137.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.2",
+      "heading": "网架螺栓球节点和焊接球节点检查,应符合下列要求:",
+      "raw_text": "7.2.4 网架螺栓球节点和焊接球节点检查，应符合下列要求：\n（1）对于网架螺栓球节点应检查螺栓断裂、锥头或封板裂纹、套筒松动和节点锈蚀程度等；\n（2）对于网架焊接球节点应检查球壳变形、两个半球对口错边量、球壳裂纹、焊缝裂纹和节点锈蚀程度等。 ",
+      "clean_text": "7.2.4 网架螺栓球节点和焊接球节点检查,应符合下列要求:\n(1)对于网架螺栓球节点应检查螺栓断裂、锥头或封板裂纹、套筒松动和节点锈蚀程度等;\n(2)对于网架焊接球节点应检查球壳变形、两个半球对口错边量、球壳裂纹、焊缝裂纹和节点锈蚀程度等。 ",
+      "text_sha256": "ded3e14b253e16020200c965bacb29ed931290cdf61464262526de8f93d0588a",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            31.8,
+            139.1,
+            429.8,
+            170.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.2.5",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.2",
+      "heading": "钢结构构件损伤与缺陷检查,应包括构件裂纹、表面缺陷、构件锈蚀程度与表面涂装质量等内容。",
+      "raw_text": "7.2.5 钢结构构件损伤与缺陷检查，应包括构件裂纹、表面缺陷、构件锈蚀程度与表面涂装质量等内容。",
+      "clean_text": "7.2.5 钢结构构件损伤与缺陷检查,应包括构件裂纹、表面缺陷、构件锈蚀程度与表面涂装质量等内容。",
+      "text_sha256": "e215bb4f516d0ca0f9b894f07060ae507bd43e77065cac37d248aae54067185f",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            31.8,
+            172.1,
+            393.8,
+            181.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.2.6",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.2",
+      "heading": "对主要承重构件的倾斜变形及挠曲变形应进行目测,必要时采用拉线量测。",
+      "raw_text": "7.2.6对主要承重构件的倾斜变形及挠曲变形应进行目测，必要时采用拉线量测。",
+      "clean_text": "7.2.6对主要承重构件的倾斜变形及挠曲变形应进行目测,必要时采用拉线量测。",
+      "text_sha256": "db1e63ffa24db8c201b2a9c80176548a1dc3b8976ef07af50a784bd2a2af0415",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            31.8,
+            183.1,
+            311.8,
+            192.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.2.7",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.2",
+      "heading": "具有防火要求的结构构件应检查防火措施的完整性及有效性,采用涂料防火的结构构件应检查涂层的完整性。",
+      "raw_text": "7.2.7 具有防火要求的结构构件应检查防火措施的完整性及有效性，采用涂料防火的结构构件应检查涂层的完整性。\n7.3安全评估结论",
+      "clean_text": "7.2.7 具有防火要求的结构构件应检查防火措施的完整性及有效性,采用涂料防火的结构构件应检查涂层的完整性。\n7.3安全评估结论",
+      "text_sha256": "965a96c6108f0fd6a896edb6ae7f94d6937418b862e84e3c466a0d3d22a0ea64",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            31.8,
+            194.1,
+            433.8,
+            217.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.2",
+      "heading": "符合下列情况的钢结构房屋建筑,可评为未发现使用安全隐患的房屋建筑:",
+      "raw_text": "7.3.1符合下列情况的钢结构房屋建筑，可评为未发现使用安全隐患的房屋建筑：\n（1）结构体系和结构布置合理，结构支撑系统完好；\n（2）受压构件无因失稳出现的弯曲变形，未出现拉杆变为压杆的变形；\n（3）构件截面无因宽厚比不足出现局部屈曲；\n（4）构造和连接未出现失效的现象；\n（5）钢结构主要构件未出现锈蚀；\n（6）有防火要求的结构构件的防火措施未出现损伤。",
+      "clean_text": "7.3.1符合下列情况的钢结构房屋建筑,可评为未发现使用安全隐患的房屋建筑:\n(1)结构体系和结构布置合理,结构支撑系统完好;\n(2)受压构件无因失稳出现的弯曲变形,未出现拉杆变为压杆的变形;\n(3)构件截面无因宽厚比不足出现局部屈曲;\n(4)构造和连接未出现失效的现象;\n(5)钢结构主要构件未出现锈蚀;\n(6)有防火要求的结构构件的防火措施未出现损伤。",
+      "text_sha256": "355b278089aec9cd736d59fd10be71420cba4cd2960c58c59419a0192d87d99f",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            31.8,
+            222.1,
+            311.8,
+            297.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.2",
+      "heading": "符合如下情况的钢结构房屋建筑,可评为存在局部使用安全隐患的房屋建筑,应注明隐患部位,并提出处理建议:",
+      "raw_text": "7.3.2符合如下情况的钢结构房屋建筑，可评为存在局部使用安全隐患的房屋建筑，应注明隐患部位，并提出处理建议：\n（1）结构体系和结构布置合理，结构支撑系统完好；\n（2）受压构件无因失稳出现的弯曲变形，未出现拉杆变为压杆的变形；\n（3）构件截面无因宽厚比不足出现的局部屈曲；\n（4）构造和连接未发现失效的现象；\n（5）钢结构主要构件锈蚀后出现凹坑或掉皮；\n（6）有防火要求的结构构件的防火措施出现局部损伤；\n（7）有防腐要求的结构构件的防腐措施出现局部损伤。",
+      "clean_text": "7.3.2符合如下情况的钢结构房屋建筑,可评为存在局部使用安全隐患的房屋建筑,应注明隐患部位,并提出处理建议:\n(1)结构体系和结构布置合理,结构支撑系统完好;\n(2)受压构件无因失稳出现的弯曲变形,未出现拉杆变为压杆的变形;\n(3)构件截面无因宽厚比不足出现的局部屈曲;\n(4)构造和连接未发现失效的现象;\n(5)钢结构主要构件锈蚀后出现凹坑或掉皮;\n(6)有防火要求的结构构件的防火措施出现局部损伤;\n(7)有防腐要求的结构构件的防腐措施出现局部损伤。",
+      "text_sha256": "c70fd10264588246d00ff5443e9a4805d109c90d5c892ee605fe4a1263e052a9",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            31.8,
+            299.1,
+            447.8,
+            385.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "7.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "7.2",
+      "heading": "符合如下情况之一的钢结构房屋建筑,可评为存在使用安全隐患的房屋建筑,应建议所有权人委托有资质的单位进行检测鉴定,对存在严重使用安全隐",
+      "raw_text": "7.3.3符合如下情况之一的钢结构房屋建筑，可评为存在使用安全隐患的房屋建筑，应建议所有权人委托有资质的单位进行检测鉴定，对存在严重使用安全隐\n患的房屋建筑，尚应提出采取的应急措施。\n（1）结构体系和结构布置不合理，结构支撑系统不完整；\n（2）受压构件因失稳出现弯曲变形，或出现拉杆变为压杆的变形；\n（3）构件截面因宽厚比不足出现局部屈曲；\n（4）构造和连接出现失效的现象；\n（5）钢结构主要构件出现大面积锈蚀严重。",
+      "clean_text": "7.3.3符合如下情况之一的钢结构房屋建筑,可评为存在使用安全隐患的房屋建筑,应建议所有权人委托有资质的单位进行检测鉴定,对存在严重使用安全隐\n患的房屋建筑,尚应提出采取的应急措施。\n(1)结构体系和结构布置不合理,结构支撑系统不完整;\n(2)受压构件因失稳出现弯曲变形,或出现拉杆变为压杆的变形;\n(3)构件截面因宽厚比不足出现局部屈曲;\n(4)构造和连接出现失效的现象;\n(5)钢结构主要构件出现大面积锈蚀严重。",
+      "text_sha256": "c7a7395acd1badad36bc4b0741bba4f85ee370d8c39a3231e98ad538bcdde862",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            31.8,
+            387.1,
+            579.8,
+            462.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "8.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "8.1",
+      "heading": "本章适用于砖木结构房屋建筑的安全评估。",
+      "raw_text": "8.1.1本章适用于砖木结构房屋建筑的安全评估。",
+      "clean_text": "8.1.1本章适用于砖木结构房屋建筑的安全评估。",
+      "text_sha256": "205136669bab027f2254d2bdbbeaaefcbfae4abb6073aac260d77a266df8db6f",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            31.8,
+            495.1,
+            199.8,
+            504.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "8.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "8.1",
+      "heading": "砖木结构房屋建筑现场的资料核查和状况检查,应包括结构体系、结构布置、结构整体性连接构造措施、结构构件变形及损伤等内容。",
+      "raw_text": "8.1.2砖木结构房屋建筑现场的资料核查和状况检查，应包括结构体系、结构布置、结构整体性连接构造措施、结构构件变形及损伤等内容。",
+      "clean_text": "8.1.2砖木结构房屋建筑现场的资料核查和状况检查,应包括结构体系、结构布置、结构整体性连接构造措施、结构构件变形及损伤等内容。",
+      "text_sha256": "d305130dcd0a4f99058790b07eb8abe1de05b45307cf4827155cade213b5c190",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            31.8,
+            506.1,
+            519.8,
+            515.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "8.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "8.1",
+      "heading": "砖木结构房屋建筑的整体性连接构造措施,应着重检查墙体布置、纵横墙的连接、楼屋盖形式与连接、墙体与木构架的连接、房屋建筑中易引起局部倒",
+      "raw_text": "8.1.3 砖木结构房屋建筑的整体性连接构造措施，应着重检查墙体布置、纵横墙的连接、楼屋盖形式与连接、墙体与木构架的连接、房屋建筑中易引起局部倒\n塌的部件及其连接情况。\n8.2砖木结构安全评估",
+      "clean_text": "8.1.3 砖木结构房屋建筑的整体性连接构造措施,应着重检查墙体布置、纵横墙的连接、楼屋盖形式与连接、墙体与木构架的连接、房屋建筑中易引起局部倒\n塌的部件及其连接情况。\n8.2砖木结构安全评估",
+      "text_sha256": "d7aec9c8c163d9274454ad273c8647cc07eb7cb9ee991078081f955494328c09",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            31.8,
+            517.1,
+            579.8,
+            551.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "8.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "8.1",
+      "heading": "对于砖木结构房屋建筑的结构体系与结构布置检查,应包括下列内容:",
+      "raw_text": "8.2.1 对于砖木结构房屋建筑的结构体系与结构布置检查，应包括下列内容：\n（1）房屋高度、层数和层高、承重墙体厚度、屋盖形式等；\n（2）结构平面布置应避免拐角或突出；\n（3）墙体布置应对称或基本对称、不宜存在未闭合的开口墙；\n（4）同一房屋建筑中不宜采用木柱与砖柱或砖墙等混合承重； \n（5）承重大梁不应支承在门窗洞口的上方、屋檐外挑梁上不得砌筑砌体；\n（6）外纵墙的窗间墙长度不宜小于1.0m；\n（7）门窗洞口过梁的支承长度不应小于240mm；\n（8）抹灰顶棚的下垂、屋面瓦尤其是檐口瓦的粘贴牢固性等。",
+      "clean_text": "8.2.1 对于砖木结构房屋建筑的结构体系与结构布置检查,应包括下列内容:\n(1)房屋高度、层数和层高、承重墙体厚度、屋盖形式等;\n(2)结构平面布置应避免拐角或突出;\n(3)墙体布置应对称或基本对称、不宜存在未闭合的开口墙;\n(4)同一房屋建筑中不宜采用木柱与砖柱或砖墙等混合承重; \n(5)承重大梁不应支承在门窗洞口的上方、屋檐外挑梁上不得砌筑砌体;\n(6)外纵墙的窗间墙长度不宜小于1.0m;\n(7)门窗洞口过梁的支承长度不应小于240mm;\n(8)抹灰顶棚的下垂、屋面瓦尤其是檐口瓦的粘贴牢固性等。",
+      "text_sha256": "1608b9414507c39b668ba1dd92618a5e96b6f743cd195045f389f86e0b019890",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            31.8,
+            556.1,
+            307.8,
+            653.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "8.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "8.1",
+      "heading": "砖木结构的构造措施应从下列方面进行安全评估:",
+      "raw_text": "8.2.2 砖木结构的构造措施应从下列方面进行安全评估：\n    （1）屋盖和大梁与墙（柱）的连接，包括最小支承长度，以及锚固和拉结等措施；\n（2）纵横墙交接处的拉结构造措施；\n（3）后砌非承重砌体隔墙与梁或屋架下弦的拉结措施；\n（4）对于总层数为二层的砖木结构房屋建筑的外墙四角、楼梯间四角宜设置构造柱；\n（5）木屋盖构件应设有圆钉、扒钉或铅丝等相互连接措施；\n（6）空旷房屋建筑应在木柱与屋架或梁间设置斜撑；\n（7）穿斗木构架房屋建筑的纵向应在木柱上下端设置穿枋，并应在每一纵向柱列间设置1-2道剪刀撑或斜撑；房屋两端应设有屋架支撑；\n（8）层数为二层房屋的悬挑阳台、外走廊、木楼梯的柱和梁等承重构件与主体结构的连接牢固性。",
+      "clean_text": "8.2.2 砖木结构的构造措施应从下列方面进行安全评估:\n    (1)屋盖和大梁与墙(柱)的连接,包括最小支承长度,以及锚固和拉结等措施;\n(2)纵横墙交接处的拉结构造措施;\n(3)后砌非承重砌体隔墙与梁或屋架下弦的拉结措施;\n(4)对于总层数为二层的砖木结构房屋建筑的外墙四角、楼梯间四角宜设置构造柱;\n(5)木屋盖构件应设有圆钉、扒钉或铅丝等相互连接措施;\n(6)空旷房屋建筑应在木柱与屋架或梁间设置斜撑;\n(7)穿斗木构架房屋建筑的纵向应在木柱上下端设置穿枋,并应在每一纵向柱列间设置1-2道剪刀撑或斜撑;房屋两端应设有屋架支撑;\n(8)层数为二层房屋的悬挑阳台、外走廊、木楼梯的柱和梁等承重构件与主体结构的连接牢固性。",
+      "text_sha256": "19486712233cb8ae85d3e61f94537a7d90fbf74789a0037f62d7a6246e48c5cc",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            31.8,
+            655.1,
+            526.4,
+            752.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "8.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "8.1",
+      "heading": "砖木结构房屋建筑的构件变形和损伤检查,应包括以下内容:",
+      "raw_text": "8.2.3 砖木结构房屋建筑的构件变形和损伤检查，应包括以下内容：\n（1）结构墙体或柱承重构件不应出现受压裂缝；\n（2）结构墙体出现的温度或收缩引起的裂缝，其裂缝宽度不得大于2mm；\n（3）砖木结构墙体风化、酥碱范围和程度，并判断对墙体局部和整体承载能力的影响；\n（4）木柱、梁（柁）、屋架、檩、椽、穿枋、龙骨等受力构件的变形、歪扭、腐朽、虫蛀、蚁蚀，影响受力的裂缝和疵病；\n（5）木构件节点的松动或拔榫及木构架倾斜或歪闪。",
+      "clean_text": "8.2.3 砖木结构房屋建筑的构件变形和损伤检查,应包括以下内容:\n(1)结构墙体或柱承重构件不应出现受压裂缝;\n(2)结构墙体出现的温度或收缩引起的裂缝,其裂缝宽度不得大于2mm;\n(3)砖木结构墙体风化、酥碱范围和程度,并判断对墙体局部和整体承载能力的影响;\n(4)木柱、梁(柁)、屋架、檩、椽、穿枋、龙骨等受力构件的变形、歪扭、腐朽、虫蛀、蚁蚀,影响受力的裂缝和疵病;\n(5)木构件节点的松动或拔榫及木构架倾斜或歪闪。",
+      "text_sha256": "7141896cf4620aa66fb0b6e296166c017e7bbcfb857a1d40e44ff361a37e3aa4",
+      "page_from": 6,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            31.8,
+            754.1,
+            265.8,
+            763.0
+          ]
+        },
+        {
+          "page": 7,
+          "bbox": [
+            46.2,
+            29.1,
+            479.8,
+            82.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "8.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "8.1",
+      "heading": "具有防火要求的木结构构件应检查防火措施的完整性及有效性。",
+      "raw_text": "8.2.4具有防火要求的木结构构件应检查防火措施的完整性及有效性。\n8.3安全评估结论",
+      "clean_text": "8.2.4具有防火要求的木结构构件应检查防火措施的完整性及有效性。\n8.3安全评估结论",
+      "text_sha256": "8418ccf350330a1eb3deb4c7f029577d24720b64b1da4c1480a855b2eef8b494",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            31.8,
+            84.1,
+            334.8,
+            107.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "8.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "8.1",
+      "heading": "符合如下情况的砖木结构房屋建筑,可评为未发现使用安全隐患的房屋建筑:",
+      "raw_text": "8.3.1符合如下情况的砖木结构房屋建筑，可评为未发现使用安全隐患的房屋建筑：\n（1）结构体系和结构布置合理；\n（2）结构构造措施满足本导则8.2.2条的要求；\n（3）承重墙体或木构件没有因荷载作用造成的裂缝或整体变形；\n（4）屋架未出现明显下垂、倾斜、脱榫、滑移和平面外弯曲；\n（5）砖木结构墙体无风化、酥碱；木柱、梁（柁）、屋架、檩、椽、穿枋、龙骨等受力构件无明显的变形、歪扭、腐朽、虫蛀、蚁蚀、影响受力的裂缝\n和疵病，木构件的节点无明显松动或拔榫，木构架无明显的倾斜和歪闪。",
+      "clean_text": "8.3.1符合如下情况的砖木结构房屋建筑,可评为未发现使用安全隐患的房屋建筑:\n(1)结构体系和结构布置合理;\n(2)结构构造措施满足本导则8.2.2条的要求;\n(3)承重墙体或木构件没有因荷载作用造成的裂缝或整体变形;\n(4)屋架未出现明显下垂、倾斜、脱榫、滑移和平面外弯曲;\n(5)砖木结构墙体无风化、酥碱;木柱、梁(柁)、屋架、檩、椽、穿枋、龙骨等受力构件无明显的变形、歪扭、腐朽、虫蛀、蚁蚀、影响受力的裂缝\n和疵病,木构件的节点无明显松动或拔榫,木构架无明显的倾斜和歪闪。",
+      "text_sha256": "18d9153519a1b7ba307d3a81c96b68bdafc047a6249a94fde93ff35bf07cd75b",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            31.8,
+            112.1,
+            579.8,
+            186.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "8.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "8.1",
+      "heading": "符合如下情况的砖木结构房屋建筑,可评为存在局部使用安全隐患的房屋建筑,应注明隐患部位,并提出处理建议:",
+      "raw_text": "8.3.2符合如下情况的砖木结构房屋建筑，可评为存在局部使用安全隐患的房屋建筑，应注明隐患部位，并提出处理建议：\n（1）结构体系和结构布置合理；\n（2）结构构造措施基本满足本导则第8.2.2条的要求，允许非承重墙体拉接构造不符合本导则第8.2.2条的要求；\n（3）承重墙体没有发现因荷载作用造成的裂缝或非荷载引起的墙体开裂；\n（4）屋架未出现下垂、倾斜、脱榫、滑移和平面外弯曲；\n（5）木构件的节点无明显松动或拔榫，木构架无明显的倾斜和歪闪，木柱未见明显糟朽和虫蛀等；\n（6）墙体有少量风化、酥碱；\n（7）木构件的防火措施出现局部损伤。",
+      "clean_text": "8.3.2符合如下情况的砖木结构房屋建筑,可评为存在局部使用安全隐患的房屋建筑,应注明隐患部位,并提出处理建议:\n(1)结构体系和结构布置合理;\n(2)结构构造措施基本满足本导则第8.2.2条的要求,允许非承重墙体拉接构造不符合本导则第8.2.2条的要求;\n(3)承重墙体没有发现因荷载作用造成的裂缝或非荷载引起的墙体开裂;\n(4)屋架未出现下垂、倾斜、脱榫、滑移和平面外弯曲;\n(5)木构件的节点无明显松动或拔榫,木构架无明显的倾斜和歪闪,木柱未见明显糟朽和虫蛀等;\n(6)墙体有少量风化、酥碱;\n(7)木构件的防火措施出现局部损伤。",
+      "text_sha256": "c06a05632c65d79a7bef6b73c3e3ec75442d8476c31cf326caf89f8e4a145155",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            31.8,
+            189.1,
+            455.8,
+            275.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "clause",
+          "target": "8.2.2"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "8.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "8.1",
+      "heading": "符合如下情况之一的砖木结构房屋建筑,可评为存在使用安全隐患的房屋建筑,应建议所有权人委托有资质的单位进行检测鉴定,对存在严重使用安全",
+      "raw_text": "8.3.3符合如下情况之一的砖木结构房屋建筑，可评为存在使用安全隐患的房屋建筑，应建议所有权人委托有资质的单位进行检测鉴定，对存在严重使用安全\n隐患的房屋建筑，尚应提出采取的应急措施。\n（1）结构体系和结构布置存在严重缺陷；\n（2）房屋建筑存在较严重因荷载作用引起的裂缝、倾斜缺陷；\n（3）屋架出现下垂、倾斜、脱榫、滑移和平面外弯曲；\n（4）木构件的节点有松动或拔榫，木构架存在明显的倾斜和歪闪，木柱有糟朽和虫蛀等；\n（5）墙体风化、酥碱严重等。",
+      "clean_text": "8.3.3符合如下情况之一的砖木结构房屋建筑,可评为存在使用安全隐患的房屋建筑,应建议所有权人委托有资质的单位进行检测鉴定,对存在严重使用安全\n隐患的房屋建筑,尚应提出采取的应急措施。\n(1)结构体系和结构布置存在严重缺陷;\n(2)房屋建筑存在较严重因荷载作用引起的裂缝、倾斜缺陷;\n(3)屋架出现下垂、倾斜、脱榫、滑移和平面外弯曲;\n(4)木构件的节点有松动或拔榫,木构架存在明显的倾斜和歪闪,木柱有糟朽和虫蛀等;\n(5)墙体风化、酥碱严重等。",
+      "text_sha256": "e20e9bfe94da37891d138e2df7b3d53565bfc6e3f6c7cdacf15569f611a5fd5e",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            31.8,
+            277.1,
+            579.8,
+            352.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "9.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "9.1",
+      "heading": "本章适用于房屋建筑中除承重骨架体系以外的固定构件和部件,主要包括非承重墙体、女儿墙,附着于楼面和屋面的阳台、栏杆等构件与部件的安全评",
+      "raw_text": "9.1.1本章适用于房屋建筑中除承重骨架体系以外的固定构件和部件，主要包括非承重墙体、女儿墙，附着于楼面和屋面的阳台、栏杆等构件与部件的安全评\n估。",
+      "clean_text": "9.1.1本章适用于房屋建筑中除承重骨架体系以外的固定构件和部件,主要包括非承重墙体、女儿墙,附着于楼面和屋面的阳台、栏杆等构件与部件的安全评\n估。",
+      "text_sha256": "3fa7c8c4872ace10213de35da962200eff8217fc46d40010d94d3d24e3792b03",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            31.8,
+            385.1,
+            579.8,
+            404.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "9.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "9.2",
+      "heading": "多层砌体结构中的非承重墙体、钢筋混凝土框架结构中的砌体填充墙和单层钢筋混凝土柱厂房的围护墙等应按现行国家标准《建筑抗震鉴定标准》",
+      "raw_text": "9.2.1多层砌体结构中的非承重墙体、钢筋混凝土框架结构中的砌体填充墙和单层钢筋混凝土柱厂房的围护墙等应按现行国家标准《建筑抗震鉴定标准》\nGB50023进行检查。",
+      "clean_text": "9.2.1多层砌体结构中的非承重墙体、钢筋混凝土框架结构中的砌体填充墙和单层钢筋混凝土柱厂房的围护墙等应按现行国家标准《建筑抗震鉴定标准》\nGB50023进行检查。",
+      "text_sha256": "d99f622be5d06456ef881006fa336fc2f08194dcd484d165f307a554a66ae828",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            31.8,
+            424.1,
+            579.8,
+            444.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "9.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "9.2",
+      "heading": "对房屋建筑的女儿墙应按现行国家标准《建筑抗震鉴定标准》GB50023的规定检查女儿墙高度和设置构造柱、压顶圈梁等情况。",
+      "raw_text": "9.2.2对房屋建筑的女儿墙应按现行国家标准《建筑抗震鉴定标准》GB50023的规定检查女儿墙高度和设置构造柱、压顶圈梁等情况。",
+      "clean_text": "9.2.2对房屋建筑的女儿墙应按现行国家标准《建筑抗震鉴定标准》GB50023的规定检查女儿墙高度和设置构造柱、压顶圈梁等情况。",
+      "text_sha256": "20f580b90cca3153876b2af39600bf6e351e26a9a7d93b8fc8cb02a7906cb4ef",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            31.8,
+            446.1,
+            494.9,
+            455.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "9.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "9.3",
+      "heading": "房屋建筑中栏杆的现场检查,应包括下列项目:",
+      "raw_text": "9.3.1房屋建筑中栏杆的现场检查，应包括下列项目：\n（1）阳台、外廊、室内回廊、内天井、上人屋面及室外楼梯等临空处设置防护栏杆情况；\n（2）栏杆应采用坚固、耐久的材料制作，并能承受荷载规范规定的水平荷载；\n（3）栏杆高度不宜低于1.10m，栏杆高度应从楼地面或屋面至栏杆扶手顶面垂直高度计算，如底部有宽度大于或等于0.22m，且高度低于或等于0.45m的\n可踏部位，应从可踏部位顶面起计算；\n（4）居住建筑的公共部分、托儿所、幼儿园、中小学及少年儿童专用活动场所的栏杆应采用防止少年儿童攀登的构造措施，当采用垂直杆件做栏杆时，\n其杆件净距不应大于0.11m；\n（5）栏杆的布置应闭合，且与结构构件有可靠连接；\n（6）对混凝土栏杆应进行外观质量与缺陷、杆顶部挠度的变形检查；\n（7）金属栏杆需进行构件损伤与缺陷检测，包括构件裂缝、拼接变形及损伤、表面缺陷、构件锈蚀程度等内容。",
+      "clean_text": "9.3.1房屋建筑中栏杆的现场检查,应包括下列项目:\n(1)阳台、外廊、室内回廊、内天井、上人屋面及室外楼梯等临空处设置防护栏杆情况;\n(2)栏杆应采用坚固、耐久的材料制作,并能承受荷载规范规定的水平荷载;\n(3)栏杆高度不宜低于1.10m,栏杆高度应从楼地面或屋面至栏杆扶手顶面垂直高度计算,如底部有宽度大于或等于0.22m,且高度低于或等于0.45m的\n可踏部位,应从可踏部位顶面起计算;\n(4)居住建筑的公共部分、托儿所、幼儿园、中小学及少年儿童专用活动场所的栏杆应采用防止少年儿童攀登的构造措施,当采用垂直杆件做栏杆时,\n其杆件净距不应大于0.11m;\n(5)栏杆的布置应闭合,且与结构构件有可靠连接;\n(6)对混凝土栏杆应进行外观质量与缺陷、杆顶部挠度的变形检查;\n(7)金属栏杆需进行构件损伤与缺陷检测,包括构件裂缝、拼接变形及损伤、表面缺陷、构件锈蚀程度等内容。",
+      "text_sha256": "1487a635d738912bd732d9b8a6b05a82fe712e7822e75b7d1173593e15538607",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            31.8,
+            474.1,
+            579.8,
+            582.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "9.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "9.3",
+      "heading": "房屋建筑扶手的现场检查,应包括下列项目:",
+      "raw_text": "9.3.2房屋建筑扶手的现场检查，应包括下列项目：\n（1）楼梯至少于一侧设扶手，当梯段净宽达三股人流时，应两侧设扶手，达四股人流时宜加设中间扶手；\n（2）对于托儿所、幼儿园专用活动场所的楼梯，当楼梯井净宽大于0.20m时应检查防止少年儿童攀滑的安全措施。",
+      "clean_text": "9.3.2房屋建筑扶手的现场检查,应包括下列项目:\n(1)楼梯至少于一侧设扶手,当梯段净宽达三股人流时,应两侧设扶手,达四股人流时宜加设中间扶手;\n(2)对于托儿所、幼儿园专用活动场所的楼梯,当楼梯井净宽大于0.20m时应检查防止少年儿童攀滑的安全措施。",
+      "text_sha256": "e1461871187dd7679d8e63bbc342c91c3e552ba22e60c6d4d1bda79016756ad3",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            31.8,
+            584.1,
+            448.0,
+            615.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "9.4.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "9.4",
+      "heading": "附属广告牌的检查应包括资料核查和现场检查两个方面。",
+      "raw_text": "9.4.1附属广告牌的检查应包括资料核查和现场检查两个方面。",
+      "clean_text": "9.4.1附属广告牌的检查应包括资料核查和现场检查两个方面。",
+      "text_sha256": "817a3d55b24e52c6d2ea3da9f58e7e2f8674c078c9ccd6b1519b22616ffd5ac5",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            31.8,
+            634.1,
+            247.8,
+            643.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "9.4.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "9.4",
+      "heading": "附属广告牌的资料核查,应包括设计文件、验收文件、房屋建筑防雷接地连接资料和定期检测报告与整改维护情况。",
+      "raw_text": "9.4.2附属广告牌的资料核查，应包括设计文件、验收文件、房屋建筑防雷接地连接资料和定期检测报告与整改维护情况。",
+      "clean_text": "9.4.2附属广告牌的资料核查,应包括设计文件、验收文件、房屋建筑防雷接地连接资料和定期检测报告与整改维护情况。",
+      "text_sha256": "76c0d9ca91539b48f357147d4cd37b7ab7984b3837a92a26c6dfb542117c2893",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            31.8,
+            645.1,
+            455.8,
+            654.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "9.4.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "9.4",
+      "heading": "附属广告牌的现场检查内容主要包括广告牌与房屋建筑结构之间的连接、广告牌构件之间的连接及广告牌钢结构的腐蚀情况。广告牌与结构之间的连",
+      "raw_text": "9.4.3附属广告牌的现场检查内容主要包括广告牌与房屋建筑结构之间的连接、广告牌构件之间的连接及广告牌钢结构的腐蚀情况。广告牌与结构之间的连\n接、广告牌构件之间的连接可分为焊接连接、焊钉（栓钉）连接、螺栓连接、锚栓连接等项目。焊缝表面不应出现裂缝，节点连接应牢固。",
+      "clean_text": "9.4.3附属广告牌的现场检查内容主要包括广告牌与房屋建筑结构之间的连接、广告牌构件之间的连接及广告牌钢结构的腐蚀情况。广告牌与结构之间的连\n接、广告牌构件之间的连接可分为焊接连接、焊钉(栓钉)连接、螺栓连接、锚栓连接等项目。焊缝表面不应出现裂缝,节点连接应牢固。",
+      "text_sha256": "dedeaa1b423534f36c9fae2b708033595757f7c5ecb4e925c4a2d2e70b350d5c",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            31.8,
+            656.1,
+            579.8,
+            675.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "9.4.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "9.4",
+      "heading": "附属广告牌无设计单位出具的设计文件,应建议所有权人委托房屋建筑原设计单位或者具有相应资质等级的设计单位进行核验;附属广告牌未经验收",
+      "raw_text": "9.4.4附属广告牌无设计单位出具的设计文件，应建议所有权人委托房屋建筑原设计单位或者具有相应资质等级的设计单位进行核验；附属广告牌未经验收\n的，应当进行专项检测鉴定。",
+      "clean_text": "9.4.4附属广告牌无设计单位出具的设计文件,应建议所有权人委托房屋建筑原设计单位或者具有相应资质等级的设计单位进行核验;附属广告牌未经验收\n的,应当进行专项检测鉴定。",
+      "text_sha256": "67e5d95e0937c2322943645cea3e628f2d0dccf6d6007e2ea99f2d18e0d93b73",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            31.8,
+            678.1,
+            579.8,
+            697.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "9.5.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "9.5",
+      "heading": "房屋建筑的建筑构件与部件安全评估,可分为下列两种结论:",
+      "raw_text": "9.5.1房屋建筑的建筑构件与部件安全评估，可分为下列两种结论：\n（1）未发现房屋建筑中的各类建筑构件与部件存在影响使用安全的损伤，可评为未发现使用安全隐患；\n（2）发现房屋建筑中的建筑构件与部件存在影响使用安全的损伤，应评为存在使用安全隐患，并应根据使用安全隐患的程度给出相应的处理意见：\n对非承重墙体不符合要求但没有出现明显损伤或虽有局部损伤但不影响使用安全的建筑构件或部件，可不进行处理。\n对非承重墙体不满足要求且损伤较严重的或损伤已经影响使用安全的建筑构件或部件，通过检查能查明原因的，应及时处理；对于仅通过检查无法确定\n损伤原因的建筑构件或部件，应委托有资质的单位进行检测鉴定。\n对栏杆、扶手、附属广告牌等有局部不满足使用安全要求的，应提出处理建议；对于损伤较多、严重影响使用安全要求的建筑构件或部件，应建议房屋\n建筑所有权人采取临时支撑措施并委托有资质的单位进行检测鉴定。",
+      "clean_text": "9.5.1房屋建筑的建筑构件与部件安全评估,可分为下列两种结论:\n(1)未发现房屋建筑中的各类建筑构件与部件存在影响使用安全的损伤,可评为未发现使用安全隐患;\n(2)发现房屋建筑中的建筑构件与部件存在影响使用安全的损伤,应评为存在使用安全隐患,并应根据使用安全隐患的程度给出相应的处理意见:\n对非承重墙体不符合要求但没有出现明显损伤或虽有局部损伤但不影响使用安全的建筑构件或部件,可不进行处理。\n对非承重墙体不满足要求且损伤较严重的或损伤已经影响使用安全的建筑构件或部件,通过检查能查明原因的,应及时处理;对于仅通过检查无法确定\n损伤原因的建筑构件或部件,应委托有资质的单位进行检测鉴定。\n对栏杆、扶手、附属广告牌等有局部不满足使用安全要求的,应提出处理建议;对于损伤较多、严重影响使用安全要求的建筑构件或部件,应建议房屋\n建筑所有权人采取临时支撑措施并委托有资质的单位进行检测鉴定。",
+      "text_sha256": "335e84173b69c6d0dd913f1accc3c5bfd1c1bb5fa199ff1782b5896bf76513f6",
+      "page_from": 7,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            31.8,
+            717.1,
+            563.3,
+            758.6
+          ]
+        },
+        {
+          "page": 8,
+          "bbox": [
+            31.8,
+            29.1,
+            579.8,
+            70.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.1",
+      "heading": "本章适用于烟囱、水塔、建筑小品与围墙等附属构筑物的安全评估。",
+      "raw_text": "10.1.1 本章适用于烟囱、水塔、建筑小品与围墙等附属构筑物的安全评估。",
+      "clean_text": "10.1.1 本章适用于烟囱、水塔、建筑小品与围墙等附属构筑物的安全评估。",
+      "text_sha256": "7fedb725c891a4c939a724d6c12313f8252b59cb8f3ee59584e5b0196ce715f3",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            31.8,
+            104.1,
+            293.8,
+            113.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.1",
+      "heading": "烟囱、水塔、建筑小品与围墙构筑物现场的资料核查和状况检查,应包括地基基础、结构布置、整体性连接构造措施、构筑物变形及损伤等内容。",
+      "raw_text": "10.1.2 烟囱、水塔、建筑小品与围墙构筑物现场的资料核查和状况检查，应包括地基基础、结构布置、整体性连接构造措施、构筑物变形及损伤等内容。",
+      "clean_text": "10.1.2 烟囱、水塔、建筑小品与围墙构筑物现场的资料核查和状况检查,应包括地基基础、结构布置、整体性连接构造措施、构筑物变形及损伤等内容。",
+      "text_sha256": "85c5750ae93ee602a440341f7317e0766ad70166461f6cf17e4a5e3000df7839",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            31.8,
+            115.1,
+            565.8,
+            124.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.1",
+      "heading": "构筑物的地基基础检查应按第4章的规定进行。",
+      "raw_text": "10.1.3构筑物的地基基础检查应按第4章的规定进行。",
+      "clean_text": "10.1.3构筑物的地基基础检查应按第4章的规定进行。",
+      "text_sha256": "9862bfa6b56cadb1da074671189a3602497800f368b1d26025f47fd7a992c4c5",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            31.8,
+            126.1,
+            215.8,
+            135.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.1.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.1",
+      "heading": "砌体构筑物应着重检查墙体布置与连接、构造柱及圈梁布置与连接、易引起局部倒塌的部件及其连接情况;混凝土构筑物应着重检查结构布置的合理",
+      "raw_text": "10.1.4砌体构筑物应着重检查墙体布置与连接、构造柱及圈梁布置与连接、易引起局部倒塌的部件及其连接情况；混凝土构筑物应着重检查结构布置的合理\n性、影响构筑物整体性能的关键部位以及易导致局部倒塌伤人的构件；建筑小品与围墙应着重检查连接构造、整体与构件变形及损伤情况。",
+      "clean_text": "10.1.4砌体构筑物应着重检查墙体布置与连接、构造柱及圈梁布置与连接、易引起局部倒塌的部件及其连接情况;混凝土构筑物应着重检查结构布置的合理\n性、影响构筑物整体性能的关键部位以及易导致局部倒塌伤人的构件;建筑小品与围墙应着重检查连接构造、整体与构件变形及损伤情况。",
+      "text_sha256": "c971048dfcfd218ace8872bd15caf069ed0da6de470196621a21824fc3928735",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            31.8,
+            137.1,
+            579.7,
+            156.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.2",
+      "heading": "砌体构筑物结构布置,应检查实际构筑物与竣工图的符合性及构件变动情况。",
+      "raw_text": "10.2.1 砌体构筑物结构布置，应检查实际构筑物与竣工图的符合性及构件变动情况。",
+      "clean_text": "10.2.1 砌体构筑物结构布置,应检查实际构筑物与竣工图的符合性及构件变动情况。",
+      "text_sha256": "987090fac087866dc400a0b08b89355fc3eca21ce12eee790a7e4f31f87caa9c",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            31.8,
+            176.1,
+            325.8,
+            185.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.2",
+      "heading": "砌体构筑物的整体牢固性构造措施应从下列方面进行检查:",
+      "raw_text": "10.2.2 砌体构筑物的整体牢固性构造措施应从下列方面进行检查：\n    （1）砖烟囱顶部和总高度2/3处应设置钢筋混凝土圈梁各一道；\n（2）砖柱支承水塔砖支柱不应少于四根，每隔4m应有钢筋混凝土圈梁一道；\n（3）砖围墙每隔5m左右应设置构造柱，围墙顶部应有压顶圈梁。",
+      "clean_text": "10.2.2 砌体构筑物的整体牢固性构造措施应从下列方面进行检查:\n    (1)砖烟囱顶部和总高度2/3处应设置钢筋混凝土圈梁各一道;\n(2)砖柱支承水塔砖支柱不应少于四根,每隔4m应有钢筋混凝土圈梁一道;\n(3)砖围墙每隔5m左右应设置构造柱,围墙顶部应有压顶圈梁。",
+      "text_sha256": "ae02b47e0b1ae35e190717a7ce05901c807c73275f8681fd3a821704585b44e9",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            31.8,
+            187.1,
+            318.0,
+            229.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.2",
+      "heading": "砌体构筑物的变形和损伤检查应包括以下内容:",
+      "raw_text": "10.2.3砌体构筑物的变形和损伤检查应包括以下内容：\n（1）构筑物墙体位移（倾斜）或变形引起的裂缝；\n（2）构筑物承重构件的受压裂缝、松动和酥碱；\n（3）构筑物墙体出现由温度、收缩等引起的非受力裂缝的宽度、范围和墙体的松动以及风化、酥碱范围和程度。",
+      "clean_text": "10.2.3砌体构筑物的变形和损伤检查应包括以下内容:\n(1)构筑物墙体位移(倾斜)或变形引起的裂缝;\n(2)构筑物承重构件的受压裂缝、松动和酥碱;\n(3)构筑物墙体出现由温度、收缩等引起的非受力裂缝的宽度、范围和墙体的松动以及风化、酥碱范围和程度。",
+      "text_sha256": "28f75833029d3d6a2e1cd813d4419a1863e967aee5f9a5d2a76b977808348d25",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            31.8,
+            231.1,
+            443.8,
+            273.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.3",
+      "heading": "混凝土构筑物的结构布置和高度,应检查实际构筑物与竣工图的符合性及结构状况的变动情况。",
+      "raw_text": "10.3.1 混凝土构筑物的结构布置和高度，应检查实际构筑物与竣工图的符合性及结构状况的变动情况。",
+      "clean_text": "10.3.1 混凝土构筑物的结构布置和高度,应检查实际构筑物与竣工图的符合性及结构状况的变动情况。",
+      "text_sha256": "a7781644a3e78f5059e993fae14ba528f3ef9effd8f010d092b1175f711d4259",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            31.8,
+            292.1,
+            389.8,
+            301.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.3",
+      "heading": "混凝土构筑物的构造措施应从下列方面进行核查:",
+      "raw_text": "10.3.2 混凝土构筑物的构造措施应从下列方面进行核查：\n    （1）钢筋混凝土筒支水塔的竖向钢筋设置和门窗洞口的加强情况；\n（2）钢筋混凝土支架水塔支架横梁的箍筋设置、水柜下环梁和横梁的梁端加腋情况。",
+      "clean_text": "10.3.2 混凝土构筑物的构造措施应从下列方面进行核查:\n    (1)钢筋混凝土筒支水塔的竖向钢筋设置和门窗洞口的加强情况;\n(2)钢筋混凝土支架水塔支架横梁的箍筋设置、水柜下环梁和横梁的梁端加腋情况。",
+      "text_sha256": "dce598f51d62e29e12a48a265557ed9632d24c4698062e6d15a56dccf4824b8f",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            31.8,
+            303.1,
+            347.8,
+            334.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.3",
+      "heading": "混凝土构筑物构件的腐蚀、剥落、蜂窝、孔洞、疏松和钢筋露筋、锈蚀以及连接部位缺陷和构件位移(倾斜)或变形、构件裂缝、环境侵蚀损伤及人为",
+      "raw_text": "10.3.3混凝土构筑物构件的腐蚀、剥落、蜂窝、孔洞、疏松和钢筋露筋、锈蚀以及连接部位缺陷和构件位移（倾斜）或变形、构件裂缝、环境侵蚀损伤及人为\n损伤等。",
+      "clean_text": "10.3.3混凝土构筑物构件的腐蚀、剥落、蜂窝、孔洞、疏松和钢筋露筋、锈蚀以及连接部位缺陷和构件位移(倾斜)或变形、构件裂缝、环境侵蚀损伤及人为\n损伤等。",
+      "text_sha256": "24777a8c82023a7733391ef9db39b7ca27324aa2a52d442d4c915b470b64ee93",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            31.8,
+            336.1,
+            579.8,
+            355.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.4.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.4",
+      "heading": "钢材构件构成的建筑小品或钢栅栏围墙,应检查整体性连接构造措施、构件变形、焊缝质量和构件锈蚀等内容。",
+      "raw_text": "10.4.1钢材构件构成的建筑小品或钢栅栏围墙，应检查整体性连接构造措施、构件变形、焊缝质量和构件锈蚀等内容。",
+      "clean_text": "10.4.1钢材构件构成的建筑小品或钢栅栏围墙,应检查整体性连接构造措施、构件变形、焊缝质量和构件锈蚀等内容。",
+      "text_sha256": "5ed5ed1164035a34675b108fa0309873a2b67d7b03557eee64560908196a667d",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            31.8,
+            375.1,
+            443.8,
+            384.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.4.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.4",
+      "heading": "木材构件构成的建筑小品,应检查整体性连接构造措施、木构件的节点松动或拔榫,木构架倾斜和歪闪,木柱糟朽和虫蛀等内容。",
+      "raw_text": "10.4.2木材构件构成的建筑小品，应检查整体性连接构造措施、木构件的节点松动或拔榫，木构架倾斜和歪闪，木柱糟朽和虫蛀等内容。",
+      "clean_text": "10.4.2木材构件构成的建筑小品,应检查整体性连接构造措施、木构件的节点松动或拔榫,木构架倾斜和歪闪,木柱糟朽和虫蛀等内容。",
+      "text_sha256": "c0e213913171591e6fd4ed7cd3c6e9b7d6161556677bbcaf787a217ffbaf6c97",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            31.8,
+            386.1,
+            507.8,
+            395.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.4.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.4",
+      "heading": "石材构件构成的建筑小品,应检查基础和整体与构件变形、石材风化等内容。",
+      "raw_text": "10.4.3石材构件构成的建筑小品，应检查基础和整体与构件变形、石材风化等内容。",
+      "clean_text": "10.4.3石材构件构成的建筑小品,应检查基础和整体与构件变形、石材风化等内容。",
+      "text_sha256": "b33fb660213116968e0fa5b968ee718dfa79ffd3c299b4be76d1b338518419eb",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            31.8,
+            397.1,
+            323.8,
+            406.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.5.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "根据资料核查、现场检查结果和分析,砌体构筑物的安全评估结论可分为以下几种情况:",
+      "raw_text": "10.5.1根据资料核查、现场检查结果和分析，砌体构筑物的安全评估结论可分为以下几种情况：\n（1）符合如下情况的砌体构筑物，可评为未发现使用安全隐患的构筑物：\n构筑物的结构布置合理、抗震构造措施符合现行国家标准《建筑抗震鉴定标准》GB50023的规定；\n墙体未发现因地基基础不均匀沉降和承载力引起的裂缝，墙体无风化、酥碱、松动。\n（2）符合如下情况的砌体构筑物，可评为存在局部使用安全隐患，应注明隐患部位，并提出处理建议：\n构筑物的结构布置合理、抗震构造措施满足现行国家标准《建筑抗震鉴定标准》GB50023的要求；\n墙体未发现因地基基础不均匀沉降和承载力引起的裂缝，但出现非荷载引起的墙体开裂，墙体有少量风化、酥碱，墙体无松动。\n（3）符合如下情况之一时，砌体构筑物可评为存在使用安全隐患的构筑物，应由房屋建筑所有权人委托有资质的单位进行检测鉴定：\n构筑物的结构布置存在严重缺陷或圈梁等主要抗震构造措施不满足现行国家标准《建筑抗震鉴定标准》GB50023要求；\n墙体出现因地基基础不均匀沉降或承压不足引起的墙体开裂；\n墙体有大面积风化、酥碱或墙体松动等。",
+      "clean_text": "10.5.1根据资料核查、现场检查结果和分析,砌体构筑物的安全评估结论可分为以下几种情况:\n(1)符合如下情况的砌体构筑物,可评为未发现使用安全隐患的构筑物:\n构筑物的结构布置合理、抗震构造措施符合现行国家标准《建筑抗震鉴定标准》GB50023的规定;\n墙体未发现因地基基础不均匀沉降和承载力引起的裂缝,墙体无风化、酥碱、松动。\n(2)符合如下情况的砌体构筑物,可评为存在局部使用安全隐患,应注明隐患部位,并提出处理建议:\n构筑物的结构布置合理、抗震构造措施满足现行国家标准《建筑抗震鉴定标准》GB50023的要求;\n墙体未发现因地基基础不均匀沉降和承载力引起的裂缝,但出现非荷载引起的墙体开裂,墙体有少量风化、酥碱,墙体无松动。\n(3)符合如下情况之一时,砌体构筑物可评为存在使用安全隐患的构筑物,应由房屋建筑所有权人委托有资质的单位进行检测鉴定:\n构筑物的结构布置存在严重缺陷或圈梁等主要抗震构造措施不满足现行国家标准《建筑抗震鉴定标准》GB50023要求;\n墙体出现因地基基础不均匀沉降或承压不足引起的墙体开裂;\n墙体有大面积风化、酥碱或墙体松动等。",
+      "text_sha256": "05ba99a4735d8f47f0754c712bb47edf06e51179052423faeb544cf8147be822",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            31.8,
+            425.1,
+            515.8,
+            543.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.5.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "根据资料核查、现场检查结果与分析,混凝土构筑物的安全评估结论可分为以下几种情况:",
+      "raw_text": "10.5.2根据资料核查、现场检查结果与分析，混凝土构筑物的安全评估结论可分为以下几种情况：\n（1）符合如下情况的混凝土构筑物，可评为未发现使用安全隐患的构筑物：\n构筑物的结构布置合理、抗震构造措施满足现行国家标准《建筑抗震鉴定标准》GB50023的要求；\n未发现出现不适于继续承载的横向位移或倾斜；\n承重构件未发现压坏迹象的裂缝；\n构件未发现混凝土腐蚀和剥落，钢筋无露筋和锈蚀。\n（2）符合如下情况的混凝土构筑物，可评为存在局部使用安全隐患，应注明隐患部位，并提出处理建议：\n构件出现较小面积的局部混凝土腐蚀、露筋或钢筋锈蚀；\n构筑物的结构布置合理、抗震构造措施满足现行国家标准《建筑抗震鉴定标准》GB50023的要求；\n承重构件未发现压坏迹象的裂缝；\n构件未发现收缩和环境影响的裂缝。\n（3）符合如下情况之一时，混凝土构筑物可评为存在使用安全隐患，应建议所有权人委托有资质的单位进行检测鉴定：\n构筑物的结构布置存在严重缺陷或混凝土墙等主要抗震构造措施不满足现行国家标准《建筑抗震鉴定标准》GB50023要求；\n承重构件出现压坏迹象；\n构件出现混凝土严重腐蚀、剥落、钢筋露筋和锈蚀；\n构件出现因承载力不足引起的开裂或变形。",
+      "clean_text": "10.5.2根据资料核查、现场检查结果与分析,混凝土构筑物的安全评估结论可分为以下几种情况:\n(1)符合如下情况的混凝土构筑物,可评为未发现使用安全隐患的构筑物:\n构筑物的结构布置合理、抗震构造措施满足现行国家标准《建筑抗震鉴定标准》GB50023的要求;\n未发现出现不适于继续承载的横向位移或倾斜;\n承重构件未发现压坏迹象的裂缝;\n构件未发现混凝土腐蚀和剥落,钢筋无露筋和锈蚀。\n(2)符合如下情况的混凝土构筑物,可评为存在局部使用安全隐患,应注明隐患部位,并提出处理建议:\n构件出现较小面积的局部混凝土腐蚀、露筋或钢筋锈蚀;\n构筑物的结构布置合理、抗震构造措施满足现行国家标准《建筑抗震鉴定标准》GB50023的要求;\n承重构件未发现压坏迹象的裂缝;\n构件未发现收缩和环境影响的裂缝。\n(3)符合如下情况之一时,混凝土构筑物可评为存在使用安全隐患,应建议所有权人委托有资质的单位进行检测鉴定:\n构筑物的结构布置存在严重缺陷或混凝土墙等主要抗震构造措施不满足现行国家标准《建筑抗震鉴定标准》GB50023要求;\n承重构件出现压坏迹象;\n构件出现混凝土严重腐蚀、剥落、钢筋露筋和锈蚀;\n构件出现因承载力不足引起的开裂或变形。",
+      "text_sha256": "00682791589ae3fcd227ad2f6e86112cd9cd568619f373dc0003b8daeff9f00e",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            31.8,
+            546.1,
+            478.9,
+            719.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "10.5.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "根据资料核查、现场检查结果和分析,其他材料构成构筑物的安全评估结论可分为以下几种情况:",
+      "raw_text": "10.5.3根据资料核查、现场检查结果和分析，其他材料构成构筑物的安全评估结论可分为以下几种情况：\n（1）符合如下情况可评为未发现存在使用安全隐患的构筑物：\n构筑物整体连接构造合理；\n未出现构件过大横向位移或倾斜；\n构件未出现损伤。\n（2）符合如下情况，可评为存在局部使用安全隐患，应注明隐患部位，并提出处理建议：\n构件出现局部损伤；\n构筑物整体连接构造合理；\n未出现构件过大横向位移或倾斜。\n（3）符合如下情况之一时构筑物可评为存在使用安全隐患的构筑物，应建议房屋建筑所有权人委托有资质的单位进行检测鉴定：\n构筑物整体连接构造不合理；\n构件出现过大横向位移或倾斜；\n构件出现大面积损伤。\n11建筑装饰装修\n11.1 一般规定",
+      "clean_text": "10.5.3根据资料核查、现场检查结果和分析,其他材料构成构筑物的安全评估结论可分为以下几种情况:\n(1)符合如下情况可评为未发现存在使用安全隐患的构筑物:\n构筑物整体连接构造合理;\n未出现构件过大横向位移或倾斜;\n构件未出现损伤。\n(2)符合如下情况,可评为存在局部使用安全隐患,应注明隐患部位,并提出处理建议:\n构件出现局部损伤;\n构筑物整体连接构造合理;\n未出现构件过大横向位移或倾斜。\n(3)符合如下情况之一时构筑物可评为存在使用安全隐患的构筑物,应建议房屋建筑所有权人委托有资质的单位进行检测鉴定:\n构筑物整体连接构造不合理;\n构件出现过大横向位移或倾斜;\n构件出现大面积损伤。\n11建筑装饰装修\n11.1 一般规定",
+      "text_sha256": "b2ca9a463f4d3c501fb1c543c38d086cbf553d0d658f8a49b6f946473043c125",
+      "page_from": 8,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            31.8,
+            722.1,
+            395.8,
+            752.6
+          ]
+        },
+        {
+          "page": 9,
+          "bbox": [
+            47.8,
+            29.1,
+            499.8,
+            165.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "11.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "本章适用于居住房屋建筑公共部分和公共建筑的内部抹灰、吊顶、饰面砖墙,以及房屋建筑外墙保温、饰面砖、门窗幕墙等建筑装饰装修的安全评估,",
+      "raw_text": "11.1.1本章适用于居住房屋建筑公共部分和公共建筑的内部抹灰、吊顶、饰面砖墙，以及房屋建筑外墙保温、饰面砖、门窗幕墙等建筑装饰装修的安全评估，\n内容包括资料核查与现场检查。\n11.2 建筑内部装饰装修",
+      "clean_text": "11.1.1本章适用于居住房屋建筑公共部分和公共建筑的内部抹灰、吊顶、饰面砖墙,以及房屋建筑外墙保温、饰面砖、门窗幕墙等建筑装饰装修的安全评估,\n内容包括资料核查与现场检查。\n11.2 建筑内部装饰装修",
+      "text_sha256": "4543a663a988bedc9eb23587f3d2ff8a7c97033b540564b2a1ca505aab590404",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            31.8,
+            170.1,
+            579.8,
+            204.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "11.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "对于居住房屋建筑公共部分和公共建筑的内部抹灰、吊顶、饰面砖墙的装饰装修日常检查、特定检查、维修资料的核查,应包括下列内容:",
+      "raw_text": "11.2.1 对于居住房屋建筑公共部分和公共建筑的内部抹灰、吊顶、饰面砖墙的装饰装修日常检查、特定检查、维修资料的核查，应包括下列内容：\n（1）房屋建筑装饰装修的施工图或竣工图与验收资料；\n（2）住户装修改造的备案和巡查记录资料；\n（3）房屋建筑装饰装修日常检查、特定检查资料和居住房屋建筑公共部分和公共建筑的内部抹灰、吊顶、饰面砖墙装饰装修和维修方案、验收资料。",
+      "clean_text": "11.2.1 对于居住房屋建筑公共部分和公共建筑的内部抹灰、吊顶、饰面砖墙的装饰装修日常检查、特定检查、维修资料的核查,应包括下列内容:\n(1)房屋建筑装饰装修的施工图或竣工图与验收资料;\n(2)住户装修改造的备案和巡查记录资料;\n(3)房屋建筑装饰装修日常检查、特定检查资料和居住房屋建筑公共部分和公共建筑的内部抹灰、吊顶、饰面砖墙装饰装修和维修方案、验收资料。",
+      "text_sha256": "c11fa0f6d562ddcf571b1fc1fbcfc320aa6e5d243ebcd7fa49a841f33ead0677",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            31.8,
+            209.1,
+            571.8,
+            251.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "11.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "居住房屋建筑公共部分和公共建筑的内部抹灰、吊顶、饰面砖墙装饰装修现状缺陷检查,应包括下列内容:",
+      "raw_text": "11.2.2居住房屋建筑公共部分和公共建筑的内部抹灰、吊顶、饰面砖墙装饰装修现状缺陷检查，应包括下列内容：\n（1）内部抹灰开裂范围与裂缝宽度检查；\n（2）内部吊顶下垂、面板脱落、吊杆失效检查；\n（3）内部墙面砖开裂、空鼓范围与程度检查；\n（4）内部地面和楼地面开裂范围与程度检查。\n11.3 门窗和幕墙",
+      "clean_text": "11.2.2居住房屋建筑公共部分和公共建筑的内部抹灰、吊顶、饰面砖墙装饰装修现状缺陷检查,应包括下列内容:\n(1)内部抹灰开裂范围与裂缝宽度检查;\n(2)内部吊顶下垂、面板脱落、吊杆失效检查;\n(3)内部墙面砖开裂、空鼓范围与程度检查;\n(4)内部地面和楼地面开裂范围与程度检查。\n11.3 门窗和幕墙",
+      "text_sha256": "3e98079fe3971ae844bcf2b02f1018737064174836816f4d61882055f6fbb9a8",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            31.8,
+            253.1,
+            427.5,
+            320.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "11.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "对于房屋建筑公共部分的外门窗,应检查门窗框和开启扇的牢固性。当用手扳动出现晃动时,应对连接、埋件和窗扇尺寸及连接节点等状况进行检查",
+      "raw_text": "11.3.1 对于房屋建筑公共部分的外门窗，应检查门窗框和开启扇的牢固性。当用手扳动出现晃动时，应对连接、埋件和窗扇尺寸及连接节点等状况进行检查\n与检测。",
+      "clean_text": "11.3.1 对于房屋建筑公共部分的外门窗,应检查门窗框和开启扇的牢固性。当用手扳动出现晃动时,应对连接、埋件和窗扇尺寸及连接节点等状况进行检查\n与检测。",
+      "text_sha256": "4348d04483681ed162d5d74c8841f6bf4e2b443cf904a6d88a4dee796379a2e4",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            31.8,
+            325.1,
+            579.8,
+            344.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "11.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "对于公共建筑的玻璃幕墙,应检查玻璃、铝型材壁厚和结构胶等项目。建筑幕墙玻璃应为安全玻璃,主要受力构件铝合金型材壁厚不应小于3mm,结",
+      "raw_text": "11.3.2 对于公共建筑的玻璃幕墙，应检查玻璃、铝型材壁厚和结构胶等项目。建筑幕墙玻璃应为安全玻璃，主要受力构件铝合金型材壁厚不应小于3mm，结\n构胶和密封胶不应存在老化、龟裂、永久变形，密封条不应存在老化、断裂和脱落现象；当不满足要求时，应进行专项检测鉴定。",
+      "clean_text": "11.3.2 对于公共建筑的玻璃幕墙,应检查玻璃、铝型材壁厚和结构胶等项目。建筑幕墙玻璃应为安全玻璃,主要受力构件铝合金型材壁厚不应小于3mm,结\n构胶和密封胶不应存在老化、龟裂、永久变形,密封条不应存在老化、断裂和脱落现象;当不满足要求时,应进行专项检测鉴定。",
+      "text_sha256": "924a5fd55f571a8827036daef157fbfc467e368c1d5e83b5cf3c8e89e21ce553",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            31.8,
+            347.1,
+            579.8,
+            366.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "11.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "对于公共建筑中的石材幕墙,应检查石材和密封胶状况。石材不应存在破损、开裂,密封胶不应存在老化、断裂和脱落现象;当不满足要求时,应进行",
+      "raw_text": "11.3.3对于公共建筑中的石材幕墙，应检查石材和密封胶状况。石材不应存在破损、开裂，密封胶不应存在老化、断裂和脱落现象；当不满足要求时，应进行\n专项检测鉴定。\n  11.4 外墙饰面砖和外墙保温面层",
+      "clean_text": "11.3.3对于公共建筑中的石材幕墙,应检查石材和密封胶状况。石材不应存在破损、开裂,密封胶不应存在老化、断裂和脱落现象;当不满足要求时,应进行\n专项检测鉴定。\n  11.4 外墙饰面砖和外墙保温面层",
+      "text_sha256": "cbeed6a5b0ac5942c4abd32a42f761dc4400293ece46975e388f27c7a007e37f",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            31.8,
+            369.1,
+            579.8,
+            403.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "11.4.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "外墙饰面砖和外墙保温面层的检查应包括资料核查和现场检查两个方面。",
+      "raw_text": "11.4.1 外墙饰面砖和外墙保温面层的检查应包括资料核查和现场检查两个方面。",
+      "clean_text": "11.4.1 外墙饰面砖和外墙保温面层的检查应包括资料核查和现场检查两个方面。",
+      "text_sha256": "89b8ca113432e53720682f05639ae3fbc6720e0b615a610f8158559350601b4c",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            31.8,
+            408.1,
+            309.5,
+            417.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "11.4.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "外墙饰面砖和外墙保温面层资料核查,应包括饰面砖的施工验收资料和日常检查记录与整改维护情况。",
+      "raw_text": "11.4.2 外墙饰面砖和外墙保温面层资料核查，应包括饰面砖的施工验收资料和日常检查记录与整改维护情况。",
+      "clean_text": "11.4.2 外墙饰面砖和外墙保温面层资料核查,应包括饰面砖的施工验收资料和日常检查记录与整改维护情况。",
+      "text_sha256": "5076e6090ace88c6f4adf01174876e6ec7d92f95d2df18eca028ed48a9678736",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            31.8,
+            419.1,
+            413.5,
+            428.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "11.4.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "外墙饰面砖外观质量的检查应包括饰面砖脱落、开裂,对于位于人流出入口和通道处的外墙饰面砖应进行重点检查。当出现饰面砖开裂和脱落时,应对",
+      "raw_text": "11.4.3外墙饰面砖外观质量的检查应包括饰面砖脱落、开裂，对于位于人流出入口和通道处的外墙饰面砖应进行重点检查。当出现饰面砖开裂和脱落时，应对\n其空鼓情况做专项检测。",
+      "clean_text": "11.4.3外墙饰面砖外观质量的检查应包括饰面砖脱落、开裂,对于位于人流出入口和通道处的外墙饰面砖应进行重点检查。当出现饰面砖开裂和脱落时,应对\n其空鼓情况做专项检测。",
+      "text_sha256": "83503fa36d0b50ff7325d1af566eb09901f9eaa1201043f01697fab361ae13b3",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            31.8,
+            430.1,
+            579.8,
+            449.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "11.4.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "外墙保温面层外观质量的检查应包括开裂、渗漏、脱落范围与损伤程度检查。",
+      "raw_text": "11.4.4外墙保温面层外观质量的检查应包括开裂、渗漏、脱落范围与损伤程度检查。\n11.5 安全评估结论",
+      "clean_text": "11.4.4外墙保温面层外观质量的检查应包括开裂、渗漏、脱落范围与损伤程度检查。\n11.5 安全评估结论",
+      "text_sha256": "f161decf0a3b393bc1e9503e11145a472409596099632489cb3e35a0fb7702a0",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            31.8,
+            452.1,
+            337.6,
+            475.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "11.5.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "符合如下情况时,可评为房屋建筑装饰装修未发现使用安全隐患:",
+      "raw_text": "11.5.1符合如下情况时，可评为房屋建筑装饰装修未发现使用安全隐患：\n（1）房屋建筑装饰装修日常检查、特定检查资料完整；\n（2）未发现房屋建筑装饰装修影响使用安全的损伤与缺陷。",
+      "clean_text": "11.5.1符合如下情况时,可评为房屋建筑装饰装修未发现使用安全隐患:\n(1)房屋建筑装饰装修日常检查、特定检查资料完整;\n(2)未发现房屋建筑装饰装修影响使用安全的损伤与缺陷。",
+      "text_sha256": "71157a2a2ce0a4dadd45697b8dbc4146748d4c3c4e8de2828c0767efea70a7d8",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            31.8,
+            480.1,
+            283.5,
+            511.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "11.5.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "符合如下情况之一时,可评为房屋建筑装饰装修存在使用安全隐患,应建议所有权人委托有资质的单位进行检测鉴定,对房屋建筑装饰装修存在坠落危",
+      "raw_text": "11.5.2符合如下情况之一时，可评为房屋建筑装饰装修存在使用安全隐患，应建议所有权人委托有资质的单位进行检测鉴定，对房屋建筑装饰装修存在坠落危\n险损伤等情况的房屋建筑，尚应提出采取的应急措施。\n（1）房屋建筑装饰装修存在装修层脱落的损伤；\n（2）房屋建筑的外门窗存在牢固性缺陷；\n（3）幕墙存在破损、结构胶和密封胶老化、断裂和脱落；\n（4）饰面砖开裂和脱落。\n12建筑设施设备及系统\n12.1 一般规定",
+      "clean_text": "11.5.2符合如下情况之一时,可评为房屋建筑装饰装修存在使用安全隐患,应建议所有权人委托有资质的单位进行检测鉴定,对房屋建筑装饰装修存在坠落危\n险损伤等情况的房屋建筑,尚应提出采取的应急措施。\n(1)房屋建筑装饰装修存在装修层脱落的损伤;\n(2)房屋建筑的外门窗存在牢固性缺陷;\n(3)幕墙存在破损、结构胶和密封胶老化、断裂和脱落;\n(4)饰面砖开裂和脱落。\n12建筑设施设备及系统\n12.1 一般规定",
+      "text_sha256": "d9d99e84cb60e16fc01d18cb740d07f76057b1111cea5d1688c5897b078ebf3f",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            31.8,
+            513.1,
+            579.8,
+            605.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "12.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "本章适用于房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统、公共照明设施设备及系统的安全评估,内容应包括资料核查和状况检查。",
+      "raw_text": "12.1.1本章适用于房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统、公共照明设施设备及系统的安全评估，内容应包括资料核查和状况检查。",
+      "clean_text": "12.1.1本章适用于房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统、公共照明设施设备及系统的安全评估,内容应包括资料核查和状况检查。",
+      "text_sha256": "e2d6654b7ae5e23c34d72124428ef581e8b2cb4765a09dc964a104b0ceb2482b",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            31.8,
+            610.1,
+            579.8,
+            619.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "12.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "建筑防火与防雷系统、建筑特种设备及系统的安全评估分别见第13章、第14章。",
+      "raw_text": "12.1.2建筑防火与防雷系统、建筑特种设备及系统的安全评估分别见第13章、第14章。\n12.2 建筑设施设备及系统安全评估",
+      "clean_text": "12.1.2建筑防火与防雷系统、建筑特种设备及系统的安全评估分别见第13章、第14章。\n12.2 建筑设施设备及系统安全评估",
+      "text_sha256": "b97533f1268471054e457448152e202d4f25e2874bc3709db32915dfa748112f",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            31.8,
+            621.1,
+            365.8,
+            653.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "12.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "对于房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统、公共照明等建筑设施设备及系统的资料核查,应包括下列内容:",
+      "raw_text": "12.2.1 对于房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统、公共照明等建筑设施设备及系统的资料核查，应包括下列内容：\n（1）调试、验收与运行资料检查；\n（2）改造验收资料完整性核查；\n（3）日常检查资料和功能性检测资料以及运行维护资料核查；\n（4）凡涉及需要由检验机构定期检验的建筑设施设备及系统，需要核查相关检验报告。",
+      "clean_text": "12.2.1 对于房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统、公共照明等建筑设施设备及系统的资料核查,应包括下列内容:\n(1)调试、验收与运行资料检查;\n(2)改造验收资料完整性核查;\n(3)日常检查资料和功能性检测资料以及运行维护资料核查;\n(4)凡涉及需要由检验机构定期检验的建筑设施设备及系统,需要核查相关检验报告。",
+      "text_sha256": "35e12a843bb22931d74c578eb390ab2dbd878d4f01e86134917faa10ff234393",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            31.8,
+            658.1,
+            525.8,
+            711.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "12.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统、公共照明设备现场状况检查,应包括下列内容:",
+      "raw_text": "12.2.2房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统、公共照明设备现场状况检查，应包括下列内容：\n（1）房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统等管道老化、锈蚀和腐蚀范围与程度检查；\n（2）房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统等设备老化、锈蚀和腐蚀范围、程度与振动幅度检查；\n（3）房屋建筑公共照明系统损坏状况检查。",
+      "clean_text": "12.2.2房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统、公共照明设备现场状况检查,应包括下列内容:\n(1)房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统等管道老化、锈蚀和腐蚀范围与程度检查;\n(2)房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统等设备老化、锈蚀和腐蚀范围、程度与振动幅度检查;\n(3)房屋建筑公共照明系统损坏状况检查。",
+      "text_sha256": "365657f82b9e4163d6b996a759f00c5dc9b336b02a9a68cc68e753e03207c527",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            31.8,
+            713.1,
+            483.8,
+            755.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "12.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "房屋建筑二次供水设备卫生、消毒检查检测资料核查和防护设施、设备损伤范围与程度检查。",
+      "raw_text": "12.2.3房屋建筑二次供水设备卫生、消毒检查检测资料核查和防护设施、设备损伤范围与程度检查。\n12.3安全评估结论",
+      "clean_text": "12.2.3房屋建筑二次供水设备卫生、消毒检查检测资料核查和防护设施、设备损伤范围与程度检查。\n12.3安全评估结论",
+      "text_sha256": "3940b6a0d314eb792c9770e5d78172d5c00483ffd25f5c542f40b8dd2f55e2e2",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            31.8,
+            29.1,
+            379.8,
+            52.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "12.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "符合如下情况时,可评为房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统等未发现使用安全隐患:",
+      "raw_text": "12.3.1符合如下情况时，可评为房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统等未发现使用安全隐患：\n（1）日常检查和功能性检查资料核查完整；\n（2）未发现影响使用安全的损伤与缺陷；\n（3）房屋建筑上述设施设备及系统运行正常；\n（4）房屋建筑二次供水设备卫生、消毒和防护满足要求。",
+      "clean_text": "12.3.1符合如下情况时,可评为房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统等未发现使用安全隐患:\n(1)日常检查和功能性检查资料核查完整;\n(2)未发现影响使用安全的损伤与缺陷;\n(3)房屋建筑上述设施设备及系统运行正常;\n(4)房屋建筑二次供水设备卫生、消毒和防护满足要求。",
+      "text_sha256": "20dfa3c4b7db0bae605ca35d6f8c3321a83edfcea868d46e1b3a0443c519de6c",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            31.8,
+            57.1,
+            451.8,
+            110.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "12.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统、公共照明设施设备及系统等的某一类设备及系统运行不正常或存在影响使用安全的损",
+      "raw_text": "12.3.2房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统、公共照明设施设备及系统等的某一类设备及系统运行不正常或存在影响使用安全的损\n伤与缺陷，二次供水设备卫生、消毒没有达到要求或防护设施、设备损伤等，应注明存在隐患的部位，并建议所有权人委托有资质的单位进行设备安全或系\n统运行的检测鉴定。\n13建筑防火与防雷系统\n13.1 一般规定",
+      "clean_text": "12.3.2房屋建筑公共部分燃气、供电、给排水、供热以及空调公共系统、公共照明设施设备及系统等的某一类设备及系统运行不正常或存在影响使用安全的损\n伤与缺陷,二次供水设备卫生、消毒没有达到要求或防护设施、设备损伤等,应注明存在隐患的部位,并建议所有权人委托有资质的单位进行设备安全或系\n统运行的检测鉴定。\n13建筑防火与防雷系统\n13.1 一般规定",
+      "text_sha256": "7bd6ab2ee7a6a91cc9c3e0743c014a8b716d7f8f0d0cac26894f478129dff80f",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            31.8,
+            112.1,
+            579.8,
+            171.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "13.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "本章适用于房屋建筑防火与防雷系统安全评估。",
+      "raw_text": "13.1.1本章适用于房屋建筑防火与防雷系统安全评估。",
+      "clean_text": "13.1.1本章适用于房屋建筑防火与防雷系统安全评估。",
+      "text_sha256": "3e400fa93239ca3b140276313907337b723859b22287ea170e18a49fb96b6a48",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            31.8,
+            176.1,
+            219.8,
+            185.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "13.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "房屋建筑防火系统现场的资料核查和状况检查,应包括房屋建筑防火类别,建筑的耐火等级,建筑防火间距,公共建筑内防火防烟分区,安全疏散,应",
+      "raw_text": "13.1.2房屋建筑防火系统现场的资料核查和状况检查，应包括房屋建筑防火类别，建筑的耐火等级，建筑防火间距，公共建筑内防火防烟分区，安全疏散，应\n急照明和疏散指示标志，房屋建筑消防给水系统，防排烟系统，固定灭火系统以及火灾自动报警系统等。",
+      "clean_text": "13.1.2房屋建筑防火系统现场的资料核查和状况检查,应包括房屋建筑防火类别,建筑的耐火等级,建筑防火间距,公共建筑内防火防烟分区,安全疏散,应\n急照明和疏散指示标志,房屋建筑消防给水系统,防排烟系统,固定灭火系统以及火灾自动报警系统等。",
+      "text_sha256": "cf9e4cb45e0380ab50e840aafbeadd547ff3a44974125d3551e3e949b5912da9",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            31.8,
+            187.1,
+            579.8,
+            206.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "13.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "房屋建筑防雷系统现场的资料核查和状况检查,应包括房屋建筑防雷类别和建筑防雷系统与装置等。",
+      "raw_text": "13.1.3 房屋建筑防雷系统现场的资料核查和状况检查，应包括房屋建筑防雷类别和建筑防雷系统与装置等。\n13.2 建筑防火与防雷系统安全评估",
+      "clean_text": "13.1.3 房屋建筑防雷系统现场的资料核查和状况检查,应包括房屋建筑防雷类别和建筑防雷系统与装置等。\n13.2 建筑防火与防雷系统安全评估",
+      "text_sha256": "ea147ce2113e6e567b6ff00b46c76c77b780c19423f76a5a5f5c53b1bad9965e",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            31.8,
+            209.1,
+            405.8,
+            232.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "13.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "对于房屋建筑防火与防雷系统资料的核查,应包括下列内容:",
+      "raw_text": "13.2.1 对于房屋建筑防火与防雷系统资料的核查，应包括下列内容：\n(１)房屋建筑防火与防雷系统验收和定期检测资料检查；\n(２)房屋建筑防火与防雷系统日常检查、特定检查资料核查；\n(３)易燃、易爆物品区域的消防管理措施和制度资料检查。",
+      "clean_text": "13.2.1 对于房屋建筑防火与防雷系统资料的核查,应包括下列内容:\n(1)房屋建筑防火与防雷系统验收和定期检测资料检查;\n(2)房屋建筑防火与防雷系统日常检查、特定检查资料核查;\n(3)易燃、易爆物品区域的消防管理措施和制度资料检查。",
+      "text_sha256": "0eb5ac22271936a26dad2f062ba4b745d9f53ecd3134684ce0021496ca087609",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            31.8,
+            237.1,
+            269.8,
+            279.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "13.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "建筑防火系统现场状况检查,应包括下列内容:",
+      "raw_text": "13.2.2建筑防火系统现场状况检查，应包括下列内容：\n（1）建筑防火间距检查；\n（2）建筑内防火分区面积及相应的分隔设施检查；\n（3）建筑消防给水系统，防排烟系统以及固定灭火系统状况与损伤检查；\n（4）火灾自动报警系统的设置与损伤状况检查，必要时可对自动报警装置进行模拟试验；\n（5）高层建筑消防立管维护状况；\n（6）放置易燃、易爆物品品种、数量和消防措施状况检查。",
+      "clean_text": "13.2.2建筑防火系统现场状况检查,应包括下列内容:\n(1)建筑防火间距检查;\n(2)建筑内防火分区面积及相应的分隔设施检查;\n(3)建筑消防给水系统,防排烟系统以及固定灭火系统状况与损伤检查;\n(4)火灾自动报警系统的设置与损伤状况检查,必要时可对自动报警装置进行模拟试验;\n(5)高层建筑消防立管维护状况;\n(6)放置易燃、易爆物品品种、数量和消防措施状况检查。",
+      "text_sha256": "69fd9d13ce88b9f7f171c959a33c366c015ef5b24e55240525fd0ea1dd920a2c",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            31.8,
+            281.1,
+            363.8,
+            356.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "13.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "建筑安全疏散检查,应包括下列内容:",
+      "raw_text": "13.2.3建筑安全疏散检查，应包括下列内容：\n（1）建筑内疏散通道的评估包括安全疏散距离、安全出口数量、百人宽度指标等，应符合《建筑设计防火规范》GB50016-2006和《高层民用建筑设计\n防火规范》GB50045-95（2005年版）的要求；\n（2）建筑内疏散设施包括疏散楼梯、应急照明及疏散指示标志以及避难层/间设置等，应符合《建筑设计防火规范》GB50016-2006和《高层民用建筑设\n计防火规范》GB50045-95（2005年版）的要求；\n（3）确保建筑安全出口和疏散通道畅通；在公众聚集场所应设置消防应急广播系统，并保证能够正常使用。",
+      "clean_text": "13.2.3建筑安全疏散检查,应包括下列内容:\n(1)建筑内疏散通道的评估包括安全疏散距离、安全出口数量、百人宽度指标等,应符合《建筑设计防火规范》GB50016-2006和《高层民用建筑设计\n防火规范》GB50045-95(2005年版)的要求;\n(2)建筑内疏散设施包括疏散楼梯、应急照明及疏散指示标志以及避难层/间设置等,应符合《建筑设计防火规范》GB50016-2006和《高层民用建筑设\n计防火规范》GB50045-95(2005年版)的要求;\n(3)确保建筑安全出口和疏散通道畅通;在公众聚集场所应设置消防应急广播系统,并保证能够正常使用。",
+      "text_sha256": "051754d909b323d62e78057024a456f6c9159085385c31da41229a3691f8a6d7",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            31.8,
+            358.1,
+            579.7,
+            422.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "standard",
+          "target": "GB 50016-2006"
+        },
+        {
+          "type": "standard",
+          "target": "GB 50045-95"
+        }
+      ],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "13.2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "建筑防雷系统状况检查,应包括下列内容:",
+      "raw_text": "13.2.4 建筑防雷系统状况检查，应包括下列内容：\n（1）房屋建筑改造后的防雷系统验收资料核查和状况检查；\n（2）附属构筑物与房屋建筑防雷设施系统的连接状况检查。\n13.3安全评估结论",
+      "clean_text": "13.2.4 建筑防雷系统状况检查,应包括下列内容:\n(1)房屋建筑改造后的防雷系统验收资料核查和状况检查;\n(2)附属构筑物与房屋建筑防雷设施系统的连接状况检查。\n13.3安全评估结论",
+      "text_sha256": "123f1ce00398ec11462f9307b5fa708d10e8af6cdc4e4e40793f08c19c61f701",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            31.8,
+            424.1,
+            337.5,
+            468.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "13.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "符合如下情况时,可评为房屋建筑防火与防雷系统未发现使用安全隐患:",
+      "raw_text": "13.3.1符合如下情况时，可评为房屋建筑防火与防雷系统未发现使用安全隐患：\n（1）房屋建筑防火与防雷系统符合设计与相应规范的要求；\n（2）房屋建筑防火与防雷系统日常检查、特定检查资料完整；\n（3）未发现房屋建筑防火与防雷系统影响使用安全和功能的损伤与缺陷；\n（4）放置易燃、易爆物品的消防措施和制度完善。",
+      "clean_text": "13.3.1符合如下情况时,可评为房屋建筑防火与防雷系统未发现使用安全隐患:\n(1)房屋建筑防火与防雷系统符合设计与相应规范的要求;\n(2)房屋建筑防火与防雷系统日常检查、特定检查资料完整;\n(3)未发现房屋建筑防火与防雷系统影响使用安全和功能的损伤与缺陷;\n(4)放置易燃、易爆物品的消防措施和制度完善。",
+      "text_sha256": "9912b19900e83ffde12bd6baadb10765bc288176171c41c4f7e841ec3bd28a48",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            31.8,
+            474.1,
+            307.8,
+            527.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "13.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "符合如下情况之一时,可评为房屋建筑防火与防雷系统存在使用安全隐患,应建议所有权人委托有资质的单位进行检测鉴定:",
+      "raw_text": "13.3.2符合如下情况之一时，可评为房屋建筑防火与防雷系统存在使用安全隐患，应建议所有权人委托有资质的单位进行检测鉴定：\n（1）房屋建筑防火与防雷系统不满足规范要求；\n（2）房屋建筑防火与防雷系统存在影响使用安全的损伤与缺陷；\n（3）放置易燃、易爆物品的消防措施和制度不够完善或管理混乱、存在火灾隐患。\n14建筑特种设备及系统\n14.1 一般规定",
+      "clean_text": "13.3.2符合如下情况之一时,可评为房屋建筑防火与防雷系统存在使用安全隐患,应建议所有权人委托有资质的单位进行检测鉴定:\n(1)房屋建筑防火与防雷系统不满足规范要求;\n(2)房屋建筑防火与防雷系统存在影响使用安全的损伤与缺陷;\n(3)放置易燃、易爆物品的消防措施和制度不够完善或管理混乱、存在火灾隐患。\n14建筑特种设备及系统\n14.1 一般规定",
+      "text_sha256": "26f5f63b503142297fece93c27fa299b45194117d2624ec570c6bc3a6d8daa32",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            31.8,
+            529.1,
+            491.8,
+            598.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "14.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "本章适用于房屋建筑电梯、自动扶梯和自动人行道、锅炉、压力容器等特种设备的安全评估,内容包括资料检查和现场状况检查。",
+      "raw_text": "14.1.1本章适用于房屋建筑电梯、自动扶梯和自动人行道、锅炉、压力容器等特种设备的安全评估，内容包括资料检查和现场状况检查。\n14.2 电梯设备",
+      "clean_text": "14.1.1本章适用于房屋建筑电梯、自动扶梯和自动人行道、锅炉、压力容器等特种设备的安全评估,内容包括资料检查和现场状况检查。\n14.2 电梯设备",
+      "text_sha256": "2f17f691db96ba63f36c3f502c36203055bba5f240cc14989c4559ca0e26314d",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            31.8,
+            604.1,
+            507.8,
+            627.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "14.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "电梯设备的资料检查应包括下列内容:",
+      "raw_text": "14.2.1电梯设备的资料检查应包括下列内容：\n（1）电梯验收运行资料\n电梯整机型式试验合格证书或者报告书；\n安全保护装置和主要部件的型式试验合格证；\n电梯验收检验报告。\n（2）电梯重大维修、改造验收资料\n提供重大维修、改造部分的清单；\n主要部件合格证和型式试验报告副本；\n电梯重大维修、改造验收检验报告。\n（3）电梯日常检查和运行维护资料\n注册登记资料，内容与实物相符；\n检验机构定期检验报告；\n使用维护说明书，包括安装、使用、日常维护保养和应急救援等方面操作说明的内容；\n日常检查与使用状况记录以及应急救援演习记录；\n事故与故障的应急措施和救援预案；\n运行故障和事故记录；\n日常维护保养记录。",
+      "clean_text": "14.2.1电梯设备的资料检查应包括下列内容:\n(1)电梯验收运行资料\n电梯整机型式试验合格证书或者报告书;\n安全保护装置和主要部件的型式试验合格证;\n电梯验收检验报告。\n(2)电梯重大维修、改造验收资料\n提供重大维修、改造部分的清单;\n主要部件合格证和型式试验报告副本;\n电梯重大维修、改造验收检验报告。\n(3)电梯日常检查和运行维护资料\n注册登记资料,内容与实物相符;\n检验机构定期检验报告;\n使用维护说明书,包括安装、使用、日常维护保养和应急救援等方面操作说明的内容;\n日常检查与使用状况记录以及应急救援演习记录;\n事故与故障的应急措施和救援预案;\n运行故障和事故记录;\n日常维护保养记录。",
+      "text_sha256": "dda68a0b45a64775eceff6a2100f69f1397f653b8c6c09bfccd812591cb9f240",
+      "page_from": 10,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            31.8,
+            632.1,
+            204.3,
+            761.6
+          ]
+        },
+        {
+          "page": 11,
+          "bbox": [
+            47.8,
+            29.1,
+            351.8,
+            81.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "14.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "电梯设备现场状况检查应包括下列主要内容:",
+      "raw_text": "14.2.2电梯设备现场状况检查应包括下列主要内容：\n（1）轿厢照明和应急对讲系统完好有效；\n（2）层门锁紧和自动关闭层门装置完好有效；\n（3）防止门夹人的保护装置完好有效；\n（4）层门门楣及门套上方相邻部位粘贴（镶嵌）饰面材料牢固；\n（5）运行试验应能可靠制停，平层无明显振动和异常声响。\n14.3自动扶梯和自动人行道设备",
+      "clean_text": "14.2.2电梯设备现场状况检查应包括下列主要内容:\n(1)轿厢照明和应急对讲系统完好有效;\n(2)层门锁紧和自动关闭层门装置完好有效;\n(3)防止门夹人的保护装置完好有效;\n(4)层门门楣及门套上方相邻部位粘贴(镶嵌)饰面材料牢固;\n(5)运行试验应能可靠制停,平层无明显振动和异常声响。\n14.3自动扶梯和自动人行道设备",
+      "text_sha256": "e8d41cfb2aa38c4d3bd05acaf5fd7869975367160e82136b2d1911e79c0f075a",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            31.8,
+            84.1,
+            360.8,
+            162.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "14.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "自动扶梯和自动人行道设备的资料检查应包括下列内容:",
+      "raw_text": "14.3.1自动扶梯和自动人行道设备的资料检查应包括下列内容：\n（1）自动扶梯和自动人行道验收资料\n型式试验合格证书或者报告书；\n电气原理图和接线图及安全开关示意图；\n自动扶梯和自动人行道验收检验报告。\n（2）自动扶梯和自动人行道重大维修、改造验收资料\n提供重大维修、改造部分的清单；\n更换的主要部件合格证和型式试验报告副本；\n自动扶梯和自动人行道重大维修、改造验收检验报告。\n（3）自动扶梯和自动人行道日常检查和运行维护资料\n注册登记资料，内容与实物相符；\n检验机构定期检验报告；\n使用维护说明书，包括安装、使用、日常维护保养和应急救援等方面操作说明的内容；\n日常检查与使用状况记录以及应急救援演习记录；\n事故与故障的应急措施和救援预案；\n运行故障和事故记录；\n日常维保养记录。",
+      "clean_text": "14.3.1自动扶梯和自动人行道设备的资料检查应包括下列内容:\n(1)自动扶梯和自动人行道验收资料\n型式试验合格证书或者报告书;\n电气原理图和接线图及安全开关示意图;\n自动扶梯和自动人行道验收检验报告。\n(2)自动扶梯和自动人行道重大维修、改造验收资料\n提供重大维修、改造部分的清单;\n更换的主要部件合格证和型式试验报告副本;\n自动扶梯和自动人行道重大维修、改造验收检验报告。\n(3)自动扶梯和自动人行道日常检查和运行维护资料\n注册登记资料,内容与实物相符;\n检验机构定期检验报告;\n使用维护说明书,包括安装、使用、日常维护保养和应急救援等方面操作说明的内容;\n日常检查与使用状况记录以及应急救援演习记录;\n事故与故障的应急措施和救援预案;\n运行故障和事故记录;\n日常维保养记录。",
+      "text_sha256": "35b2ceaa649aa1552c851bfaeeceb4e0f6f8f22d9449a22ffb0180de4027e293",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            31.8,
+            167.1,
+            351.8,
+            351.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "14.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "自动扶梯和自动人行道设备现场状况检查应包括下列主要内容:",
+      "raw_text": "14.3.2自动扶梯和自动人行道设备现场状况检查应包括下列主要内容：\n（1）梳齿板梳齿或踏板面齿应完好，不得有缺损；\n（2）在扶手带入口处手指和手的保护装置完好有效；\n（3）扶手带无明显老化，金属表面无明显锈蚀和严重磨损；\n（4）运行试验无明显振动和异常声响。\n14.4锅炉设备",
+      "clean_text": "14.3.2自动扶梯和自动人行道设备现场状况检查应包括下列主要内容:\n(1)梳齿板梳齿或踏板面齿应完好,不得有缺损;\n(2)在扶手带入口处手指和手的保护装置完好有效;\n(3)扶手带无明显老化,金属表面无明显锈蚀和严重磨损;\n(4)运行试验无明显振动和异常声响。\n14.4锅炉设备",
+      "text_sha256": "4ad257f98a19abc453f9efabcbfdde8d502ae30db08f5b0488c6b17f13381ada",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            31.8,
+            354.1,
+            328.8,
+            421.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "14.4.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "锅炉设备的资料检查应包括下列内容:",
+      "raw_text": "14.4.1锅炉设备的资料检查应包括下列内容： \n（1）锅炉制造、安装资料\n锅炉图样（包括总图、安装图和主要受压部件图）； \n锅炉质量证明书（包括出厂合格证、金属材料证明、焊接质量证明和水压试验证明）；\n锅炉安装说明书和使用说明书；\n水处理设备的安装调试技术资料；\n质监部门锅炉制造监督检验合格证书和安装监督检验合格证书。\n（2）锅炉维修、改造验收资料\n锅炉改造的图样；\n改造工艺；\n施工质量检验证明文件；\n质监部门监督检验报告。\n（3）锅炉日常检查和运行维护资料\n特种设备使用登记证，锅炉登记表，明显位置装设的金属铭牌；\n锅炉安全管理人员、锅炉运行操作人员和锅炉水处理作业人员的资格证；\n检验机构的锅炉定期检验报告；\n能效测试报告、能耗状况记录以及节能改造技术资料；\n锅炉日常使用状况记录，包括：锅炉及附属设备运行记录；水处理设备运行及汽水品质化验记录；交接班记录；锅炉及辅机附件维修保养记录；安全附\n件、安全保护装置及测量调控装置日常维护保养记录；锅炉使用单位人员自行检查记录；锅炉运行故障及事故记录；锅炉停炉保养记录。",
+      "clean_text": "14.4.1锅炉设备的资料检查应包括下列内容: \n(1)锅炉制造、安装资料\n锅炉图样(包括总图、安装图和主要受压部件图); \n锅炉质量证明书(包括出厂合格证、金属材料证明、焊接质量证明和水压试验证明);\n锅炉安装说明书和使用说明书;\n水处理设备的安装调试技术资料;\n质监部门锅炉制造监督检验合格证书和安装监督检验合格证书。\n(2)锅炉维修、改造验收资料\n锅炉改造的图样;\n改造工艺;\n施工质量检验证明文件;\n质监部门监督检验报告。\n(3)锅炉日常检查和运行维护资料\n特种设备使用登记证,锅炉登记表,明显位置装设的金属铭牌;\n锅炉安全管理人员、锅炉运行操作人员和锅炉水处理作业人员的资格证;\n检验机构的锅炉定期检验报告;\n能效测试报告、能耗状况记录以及节能改造技术资料;\n锅炉日常使用状况记录,包括:锅炉及附属设备运行记录;水处理设备运行及汽水品质化验记录;交接班记录;锅炉及辅机附件维修保养记录;安全附\n件、安全保护装置及测量调控装置日常维护保养记录;锅炉使用单位人员自行检查记录;锅炉运行故障及事故记录;锅炉停炉保养记录。",
+      "text_sha256": "876b1dc17c35e5e7b83a1db0f720a03ddc667bdd533517e19ffad4d9ab657cae",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            31.8,
+            426.1,
+            579.8,
+            632.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "14.4.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "锅炉设备现场状况检查应包括下列主要内容:",
+      "raw_text": "14.4.2锅炉设备现场状况检查应包括下列主要内容：\n（1）锅炉本体\n从窥视孔、门孔等观察受压部件可见部位是否有变形、泄漏、结焦、积灰，耐火砌筑或卫燃带是否有破损、脱落；\n管接头可见部位、阀门、法兰及人孔、手孔、头孔、检查孔、汽水取样孔周围是否有腐蚀、渗漏；\n炉顶、炉墙、保温是否密封良好，有无漏烟现象，是否有开裂、凸鼓、脱落等缺陷；\n（2）安全附件、自控调节及保护装置\n安全阀校验有效期是否过期，阀体和法兰是否有泄漏，排汽、疏水是否畅通，排汽管、放水管是否引到安全地点；\n压力表校验有效期是否过期，有无铅封；\n 水位表是否完好，水位表上是否有最低、最高安全水位和正常水位的明显标志，水位是否清晰可见；\n温度仪表的定期检定是否过期，量程与其检测的温度范围的匹配情况；\n超温报警装置、超压力报警和联锁装置的设置的是否符合要求。\n（3）辅机和附件\n排污阀与排污管道是否有渗漏；检查排污管是否畅通，排污时是否有振动；\n给水设备、阀门是否能保证可靠地向锅炉供水；\n循环泵和备用循环泵是否完好、正常；\n燃烧设备、燃料供应设备及管道、除渣机、鼓、引风机运转是否正常；\n集、排气装置、除污器、定压和循环水的膨胀装置等是否符合要求。\n（4）分汽（水）缸和锅炉范围内的管道及支吊架是否有变形、泄漏、保温脱落等现象。\n（5）水处理设备是否满足制水量的需要，水处理设备运转或实施情况是否正常。\n14.5压力容器设备",
+      "clean_text": "14.4.2锅炉设备现场状况检查应包括下列主要内容:\n(1)锅炉本体\n从窥视孔、门孔等观察受压部件可见部位是否有变形、泄漏、结焦、积灰,耐火砌筑或卫燃带是否有破损、脱落;\n管接头可见部位、阀门、法兰及人孔、手孔、头孔、检查孔、汽水取样孔周围是否有腐蚀、渗漏;\n炉顶、炉墙、保温是否密封良好,有无漏烟现象,是否有开裂、凸鼓、脱落等缺陷;\n(2)安全附件、自控调节及保护装置\n安全阀校验有效期是否过期,阀体和法兰是否有泄漏,排汽、疏水是否畅通,排汽管、放水管是否引到安全地点;\n压力表校验有效期是否过期,有无铅封;\n 水位表是否完好,水位表上是否有最低、最高安全水位和正常水位的明显标志,水位是否清晰可见;\n温度仪表的定期检定是否过期,量程与其检测的温度范围的匹配情况;\n超温报警装置、超压力报警和联锁装置的设置的是否符合要求。\n(3)辅机和附件\n排污阀与排污管道是否有渗漏;检查排污管是否畅通,排污时是否有振动;\n给水设备、阀门是否能保证可靠地向锅炉供水;\n循环泵和备用循环泵是否完好、正常;\n燃烧设备、燃料供应设备及管道、除渣机、鼓、引风机运转是否正常;\n集、排气装置、除污器、定压和循环水的膨胀装置等是否符合要求。\n(4)分汽(水)缸和锅炉范围内的管道及支吊架是否有变形、泄漏、保温脱落等现象。\n(5)水处理设备是否满足制水量的需要,水处理设备运转或实施情况是否正常。\n14.5压力容器设备",
+      "text_sha256": "977bb8fb23bda28f21940254b80583ff9e3da2631be9fb834b2556af796d0c04",
+      "page_from": 11,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            31.8,
+            635.1,
+            447.8,
+            753.2
+          ]
+        },
+        {
+          "page": 12,
+          "bbox": [
+            47.8,
+            29.1,
+            355.8,
+            129.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "14.5.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "压力容器设备的资料检查应包括下列主要内容:",
+      "raw_text": "14.5.1压力容器设备的资料检查应包括下列主要内容：\n（1）压力容器制造资料\n竣工图样，竣工图样上应当加盖竣工图章，竣工图章上应当有制造单位名称、制造许可证编号和“竣工图”字样；\n压力容器产品合格证（含产品数据表）； \n产品质量证明文件，包括主要受压部件材质证明书、无损检测报告、热处理报告、耐压试验报告及泄漏试验报告等和产品铭牌的拓印件；\n质监部门锅炉制造监督检验合格证书。\n（2）压力容器维修、改造验收资料\n压力容器维修、改造的图样；\n改造工艺；\n施工质量检验证明文件；\n质监部门监督检验报告。\n（3）压力容器日常检查和运行维护资料\n特种设备注册登记证，压力容器登记表，明显位置装设的金属铭牌；\n压力容器安全管理人员、压力容器运行操作人员的作业人员资格证； \n质监部门的压力容器定期检验报告； \n压力容器日常使用状况记录，包括压力容器年度检查记录；安全附件、安全保护装置及测量调控装置日常维护保养记录；安全附件、安全保护装置定期\n校验报告；压力容器运行故障及事故记录。",
+      "clean_text": "14.5.1压力容器设备的资料检查应包括下列主要内容:\n(1)压力容器制造资料\n竣工图样,竣工图样上应当加盖竣工图章,竣工图章上应当有制造单位名称、制造许可证编号和“竣工图”字样;\n压力容器产品合格证(含产品数据表); \n产品质量证明文件,包括主要受压部件材质证明书、无损检测报告、热处理报告、耐压试验报告及泄漏试验报告等和产品铭牌的拓印件;\n质监部门锅炉制造监督检验合格证书。\n(2)压力容器维修、改造验收资料\n压力容器维修、改造的图样;\n改造工艺;\n施工质量检验证明文件;\n质监部门监督检验报告。\n(3)压力容器日常检查和运行维护资料\n特种设备注册登记证,压力容器登记表,明显位置装设的金属铭牌;\n压力容器安全管理人员、压力容器运行操作人员的作业人员资格证; \n质监部门的压力容器定期检验报告; \n压力容器日常使用状况记录,包括压力容器年度检查记录;安全附件、安全保护装置及测量调控装置日常维护保养记录;安全附件、安全保护装置定期\n校验报告;压力容器运行故障及事故记录。",
+      "text_sha256": "a30aa20d37989e9bcd92c1a6648d4f6559d16426dfa6f60f93410f3755e66fd8",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            31.8,
+            134.1,
+            579.8,
+            318.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "14.5.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "压力容器设备现场状况检查应包括下列主要内容:",
+      "raw_text": "14.5.2压力容器设备现场状况检查应包括下列主要内容：\n（1）压力容器本体及运行状况\n压力容器的本体、接口（阀门、管路）部位、焊接接头等是否有裂纹、过热、变形、泄漏、损伤等；\n外表面有无腐蚀，有无异常结霜、结露等；\n保温层有无破损、脱落、潮湿、跑冷；\n压力容器与相邻管道或者构件有无异常振动、响声或者相互摩擦；\n支承或者支座有无损坏，基础有无下沉、倾斜、开裂、紧固螺栓是否齐全、完好；\n排放（疏水、排污）装置是否完好；\n运行期间是否有超压、超温、超量等现象。\n（2）安全附件\n安全阀校验有效期是否过期，如果安全阀和排放口之间装设了截止阀，检查截止阀是否处于全开位置及铅封是否完好，安全阀是否泄漏；\n压力表的检定有效期是否过期，同一系统上各压力表的读数是否一致；\n液位计及附件是否完好，玻璃板（管）是否有裂纹、破碎现象；防止泄漏的保护装置是否损坏；\n测温仪表的定期检定是否过期，量程与其检测的温度范围的匹配情况，测温仪表及其二次仪表的外观是否完好。\n爆破片是否超过产品说明书规定的使用期限，爆破片的安装方向是否正确，核实铭牌上的爆破压力和温度是否符合规定。\n14.6安全评估结论",
+      "clean_text": "14.5.2压力容器设备现场状况检查应包括下列主要内容:\n(1)压力容器本体及运行状况\n压力容器的本体、接口(阀门、管路)部位、焊接接头等是否有裂纹、过热、变形、泄漏、损伤等;\n外表面有无腐蚀,有无异常结霜、结露等;\n保温层有无破损、脱落、潮湿、跑冷;\n压力容器与相邻管道或者构件有无异常振动、响声或者相互摩擦;\n支承或者支座有无损坏,基础有无下沉、倾斜、开裂、紧固螺栓是否齐全、完好;\n排放(疏水、排污)装置是否完好;\n运行期间是否有超压、超温、超量等现象。\n(2)安全附件\n安全阀校验有效期是否过期,如果安全阀和排放口之间装设了截止阀,检查截止阀是否处于全开位置及铅封是否完好,安全阀是否泄漏;\n压力表的检定有效期是否过期,同一系统上各压力表的读数是否一致;\n液位计及附件是否完好,玻璃板(管)是否有裂纹、破碎现象;防止泄漏的保护装置是否损坏;\n测温仪表的定期检定是否过期,量程与其检测的温度范围的匹配情况,测温仪表及其二次仪表的外观是否完好。\n爆破片是否超过产品说明书规定的使用期限,爆破片的安装方向是否正确,核实铭牌上的爆破压力和温度是否符合规定。\n14.6安全评估结论",
+      "text_sha256": "49f2fcd6d9c1073c8a19ed72066252e9f4d37ebd66eb9f45801ab37e57d150ce",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            31.8,
+            321.1,
+            523.8,
+            497.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "14.6.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "符合如下情况时,可评为房屋建筑电梯、自动扶梯和自动人行道、锅炉、压力容器等特种设备未发现使用安全隐患:",
+      "raw_text": "14.6.1符合如下情况时，可评为房屋建筑电梯、自动扶梯和自动人行道、锅炉、压力容器等特种设备未发现使用安全隐患：\n（1）房屋建筑电梯、自动扶梯和自动人行道、锅炉、压力容器等特种设备资料检查齐全、完整；\n（2）现场运行状况检查，未发现房屋建筑电梯、自动扶梯和自动人行道、锅炉、压力容器等特种设备存在影响安全运行的损伤与缺陷。",
+      "clean_text": "14.6.1符合如下情况时,可评为房屋建筑电梯、自动扶梯和自动人行道、锅炉、压力容器等特种设备未发现使用安全隐患:\n(1)房屋建筑电梯、自动扶梯和自动人行道、锅炉、压力容器等特种设备资料检查齐全、完整;\n(2)现场运行状况检查,未发现房屋建筑电梯、自动扶梯和自动人行道、锅炉、压力容器等特种设备存在影响安全运行的损伤与缺陷。",
+      "text_sha256": "b83f4d10c9878e7fc21cd4b126baaa3ef252b02e442749c13bbb779ec4171443",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            31.8,
+            503.1,
+            523.8,
+            534.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "14.6.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "房屋建筑电梯、自动扶梯和自动人行道、锅炉、压力容器等特种设备经资料检查和现场运行状况检查,发现存在资料不完整或影响安全运行的隐患,应",
+      "raw_text": "14.6.2房屋建筑电梯、自动扶梯和自动人行道、锅炉、压力容器等特种设备经资料检查和现场运行状况检查，发现存在资料不完整或影响安全运行的隐患，应\n注明隐患部位，并建议所有权人委托有资质的单位进行检测鉴定。\n15 房屋建筑安全评估检查记录和报告要求\n15.1 安全评估检查记录",
+      "clean_text": "14.6.2房屋建筑电梯、自动扶梯和自动人行道、锅炉、压力容器等特种设备经资料检查和现场运行状况检查,发现存在资料不完整或影响安全运行的隐患,应\n注明隐患部位,并建议所有权人委托有资质的单位进行检测鉴定。\n15 房屋建筑安全评估检查记录和报告要求\n15.1 安全评估检查记录",
+      "text_sha256": "84b9b018f684ad000683069b7bc20f26e18c1c1b8d1f952fc8544351e3a1d454",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            31.8,
+            536.1,
+            579.8,
+            583.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "15.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "房屋建筑安全评估检查记录可分为房屋建筑基本情况和现场检查情况。记录应完整,并有足够的信息可供追溯。",
+      "raw_text": "15.1.1房屋建筑安全评估检查记录可分为房屋建筑基本情况和现场检查情况。记录应完整，并有足够的信息可供追溯。",
+      "clean_text": "15.1.1房屋建筑安全评估检查记录可分为房屋建筑基本情况和现场检查情况。记录应完整,并有足够的信息可供追溯。",
+      "text_sha256": "7e20e7bbd2e9af58cc965eaa0bfa794e49bd0ef20aff5aeaf5b464e943165676",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            31.8,
+            589.1,
+            443.8,
+            598.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "15.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "房屋建筑基本情况记录应包括房屋建筑结构体系、结构布置、构造情况和使用用途、改扩建、周围环境等信息。",
+      "raw_text": "15.1.2房屋建筑基本情况记录应包括房屋建筑结构体系、结构布置、构造情况和使用用途、改扩建、周围环境等信息。",
+      "clean_text": "15.1.2房屋建筑基本情况记录应包括房屋建筑结构体系、结构布置、构造情况和使用用途、改扩建、周围环境等信息。",
+      "text_sha256": "6d88096eaa4c355e192e21a4fd6cc2daaf99e8d92b4c0021fe92ebec106fe67d",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            31.8,
+            600.1,
+            443.8,
+            609.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "15.1.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "房屋建筑现场检查情况记录应包括结构体系、结构布置、地基基础不均匀沉降、结构构件、建筑构件与部件、构筑物、建筑设施设备及系统、管道等的",
+      "raw_text": "15.1.3房屋建筑现场检查情况记录应包括结构体系、结构布置、地基基础不均匀沉降、结构构件、建筑构件与部件、构筑物、建筑设施设备及系统、管道等的\n缺陷与损伤等信息。地基基础、主体结构、建筑构件与部件、附属构筑物缺陷与损伤信息应标明损伤的部位、范围和损伤程度，建筑设施设备及系统、管道\n的损伤与缺陷应注明建筑设施设备的具体名称。\n15.2 安全评估报告",
+      "clean_text": "15.1.3房屋建筑现场检查情况记录应包括结构体系、结构布置、地基基础不均匀沉降、结构构件、建筑构件与部件、构筑物、建筑设施设备及系统、管道等的\n缺陷与损伤等信息。地基基础、主体结构、建筑构件与部件、附属构筑物缺陷与损伤信息应标明损伤的部位、范围和损伤程度,建筑设施设备及系统、管道\n的损伤与缺陷应注明建筑设施设备的具体名称。\n15.2 安全评估报告",
+      "text_sha256": "709782d74f411c26f8bdae54d7c8dc59eb174b0943071d7018261a6a18f71d12",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            31.8,
+            611.1,
+            579.8,
+            655.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "15.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "房屋建筑安全评估报告应结论准确、用词规范、文字简练,对于容易混淆的术语和概念可书面予以解释。",
+      "raw_text": "15.2.1房屋建筑安全评估报告应结论准确、用词规范、文字简练，对于容易混淆的术语和概念可书面予以解释。",
+      "clean_text": "15.2.1房屋建筑安全评估报告应结论准确、用词规范、文字简练,对于容易混淆的术语和概念可书面予以解释。",
+      "text_sha256": "2b418fde0553e92717e9fe60744dae7550e8619fe14228a181d05430a49aa358",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            31.8,
+            661.1,
+            419.8,
+            670.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "15.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "房屋建筑安全评估报告应包括以下内容:",
+      "raw_text": "15.2.2房屋建筑安全评估报告应包括以下内容：\n（1）所有权人信息，包括名称、联系人、电话等；\n（2）房屋建筑概况，包括房屋建筑名称、结构类型、规模、建造与竣工日期、设计单位、施工单位和典型结构平面图及房屋建筑全景照片等；\n（3）以往安全评估或检测鉴定情况概述；\n（4）检查项目及安全评估依据的标准和使用的设备；\n（5）现场检查日期，安全评估报告发文日期；\n（6）检查项目的主要分类汇总结果，存在使用安全隐患的构件或设施设备及系统等；\n（7）房屋建筑分部安全评估结果；\n（8）房屋建筑安全评估结论与处理建议；\n（9）评估、审核和批准人员的签名；\n（10）封面、结论、骑缝三处加盖鉴定单位鉴定专用章。",
+      "clean_text": "15.2.2房屋建筑安全评估报告应包括以下内容:\n(1)所有权人信息,包括名称、联系人、电话等;\n(2)房屋建筑概况,包括房屋建筑名称、结构类型、规模、建造与竣工日期、设计单位、施工单位和典型结构平面图及房屋建筑全景照片等;\n(3)以往安全评估或检测鉴定情况概述;\n(4)检查项目及安全评估依据的标准和使用的设备;\n(5)现场检查日期,安全评估报告发文日期;\n(6)检查项目的主要分类汇总结果,存在使用安全隐患的构件或设施设备及系统等;\n(7)房屋建筑分部安全评估结果;\n(8)房屋建筑安全评估结论与处理建议;\n(9)评估、审核和批准人员的签名;\n(10)封面、结论、骑缝三处加盖鉴定单位鉴定专用章。",
+      "text_sha256": "31c888aedcd86b65dd0a00df60eb4fc7846b4dfbbc2a9f1181d9cc21f9977f7f",
+      "page_from": 12,
+      "page_to": 13,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            31.8,
+            672.1,
+            547.8,
+            758.0
+          ]
+        },
+        {
+          "page": 13,
+          "bbox": [
+            47.8,
+            29.1,
+            247.8,
+            60.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "15.2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "10.5",
+      "heading": "房屋建筑安全评估报告的内容和格式应按《北京市房屋建筑安全评估与鉴定管理办法》(京建发[2011]207号)的规定编写。",
+      "raw_text": "15.2.3 房屋建筑安全评估报告的内容和格式应按《北京市房屋建筑安全评估与鉴定管理办法》（京建发[2011]207号）的规定编写。",
+      "clean_text": "15.2.3 房屋建筑安全评估报告的内容和格式应按《北京市房屋建筑安全评估与鉴定管理办法》(京建发[2011]207号)的规定编写。",
+      "text_sha256": "53bc15640c2aeef0fde04d0a23ba4e83c3a4329d87f448041c21eeb606beefca",
+      "page_from": 13,
+      "page_to": 13,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": [
+            31.8,
+            62.1,
+            482.8,
+            71.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    }
+  ],
+  "tables": [
+    {
+      "table_no": "3.1.1",
+      "title": "房屋建筑状况的区分",
+      "parent_clause_no": "3.1.3",
+      "part": "正文",
+      "page_from": 3,
+      "page_to": 3,
+      "headers": [
+        [
+          "状况类别",
+          "状况情况"
+        ]
+      ],
+      "rows_json": [
+        [
+          "状况较好",
+          "未出现明显地基变形和基础不均匀沉降现象、结构构件及建筑构件与部件外观完好，未出现裂缝；未发现建筑设施设备有影响使用的老化或 腐蚀现象"
+        ],
+        [
+          "状况一般",
+          "未出现明显地基变形和基础不均匀沉降现象、结构构件外观基本完好，建筑构件与部件有少量非受力裂缝，但未出现受力裂缝；未发现建筑 设施设备有影响使用的老化现象但局部出现腐蚀"
+        ],
+        [
+          "状况较差",
+          "出现明显地基变形或基础不均匀沉降现象、结构构件出现受力裂缝，或建筑构件与部件出现较多裂缝；或建筑设施设备出现部分老化、腐蚀"
+        ]
+      ],
+      "markdown": "| 状况类别 | 状况情况 |\n| --- | --- |\n| 状况较好 | 未出现明显地基变形和基础不均匀沉降现象、结构构件及建筑构件与部件外观完好，未出现裂缝；未发现建筑设施设备有影响使用的老化或 腐蚀现象 |\n| 状况一般 | 未出现明显地基变形和基础不均匀沉降现象、结构构件外观基本完好，建筑构件与部件有少量非受力裂缝，但未出现受力裂缝；未发现建筑 设施设备有影响使用的老化现象但局部出现腐蚀 |\n| 状况较差 | 出现明显地基变形或基础不均匀沉降现象、结构构件出现受力裂缝，或建筑构件与部件出现较多裂缝；或建筑设施设备出现部分老化、腐蚀 |",
+      "units": [],
+      "footnotes": [],
+      "bbox": [
+        31.9,
+        505.9,
+        579.5,
+        574.1
+      ],
+      "page_bboxes": {
+        "3": [
+          31.9,
+          505.9,
+          579.5,
+          574.1
+        ]
+      },
+      "caption_found": true,
+      "continued_from": [],
+      "column_count": 2,
+      "has_note_marker": false
+    }
+  ],
+  "terms": [],
+  "referenced_standards": [
+    {
+      "code": "GB 50016-2006",
+      "name": "建筑设计防火规范",
+      "first_page": 10
+    },
+    {
+      "code": "GB 50045-95",
+      "name": "高层民用建筑设 计防火规范",
+      "first_page": 10
+    },
+    {
+      "code": "GB 50348-2004",
+      "name": "",
+      "first_page": 14
+    }
+  ],
+  "formulas": [],
+  "toc": {
+    "pages": [
+      1
+    ],
+    "entries": []
+  },
+  "preamble": [
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411871\" 9.2 非承重墙体 PAGEREF _TOC296411871 \\H 28"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411872\" 9.3 栏杆和扶手 PAGEREF _TOC296411872 \\H 29"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411873\" 9.4 附属广告牌 PAGEREF _TOC296411873 \\H 30"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411874\" 9.5 安全评估结论"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411874 \\H 30"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411875\" 10  构筑物 PAGEREF _TOC296411875 \\H 31"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411876\" 10.1 一般规定"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411876 \\H 31"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411877\" 10.2 砌体构筑物"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411877 \\H 32"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411878\" 10.3 混凝土构筑物"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411878 \\H 32"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411879\" 10.4 其他材料构成的构筑物"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411879 \\H 33"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411880\" 10.5 安全评估结论"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411880 \\H 33"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411881\" 11建筑装饰装修"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411881 \\H 36"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411882\" 11.1 一般规定"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411882 \\H 36"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411883\" 11.2 建筑内部装饰装修"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411883 \\H 36"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411884\" 11.3 门窗和幕墙"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411884 \\H 37"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411885\" 11.4 外墙饰面砖和外墙保温面层"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411885 \\H 38"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411886\" 11.5 安全评估结论"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411886 \\H 38"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411887\" 12建筑设施设备及系统 PAGEREF _TOC296411887 \\H 39"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411888\" 12.1 一般规定"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411888 \\H 39"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411889\" 12.2 建筑设施设备及系统安全评估"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411889 \\H 39"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411890\" 12.3安全评估结论"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411890 \\H 40"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411891\" 13建筑防火与防雷系统 PAGEREF _TOC296411891 \\H 41"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411892\" 13.1 一般规定"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411892 \\H 41"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411893\" 13.2 建筑防火与防雷系统安全评估"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411893 \\H 41"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411894\" 13.3安全评估结论"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411894 \\H 42"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411895\" 14建筑特种设备及系统 PAGEREF _TOC296411895 \\H 43"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411896\" 14.1 一般规定"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411896 \\H 43"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411897\" 14.2 电梯设备"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411897 \\H 43"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411898\" 14.3自动扶梯和自动人行道"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411898 \\H 45"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411899\" 14.4锅炉设备"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411899 \\H 46"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411900\" 14.5压力容器设备"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411900 \\H 48"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411901\" 14.6安全评估结论"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411901 \\H 51"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411902\" 15 房屋建筑安全评估检查记录和报告要求 PAGEREF _TOC296411902 \\H 51"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411903\" 15.1 安全评估检查记录"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411903 \\H 51"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411904\" 15.2 安全评估报告"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411904 \\H 52"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411905\" 附录A 房屋建筑资料与现场状况初步检查记录表"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411905 \\H 53"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411906\" 本导则用词用语说明"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411906 \\H 54"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411907\" 引 用 标 准 名 录"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411907 \\H 55"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "HYPERLINK \\L \"_TOC296411908\" 相关法律、法规"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "PAGEREF _TOC296411908 \\H 56"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "房屋建筑资料与现场状况初步检查记录表"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "编号:"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "房屋名称"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "房屋地点"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "所有权人"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "联系电话"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "所有权人地址"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "竣工日期"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "年    月"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "建筑面积"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "(m2)"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "层 数"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "共  层 ,地下  层, 地上  层"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "抗震设计依据"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□89以前规范 □89规范 □2001规范 □2010规范 □无抗震设计"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "抗震设防烈度"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "抗震设防类别"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "建筑用途"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□商住  □宿舍  □办公  □商业   □公用   □厂房   □其它"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "结构形式"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□砖混 □底层框架砖房 □内框架 □混凝土柱排架 □砖柱排架 □混凝土框架 □框架-剪力墙 □剪力墙 □底部大空间剪力墙  □轻钢结构  □钢结"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "构  □砖木 □空旷房屋建筑 □其它"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "基础类型"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□独立基础 □条形基础 □筏板基础 □灌注桩基础 □预制桩基础 □复合地基 □其它"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "勘察单位"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "勘察资料"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□齐全   □无"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "设计单位"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "设计资料"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□齐全  □不全  □无"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "施工单位"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "施工资料"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□基本完整□少量□无"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "监理单位质量监督单位□市 □(       )"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "区"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "结构改造"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□无改造 □有改造 □有加层"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "使用功能"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□无改变        □有改变"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "使用环境"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□一般 □潮湿  □有腐蚀性物质"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "结构体系"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□合理 □基本合理 □不合理"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "结构布置"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□规则 □平面不规则 □竖向不规则"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "现场状况初步检查情况"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "地基基础"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□状况较好          □状况一般           □状况较差"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "主体结构"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□状况较好          □状况一般           □状况较差"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "建筑构件、部件与附属构筑物"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□状况较好          □状况一般           □状况较差"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "建筑设施设备及系统"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□状况较好          □状况一般           □状况较差"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "建筑防火与防雷系统"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□状况较好          □状况一般           □状况较差"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "特种设施设备"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□状况较好          □状况一般           □状况较差"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "房屋建筑安全评估分类"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "□ I类 □ II类"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "房屋建筑评估、鉴定历史"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "备注"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "审核:                     检查记录:                         日期:"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "本导则用词用语说明"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "为了便于在执行本导则条文时区别对待,对要求严格程度不同的用词说明如下:"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "(1)表示很严格,非这样做不可的用词:"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "正面词采用“必须”;反面词采用“严禁”。"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "(2)表示严格,在正常情况下均应这样做的用词:"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "正面词采用“应”;反面词采用“不应”或“不得”。"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "(3)表示允许稍有选择,在条件许可时首先这样做的用词:"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "正面词采用“宜”;反面词采用“不宜”。"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "(4)表示有选择,在一定条件下可以这样做的,采用“可”。"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "导则中指定应按其他有关标准、规范执行时,写法为:“应符合......的规定”或“应按......执行”。"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "引 用 标 准 名 录"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "《民用建筑可靠性鉴定标准》GB 50292"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "《工业建筑可靠性鉴定标准》GB 50144"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "《建筑抗震鉴定标准》GB 50023"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "《房屋结构安全鉴定标准》DB 11/T 637"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "《危险房屋鉴定标准》JGJ 125"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "《建筑设计防火规范》GB 50016"
+    },
+    {
+      "part": "正文",
+      "page": 13,
+      "text": "《高层民用建筑设计防火规范》GB 50045"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《建筑灭火器配置设计规范》GB 50016"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《建筑防雷设计规范》GB 50057"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《托儿所、幼儿园设计规范》GB 50039"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《中小学建筑设计规范》GB 50099"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《安全防范工程技术规范》 HYPERLINK \"http://book.zhulong.com/tushu/book_detail.asp?id=111\" \\l \"#\" \\o \"安全防范工程技术规范(GB50348-2004)——中华人"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "民共和国国家标准\" GB 50348"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《建筑物电子系统防雷装置检测技术规范》GB 50343"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《电梯日常维护保养规则》DB 11/ 418"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《住宅电梯改造技术要求》DB 11/T 096"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《电梯安装、改造、重大维修和维护保养自检规则》DB 11/ 420"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《低压配电设计规范》GB 50054"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《变配电室安全管理规范》DB 11/ 527"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《供热采暖系统维修管理规范》DB 11/T 466"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《供热采暖系统管理规范》DB 11/T 598"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《高层住宅二次供水设施维修保养技术要求》DB 11/T 118"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《霓虹灯安装规范》DB 11/074"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《民用建筑照明设计规范》GB 50133"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《户外广告牌技术规范》DB 11/T 243"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《户外广告设施钢结构技术规程》CECS 148"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "相关法律、法规"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《中华人民共和国消防法》(2008年10月28日修订)"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《特种设备安全监察条例》(2003年3月11日中华人民共和国国务院令第373号公布"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《建设工程消防监督管理规定》(公安部令第106号)"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《北京市消防安全责任监督管理办法》北京市人民政府令第143号"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《北京市户外广告设置管理办法》北京市人民政府令第151号"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《北京市商业零售经营单位安全生产规定》北京市人民政府令第176号"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《北京市体育运动项目经营单位安全生产规定》北京市人民政府令第179号"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《北京市文化娱乐场所经营单位安全生产规定》北京市人民政府令第180号"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《北京市供热采暖管理办法》北京市人民政府令第216号"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《北京市电梯安全监督管理办法》"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《北京市锅炉使用安全管理规范(试行)》"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《特种设备质量监督与安全监察规定》"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《小型和常压热水锅炉安全监察规定》"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "《压力容器使用登记管理规则》"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "PAGE"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "PAGE  5"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "PAGE 7"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "PAGE 54"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "办理委托"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "收集有关资料、查看现场"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "签订安全评估合同"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "现场检查和简单量测"
+    },
+    {
+      "part": "正文",
+      "page": 14,
+      "text": "综合资料和现场检查结果,出具安全评估报告"
+    }
+  ],
+  "partial_revision": null
+}

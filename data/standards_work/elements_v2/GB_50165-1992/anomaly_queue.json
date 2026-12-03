@@ -1,0 +1,66 @@
+{
+  "edition_id": "GB 50165-1992",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "structure_error",
+      "severity": "error",
+      "detail": "零条文：结构拆分未产出任何条文/块",
+      "part": "",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "检查 doc_type 路由与正文起始页，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 83 页使用 OCR（low_text），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 83,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 84 页使用 OCR（low_text），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 84,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 85 页使用 OCR（low_text），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 85,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 86 页使用 OCR（low_text），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 86,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "warn",
+      "detail": "第 87 页使用 OCR（low_text），文本未经人工核验",
+      "part": "",
+      "clause_no": "",
+      "page": 87,
+      "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    }
+  ]
+}

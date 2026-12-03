@@ -1,0 +1,517 @@
+{
+  "edition_id": "JGJ/T 324-2014",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "toc_body_mismatch",
+      "severity": "error",
+      "detail": "目录有「section 11.4 实验室检测」，正文未解析到对应条目",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "error",
+      "detail": "目录有「chapter 10 Optical Performance」，正文未解析到对应条目",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "error",
+      "detail": "目录有「section 10.2 Sampling and Requirements」，正文未解析到对应条目",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "error",
+      "detail": "目录有「section 10.3 Field Test .38」，正文未解析到对应条目",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "error",
+      "detail": "目录有「section 11.2 Sampling and Requirements .41」，正文未解析到对应条目",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "11.1.1 → 11.1.5 跳号（缺 3 条）",
+      "part": "正文",
+      "clause_no": "11.1.5",
+      "page": 51,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "2.0.1 → 2.0.4 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "2.0.4",
+      "page": 72,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "3.1.3 → 3.1.6 跳号（缺 2 条）",
+      "part": "条文说明",
+      "clause_no": "3.1.6",
+      "page": 74,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "3.3.2 → 3.3.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "3.3.4",
+      "page": 75,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.1.3 → 4.1.5 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "4.1.5",
+      "page": 76,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.3.1 → 4.3.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "4.3.3",
+      "page": 77,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "4.3.3 → 4.3.5 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "4.3.5",
+      "page": 77,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.2.1 → 5.2.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "5.2.3",
+      "page": 78,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.1.1 → 6.1.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "6.1.3",
+      "page": 80,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.3.2 → 6.3.4 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "6.3.4",
+      "page": 81,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.1.1 → 7.1.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "7.1.3",
+      "page": 82,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "9.3.1 → 9.3.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "9.3.3",
+      "page": 88,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "B.0.1 → B.0.3 跳号（缺 1 条）",
+      "part": "条文说明",
+      "clause_no": "B.0.3",
+      "page": 94,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "3.2.6 文本层存在 OCR 污染字符：士",
+      "part": "正文",
+      "clause_no": "3.2.6",
+      "page": 21,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "3.1.9 正文行首出现独立条号「3.1.2」，疑似吞条",
+      "part": "正文",
+      "clause_no": "3.1.9",
+      "page": 19,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "10.4.2 正文行首出现独立条号「10.4.4」，疑似吞条",
+      "part": "正文",
+      "clause_no": "10.4.2",
+      "page": 49,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "9.3.1 正文行首出现独立条号「9.3.2」，疑似吞条",
+      "part": "条文说明",
+      "clause_no": "9.3.1",
+      "page": 87,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表2. 0 . 1 幕墙工程不同阶段适用的检测类别」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "2.0.1",
+      "page": 12,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表2 . 0 . 7 建筑幕墙工程检测项目及检测方法」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "2.0.7",
+      "page": 14,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「续表2. 0. 7」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "2.0.7",
+      "page": 15,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表10. 4 . 1 分光光度计的波长范围」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "",
+      "page": 49,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表A .3 .2 露点测试时间」未找到对应表格对象",
+      "part": "附录",
+      "clause_no": "A.3.2",
+      "page": 55,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "warn",
+      "detail": "正文 9 个章级标题中有 6 个未出现在目录：['2', '3', '4', '5', '6', '7']",
+      "part": "",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "确认目录是否漏项或正文章号是否 OCR 误读",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 3.1 标题不一致：目录「材料」/ 正文「材」",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 3.2 标题不一致：目录「雜」/ 正文「连」",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 5.1 标题不一致：目录「—般规定」/ 正文「_」",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 6.1 标题不一致：目录「—般规定」/ 正文「一般规定」",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 7.1 标题不一致：目录「—般规定」/ 正文「一般规定」",
+      "part": "",
+      "clause_no": "",
+      "page": 7,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 10.1 标题不一致：目录「—般规定」/ 正文「般规定」",
+      "part": "",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 10.4 标题不一致：目录「Lab Test .39」/ 正文「实验室检测」",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 11.3 标题不一致：目录「Field Test .42」/ 正文「现场检测」",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 3.1.1：按续行并入原条（第 17 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "3.1.1",
+      "page": 20,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 6.3.4：按续行并入原条（第 33 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "6.3.4",
+      "page": 33,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "附录重复条号 A.2.2：按续行并入原条（第 54 页起），未新建条文",
+      "part": "附录",
+      "clause_no": "A.2.2",
+      "page": 54,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "附录重复条号 B.0.2：按续行并入原条（第 58 页起），未新建条文",
+      "part": "附录",
+      "clause_no": "B.0.2",
+      "page": 58,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "附录重复条号 B.0.2：按续行并入原条（第 58 页起），未新建条文",
+      "part": "附录",
+      "clause_no": "B.0.2",
+      "page": 59,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "条文说明重复条号 3.1.1：按续行并入原条（第 74 页起），未新建条文",
+      "part": "条文说明",
+      "clause_no": "3.1.1",
+      "page": 74,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "info",
+      "detail": "第 59 页为文本层 + OCR 混合来源",
+      "part": "",
+      "clause_no": "",
+      "page": 59,
+      "suggested_action": "",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "info",
+      "detail": "第 67 页为文本层 + OCR 混合来源",
+      "part": "",
+      "clause_no": "",
+      "page": 67,
+      "suggested_action": "",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "info",
+      "detail": "第 96 页为文本层 + OCR 混合来源",
+      "part": "",
+      "clause_no": "",
+      "page": 96,
+      "suggested_action": "",
+      "source": "extract"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 2「基本规定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 3「施工安装」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 4「交付验收」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 5「使用运行」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 12,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 6「水密性能」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 15,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 7「热工性能」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 15,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    }
+  ]
+}

@@ -216,6 +216,7 @@ class Draft:
     normalized: bool = False
     action: str = ""
     target_standard: str = ""
+    flushed: bool = False
 
 
 @dataclass
@@ -589,8 +590,31 @@ def _clause_part(page_part: str, appendix: str | None) -> str:
 
 
 def _flush(parsed: ParsedDoc, draft: Draft | None) -> None:
-    if draft is not None and any(line.text.strip() for line in draft.lines):
+    if (draft is not None and not draft.flushed
+            and any(line.text.strip() for line in draft.lines)):
         parsed.clauses.append(draft)
+        draft.flushed = True
+
+
+def _merge_repeat(parsed: ParsedDoc, index: dict[tuple[str, str], Draft],
+                  part: str, clause_no: str, item: StreamItem) -> Draft | None:
+    """同 part 同条号再次出现：视为跨页续排/表引用，并入原条，不新建条文。
+
+    标准正文里同 part 重号不具备合法语义；这些“重号”实际是续页开头重复的
+    条号、``第 X.X.X 条……`` 引用或 ``表 X.X.X 中……`` 的断行。并回原条可保留
+    原文，同时避免伪重复条与台账哈希级联错误。
+    """
+    existing = index.get((part, clause_no))
+    if existing is None:
+        return None
+    item.line.page = item.page
+    existing.lines.append(item.line)
+    parsed.anomalies.append(schema.anomaly(
+        schema.ANOM_CLAUSE_REPEAT_MERGED, schema.SEVERITY_INFO,
+        f"{part}重复条号 {clause_no}：按续行并入原条（第 {existing.lines[0].page} 页起），未新建条文",
+        part=part, clause_no=clause_no, page=item.page,
+        suggested_action="对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号"))
+    return existing
 
 
 def _start_draft(clause_no: str, rest: str, item: StreamItem, part: str,
@@ -681,6 +705,7 @@ def parse_engineering(profiles: dict[str, Any], boundaries: dict[str, Any],
     toc_lookup = _toc_lookup(toc)
     seen_chapters: set[tuple[str, str]] = set()
     seen_appendices: set[tuple[str, str]] = set()
+    draft_index: dict[tuple[str, str], Draft] = {}
     cur_chapter = cur_section = None
     cur_appendix: str | None = None
     cur: Draft | None = None
@@ -840,11 +865,18 @@ def parse_engineering(profiles: dict[str, Any], boundaries: dict[str, Any],
                         parsed.preamble.append({"part": item.page_part,
                                                 "page": item.page, "text": text})
                     continue
-            _flush(parsed, cur)
             part = _clause_part(item.page_part, cur_appendix)
+            merged = _merge_repeat(parsed, draft_index, part, clause_no, item)
+            if merged is not None:
+                if merged is not cur:
+                    _flush(parsed, cur)
+                cur = merged
+                continue
+            _flush(parsed, cur)
             cur = _start_draft(clause_no, rest, item, part, cur_chapter or "",
                                cur_section or "", cur_appendix,
                                normalized=changed)
+            draft_index[(part, clause_no)] = cur
             continue
 
         if cur:
@@ -863,6 +895,7 @@ def parse_policy(profiles: dict[str, Any], boundaries: dict[str, Any],
     stream = _build_stream(profiles, boundaries, schema.DOC_POLICY)
     toc_lookup = _toc_lookup(toc)
     seen: set[tuple[str, str]] = set()
+    draft_index: dict[tuple[str, str], Draft] = {}
     cur_chapter: str | None = None
     cur: Draft | None = None
     page_part: str | None = None
@@ -931,10 +964,18 @@ def parse_policy(profiles: dict[str, Any], boundaries: dict[str, Any],
 
         head = _clause_head(text, schema.DOC_POLICY)
         if head:
-            _flush(parsed, cur)
             clause_no, rest, changed, kind = head
+            merged = _merge_repeat(parsed, draft_index, item.page_part,
+                                   clause_no, item)
+            if merged is not None:
+                if merged is not cur:
+                    _flush(parsed, cur)
+                cur = merged
+                continue
+            _flush(parsed, cur)
             cur = _start_draft(clause_no, rest, item, item.page_part,
                                cur_chapter or "", "", None, normalized=changed)
+            draft_index[(item.page_part, clause_no)] = cur
             continue
 
         if cur:

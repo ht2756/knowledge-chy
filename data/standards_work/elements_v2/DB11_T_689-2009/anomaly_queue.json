@@ -1,0 +1,1047 @@
+{
+  "edition_id": "DB11/T 689-2009",
+  "extractor_version": "v2.0.0",
+  "items": [
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "6.1.1 → 6.1.3 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "6.1.3",
+      "page": 55,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "8.2.19 → 8.2.21 跳号（缺 1 条）",
+      "part": "正文",
+      "clause_no": "8.2.21",
+      "page": 113,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "10.3.13 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "10.3.13",
+      "page": 137,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表4.3.3-1 地基承载力压缩一固结作用提高系数」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "4.3.3",
+      "page": 24,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表4.3.3-2 挡土结构的地震角」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "4.3.3",
+      "page": 25,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5. 1.5 多层砌体房屋的最大高度(m)和层数」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.1.5",
+      "page": 29,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.2. 1-1 多层砌体房屋最大高宽比」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.1",
+      "page": 29,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.2. 1-2 抗震横墙最大间距(m)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.1",
+      "page": 30,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.2. 1-3 房屋的局部尺寸限值(M)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.1",
+      "page": 30,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.2.3 楼、屋盖构件的最小支承长度(mm)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.3",
+      "page": 32,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.2.4 多层砖房构造柱设置要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.4",
+      "page": 33,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.2.6 砖房现浇钢筋混凝土圈梁设置要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.6",
+      "page": 34,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.2.7 圈梁配筋要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.7",
+      "page": 35,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.2. 12 混凝土小型砌块房屋芯柱设置要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.12",
+      "page": 36,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.2. 15 砌块房屋拉结钢筋网片的设置部位」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.2.15",
+      "page": 37,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.3. 1-1 多层砌体房屋体系影响系数取值」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.3.1",
+      "page": 38,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.3. 1-2 多层砌体房屋局部影响系数取值」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.3.1",
+      "page": 39,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.5.2-1 面层加固的基准增强系数」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.5.2",
+      "page": 44,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.5.2-2 面层加固时墙段刚度的基准提高系数」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.5.2",
+      "page": 44,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.5.5-1 钢绞线网一聚合物砂浆面层加固的基准增强系数」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.5.5",
+      "page": 46,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.5.5-2 钢绞线网一聚合物砂浆面层加固墙段」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.5.5",
+      "page": 46,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表5.5. 17 钢拉杆方形锚板尺寸(边长x厚度mm)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "5.5.17",
+      "page": 53,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6. 1. 1 钢筋混凝土房屋适用的结构类型和最大高度(M)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.1.1",
+      "page": 54,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.2. 1 钢筋混凝土房屋的抗展等级」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.2.1",
+      "page": 56,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.2. 1(续)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.2.1",
+      "page": 57,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.2.2-1 轴压比限值」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.2.2",
+      "page": 58,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.2.2-2」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.2.2",
+      "page": 59,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.2.4 梁加密区的长度、箍筋最大间距和最小直径」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.2.4",
+      "page": 61,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.2.5-1 柱纵向钢筋的最小总配筋率(百分率)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.2.5",
+      "page": 61,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.2.5-2 柱加密区的箍筋最大间距和最小直径」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.2.5",
+      "page": 61,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.2.5-3 柱加密区的箍筋最小体积配箍率(百分率)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.2.5",
+      "page": 62,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.2.5-3(续)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.2.5",
+      "page": 63,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.2.7-1 抗展墙分布钢筋配筋要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.2.7",
+      "page": 63,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.2.7-2 抗震墙边缘构件的配筋要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.2.7",
+      "page": 64,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.2.8 纵向受拉钢筋的最小锚固长度la(mm)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.2.8",
+      "page": 65,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表6.2.9 板柱结构的柱内纵向钢筋的最小总配筋率」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "6.2.9",
+      "page": 65,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表7. 1. 1 内框架和底层框架砌体房屋最大高度(m)和层数限值」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.1.1",
+      "page": 85,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表7.2. 1 内框架和底层框架砌体房屋抗震横墙的最大间距(M)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "7.2.1",
+      "page": 87,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表8. 1.8-1 无攘屋盖的支撑布置」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.1.8",
+      "page": 96,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表8.1.8-1(续)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.1.8",
+      "page": 97,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表S. 1.8-3 有擦屋盖的支撑布置」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.1.8",
+      "page": 97,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表8. 1.8-3(续)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.1.8",
+      "page": 98,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表8.1.9 加密区的最小箍筋直径」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.1.9",
+      "page": 99,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表8.1.10 柱间支撑交叉斜杆的最大长细比」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.1.10",
+      "page": 100,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表8. 1.29-1 竖向角钢截面尺寸(mm)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.1.29",
+      "page": 106,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表S. 1.29-2 钢筋混凝土竖杆截面尺寸和配筋(mm)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.1.29",
+      "page": 106,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表8.2.8-1」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.2.8",
+      "page": 109,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表8.2.8-1(续)」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.2.8",
+      "page": 110,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表8.2.21 基本周期的折减系数」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.2.21",
+      "page": 114,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表8.3.8-1 钢柱的最大长细比」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.3.8",
+      "page": 118,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表8.3.8-2 板材最大宽厚比」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "8.3.8",
+      "page": 118,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表10.2.2 钢筋混凝土和少筋混凝土大板墙体布置要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.2.2",
+      "page": 127,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表10.2.3 钢筋混凝土墙板配筋要求」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.2.3",
+      "page": 130,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表W. 2. 4 竖向接缝内竖向贯通纵筋最小钢筋截面」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.2.4",
+      "page": 131,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表10.3.2 承载力抗震调整系数YRE」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.3.2",
+      "page": 134,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表10.3.3 结构的抗震等级表」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.3.3",
+      "page": 134,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表10.3.8 少筋混凝土强度降低系数」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.3.8",
+      "page": 137,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表题「表10.3. 13 群键共同工作系数C值」未找到对应表格对象",
+      "part": "正文",
+      "clause_no": "10.3.13",
+      "page": 138,
+      "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
+      "source": "extract"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 2 标题不一致：目录「术语和符号 ⋯⋯4」/ 正文「术语和符号」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 3 标题不一致：目录「基本规定 ⋯⋯7」/ 正文「基本规定」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 4 标题不一致：目录「场地、地基和基础 ⋯⋯13」/ 正文「场地、地基和基础」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 5 标题不一致：目录「多层砌体房屋 , ⋯⋯19」/ 正文「多层砌体房屋」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 6 标题不一致：目录「多层和高层钢筋混凝土房屋 ,·, ⋯⋯45」/ 正文「多层和高层钢筋混凝土房屋」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 2.1 标题不一致：目录「术语 , ⋯⋯4」/ 正文「术」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 2.2 标题不一致：目录「主要符号·, , ⋯⋯5」/ 正文「主要符号」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 3.1 标题不一致：目录「抗震鉴定 。 ⋯7」/ 正文「抗震鉴定」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 3.2 标题不一致：目录「抗震加固 。 ⋯⋯10」/ 正文「抗震加固」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 4.1 标题不一致：目录「一般规定 ⋯⋯13」/ 正文「一般规定」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 4.2 标题不一致：目录「场地的抗震鉴定 ,⋯13」/ 正文「场地的抗震鉴定」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 4.3 标题不一致：目录「地基基础的抗震鉴定 ⋯⋯14」/ 正文「地基基础的抗震鉴定」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 4.4 标题不一致：目录「地基基础的抗震加固 , ⋯⋯16」/ 正文「地基基础的抗震加固」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 5.1 标题不一致：目录「一般规定 ⋯⋯19」/ 正文「一般规定」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 5.2 标题不一致：目录「抗震措施鉴定 , , ⋯⋯20」/ 正文「抗震措施鉴定」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 5.3 标题不一致：目录「抗震承载力鉴定 , ⋯⋯28」/ 正文「抗展承载力鉴定」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 5.4 标题不一致：目录「抗震加固方案选择 ,。 ⋯⋯30」/ 正文「抗震加固方案选择」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 5.5 标题不一致：目录「抗震加固设计与施工 , ⋯⋯33」/ 正文「抗震加固设计与施工」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 6.1 标题不一致：目录「一般规定 , ⋯⋯45」/ 正文「一般规定」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 6.2 标题不一致：目录「抗震措施鉴定 。 ⋯⋯47」/ 正文「抗震措施鉴定」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 6.3 标题不一致：目录「抗震承载力鉴定 ⋯⋯57」/ 正文「抗及承载力鉴定」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 6.4 标题不一致：目录「抗震加固方案选择, , ⋯⋯59」/ 正文「抗震加固方案选择」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 6.5 标题不一致：目录「抗震加固设计与施工 。 ⋯60」/ 正文「抗艇加固设计与施工」",
+      "part": "",
+      "clause_no": "",
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 7 标题不一致：目录「内框架和底层框架砌体房屋 一76」/ 正文「内框架和底层框架砌体房屋」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 8 标题不一致：目录「单层工业厂房 。 ⋯⋯85」/ 正文「单层工业厂房」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 10.1 标题不一致：目录「一般规定 。 , , ⋯⋯117」/ 正文「一般规定」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 10.2 标题不一致：目录「抗震措施鉴定 ,。 , , , 。·⋯117」/ 正文「抗震措施鉴定」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 10.3 标题不一致：目录「抗震承载力鉴定 , ! 。 ⋯⋯124」/ 正文「抗震承载力鉴定」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 10.4 标题不一致：目录「抗震加固方案选择 , , ⋯⋯132」/ 正文「抗震加固方案选择」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 10.5 标题不一致：目录「抗震加固设计与施工 , , ⋯⋯133」/ 正文「抗震加固设计与施工」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 7.1 标题不一致：目录「一般规定, , , ⋯⋯76」/ 正文「一般规定」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 7.2 标题不一致：目录「抗震措施鉴定 , ⋯⋯78」/ 正文「抗震措施鉴定」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 7.3 标题不一致：目录「抗震承载力鉴定 , , 一」/ 正文「抗震承载力鉴定」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 7.4 标题不一致：目录「抗震加固方案选择 。 。 。·⋯80」/ 正文「抗震加固方案选择」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 7.5 标题不一致：目录「抗震加固设计及施工 。 。·⋯⋯82」/ 正文「抗震加固设计及施工」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 8.1 标题不一致：目录「单层钢筋混凝土柱厂房 ,。 , , ⋯⋯85」/ 正文「单层钢筋混凝土柱厂房」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 8.2 标题不一致：目录「单层砖柱厂房 ,, , , , ⋯⋯98」/ 正文「单层砖柱厂房」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 8.3 标题不一致：目录「单层钢结构厂房 ,。 , , ⋯⋯107」/ 正文「单层钢结构厂房」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 9.1 标题不一致：目录「一般规定 , , 。 , ⋯⋯113」/ 正文「一般规定」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 9.2 标题不一致：目录「抗震措施鉴定 , , , 。·⋯114」/ 正文「抗震措施鉴定」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 9.3 标题不一致：目录「抗震承载力鉴定 , , ! ⋯⋯115」/ 正文「抗震承载力鉴定」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 9.4 标题不一致：目录「抗震加固, ,,。 。⋯116」/ 正文「抗展加固」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "info",
+      "detail": "第 84 页为文本层 + OCR 混合来源",
+      "part": "",
+      "clause_no": "",
+      "page": 84,
+      "suggested_action": "",
+      "source": "extract"
+    },
+    {
+      "type": "ocr_suspect",
+      "severity": "info",
+      "detail": "第 151 页为文本层 + OCR 混合来源",
+      "part": "",
+      "clause_no": "",
+      "page": 151,
+      "suggested_action": "",
+      "source": "extract"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 1「总」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 10,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 10「预制装配式大板房屋」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 126,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    }
+  ]
+}

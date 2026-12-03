@@ -1,0 +1,5707 @@
+{
+  "run": {
+    "generated_at": "2026-12-03T12:11:20+0800",
+    "inventory": "/Users/huangtao/Desktop/房屋安全知识库/data/standards_work/inventory/standards_inventory.json",
+    "out_root": "/Users/huangtao/Desktop/房屋安全知识库/data/standards_work/elements_v2",
+    "planned": 87,
+    "processed": 87,
+    "ok": 87,
+    "failed": 0,
+    "skipped": 0,
+    "items": [
+      {
+        "edition_id": "CECS 148-2003",
+        "slug": "CECS_148-2003",
+        "file_path": "data/standards/pdfs/CECS 148-2003_户外广告设施钢结构技术规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 65,
+        "clauses": 111,
+        "tables": 0,
+        "errors": 3,
+        "warnings": 30,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "warn",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 75.64,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "CECS 161-2004",
+        "slug": "CECS_161-2004",
+        "file_path": "data/standards/pdfs/CECS 161-2004_喷射混凝土加固技术规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 31,
+        "clauses": 0,
+        "tables": 0,
+        "errors": 1,
+        "warnings": 2,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "pass",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 0.13,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "CECS 252-2019",
+        "slug": "CECS_252-2019",
+        "file_path": "data/standards/pdfs/T_CECS 252-2019_火灾后工程结构鉴定标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 130,
+        "clauses": 90,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 172,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 256.83,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "CECS 641-2019",
+        "slug": "CECS_641-2019",
+        "file_path": "data/standards/pdfs/T_CECS 641-2019_箱式钢结构集成模块建筑技术规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 127,
+        "clauses": 273,
+        "tables": 0,
+        "errors": 3,
+        "warnings": 252,
+        "check_status": {
+          "1": "fail",
+          "2": "fail",
+          "3": "warn",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 1037.93,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/509-2017",
+        "slug": "DB11_509-2017",
+        "file_path": "data/standards/pdfs/DB11_509-2017_房屋建筑修缮工程定案和施工质量验收规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 253,
+        "clauses": 957,
+        "tables": 30,
+        "errors": 1,
+        "warnings": 151,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 84.59,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/637-2015",
+        "slug": "DB11_637-2015",
+        "file_path": "data/standards/pdfs/DB11_637-2015_房屋结构综合安全性鉴定标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 128,
+        "clauses": 490,
+        "tables": 75,
+        "errors": 0,
+        "warnings": 46,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 5.5,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 1004-2023",
+        "slug": "DB11_T_1004-2023",
+        "file_path": "data/standards/pdfs/DB11_T 1004-2023_房屋建筑使用安全检查评定技术规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 140,
+        "clauses": 371,
+        "tables": 75,
+        "errors": 0,
+        "warnings": 65,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 5.46,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 1087-2014",
+        "slug": "DB11_T_1087-2014",
+        "file_path": "data/standards/pdfs/DB11_T 1087-2014_公共建筑装饰工程质量验收标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 150,
+        "clauses": 1008,
+        "tables": 109,
+        "errors": 0,
+        "warnings": 51,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 4.49,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 1100-2014",
+        "slug": "DB11_T_1100-2014",
+        "file_path": "data/standards/pdfs/DB11_T 1100-2014_城市附属绿地设计规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 20,
+        "clauses": 82,
+        "tables": 14,
+        "errors": 0,
+        "warnings": 0,
+        "check_status": {
+          "1": "pass",
+          "2": "pass",
+          "3": "pass",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 0.68,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 1190.1-2015",
+        "slug": "DB11_T_1190.1-2015",
+        "file_path": "data/standards/pdfs/DB11_T 1190.1-2015_古建筑结构安全性鉴定技术规范 第1部分：木结构.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 35,
+        "clauses": 132,
+        "tables": 24,
+        "errors": 2,
+        "warnings": 7,
+        "check_status": {
+          "1": "pass",
+          "2": "pass",
+          "3": "pass",
+          "4": "warn",
+          "5": "fail",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 6.52,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 1446-2017",
+        "slug": "DB11_T_1446-2017",
+        "file_path": "data/standards/pdfs/DB11_T 1446-2017_回弹法、超声回弹综合法检测泵送混凝土抗压强度技术规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 61,
+        "clauses": 60,
+        "tables": 0,
+        "errors": 3,
+        "warnings": 8,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "warn",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 0.66,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 1689-2019",
+        "slug": "DB11_T_1689-2019",
+        "file_path": "data/standards/pdfs/DB11_T 1689-2019_文物建筑抗震鉴定技术规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 31,
+        "clauses": 181,
+        "tables": 14,
+        "errors": 0,
+        "warnings": 1,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "pass",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 0.88,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 1812-2020",
+        "slug": "DB11_T_1812-2020",
+        "file_path": "data/standards/pdfs/DB11_T 1812-2020_既有玻璃幕墙安全性检测与鉴定技术规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 40,
+        "clauses": 121,
+        "tables": 9,
+        "errors": 0,
+        "warnings": 6,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 0.52,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 214-2016",
+        "slug": "DB11_T_214-2016",
+        "file_path": "data/standards/pdfs/DB11_T 214-2016_居住区绿地设计规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 22,
+        "clauses": 115,
+        "tables": 6,
+        "errors": 2,
+        "warnings": 2,
+        "check_status": {
+          "1": "pass",
+          "2": "pass",
+          "3": "pass",
+          "4": "warn",
+          "5": "fail",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 0.66,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 2294-2024",
+        "slug": "DB11_T_2294-2024",
+        "file_path": "data/standards/pdfs/DB11_T 2294-2024_装配式混凝土结构检测技术标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 91,
+        "clauses": 286,
+        "tables": 7,
+        "errors": 0,
+        "warnings": 31,
+        "check_status": {
+          "1": "pass",
+          "2": "pass",
+          "3": "warn",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 0.93,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 243-2014",
+        "slug": "DB11_T_243-2014",
+        "file_path": "data/standards/pdfs/DB11_T 243-2014_户外广告设施技术规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 48,
+        "clauses": 265,
+        "tables": 39,
+        "errors": 0,
+        "warnings": 22,
+        "check_status": {
+          "1": "pass",
+          "2": "pass",
+          "3": "pass",
+          "4": "pass",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 1.63,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 365-2016",
+        "slug": "DB11_T_365-2016",
+        "file_path": "data/standards/pdfs/DB11_T 365-2016_钢筋保护层厚度和钢筋直径检测技术规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 28,
+        "clauses": 77,
+        "tables": 5,
+        "errors": 0,
+        "warnings": 6,
+        "check_status": {
+          "1": "pass",
+          "2": "pass",
+          "3": "warn",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 0.26,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 509-2025",
+        "slug": "DB11_T_509-2025",
+        "file_path": "data/standards/pdfs/DB11_T 509-2025_房屋建筑修缮工程定案和施工质量验收规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 156,
+        "clauses": 1035,
+        "tables": 32,
+        "errors": 0,
+        "warnings": 28,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "pass",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 2.84,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 512-2024",
+        "slug": "DB11_T_512-2024",
+        "file_path": "data/standards/pdfs/DB11_T 512-2024_建筑装饰工程石材应用技术规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 100,
+        "clauses": 499,
+        "tables": 51,
+        "errors": 0,
+        "warnings": 23,
+        "check_status": {
+          "1": "pass",
+          "2": "pass",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 3.22,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 637-2009",
+        "slug": "DB11_T_637-2009",
+        "file_path": "data/standards/pdfs/DB11_T 637-2009_房屋结构安全鉴定标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 79,
+        "clauses": 159,
+        "tables": 16,
+        "errors": 0,
+        "warnings": 20,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 12.38,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 637-2024",
+        "slug": "DB11_T_637-2024",
+        "file_path": "data/standards/pdfs/DB11_T 637-2024_房屋结构综合安全性鉴定标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 281,
+        "clauses": 584,
+        "tables": 134,
+        "errors": 0,
+        "warnings": 50,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 12.24,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 689-2009",
+        "slug": "DB11_T_689-2009",
+        "file_path": "data/standards/pdfs/DB11_T 689-2009_建筑抗震鉴定与加固技术规程.pdf",
+        "action": "re_extract",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 198,
+        "clauses": 301,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 100,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 25.65,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 849-2021",
+        "slug": "DB11_T_849-2021",
+        "file_path": "data/standards/pdfs/DB11_T 849-2021_房屋结构检测与鉴定操作规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 100,
+        "clauses": 249,
+        "tables": 5,
+        "errors": 0,
+        "warnings": 14,
+        "check_status": {
+          "1": "pass",
+          "2": "pass",
+          "3": "warn",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 0.64,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 882-2012",
+        "slug": "DB11_T_882-2012",
+        "file_path": "data/standards/pdfs/DB11_T 882-2012_房屋建筑安全评估技术规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 104,
+        "clauses": 162,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 16,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "pass",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 12.79,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "DB11/T 882-2023",
+        "slug": "DB11_T_882-2023",
+        "file_path": "data/standards/pdfs/DB11_T 882-2023_房屋建筑安全评估技术规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 83,
+        "clauses": 308,
+        "tables": 1,
+        "errors": 0,
+        "warnings": 14,
+        "check_status": {
+          "1": "pass",
+          "2": "pass",
+          "3": "warn",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 0.43,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50003-2011",
+        "slug": "GB_50003-2011",
+        "file_path": "data/standards/pdfs/GB 50003-2011_砌体结构设计规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 203,
+        "clauses": 366,
+        "tables": 47,
+        "errors": 1,
+        "warnings": 117,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "fail",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 20.16,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50009-2012",
+        "slug": "GB_50009-2012",
+        "file_path": "data/standards/pdfs/GB 50009-2012_建筑结构荷载规范.pdf",
+        "action": "first_extract",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 261,
+        "clauses": 246,
+        "tables": 49,
+        "errors": 3,
+        "warnings": 160,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "fail",
+          "5": "fail",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 41.19,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50010-2010",
+        "slug": "GB_50010-2010",
+        "file_path": "data/standards/pdfs/GB 50010-2010_混凝土结构设计规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "partial_revision",
+        "page_count": 442,
+        "clauses": 15,
+        "tables": 0,
+        "errors": 5,
+        "warnings": 694,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "pass",
+          "4": "warn",
+          "5": "pass",
+          "6": "warn",
+          "7": "warn"
+        },
+        "seconds": 1015.0,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50011-2001",
+        "slug": "GB_50011-2001",
+        "file_path": "data/standards/pdfs/GB 50011-2001_建筑抗震设计规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "partial_revision",
+        "page_count": 171,
+        "clauses": 1,
+        "tables": 0,
+        "errors": 98,
+        "warnings": 446,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "pass",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 1.64,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50011-2010",
+        "slug": "GB_50011-2010",
+        "file_path": "data/standards/pdfs/GB 50011-2010_建筑抗震设计规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 289,
+        "clauses": 979,
+        "tables": 109,
+        "errors": 1,
+        "warnings": 77,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "fail",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 8.57,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50017-2017",
+        "slug": "GB_50017-2017",
+        "file_path": "data/standards/pdfs/GB 50017-2017_钢结构设计标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 534,
+        "clauses": 860,
+        "tables": 95,
+        "errors": 2,
+        "warnings": 219,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "fail",
+          "5": "fail",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 158.41,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50023-2009",
+        "slug": "GB_50023-2009",
+        "file_path": "data/standards/pdfs/GB 50023-2009_建筑抗震鉴定标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 218,
+        "clauses": 377,
+        "tables": 0,
+        "errors": 4,
+        "warnings": 376,
+        "check_status": {
+          "1": "fail",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 341.27,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50096-2011",
+        "slug": "GB_50096-2011",
+        "file_path": "data/standards/pdfs/GB 50096-2011_住宅设计规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 50,
+        "clauses": 218,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 2,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "pass",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 0.31,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50108-2008",
+        "slug": "GB_50108-2008",
+        "file_path": "data/standards/pdfs/GB 50108-2008_地下工程防水技术规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 175,
+        "clauses": 529,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 315,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 290.11,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50144-2019",
+        "slug": "GB_50144-2019",
+        "file_path": "data/standards/pdfs/GB 50144-2019_工业建筑可靠性鉴定标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 88,
+        "clauses": 229,
+        "tables": 0,
+        "errors": 1,
+        "warnings": 202,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "warn",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 141.57,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50165-1992",
+        "slug": "GB_50165-1992",
+        "file_path": "data/standards/pdfs/GB 50165-1992_古建筑木结构维护与加固技术规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "policy_notice",
+        "page_count": 90,
+        "clauses": 0,
+        "tables": 0,
+        "errors": 1,
+        "warnings": 5,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "pass",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 3.69,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50203-2011",
+        "slug": "GB_50203-2011",
+        "file_path": "data/standards/pdfs/GB 50203-2011_砌体结构工程施工质量验收规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 92,
+        "clauses": 266,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 177,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 173.85,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50204-2002",
+        "slug": "GB_50204-2002",
+        "file_path": "data/standards/pdfs/GB 50204-2002_混凝土结构工程施工质量验收规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 58,
+        "clauses": 173,
+        "tables": 20,
+        "errors": 0,
+        "warnings": 2,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "pass",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 1.32,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50204-2015",
+        "slug": "GB_50204-2015",
+        "file_path": "data/standards/pdfs/GB 50204-2015_混凝土结构工程施工质量验收规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 140,
+        "clauses": 310,
+        "tables": 0,
+        "errors": 16,
+        "warnings": 79,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "warn",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 28.35,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50205-2001",
+        "slug": "GB_50205-2001",
+        "file_path": "data/standards/pdfs/GB 50205-2001_钢结构工程施工质量验收规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 132,
+        "clauses": 501,
+        "tables": 70,
+        "errors": 0,
+        "warnings": 52,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 3.57,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50205-2020",
+        "slug": "GB_50205-2020",
+        "file_path": "data/standards/pdfs/GB 50205-2020_钢结构工程施工质量验收标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 208,
+        "clauses": 521,
+        "tables": 84,
+        "errors": 0,
+        "warnings": 226,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 64.64,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50207-2012",
+        "slug": "GB_50207-2012",
+        "file_path": "data/standards/pdfs/GB 50207-2012_屋面工程质量验收规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 130,
+        "clauses": 639,
+        "tables": 15,
+        "errors": 4,
+        "warnings": 164,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "warn",
+          "4": "fail",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 35.28,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50210-2018",
+        "slug": "GB_50210-2018",
+        "file_path": "data/standards/pdfs/GB 50210-2018_建筑装饰装修工程质量验收标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 136,
+        "clauses": 573,
+        "tables": 41,
+        "errors": 0,
+        "warnings": 95,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 44.89,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50292-2015",
+        "slug": "GB_50292-2015",
+        "file_path": "data/standards/pdfs/GB 50292-2015_民用建筑可靠性鉴定标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 212,
+        "clauses": 428,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 396,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 474.98,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50300-2013",
+        "slug": "GB_50300-2013",
+        "file_path": "data/standards/pdfs/GB 50300-2013_建筑工程施工质量验收统一标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 63,
+        "clauses": 88,
+        "tables": 11,
+        "errors": 1,
+        "warnings": 76,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "fail",
+          "5": "warn",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 17.05,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50345-2012",
+        "slug": "GB_50345-2012",
+        "file_path": "data/standards/pdfs/GB 50345-2012_屋面工程技术规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 176,
+        "clauses": 557,
+        "tables": 44,
+        "errors": 2,
+        "warnings": 113,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "fail",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 47.87,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50550-2010",
+        "slug": "GB_50550-2010",
+        "file_path": "data/standards/pdfs/GB 50550-2010_建筑结构加固工程施工质量验收规范.pdf",
+        "action": "re_extract",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 320,
+        "clauses": 917,
+        "tables": 20,
+        "errors": 94,
+        "warnings": 338,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "warn",
+          "4": "fail",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 51.25,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 50924-2014",
+        "slug": "GB_50924-2014",
+        "file_path": "data/standards/pdfs/GB 50924-2014_砌体结构工程施工规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 101,
+        "clauses": 461,
+        "tables": 6,
+        "errors": 0,
+        "warnings": 115,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 25.73,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 55001-2021",
+        "slug": "GB_55001-2021",
+        "file_path": "data/standards/pdfs/GB 55001-2021_工程结构通用规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 73,
+        "clauses": 215,
+        "tables": 0,
+        "errors": 2,
+        "warnings": 71,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "warn",
+          "4": "fail",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 8.07,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 55021-2021",
+        "slug": "GB_55021-2021",
+        "file_path": "data/standards/pdfs/GB 55021-2021_既有建筑鉴定与加固通用规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 74,
+        "clauses": 225,
+        "tables": 11,
+        "errors": 0,
+        "warnings": 59,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 8.89,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB 55022-2021",
+        "slug": "GB_55022-2021",
+        "file_path": "data/standards/pdfs/GB 55022-2021_既有建筑维护与改造通用规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 53,
+        "clauses": 186,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 18,
+        "check_status": {
+          "1": "pass",
+          "2": "pass",
+          "3": "warn",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 5.36,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB/T 20621-2006",
+        "slug": "GB_T_20621-2006",
+        "file_path": "data/standards/pdfs/GB_T 20621-2006_化学法复合二氧化氯发生器.pdf",
+        "action": "first_extract",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 12,
+        "clauses": 0,
+        "tables": 0,
+        "errors": 1,
+        "warnings": 2,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "pass",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 0.14,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB/T 21086-2007",
+        "slug": "GB_T_21086-2007",
+        "file_path": "data/standards/pdfs/GB_T 21086-2007_建筑幕墙.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 50,
+        "clauses": 318,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 150,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 498.77,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB/T 21431-2023",
+        "slug": "GB_T_21431-2023",
+        "file_path": "data/standards/pdfs/GB_T 21431-2023_建筑物雷电防护装置检测技术规范.pdf",
+        "action": "first_extract",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 76,
+        "clauses": 0,
+        "tables": 12,
+        "errors": 1,
+        "warnings": 1,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "pass",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 1.83,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB/T 50152-2012",
+        "slug": "GB_T_50152-2012",
+        "file_path": "data/standards/pdfs/GB_T 50152-2012_混凝土结构试验方法标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 130,
+        "clauses": 337,
+        "tables": 0,
+        "errors": 1,
+        "warnings": 209,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "warn",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 220.9,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB/T 50315-2011",
+        "slug": "GB_T_50315-2011",
+        "file_path": "data/standards/pdfs/GB_T 50315-2011_砌体工程现场检测技术标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 116,
+        "clauses": 308,
+        "tables": 11,
+        "errors": 17,
+        "warnings": 107,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "warn",
+          "4": "fail",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 11.47,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB/T 50344-2004",
+        "slug": "GB_T_50344-2004",
+        "file_path": "data/standards/pdfs/GB_T 50344-2004_建筑结构检测技术标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 121,
+        "clauses": 490,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 253,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 219.39,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB/T 50344-2019",
+        "slug": "GB_T_50344-2019",
+        "file_path": "data/standards/pdfs/GB_T 50344-2019_建筑结构检测技术标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 297,
+        "clauses": 1181,
+        "tables": 0,
+        "errors": 3,
+        "warnings": 489,
+        "check_status": {
+          "1": "fail",
+          "2": "fail",
+          "3": "warn",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 512.99,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB/T 50621-2010",
+        "slug": "GB_T_50621-2010",
+        "file_path": "data/standards/pdfs/GB_T 50621-2010_钢结构现场检测技术标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 98,
+        "clauses": 13,
+        "tables": 34,
+        "errors": 9,
+        "warnings": 65,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "fail",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 27.26,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB/T 50784-2013",
+        "slug": "GB_T_50784-2013",
+        "file_path": "data/standards/pdfs/GB_T 50784-2013_混凝土结构现场检测技术标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 148,
+        "clauses": 529,
+        "tables": 7,
+        "errors": 1,
+        "warnings": 65,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "warn",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 38.97,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "GB/T 709-2019",
+        "slug": "GB_T_709-2019",
+        "file_path": "data/standards/pdfs/GB_T 709-2019_热轧钢板和钢带的尺寸、外形、重量及允许偏差.pdf",
+        "action": "first_extract",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 16,
+        "clauses": 39,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 6,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 0.36,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "JGJ 102-2003",
+        "slug": "JGJ_102-2003",
+        "file_path": "data/standards/pdfs/JGJ 102-2003_玻璃幕墙工程技术规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 157,
+        "clauses": 568,
+        "tables": 54,
+        "errors": 0,
+        "warnings": 54,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "pass",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 7.55,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "JGJ 125-2016",
+        "slug": "JGJ_125-2016",
+        "file_path": "data/standards/pdfs/JGJ 125-2016_危险房屋鉴定标准.pdf",
+        "action": "re_extract",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 52,
+        "clauses": 113,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 94,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 106.08,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "JGJ 125-99",
+        "slug": "JGJ_125-99",
+        "file_path": "data/standards/pdfs/JGJ 125-99_危险房屋鉴定标准.pdf",
+        "action": "re_extract",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 23,
+        "clauses": 0,
+        "tables": 0,
+        "errors": 1,
+        "warnings": 2,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "pass",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 0.11,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "JGJ 133-2001",
+        "slug": "JGJ_133-2001",
+        "file_path": "data/standards/pdfs/JGJ 133-2001_金属与石材幕墙工程技术规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 89,
+        "clauses": 360,
+        "tables": 37,
+        "errors": 0,
+        "warnings": 28,
+        "check_status": {
+          "1": "pass",
+          "2": "pass",
+          "3": "warn",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 2.85,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "JGJ 145-2013",
+        "slug": "JGJ_145-2013",
+        "file_path": "data/standards/pdfs/JGJ 145-2013_混凝土结构后锚固技术规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 151,
+        "clauses": 368,
+        "tables": 24,
+        "errors": 4,
+        "warnings": 105,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "fail",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 40.29,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "JGJ 18-2012",
+        "slug": "JGJ_18-2012",
+        "file_path": "data/standards/pdfs/JGJ 18-2012_钢筋焊接及验收规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 79,
+        "clauses": 289,
+        "tables": 30,
+        "errors": 0,
+        "warnings": 23,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "pass",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 3.03,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "JGJ 3-2002",
+        "slug": "JGJ_3-2002",
+        "file_path": "data/standards/pdfs/JGJ 3-2002_高层建筑混凝土结构技术规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "partial_revision",
+        "page_count": 161,
+        "clauses": 1,
+        "tables": 0,
+        "errors": 1,
+        "warnings": 44,
+        "check_status": {
+          "1": "pass",
+          "2": "pass",
+          "3": "pass",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 29.43,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "JGJ 3-2010",
+        "slug": "JGJ_3-2010",
+        "file_path": "data/standards/pdfs/JGJ 3-2010_高层建筑混凝土结构技术规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 360,
+        "clauses": 868,
+        "tables": 35,
+        "errors": 13,
+        "warnings": 271,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "warn",
+          "4": "fail",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 30.99,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "JGJ 8-2016",
+        "slug": "JGJ_8-2016",
+        "file_path": "data/standards/pdfs/JGJ 8-2016_建筑变形测量规范.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 166,
+        "clauses": 406,
+        "tables": 32,
+        "errors": 0,
+        "warnings": 112,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 72.54,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "JGJ/T 110-2017",
+        "slug": "JGJ_T_110-2017",
+        "file_path": "data/standards/pdfs/JGJ_T 110-2017_建筑工程饰面砖粘结强度检验标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 37,
+        "clauses": 44,
+        "tables": 1,
+        "errors": 0,
+        "warnings": 41,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 10.84,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "JGJ/T 139-2001",
+        "slug": "JGJ_T_139-2001",
+        "file_path": "data/standards/pdfs/JGJ_T 139-2001_玻璃幕墙工程质量检验标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 57,
+        "clauses": 7,
+        "tables": 9,
+        "errors": 2,
+        "warnings": 14,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "pass",
+          "4": "pass",
+          "5": "fail",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 5.36,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "JGJ/T 139-2020",
+        "slug": "JGJ_T_139-2020",
+        "file_path": "data/standards/pdfs/JGJ_T 139-2020_玻璃幕墙工程质量检验标准.pdf",
+        "action": "re_extract",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 43,
+        "clauses": 115,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 80,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 67.96,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "JGJ/T 152-2008",
+        "slug": "JGJ_T_152-2008",
+        "file_path": "data/standards/pdfs/JGJ_T 152-2008_混凝土中钢筋检测技术规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 19,
+        "clauses": 52,
+        "tables": 0,
+        "errors": 3,
+        "warnings": 33,
+        "check_status": {
+          "1": "fail",
+          "2": "fail",
+          "3": "warn",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 48.39,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "JGJ/T 152-2019",
+        "slug": "JGJ_T_152-2019",
+        "file_path": "data/standards/pdfs/JGJ_T 152-2019_混凝土中钢筋检测技术标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 66,
+        "clauses": 183,
+        "tables": 0,
+        "errors": 1,
+        "warnings": 114,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "warn",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 120.79,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "JGJ/T 23-2011",
+        "slug": "JGJ_T_23-2011",
+        "file_path": "data/standards/pdfs/JGJ_T 23-2011_回弹法检测混凝土抗压强度技术规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 35,
+        "clauses": 74,
+        "tables": 0,
+        "errors": 7,
+        "warnings": 57,
+        "check_status": {
+          "1": "fail",
+          "2": "fail",
+          "3": "warn",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 89.97,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "JGJ/T 324-2014",
+        "slug": "JGJ_T_324-2014",
+        "file_path": "data/standards/pdfs/JGJ_T 324-2014_建筑幕墙工程检测方法标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 96,
+        "clauses": 225,
+        "tables": 0,
+        "errors": 5,
+        "warnings": 31,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "warn",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 6.84,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "JGJ/T 372-2016",
+        "slug": "JGJ_T_372-2016",
+        "file_path": "data/standards/pdfs/JGJ_T 372-2016_喷射混凝土应用技术规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 98,
+        "clauses": 264,
+        "tables": 23,
+        "errors": 0,
+        "warnings": 46,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "warn",
+          "5": "warn",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 31.56,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "JGJ/T 384-2016",
+        "slug": "JGJ_T_384-2016",
+        "file_path": "data/standards/pdfs/JGJ_T 384-2016_钻芯法检测混凝土强度技术规程.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 44,
+        "clauses": 101,
+        "tables": 0,
+        "errors": 1,
+        "warnings": 50,
+        "check_status": {
+          "1": "pass",
+          "2": "fail",
+          "3": "warn",
+          "4": "warn",
+          "5": "pass",
+          "6": "pass",
+          "7": "warn"
+        },
+        "seconds": 2.16,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "京建发〔2010〕272号",
+        "slug": "京建发_2010_272号",
+        "file_path": "data/standards/pdfs/京建发〔2010〕272号_北京市住宅专项维修资金使用审核标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "policy_notice",
+        "page_count": 6,
+        "clauses": 31,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 0,
+        "check_status": {
+          "1": "pass",
+          "2": "pass",
+          "3": "pass",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 0.03,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "京建发〔2011〕316号",
+        "slug": "京建发_2011_316号",
+        "file_path": "data/standards/pdfs/京建发〔2011〕316号_北京市房屋建筑安全评估技术导则.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 14,
+        "clauses": 133,
+        "tables": 1,
+        "errors": 0,
+        "warnings": 1,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "pass",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 0.55,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "京房地修字〔1999〕第930号",
+        "slug": "京房地修字_1999_第930号",
+        "file_path": "data/standards/pdfs/京房地修字〔1999〕第930号_北京市城镇住宅楼房大、中修定案标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "policy_notice",
+        "page_count": 5,
+        "clauses": 25,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 0,
+        "check_status": {
+          "1": "pass",
+          "2": "pass",
+          "3": "pass",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 0.02,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "北京市人民政府令第229号",
+        "slug": "北京市人民政府令第229号",
+        "file_path": "data/standards/pdfs/北京市人民政府令第229号_北京市房屋建筑使用安全管理办法.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "policy_notice",
+        "page_count": 6,
+        "clauses": 36,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 0,
+        "check_status": {
+          "1": "pass",
+          "2": "pass",
+          "3": "pass",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 0.03,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "北京市建设工程质量条例",
+        "slug": "北京市建设工程质量条例",
+        "file_path": "data/standards/pdfs/北京市建设工程质量条例.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "policy_notice",
+        "page_count": 15,
+        "clauses": 106,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 0,
+        "check_status": {
+          "1": "pass",
+          "2": "pass",
+          "3": "pass",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 0.07,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "城住字〔84〕第678号",
+        "slug": "城住字_84_第678号",
+        "file_path": "data/standards/pdfs/城住字〔84〕第678号_房屋完损等级评定标准.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "engineering_standard",
+        "page_count": 9,
+        "clauses": 79,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 2,
+        "check_status": {
+          "1": "pass",
+          "2": "warn",
+          "3": "warn",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 0.04,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "建村函〔2019〕200号",
+        "slug": "建村函_2019_200号",
+        "file_path": "data/standards/pdfs/建村函〔2019〕200号_农村住房安全性鉴定技术导则.pdf",
+        "action": "re_extract",
+        "status": "ok",
+        "doc_type": "unnumbered_guideline",
+        "page_count": 5,
+        "clauses": 11,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 0,
+        "check_status": {
+          "1": "pass",
+          "2": "pass",
+          "3": "pass",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 0.1,
+        "error": null,
+        "traceback": null
+      },
+      {
+        "edition_id": "建设部令第110号",
+        "slug": "建设部令第110号",
+        "file_path": "data/standards/pdfs/建设部令第110号_住宅室内装饰装修管理办法.pdf",
+        "action": "reuse_and_audit",
+        "status": "ok",
+        "doc_type": "policy_notice",
+        "page_count": 9,
+        "clauses": 48,
+        "tables": 0,
+        "errors": 0,
+        "warnings": 0,
+        "check_status": {
+          "1": "pass",
+          "2": "pass",
+          "3": "pass",
+          "4": "pass",
+          "5": "pass",
+          "6": "pass",
+          "7": "pass"
+        },
+        "seconds": 0.04,
+        "error": null,
+        "traceback": null
+      }
+    ]
+  },
+  "generated_at": "2026-12-03T12:11:20+0800",
+  "planned": 87,
+  "ok": 87,
+  "failed": [],
+  "skipped": 0,
+  "clause_total": 25518,
+  "part_counts": {
+    "正文": 15902,
+    "附录": 2559,
+    "条文说明": 7040,
+    "局部修订": 17
+  },
+  "table_total": 1578,
+  "page_coverage_complete": [
+    "CECS 148-2003",
+    "CECS 161-2004",
+    "CECS 252-2019",
+    "CECS 641-2019",
+    "DB11/509-2017",
+    "DB11/637-2015",
+    "DB11/T 1004-2023",
+    "DB11/T 1087-2014",
+    "DB11/T 1100-2014",
+    "DB11/T 1190.1-2015",
+    "DB11/T 1446-2017",
+    "DB11/T 1689-2019",
+    "DB11/T 1812-2020",
+    "DB11/T 214-2016",
+    "DB11/T 2294-2024",
+    "DB11/T 243-2014",
+    "DB11/T 365-2016",
+    "DB11/T 509-2025",
+    "DB11/T 512-2024",
+    "DB11/T 637-2009",
+    "DB11/T 637-2024",
+    "DB11/T 689-2009",
+    "DB11/T 849-2021",
+    "DB11/T 882-2012",
+    "DB11/T 882-2023",
+    "GB 50003-2011",
+    "GB 50009-2012",
+    "GB 50010-2010",
+    "GB 50011-2001",
+    "GB 50011-2010",
+    "GB 50017-2017",
+    "GB 50023-2009",
+    "GB 50096-2011",
+    "GB 50108-2008",
+    "GB 50144-2019",
+    "GB 50165-1992",
+    "GB 50203-2011",
+    "GB 50204-2002",
+    "GB 50204-2015",
+    "GB 50205-2001",
+    "GB 50205-2020",
+    "GB 50207-2012",
+    "GB 50210-2018",
+    "GB 50292-2015",
+    "GB 50300-2013",
+    "GB 50345-2012",
+    "GB 50550-2010",
+    "GB 50924-2014",
+    "GB 55001-2021",
+    "GB 55021-2021",
+    "GB 55022-2021",
+    "GB/T 20621-2006",
+    "GB/T 21086-2007",
+    "GB/T 21431-2023",
+    "GB/T 50152-2012",
+    "GB/T 50315-2011",
+    "GB/T 50344-2004",
+    "GB/T 50344-2019",
+    "GB/T 50621-2010",
+    "GB/T 50784-2013",
+    "GB/T 709-2019",
+    "JGJ 102-2003",
+    "JGJ 125-2016",
+    "JGJ 125-99",
+    "JGJ 133-2001",
+    "JGJ 145-2013",
+    "JGJ 18-2012",
+    "JGJ 3-2002",
+    "JGJ 3-2010",
+    "JGJ 8-2016",
+    "JGJ/T 110-2017",
+    "JGJ/T 139-2001",
+    "JGJ/T 139-2020",
+    "JGJ/T 152-2008",
+    "JGJ/T 152-2019",
+    "JGJ/T 23-2011",
+    "JGJ/T 324-2014",
+    "JGJ/T 372-2016",
+    "JGJ/T 384-2016",
+    "京建发〔2010〕272号",
+    "京建发〔2011〕316号",
+    "京房地修字〔1999〕第930号",
+    "北京市人民政府令第229号",
+    "北京市建设工程质量条例",
+    "城住字〔84〕第678号",
+    "建村函〔2019〕200号",
+    "建设部令第110号"
+  ],
+  "l2": [
+    "CECS 148-2003",
+    "CECS 252-2019",
+    "CECS 641-2019",
+    "DB11/509-2017",
+    "DB11/637-2015",
+    "DB11/T 1004-2023",
+    "DB11/T 1087-2014",
+    "DB11/T 1100-2014",
+    "DB11/T 1190.1-2015",
+    "DB11/T 1446-2017",
+    "DB11/T 1689-2019",
+    "DB11/T 1812-2020",
+    "DB11/T 214-2016",
+    "DB11/T 2294-2024",
+    "DB11/T 243-2014",
+    "DB11/T 365-2016",
+    "DB11/T 509-2025",
+    "DB11/T 512-2024",
+    "DB11/T 637-2009",
+    "DB11/T 637-2024",
+    "DB11/T 689-2009",
+    "DB11/T 849-2021",
+    "DB11/T 882-2012",
+    "DB11/T 882-2023",
+    "GB 50003-2011",
+    "GB 50009-2012",
+    "GB 50010-2010",
+    "GB 50011-2001",
+    "GB 50011-2010",
+    "GB 50017-2017",
+    "GB 50023-2009",
+    "GB 50096-2011",
+    "GB 50108-2008",
+    "GB 50144-2019",
+    "GB 50203-2011",
+    "GB 50204-2002",
+    "GB 50204-2015",
+    "GB 50205-2001",
+    "GB 50205-2020",
+    "GB 50207-2012",
+    "GB 50210-2018",
+    "GB 50292-2015",
+    "GB 50300-2013",
+    "GB 50345-2012",
+    "GB 50550-2010",
+    "GB 50924-2014",
+    "GB 55001-2021",
+    "GB 55021-2021",
+    "GB 55022-2021",
+    "GB/T 21086-2007",
+    "GB/T 50152-2012",
+    "GB/T 50315-2011",
+    "GB/T 50344-2004",
+    "GB/T 50344-2019",
+    "GB/T 50621-2010",
+    "GB/T 50784-2013",
+    "GB/T 709-2019",
+    "JGJ 102-2003",
+    "JGJ 125-2016",
+    "JGJ 133-2001",
+    "JGJ 145-2013",
+    "JGJ 18-2012",
+    "JGJ 3-2002",
+    "JGJ 3-2010",
+    "JGJ 8-2016",
+    "JGJ/T 110-2017",
+    "JGJ/T 139-2001",
+    "JGJ/T 139-2020",
+    "JGJ/T 152-2008",
+    "JGJ/T 152-2019",
+    "JGJ/T 23-2011",
+    "JGJ/T 324-2014",
+    "JGJ/T 372-2016",
+    "JGJ/T 384-2016",
+    "京建发〔2010〕272号",
+    "京建发〔2011〕316号",
+    "京房地修字〔1999〕第930号",
+    "北京市人民政府令第229号",
+    "北京市建设工程质量条例",
+    "城住字〔84〕第678号",
+    "建村函〔2019〕200号",
+    "建设部令第110号"
+  ],
+  "l3": [
+    "DB11/T 1100-2014",
+    "京建发〔2010〕272号",
+    "京房地修字〔1999〕第930号",
+    "北京市人民政府令第229号",
+    "北京市建设工程质量条例",
+    "建村函〔2019〕200号",
+    "建设部令第110号"
+  ],
+  "l3_candidates": [
+    "CECS 252-2019",
+    "DB11/637-2015",
+    "DB11/T 1004-2023",
+    "DB11/T 1087-2014",
+    "DB11/T 1689-2019",
+    "DB11/T 1812-2020",
+    "DB11/T 2294-2024",
+    "DB11/T 243-2014",
+    "DB11/T 365-2016",
+    "DB11/T 509-2025",
+    "DB11/T 512-2024",
+    "DB11/T 637-2009",
+    "DB11/T 637-2024",
+    "DB11/T 689-2009",
+    "DB11/T 849-2021",
+    "DB11/T 882-2012",
+    "DB11/T 882-2023",
+    "GB 50096-2011",
+    "GB 50108-2008",
+    "GB 50203-2011",
+    "GB 50204-2002",
+    "GB 50205-2001",
+    "GB 50205-2020",
+    "GB 50210-2018",
+    "GB 50292-2015",
+    "GB 50924-2014",
+    "GB 55021-2021",
+    "GB 55022-2021",
+    "GB/T 21086-2007",
+    "GB/T 50344-2004",
+    "GB/T 709-2019",
+    "JGJ 102-2003",
+    "JGJ 125-2016",
+    "JGJ 133-2001",
+    "JGJ 18-2012",
+    "JGJ 3-2002",
+    "JGJ 8-2016",
+    "JGJ/T 110-2017",
+    "JGJ/T 139-2020",
+    "JGJ/T 372-2016",
+    "京建发〔2011〕316号",
+    "城住字〔84〕第678号"
+  ],
+  "files_with_errors": [
+    {
+      "edition_id": "CECS 148-2003",
+      "error_count": 3,
+      "types": {
+        "toc_body_mismatch": 3
+      },
+      "checks": {
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "CECS 161-2004",
+      "error_count": 1,
+      "types": {
+        "structure_error": 1
+      },
+      "checks": {
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "CECS 641-2019",
+      "error_count": 3,
+      "types": {
+        "page_unreadable": 2,
+        "toc_body_mismatch": 1
+      },
+      "checks": {
+        "1": "fail",
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "DB11/509-2017",
+      "error_count": 1,
+      "types": {
+        "toc_body_mismatch": 1
+      },
+      "checks": {
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "DB11/T 1190.1-2015",
+      "error_count": 2,
+      "types": {
+        "table_duplicate": 2
+      },
+      "checks": {
+        "5": "fail"
+      }
+    },
+    {
+      "edition_id": "DB11/T 1446-2017",
+      "error_count": 3,
+      "types": {
+        "toc_body_mismatch": 3
+      },
+      "checks": {
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "DB11/T 214-2016",
+      "error_count": 2,
+      "types": {
+        "table_duplicate": 2
+      },
+      "checks": {
+        "5": "fail"
+      }
+    },
+    {
+      "edition_id": "GB 50003-2011",
+      "error_count": 1,
+      "types": {
+        "swallowed_clause": 1
+      },
+      "checks": {
+        "4": "fail"
+      }
+    },
+    {
+      "edition_id": "GB 50009-2012",
+      "error_count": 3,
+      "types": {
+        "swallowed_clause": 2,
+        "table_incomplete": 1
+      },
+      "checks": {
+        "4": "fail",
+        "5": "fail"
+      }
+    },
+    {
+      "edition_id": "GB 50010-2010",
+      "error_count": 5,
+      "types": {
+        "toc_body_mismatch": 5
+      },
+      "checks": {
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "GB 50011-2001",
+      "error_count": 98,
+      "types": {
+        "partial_revision_unresolved": 1,
+        "toc_body_mismatch": 97
+      },
+      "checks": {
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "GB 50011-2010",
+      "error_count": 1,
+      "types": {
+        "table_duplicate": 1
+      },
+      "checks": {
+        "5": "fail"
+      }
+    },
+    {
+      "edition_id": "GB 50017-2017",
+      "error_count": 2,
+      "types": {
+        "swallowed_clause": 1,
+        "table_duplicate": 1
+      },
+      "checks": {
+        "4": "fail",
+        "5": "fail"
+      }
+    },
+    {
+      "edition_id": "GB 50023-2009",
+      "error_count": 4,
+      "types": {
+        "page_unreadable": 4
+      },
+      "checks": {
+        "1": "fail"
+      }
+    },
+    {
+      "edition_id": "GB 50144-2019",
+      "error_count": 1,
+      "types": {
+        "toc_body_mismatch": 1
+      },
+      "checks": {
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "GB 50165-1992",
+      "error_count": 1,
+      "types": {
+        "structure_error": 1
+      },
+      "checks": {
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "GB 50204-2015",
+      "error_count": 16,
+      "types": {
+        "toc_body_mismatch": 16
+      },
+      "checks": {
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "GB 50207-2012",
+      "error_count": 4,
+      "types": {
+        "swallowed_clause": 2,
+        "toc_body_mismatch": 2
+      },
+      "checks": {
+        "2": "fail",
+        "4": "fail"
+      }
+    },
+    {
+      "edition_id": "GB 50300-2013",
+      "error_count": 1,
+      "types": {
+        "swallowed_clause": 1
+      },
+      "checks": {
+        "4": "fail"
+      }
+    },
+    {
+      "edition_id": "GB 50345-2012",
+      "error_count": 2,
+      "types": {
+        "swallowed_clause": 2
+      },
+      "checks": {
+        "4": "fail"
+      }
+    },
+    {
+      "edition_id": "GB 50550-2010",
+      "error_count": 94,
+      "types": {
+        "swallowed_clause": 7,
+        "toc_body_mismatch": 87
+      },
+      "checks": {
+        "2": "fail",
+        "4": "fail"
+      }
+    },
+    {
+      "edition_id": "GB 55001-2021",
+      "error_count": 2,
+      "types": {
+        "swallowed_clause": 1,
+        "toc_body_mismatch": 1
+      },
+      "checks": {
+        "2": "fail",
+        "4": "fail"
+      }
+    },
+    {
+      "edition_id": "GB/T 20621-2006",
+      "error_count": 1,
+      "types": {
+        "structure_error": 1
+      },
+      "checks": {
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "GB/T 21431-2023",
+      "error_count": 1,
+      "types": {
+        "structure_error": 1
+      },
+      "checks": {
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "GB/T 50152-2012",
+      "error_count": 1,
+      "types": {
+        "toc_body_mismatch": 1
+      },
+      "checks": {
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "GB/T 50315-2011",
+      "error_count": 17,
+      "types": {
+        "swallowed_clause": 16,
+        "toc_body_mismatch": 1
+      },
+      "checks": {
+        "2": "fail",
+        "4": "fail"
+      }
+    },
+    {
+      "edition_id": "GB/T 50344-2019",
+      "error_count": 3,
+      "types": {
+        "page_unreadable": 2,
+        "toc_body_mismatch": 1
+      },
+      "checks": {
+        "1": "fail",
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "GB/T 50621-2010",
+      "error_count": 9,
+      "types": {
+        "table_duplicate": 1,
+        "table_incomplete": 8
+      },
+      "checks": {
+        "5": "fail"
+      }
+    },
+    {
+      "edition_id": "GB/T 50784-2013",
+      "error_count": 1,
+      "types": {
+        "toc_body_mismatch": 1
+      },
+      "checks": {
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "JGJ 125-99",
+      "error_count": 1,
+      "types": {
+        "structure_error": 1
+      },
+      "checks": {
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "JGJ 145-2013",
+      "error_count": 4,
+      "types": {
+        "swallowed_clause": 4
+      },
+      "checks": {
+        "4": "fail"
+      }
+    },
+    {
+      "edition_id": "JGJ 3-2002",
+      "error_count": 1,
+      "types": {
+        "partial_revision_unresolved": 1
+      },
+      "checks": {}
+    },
+    {
+      "edition_id": "JGJ 3-2010",
+      "error_count": 13,
+      "types": {
+        "swallowed_clause": 7,
+        "toc_body_mismatch": 6
+      },
+      "checks": {
+        "2": "fail",
+        "4": "fail"
+      }
+    },
+    {
+      "edition_id": "JGJ/T 139-2001",
+      "error_count": 2,
+      "types": {
+        "table_incomplete": 2
+      },
+      "checks": {
+        "5": "fail"
+      }
+    },
+    {
+      "edition_id": "JGJ/T 152-2008",
+      "error_count": 3,
+      "types": {
+        "page_unreadable": 2,
+        "toc_body_mismatch": 1
+      },
+      "checks": {
+        "1": "fail",
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "JGJ/T 152-2019",
+      "error_count": 1,
+      "types": {
+        "toc_body_mismatch": 1
+      },
+      "checks": {
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "JGJ/T 23-2011",
+      "error_count": 7,
+      "types": {
+        "page_unreadable": 6,
+        "toc_body_mismatch": 1
+      },
+      "checks": {
+        "1": "fail",
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "JGJ/T 324-2014",
+      "error_count": 5,
+      "types": {
+        "toc_body_mismatch": 5
+      },
+      "checks": {
+        "2": "fail"
+      }
+    },
+    {
+      "edition_id": "JGJ/T 384-2016",
+      "error_count": 1,
+      "types": {
+        "toc_body_mismatch": 1
+      },
+      "checks": {
+        "2": "fail"
+      }
+    }
+  ],
+  "anomaly_top": [
+    [
+      "ocr_suspect",
+      2511
+    ],
+    [
+      "clause_number_normalized",
+      1336
+    ],
+    [
+      "clause_number_gap",
+      1185
+    ],
+    [
+      "swallowed_clause",
+      1145
+    ],
+    [
+      "table_caption_missing",
+      979
+    ],
+    [
+      "toc_body_mismatch",
+      977
+    ],
+    [
+      "dirty_text_layer",
+      616
+    ],
+    [
+      "clause_repeat_merged",
+      372
+    ],
+    [
+      "toc_title_mismatch",
+      364
+    ],
+    [
+      "table_incomplete",
+      213
+    ]
+  ],
+  "dirty_text_layer_top": [
+    [
+      "GB 50017-2017",
+      72
+    ],
+    [
+      "GB 50205-2020",
+      64
+    ],
+    [
+      "GB 50550-2010",
+      45
+    ],
+    [
+      "GB 50009-2012",
+      29
+    ],
+    [
+      "GB/T 50315-2011",
+      29
+    ],
+    [
+      "JGJ 3-2010",
+      29
+    ],
+    [
+      "JGJ 8-2016",
+      29
+    ],
+    [
+      "GB 50003-2011",
+      27
+    ],
+    [
+      "GB 50345-2012",
+      26
+    ],
+    [
+      "JGJ 145-2013",
+      24
+    ],
+    [
+      "DB11/T 2294-2024",
+      19
+    ],
+    [
+      "GB 50207-2012",
+      17
+    ],
+    [
+      "GB/T 50784-2013",
+      16
+    ],
+    [
+      "GB 55021-2021",
+      15
+    ],
+    [
+      "GB 50204-2015",
+      12
+    ]
+  ],
+  "p0": {
+    "京建发〔2010〕272号": {
+      "slug": "京建发_2010_272号",
+      "doc_type": "policy_notice",
+      "page_count": 6,
+      "clauses": 31,
+      "parts": {
+        "正文": 31
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 0,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "pass",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "—",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": true,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "DB11/T 637-2024": {
+      "slug": "DB11_T_637-2024",
+      "doc_type": "engineering_standard",
+      "page_count": 281,
+      "clauses": 584,
+      "parts": {
+        "正文": 227,
+        "附录": 187,
+        "条文说明": 170
+      },
+      "tables": 134,
+      "errors": 0,
+      "warnings": 50,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "warn",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "clause_number_gap×24、table_caption_missing×13、swallowed_clause×4",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "DB11/637-2015": {
+      "slug": "DB11_637-2015",
+      "doc_type": "engineering_standard",
+      "page_count": 128,
+      "clauses": 490,
+      "parts": {
+        "正文": 239,
+        "附录": 251
+      },
+      "tables": 75,
+      "errors": 0,
+      "warnings": 46,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_gap×23、table_caption_missing×13、table_incomplete×4",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 2
+    },
+    "GB 50292-2015": {
+      "slug": "GB_50292-2015",
+      "doc_type": "engineering_standard",
+      "page_count": 212,
+      "clauses": 428,
+      "parts": {
+        "正文": 193,
+        "附录": 80,
+        "条文说明": 155
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 396,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "ocr_suspect×212、clause_number_normalized×63、table_caption_missing×53",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 1
+    },
+    "GB 55021-2021": {
+      "slug": "GB_55021-2021",
+      "doc_type": "engineering_standard",
+      "page_count": 74,
+      "clauses": 225,
+      "parts": {
+        "正文": 110,
+        "附录": 7,
+        "条文说明": 108
+      },
+      "tables": 11,
+      "errors": 0,
+      "warnings": 59,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_normalized×29、dirty_text_layer×15、swallowed_clause×5",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 15
+    }
+  },
+  "p1": {
+    "京房地修字〔1999〕第930号": {
+      "slug": "京房地修字_1999_第930号",
+      "doc_type": "policy_notice",
+      "page_count": 5,
+      "clauses": 25,
+      "parts": {
+        "正文": 25
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 0,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "pass",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "—",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": true,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "DB11/509-2017": {
+      "slug": "DB11_509-2017",
+      "doc_type": "engineering_standard",
+      "page_count": 253,
+      "clauses": 957,
+      "parts": {
+        "正文": 780,
+        "附录": 2,
+        "条文说明": 175
+      },
+      "tables": 30,
+      "errors": 1,
+      "warnings": 151,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "warn",
+        "4": "warn",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_gap×57、ocr_suspect×55、clause_number_normalized×19",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 5
+    },
+    "DB11/T 509-2025": {
+      "slug": "DB11_T_509-2025",
+      "doc_type": "engineering_standard",
+      "page_count": 156,
+      "clauses": 1035,
+      "parts": {
+        "正文": 956,
+        "附录": 2,
+        "条文说明": 77
+      },
+      "tables": 32,
+      "errors": 0,
+      "warnings": 28,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "pass",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_gap×17、dirty_text_layer×8、toc_title_mismatch×2",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 8
+    },
+    "GB 50023-2009": {
+      "slug": "GB_50023-2009",
+      "doc_type": "engineering_standard",
+      "page_count": 218,
+      "clauses": 377,
+      "parts": {
+        "正文": 212,
+        "附录": 32,
+        "条文说明": 133
+      },
+      "tables": 0,
+      "errors": 4,
+      "warnings": 376,
+      "check_status": {
+        "1": "fail",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "ocr_suspect×218、table_caption_missing×72、clause_number_gap×59",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 6
+    },
+    "GB 50011-2010": {
+      "slug": "GB_50011-2010",
+      "doc_type": "engineering_standard",
+      "page_count": 289,
+      "clauses": 979,
+      "parts": {
+        "正文": 469,
+        "附录": 147,
+        "条文说明": 363
+      },
+      "tables": 109,
+      "errors": 1,
+      "warnings": 77,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "fail",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_gap×35、table_caption_missing×18、toc_title_mismatch×10",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 1
+    },
+    "DB11/T 882-2023": {
+      "slug": "DB11_T_882-2023",
+      "doc_type": "engineering_standard",
+      "page_count": 83,
+      "clauses": 308,
+      "parts": {
+        "正文": 202,
+        "条文说明": 106
+      },
+      "tables": 1,
+      "errors": 0,
+      "warnings": 14,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "warn",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_gap×10、dirty_text_layer×4",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 4
+    }
+  },
+  "per_file": {
+    "CECS 148-2003": {
+      "slug": "CECS_148-2003",
+      "doc_type": "engineering_standard",
+      "page_count": 65,
+      "clauses": 111,
+      "parts": {
+        "正文": 38,
+        "附录": 73
+      },
+      "tables": 0,
+      "errors": 3,
+      "warnings": 30,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "warn",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "table_caption_missing×13、clause_number_gap×7、clause_number_normalized×6",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 4
+    },
+    "CECS 161-2004": {
+      "slug": "CECS_161-2004",
+      "doc_type": "engineering_standard",
+      "page_count": 31,
+      "clauses": 0,
+      "parts": {},
+      "tables": 0,
+      "errors": 1,
+      "warnings": 2,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "pass",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "doc_type_low_confidence×1、toc_missing×1",
+      "coverage_complete": true,
+      "l2": false,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 0
+    },
+    "CECS 252-2019": {
+      "slug": "CECS_252-2019",
+      "doc_type": "engineering_standard",
+      "page_count": 130,
+      "clauses": 90,
+      "parts": {
+        "正文": 65,
+        "附录": 25
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 172,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "ocr_suspect×130、table_caption_missing×24、clause_number_normalized×12",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 1
+    },
+    "CECS 641-2019": {
+      "slug": "CECS_641-2019",
+      "doc_type": "engineering_standard",
+      "page_count": 127,
+      "clauses": 273,
+      "parts": {
+        "正文": 183,
+        "附录": 7,
+        "条文说明": 83
+      },
+      "tables": 0,
+      "errors": 3,
+      "warnings": 252,
+      "check_status": {
+        "1": "fail",
+        "2": "fail",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "ocr_suspect×127、clause_number_normalized×74、clause_number_gap×21",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 3
+    },
+    "DB11/509-2017": {
+      "slug": "DB11_509-2017",
+      "doc_type": "engineering_standard",
+      "page_count": 253,
+      "clauses": 957,
+      "parts": {
+        "正文": 780,
+        "附录": 2,
+        "条文说明": 175
+      },
+      "tables": 30,
+      "errors": 1,
+      "warnings": 151,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "warn",
+        "4": "warn",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_gap×57、ocr_suspect×55、clause_number_normalized×19",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 5
+    },
+    "DB11/637-2015": {
+      "slug": "DB11_637-2015",
+      "doc_type": "engineering_standard",
+      "page_count": 128,
+      "clauses": 490,
+      "parts": {
+        "正文": 239,
+        "附录": 251
+      },
+      "tables": 75,
+      "errors": 0,
+      "warnings": 46,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_gap×23、table_caption_missing×13、table_incomplete×4",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 2
+    },
+    "DB11/T 1004-2023": {
+      "slug": "DB11_T_1004-2023",
+      "doc_type": "engineering_standard",
+      "page_count": 140,
+      "clauses": 371,
+      "parts": {
+        "正文": 241,
+        "条文说明": 130
+      },
+      "tables": 75,
+      "errors": 0,
+      "warnings": 65,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "warn",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "table_caption_missing×36、clause_number_gap×14、table_incomplete×12",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "DB11/T 1087-2014": {
+      "slug": "DB11_T_1087-2014",
+      "doc_type": "engineering_standard",
+      "page_count": 150,
+      "clauses": 1008,
+      "parts": {
+        "正文": 974,
+        "条文说明": 34
+      },
+      "tables": 109,
+      "errors": 0,
+      "warnings": 51,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "table_caption_missing×25、table_incomplete×11、clause_number_gap×7",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 1
+    },
+    "DB11/T 1100-2014": {
+      "slug": "DB11_T_1100-2014",
+      "doc_type": "engineering_standard",
+      "page_count": 20,
+      "clauses": 82,
+      "parts": {
+        "正文": 82
+      },
+      "tables": 14,
+      "errors": 0,
+      "warnings": 0,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "pass",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "—",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": true,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "DB11/T 1190.1-2015": {
+      "slug": "DB11_T_1190.1-2015",
+      "doc_type": "engineering_standard",
+      "page_count": 35,
+      "clauses": 132,
+      "parts": {
+        "正文": 70,
+        "附录": 62
+      },
+      "tables": 24,
+      "errors": 2,
+      "warnings": 7,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "pass",
+        "4": "warn",
+        "5": "fail",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "dirty_text_layer×5、ocr_suspect×1、swallowed_clause×1",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 5
+    },
+    "DB11/T 1446-2017": {
+      "slug": "DB11_T_1446-2017",
+      "doc_type": "engineering_standard",
+      "page_count": 61,
+      "clauses": 60,
+      "parts": {
+        "正文": 50,
+        "条文说明": 10
+      },
+      "tables": 0,
+      "errors": 3,
+      "warnings": 8,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "warn",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "dirty_text_layer×7、clause_number_gap×1",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 7
+    },
+    "DB11/T 1689-2019": {
+      "slug": "DB11_T_1689-2019",
+      "doc_type": "engineering_standard",
+      "page_count": 31,
+      "clauses": 181,
+      "parts": {
+        "正文": 170,
+        "附录": 11
+      },
+      "tables": 14,
+      "errors": 0,
+      "warnings": 1,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "pass",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "toc_title_mismatch×1",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "DB11/T 1812-2020": {
+      "slug": "DB11_T_1812-2020",
+      "doc_type": "engineering_standard",
+      "page_count": 40,
+      "clauses": 121,
+      "parts": {
+        "正文": 80,
+        "附录": 13,
+        "条文说明": 28
+      },
+      "tables": 9,
+      "errors": 0,
+      "warnings": 6,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "toc_title_mismatch×3、clause_number_gap×2、dirty_text_layer×1",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 1
+    },
+    "DB11/T 214-2016": {
+      "slug": "DB11_T_214-2016",
+      "doc_type": "engineering_standard",
+      "page_count": 22,
+      "clauses": 115,
+      "parts": {
+        "正文": 115
+      },
+      "tables": 6,
+      "errors": 2,
+      "warnings": 2,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "pass",
+        "4": "warn",
+        "5": "fail",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "dirty_text_layer×1、swallowed_clause×1",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 1
+    },
+    "DB11/T 2294-2024": {
+      "slug": "DB11_T_2294-2024",
+      "doc_type": "engineering_standard",
+      "page_count": 91,
+      "clauses": 286,
+      "parts": {
+        "正文": 108,
+        "附录": 66,
+        "条文说明": 112
+      },
+      "tables": 7,
+      "errors": 0,
+      "warnings": 31,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "warn",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "dirty_text_layer×19、clause_number_gap×12",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 19
+    },
+    "DB11/T 243-2014": {
+      "slug": "DB11_T_243-2014",
+      "doc_type": "engineering_standard",
+      "page_count": 48,
+      "clauses": 265,
+      "parts": {
+        "正文": 265
+      },
+      "tables": 39,
+      "errors": 0,
+      "warnings": 22,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "pass",
+        "4": "pass",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "table_caption_missing×15、table_incomplete×6、dirty_text_layer×1",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 1
+    },
+    "DB11/T 365-2016": {
+      "slug": "DB11_T_365-2016",
+      "doc_type": "engineering_standard",
+      "page_count": 28,
+      "clauses": 77,
+      "parts": {
+        "正文": 46,
+        "附录": 9,
+        "条文说明": 22
+      },
+      "tables": 5,
+      "errors": 0,
+      "warnings": 6,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "warn",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "clause_number_gap×6",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "DB11/T 509-2025": {
+      "slug": "DB11_T_509-2025",
+      "doc_type": "engineering_standard",
+      "page_count": 156,
+      "clauses": 1035,
+      "parts": {
+        "正文": 956,
+        "附录": 2,
+        "条文说明": 77
+      },
+      "tables": 32,
+      "errors": 0,
+      "warnings": 28,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "pass",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_gap×17、dirty_text_layer×8、toc_title_mismatch×2",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 8
+    },
+    "DB11/T 512-2024": {
+      "slug": "DB11_T_512-2024",
+      "doc_type": "engineering_standard",
+      "page_count": 100,
+      "clauses": 499,
+      "parts": {
+        "正文": 375,
+        "附录": 39,
+        "条文说明": 85
+      },
+      "tables": 51,
+      "errors": 0,
+      "warnings": 23,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "warn",
+        "4": "warn",
+        "5": "warn",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "clause_number_gap×16、table_caption_missing×4、table_incomplete×2",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "DB11/T 637-2009": {
+      "slug": "DB11_T_637-2009",
+      "doc_type": "engineering_standard",
+      "page_count": 79,
+      "clauses": 159,
+      "parts": {
+        "正文": 97,
+        "附录": 15,
+        "条文说明": 47
+      },
+      "tables": 16,
+      "errors": 0,
+      "warnings": 20,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "clause_number_normalized×9、ocr_suspect×8、clause_number_gap×2",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "DB11/T 637-2024": {
+      "slug": "DB11_T_637-2024",
+      "doc_type": "engineering_standard",
+      "page_count": 281,
+      "clauses": 584,
+      "parts": {
+        "正文": 227,
+        "附录": 187,
+        "条文说明": 170
+      },
+      "tables": 134,
+      "errors": 0,
+      "warnings": 50,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "warn",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "clause_number_gap×24、table_caption_missing×13、swallowed_clause×4",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "DB11/T 689-2009": {
+      "slug": "DB11_T_689-2009",
+      "doc_type": "engineering_standard",
+      "page_count": 198,
+      "clauses": 301,
+      "parts": {
+        "正文": 301
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 100,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "table_caption_missing×55、toc_title_mismatch×42、clause_number_gap×2",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 1
+    },
+    "DB11/T 849-2021": {
+      "slug": "DB11_T_849-2021",
+      "doc_type": "engineering_standard",
+      "page_count": 100,
+      "clauses": 249,
+      "parts": {
+        "正文": 138,
+        "附录": 10,
+        "条文说明": 101
+      },
+      "tables": 5,
+      "errors": 0,
+      "warnings": 14,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "warn",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "clause_number_gap×14",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "DB11/T 882-2012": {
+      "slug": "DB11_T_882-2012",
+      "doc_type": "engineering_standard",
+      "page_count": 104,
+      "clauses": 162,
+      "parts": {
+        "正文": 162
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 16,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "pass",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "ocr_suspect×8、dirty_text_layer×7、toc_missing×1",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 7
+    },
+    "DB11/T 882-2023": {
+      "slug": "DB11_T_882-2023",
+      "doc_type": "engineering_standard",
+      "page_count": 83,
+      "clauses": 308,
+      "parts": {
+        "正文": 202,
+        "条文说明": 106
+      },
+      "tables": 1,
+      "errors": 0,
+      "warnings": 14,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "warn",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_gap×10、dirty_text_layer×4",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 4
+    },
+    "GB 50003-2011": {
+      "slug": "GB_50003-2011",
+      "doc_type": "engineering_standard",
+      "page_count": 203,
+      "clauses": 366,
+      "parts": {
+        "正文": 241,
+        "附录": 3,
+        "条文说明": 122
+      },
+      "tables": 47,
+      "errors": 1,
+      "warnings": 117,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "fail",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "dirty_text_layer×27、clause_number_gap×22、clause_number_normalized×18",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 27
+    },
+    "GB 50009-2012": {
+      "slug": "GB_50009-2012",
+      "doc_type": "engineering_standard",
+      "page_count": 261,
+      "clauses": 246,
+      "parts": {
+        "正文": 134,
+        "附录": 39,
+        "条文说明": 73
+      },
+      "tables": 49,
+      "errors": 3,
+      "warnings": 160,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "fail",
+        "5": "fail",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "table_caption_missing×63、dirty_text_layer×29、table_incomplete×27",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 29
+    },
+    "GB 50010-2010": {
+      "slug": "GB_50010-2010",
+      "doc_type": "partial_revision",
+      "page_count": 442,
+      "clauses": 15,
+      "parts": {
+        "局部修订": 15
+      },
+      "tables": 0,
+      "errors": 5,
+      "warnings": 694,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "pass",
+        "4": "warn",
+        "5": "pass",
+        "6": "warn",
+        "7": "warn"
+      },
+      "warn_types": "ocr_suspect×442、swallowed_clause×247、clause_number_normalized×3",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 1
+    },
+    "GB 50011-2001": {
+      "slug": "GB_50011-2001",
+      "doc_type": "partial_revision",
+      "page_count": 171,
+      "clauses": 1,
+      "parts": {
+        "局部修订": 1
+      },
+      "tables": 0,
+      "errors": 98,
+      "warnings": 446,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "pass",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "swallowed_clause×446",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 0
+    },
+    "GB 50011-2010": {
+      "slug": "GB_50011-2010",
+      "doc_type": "engineering_standard",
+      "page_count": 289,
+      "clauses": 979,
+      "parts": {
+        "正文": 469,
+        "附录": 147,
+        "条文说明": 363
+      },
+      "tables": 109,
+      "errors": 1,
+      "warnings": 77,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "fail",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_gap×35、table_caption_missing×18、toc_title_mismatch×10",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 1
+    },
+    "GB 50017-2017": {
+      "slug": "GB_50017-2017",
+      "doc_type": "engineering_standard",
+      "page_count": 534,
+      "clauses": 860,
+      "parts": {
+        "正文": 460,
+        "附录": 50,
+        "条文说明": 350
+      },
+      "tables": 95,
+      "errors": 2,
+      "warnings": 219,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "fail",
+        "5": "fail",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "dirty_text_layer×72、swallowed_clause×46、clause_number_gap×30",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 72
+    },
+    "GB 50023-2009": {
+      "slug": "GB_50023-2009",
+      "doc_type": "engineering_standard",
+      "page_count": 218,
+      "clauses": 377,
+      "parts": {
+        "正文": 212,
+        "附录": 32,
+        "条文说明": 133
+      },
+      "tables": 0,
+      "errors": 4,
+      "warnings": 376,
+      "check_status": {
+        "1": "fail",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "ocr_suspect×218、table_caption_missing×72、clause_number_gap×59",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 6
+    },
+    "GB 50096-2011": {
+      "slug": "GB_50096-2011",
+      "doc_type": "engineering_standard",
+      "page_count": 50,
+      "clauses": 218,
+      "parts": {
+        "正文": 218
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 2,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "pass",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "dirty_text_layer×1、toc_missing×1",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 1
+    },
+    "GB 50108-2008": {
+      "slug": "GB_50108-2008",
+      "doc_type": "engineering_standard",
+      "page_count": 175,
+      "clauses": 529,
+      "parts": {
+        "正文": 328,
+        "附录": 5,
+        "条文说明": 196
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 315,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "ocr_suspect×175、clause_number_gap×59、clause_number_normalized×41",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 8
+    },
+    "GB 50144-2019": {
+      "slug": "GB_50144-2019",
+      "doc_type": "engineering_standard",
+      "page_count": 88,
+      "clauses": 229,
+      "parts": {
+        "正文": 196,
+        "附录": 33
+      },
+      "tables": 0,
+      "errors": 1,
+      "warnings": 202,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "ocr_suspect×87、table_caption_missing×73、clause_number_gap×23",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 0
+    },
+    "GB 50165-1992": {
+      "slug": "GB_50165-1992",
+      "doc_type": "policy_notice",
+      "page_count": 90,
+      "clauses": 0,
+      "parts": {},
+      "tables": 0,
+      "errors": 1,
+      "warnings": 5,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "pass",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "ocr_suspect×5",
+      "coverage_complete": true,
+      "l2": false,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 0
+    },
+    "GB 50203-2011": {
+      "slug": "GB_50203-2011",
+      "doc_type": "engineering_standard",
+      "page_count": 92,
+      "clauses": 266,
+      "parts": {
+        "正文": 152,
+        "附录": 6,
+        "条文说明": 108
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 177,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "ocr_suspect×92、clause_number_normalized×27、table_caption_missing×24",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 10
+    },
+    "GB 50204-2002": {
+      "slug": "GB_50204-2002",
+      "doc_type": "engineering_standard",
+      "page_count": 58,
+      "clauses": 173,
+      "parts": {
+        "正文": 145,
+        "附录": 28
+      },
+      "tables": 20,
+      "errors": 0,
+      "warnings": 2,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "pass",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "swallowed_clause×1、toc_title_mismatch×1",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "GB 50204-2015": {
+      "slug": "GB_50204-2015",
+      "doc_type": "engineering_standard",
+      "page_count": 140,
+      "clauses": 310,
+      "parts": {
+        "正文": 146,
+        "附录": 21,
+        "条文说明": 143
+      },
+      "tables": 0,
+      "errors": 16,
+      "warnings": 79,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_normalized×24、table_caption_missing×20、dirty_text_layer×12",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 12
+    },
+    "GB 50205-2001": {
+      "slug": "GB_50205-2001",
+      "doc_type": "engineering_standard",
+      "page_count": 132,
+      "clauses": 501,
+      "parts": {
+        "正文": 230,
+        "附录": 180,
+        "条文说明": 91
+      },
+      "tables": 70,
+      "errors": 0,
+      "warnings": 52,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_gap×29、clause_number_out_of_order×7、swallowed_clause×6",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 1
+    },
+    "GB 50205-2020": {
+      "slug": "GB_50205-2020",
+      "doc_type": "engineering_standard",
+      "page_count": 208,
+      "clauses": 521,
+      "parts": {
+        "正文": 334,
+        "附录": 66,
+        "条文说明": 121
+      },
+      "tables": 84,
+      "errors": 0,
+      "warnings": 226,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "dirty_text_layer×64、clause_number_normalized×49、clause_number_gap×33",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 64
+    },
+    "GB 50207-2012": {
+      "slug": "GB_50207-2012",
+      "doc_type": "engineering_standard",
+      "page_count": 130,
+      "clauses": 639,
+      "parts": {
+        "正文": 331,
+        "附录": 1,
+        "条文说明": 307
+      },
+      "tables": 15,
+      "errors": 4,
+      "warnings": 164,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "warn",
+        "4": "fail",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_normalized×111、toc_title_mismatch×20、dirty_text_layer×17",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 17
+    },
+    "GB 50210-2018": {
+      "slug": "GB_50210-2018",
+      "doc_type": "engineering_standard",
+      "page_count": 136,
+      "clauses": 573,
+      "parts": {
+        "正文": 465,
+        "条文说明": 108
+      },
+      "tables": 41,
+      "errors": 0,
+      "warnings": 95,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_gap×37、clause_number_normalized×24、toc_title_mismatch×18",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 6
+    },
+    "GB 50292-2015": {
+      "slug": "GB_50292-2015",
+      "doc_type": "engineering_standard",
+      "page_count": 212,
+      "clauses": 428,
+      "parts": {
+        "正文": 193,
+        "附录": 80,
+        "条文说明": 155
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 396,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "ocr_suspect×212、clause_number_normalized×63、table_caption_missing×53",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 1
+    },
+    "GB 50300-2013": {
+      "slug": "GB_50300-2013",
+      "doc_type": "engineering_standard",
+      "page_count": 63,
+      "clauses": 88,
+      "parts": {
+        "正文": 51,
+        "附录": 2,
+        "条文说明": 35
+      },
+      "tables": 11,
+      "errors": 1,
+      "warnings": 76,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "fail",
+        "5": "warn",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "clause_number_normalized×52、table_caption_missing×12、table_incomplete×9",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 0
+    },
+    "GB 50345-2012": {
+      "slug": "GB_50345-2012",
+      "doc_type": "engineering_standard",
+      "page_count": 176,
+      "clauses": 557,
+      "parts": {
+        "正文": 286,
+        "附录": 19,
+        "条文说明": 252
+      },
+      "tables": 44,
+      "errors": 2,
+      "warnings": 113,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "fail",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_normalized×42、dirty_text_layer×26、table_caption_missing×19",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 26
+    },
+    "GB 50550-2010": {
+      "slug": "GB_50550-2010",
+      "doc_type": "engineering_standard",
+      "page_count": 320,
+      "clauses": 917,
+      "parts": {
+        "正文": 73,
+        "附录": 557,
+        "条文说明": 287
+      },
+      "tables": 20,
+      "errors": 94,
+      "warnings": 338,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "warn",
+        "4": "fail",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_normalized×160、clause_number_gap×63、dirty_text_layer×45",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 45
+    },
+    "GB 50924-2014": {
+      "slug": "GB_50924-2014",
+      "doc_type": "engineering_standard",
+      "page_count": 101,
+      "clauses": 461,
+      "parts": {
+        "正文": 303,
+        "附录": 13,
+        "条文说明": 145
+      },
+      "tables": 6,
+      "errors": 0,
+      "warnings": 115,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_normalized×65、clause_number_gap×33、swallowed_clause×5",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 4
+    },
+    "GB 55001-2021": {
+      "slug": "GB_55001-2021",
+      "doc_type": "engineering_standard",
+      "page_count": 73,
+      "clauses": 215,
+      "parts": {
+        "正文": 121,
+        "条文说明": 94
+      },
+      "tables": 0,
+      "errors": 2,
+      "warnings": 71,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "warn",
+        "4": "fail",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_normalized×33、table_caption_missing×16、clause_number_gap×8",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 4
+    },
+    "GB 55021-2021": {
+      "slug": "GB_55021-2021",
+      "doc_type": "engineering_standard",
+      "page_count": 74,
+      "clauses": 225,
+      "parts": {
+        "正文": 110,
+        "附录": 7,
+        "条文说明": 108
+      },
+      "tables": 11,
+      "errors": 0,
+      "warnings": 59,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_normalized×29、dirty_text_layer×15、swallowed_clause×5",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 15
+    },
+    "GB 55022-2021": {
+      "slug": "GB_55022-2021",
+      "doc_type": "engineering_standard",
+      "page_count": 53,
+      "clauses": 186,
+      "parts": {
+        "正文": 98,
+        "条文说明": 88
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 18,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "clause_number_normalized×12、swallowed_clause×4、clause_number_gap×2",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "GB/T 20621-2006": {
+      "slug": "GB_T_20621-2006",
+      "doc_type": "engineering_standard",
+      "page_count": 12,
+      "clauses": 0,
+      "parts": {},
+      "tables": 0,
+      "errors": 1,
+      "warnings": 2,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "pass",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "doc_type_low_confidence×1、toc_missing×1",
+      "coverage_complete": true,
+      "l2": false,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 0
+    },
+    "GB/T 21086-2007": {
+      "slug": "GB_T_21086-2007",
+      "doc_type": "engineering_standard",
+      "page_count": 50,
+      "clauses": 318,
+      "parts": {
+        "正文": 291,
+        "附录": 27
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 150,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "table_caption_missing×86、ocr_suspect×50、dirty_text_layer×6",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 6
+    },
+    "GB/T 21431-2023": {
+      "slug": "GB_T_21431-2023",
+      "doc_type": "engineering_standard",
+      "page_count": 76,
+      "clauses": 0,
+      "parts": {},
+      "tables": 12,
+      "errors": 1,
+      "warnings": 1,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "pass",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "doc_type_low_confidence×1",
+      "coverage_complete": true,
+      "l2": false,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 0
+    },
+    "GB/T 50152-2012": {
+      "slug": "GB_T_50152-2012",
+      "doc_type": "engineering_standard",
+      "page_count": 130,
+      "clauses": 337,
+      "parts": {
+        "正文": 185,
+        "条文说明": 152
+      },
+      "tables": 0,
+      "errors": 1,
+      "warnings": 209,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "ocr_suspect×130、clause_number_gap×28、clause_number_normalized×21",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 7
+    },
+    "GB/T 50315-2011": {
+      "slug": "GB_T_50315-2011",
+      "doc_type": "engineering_standard",
+      "page_count": 116,
+      "clauses": 308,
+      "parts": {
+        "正文": 213,
+        "条文说明": 95
+      },
+      "tables": 11,
+      "errors": 17,
+      "warnings": 107,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "warn",
+        "4": "fail",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_normalized×46、dirty_text_layer×29、clause_number_gap×14",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 29
+    },
+    "GB/T 50344-2004": {
+      "slug": "GB_T_50344-2004",
+      "doc_type": "engineering_standard",
+      "page_count": 121,
+      "clauses": 490,
+      "parts": {
+        "正文": 244,
+        "附录": 53,
+        "条文说明": 193
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 253,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "ocr_suspect×121、clause_number_normalized×71、clause_number_gap×35",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 5
+    },
+    "GB/T 50344-2019": {
+      "slug": "GB_T_50344-2019",
+      "doc_type": "engineering_standard",
+      "page_count": 297,
+      "clauses": 1181,
+      "parts": {
+        "正文": 501,
+        "附录": 162,
+        "条文说明": 518
+      },
+      "tables": 0,
+      "errors": 3,
+      "warnings": 489,
+      "check_status": {
+        "1": "fail",
+        "2": "fail",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "ocr_suspect×296、clause_number_gap×82、clause_number_normalized×69",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 7
+    },
+    "GB/T 50621-2010": {
+      "slug": "GB_T_50621-2010",
+      "doc_type": "engineering_standard",
+      "page_count": 98,
+      "clauses": 13,
+      "parts": {
+        "正文": 13
+      },
+      "tables": 34,
+      "errors": 9,
+      "warnings": 65,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "fail",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "table_caption_missing×27、table_incomplete×24、clause_number_normalized×4",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 4
+    },
+    "GB/T 50784-2013": {
+      "slug": "GB_T_50784-2013",
+      "doc_type": "engineering_standard",
+      "page_count": 148,
+      "clauses": 529,
+      "parts": {
+        "正文": 268,
+        "附录": 45,
+        "条文说明": 216
+      },
+      "tables": 7,
+      "errors": 1,
+      "warnings": 65,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "toc_title_mismatch×17、dirty_text_layer×16、clause_number_normalized×12",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 16
+    },
+    "GB/T 709-2019": {
+      "slug": "GB_T_709-2019",
+      "doc_type": "engineering_standard",
+      "page_count": 16,
+      "clauses": 39,
+      "parts": {
+        "正文": 39
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 6,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "dirty_text_layer×3、clause_number_gap×1、clause_number_out_of_order×1",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 3
+    },
+    "JGJ 102-2003": {
+      "slug": "JGJ_102-2003",
+      "doc_type": "engineering_standard",
+      "page_count": 157,
+      "clauses": 568,
+      "parts": {
+        "正文": 335,
+        "附录": 11,
+        "条文说明": 222
+      },
+      "tables": 54,
+      "errors": 0,
+      "warnings": 54,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "pass",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_gap×31、table_caption_missing×10、table_incomplete×5",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 2
+    },
+    "JGJ 125-2016": {
+      "slug": "JGJ_125-2016",
+      "doc_type": "engineering_standard",
+      "page_count": 52,
+      "clauses": 113,
+      "parts": {
+        "正文": 69,
+        "条文说明": 44
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 94,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "ocr_suspect×52、clause_number_normalized×33、clause_number_gap×3",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 1
+    },
+    "JGJ 125-99": {
+      "slug": "JGJ_125-99",
+      "doc_type": "engineering_standard",
+      "page_count": 23,
+      "clauses": 0,
+      "parts": {},
+      "tables": 0,
+      "errors": 1,
+      "warnings": 2,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "pass",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "doc_type_low_confidence×1、toc_missing×1",
+      "coverage_complete": true,
+      "l2": false,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 0
+    },
+    "JGJ 133-2001": {
+      "slug": "JGJ_133-2001",
+      "doc_type": "engineering_standard",
+      "page_count": 89,
+      "clauses": 360,
+      "parts": {
+        "正文": 255,
+        "附录": 10,
+        "条文说明": 95
+      },
+      "tables": 37,
+      "errors": 0,
+      "warnings": 28,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "warn",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_gap×24、dirty_text_layer×4",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 4
+    },
+    "JGJ 145-2013": {
+      "slug": "JGJ_145-2013",
+      "doc_type": "engineering_standard",
+      "page_count": 151,
+      "clauses": 368,
+      "parts": {
+        "正文": 212,
+        "附录": 44,
+        "条文说明": 112
+      },
+      "tables": 24,
+      "errors": 4,
+      "warnings": 105,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "fail",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "swallowed_clause×31、dirty_text_layer×24、clause_number_gap×20",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 24
+    },
+    "JGJ 18-2012": {
+      "slug": "JGJ_18-2012",
+      "doc_type": "engineering_standard",
+      "page_count": 79,
+      "clauses": 289,
+      "parts": {
+        "正文": 165,
+        "附录": 1,
+        "条文说明": 123
+      },
+      "tables": 30,
+      "errors": 0,
+      "warnings": 23,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "pass",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_gap×14、table_caption_missing×3、table_incomplete×2",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 1
+    },
+    "JGJ 3-2002": {
+      "slug": "JGJ_3-2002",
+      "doc_type": "partial_revision",
+      "page_count": 161,
+      "clauses": 1,
+      "parts": {
+        "局部修订": 1
+      },
+      "tables": 0,
+      "errors": 1,
+      "warnings": 44,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "pass",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "swallowed_clause×26、ocr_suspect×18",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "JGJ 3-2010": {
+      "slug": "JGJ_3-2010",
+      "doc_type": "engineering_standard",
+      "page_count": 360,
+      "clauses": 868,
+      "parts": {
+        "正文": 494,
+        "附录": 24,
+        "条文说明": 350
+      },
+      "tables": 35,
+      "errors": 13,
+      "warnings": 271,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "warn",
+        "4": "fail",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_gap×88、swallowed_clause×73、dirty_text_layer×29",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 29
+    },
+    "JGJ 8-2016": {
+      "slug": "JGJ_8-2016",
+      "doc_type": "engineering_standard",
+      "page_count": 166,
+      "clauses": 406,
+      "parts": {
+        "正文": 247,
+        "条文说明": 159
+      },
+      "tables": 32,
+      "errors": 0,
+      "warnings": 112,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "dirty_text_layer×29、clause_number_gap×22、toc_title_mismatch×21",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 29
+    },
+    "JGJ/T 110-2017": {
+      "slug": "JGJ_T_110-2017",
+      "doc_type": "engineering_standard",
+      "page_count": 37,
+      "clauses": 44,
+      "parts": {
+        "正文": 25,
+        "附录": 2,
+        "条文说明": 17
+      },
+      "tables": 1,
+      "errors": 0,
+      "warnings": 41,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_normalized×27、table_caption_missing×5、clause_number_gap×3",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 2
+    },
+    "JGJ/T 139-2001": {
+      "slug": "JGJ_T_139-2001",
+      "doc_type": "engineering_standard",
+      "page_count": 57,
+      "clauses": 7,
+      "parts": {
+        "正文": 7
+      },
+      "tables": 9,
+      "errors": 2,
+      "warnings": 14,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "pass",
+        "4": "pass",
+        "5": "fail",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "table_caption_missing×6、table_incomplete×6、doc_type_low_confidence×1",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 0
+    },
+    "JGJ/T 139-2020": {
+      "slug": "JGJ_T_139-2020",
+      "doc_type": "engineering_standard",
+      "page_count": 43,
+      "clauses": 115,
+      "parts": {
+        "正文": 106,
+        "附录": 9
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 80,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "ocr_suspect×43、clause_number_normalized×19、clause_number_gap×8",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 2
+    },
+    "JGJ/T 152-2008": {
+      "slug": "JGJ_T_152-2008",
+      "doc_type": "engineering_standard",
+      "page_count": 19,
+      "clauses": 52,
+      "parts": {
+        "正文": 30,
+        "附录": 22
+      },
+      "tables": 0,
+      "errors": 3,
+      "warnings": 33,
+      "check_status": {
+        "1": "fail",
+        "2": "fail",
+        "3": "warn",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "ocr_suspect×19、clause_number_gap×7、table_caption_missing×3",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 0
+    },
+    "JGJ/T 152-2019": {
+      "slug": "JGJ_T_152-2019",
+      "doc_type": "engineering_standard",
+      "page_count": 66,
+      "clauses": 183,
+      "parts": {
+        "正文": 111,
+        "附录": 26,
+        "条文说明": 46
+      },
+      "tables": 0,
+      "errors": 1,
+      "warnings": 114,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "ocr_suspect×66、clause_number_normalized×21、clause_number_gap×8",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 7
+    },
+    "JGJ/T 23-2011": {
+      "slug": "JGJ_T_23-2011",
+      "doc_type": "engineering_standard",
+      "page_count": 35,
+      "clauses": 74,
+      "parts": {
+        "正文": 36,
+        "附录": 1,
+        "条文说明": 37
+      },
+      "tables": 0,
+      "errors": 7,
+      "warnings": 57,
+      "check_status": {
+        "1": "fail",
+        "2": "fail",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "ocr_suspect×35、toc_title_mismatch×7、dirty_text_layer×6",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 6
+    },
+    "JGJ/T 324-2014": {
+      "slug": "JGJ_T_324-2014",
+      "doc_type": "engineering_standard",
+      "page_count": 96,
+      "clauses": 225,
+      "parts": {
+        "正文": 134,
+        "附录": 26,
+        "条文说明": 65
+      },
+      "tables": 0,
+      "errors": 5,
+      "warnings": 31,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_gap×13、toc_title_mismatch×8、table_caption_missing×5",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 1
+    },
+    "JGJ/T 372-2016": {
+      "slug": "JGJ_T_372-2016",
+      "doc_type": "engineering_standard",
+      "page_count": 98,
+      "clauses": 264,
+      "parts": {
+        "正文": 134,
+        "附录": 29,
+        "条文说明": 101
+      },
+      "tables": 23,
+      "errors": 0,
+      "warnings": 46,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "warn",
+        "5": "warn",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_gap×12、table_caption_missing×10、dirty_text_layer×7",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 7
+    },
+    "JGJ/T 384-2016": {
+      "slug": "JGJ_T_384-2016",
+      "doc_type": "engineering_standard",
+      "page_count": 44,
+      "clauses": 101,
+      "parts": {
+        "正文": 59,
+        "附录": 6,
+        "条文说明": 36
+      },
+      "tables": 0,
+      "errors": 1,
+      "warnings": 50,
+      "check_status": {
+        "1": "pass",
+        "2": "fail",
+        "3": "warn",
+        "4": "warn",
+        "5": "pass",
+        "6": "pass",
+        "7": "warn"
+      },
+      "warn_types": "clause_number_normalized×24、toc_title_mismatch×14、clause_number_gap×8",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": false,
+      "dirty_text_layer": 4
+    },
+    "京建发〔2010〕272号": {
+      "slug": "京建发_2010_272号",
+      "doc_type": "policy_notice",
+      "page_count": 6,
+      "clauses": 31,
+      "parts": {
+        "正文": 31
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 0,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "pass",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "—",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": true,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "京建发〔2011〕316号": {
+      "slug": "京建发_2011_316号",
+      "doc_type": "engineering_standard",
+      "page_count": 14,
+      "clauses": 133,
+      "parts": {
+        "正文": 133
+      },
+      "tables": 1,
+      "errors": 0,
+      "warnings": 1,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "pass",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "toc_missing×1",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "京房地修字〔1999〕第930号": {
+      "slug": "京房地修字_1999_第930号",
+      "doc_type": "policy_notice",
+      "page_count": 5,
+      "clauses": 25,
+      "parts": {
+        "正文": 25
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 0,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "pass",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "—",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": true,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "北京市人民政府令第229号": {
+      "slug": "北京市人民政府令第229号",
+      "doc_type": "policy_notice",
+      "page_count": 6,
+      "clauses": 36,
+      "parts": {
+        "正文": 36
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 0,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "pass",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "—",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": true,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "北京市建设工程质量条例": {
+      "slug": "北京市建设工程质量条例",
+      "doc_type": "policy_notice",
+      "page_count": 15,
+      "clauses": 106,
+      "parts": {
+        "正文": 106
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 0,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "pass",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "—",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": true,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "城住字〔84〕第678号": {
+      "slug": "城住字_84_第678号",
+      "doc_type": "engineering_standard",
+      "page_count": 9,
+      "clauses": 79,
+      "parts": {
+        "正文": 79
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 2,
+      "check_status": {
+        "1": "pass",
+        "2": "warn",
+        "3": "warn",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "clause_number_gap×1、toc_missing×1",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": false,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "建村函〔2019〕200号": {
+      "slug": "建村函_2019_200号",
+      "doc_type": "unnumbered_guideline",
+      "page_count": 5,
+      "clauses": 11,
+      "parts": {
+        "正文": 11
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 0,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "pass",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "—",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": true,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    },
+    "建设部令第110号": {
+      "slug": "建设部令第110号",
+      "doc_type": "policy_notice",
+      "page_count": 9,
+      "clauses": 48,
+      "parts": {
+        "正文": 48
+      },
+      "tables": 0,
+      "errors": 0,
+      "warnings": 0,
+      "check_status": {
+        "1": "pass",
+        "2": "pass",
+        "3": "pass",
+        "4": "pass",
+        "5": "pass",
+        "6": "pass",
+        "7": "pass"
+      },
+      "warn_types": "—",
+      "coverage_complete": true,
+      "l2": true,
+      "l3": true,
+      "l3_candidate": true,
+      "dirty_text_layer": 0
+    }
+  }
+}
