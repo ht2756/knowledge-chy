@@ -1,0 +1,89 @@
+计划 87 份（inventory=/Users/huangtao/Desktop/房屋安全知识库/data/standards_work/inventory/standards_inventory.json）
+[1/87] ok   CECS 161-2004  clauses=0 tables=0 err=1 warn=2 0.1s
+[2/87] ok   CECS 148-2003  clauses=111 tables=0 err=3 warn=30 75.6s
+[3/87] ok   DB11/637-2015  clauses=490 tables=75 err=0 warn=46 5.5s
+[4/87] ok   DB11/509-2017  clauses=957 tables=30 err=1 warn=151 84.6s
+[5/87] ok   DB11/T 1004-2023  clauses=371 tables=75 err=0 warn=65 5.5s
+[6/87] ok   DB11/T 1100-2014  clauses=82 tables=14 err=0 warn=0 0.7s
+[7/87] ok   DB11/T 1087-2014  clauses=1008 tables=109 err=0 warn=51 4.5s
+[8/87] ok   DB11/T 1446-2017  clauses=60 tables=0 err=3 warn=8 0.7s
+[9/87] ok   DB11/T 1689-2019  clauses=181 tables=14 err=0 warn=1 0.9s
+[10/87] ok   DB11/T 1812-2020  clauses=121 tables=9 err=0 warn=6 0.5s
+[11/87] ok   DB11/T 214-2016  clauses=115 tables=6 err=2 warn=2 0.7s
+[12/87] ok   DB11/T 2294-2024  clauses=286 tables=7 err=0 warn=31 0.9s
+[13/87] ok   DB11/T 1190.1-2015  clauses=132 tables=24 err=2 warn=7 6.5s
+[14/87] ok   DB11/T 365-2016  clauses=77 tables=5 err=0 warn=6 0.3s
+[15/87] ok   DB11/T 243-2014  clauses=265 tables=39 err=0 warn=22 1.6s
+[16/87] ok   DB11/T 509-2025  clauses=1035 tables=32 err=0 warn=28 2.8s
+[17/87] ok   DB11/T 512-2024  clauses=499 tables=51 err=0 warn=23 3.2s
+[18/87] ok   DB11/T 637-2009  clauses=159 tables=16 err=0 warn=20 12.4s
+[19/87] ok   DB11/T 637-2024  clauses=584 tables=134 err=0 warn=50 12.2s
+[20/87] ok   DB11/T 849-2021  clauses=249 tables=5 err=0 warn=14 0.6s
+[21/87] ok   DB11/T 882-2012  clauses=162 tables=0 err=0 warn=16 12.8s
+[22/87] ok   DB11/T 882-2023  clauses=308 tables=1 err=0 warn=14 0.4s
+[23/87] ok   DB11/T 689-2009  clauses=301 tables=0 err=0 warn=100 25.6s
+[24/87] ok   GB 50003-2011  clauses=366 tables=47 err=1 warn=117 20.2s
+[25/87] ok   GB 50009-2012  clauses=246 tables=49 err=3 warn=160 41.2s
+[26/87] ok   GB 50011-2001  clauses=1 tables=0 err=98 warn=446 1.6s
+[27/87] ok   GB 50011-2010  clauses=979 tables=109 err=1 warn=77 8.6s
+[28/87] ok   CECS 252-2019  clauses=90 tables=0 err=0 warn=172 256.8s
+[29/87] ok   GB 50017-2017  clauses=860 tables=95 err=2 warn=219 158.4s
+[30/87] ok   GB 50096-2011  clauses=218 tables=0 err=0 warn=2 0.3s
+[31/87] ok   GB 50023-2009  clauses=377 tables=0 err=4 warn=376 341.3s
+[32/87] ok   GB 50108-2008  clauses=529 tables=0 err=0 warn=315 290.1s
+[33/87] ok   GB 50165-1992  clauses=0 tables=0 err=1 warn=5 3.7s
+[34/87] ok   GB 50144-2019  clauses=229 tables=0 err=1 warn=202 141.6s
+[35/87] ok   GB 50204-2002  clauses=173 tables=20 err=0 warn=2 1.3s
+[36/87] ok   GB 50204-2015  clauses=310 tables=0 err=16 warn=79 28.3s
+[37/87] ok   GB 50205-2001  clauses=501 tables=70 err=0 warn=52 3.6s
+[38/87] ok   GB 50203-2011  clauses=266 tables=0 err=0 warn=177 173.8s
+[39/87] ok   GB 50205-2020  clauses=521 tables=84 err=0 warn=226 64.6s
+[40/87] ok   GB 50207-2012  clauses=639 tables=15 err=4 warn=164 35.3s
+[41/87] ok   GB 50210-2018  clauses=573 tables=41 err=0 warn=95 44.9s
+[42/87] ok   GB 50300-2013  clauses=88 tables=11 err=1 warn=76 17.0s
+[43/87] ok   GB 50345-2012  clauses=557 tables=44 err=2 warn=113 47.9s
+[44/87] ok   GB 50550-2010  clauses=917 tables=20 err=94 warn=338 51.2s
+[45/87] ok   GB 50924-2014  clauses=461 tables=6 err=0 warn=115 25.7s
+[46/87] ok   GB 55001-2021  clauses=215 tables=0 err=2 warn=71 8.1s
+[47/87] ok   CECS 641-2019  clauses=273 tables=0 err=3 warn=252 1037.9s
+[48/87] ok   GB 55021-2021  clauses=225 tables=11 err=0 warn=59 8.9s
+[49/87] ok   GB/T 20621-2006  clauses=0 tables=0 err=1 warn=2 0.1s
+[50/87] ok   GB 55022-2021  clauses=186 tables=0 err=0 warn=18 5.4s
+[51/87] ok   GB/T 21431-2023  clauses=0 tables=12 err=1 warn=1 1.8s
+[52/87] ok   GB 50010-2010  clauses=15 tables=0 err=5 warn=694 1015.0s
+[53/87] ok   GB/T 50315-2011  clauses=308 tables=11 err=17 warn=107 11.5s
+[54/87] ok   GB/T 50152-2012  clauses=337 tables=0 err=1 warn=209 220.9s
+[55/87] ok   GB 50292-2015  clauses=428 tables=0 err=0 warn=396 475.0s
+[56/87] ok   GB/T 50621-2010  clauses=13 tables=34 err=9 warn=65 27.3s
+[57/87] ok   GB/T 50784-2013  clauses=529 tables=7 err=1 warn=65 39.0s
+[58/87] ok   GB/T 709-2019  clauses=39 tables=0 err=0 warn=6 0.4s
+[59/87] ok   GB/T 50344-2004  clauses=490 tables=0 err=0 warn=253 219.4s
+[60/87] ok   JGJ 102-2003  clauses=568 tables=54 err=0 warn=54 7.5s
+[61/87] ok   JGJ 125-99  clauses=0 tables=0 err=1 warn=2 0.1s
+[62/87] ok   JGJ 133-2001  clauses=360 tables=37 err=0 warn=28 2.8s
+[63/87] ok   JGJ 145-2013  clauses=368 tables=24 err=4 warn=105 40.3s
+[64/87] ok   JGJ 18-2012  clauses=289 tables=30 err=0 warn=23 3.0s
+[65/87] ok   JGJ 3-2002  clauses=1 tables=0 err=1 warn=44 29.4s
+[66/87] ok   JGJ 125-2016  clauses=113 tables=0 err=0 warn=94 106.1s
+[67/87] ok   JGJ 3-2010  clauses=868 tables=35 err=13 warn=271 31.0s
+[68/87] ok   JGJ/T 110-2017  clauses=44 tables=1 err=0 warn=41 10.8s
+[69/87] ok   JGJ/T 139-2001  clauses=7 tables=9 err=2 warn=14 5.4s
+[70/87] ok   GB/T 21086-2007  clauses=318 tables=0 err=0 warn=150 498.8s
+[71/87] ok   JGJ 8-2016  clauses=406 tables=32 err=0 warn=112 72.5s
+[72/87] ok   JGJ/T 139-2020  clauses=115 tables=0 err=0 warn=80 68.0s
+[73/87] ok   JGJ/T 152-2008  clauses=52 tables=0 err=3 warn=33 48.4s
+[74/87] ok   JGJ/T 324-2014  clauses=225 tables=0 err=5 warn=31 6.8s
+[75/87] ok   JGJ/T 372-2016  clauses=264 tables=23 err=0 warn=46 31.6s
+[76/87] ok   JGJ/T 384-2016  clauses=101 tables=0 err=1 warn=50 2.2s
+[77/87] ok   京建发〔2010〕272号  clauses=31 tables=0 err=0 warn=0 0.0s
+[78/87] ok   京建发〔2011〕316号  clauses=133 tables=1 err=0 warn=1 0.5s
+[79/87] ok   京房地修字〔1999〕第930号  clauses=25 tables=0 err=0 warn=0 0.0s
+[80/87] ok   北京市人民政府令第229号  clauses=36 tables=0 err=0 warn=0 0.0s
+[81/87] ok   北京市建设工程质量条例  clauses=106 tables=0 err=0 warn=0 0.1s
+[82/87] ok   城住字〔84〕第678号  clauses=79 tables=0 err=0 warn=2 0.0s
+[83/87] ok   建村函〔2019〕200号  clauses=11 tables=0 err=0 warn=0 0.1s
+[84/87] ok   建设部令第110号  clauses=48 tables=0 err=0 warn=0 0.0s
+[85/87] ok   JGJ/T 23-2011  clauses=74 tables=0 err=7 warn=57 90.0s
+[86/87] ok   JGJ/T 152-2019  clauses=183 tables=0 err=1 warn=114 120.8s
+[87/87] ok   GB/T 50344-2019  clauses=1181 tables=0 err=3 warn=489 513.0s
+完成：ok=87 failed=0 skipped=0 → /Users/huangtao/Desktop/房屋安全知识库/data/standards_work/elements_v2/batch_summary.json
