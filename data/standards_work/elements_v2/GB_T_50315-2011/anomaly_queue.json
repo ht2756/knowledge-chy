@@ -3,176 +3,6 @@
   "extractor_version": "v2.0.0",
   "items": [
     {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "15.0.3 正文内出现污染条号「05. O. 3」，疑似吞条",
-      "part": "正文",
-      "clause_no": "15.0.3",
-      "page": 63,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "15.0.4 正文内出现污染条号「05. O. 4」，疑似吞条",
-      "part": "正文",
-      "clause_no": "15.0.4",
-      "page": 64,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "15.0.4 正文内出现污染条号「05. o. 4」，疑似吞条",
-      "part": "正文",
-      "clause_no": "15.0.4",
-      "page": 64,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "15.0.5 正文内出现污染条号「05. O. 5」，疑似吞条",
-      "part": "正文",
-      "clause_no": "15.0.5",
-      "page": 64,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "15.0.8 正文内出现污染条号「05. O. 8」，疑似吞条",
-      "part": "正文",
-      "clause_no": "15.0.8",
-      "page": 65,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "15.0.8 正文内出现污染条号「15. O. 8」，疑似吞条",
-      "part": "正文",
-      "clause_no": "15.0.8",
-      "page": 65,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "15.0.9 正文内出现污染条号「15. O. 9」，疑似吞条",
-      "part": "正文",
-      "clause_no": "15.0.9",
-      "page": 66,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "3.1.2 正文内出现污染条号「1. o. 2」，疑似吞条",
-      "part": "条文说明",
-      "clause_no": "3.1.2",
-      "page": 77,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "15.0.1 正文内出现污染条号「15. O. 2」，疑似吞条",
-      "part": "条文说明",
-      "clause_no": "15.0.1",
-      "page": 115,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "15.0.3 正文内出现污染条号「15. O. 4」，疑似吞条",
-      "part": "条文说明",
-      "clause_no": "15.0.3",
-      "page": 115,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "15.0.5 正文内出现污染条号「05. O. 4」，疑似吞条",
-      "part": "条文说明",
-      "clause_no": "15.0.5",
-      "page": 115,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "15.0.5 正文内出现污染条号「05. O. 5」，疑似吞条",
-      "part": "条文说明",
-      "clause_no": "15.0.5",
-      "page": 115,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "15.0.5 正文内出现污染条号「05. o. 4」，疑似吞条",
-      "part": "条文说明",
-      "clause_no": "15.0.5",
-      "page": 115,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "15.0.5 正文内出现污染条号「05. o. 5」，疑似吞条",
-      "part": "条文说明",
-      "clause_no": "15.0.5",
-      "page": 115,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "15.0.5 正文内出现污染条号「5. O. 5」，疑似吞条",
-      "part": "条文说明",
-      "clause_no": "15.0.5",
-      "page": 115,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "15.0.8 正文内出现污染条号「05. O. 8」，疑似吞条",
-      "part": "条文说明",
-      "clause_no": "15.0.8",
-      "page": 116,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "toc_body_mismatch",
-      "severity": "error",
-      "detail": "目录有「section 5.1 一般规定」，正文未解析到对应条目",
-      "part": "",
-      "clause_no": "",
-      "page": 6,
-      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
-      "source": "check"
-    },
-    {
       "type": "clause_number_gap",
       "severity": "warn",
       "detail": "15.0.1 → 15.0.3 跳号（缺 1 条）",
@@ -1214,16 +1044,6 @@
     {
       "type": "toc_title_mismatch",
       "severity": "warn",
-      "detail": "chapter 3 标题不一致：目录「基本规定」/ 正文「的材料品种和设计强度等级均」",
-      "part": "",
-      "clause_no": "",
-      "page": 6,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
       "detail": "section 2.2 标题不一致：目录「符号」/ 正文「符」",
       "part": "",
       "clause_no": "",
@@ -1234,7 +1054,7 @@
     {
       "type": "toc_title_mismatch",
       "severity": "warn",
-      "detail": "section 6.3 标题不一致：目录「测试步骤 ,」/ 正文「测试步骤」",
+      "detail": "section 5.1 标题不一致：目录「一般规定」/ 正文「丁」",
       "part": "",
       "clause_no": "",
       "page": 6,
@@ -1248,26 +1068,6 @@
       "part": "",
       "clause_no": "",
       "page": 8,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 2 标题不一致：目录「Terms and Symbols」/ 正文「术语和符号」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 13 标题不一致：目录「The Method of Point Load」/ 正文「点荷法」",
-      "part": "",
-      "clause_no": "",
-      "page": 11,
       "suggested_action": "人工核对标题用字",
       "source": "check"
     },
@@ -1434,6 +1234,46 @@
     {
       "type": "clause_repeat_merged",
       "severity": "info",
+      "detail": "正文重复条号 10.6.57.5：按续行并入原条（第 66 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "10.6.57.5",
+      "page": 67,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 15.10.12.0：按续行并入原条（第 66 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "15.10.12.0",
+      "page": 67,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 20.14.16.0：按续行并入原条（第 66 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "20.14.16.0",
+      "page": 67,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 25.18.22.0：按续行并入原条（第 66 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "25.18.22.0",
+      "page": 67,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
       "detail": "条文说明重复条号 3.1.2：按续行并入原条（第 77 页起），未新建条文",
       "part": "条文说明",
       "clause_no": "3.1.2",
@@ -1484,10 +1324,40 @@
     {
       "type": "toc_body_mismatch",
       "severity": "info",
+      "detail": "正文有 chapter 2「术语和符号」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 13,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 6.3「测试步骤」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 34,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
       "detail": "正文有 chapter 7「原位单剪法」，目录未列",
       "part": "",
       "clause_no": "",
       "page": 36,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 13「点荷法」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 58,
       "suggested_action": "确认目录是否缺项",
       "source": "check"
     }

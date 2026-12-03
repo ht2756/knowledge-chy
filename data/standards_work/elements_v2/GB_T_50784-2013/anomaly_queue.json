@@ -3,16 +3,6 @@
   "extractor_version": "v2.0.0",
   "items": [
     {
-      "type": "toc_body_mismatch",
-      "severity": "error",
-      "detail": "目录有「chapter 16 SplBpmns pdlQnb JO lsq」，正文未解析到对应条目",
-      "part": "",
-      "clause_no": "",
-      "page": 12,
-      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
-      "source": "check"
-    },
-    {
       "type": "clause_number_gap",
       "severity": "warn",
       "detail": "A.2.4 → A.2.6 跳号（缺 1 条）",
@@ -471,6 +461,16 @@
     {
       "type": "swallowed_clause",
       "severity": "warn",
+      "detail": "11.2.6 正文行首出现独立条号「11.2.4」，疑似吞条",
+      "part": "正文",
+      "clause_no": "11.2.6",
+      "page": 69,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
       "detail": "11.2.9 正文行首出现独立条号「11.2.5」，疑似吞条",
       "part": "正文",
       "clause_no": "11.2.9",
@@ -651,7 +651,7 @@
     {
       "type": "toc_title_mismatch",
       "severity": "warn",
-      "detail": "appendix D 标题不一致：目录「11昆凝土内部不密实区超声检测方法 .77」/ 正文「混凝土内部不密实区超声检测方法」",
+      "detail": "appendix D 标题不一致：目录「11昆凝土内部不密实区超声检测方法」/ 正文「混凝土内部不密实区超声检测方法」",
       "part": "",
       "clause_no": "",
       "page": 8,

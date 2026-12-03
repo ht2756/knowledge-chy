@@ -25,8 +25,1794 @@
     ]
   },
   "chapters": [],
-  "appendices": [],
-  "clauses": [],
+  "appendices": [
+    {
+      "level": "appendix",
+      "id": "A",
+      "title": "房屋安全鉴定报告",
+      "part": "附录",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 21,
+      "synthetic_id": false,
+      "normative": null
+    }
+  ],
+  "clauses": [
+    {
+      "clause_no": "S1.1",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "总",
+      "raw_text": "总\n则",
+      "clean_text": "总\n则",
+      "text_sha256": "5a8960dcb71c2856c0ce504a4dbe48248b514be71fd272717470674a6db38b7c",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            141.6,
+            54.4,
+            197.7,
+            68.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.2",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "为有效利用既有房屋",
+      "raw_text": "为有效利用既有房屋\n正确判断房屋结构的危险程度\n及时治理危险房屋\n确保使用安全\n制定本标准\n本标准适用于既有房屋的危险性鉴定\n危险房屋鉴定及对有特殊要求的工业建筑和公共建筑\n保护建筑和高层建筑以及在偶然作用下的房屋危险性鉴定\n除应\n符合本标准规定外\n尚应符合国家现行有关强制性标准的规定\n符号\n代号",
+      "clean_text": "为有效利用既有房屋\n正确判断房屋结构的危险程度\n及时治理危险房屋\n确保使用安全\n制定本标准\n本标准适用于既有房屋的危险性鉴定\n危险房屋鉴定及对有特殊要求的工业建筑和公共建筑\n保护建筑和高层建筑以及在偶然作用下的房屋危险性鉴定\n除应\n符合本标准规定外\n尚应符合国家现行有关强制性标准的规定\n符号\n代号",
+      "text_sha256": "511990441d6017d6618ce0c23c41f039c75bdd6a12fb5bbc898c277eec5279ab",
+      "page_from": 6,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            12.2,
+            95.7,
+            306.7,
+            185.0
+          ]
+        },
+        {
+          "page": 7,
+          "bbox": [
+            134.6,
+            38.6,
+            204.7,
+            52.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.3",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "符",
+      "raw_text": "符\n号",
+      "clean_text": "符\n号",
+      "text_sha256": "ecda00245383a557b31b8a1c8812803e88d4ef8a4dbdd4c3209e3bac757b4db3",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            150.9,
+            71.7,
+            193.2,
+            82.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.4",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "房屋危险性鉴定使用的符号及其意义",
+      "raw_text": "房屋危险性鉴定使用的符号及其意义\n应符合下列规定\n计算跨度\n计算高度\n构件数\n危险柱数\n危险墙段数\n危险主梁数\n危险次梁数\n危险板数\n柱数\n主梁数\n次梁数\n墙段数\n板数\n危险构件数\n屋架榀数\n危险屋架榀数\n危险构件\n危险点\n百分数\n地基基础中危险构件\n危险点\n百分数\n承重结构中危险构件\n危险点\n百分数\n围护结构中危险构件\n危险点\n百分数\n结构构件抗力\n结构构件作用效应\n隶属度\n房屋组成部分\n房屋组成部分\n房屋组成部分\n房屋组成部分\n地基基础\n地基基础\n地基基础\n地基基础\n上部承重结构\n上部承重结构\n上部承重结构\n上部承重结构\n围护结构\n围护结构\n围护结构\n围护结构\n结构构件重要性系数\n斜率",
+      "clean_text": "房屋危险性鉴定使用的符号及其意义\n应符合下列规定\n计算跨度\n计算高度\n构件数\n危险柱数\n危险墙段数\n危险主梁数\n危险次梁数\n危险板数\n柱数\n主梁数\n次梁数\n墙段数\n板数\n危险构件数\n屋架榀数\n危险屋架榀数\n危险构件\n危险点\n百分数\n地基基础中危险构件\n危险点\n百分数\n承重结构中危险构件\n危险点\n百分数\n围护结构中危险构件\n危险点\n百分数\n结构构件抗力\n结构构件作用效应\n隶属度\n房屋组成部分\n房屋组成部分\n房屋组成部分\n房屋组成部分\n地基基础\n地基基础\n地基基础\n地基基础\n上部承重结构\n上部承重结构\n上部承重结构\n上部承重结构\n围护结构\n围护结构\n围护结构\n围护结构\n结构构件重要性系数\n斜率",
+      "text_sha256": "8ebc460e154cfef9b60436c3cf246d7d5fb1e36a8539f839878b26e581192dc7",
+      "page_from": 7,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            12.2,
+            95.2,
+            264.7,
+            453.3
+          ]
+        },
+        {
+          "page": 8,
+          "bbox": [
+            44.1,
+            63.3,
+            138.7,
+            338.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.5",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "代",
+      "raw_text": "代\n号",
+      "clean_text": "代\n号",
+      "text_sha256": "ab2830949cde490a0dfe5805eb1629c69edd7b61b6f0332d2b1c1f256140de73",
+      "page_from": 8,
+      "page_to": 8,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            150.9,
+            350.3,
+            193.2,
+            360.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.6",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "房屋危险性鉴定使用的代号及其意义",
+      "raw_text": "房屋危险性鉴定使用的代号及其意义\n应符合下列规定\n房屋组成部分危险性鉴定等级\n房屋危险性鉴定等级\n非危险构件\n危险构件\n鉴定程序与评定方法",
+      "clean_text": "房屋危险性鉴定使用的代号及其意义\n应符合下列规定\n房屋组成部分危险性鉴定等级\n房屋危险性鉴定等级\n非危险构件\n危险构件\n鉴定程序与评定方法",
+      "text_sha256": "24106f8678f00dbeafc10505f30ad1189fcd6bac1d393086ddd748d2f1e01008",
+      "page_from": 8,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 8,
+          "bbox": [
+            12.2,
+            374.1,
+            264.7,
+            443.5
+          ]
+        },
+        {
+          "page": 9,
+          "bbox": [
+            106.5,
+            46.5,
+            232.8,
+            60.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.7",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "鉴定程序",
+      "raw_text": "鉴定程序",
+      "clean_text": "鉴定程序",
+      "text_sha256": "211b88e79577ca7bbaefd23ad8e73429b792a22d750eb62db6f2197783ac7765",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            145.6,
+            86.3,
+            198.4,
+            96.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.8",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "房屋危险性鉴定应依次按下列程序进行",
+      "raw_text": "房屋危险性鉴定应依次按下列程序进行\n受理委托\n根据委托人要求\n确定房屋危险性鉴定内容\n和范围\n初始调查\n收集调查和分析房屋原始资料\n并进行现场\n查勘\n检测验算\n对房屋现状进行现场检测\n必要时\n采用仪\n器测试和结构验算\n鉴定评级\n对调查\n查勘\n检测\n验算的数据资料进行\n全面分析\n综合评定\n确定其危险等级\n处理建议\n对被鉴定的房屋\n应提出原则性的处理建议\n出具报告\n报告式样应符合附录\n的规定",
+      "clean_text": "房屋危险性鉴定应依次按下列程序进行\n受理委托\n根据委托人要求\n确定房屋危险性鉴定内容\n和范围\n初始调查\n收集调查和分析房屋原始资料\n并进行现场\n查勘\n检测验算\n对房屋现状进行现场检测\n必要时\n采用仪\n器测试和结构验算\n鉴定评级\n对调查\n查勘\n检测\n验算的数据资料进行\n全面分析\n综合评定\n确定其危险等级\n处理建议\n对被鉴定的房屋\n应提出原则性的处理建议\n出具报告\n报告式样应符合附录\n的规定",
+      "text_sha256": "b941ab6fa7afcadfe6f1535eec28abef8365228f87a18614afbe662e44bf8823",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            12.2,
+            110.1,
+            306.7,
+            264.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.9",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "评定方法",
+      "raw_text": "评定方法",
+      "clean_text": "评定方法",
+      "text_sha256": "85f2fb1a2d01942115b8b0caf80f7944bd2b1c8d44db24fedad67413ac286287",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            145.6,
+            276.4,
+            198.4,
+            287.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.10",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "综合评定应按三层次进行",
+      "raw_text": "综合评定应按三层次进行\n第一层次应为构件危险性鉴定\n其等级评定应分为危险\n构件\n和非危险构件\n两类\n第二层次应为房屋组成部分\n地基基础\n上部承重结构\n围护结构\n危险性鉴定\n其等级评定应分为\n四等级\n第三层次应为房屋危险性鉴定\n其等级评定应分为\n四等级\n构件危险性鉴定",
+      "clean_text": "综合评定应按三层次进行\n第一层次应为构件危险性鉴定\n其等级评定应分为危险\n构件\n和非危险构件\n两类\n第二层次应为房屋组成部分\n地基基础\n上部承重结构\n围护结构\n危险性鉴定\n其等级评定应分为\n四等级\n第三层次应为房屋危险性鉴定\n其等级评定应分为\n四等级\n构件危险性鉴定",
+      "text_sha256": "c0f3d8c6727b6522d20cf00a06e06196dce73184a7f6eddaa58192755e71f3f0",
+      "page_from": 9,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            12.2,
+            300.2,
+            306.7,
+            398.3
+          ]
+        },
+        {
+          "page": 10,
+          "bbox": [
+            120.7,
+            46.5,
+            218.6,
+            60.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.11",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "一般规定",
+      "raw_text": "一般规定",
+      "clean_text": "一般规定",
+      "text_sha256": "8f97ce8ad3ab8c7ef330f1b5679b9d2ed6dfce6ae1a5377eb128f786610a12f9",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            145.6,
+            86.1,
+            198.4,
+            96.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.12",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "危险构件是指其承载能力",
+      "raw_text": "危险构件是指其承载能力\n裂缝和变形不能满足正常使\n用要求的结构构件\n单个构件的划分应符合下列规定\n基础\n独立柱基\n以一根柱的单个基础为一构件\n条形基础\n以一个自然间一轴线单面长度为一构件\n板式基础\n以一个自然间的面积为一构件\n墙体\n以一个计算高度\n一个自然间的一面为一构件\n柱\n以一个计算高度\n一根为一构件\n梁\n檩条\n搁栅等\n以一个跨度\n一根为一构件\n板\n以一个自然间面积为一构件\n预制板以一块为一构件\n屋架\n桁架等\n以一榀为一构件",
+      "clean_text": "危险构件是指其承载能力\n裂缝和变形不能满足正常使\n用要求的结构构件\n单个构件的划分应符合下列规定\n基础\n独立柱基\n以一根柱的单个基础为一构件\n条形基础\n以一个自然间一轴线单面长度为一构件\n板式基础\n以一个自然间的面积为一构件\n墙体\n以一个计算高度\n一个自然间的一面为一构件\n柱\n以一个计算高度\n一根为一构件\n梁\n檩条\n搁栅等\n以一个跨度\n一根为一构件\n板\n以一个自然间面积为一构件\n预制板以一块为一构件\n屋架\n桁架等\n以一榀为一构件",
+      "text_sha256": "653639cfbbba7dbcf9a69c4090ae96a0c3e98f04ef36319dbedd71c90df6167b",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            12.2,
+            109.9,
+            306.7,
+            278.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.13",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "地基基础",
+      "raw_text": "地基基础",
+      "clean_text": "地基基础",
+      "text_sha256": "efa7f0c80550ddd30c1c32d98db9567b357332958d06bf88c044ae94670db893",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            145.6,
+            289.9,
+            198.4,
+            300.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.14",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "地基基础危险性鉴定应包括地基和基础两部分",
+      "raw_text": "地基基础危险性鉴定应包括地基和基础两部分\n地基基础应重点检查基础与承重砖墙连接处的斜向阶梯\n形裂缝\n水平裂缝\n竖向裂缝状况\n基础与框架柱根部连接处的\n水平裂缝状况\n房屋的倾斜位移状况\n地基滑坡\n稳定\n特殊土\n质变形和开裂等状况\n当地基部分有下列现象之一者\n应评定为危险状态\n地基沉降速度连续\n个月大于\n月\n并且短期内无终\n止趋向\n地基产生不均匀沉降\n其沉降量大于现行国家标准\n建\n筑地基基础设计规范\n一\n规定的允许值\n上部墙体产\n生沉降裂缝宽度大于\n且房屋局部倾斜率大于\n地基不稳定产生滑移\n水平位移量大于\n并对上部\n结构有显著影响\n且仍有继续滑动迹象\n当房屋基础有下列现象之一者\n应评定为危险点\n基础承载能力小于基础作用效应的",
+      "clean_text": "地基基础危险性鉴定应包括地基和基础两部分\n地基基础应重点检查基础与承重砖墙连接处的斜向阶梯\n形裂缝\n水平裂缝\n竖向裂缝状况\n基础与框架柱根部连接处的\n水平裂缝状况\n房屋的倾斜位移状况\n地基滑坡\n稳定\n特殊土\n质变形和开裂等状况\n当地基部分有下列现象之一者\n应评定为危险状态\n地基沉降速度连续\n个月大于\n月\n并且短期内无终\n止趋向\n地基产生不均匀沉降\n其沉降量大于现行国家标准\n建\n筑地基基础设计规范\n一\n规定的允许值\n上部墙体产\n生沉降裂缝宽度大于\n且房屋局部倾斜率大于\n地基不稳定产生滑移\n水平位移量大于\n并对上部\n结构有显著影响\n且仍有继续滑动迹象\n当房屋基础有下列现象之一者\n应评定为危险点\n基础承载能力小于基础作用效应的",
+      "text_sha256": "f68f331b051607c87e41232722e72894073514796dc009f2a509cdb665851aae",
+      "page_from": 10,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            12.2,
+            313.6,
+            306.7,
+            453.3
+          ]
+        },
+        {
+          "page": 11,
+          "bbox": [
+            12.2,
+            0.9,
+            306.7,
+            69.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.15",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "基础老化",
+      "raw_text": "基础老化\n腐蚀\n酥碎\n折断\n导致结构明显倾斜\n位\n移\n裂缝\n扭曲等\n基础己有滑动\n水平位移速度连续\n个月大于\n月\n并在短期内无终止趋向",
+      "clean_text": "基础老化\n腐蚀\n酥碎\n折断\n导致结构明显倾斜\n位\n移\n裂缝\n扭曲等\n基础己有滑动\n水平位移速度连续\n个月大于\n月\n并在短期内无终止趋向",
+      "text_sha256": "9a14d2beec1adff4ed7d5ebedbc96ebb3677aacbdd7d5d6283b1d4e3ef911a3d",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            12.2,
+            89.5,
+            306.7,
+            143.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.16",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "砌体结构构件",
+      "raw_text": "砌体结构构件",
+      "clean_text": "砌体结构构件",
+      "text_sha256": "52cd26a06101c3d96fbc95da41d5567d8f16667ece1a4217c8f4e2cb22cc1b49",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            140.6,
+            155.7,
+            203.5,
+            166.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.17",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "砌体结构构件的危险性鉴定应包括承载能力",
+      "raw_text": "砌体结构构件的危险性鉴定应包括承载能力\n构造与连\n接\n裂缝和变形等内容\n需对砌体结构构件进行承载力验算时\n应测定砌块及砂\n浆强度等级\n推定砌体强度\n或直接检测砌体强度\n实测砌体截\n面有效值\n应扣除因各种因素造成的截面损失\n砌体结构应重点检查砌体的构造连接部位\n纵横墙交接\n处的斜向或竖向裂缝状况\n砌体承重墙体的变形和裂缝状况以及\n拱脚裂缝和位移状况\n注意其裂缝宽度\n长度\n深度\n走向\n数\n量及其分布\n并观测其发展状况\n砌体结构构件有下列现象之一者\n应评定为危险点\n受压构件承载力小于其作用效应的\n受压墙\n柱沿受力方向产生缝宽大于\n缝长超过层\n高\n的竖向裂缝\n或产生缝长超过层高\n的多条竖向裂缝\n受压墙\n柱表面风化\n剥落\n砂浆粉化\n有效截面削弱\n达\n以上\n支承梁或屋架端部的墙体或柱截面因局部受压产生多条\n竖向裂缝\n或裂缝宽度已超过\n墙柱因偏心受压产生水平裂缝\n缝宽大于\n墙\n柱产生倾斜\n其倾斜率大于\n或相邻墙体连\n接处断裂成通缝\n墙\n柱刚度不足\n出现挠曲鼓闪\n且在挠曲部位出现水\n平或交叉裂缝\n砖过梁中部产生明显的竖向裂缝\n或端部产生明显的斜\n裂缝\n或支承过梁的墙体产生水平裂缝\n或产生明显的弯曲\n下\n沉变形\n砖筒拱\n扁壳\n波形筒拱\n拱顶沿母线裂缝\n或拱曲面\n明显变形\n或拱脚明显位移\n或拱体拉杆锈蚀严重\n且拉杆体系\n失效\n石砌墙\n或土墙\n高厚比\n单层大于\n二层大于\n且墙体自由长度大于\n墙体的偏心距达墙厚的",
+      "clean_text": "砌体结构构件的危险性鉴定应包括承载能力\n构造与连\n接\n裂缝和变形等内容\n需对砌体结构构件进行承载力验算时\n应测定砌块及砂\n浆强度等级\n推定砌体强度\n或直接检测砌体强度\n实测砌体截\n面有效值\n应扣除因各种因素造成的截面损失\n砌体结构应重点检查砌体的构造连接部位\n纵横墙交接\n处的斜向或竖向裂缝状况\n砌体承重墙体的变形和裂缝状况以及\n拱脚裂缝和位移状况\n注意其裂缝宽度\n长度\n深度\n走向\n数\n量及其分布\n并观测其发展状况\n砌体结构构件有下列现象之一者\n应评定为危险点\n受压构件承载力小于其作用效应的\n受压墙\n柱沿受力方向产生缝宽大于\n缝长超过层\n高\n的竖向裂缝\n或产生缝长超过层高\n的多条竖向裂缝\n受压墙\n柱表面风化\n剥落\n砂浆粉化\n有效截面削弱\n达\n以上\n支承梁或屋架端部的墙体或柱截面因局部受压产生多条\n竖向裂缝\n或裂缝宽度已超过\n墙柱因偏心受压产生水平裂缝\n缝宽大于\n墙\n柱产生倾斜\n其倾斜率大于\n或相邻墙体连\n接处断裂成通缝\n墙\n柱刚度不足\n出现挠曲鼓闪\n且在挠曲部位出现水\n平或交叉裂缝\n砖过梁中部产生明显的竖向裂缝\n或端部产生明显的斜\n裂缝\n或支承过梁的墙体产生水平裂缝\n或产生明显的弯曲\n下\n沉变形\n砖筒拱\n扁壳\n波形筒拱\n拱顶沿母线裂缝\n或拱曲面\n明显变形\n或拱脚明显位移\n或拱体拉杆锈蚀严重\n且拉杆体系\n失效\n石砌墙\n或土墙\n高厚比\n单层大于\n二层大于\n且墙体自由长度大于\n墙体的偏心距达墙厚的",
+      "text_sha256": "09a93833fdc9f83d3cf4932f798f30c3c0324bf4400185a78ea455d3ae4cfed9",
+      "page_from": 11,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            12.2,
+            179.2,
+            306.7,
+            453.3
+          ]
+        },
+        {
+          "page": 12,
+          "bbox": [
+            12.2,
+            0.9,
+            306.7,
+            156.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.18",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "木结构构件",
+      "raw_text": "木结构构件",
+      "clean_text": "木结构构件",
+      "text_sha256": "b3a4913ea6fe8000a368e2973fd5e0a98ea87c61f35a6711f1b20166260f1448",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            138.7,
+            168.4,
+            205.4,
+            179.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.19",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "木结构构件的危险性鉴定应包括承载能力",
+      "raw_text": "木结构构件的危险性鉴定应包括承载能力\n构造与连接\n裂缝和变形等内容\n需对木结构构件进行承载力验算时\n应对木材的力学性\n质\n缺陷\n腐朽\n虫蛀和铁件的力学性能以及锈蚀情况进行检\n测\n实测木构件截面有效值\n应扣除因各种因素造成的截面损\n失\n木结构构件应重点检查腐朽\n虫蛀\n木材缺陷\n构造缺\n陷\n结构构件变形\n失稳状况\n木屋架端节点受剪面裂缝状况\n屋架出平面变形及屋盖支撑系统稳定状况\n木结构构件有下列现象之一者\n应评定为危险点\n木结构构件承载力小于其作用效应的",
+      "clean_text": "木结构构件的危险性鉴定应包括承载能力\n构造与连接\n裂缝和变形等内容\n需对木结构构件进行承载力验算时\n应对木材的力学性\n质\n缺陷\n腐朽\n虫蛀和铁件的力学性能以及锈蚀情况进行检\n测\n实测木构件截面有效值\n应扣除因各种因素造成的截面损\n失\n木结构构件应重点检查腐朽\n虫蛀\n木材缺陷\n构造缺\n陷\n结构构件变形\n失稳状况\n木屋架端节点受剪面裂缝状况\n屋架出平面变形及屋盖支撑系统稳定状况\n木结构构件有下列现象之一者\n应评定为危险点\n木结构构件承载力小于其作用效应的",
+      "text_sha256": "4fbc6c9c00b21e5c8ffeb6abf1f4cdf593c941927b6f703971dc62e29a943245",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            12.2,
+            191.9,
+            306.7,
+            347.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.20",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "连接方式不当",
+      "raw_text": "连接方式不当\n构造有严重缺陷\n已导致节点松动变形\n滑移\n沿剪切面开裂\n剪坏或铁件严重锈蚀\n松动致使连接失效\n等损坏\n主梁产生大于\n的挠度\n或受拉区伴有较严重的材\n质缺陷\n屋架产生大于\n的挠度\n且顶部或端部节点产生腐\n朽或劈裂\n或出平面倾斜量超过屋架高度的\n檩条\n搁栅产生大于\n的挠度\n入墙木质部位腐\n朽\n虫蛀或空鼓\n木柱侧弯变形\n其矢高大于\n或柱顶劈裂\n柱身\n断裂\n柱脚腐朽\n其腐朽面积大于原截面\n以上\n对受拉\n受弯\n偏心受压和轴心受压构件\n其斜纹理或\n斜裂缝的斜率\n分别大于\n和\n存在任何心腐缺陷的木质构件",
+      "clean_text": "连接方式不当\n构造有严重缺陷\n已导致节点松动变形\n滑移\n沿剪切面开裂\n剪坏或铁件严重锈蚀\n松动致使连接失效\n等损坏\n主梁产生大于\n的挠度\n或受拉区伴有较严重的材\n质缺陷\n屋架产生大于\n的挠度\n且顶部或端部节点产生腐\n朽或劈裂\n或出平面倾斜量超过屋架高度的\n檩条\n搁栅产生大于\n的挠度\n入墙木质部位腐\n朽\n虫蛀或空鼓\n木柱侧弯变形\n其矢高大于\n或柱顶劈裂\n柱身\n断裂\n柱脚腐朽\n其腐朽面积大于原截面\n以上\n对受拉\n受弯\n偏心受压和轴心受压构件\n其斜纹理或\n斜裂缝的斜率\n分别大于\n和\n存在任何心腐缺陷的木质构件",
+      "text_sha256": "6d5f4cf1b097e2b1060bb55805ed581a92b4369df1695b5e390e3414396d53d4",
+      "page_from": 12,
+      "page_to": 13,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            12.2,
+            367.6,
+            306.7,
+            452.1
+          ]
+        },
+        {
+          "page": 13,
+          "bbox": [
+            12.2,
+            0.9,
+            306.7,
+            114.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.21",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "混凝土结构构件",
+      "raw_text": "混凝土结构构件",
+      "clean_text": "混凝土结构构件",
+      "text_sha256": "16c9ef3632a11a9d9b99d94b43e30cf9469e4caacbee2d157b8c3abd24f6f9f5",
+      "page_from": 13,
+      "page_to": 13,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": [
+            135.3,
+            126.2,
+            209.0,
+            136.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.22",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "混凝土结构构件的危险性鉴定应包括承载能力",
+      "raw_text": "混凝土结构构件的危险性鉴定应包括承载能力\n构造与\n连接\n裂缝和变形等内容\n需对混凝土结构构件进行承载力验算时\n应对构件的混\n凝土强度\n碳化和钢筋的力学性能\n化学成分\n锈蚀情况进行检\n测\n实测混凝土构件截面有效值\n应扣除因各种因素造成的截面\n损失\n混凝土结构构件应重点检查柱\n梁\n板及屋架的受力裂\n缝和主筋锈蚀状况\n柱的根部和顶部的水平裂缝\n屋架倾斜以及\n支撑系统稳定等\n混凝土构件有下列现象之一者\n应评定为危险点\n构件承载力小于作用效应的\n梁\n板产生超过\n的挠度\n且受拉区的裂缝宽度大\n于\n简支梁\n连续梁跨中部位受拉区产生竖向裂缝\n其一侧\n向上延伸达梁高的\n以上\n且缝宽大于\n或在支座附近\n出现剪切斜裂缝\n缝宽大于\n梁\n板受力主筋处产生横向水平裂缝和斜裂缝\n缝宽大\n于\n板产生宽度大于\n的受拉裂缝\n梁\n板因主筋锈蚀\n产生沿主筋方向的裂缝\n缝宽大于\n或构件混凝土严重缺损\n或混凝土保护层严重脱落\n露筋\n现浇板面周边产生裂缝\n或板底产生交叉裂缝\n预应力梁\n板产生竖向通长裂缝\n或端部混凝土松散露\n筋\n其长度达主筋直径的\n倍以上\n受压柱产生竖向裂缝\n保护层剥落\n主筋外露锈蚀\n或\n一侧产生水平裂缝\n缝宽大于\n另一侧混凝土被压碎\n主筋\n外露锈蚀\n墙中间部位产生交叉裂缝\n缝宽大于\n柱\n墙产生倾斜\n位移\n其倾斜率超过高度的\n其\n侧向位移量大于\n柱\n墙混凝土酥裂\n碳化\n起鼓\n其破坏面大于全截面\n的\n且主筋外露\n锈蚀严重\n截面减小\n柱\n墙侧向变形\n其极限值大于\n或大于\n屋架产生大于\n的挠度\n且下弦产生横断裂缝\n缝宽大于\n屋架的支撑系统失效导致倾斜\n其倾斜率大于屋架高度\n的\n压弯构件保护层剥落\n主筋多处外露锈蚀\n端节点连接\n松动\n且伴有明显的变形裂缝\n梁\n板有效搁置长度小于规定值的",
+      "clean_text": "混凝土结构构件的危险性鉴定应包括承载能力\n构造与\n连接\n裂缝和变形等内容\n需对混凝土结构构件进行承载力验算时\n应对构件的混\n凝土强度\n碳化和钢筋的力学性能\n化学成分\n锈蚀情况进行检\n测\n实测混凝土构件截面有效值\n应扣除因各种因素造成的截面\n损失\n混凝土结构构件应重点检查柱\n梁\n板及屋架的受力裂\n缝和主筋锈蚀状况\n柱的根部和顶部的水平裂缝\n屋架倾斜以及\n支撑系统稳定等\n混凝土构件有下列现象之一者\n应评定为危险点\n构件承载力小于作用效应的\n梁\n板产生超过\n的挠度\n且受拉区的裂缝宽度大\n于\n简支梁\n连续梁跨中部位受拉区产生竖向裂缝\n其一侧\n向上延伸达梁高的\n以上\n且缝宽大于\n或在支座附近\n出现剪切斜裂缝\n缝宽大于\n梁\n板受力主筋处产生横向水平裂缝和斜裂缝\n缝宽大\n于\n板产生宽度大于\n的受拉裂缝\n梁\n板因主筋锈蚀\n产生沿主筋方向的裂缝\n缝宽大于\n或构件混凝土严重缺损\n或混凝土保护层严重脱落\n露筋\n现浇板面周边产生裂缝\n或板底产生交叉裂缝\n预应力梁\n板产生竖向通长裂缝\n或端部混凝土松散露\n筋\n其长度达主筋直径的\n倍以上\n受压柱产生竖向裂缝\n保护层剥落\n主筋外露锈蚀\n或\n一侧产生水平裂缝\n缝宽大于\n另一侧混凝土被压碎\n主筋\n外露锈蚀\n墙中间部位产生交叉裂缝\n缝宽大于\n柱\n墙产生倾斜\n位移\n其倾斜率超过高度的\n其\n侧向位移量大于\n柱\n墙混凝土酥裂\n碳化\n起鼓\n其破坏面大于全截面\n的\n且主筋外露\n锈蚀严重\n截面减小\n柱\n墙侧向变形\n其极限值大于\n或大于\n屋架产生大于\n的挠度\n且下弦产生横断裂缝\n缝宽大于\n屋架的支撑系统失效导致倾斜\n其倾斜率大于屋架高度\n的\n压弯构件保护层剥落\n主筋多处外露锈蚀\n端节点连接\n松动\n且伴有明显的变形裂缝\n梁\n板有效搁置长度小于规定值的",
+      "text_sha256": "abe3849d50ba3922964e57dd92a74750b097dbae529c0356248e4934375644de",
+      "page_from": 13,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": [
+            12.2,
+            149.9,
+            307.2,
+            453.3
+          ]
+        },
+        {
+          "page": 14,
+          "bbox": [
+            12.2,
+            0.9,
+            306.7,
+            260.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.23",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "钢结构构件",
+      "raw_text": "钢结构构件",
+      "clean_text": "钢结构构件",
+      "text_sha256": "fa9d18feb9bb312a22910352555dc57304596390bdc4606b975716859aae9208",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            138.7,
+            272.1,
+            205.4,
+            282.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.24",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "钢结构构件的危险性鉴定应包括承载能力",
+      "raw_text": "钢结构构件的危险性鉴定应包括承载能力\n构造和连接\n变形等内容\n当需进行钢结构构件承载力验算时\n应对材料的力学性\n能\n化学成分\n锈蚀情况进行检测\n实测钢构件截面有效值\n应\n扣除因各种因素造成的截面损失\n钢结构构件应重点检查各连接节点的焊缝\n螺栓\n铆钉\n等情况\n应注意钢柱与梁的连接形式\n支撑杆件\n柱脚与基础连\n接损坏情况\n钢屋架杆件弯曲\n截面扭曲\n节点板弯折状况和钢\n屋架挠度\n侧向倾斜等偏差状况\n钢结构构件有下列现象之一者\n应评定为危险点\n构件承载力小于其作用效应的\n构件或连接件有裂缝或锐角切口\n焊缝\n螺栓或铆接有\n拉开\n变形\n滑移\n松动\n剪坏等严重损坏\n连接方式不当\n构造有严重缺陷\n受拉构件因锈蚀\n截面减少大于原截面的\n梁\n板等构件挠度大于\n或大于\n实腹梁侧弯矢高大于\n且有发展迹象\n受压构件的长细比大于现行国家标准\n钢结构设计规范\n中规定值的\n倍\n钢柱顶位移\n平面内大于\n平面外大于\n或\n大于\n屋架产生大于\n或大于\n的挠度\n屋架支撑系\n统松动失稳\n导致屋架倾斜\n倾斜量超过\n房屋危险性鉴定",
+      "clean_text": "钢结构构件的危险性鉴定应包括承载能力\n构造和连接\n变形等内容\n当需进行钢结构构件承载力验算时\n应对材料的力学性\n能\n化学成分\n锈蚀情况进行检测\n实测钢构件截面有效值\n应\n扣除因各种因素造成的截面损失\n钢结构构件应重点检查各连接节点的焊缝\n螺栓\n铆钉\n等情况\n应注意钢柱与梁的连接形式\n支撑杆件\n柱脚与基础连\n接损坏情况\n钢屋架杆件弯曲\n截面扭曲\n节点板弯折状况和钢\n屋架挠度\n侧向倾斜等偏差状况\n钢结构构件有下列现象之一者\n应评定为危险点\n构件承载力小于其作用效应的\n构件或连接件有裂缝或锐角切口\n焊缝\n螺栓或铆接有\n拉开\n变形\n滑移\n松动\n剪坏等严重损坏\n连接方式不当\n构造有严重缺陷\n受拉构件因锈蚀\n截面减少大于原截面的\n梁\n板等构件挠度大于\n或大于\n实腹梁侧弯矢高大于\n且有发展迹象\n受压构件的长细比大于现行国家标准\n钢结构设计规范\n中规定值的\n倍\n钢柱顶位移\n平面内大于\n平面外大于\n或\n大于\n屋架产生大于\n或大于\n的挠度\n屋架支撑系\n统松动失稳\n导致屋架倾斜\n倾斜量超过\n房屋危险性鉴定",
+      "text_sha256": "2393b324b33915cb3e154c9e3d65c9c406daebe49446d60239abb541da806c02",
+      "page_from": 14,
+      "page_to": 16,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            12.2,
+            295.6,
+            306.7,
+            452.1
+          ]
+        },
+        {
+          "page": 15,
+          "bbox": [
+            12.2,
+            0.9,
+            306.7,
+            173.7
+          ]
+        },
+        {
+          "page": 16,
+          "bbox": [
+            120.7,
+            39.3,
+            218.6,
+            53.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.25",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "一般规定",
+      "raw_text": "一般规定",
+      "clean_text": "一般规定",
+      "text_sha256": "8f97ce8ad3ab8c7ef330f1b5679b9d2ed6dfce6ae1a5377eb128f786610a12f9",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            145.6,
+            71.7,
+            198.4,
+            82.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.26",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "危险房屋",
+      "raw_text": "危险房屋\n简称危房\n为结构已严重损坏\n或承重构件\n已属危险构件\n随时可能丧失稳定和承载能力\n不能保证居住和\n使用安全的房屋\n房屋危险性鉴定应根据被鉴定房屋的构造特点和承重体\n系的种类\n按其危险程度和影响范围\n按照本标准进行鉴定\n危房以幢为鉴定单位\n按建筑面积进行计量",
+      "clean_text": "危险房屋\n简称危房\n为结构已严重损坏\n或承重构件\n已属危险构件\n随时可能丧失稳定和承载能力\n不能保证居住和\n使用安全的房屋\n房屋危险性鉴定应根据被鉴定房屋的构造特点和承重体\n系的种类\n按其危险程度和影响范围\n按照本标准进行鉴定\n危房以幢为鉴定单位\n按建筑面积进行计量",
+      "text_sha256": "f59c8a74b73b00a28f915553de76d3fdf29eee234864d5034428347d36e2a1b2",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            12.2,
+            95.5,
+            306.7,
+            177.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.27",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "等级划分",
+      "raw_text": "等级划分",
+      "clean_text": "等级划分",
+      "text_sha256": "7a5721cf9ca866a30646ced6faad465829df911862c4470df525e65cf3d0b785",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            145.6,
+            189.3,
+            198.4,
+            199.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.28",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "房屋划分成地基基础",
+      "raw_text": "房屋划分成地基基础\n上部承重结构和围护结构三个组\n成部分\n房屋各组成部分危险性鉴定\n应按下列等级划分\n无危险点\n有危险点\n局部危险\n整体危险\n房屋危险性鉴定\n应按下列等级划分\n结构承载力能满足正常使用要求\n未发现危险点\n房屋结构安全\n结构承载力基本能满足正常使用要求\n个别结构\n构件处于危险状态\n但不影响主体结构\n基本满足正常使用要\n求\n部分承重结构承载力不能满足正常使用要求\n局\n部出现险情\n构成局部危房\n承重结构承载力已不能满足正常使用要求\n整体出现险情\n构成整幢危房\n综合评定原则",
+      "clean_text": "房屋划分成地基基础\n上部承重结构和围护结构三个组\n成部分\n房屋各组成部分危险性鉴定\n应按下列等级划分\n无危险点\n有危险点\n局部危险\n整体危险\n房屋危险性鉴定\n应按下列等级划分\n结构承载力能满足正常使用要求\n未发现危险点\n房屋结构安全\n结构承载力基本能满足正常使用要求\n个别结构\n构件处于危险状态\n但不影响主体结构\n基本满足正常使用要\n求\n部分承重结构承载力不能满足正常使用要求\n局\n部出现险情\n构成局部危房\n承重结构承载力已不能满足正常使用要求\n整体出现险情\n构成整幢危房\n综合评定原则",
+      "text_sha256": "e306578fd72785ad5fac960d3691713d7f5ed6fc0f62487e463241d552f6d2f3",
+      "page_from": 16,
+      "page_to": 17,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            12.2,
+            213.1,
+            306.7,
+            453.3
+          ]
+        },
+        {
+          "page": 17,
+          "bbox": [
+            140.6,
+            11.5,
+            203.5,
+            22.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.29",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "房屋危险性鉴定应以整幢房屋的地基基础",
+      "raw_text": "房屋危险性鉴定应以整幢房屋的地基基础\n结构构件危\n险程度的严重性鉴定为基础\n结合历史状态\n环境影响以及发展\n趋势\n全面分析\n综合判断\n在地基基础或结构构件发生危险的判断上\n应考虑它们\n的危险是孤立的还是相关的\n当构件的危险是孤立的时\n则不构\n成结构系统的危险\n当构件的危险是相关的时\n则应联系结构的\n危险性判定其范围\n全面分析\n综合判断时\n应考虑下列因素\n各构件的破损程度\n破损构件在整幢房屋中的地位\n破损构件在整幢房屋所占的数量和比例\n结构整体周围环境的影响\n有损结构的人为因素和危险状况\n结构破损后的可修复性\n破损构件带来的经济损失",
+      "clean_text": "房屋危险性鉴定应以整幢房屋的地基基础\n结构构件危\n险程度的严重性鉴定为基础\n结合历史状态\n环境影响以及发展\n趋势\n全面分析\n综合判断\n在地基基础或结构构件发生危险的判断上\n应考虑它们\n的危险是孤立的还是相关的\n当构件的危险是孤立的时\n则不构\n成结构系统的危险\n当构件的危险是相关的时\n则应联系结构的\n危险性判定其范围\n全面分析\n综合判断时\n应考虑下列因素\n各构件的破损程度\n破损构件在整幢房屋中的地位\n破损构件在整幢房屋所占的数量和比例\n结构整体周围环境的影响\n有损结构的人为因素和危险状况\n结构破损后的可修复性\n破损构件带来的经济损失",
+      "text_sha256": "973849eb972b04c7e2d0538788ccd5980df47ad525efc3c8e1ecf59c58002a6f",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": [
+            12.2,
+            37.6,
+            306.7,
+            250.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.30",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "综合评定方法",
+      "raw_text": "综合评定方法",
+      "clean_text": "综合评定方法",
+      "text_sha256": "5b97b9a3c9ebb05cbc9aba26d1cb7f1498d13ab2f2c094a5319c02fce6232fc5",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": [
+            140.6,
+            265.1,
+            203.5,
+            275.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.31",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "根据本标准划分的房屋组成部分",
+      "raw_text": "根据本标准划分的房屋组成部分\n确定构件的总量\n并\n分别确定其危险构件的数量\n地基基础中危险构件百分数应按下式计算",
+      "clean_text": "根据本标准划分的房屋组成部分\n确定构件的总量\n并\n分别确定其危险构件的数量\n地基基础中危险构件百分数应按下式计算",
+      "text_sha256": "450856f12d0edf010cbae26fbc374d0dc5f3054d7b43e67acb6ad1966cf0de8c",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": [
+            12.2,
+            291.5,
+            306.7,
+            330.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.32",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "式中",
+      "raw_text": "式中\n地基基础中危险构件\n危险点\n百分数\n危险构件数\n构件数\n承重结构中危险构件百分数应按下式计算\n式中\n承重结构中危险构件\n危险点\n百分数\n危险柱数\n危险墙段数\n危险主梁数\n危险屋架榀数\n危险次梁数\n危险板数\n柱数\n墙段数\n主梁数\n屋架榀数\n次梁数\n板数\n围护结构中危险构件百分数应按下式计算",
+      "clean_text": "式中\n地基基础中危险构件\n危险点\n百分数\n危险构件数\n构件数\n承重结构中危险构件百分数应按下式计算\n式中\n承重结构中危险构件\n危险点\n百分数\n危险柱数\n危险墙段数\n危险主梁数\n危险屋架榀数\n危险次梁数\n危险板数\n柱数\n墙段数\n主梁数\n屋架榀数\n次梁数\n板数\n围护结构中危险构件百分数应按下式计算",
+      "text_sha256": "dd7090a89d3048a66ac0f378147f84f01dd04fce013152f854db2752ff47eaf6",
+      "page_from": 17,
+      "page_to": 18,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": [
+            12.2,
+            350.8,
+            259.4,
+            407.2
+          ]
+        },
+        {
+          "page": 18,
+          "bbox": [
+            33.3,
+            0.9,
+            281.0,
+            224.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.33",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "式中",
+      "raw_text": "式中\n围护结构中危险构件\n危险点\n百分数\n危险构件数\n构件数\n房屋组成部分\n级的隶属函数应按下式计算",
+      "clean_text": "式中\n围护结构中危险构件\n危险点\n百分数\n危险构件数\n构件数\n房屋组成部分\n级的隶属函数应按下式计算",
+      "text_sha256": "5c4f74fac3230540768693c37d37d7cfc0c94ecefc13c94e12d9f957e3893dd5",
+      "page_from": 18,
+      "page_to": 18,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 18,
+          "bbox": [
+            12.2,
+            244.7,
+            267.3,
+            302.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.34",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "式中",
+      "raw_text": "式中\n房屋组成部分\n危险构件\n危险点\n百分数\n房屋组成部分\n级的隶属函数应按下式计算",
+      "clean_text": "式中\n房屋组成部分\n危险构件\n危险点\n百分数\n房屋组成部分\n级的隶属函数应按下式计算",
+      "text_sha256": "5edeab4484773ac8360d0a2d966ef38e1704586846c5a685b83e1fc4881e0410",
+      "page_from": 18,
+      "page_to": 18,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 18,
+          "bbox": [
+            12.2,
+            322.7,
+            246.9,
+            363.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.35",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "式中",
+      "raw_text": "式中\n房屋组成部分\n危险构件\n危险点\n百分数\n房屋组成部分\n级的隶属函数应按下式计算\n式中\n房屋组成部分\n危险构件\n危险点\n百分数\n房屋组成部分\n级的隶属函数应按下式计算",
+      "clean_text": "式中\n房屋组成部分\n危险构件\n危险点\n百分数\n房屋组成部分\n级的隶属函数应按下式计算\n式中\n房屋组成部分\n危险构件\n危险点\n百分数\n房屋组成部分\n级的隶属函数应按下式计算",
+      "text_sha256": "4ab67b7af52ccb77b177f077651e8ce1fcc8e88f4de6a10e8c5cea3aa78fa51f",
+      "page_from": 18,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 18,
+          "bbox": [
+            12.2,
+            412.0,
+            246.2,
+            453.3
+          ]
+        },
+        {
+          "page": 19,
+          "bbox": [
+            12.2,
+            44.3,
+            246.9,
+            85.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.36",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "式中",
+      "raw_text": "式中\n房屋组成部分\n危险构件\n危险点\n百分数\n级的隶属函数应按下式计算",
+      "clean_text": "式中\n房屋组成部分\n危险构件\n危险点\n百分数\n级的隶属函数应按下式计算",
+      "text_sha256": "a829a64bbdc1f8e3ba7728b873f497a7769510ff106854896d41e1e41a8bafa1",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            12.2,
+            133.1,
+            206.4,
+            173.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.37",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "式中",
+      "raw_text": "式中\n地基基础\n上部承重结构\n级隶属度\n围护结构\n级的隶属函数应按下式计算",
+      "clean_text": "式中\n地基基础\n上部承重结构\n级隶属度\n围护结构\n级的隶属函数应按下式计算",
+      "text_sha256": "c2f72aaa4e4e2b59724fad175fdd52271b8caebfe9d580548eaf2aca9ab73273",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            12.2,
+            208.0,
+            210.7,
+            282.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.38",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "式中",
+      "raw_text": "式中\n地基基础\n上部承重结构\n级隶属度\n围护结构\n级的隶属函数应按下式计算",
+      "clean_text": "式中\n地基基础\n上部承重结构\n级隶属度\n围护结构\n级的隶属函数应按下式计算",
+      "text_sha256": "c2f72aaa4e4e2b59724fad175fdd52271b8caebfe9d580548eaf2aca9ab73273",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            12.2,
+            316.7,
+            210.7,
+            390.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.39",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "式中",
+      "raw_text": "式中\n地基基础\n上部承重结构\n级隶属度\n围护结构\n级的隶属函数应按下式计算",
+      "clean_text": "式中\n地基基础\n上部承重结构\n级隶属度\n围护结构\n级的隶属函数应按下式计算",
+      "text_sha256": "c2f72aaa4e4e2b59724fad175fdd52271b8caebfe9d580548eaf2aca9ab73273",
+      "page_from": 19,
+      "page_to": 20,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            12.2,
+            425.5,
+            118.0,
+            452.1
+          ]
+        },
+        {
+          "page": 20,
+          "bbox": [
+            76.0,
+            0.9,
+            211.2,
+            42.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.40",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "式中",
+      "raw_text": "式中\n地基基础\n上部承重结构\n级隶属度\n围护结构\n当隶属度为下列值时\n则为\n整幢危房\n则为\n整幢危房\n则综合判断结果为\n非危房\n则综合判断结果为\n危险点房\n则综合判断结果为\n局部危房\n则综合判断结果为\n整幢危房\n其他简易结构房屋可按本章第\n节原则直接评定\n附录\n房屋安全鉴定报告",
+      "clean_text": "式中\n地基基础\n上部承重结构\n级隶属度\n围护结构\n当隶属度为下列值时\n则为\n整幢危房\n则为\n整幢危房\n则综合判断结果为\n非危房\n则综合判断结果为\n危险点房\n则综合判断结果为\n局部危房\n则综合判断结果为\n整幢危房\n其他简易结构房屋可按本章第\n节原则直接评定\n附录\n房屋安全鉴定报告",
+      "text_sha256": "3f1482f02f835ddcc3ee2e33bad7e4620a2d1ecd9264207981973416777b842f",
+      "page_from": 20,
+      "page_to": 21,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 20,
+          "bbox": [
+            12.2,
+            76.5,
+            284.4,
+            315.1
+          ]
+        },
+        {
+          "page": 21,
+          "bbox": [
+            76.0,
+            46.5,
+            242.8,
+            60.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.41",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "报告编号",
+      "raw_text": "报告编号",
+      "clean_text": "报告编号",
+      "text_sha256": "1b8fdb6816a8b2ce35d52ae84d5c18b30d49148f5d614fa221deb5639b3aa37b",
+      "page_from": 21,
+      "page_to": 21,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 21,
+          "bbox": [
+            189.3,
+            79.9,
+            225.6,
+            89.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.42",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "一",
+      "raw_text": "一\n委托单位个人概况\n单位名称\n电\n话",
+      "clean_text": "一\n委托单位个人概况\n单位名称\n电\n话",
+      "text_sha256": "154328365985c0714a27864c84b50067cffcc3e6eff7660fc2b07b080a496ad5",
+      "page_from": 21,
+      "page_to": 21,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 21,
+          "bbox": [
+            17.2,
+            97.9,
+            196.0,
+            121.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.43",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "房屋地址",
+      "raw_text": "房屋地址\n委托日期\n二\n房屋概况\n房屋用途\n建造年份\n结构类别\n建筑面积\n平面形式\n层\n数\n产权性质\n产权证编号",
+      "clean_text": "房屋地址\n委托日期\n二\n房屋概况\n房屋用途\n建造年份\n结构类别\n建筑面积\n平面形式\n层\n数\n产权性质\n产权证编号",
+      "text_sha256": "404cda9bfa5fed146739b8994299b93d2c8225e8bafdd8c455644714c6af5d99",
+      "page_from": 21,
+      "page_to": 21,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 21,
+          "bbox": [
+            17.2,
+            129.8,
+            199.9,
+            217.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.44",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "备",
+      "raw_text": "备\n注",
+      "clean_text": "备\n注",
+      "text_sha256": "ce1f4381e92573a4e4a5734bc041ec0fb31cb8205c067d17ecef933421f4e6a4",
+      "page_from": 21,
+      "page_to": 21,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 21,
+          "bbox": [
+            20.1,
+            237.6,
+            52.3,
+            245.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.45",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "三",
+      "raw_text": "三\n房屋安全鉴定目的",
+      "clean_text": "三\n房屋安全鉴定目的",
+      "text_sha256": "1229c8b062c1b11e85b3cab01b56d9876e4b7f8acd9e197cd9062770ea879846",
+      "page_from": 21,
+      "page_to": 21,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 21,
+          "bbox": [
+            17.2,
+            265.4,
+            97.4,
+            273.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.46",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "四",
+      "raw_text": "四\n鉴定情况",
+      "clean_text": "四\n鉴定情况",
+      "text_sha256": "a1dc16052065c4970ff23df702b2ff85d84dcdb81511fdb46c646dc8fabece83",
+      "page_from": 21,
+      "page_to": 21,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 21,
+          "bbox": [
+            17.2,
+            281.5,
+            65.5,
+            289.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.47",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "五",
+      "raw_text": "五\n损坏原因分析",
+      "clean_text": "五\n损坏原因分析",
+      "text_sha256": "2415ee2cfb90080f7381639fff2869d4d9cd36c30bb2d4ca733888c67562de85",
+      "page_from": 21,
+      "page_to": 21,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 21,
+          "bbox": [
+            17.2,
+            337.4,
+            81.3,
+            345.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.48",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "六",
+      "raw_text": "六\n鉴定结论\n续表",
+      "clean_text": "六\n鉴定结论\n续表",
+      "text_sha256": "1dc1121e27c2f45b5647125291cd7887ec40d15d36554918480084920a8b8528",
+      "page_from": 21,
+      "page_to": 22,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 21,
+          "bbox": [
+            17.2,
+            393.3,
+            65.5,
+            401.4
+          ]
+        },
+        {
+          "page": 22,
+          "bbox": [
+            270.4,
+            0.9,
+            288.7,
+            10.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.49",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "七",
+      "raw_text": "七\n处理建议",
+      "clean_text": "七\n处理建议",
+      "text_sha256": "195e82446f555641e99e7abdb3a458de149798d941047f6919627e99eaaa92c8",
+      "page_from": 22,
+      "page_to": 22,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 22,
+          "bbox": [
+            17.2,
+            18.9,
+            65.5,
+            27.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.50",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "八",
+      "raw_text": "八\n检测鉴定人员",
+      "clean_text": "八\n检测鉴定人员",
+      "text_sha256": "7c7952e5db5d7f4f428f0dde93935a8e47c89eb1f8e44cc0241cfe379a2aca58",
+      "page_from": 22,
+      "page_to": 22,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 22,
+          "bbox": [
+            17.2,
+            74.8,
+            81.3,
+            82.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.51",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "九",
+      "raw_text": "九\n鉴定单位技术负责人签章\n鉴定单位\n公章",
+      "clean_text": "九\n鉴定单位技术负责人签章\n鉴定单位\n公章",
+      "text_sha256": "24618d3929bbc870e0ec0434d0a707237a2fcf7442656b75070a4a322d894f82",
+      "page_from": 22,
+      "page_to": 22,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 22,
+          "bbox": [
+            17.2,
+            129.3,
+            295.9,
+            148.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.52",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "鉴定人",
+      "raw_text": "鉴定人\n审核人\n审定人",
+      "clean_text": "鉴定人\n审核人\n审定人",
+      "text_sha256": "6d224ff72f0f9cf5d1e940f830ac6d38632acfcd96d8cea23e4f87cae5bcd371",
+      "page_from": 22,
+      "page_to": 22,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 22,
+          "bbox": [
+            17.2,
+            162.7,
+            41.5,
+            202.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.53",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "鉴定日期",
+      "raw_text": "鉴定日期\n年\n月\n日\n本标准用词说明",
+      "clean_text": "鉴定日期\n年\n月\n日\n本标准用词说明",
+      "text_sha256": "00230bf5a4f36dad33220fd4264d3f61413fb27810daec7627ea7cc5cdb57222",
+      "page_from": 22,
+      "page_to": 23,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 22,
+          "bbox": [
+            190.5,
+            210.7,
+            294.7,
+            218.7
+          ]
+        },
+        {
+          "page": 23,
+          "bbox": [
+            110.4,
+            51.8,
+            208.5,
+            65.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.54",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "为便于在执行本标准条文时区别对待",
+      "raw_text": "为便于在执行本标准条文时区别对待\n对于要求严格程\n度不同的用词说明如下\n表示很严格\n非这样做不可的\n正面词采用\n必须\n反面词采用\n严禁\n表示严格\n在正常情况下均应这样做的\n正面词采用\n应\n反面词采用\n不应\n或\n不得\n表示允许稍有选择\n在条件许可时首先这样做的\n正面词采用\n宜\n反面词采用\n不宜\n表示有选择\n在一定条件下可以这样做的\n采用\n可\n条文中指明应按其他有关标准执行的写法为\n应按\n执行\n或\n应符合\n的规定",
+      "clean_text": "为便于在执行本标准条文时区别对待\n对于要求严格程\n度不同的用词说明如下\n表示很严格\n非这样做不可的\n正面词采用\n必须\n反面词采用\n严禁\n表示严格\n在正常情况下均应这样做的\n正面词采用\n应\n反面词采用\n不应\n或\n不得\n表示允许稍有选择\n在条件许可时首先这样做的\n正面词采用\n宜\n反面词采用\n不宜\n表示有选择\n在一定条件下可以这样做的\n采用\n可\n条文中指明应按其他有关标准执行的写法为\n应按\n执行\n或\n应符合\n的规定",
+      "text_sha256": "a2836d8b831d20c9b28a8c4a45f39be6728840760e4eac63083660afa454c70f",
+      "page_from": 23,
+      "page_to": 23,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 23,
+          "bbox": [
+            12.2,
+            90.4,
+            306.7,
+            232.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    }
+  ],
   "tables": [],
   "terms": [],
   "referenced_standards": [],
@@ -3487,11 +5273,6 @@
       "part": "正文",
       "page": 20,
       "text": "节原则直接评定"
-    },
-    {
-      "part": "正文",
-      "page": 21,
-      "text": "附录"
     },
     {
       "part": "正文",

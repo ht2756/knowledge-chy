@@ -3,76 +3,6 @@
   "extractor_version": "v2.0.0",
   "items": [
     {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "7.1.6 正文内出现污染条号「7. I. 6」，疑似吞条",
-      "part": "正文",
-      "clause_no": "7.1.6",
-      "page": 91,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "D.0.1 正文内出现污染条号「0. O. 2」，疑似吞条",
-      "part": "附录",
-      "clause_no": "D.0.1",
-      "page": 188,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "D.0.3 正文内出现污染条号「0. O. 3」，疑似吞条",
-      "part": "附录",
-      "clause_no": "D.0.3",
-      "page": 188,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "1.0.3 正文内出现污染条号「1. O. 4」，疑似吞条",
-      "part": "条文说明",
-      "clause_no": "1.0.3",
-      "page": 216,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "1.0.3 正文内出现污染条号「1. O. 5」，疑似吞条",
-      "part": "条文说明",
-      "clause_no": "1.0.3",
-      "page": 216,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "1.0.5 正文内出现污染条号「1. O. 6」，疑似吞条",
-      "part": "条文说明",
-      "clause_no": "1.0.5",
-      "page": 217,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "3.1.2 正文内出现污染条号「1. o. 4」，疑似吞条",
-      "part": "条文说明",
-      "clause_no": "3.1.2",
-      "page": 220,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
       "type": "toc_body_mismatch",
       "severity": "error",
       "detail": "目录有「section 2.1 术语」，正文未解析到对应条目",
@@ -315,16 +245,6 @@
     {
       "type": "clause_number_gap",
       "severity": "warn",
-      "detail": "11.1.3 → 11.1.5 跳号（缺 1 条）",
-      "part": "正文",
-      "clause_no": "11.1.5",
-      "page": 137,
-      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
-      "source": "check"
-    },
-    {
-      "type": "clause_number_gap",
-      "severity": "warn",
       "detail": "11.4.13 → 11.4.16 跳号（缺 2 条）",
       "part": "正文",
       "clause_no": "11.4.16",
@@ -519,16 +439,6 @@
       "part": "条文说明",
       "clause_no": "3.9.7",
       "page": 242,
-      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
-      "source": "check"
-    },
-    {
-      "type": "clause_number_gap",
-      "severity": "warn",
-      "detail": "3.11.1 → 3.11.3 跳号（缺 1 条）",
-      "part": "条文说明",
-      "clause_no": "3.11.3",
-      "page": 245,
       "suggested_action": "确认缺号条文是否被吞并或本就不存在",
       "source": "check"
     },
@@ -809,16 +719,6 @@
       "part": "条文说明",
       "clause_no": "10.5.5",
       "page": 321,
-      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
-      "source": "check"
-    },
-    {
-      "type": "clause_number_gap",
-      "severity": "warn",
-      "detail": "11.1.3 → 11.1.5 跳号（缺 1 条）",
-      "part": "条文说明",
-      "clause_no": "11.1.5",
-      "page": 327,
       "suggested_action": "确认缺号条文是否被吞并或本就不存在",
       "source": "check"
     },
@@ -1545,6 +1445,17 @@
     {
       "type": "dirty_text_layer",
       "severity": "warn",
+      "detail": "2.32.22.2 文本层存在 OCR 污染字符：:;",
+      "part": "附录",
+      "clause_no": "2.32.22.2",
+      "page": 187,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
+    },
+    {
+      "type": "dirty_text_layer",
+      "severity": "warn",
       "detail": "3.7.6 文本层存在 OCR 污染字符：~",
       "part": "条文说明",
       "clause_no": "3.7.6",
@@ -1764,6 +1675,16 @@
     {
       "type": "swallowed_clause",
       "severity": "warn",
+      "detail": "7.2.1 正文行首出现独立条号「0.10.2」，疑似吞条",
+      "part": "正文",
+      "clause_no": "7.2.1",
+      "page": 92,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
       "detail": "7.2.1 正文行首出现独立条号「7.2.14」，疑似吞条",
       "part": "正文",
       "clause_no": "7.2.1",
@@ -1904,6 +1825,16 @@
     {
       "type": "swallowed_clause",
       "severity": "warn",
+      "detail": "11.1.7 正文行首出现独立条号「0.750.80」，疑似吞条",
+      "part": "正文",
+      "clause_no": "11.1.7",
+      "page": 137,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
       "detail": "11.4.11 正文行首出现独立条号「11.4.13」，疑似吞条",
       "part": "正文",
       "clause_no": "11.4.11",
@@ -1968,6 +1899,16 @@
       "part": "正文",
       "clause_no": "12.2.1",
       "page": 153,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "A.0.2 正文行首出现独立条号「0.420.01」，疑似吞条",
+      "part": "附录",
+      "clause_no": "A.0.2",
+      "page": 179,
       "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
       "source": "check"
     },
@@ -2372,6 +2313,26 @@
       "source": "check"
     },
     {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "F.1.3 正文行首出现独立条号「0.40.2」，疑似吞条",
+      "part": "条文说明",
+      "clause_no": "F.1.3",
+      "page": 354,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "F.1.3 正文行首出现独立条号「0.61.0」，疑似吞条",
+      "part": "条文说明",
+      "clause_no": "F.1.3",
+      "page": 354,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
       "type": "table_caption_missing",
       "severity": "warn",
       "detail": "表题「续表3.:3. H」未找到对应表格对象",
@@ -2704,7 +2665,7 @@
     {
       "type": "toc_title_mismatch",
       "severity": "warn",
-      "detail": "chapter 5 标题不一致：目录「结构计算分析 u」/ 正文「倍特征周期至6.0s 的区段,下降斜」",
+      "detail": "chapter 5 标题不一致：目录「结构计算分析 u」/ 正文「v」",
       "part": "",
       "clause_no": "",
       "page": 7,
@@ -2748,26 +2709,6 @@
       "part": "",
       "clause_no": "",
       "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 11 标题不一致：目录「1.昆合结构设计 ]」/ 正文「混合结构设计」",
-      "part": "",
-      "clause_no": "",
-      "page": 8,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 7 标题不一致：目录「剪力墙结构设计 .77」/ 正文「剪力墙结构设计」",
-      "part": "",
-      "clause_no": "",
-      "page": 8,
       "suggested_action": "人工核对标题用字",
       "source": "check"
     },
@@ -2862,16 +2803,6 @@
       "source": "check"
     },
     {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 1 标题不一致：目录「General Provisions」/ 正文「总则」",
-      "part": "",
-      "clause_no": "",
-      "page": 10,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
       "type": "clause_repeat_merged",
       "severity": "info",
       "detail": "正文重复条号 3.5.5：按续行并入原条（第 28 页起），未新建条文",
@@ -2908,6 +2839,16 @@
       "part": "正文",
       "clause_no": "3.5.2",
       "page": 47,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 1.21.3：按续行并入原条（第 66 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "1.21.3",
+      "page": 66,
       "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
       "source": "extract"
     },
@@ -3058,6 +2999,56 @@
       "part": "正文",
       "clause_no": "7.2.15",
       "page": 129,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 11.1.2：按续行并入原条（第 136 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "11.1.2",
+      "page": 136,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 11.1.3：按续行并入原条（第 136 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "11.1.3",
+      "page": 136,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 11.1.4：按续行并入原条（第 137 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "11.1.4",
+      "page": 137,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 11.4.1：按续行并入原条（第 141 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "11.4.1",
+      "page": 141,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 11.4.4：按续行并入原条（第 143 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "11.4.4",
+      "page": 143,
       "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
       "source": "extract"
     },
@@ -3234,6 +3225,16 @@
     {
       "type": "toc_body_mismatch",
       "severity": "info",
+      "detail": "正文有 chapter 1「总则」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 14,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
       "detail": "正文有 section 5.5「结构弹塑性分析及薄弱层弹塑性变形验算」，目录未列",
       "part": "",
       "clause_no": "",
@@ -3244,10 +3245,10 @@
     {
       "type": "toc_body_mismatch",
       "severity": "info",
-      "detail": "正文有 section 10.5「连体结构」，目录未列",
+      "detail": "正文有 chapter 11「混合结构设计」，目录未列",
       "part": "",
       "clause_no": "",
-      "page": 132,
+      "page": 136,
       "suggested_action": "确认目录是否缺项",
       "source": "check"
     },

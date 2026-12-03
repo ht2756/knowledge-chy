@@ -750,7 +750,7 @@
     {
       "clause_no": "3.3.1",
       "part": "正文",
-      "text_sha256": "a03e4411a470cf0955bd6da621f00ec3470d3c287df59773e16607ae2f22097f",
+      "text_sha256": "9433647f21d6fe076a27ad2a615f465d299f3d3a7f87bdb4f8c2dc9d21604bde",
       "page_from": 15,
       "page_to": 18,
       "verified": false,
@@ -794,7 +794,7 @@
     {
       "clause_no": "4.2.6",
       "part": "正文",
-      "text_sha256": "3e20175e873161ac16b35783e6e68be05f58dd9318cf4f5a202b6a7029fa9192",
+      "text_sha256": "76044a95497a0fb487ab894bbf076d61c2aa4d47bf09eb57e9fb803fd4a9b796",
       "page_from": 22,
       "page_to": 24,
       "verified": false,
@@ -805,7 +805,7 @@
     {
       "clause_no": "4.2.7",
       "part": "正文",
-      "text_sha256": "d46eb0a70cb675833815b8f849d621b3f0cb7fe8a10b02717bea9e63c878696b",
+      "text_sha256": "329bd0e5ff1406d319fdfd506fa4f56cd25aaba73f3a7cbc4de7efee649b5500",
       "page_from": 24,
       "page_to": 25,
       "verified": false,
@@ -860,7 +860,7 @@
     {
       "clause_no": "4.3.5",
       "part": "正文",
-      "text_sha256": "6cb8da5c86f95b74569f22fb78fcbb4cce880b440b404a9b65e65ca8865ea2f8",
+      "text_sha256": "a1b83da6782ad09d02f64fa5b577016c2dbf85d7d56471dcd48031ee38b93a38",
       "page_from": 26,
       "page_to": 28,
       "verified": false,
@@ -893,7 +893,7 @@
     {
       "clause_no": "5.1.5",
       "part": "正文",
-      "text_sha256": "712f223e6f2ec079d380a72a76f04dbc27361b47278395f8f4b55031f34692ce",
+      "text_sha256": "3767a2d122cf209697c6f64bf0a8462ea26ed0f71c7648e8938d56e008a4b89d",
       "page_from": 29,
       "page_to": 29,
       "verified": false,
@@ -937,7 +937,7 @@
     {
       "clause_no": "5.2.5",
       "part": "正文",
-      "text_sha256": "519c977bfb998e57a15a4a442284839eeae7287088a713c785966088a15d9685",
+      "text_sha256": "8b79286c5d994895378e4d1fcbf85a7f69d0a016ce32fde7e3df3612e25bcc8e",
       "page_from": 29,
       "page_to": 33,
       "verified": false,
@@ -981,7 +981,7 @@
     {
       "clause_no": "6.1.4",
       "part": "正文",
-      "text_sha256": "c74dd630cc0b31a0405a58e8d0691a11686f53065ac7f79586bf88682dc75967",
+      "text_sha256": "009124ca96fd199a0bb5e8fe8309d05142e3cfc0133a8ee7186dd25b83cb38ed",
       "page_from": 33,
       "page_to": 33,
       "verified": false,
@@ -1816,5 +1816,5 @@
     }
   ],
   "verified_count": 0,
-  "ledger_sha256": "6fcabeeaecb249ff3949e04594dc8400b0bdcafd64f2b51cfabd29e3adf3444f"
+  "ledger_sha256": "5ed08ee5eaa03563ec5d4027d76317171d26d44e754513f1dbbf6adeb99272cb"
 }

@@ -3,26 +3,6 @@
   "extractor_version": "v2.0.0",
   "items": [
     {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "9.0.4 正文内出现污染条号「9. o. 7」，疑似吞条",
-      "part": "正文",
-      "clause_no": "9.0.4",
-      "page": 55,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "9.0.5 正文内出现污染条号「9. o. 5」，疑似吞条",
-      "part": "正文",
-      "clause_no": "9.0.5",
-      "page": 55,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
       "type": "toc_body_mismatch",
       "severity": "error",
       "detail": "目录有「chapter 2 术语」，正文未解析到对应条目",
@@ -1183,6 +1163,16 @@
       "source": "extract"
     },
     {
+      "type": "clause_number_out_of_order",
+      "severity": "warn",
+      "detail": "4.4.6 → 4.4.0 条号未递增",
+      "part": "正文",
+      "clause_no": "4.4.0",
+      "page": 20,
+      "suggested_action": "核对是否跨页/OCR 导致条号错位",
+      "source": "check"
+    },
+    {
       "type": "dirty_text_layer",
       "severity": "warn",
       "detail": "5.6.12 文本层存在 OCR 污染字符：士",
@@ -1372,6 +1362,16 @@
     {
       "type": "swallowed_clause",
       "severity": "warn",
+      "detail": "4.4.0 正文行首出现独立条号「4.04.0」，疑似吞条",
+      "part": "正文",
+      "clause_no": "4.4.0",
+      "page": 20,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
       "detail": "4.3.7 正文行首出现独立条号「4.3.8」，疑似吞条",
       "part": "条文说明",
       "clause_no": "4.3.7",
@@ -1500,202 +1500,22 @@
       "source": "check"
     },
     {
+      "type": "toc_body_mismatch",
+      "severity": "warn",
+      "detail": "正文 7 个章级标题中有 3 个未出现在目录：['7', '8', '9']",
+      "part": "",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "确认目录是否漏项或正文章号是否 OCR 误读",
+      "source": "check"
+    },
+    {
       "type": "toc_title_mismatch",
       "severity": "warn",
       "detail": "chapter 5 标题不一致：目录「保温与隔热工程」/ 正文「2m 靠尺和塞尺检查」",
       "part": "",
       "clause_no": "",
       "page": 6,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 8 标题不一致：目录「Detail Construction Projects」/ 正文「细部构造工程」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 9 标题不一致：目录「Roof Project Quality Acceptance」/ 正文「屋面工程验收」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 7.1 标题不一致：目录「General Requirements」/ 正文「一殷规定」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 7.2 标题不一致：目录「Sintering Tile and Concrete Tile Pavement」/ 正文「烧结瓦和混凝土瓦铺装」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 7.3 标题不一致：目录「Asphalt Tile Pavement • •」/ 正文「沥青瓦铺装」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 7.4 标题不一致：目录「Metal Plate Pavement」/ 正文「金属板铺装」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 7.5 标题不一致：目录「Glass Lighting Plate Pavement」/ 正文「玻璃采光顶铺装」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 8.1 标题不一致：目录「General Requirements」/ 正文「一般规定」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 8.10 标题不一致：目录「Facilities Base」/ 正文「设施基座」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 8.11 标题不一致：目录「Ridge of a R,∞f」/ 正文「屋脊」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 8.12 标题不一致：目录「R,∞f Windows」/ 正文「屋顶菌」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 8.2 标题不一致：目录「Comice」/ 正文「檐口」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 8.3 标题不一致：目录「Eaves Gutter and Gutter」/ 正文「檐沟和天沟」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 8.4 标题不一致：目录「Parapet and Gable」/ 正文「女儿墙和山墙」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 8.5 标题不一致：目录「Mizuochi Port」/ 正文「水落口」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 8.6 标题不一致：目录「Deformation loint」/ 正文「变形缝」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 8.7 标题不一致：目录「Exsertion Piping」/ 正文「伸出屋面管道」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 8.8 标题不一致：目录「Roof Passageway」/ 正文「屋面出入口」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 8.9 标题不一致：目录「Anti-Beam Water Hole」/ 正文「反梁过水孔」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
       "suggested_action": "人工核对标题用字",
       "source": "check"
     },
@@ -1716,6 +1536,196 @@
       "part": "",
       "clause_no": "",
       "page": 38,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 7.1「一殷规定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 38,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 7.2「烧结瓦和混凝土瓦铺装」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 38,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 7.3「沥青瓦铺装」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 40,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 7.4「金属板铺装」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 42,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 7.5「玻璃采光顶铺装」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 43,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 8「细部构造工程」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 47,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.1「一般规定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 47,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.2「檐口」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 47,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.3「檐沟和天沟」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 48,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.4「女儿墙和山墙」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 48,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.5「水落口」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 49,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.6「变形缝」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 50,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.7「伸出屋面管道」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 50,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.8「屋面出入口」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 51,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.10「设施基座」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 52,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.9「反梁过水孔」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 52,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.11「屋脊」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 53,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.12「屋顶菌」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 53,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 9「屋面工程验收」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 55,
       "suggested_action": "确认目录是否缺项",
       "source": "check"
     },

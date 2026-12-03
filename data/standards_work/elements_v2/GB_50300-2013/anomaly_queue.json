@@ -3,16 +3,6 @@
   "extractor_version": "v2.0.0",
   "items": [
     {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "3.0.9 正文内出现污染条号「3. O. 9」，疑似吞条",
-      "part": "条文说明",
-      "clause_no": "3.0.9",
-      "page": 52,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
       "type": "clause_number_gap",
       "severity": "warn",
       "detail": "2.0.9 → 2.0.11 跳号（缺 1 条）",
@@ -763,16 +753,6 @@
       "source": "check"
     },
     {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 2 标题不一致：目录「Terms」/ 正文「术语」",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
       "type": "clause_repeat_merged",
       "severity": "info",
       "detail": "正文重复条号 2.0.1：按续行并入原条（第 9 页起），未新建条文",
@@ -791,6 +771,16 @@
       "page": 44,
       "suggested_action": "",
       "source": "extract"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 2「术语」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 9,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
     }
   ]
 }

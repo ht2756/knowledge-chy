@@ -3,26 +3,6 @@
   "extractor_version": "v2.0.0",
   "items": [
     {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "3.0.2 正文内出现污染条号「3. O. 2」，疑似吞条",
-      "part": "正文",
-      "clause_no": "3.0.2",
-      "page": 13,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "3.0.5 正文内出现污染条号「3. O. 5」，疑似吞条",
-      "part": "正文",
-      "clause_no": "3.0.5",
-      "page": 14,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
       "type": "clause_number_gap",
       "severity": "warn",
       "detail": "4.11.9 → 4.11.11 跳号（缺 1 条）",
@@ -1136,26 +1116,6 @@
       "clause_no": "",
       "page": 85,
       "suggested_action": "",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 5 标题不一致：目录「屋面工程施工」/ 正文「金属屋脊盖板在两坡面金属板上的搭盖宽度不应小」",
-      "part": "",
-      "clause_no": "",
-      "page": 6,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 4.6 标题不一致：目录「接缝密封防水设计 ‘」/ 正文「接缝密封防水设计」",
-      "part": "",
-      "clause_no": "",
-      "page": 6,
-      "suggested_action": "人工核对标题用字",
       "source": "check"
     },
     {

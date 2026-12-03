@@ -3,16 +3,6 @@
   "extractor_version": "v2.0.0",
   "items": [
     {
-      "type": "toc_body_mismatch",
-      "severity": "error",
-      "detail": "目录有「chapter S$ 砌体结构pp」，正文未解析到对应条目",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
-      "source": "check"
-    },
-    {
       "type": "clause_number_gap",
       "severity": "warn",
       "detail": "1.0.1 → 1.0.3 跳号（缺 1 条）",
@@ -1440,7 +1430,7 @@
     {
       "type": "toc_body_mismatch",
       "severity": "warn",
-      "detail": "正文 16 个章级标题中有 15 个未出现在目录：['1', '2', '3', '4', '5', '6', '8', '9']",
+      "detail": "正文 16 个章级标题中有 13 个未出现在目录：['1', '3', '4', '6', '8', '9', '10', '11']",
       "part": "",
       "clause_no": "",
       "page": null,
@@ -1450,7 +1440,7 @@
     {
       "type": "toc_title_mismatch",
       "severity": "warn",
-      "detail": "chapter 7 标题不一致：目录「钢结构.怕ppp」/ 正文「工程重大问题处理记录.」",
+      "detail": "section 3.4 标题不一致：目录「房屋建筑修缮现场可期与施工组织设计」/ 正文「房屋建筑修缮现场查勘与施工组织设计」",
       "part": "",
       "clause_no": "",
       "page": 9,
@@ -1460,70 +1450,10 @@
     {
       "type": "toc_title_mismatch",
       "severity": "warn",
-      "detail": "section 3.3 标题不一致：目录「房屋建筑修缮方案与设计 pp」/ 正文「房屋建筑修缮方案与设计」",
+      "detail": "section 5.3 标题不一致：目录「砌体结构维修与加国施工质量验收和」/ 正文「砌体结构维修与加固施工质量验收」",
       "part": "",
       "clause_no": "",
       "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 3.4 标题不一致：目录「房屋建筑修缮现场可期与施工组织设计 ppp」/ 正文「房屋建筑修缮现场查勘与施工组织设计」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 3.5 标题不一致：目录「”房屋建筑修缮的建筑材料和构配件 ee」/ 正文「房屋建筑修缮的建筑材料和构配件」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 3.8 标题不一致：目录「”房屋建筑修缮施工的安全与环境保护:ee」/ 正文「房屋建筑修缮施工的安全与环境保护」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 4.3 标题不一致：目录「地基基础维修与加固施工质量验收e」/ 正文「地基基础维修与加固施工质量验收」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 5.3 标题不一致：目录「,砌体结构维修与加国施工质量验收和ee」/ 正文「砌体结构维修与加固施工质量验收」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 16.2 标题不一致：目录「智能建筑修缮定案.ppp 163 16.3 火灾自动报警系统修缮施工质量验收」/ 正文「智能建筑修缮定案」",
-      "part": "",
-      "clause_no": "",
-      "page": 12,
       "suggested_action": "人工核对标题用字",
       "source": "check"
     },
@@ -1544,16 +1474,6 @@
       "part": "",
       "clause_no": "",
       "page": 19,
-      "suggested_action": "确认目录是否缺项",
-      "source": "check"
-    },
-    {
-      "type": "toc_body_mismatch",
-      "severity": "info",
-      "detail": "正文有 chapter 2「术 语」，目录未列",
-      "part": "",
-      "clause_no": "",
-      "page": 20,
       "suggested_action": "确认目录是否缺项",
       "source": "check"
     },
@@ -1620,50 +1540,170 @@
     {
       "type": "toc_body_mismatch",
       "severity": "info",
-      "detail": "正文有 chapter 5「分部工程实体抽样验收记录报告.」，目录未列",
+      "detail": "正文有 section 4.1「一般规定」，目录未列",
       "part": "",
       "clause_no": "",
-      "page": 30,
+      "page": 34,
       "suggested_action": "确认目录是否缺项",
       "source": "check"
     },
     {
       "type": "toc_body_mismatch",
       "severity": "info",
-      "detail": "正文有 chapter 6「施工过程中的监测报告.」，目录未列",
+      "detail": "正文有 section 4.2「地基基础维修与加固定案」，目录未列",
       "part": "",
       "clause_no": "",
-      "page": 30,
+      "page": 34,
       "suggested_action": "确认目录是否缺项",
       "source": "check"
     },
     {
       "type": "toc_body_mismatch",
       "severity": "info",
-      "detail": "正文有 chapter 8「楔形塞尺检查」，目录未列",
+      "detail": "正文有 section 5.1「一般规定」，目录未列",
       "part": "",
       "clause_no": "",
-      "page": 45,
+      "page": 40,
       "suggested_action": "确认目录是否缺项",
       "source": "check"
     },
     {
       "type": "toc_body_mismatch",
       "severity": "info",
-      "detail": "正文有 chapter 10「其他必要的文件和记录.」，目录未列",
+      "detail": "正文有 section 5.2「砌体结构维修与加固定案」，目录未列",
       "part": "",
       "clause_no": "",
-      "page": 51,
+      "page": 40,
       "suggested_action": "确认目录是否缺项",
       "source": "check"
     },
     {
       "type": "toc_body_mismatch",
       "severity": "info",
-      "detail": "正文有 chapter 9「施工检验记录.」，目录未列",
+      "detail": "正文有 chapter 6「涉及结构安全的实体检验报告.」，目录未列",
       "part": "",
       "clause_no": "",
-      "page": 51,
+      "page": 43,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 6.1「一般规定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 48,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 6.2「钢筋混凝土结构维修与加固定案」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 48,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 6.3「钢筋混凝土结构维修与加固施工质量验收」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 50,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 7.1「一般规定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 55,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 7.2「钢结构维修与加固定案」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 55,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 7.3「钢结构维修与加固施工质量验收」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 57,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 8「其他必要的文件和记录.」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 58,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.1「一般规定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 61,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.2「木结构维修与加固定案」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 61,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.3「木结构维修与加固施工质量验收」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 62,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 10「涉及结构安全的实体检验报告.」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 64,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 9「检验批和分项工程验收记录.」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 64,
       "suggested_action": "确认目录是否缺项",
       "source": "check"
     },

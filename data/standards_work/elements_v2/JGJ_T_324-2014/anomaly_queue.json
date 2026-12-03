@@ -13,46 +13,6 @@
       "source": "check"
     },
     {
-      "type": "toc_body_mismatch",
-      "severity": "error",
-      "detail": "目录有「chapter 10 Optical Performance」，正文未解析到对应条目",
-      "part": "",
-      "clause_no": "",
-      "page": 10,
-      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
-      "source": "check"
-    },
-    {
-      "type": "toc_body_mismatch",
-      "severity": "error",
-      "detail": "目录有「section 10.2 Sampling and Requirements」，正文未解析到对应条目",
-      "part": "",
-      "clause_no": "",
-      "page": 10,
-      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
-      "source": "check"
-    },
-    {
-      "type": "toc_body_mismatch",
-      "severity": "error",
-      "detail": "目录有「section 10.3 Field Test .38」，正文未解析到对应条目",
-      "part": "",
-      "clause_no": "",
-      "page": 10,
-      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
-      "source": "check"
-    },
-    {
-      "type": "toc_body_mismatch",
-      "severity": "error",
-      "detail": "目录有「section 11.2 Sampling and Requirements .41」，正文未解析到对应条目",
-      "part": "",
-      "clause_no": "",
-      "page": 10,
-      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
-      "source": "check"
-    },
-    {
       "type": "clause_number_gap",
       "severity": "warn",
       "detail": "11.1.1 → 11.1.5 跳号（缺 3 条）",
@@ -258,7 +218,7 @@
       "severity": "warn",
       "detail": "表题「表10. 4 . 1 分光光度计的波长范围」未找到对应表格对象",
       "part": "正文",
-      "clause_no": "",
+      "clause_no": "10.4.1",
       "page": 49,
       "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
       "source": "extract"
@@ -276,7 +236,7 @@
     {
       "type": "toc_body_mismatch",
       "severity": "warn",
-      "detail": "正文 9 个章级标题中有 6 个未出现在目录：['2', '3', '4', '5', '6', '7']",
+      "detail": "正文 15 个章级标题中有 12 个未出现在目录：['2', '3', '4', '5', '6', '7', '10', '11']",
       "part": "",
       "clause_no": "",
       "page": null,
@@ -340,26 +300,6 @@
       "part": "",
       "clause_no": "",
       "page": 8,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 10.4 标题不一致：目录「Lab Test .39」/ 正文「实验室检测」",
-      "part": "",
-      "clause_no": "",
-      "page": 10,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 11.3 标题不一致：目录「Field Test .42」/ 正文「现场检测」",
-      "part": "",
-      "clause_no": "",
-      "page": 10,
       "suggested_action": "人工核对标题用字",
       "source": "check"
     },
@@ -496,6 +436,56 @@
     {
       "type": "toc_body_mismatch",
       "severity": "info",
+      "detail": "正文有 chapter 10「光学性能」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 15,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 11「抗冲击性能」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 15,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 12「平面内变形性能」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 15,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 13「抗震性能」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 15,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 14「抗爆炸冲击波性能」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 15,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
       "detail": "正文有 chapter 6「水密性能」，目录未列",
       "part": "",
       "clause_no": "",
@@ -510,6 +500,16 @@
       "part": "",
       "clause_no": "",
       "page": 15,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 chapter 15「丨」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 34,
       "suggested_action": "确认目录是否缺项",
       "source": "check"
     }

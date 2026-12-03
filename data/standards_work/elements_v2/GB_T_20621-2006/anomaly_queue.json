@@ -13,16 +13,6 @@
       "source": "check"
     },
     {
-      "type": "doc_type_low_confidence",
-      "severity": "warn",
-      "detail": "文档类型路由证据不足，按 engineering_standard 解析：无明确路由证据，默认按工程标准解析",
-      "part": "",
-      "clause_no": "",
-      "page": null,
-      "suggested_action": "用 --doc-type 显式指定后重跑",
-      "source": "extract"
-    },
-    {
       "type": "toc_missing",
       "severity": "warn",
       "detail": "未解析到目录条目，无法做目录与正文对账",

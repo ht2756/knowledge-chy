@@ -3,23 +3,13 @@
   "extractor_version": "v2.0.0",
   "items": [
     {
-      "type": "structure_error",
-      "severity": "error",
-      "detail": "零条文：结构拆分未产出任何条文/块",
-      "part": "",
-      "clause_no": "",
-      "page": null,
-      "suggested_action": "检查 doc_type 路由与正文起始页，必要时人工补录",
-      "source": "check"
-    },
-    {
-      "type": "doc_type_low_confidence",
+      "type": "text_layer_unreadable_numbering",
       "severity": "warn",
-      "detail": "文档类型路由证据不足，按 engineering_standard 解析：无明确路由证据，默认按工程标准解析",
-      "part": "",
+      "detail": "正文文本层未识别到可切分的法定条号（数字缺失或被排版打散），已按章节与段落生成 89 个 synthetic 块",
+      "part": "正文",
       "clause_no": "",
       "page": null,
-      "suggested_action": "用 --doc-type 显式指定后重跑",
+      "suggested_action": "需要法定条号时须 OCR 或人工补录；synthetic 块不可作为条号引用",
       "source": "extract"
     },
     {

@@ -1183,9 +1183,9 @@
     {
       "clause_no": "1.0.3",
       "part": "条文说明",
-      "text_sha256": "d5f8a3c251860adc37b026e5efb8e5f917cd9b39e39d205fc4f0527b2b474db6",
+      "text_sha256": "ca9e0412c4f65d17f9647f0f470642a47cfab75b56bd8aa7c7c628cd7add2a5c",
       "page_from": 47,
-      "page_to": 48,
+      "page_to": 47,
       "verified": false,
       "reviewed_by": "",
       "reviewed_on": null,
@@ -1545,5 +1545,5 @@
     }
   ],
   "verified_count": 0,
-  "ledger_sha256": "127f40a32296fd043a9b5b583aead294e689fa1089c2e8e6ff360df6b1ec3772"
+  "ledger_sha256": "f1fc33d85e00914fce67fb04c1038889a0542b8088ae84eb981dd51e98af5e1e"
 }

@@ -459,7 +459,10 @@
       "char_count": 135,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.1",
+        "S1.2"
+      ]
     },
     {
       "page": 7,
@@ -470,7 +473,11 @@
       "char_count": 163,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.2",
+        "S1.3",
+        "S1.4"
+      ]
     },
     {
       "page": 8,
@@ -481,7 +488,11 @@
       "char_count": 147,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.4",
+        "S1.5",
+        "S1.6"
+      ]
     },
     {
       "page": 9,
@@ -492,7 +503,13 @@
       "char_count": 295,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.10",
+        "S1.6",
+        "S1.7",
+        "S1.8",
+        "S1.9"
+      ]
     },
     {
       "page": 10,
@@ -503,7 +520,13 @@
       "char_count": 393,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.10",
+        "S1.11",
+        "S1.12",
+        "S1.13",
+        "S1.14"
+      ]
     },
     {
       "page": 11,
@@ -514,7 +537,12 @@
       "char_count": 507,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.14",
+        "S1.15",
+        "S1.16",
+        "S1.17"
+      ]
     },
     {
       "page": 12,
@@ -525,7 +553,12 @@
       "char_count": 469,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.17",
+        "S1.18",
+        "S1.19",
+        "S1.20"
+      ]
     },
     {
       "page": 13,
@@ -536,7 +569,11 @@
       "char_count": 498,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.20",
+        "S1.21",
+        "S1.22"
+      ]
     },
     {
       "page": 14,
@@ -547,7 +584,11 @@
       "char_count": 478,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.22",
+        "S1.23",
+        "S1.24"
+      ]
     },
     {
       "page": 15,
@@ -558,7 +599,9 @@
       "char_count": 174,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.24"
+      ]
     },
     {
       "page": 16,
@@ -569,7 +612,13 @@
       "char_count": 345,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.24",
+        "S1.25",
+        "S1.26",
+        "S1.27",
+        "S1.28"
+      ]
     },
     {
       "page": 17,
@@ -580,7 +629,13 @@
       "char_count": 349,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.28",
+        "S1.29",
+        "S1.30",
+        "S1.31",
+        "S1.32"
+      ]
     },
     {
       "page": 18,
@@ -591,7 +646,12 @@
       "char_count": 196,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.32",
+        "S1.33",
+        "S1.34",
+        "S1.35"
+      ]
     },
     {
       "page": 19,
@@ -602,7 +662,13 @@
       "char_count": 136,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.35",
+        "S1.36",
+        "S1.37",
+        "S1.38",
+        "S1.39"
+      ]
     },
     {
       "page": 20,
@@ -613,7 +679,10 @@
       "char_count": 134,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.39",
+        "S1.40"
+      ]
     },
     {
       "page": 21,
@@ -624,7 +693,17 @@
       "char_count": 101,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.40",
+        "S1.41",
+        "S1.42",
+        "S1.43",
+        "S1.44",
+        "S1.45",
+        "S1.46",
+        "S1.47",
+        "S1.48"
+      ]
     },
     {
       "page": 22,
@@ -635,7 +714,14 @@
       "char_count": 48,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.48",
+        "S1.49",
+        "S1.50",
+        "S1.51",
+        "S1.52",
+        "S1.53"
+      ]
     },
     {
       "page": 23,
@@ -646,7 +732,10 @@
       "char_count": 181,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.53",
+        "S1.54"
+      ]
     }
   ]
 }

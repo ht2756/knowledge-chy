@@ -21,7 +21,7 @@
     },
     {
       "physical_page": 2,
-      "role": "body",
+      "role": "toc",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 213,
@@ -38,7 +38,7 @@
     },
     {
       "physical_page": 3,
-      "role": "body",
+      "role": "toc",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 869,
@@ -55,7 +55,7 @@
     },
     {
       "physical_page": 4,
-      "role": "body",
+      "role": "toc",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 919,
@@ -72,7 +72,7 @@
     },
     {
       "physical_page": 5,
-      "role": "body",
+      "role": "toc",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 857,
@@ -89,7 +89,7 @@
     },
     {
       "physical_page": 6,
-      "role": "body",
+      "role": "toc",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 1009,
@@ -106,7 +106,7 @@
     },
     {
       "physical_page": 7,
-      "role": "body",
+      "role": "toc",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 1017,
@@ -123,7 +123,7 @@
     },
     {
       "physical_page": 8,
-      "role": "body",
+      "role": "toc",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 771,
@@ -140,7 +140,7 @@
     },
     {
       "physical_page": 9,
-      "role": "body",
+      "role": "toc",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 760,
@@ -157,7 +157,7 @@
     },
     {
       "physical_page": 10,
-      "role": "body",
+      "role": "toc",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 1397,
@@ -174,7 +174,7 @@
     },
     {
       "physical_page": 11,
-      "role": "body",
+      "role": "toc",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 262,
@@ -191,7 +191,7 @@
     },
     {
       "physical_page": 12,
-      "role": "body",
+      "role": "toc",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 161,
@@ -221,8 +221,8 @@
     },
     {
       "page": 2,
-      "role": "body",
-      "part": "正文",
+      "role": "toc",
+      "part": "",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 213,
@@ -232,8 +232,8 @@
     },
     {
       "page": 3,
-      "role": "body",
-      "part": "正文",
+      "role": "toc",
+      "part": "",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 869,
@@ -243,8 +243,8 @@
     },
     {
       "page": 4,
-      "role": "body",
-      "part": "正文",
+      "role": "toc",
+      "part": "",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 919,
@@ -254,8 +254,8 @@
     },
     {
       "page": 5,
-      "role": "body",
-      "part": "正文",
+      "role": "toc",
+      "part": "",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 857,
@@ -265,8 +265,8 @@
     },
     {
       "page": 6,
-      "role": "body",
-      "part": "正文",
+      "role": "toc",
+      "part": "",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 1009,
@@ -276,8 +276,8 @@
     },
     {
       "page": 7,
-      "role": "body",
-      "part": "正文",
+      "role": "toc",
+      "part": "",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 1017,
@@ -287,8 +287,8 @@
     },
     {
       "page": 8,
-      "role": "body",
-      "part": "正文",
+      "role": "toc",
+      "part": "",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 771,
@@ -298,8 +298,8 @@
     },
     {
       "page": 9,
-      "role": "body",
-      "part": "正文",
+      "role": "toc",
+      "part": "",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 760,
@@ -309,8 +309,8 @@
     },
     {
       "page": 10,
-      "role": "body",
-      "part": "正文",
+      "role": "toc",
+      "part": "",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 1397,
@@ -320,8 +320,8 @@
     },
     {
       "page": 11,
-      "role": "body",
-      "part": "正文",
+      "role": "toc",
+      "part": "",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 262,
@@ -331,8 +331,8 @@
     },
     {
       "page": 12,
-      "role": "body",
-      "part": "正文",
+      "role": "toc",
+      "part": "",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 161,

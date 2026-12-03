@@ -1470,8 +1470,162 @@
       "reviewed_by": "",
       "reviewed_on": null,
       "ai_diff_note": null
+    },
+    {
+      "clause_no": "1.503.50.50",
+      "part": "附录",
+      "text_sha256": "aa8d5b659935a34f4003db6885015d28de3c5a673321a544cd290b23e165902b",
+      "page_from": 14,
+      "page_to": 14,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "1.502.0",
+      "part": "附录",
+      "text_sha256": "f5636123f00149597e7697a9ac853883e4c629b49ad360ece1f6f50d386fccf4",
+      "page_from": 14,
+      "page_to": 14,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "1.503.0",
+      "part": "附录",
+      "text_sha256": "f9182aa3a51b0b54ac3977ec0705a57a6cbdef04c3e133aa727f0cd1a871920f",
+      "page_from": 14,
+      "page_to": 14,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "1.3.0",
+      "part": "附录",
+      "text_sha256": "98462ff598efcd53f1532d3ae51f5ef9d03b96469fbcc242ba05097d2dd4251b",
+      "page_from": 14,
+      "page_to": 14,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "1.202.1.20",
+      "part": "附录",
+      "text_sha256": "316c3fbfc1738244471e334018d0a63e5f6668ef3ccc570622ea5d8975ff0557",
+      "page_from": 14,
+      "page_to": 14,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "1.203.1.0",
+      "part": "附录",
+      "text_sha256": "ea65deb7bd89979f4427d6cc4d5b44651d7c630fb3e4ff6e714aa983d46abd56",
+      "page_from": 14,
+      "page_to": 14,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "1.205.2.0",
+      "part": "附录",
+      "text_sha256": "8282eee8034dca03182001f798dddeb7db9169979840fc8110a3d2b3cdb5de00",
+      "page_from": 14,
+      "page_to": 15,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.2.1.0",
+      "part": "附录",
+      "text_sha256": "e99aa559d30396b1300abfbb9613c56238c08853abd0a3622b5b3e092f68d3ec",
+      "page_from": 15,
+      "page_to": 15,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.2.0",
+      "part": "附录",
+      "text_sha256": "faf934d0af396c3d4a1c76e24198345b6fc8928c63c877f2af3ad16577ef1463",
+      "page_from": 15,
+      "page_to": 15,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "1.3.0.50",
+      "part": "附录",
+      "text_sha256": "e555c2d4da6f34cfd71afff905f99222361b5b569f1ad591a029da2496e21a4a",
+      "page_from": 15,
+      "page_to": 15,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "5.5.1.50",
+      "part": "附录",
+      "text_sha256": "a68a8fa93a2cea0a28d841e1c667f82c7b17ed7137124954b1079fb223f8900a",
+      "page_from": 15,
+      "page_to": 15,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.5.0",
+      "part": "附录",
+      "text_sha256": "f2662e19d85c3a79cff706c09afd0c7394acaf3b3ae74ba1ec3d7164b3483b7c",
+      "page_from": 15,
+      "page_to": 15,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "1.2.0.75",
+      "part": "附录",
+      "text_sha256": "ac472d90b7b6449ac28598ef54283d3fdf60b965a49cb424e42428e84a95a42d",
+      "page_from": 15,
+      "page_to": 15,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "1.1.0.50",
+      "part": "附录",
+      "text_sha256": "b63f9d761618de25370d14c6d0c04106ba53de43ad3451fa33a783259dec8f8b",
+      "page_from": 15,
+      "page_to": 16,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
     }
   ],
   "verified_count": 0,
-  "ledger_sha256": "8c17e29e4140f191698b7e74e5de4cc346f61336099baa8b08a8e490f5c931ef"
+  "ledger_sha256": "67a128a426c73daf58774769767f710d11aa557ceb42d559063d06e7aa699f51"
 }

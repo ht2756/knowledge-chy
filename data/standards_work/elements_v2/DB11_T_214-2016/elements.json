@@ -3948,13 +3948,457 @@
       "is_mandatory": true,
       "extraction_source": "text_layer",
       "needs_review": true
+    },
+    {
+      "clause_no": "1.503.50.50",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录A",
+      "heading": "",
+      "raw_text": "1.50 \n3.5 \n0.50 \n通讯电缆 \n1.50 \n3.5 \n0.50 \n给水管 ",
+      "clean_text": "1.503.50.50",
+      "text_sha256": "aa8d5b659935a34f4003db6885015d28de3c5a673321a544cd290b23e165902b",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": 11,
+      "book_page_to": 11,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            107.3,
+            257.4,
+            497.6,
+            298.6
+          ]
+        }
+      ],
+      "tables": [
+        "A.1"
+      ],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.502.0",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录A",
+      "heading": "",
+      "raw_text": "1.50 \n2.0 \n排水管 ",
+      "clean_text": "1.502.0",
+      "text_sha256": "f5636123f00149597e7697a9ac853883e4c629b49ad360ece1f6f50d386fccf4",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": 11,
+      "book_page_to": 11,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            111.8,
+            289.6,
+            375.8,
+            314.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.503.0",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录A",
+      "heading": "",
+      "raw_text": "1.50 \n3.0 \n排水盲沟 ",
+      "clean_text": "1.503.0",
+      "text_sha256": "f9182aa3a51b0b54ac3977ec0705a57a6cbdef04c3e133aa727f0cd1a871920f",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": 11,
+      "book_page_to": 11,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            107.3,
+            305.7,
+            375.8,
+            330.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.3.0",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录A",
+      "heading": "",
+      "raw_text": "1.00 \n3.0 \n消防笼头 ",
+      "clean_text": "1.003.0",
+      "text_sha256": "98462ff598efcd53f1532d3ae51f5ef9d03b96469fbcc242ba05097d2dd4251b",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": 11,
+      "book_page_to": 11,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            107.3,
+            321.7,
+            375.8,
+            346.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.202.1.20",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录A",
+      "heading": "",
+      "raw_text": "1.20 \n2.0 \n1.20 \n煤气管道（低中压） ",
+      "clean_text": "1.202.01.20",
+      "text_sha256": "316c3fbfc1738244471e334018d0a63e5f6668ef3ccc570622ea5d8975ff0557",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": 11,
+      "book_page_to": 11,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            84.8,
+            337.8,
+            497.6,
+            363.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.203.1.0",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录A",
+      "heading": "",
+      "raw_text": "1.20 \n3.0 \n1.00 \n热力管 ",
+      "clean_text": "1.203.01.00",
+      "text_sha256": "ea65deb7bd89979f4427d6cc4d5b44651d7c630fb3e4ff6e714aa983d46abd56",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": 11,
+      "book_page_to": 11,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            111.8,
+            354.0,
+            497.6,
+            379.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.205.2.0",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录A",
+      "heading": "",
+      "raw_text": "1.20 \n5.0 \n2.00 \n注： 乔木与地下管线的距离是指乔木树干基部的外缘与管线外缘的净距离。灌木或绿篱与地下管线的距离是指地表处\n分蘖枝干中最外的枝干基部的外缘与管线外缘的净距离。 \nB  \nC ",
+      "clean_text": "B  \nC ",
+      "text_sha256": "8282eee8034dca03182001f798dddeb7db9169979840fc8110a3d2b3cdb5de00",
+      "page_from": 14,
+      "page_to": 15,
+      "book_page_from": 11,
+      "book_page_to": 12,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            70.8,
+            370.1,
+            534.4,
+            411.3
+          ]
+        },
+        {
+          "page": 15,
+          "bbox": [
+            288.2,
+            86.5,
+            307.1,
+            99.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.2.1.0",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录B",
+      "heading": "",
+      "raw_text": "2.00 \n2.00 \n1.00 \n地上杆柱 ",
+      "clean_text": "2.002.001.00",
+      "text_sha256": "e99aa559d30396b1300abfbb9613c56238c08853abd0a3622b5b3e092f68d3ec",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": 12,
+      "book_page_to": 12,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": [
+            93.0,
+            257.4,
+            483.4,
+            282.5
+          ]
+        }
+      ],
+      "tables": [
+        "B.1"
+      ],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.2.0",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录B",
+      "heading": "",
+      "raw_text": "2.00 \n2.00 \n挡土墙 ",
+      "clean_text": "2.002.00",
+      "text_sha256": "faf934d0af396c3d4a1c76e24198345b6fc8928c63c877f2af3ad16577ef1463",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": 12,
+      "book_page_to": 12,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": [
+            97.6,
+            273.5,
+            363.8,
+            298.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.3.0.50",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录B",
+      "heading": "",
+      "raw_text": "1.00 \n3.00 \n0.50 \n楼房 ",
+      "clean_text": "1.003.000.50",
+      "text_sha256": "e555c2d4da6f34cfd71afff905f99222361b5b569f1ad591a029da2496e21a4a",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": 12,
+      "book_page_to": 12,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": [
+            102.0,
+            289.6,
+            483.4,
+            314.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "5.5.1.50",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录B",
+      "heading": "",
+      "raw_text": "5.00 \n5.00 \n1.50 \n平房 ",
+      "clean_text": "5.005.001.50",
+      "text_sha256": "a68a8fa93a2cea0a28d841e1c667f82c7b17ed7137124954b1079fb223f8900a",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": 12,
+      "book_page_to": 12,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": [
+            102.0,
+            305.7,
+            483.4,
+            330.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "2.5.0",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录B",
+      "heading": "",
+      "raw_text": "2.00 \n5.00 \n围墙（高度小于2m） ",
+      "clean_text": "2.005.00",
+      "text_sha256": "f2662e19d85c3a79cff706c09afd0c7394acaf3b3ae74ba1ec3d7164b3483b7c",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": 12,
+      "book_page_to": 12,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": [
+            69.4,
+            321.7,
+            363.8,
+            346.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.2.0.75",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录B",
+      "heading": "",
+      "raw_text": "1.00 \n2.00 \n0.75 \n排水明沟 ",
+      "clean_text": "1.002.000.75",
+      "text_sha256": "ac472d90b7b6449ac28598ef54283d3fdf60b965a49cb424e42428e84a95a42d",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": 12,
+      "book_page_to": 12,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": [
+            93.0,
+            337.8,
+            483.4,
+            363.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
+    },
+    {
+      "clause_no": "1.1.0.50",
+      "part": "附录",
+      "synthetic_id": false,
+      "parent_id": "附录B",
+      "heading": "",
+      "raw_text": "1.00 \n1.00 \n0.50 \n注：乔木与地下管线的距离是指乔木树干基部的外缘与管线外缘的净距离。灌木或绿篱与地下管线的距离是指地表处分\n蘖枝干中最外的枝干基部的外缘与管线外缘的净距离。 \nC  \nD ",
+      "clean_text": "C  \nD ",
+      "text_sha256": "b63f9d761618de25370d14c6d0c04106ba53de43ad3451fa33a783259dec8f8b",
+      "page_from": 15,
+      "page_to": 16,
+      "book_page_from": 12,
+      "book_page_to": 13,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": [
+            56.5,
+            354.0,
+            524.3,
+            395.2
+          ]
+        },
+        {
+          "page": 16,
+          "bbox": [
+            302.5,
+            86.5,
+            321.4,
+            99.1
+          ]
+        }
+      ],
+      "tables": [
+        "C.1"
+      ],
+      "cross_refs": [],
+      "is_mandatory": true,
+      "extraction_source": "text_layer",
+      "needs_review": true
     }
   ],
   "tables": [
     {
       "table_no": "A.1",
       "title": "乔灌木距地下管线外缘最小水平距离",
-      "parent_clause_no": "",
+      "parent_clause_no": "1.503.50.50",
       "part": "附录",
       "page_from": 14,
       "page_to": 14,
@@ -4049,7 +4493,7 @@
     {
       "table_no": "B.1",
       "title": "乔灌木距其他基础设施外缘最小水平距离",
-      "parent_clause_no": "",
+      "parent_clause_no": "2.2.1.0",
       "part": "附录",
       "page_from": 15,
       "page_to": 15,
@@ -4138,10 +4582,10 @@
     {
       "table_no": "C.1",
       "title": "北京地区居住区绿化常用园林植物种类一览表",
-      "parent_clause_no": "",
+      "parent_clause_no": "1.1.0.50",
       "part": "附录",
       "page_from": 16,
-      "page_to": 18,
+      "page_to": 19,
       "headers": [
         [
           "类别",
@@ -4750,62 +5194,7 @@
           "假龙头",
           "Physostegia virginiana",
           "喜光、耐寒、耐热、耐半阴。"
-        ]
-      ],
-      "markdown": "| 类别 | 中文名 | 学名 | 生态习性 |\n| --- | --- | --- | --- |\n| 常绿乔木 | 雪松 | Cedrus deodara | 阳性稍耐阴，耐寒。 |\n|  | 油松 | Pinus tabulaeformis | 强阳性，耐寒、耐干旱、耐贫瘠和盐碱。 |\n|  | 白皮松 | Pinus bungeana | 阳性，适应干冷气候，抗污染。 |\n|  | 华山松 | Pinus armandii | 阳性，耐寒力强，不耐炎热、不耐盐碱。 |\n|  | 桧柏 | Sabina chinensis | 阳性，耐寒、耐干旱、耐瘠薄，抗污染。 |\n|  | 西安桧 | Sabina chinensis ‘Xian’ | 阳性，稍耐寒，不耐水湿。 |\n|  | 侧柏 | Platycladus orientalis | 阳性稍耐阴，耐干旱瘠薄，耐寒力中等。 |\n|  | 龙柏 | Sabina chinensis ‘kaizuca’ | 阳性稍耐阴，较耐寒、耐旱，不耐水湿。 |\n|  | 白杄 | Picea meyeri | 耐阴、耐寒，喜凉爽湿润气候。 |\n|  | 青杄 | Picea wilsonii | 耐阴、耐寒，喜凉爽湿润气候。 |\n| 落叶乔木 | 国槐 | Sophora japonica | 阳性稍耐阴，耐寒、耐旱。 |\n|  | 刺槐 | Robinia pseudoacacia | 阳性，耐寒、较耐旱，不耐阴。 |\n|  | 红花刺槐 | Robinia pseudoacacia | 强阳性，耐寒、耐旱，不耐阴及水湿。 |\n|  | 龙爪槐 | Sophora japonica ‘Pendula’ | 阳性，耐寒、耐旱、耐瘠薄。 |\n|  | 毛白杨 | Populus tomentosa | 阳性，耐寒、耐干旱、耐贫瘠。 |\n|  | 杂交马褂木 | Liriodendron chinense× tulpifera | 阳性，有一定耐阴能力，耐寒、耐旱，不耐水湿。 |\n|  | 千头椿 | Ailanthus altissima ‘Qiantou’ | 阳性，耐寒、耐旱、耐瘠薄，耐轻度盐碱。 |\n|  | 银杏 | Ginkgo biloba | 阳性，不耐积水，较耐旱。 |\n|  | 栾树 | Koelreuteria paniculata | 阳性稍耐半阴，耐寒、耐旱、耐瘠薄，不耐水湿。 |\n|  | 元宝枫 | Acer truncatum | 阳性也耐阴，耐寒、耐旱，抗有害气体。 |\n|  | 七叶树 | Aesculus chinensis | 阳性，耐半阴，不耐寒。 |\n|  | 垂柳 | Salix babylonica | 阳性，耐水湿、较耐寒，抗污染。 |\n|  | 旱柳 | Salix matsudana | 阳性，耐寒、耐水湿、耐干旱。 |\n|  | 馒头柳 | Salix matsudana var. umbraculifera | 阳性，耐寒、耐旱、耐水湿、耐修剪。 |\n|  | 金丝垂柳 | Salix alba ‘Tristis’ | 阳性，较耐寒，特耐水湿，耐旱。 |\n|  | 大叶白蜡 | Fraxinus rhynchophylla | 阳性稍耐阴，耐寒。 |\n|  | 美国白蜡 | Fraxinus americana | 阳性，耐侧方庇阴，耐寒，稍耐盐碱。 |\n|  | 玉兰 | Magnolia denudata | 阳性，较耐寒，不耐水湿，对有害气体抗性强。 |\n|  | 二乔玉兰 | Magnolia × soulangeana | 阳性，较耐寒，不耐水湿。 |\n|  | 西府海棠 | Malus spectabilis | 阳性不耐阴，较耐寒，不耐旱、不耐水湿。 |\n| 落叶乔木 | 垂丝海棠 | Malus halliana | 阳性不耐阴，较耐寒，不耐旱、不耐水湿。 |\n|  | 钻石海棠 | Malus ‘Sparkler’ | 阳性不耐阴，较耐寒，不耐旱、不耐水湿。 |\n|  | 紫叶李 | Prunus cerasifera ‘Atropurpurea’ | 弱阳性，耐寒、耐干旱、耐瘠薄、耐盐碱。 |\n|  | 紫叶矮樱 | Prunus × cistena | 弱阳性，较耐阴，稍耐寒。 |\n|  | 樱花 | Prunus serrulata | 阳性，喜温暖湿润，不耐盐碱、不耐水湿。 |\n|  | 山桃 | Prunus davidiana | 阳性，耐寒，耐干旱、耐瘠薄，不耐水湿。 |\n|  | 黄栌 | Cotinus coggygria | 弱阳性，喜光、耐寒、耐干旱和瘠薄。 |\n|  | 花石榴 | Punica granatum var.nana | 阳性不耐阴，喜温暖、阳光充足，耐干旱，较耐寒，不 耐水涝。 |\n| 常绿灌木 | 砂地柏 | Sabina vulgaris | 阳性，耐寒、耐旱、耐瘠薄，不耐水湿。 |\n| ‘Meyeri’ | 粉柏 | Sabina squamata | 阳性，能耐侧方遮阴，耐寒性强，耐修剪。 |\n| ‘sieboldii’ | 千头柏 | Platycladus orientalis | 阳性稍耐阴，耐干旱瘠薄，耐寒力中等。 |\n|  | 洒金千头柏 | Platycladus orientalis ‘Aurea’ | 阳性，幼时稍耐阴，不耐寒、不耐高温。 |\n|  | 小叶黄杨 | Buxus sinica var. parvifolia | 阳性稍耐阴，耐寒、耐旱、耐盐碱。 |\n|  | 大叶黄杨 | Euonymus japonicus | 阳性稍耐阴，有一定耐寒能力。 |\n|  | 朝鲜黄杨 | Buxus microphylla | 弱阳性，耐修剪、耐干旱，耐寒力极强。 |\n|  | 雀舌黄杨 | Buxus bodinieri | 弱阳性，耐修剪，耐寒、抗污染。 |\n| 落叶灌木 | 榆叶梅 | Prunus triloba | 阳性稍耐阴，耐寒、耐旱，不耐水湿。 |\n|  | 黄刺玫 | Rosa xanthina | 阳性稍耐阴，耐寒、耐旱，不耐水湿。 |\n|  | 碧桃 | Prunus persica f. suplex | 阳性，耐寒、耐旱、不耐水湿。 |\n|  | 珍珠梅 | Sorbaria kirilowii | 喜光，耐阴性强，耐寒、耐旱、耐水湿。 |\n|  | 太平花 | Philadelphus pekinensis | 半阴性，耐寒、耐旱。 |\n|  | 贴梗海棠 | Chaenomeles speciosa | 弱阳性，喜光耐半阴，耐旱、耐寒。 |\n|  | 重瓣棣棠 | Kerria japonica var. pleniflora | 半阴性，耐寒性较差，较耐旱。 |\n|  | 白鹃梅 | Exochorda racemosa | 阳性也耐半阴，较耐寒，耐干旱、耐瘠薄。 |\n| 栒子 | 水 | Cotoneaster multiflorus | 弱阳性，喜光稍耐阴，耐寒，极耐干旱和贫瘠。 |\n|  | 郁李 | Prunus japonica | 阳性，耐寒、耐旱，能在微碱土生长，耐瘠薄。 |\n|  | 蔷薇 | Rosa multiflora | 阳性，耐寒、耐旱、耐修剪。 |\n|  | 月季 | Rosa chinensis | 强阳性，耐寒、耐高温、耐旱。 |\n|  | 木槿 | Hibiscus syriacus | 喜光稍耐阴，较耐寒，耐旱、耐修剪。 |\n|  | 紫薇 | Lagerstroemia indica | 阳性，耐干旱、不耐水湿、抗污能力强。 |\n|  | 迎春 | Jasminum nudiflorum | 阳性，耐寒、耐旱，不耐水湿。 |\n|  | 连翘 | Forsythia suspensa | 阳性稍耐阴，耐寒、耐旱、耐瘠薄。 |\n|  | 紫丁香 | Syringa oblata | 阳性稍耐阴，耐寒、耐旱、不耐水湿。 |\n|  | 裂叶丁香 | Syringa persica var. laciniata | 喜光稍耐阴，耐寒、耐旱。 |\n|  | 小叶丁香 | Syringa pubescens ssp. microphylla | 喜光稍耐阴，耐寒、耐旱。 |\n|  | 欧洲丁香 | Syringa vulgaris | 喜光稍耐阴，耐寒、耐旱。 |\n|  | 紫叶小檗 | Berberis thunbergii | 中性，耐寒、耐修剪。 |\n| 落叶灌木 | 金叶女贞 | Ligustrum vicaryi | 弱阳性，耐干旱、耐瘠薄、耐盐碱。 |\n|  | 金银木 | Lonicera maackii | 阳性，较耐寒，稍耐旱。 |\n|  | 锦带花 | Weigela florida | 喜光耐半阴，耐寒，耐瘠薄。 |\n|  | 红王子锦带 | Weigela florida 'Red prince' | 喜光耐半阴、耐寒、耐旱，怕水涝。 |\n|  | 糯米条 | Abelia chinensis | 弱阳性，喜光且耐阴，耐寒能力差，耐旱、耐瘠薄。 |\n|  | 紫荆 | Cercis chinensis | 阳性，较耐寒，耐暑热、耐修剪，不耐水湿。 |\n|  | 猬实 | Kolkwitzia amabilis | 阳性，喜温暖湿润和光照充足的环境，有一定的耐寒性， 耐干旱。 |\n|  | 海仙花 | Weigela coraeensis | 弱阳性，喜光也耐阴，耐寒、适应性强、耐瘠薄，不耐 水湿。 |\n|  | 荚蒾 | Viburnum dilatatum | 弱阳性，喜光耐半阴，稍耐寒，不耐水湿。 |\n|  | 天目琼花 | Viburnum sargentii | 喜光、耐半荫，耐寒、耐旱。 |\n|  | 红瑞木 | Cornus alba | 中性，耐寒、耐干旱、耐修剪。 |\n| 草本花卉 | 八宝景天 | Sedum spectabile | 喜光，极耐旱、耐寒。 |\n|  | 三七景天 | Sedum aizoon | 喜光，极耐旱、耐寒、耐瘠薄。 |\n|  | 早小菊 | Dendranthema morifolia | 喜光，耐旱性强，耐盐碱。 |\n|  | 地被菊 | Chrysanthemum morifolium | 喜光稍耐阴，耐寒、较耐旱、耐盐碱。 |\n|  | 蛇鞭菊 | Liatris spicata | 喜光、耐寒、耐水湿、耐贫瘠。 |\n|  | 金光菊 | Rudbeckia laciniata | 喜光，对阳光的敏感性不强，耐寒、耐旱。 |\n|  | 天人菊 | Gaillardia pulchella | 性喜高温、干燥和阳光充足的环境，抗强风、耐旱、耐 寒、耐阴性稍差。 |\n|  | 大花金鸡菊 | Coreopsis grandiflora | 耐旱、耐寒、耐热。 |\n|  | 黑心菊 | Rudbeckia hirta | 喜光、较耐寒，耐旱性强。 |\n|  | 大滨菊 | Leucanthemum maximum | 喜光、稍耐寒，不择土壤。 |\n|  | 萱草类 | Hemerocallis | 喜光耐半阴，耐寒、耐旱，喜湿润。 |\n|  | 鸢尾 | Iris tectorum | 喜光耐半阴，耐寒、耐旱。 |\n|  | 马蔺 | Iris lactea var. chinensis | 阳性，耐寒、耐干旱、耐重盐碱。 |\n|  | 大花秋葵 | Hibiscus moscheutos Linn | 阳性，略耐阴，喜温暖湿润气候，忌干旱、耐水湿。 |\n|  | 蜀葵 | Althaea rosea | 阳性,耐寒、耐半阴、忌涝,耐盐碱能力强 |\n|  | 石竹 | Dianthus chinensis | 阳性，耐寒、耐干旱、不耐酷暑，忌水涝。 |\n|  | 常夏石竹 | Dianthus plumarius | 阳性，耐半阴、耐寒、喜肥，要求通风良好。 |\n|  | 瞿麦 | Dianthus superbus | 喜潮湿，耐寒、不耐干旱。 |\n|  | 剪秋萝 | Lychnis fulgens | 阳性，耐阴、耐寒，喜凉爽湿润。 |\n|  | 玉簪 | Hosta plantaginea | 阴性、耐寒、不耐强烈日光照射、可湿生 |\n|  | 宿根福禄考 | Phlox paniculata | 喜光耐半阴，不耐热、不耐旱、不耐水湿，耐寒。 |\n|  | 假龙头 | Physostegia virginiana | 喜光、耐寒、耐热、耐半阴。 |",
-      "units": [],
-      "footnotes": [],
-      "bbox": [
-        65.5,
-        237.0,
-        538.9,
-        752.5
-      ],
-      "page_bboxes": {
-        "16": [
-          65.5,
-          237.0,
-          538.9,
-          752.5
         ],
-        "17": [
-          51.2,
-          119.4,
-          524.4,
-          747.9
-        ],
-        "18": [
-          65.5,
-          119.4,
-          538.7,
-          714.6
-        ]
-      },
-      "caption_found": true,
-      "continued_from": [
-        17,
-        18
-      ],
-      "column_count": 4,
-      "has_note_marker": false
-    },
-    {
-      "table_no": "C.1",
-      "title": "(续)",
-      "parent_clause_no": "",
-      "part": "附录",
-      "page_from": 19,
-      "page_to": 19,
-      "headers": [
-        [
-          "类别",
-          "中文名",
-          "学名",
-          "生态习性",
-          ""
-        ]
-      ],
-      "rows_json": [
         [
           "草坪及地 被植物",
           "草地早熟禾",
@@ -4996,16 +5385,34 @@
           "多年生沉水草本，较耐寒。"
         ]
       ],
-      "markdown": "| 类别 | 中文名 | 学名 | 生态习性 |  |\n| --- | --- | --- | --- | --- |\n| 草坪及地 被植物 | 草地早熟禾 | Poa pratensis | 喜光、耐阴，喜温暖湿润，耐寒能力强，耐旱较差。 |  |\n|  | 高羊茅 | Festuca elata | 喜光、耐高温、耐半阴，对肥料反应敏感，抗逆性强， 耐酸、耐瘠薄、抗病性强。 |  |\n|  | 结缕草 | Zoysia japonica | 喜光，有一定的耐阴性，抗旱、抗盐碱、抗病虫害能力 强，耐瘠薄、耐践踏、耐一定水湿。 |  |\n|  | 野牛草 | Buchloe dactyloides | 喜光、生长迅速，耐寒能力强，耐盐碱。 |  |\n|  | 大羊胡子草 | Carex rigescens | 喜光，生长迅速，耐寒、耐盐碱。 |  |\n|  | 麦冬 | Ophiopogon japonicus | 阴性，不耐强光，宜稍湿润的土壤环境，需水分较多。 |  |\n|  | 苔草 | Carex tristachya | 半阴性，生长于山地阳坡、半阳坡，喜潮湿。 |  |\n|  | 崂峪苔草 | Carex giraldiana | 阴性，不宜种植于阳光直射处；耐寒、耐旱性强，不耐 践踏。 |  |\n|  | 白三叶 | Trifolium repens | 阳性、耐寒 |  |\n|  | 小冠花 | Coronilla varia | 喜光不耐阴，喜温暖湿润气候，耐寒。 |  |\n|  | 二月兰 | Orychophragmus violaceus | 喜光、耐寒性强，较耐阴，花期长。 |  |\n|  | 紫花地丁 | Viola philippica | 喜光、喜湿润的环境，耐阴也耐寒，不择土壤，适应 性极强，繁殖容易，能直播。 |  |\n|  |  |  |  | 性极强，繁殖容易，能直播。 |\n|  | 蛇莓 | Duchesnea indica |  | 耐寒，喜生于阴湿环境。 |\n|  | 连钱草 | Glechoma longituba |  | 喜阴湿，对土壤要求不严。 |\n|  | 匍枝毛茛 | Ranunculus repens |  | 耐寒、喜湿、喜阳又耐阴，不耐践踏。 |\n| 水生植物 | 千屈菜 | SpikedLoosestrlfe |  | 喜光也耐阴，较耐寒，水陆两生。 |\n|  | 水蓼 | Polygonum hydropiper |  | 湿地、水边或水中均可生长。 |\n|  | 菖蒲 | Acorus calamus |  | 适生浅水区、沼泽，多年生草本，适应性强。 |\n|  | 香蒲 | Typha orientalis |  | 浅水区、沼泽、多年生草本、适应性强。 |\n|  | 芦苇 | Phragmites australis |  | 适生低湿地或浅水中，对水适应幅度很宽。 |\n|  | 蒲苇 | Cortaderia selloana |  | 性强健，耐寒，喜温暖湿润、阳光充足。 |\n|  | 荷花 | Nelumbo nucifera |  | 喜相对稳定的平静浅水，极不耐阴。 |\n|  | 睡莲 | Nymphaea tetragona |  | 喜阳光、通风良好，水深不宜过深。 |\n|  | 水葱 | Scirpus validus |  | 耐寒，植于水边、沼泽地或湿地草丛中。 |\n|  | 慈姑 | Sagittaria sagittifolia |  | 喜温湿及阳光，水陆两生，适应性较强。 |\n|  | 水毛茛 | Batrachium bungei E |  | 多年生沉水草本，较耐寒。 |",
+      "markdown": "| 类别 | 中文名 | 学名 | 生态习性 |  |\n| --- | --- | --- | --- | --- |\n| 常绿乔木 | 雪松 | Cedrus deodara | 阳性稍耐阴，耐寒。 |  |\n|  | 油松 | Pinus tabulaeformis | 强阳性，耐寒、耐干旱、耐贫瘠和盐碱。 |  |\n|  | 白皮松 | Pinus bungeana | 阳性，适应干冷气候，抗污染。 |  |\n|  | 华山松 | Pinus armandii | 阳性，耐寒力强，不耐炎热、不耐盐碱。 |  |\n|  | 桧柏 | Sabina chinensis | 阳性，耐寒、耐干旱、耐瘠薄，抗污染。 |  |\n|  | 西安桧 | Sabina chinensis ‘Xian’ | 阳性，稍耐寒，不耐水湿。 |  |\n|  | 侧柏 | Platycladus orientalis | 阳性稍耐阴，耐干旱瘠薄，耐寒力中等。 |  |\n|  | 龙柏 | Sabina chinensis ‘kaizuca’ | 阳性稍耐阴，较耐寒、耐旱，不耐水湿。 |  |\n|  | 白杄 | Picea meyeri | 耐阴、耐寒，喜凉爽湿润气候。 |  |\n|  | 青杄 | Picea wilsonii | 耐阴、耐寒，喜凉爽湿润气候。 |  |\n| 落叶乔木 | 国槐 | Sophora japonica | 阳性稍耐阴，耐寒、耐旱。 |  |\n|  | 刺槐 | Robinia pseudoacacia | 阳性，耐寒、较耐旱，不耐阴。 |  |\n|  | 红花刺槐 | Robinia pseudoacacia | 强阳性，耐寒、耐旱，不耐阴及水湿。 |  |\n|  | 龙爪槐 | Sophora japonica ‘Pendula’ | 阳性，耐寒、耐旱、耐瘠薄。 |  |\n|  | 毛白杨 | Populus tomentosa | 阳性，耐寒、耐干旱、耐贫瘠。 |  |\n|  | 杂交马褂木 | Liriodendron chinense× tulpifera | 阳性，有一定耐阴能力，耐寒、耐旱，不耐水湿。 |  |\n|  | 千头椿 | Ailanthus altissima ‘Qiantou’ | 阳性，耐寒、耐旱、耐瘠薄，耐轻度盐碱。 |  |\n|  | 银杏 | Ginkgo biloba | 阳性，不耐积水，较耐旱。 |  |\n|  | 栾树 | Koelreuteria paniculata | 阳性稍耐半阴，耐寒、耐旱、耐瘠薄，不耐水湿。 |  |\n|  | 元宝枫 | Acer truncatum | 阳性也耐阴，耐寒、耐旱，抗有害气体。 |  |\n|  | 七叶树 | Aesculus chinensis | 阳性，耐半阴，不耐寒。 |  |\n|  | 垂柳 | Salix babylonica | 阳性，耐水湿、较耐寒，抗污染。 |  |\n|  | 旱柳 | Salix matsudana | 阳性，耐寒、耐水湿、耐干旱。 |  |\n|  | 馒头柳 | Salix matsudana var. umbraculifera | 阳性，耐寒、耐旱、耐水湿、耐修剪。 |  |\n|  | 金丝垂柳 | Salix alba ‘Tristis’ | 阳性，较耐寒，特耐水湿，耐旱。 |  |\n|  | 大叶白蜡 | Fraxinus rhynchophylla | 阳性稍耐阴，耐寒。 |  |\n|  | 美国白蜡 | Fraxinus americana | 阳性，耐侧方庇阴，耐寒，稍耐盐碱。 |  |\n|  | 玉兰 | Magnolia denudata | 阳性，较耐寒，不耐水湿，对有害气体抗性强。 |  |\n|  | 二乔玉兰 | Magnolia × soulangeana | 阳性，较耐寒，不耐水湿。 |  |\n|  | 西府海棠 | Malus spectabilis | 阳性不耐阴，较耐寒，不耐旱、不耐水湿。 |  |\n| 落叶乔木 | 垂丝海棠 | Malus halliana | 阳性不耐阴，较耐寒，不耐旱、不耐水湿。 |  |\n|  | 钻石海棠 | Malus ‘Sparkler’ | 阳性不耐阴，较耐寒，不耐旱、不耐水湿。 |  |\n|  | 紫叶李 | Prunus cerasifera ‘Atropurpurea’ | 弱阳性，耐寒、耐干旱、耐瘠薄、耐盐碱。 |  |\n|  | 紫叶矮樱 | Prunus × cistena | 弱阳性，较耐阴，稍耐寒。 |  |\n|  | 樱花 | Prunus serrulata | 阳性，喜温暖湿润，不耐盐碱、不耐水湿。 |  |\n|  | 山桃 | Prunus davidiana | 阳性，耐寒，耐干旱、耐瘠薄，不耐水湿。 |  |\n|  | 黄栌 | Cotinus coggygria | 弱阳性，喜光、耐寒、耐干旱和瘠薄。 |  |\n|  | 花石榴 | Punica granatum var.nana | 阳性不耐阴，喜温暖、阳光充足，耐干旱，较耐寒，不 耐水涝。 |  |\n| 常绿灌木 | 砂地柏 | Sabina vulgaris | 阳性，耐寒、耐旱、耐瘠薄，不耐水湿。 |  |\n| ‘Meyeri’ | 粉柏 | Sabina squamata | 阳性，能耐侧方遮阴，耐寒性强，耐修剪。 |  |\n| ‘sieboldii’ | 千头柏 | Platycladus orientalis | 阳性稍耐阴，耐干旱瘠薄，耐寒力中等。 |  |\n|  | 洒金千头柏 | Platycladus orientalis ‘Aurea’ | 阳性，幼时稍耐阴，不耐寒、不耐高温。 |  |\n|  | 小叶黄杨 | Buxus sinica var. parvifolia | 阳性稍耐阴，耐寒、耐旱、耐盐碱。 |  |\n|  | 大叶黄杨 | Euonymus japonicus | 阳性稍耐阴，有一定耐寒能力。 |  |\n|  | 朝鲜黄杨 | Buxus microphylla | 弱阳性，耐修剪、耐干旱，耐寒力极强。 |  |\n|  | 雀舌黄杨 | Buxus bodinieri | 弱阳性，耐修剪，耐寒、抗污染。 |  |\n| 落叶灌木 | 榆叶梅 | Prunus triloba | 阳性稍耐阴，耐寒、耐旱，不耐水湿。 |  |\n|  | 黄刺玫 | Rosa xanthina | 阳性稍耐阴，耐寒、耐旱，不耐水湿。 |  |\n|  | 碧桃 | Prunus persica f. suplex | 阳性，耐寒、耐旱、不耐水湿。 |  |\n|  | 珍珠梅 | Sorbaria kirilowii | 喜光，耐阴性强，耐寒、耐旱、耐水湿。 |  |\n|  | 太平花 | Philadelphus pekinensis | 半阴性，耐寒、耐旱。 |  |\n|  | 贴梗海棠 | Chaenomeles speciosa | 弱阳性，喜光耐半阴，耐旱、耐寒。 |  |\n|  | 重瓣棣棠 | Kerria japonica var. pleniflora | 半阴性，耐寒性较差，较耐旱。 |  |\n|  | 白鹃梅 | Exochorda racemosa | 阳性也耐半阴，较耐寒，耐干旱、耐瘠薄。 |  |\n| 栒子 | 水 | Cotoneaster multiflorus | 弱阳性，喜光稍耐阴，耐寒，极耐干旱和贫瘠。 |  |\n|  | 郁李 | Prunus japonica | 阳性，耐寒、耐旱，能在微碱土生长，耐瘠薄。 |  |\n|  | 蔷薇 | Rosa multiflora | 阳性，耐寒、耐旱、耐修剪。 |  |\n|  | 月季 | Rosa chinensis | 强阳性，耐寒、耐高温、耐旱。 |  |\n|  | 木槿 | Hibiscus syriacus | 喜光稍耐阴，较耐寒，耐旱、耐修剪。 |  |\n|  | 紫薇 | Lagerstroemia indica | 阳性，耐干旱、不耐水湿、抗污能力强。 |  |\n|  | 迎春 | Jasminum nudiflorum | 阳性，耐寒、耐旱，不耐水湿。 |  |\n|  | 连翘 | Forsythia suspensa | 阳性稍耐阴，耐寒、耐旱、耐瘠薄。 |  |\n|  | 紫丁香 | Syringa oblata | 阳性稍耐阴，耐寒、耐旱、不耐水湿。 |  |\n|  | 裂叶丁香 | Syringa persica var. laciniata | 喜光稍耐阴，耐寒、耐旱。 |  |\n|  | 小叶丁香 | Syringa pubescens ssp. microphylla | 喜光稍耐阴，耐寒、耐旱。 |  |\n|  | 欧洲丁香 | Syringa vulgaris | 喜光稍耐阴，耐寒、耐旱。 |  |\n|  | 紫叶小檗 | Berberis thunbergii | 中性，耐寒、耐修剪。 |  |\n| 落叶灌木 | 金叶女贞 | Ligustrum vicaryi | 弱阳性，耐干旱、耐瘠薄、耐盐碱。 |  |\n|  | 金银木 | Lonicera maackii | 阳性，较耐寒，稍耐旱。 |  |\n|  | 锦带花 | Weigela florida | 喜光耐半阴，耐寒，耐瘠薄。 |  |\n|  | 红王子锦带 | Weigela florida 'Red prince' | 喜光耐半阴、耐寒、耐旱，怕水涝。 |  |\n|  | 糯米条 | Abelia chinensis | 弱阳性，喜光且耐阴，耐寒能力差，耐旱、耐瘠薄。 |  |\n|  | 紫荆 | Cercis chinensis | 阳性，较耐寒，耐暑热、耐修剪，不耐水湿。 |  |\n|  | 猬实 | Kolkwitzia amabilis | 阳性，喜温暖湿润和光照充足的环境，有一定的耐寒性， 耐干旱。 |  |\n|  | 海仙花 | Weigela coraeensis | 弱阳性，喜光也耐阴，耐寒、适应性强、耐瘠薄，不耐 水湿。 |  |\n|  | 荚蒾 | Viburnum dilatatum | 弱阳性，喜光耐半阴，稍耐寒，不耐水湿。 |  |\n|  | 天目琼花 | Viburnum sargentii | 喜光、耐半荫，耐寒、耐旱。 |  |\n|  | 红瑞木 | Cornus alba | 中性，耐寒、耐干旱、耐修剪。 |  |\n| 草本花卉 | 八宝景天 | Sedum spectabile | 喜光，极耐旱、耐寒。 |  |\n|  | 三七景天 | Sedum aizoon | 喜光，极耐旱、耐寒、耐瘠薄。 |  |\n|  | 早小菊 | Dendranthema morifolia | 喜光，耐旱性强，耐盐碱。 |  |\n|  | 地被菊 | Chrysanthemum morifolium | 喜光稍耐阴，耐寒、较耐旱、耐盐碱。 |  |\n|  | 蛇鞭菊 | Liatris spicata | 喜光、耐寒、耐水湿、耐贫瘠。 |  |\n|  | 金光菊 | Rudbeckia laciniata | 喜光，对阳光的敏感性不强，耐寒、耐旱。 |  |\n|  | 天人菊 | Gaillardia pulchella | 性喜高温、干燥和阳光充足的环境，抗强风、耐旱、耐 寒、耐阴性稍差。 |  |\n|  | 大花金鸡菊 | Coreopsis grandiflora | 耐旱、耐寒、耐热。 |  |\n|  | 黑心菊 | Rudbeckia hirta | 喜光、较耐寒，耐旱性强。 |  |\n|  | 大滨菊 | Leucanthemum maximum | 喜光、稍耐寒，不择土壤。 |  |\n|  | 萱草类 | Hemerocallis | 喜光耐半阴，耐寒、耐旱，喜湿润。 |  |\n|  | 鸢尾 | Iris tectorum | 喜光耐半阴，耐寒、耐旱。 |  |\n|  | 马蔺 | Iris lactea var. chinensis | 阳性，耐寒、耐干旱、耐重盐碱。 |  |\n|  | 大花秋葵 | Hibiscus moscheutos Linn | 阳性，略耐阴，喜温暖湿润气候，忌干旱、耐水湿。 |  |\n|  | 蜀葵 | Althaea rosea | 阳性,耐寒、耐半阴、忌涝,耐盐碱能力强 |  |\n|  | 石竹 | Dianthus chinensis | 阳性，耐寒、耐干旱、不耐酷暑，忌水涝。 |  |\n|  | 常夏石竹 | Dianthus plumarius | 阳性，耐半阴、耐寒、喜肥，要求通风良好。 |  |\n|  | 瞿麦 | Dianthus superbus | 喜潮湿，耐寒、不耐干旱。 |  |\n|  | 剪秋萝 | Lychnis fulgens | 阳性，耐阴、耐寒，喜凉爽湿润。 |  |\n|  | 玉簪 | Hosta plantaginea | 阴性、耐寒、不耐强烈日光照射、可湿生 |  |\n|  | 宿根福禄考 | Phlox paniculata | 喜光耐半阴，不耐热、不耐旱、不耐水湿，耐寒。 |  |\n|  | 假龙头 | Physostegia virginiana | 喜光、耐寒、耐热、耐半阴。 |  |\n| 草坪及地 被植物 | 草地早熟禾 | Poa pratensis | 喜光、耐阴，喜温暖湿润，耐寒能力强，耐旱较差。 |  |\n|  | 高羊茅 | Festuca elata | 喜光、耐高温、耐半阴，对肥料反应敏感，抗逆性强， 耐酸、耐瘠薄、抗病性强。 |  |\n|  | 结缕草 | Zoysia japonica | 喜光，有一定的耐阴性，抗旱、抗盐碱、抗病虫害能力 强，耐瘠薄、耐践踏、耐一定水湿。 |  |\n|  | 野牛草 | Buchloe dactyloides | 喜光、生长迅速，耐寒能力强，耐盐碱。 |  |\n|  | 大羊胡子草 | Carex rigescens | 喜光，生长迅速，耐寒、耐盐碱。 |  |\n|  | 麦冬 | Ophiopogon japonicus | 阴性，不耐强光，宜稍湿润的土壤环境，需水分较多。 |  |\n|  | 苔草 | Carex tristachya | 半阴性，生长于山地阳坡、半阳坡，喜潮湿。 |  |\n|  | 崂峪苔草 | Carex giraldiana | 阴性，不宜种植于阳光直射处；耐寒、耐旱性强，不耐 践踏。 |  |\n|  | 白三叶 | Trifolium repens | 阳性、耐寒 |  |\n|  | 小冠花 | Coronilla varia | 喜光不耐阴，喜温暖湿润气候，耐寒。 |  |\n|  | 二月兰 | Orychophragmus violaceus | 喜光、耐寒性强，较耐阴，花期长。 |  |\n|  | 紫花地丁 | Viola philippica | 喜光、喜湿润的环境，耐阴也耐寒，不择土壤，适应 性极强，繁殖容易，能直播。 |  |\n|  |  |  |  | 性极强，繁殖容易，能直播。 |\n|  | 蛇莓 | Duchesnea indica |  | 耐寒，喜生于阴湿环境。 |\n|  | 连钱草 | Glechoma longituba |  | 喜阴湿，对土壤要求不严。 |\n|  | 匍枝毛茛 | Ranunculus repens |  | 耐寒、喜湿、喜阳又耐阴，不耐践踏。 |\n| 水生植物 | 千屈菜 | SpikedLoosestrlfe |  | 喜光也耐阴，较耐寒，水陆两生。 |\n|  | 水蓼 | Polygonum hydropiper |  | 湿地、水边或水中均可生长。 |\n|  | 菖蒲 | Acorus calamus |  | 适生浅水区、沼泽，多年生草本，适应性强。 |\n|  | 香蒲 | Typha orientalis |  | 浅水区、沼泽、多年生草本、适应性强。 |\n|  | 芦苇 | Phragmites australis |  | 适生低湿地或浅水中，对水适应幅度很宽。 |\n|  | 蒲苇 | Cortaderia selloana |  | 性强健，耐寒，喜温暖湿润、阳光充足。 |\n|  | 荷花 | Nelumbo nucifera |  | 喜相对稳定的平静浅水，极不耐阴。 |\n|  | 睡莲 | Nymphaea tetragona |  | 喜阳光、通风良好，水深不宜过深。 |\n|  | 水葱 | Scirpus validus |  | 耐寒，植于水边、沼泽地或湿地草丛中。 |\n|  | 慈姑 | Sagittaria sagittifolia |  | 喜温湿及阳光，水陆两生，适应性较强。 |\n|  | 水毛茛 | Batrachium bungei E |  | 多年生沉水草本，较耐寒。 |",
       "units": [],
       "footnotes": [],
       "bbox": [
-        51.2,
-        119.4,
-        524.4,
-        617.3
+        65.5,
+        237.0,
+        538.9,
+        752.5
       ],
       "page_bboxes": {
+        "16": [
+          65.5,
+          237.0,
+          538.9,
+          752.5
+        ],
+        "17": [
+          51.2,
+          119.4,
+          524.4,
+          747.9
+        ],
+        "18": [
+          65.5,
+          119.4,
+          538.7,
+          714.6
+        ],
         "19": [
           51.2,
           119.4,
@@ -5014,7 +5421,11 @@
         ]
       },
       "caption_found": true,
-      "continued_from": [],
+      "continued_from": [
+        17,
+        18,
+        19
+      ],
       "column_count": 5,
       "has_note_marker": false
     },
@@ -5024,7 +5435,7 @@
       "parent_clause_no": "",
       "part": "附录",
       "page_from": 20,
-      "page_to": 20,
+      "page_to": 21,
       "headers": [
         [
           "植物材料",
@@ -5155,49 +5566,7 @@
           "围栏、花架",
           "0.5m～1.0m",
           "植于半阴处。"
-        ]
-      ],
-      "markdown": "| 植物材料 | 学名 | 习性 | 园林应用 | 株距 | 栽培管理要点 |\n| --- | --- | --- | --- | --- | --- |\n| 木本植物 |  |  |  |  |  |\n| 中国地锦 | Parthenocissus tricuspidata | 落叶藤本，耐阴，抗性强。 | 围栏、坡地、花 架、假山、墙垣 | 0.5m ～1.0m | 植于建筑物墙体北侧、 东侧。 |\n| 五叶地锦 | Parthenocissus quinquefolia | 落叶藤本，喜光略耐阴， 抗性强。 | 围栏、坡地、花 架、假山、墙垣 | 0.5m ～1.0m | 注意及时牵引。 |\n| 美国凌霄 | Campisis adicans | 落叶藤本，喜光，耐阴， 忌涝，越冬能力强，气生 根。 | 围栏、花架、假 山、墙垣 | 0.5m～1.0m | 苗期须置于半阴处，每 月施肥1～2 次。 |\n| 金银花 | Lonicera japonica | 常绿或半常绿缠绕藤本， 喜光，耐阴，耐旱，忌涝。 | 围栏、花架 | 0.5m～1.0m | 靠近依附物（载体）栽 植。 |\n| 紫藤 | Wisteria sinensis | 落叶藤本，喜光略耐阴， 耐寒抗旱。 | 花架、山石 | 1.5m～2.0m | 定植后设立支架，生长 期施肥2～3 次。 |\n| 大叶扶芳藤 | Euonymus fortunei var. radicans | 常绿藤本，不定根，攀附 性强，生长快，喜光，耐 阴，较耐寒。 | 山石、墙垣 | 0.5m～1.0m | 植于背风向阳处。 |\n| 小叶扶芳藤 | Euonymus ortunei | 常绿藤本，不定根多，生 长较慢。喜光，耐阴，耐 寒性强。地被、护坡亦可。 | 山石、墙垣 | 0.5m～1.0m | 植于背风向阳处。 |\n| 花蓼 | Polygonim plebeium | 落叶藤本，喜光，耐阴， 抗性强。 | 围栏、坡地、花 架 | 0.5m～1.0m | 枝条50cm 长时，需稍 加牵引。 |\n| 南蛇藤 | Gelastrus orbiculatus | 落叶藤本，喜光，耐半阴， 抗性强。 | 围栏、花架、墙 垣、山石 | 0.5m～1.0m | 栽植后须设置支架或 依附物。 |\n| 葡萄 | Vitis vinifera | 落叶大藤本，喜光，喜干 燥及夏季高温。 | 棚架 | 1.5m～2.0m | 保持通风透光，土壤肥 沃。 |\n| 蛇葡萄 | Ampelopsis glandulosa | 落叶藤本，抗性强。 | 围栏、坡地、花 架 | 0.5m～1.0m | 生长迅速，注意修剪。 |\n| 金红久忍冬 | Lonicera ×heckrottii | 落叶缠绕藤本，藤条长可 达2 m～5m，花期6 月～ 9 月，红花，具香味。耐 阴，耐旱、耐寒，也可作 地被。 | 围栏、花架 | 0.5m～1.0m | 植于半阴处。 |\n| 垂红忍冬 | Lonicera brownii ‘Dropmore Scarlet’ | 落叶缠绕藤本，藤条长可 达2 m～5m，攀缘力强。 花期6 月～9 月，桔红花， 具香味。耐阴，耐旱、耐 寒，也可作地被。 | 围栏、花架 | 0.5m～1.0m | 植于半阴处。 |\n| 苔尔蔓忍冬 | Lonicerra ×tellmanniana | 耐阴。 | 围栏、花架 | 0.5m～1.0m | 植于半阴处。 |",
-      "units": [],
-      "footnotes": [],
-      "bbox": [
-        65.5,
-        237.0,
-        544.1,
-        733.8
-      ],
-      "page_bboxes": {
-        "20": [
-          65.5,
-          237.0,
-          544.1,
-          733.8
-        ]
-      },
-      "caption_found": true,
-      "continued_from": [],
-      "column_count": 6,
-      "has_note_marker": false
-    },
-    {
-      "table_no": "D.1",
-      "title": "(续)",
-      "parent_clause_no": "",
-      "part": "附录",
-      "page_from": 21,
-      "page_to": 21,
-      "headers": [
-        [
-          "植物材料",
-          "学名",
-          "习性",
-          "园林应用",
-          "株距",
-          "栽培管理要点",
-          ""
-        ]
-      ],
-      "rows_json": [
+        ],
         [
           "藤本月季",
           "Morden cvs.of Chlimbers and Ramblers",
@@ -5280,16 +5649,22 @@
           "3 月～5 月"
         ]
       ],
-      "markdown": "| 植物材料 | 学名 | 习性 | 园林应用 | 株距 | 栽培管理要点 |  |\n| --- | --- | --- | --- | --- | --- | --- |\n| 藤本月季 | Morden cvs.of Chlimbers and Ramblers | 落叶藤本，喜光，喜温暖。 耐寒、耐旱，抗病性强。 可借助人工牵引攀缘栏 杆、墙面。 | 围栏、花架 | 0.5m～1.0m | 靠近依附 物（载体） 栽植。 |  |\n| 草本植物 |  |  |  |  |  |  |\n| 羽叶茑萝 | Quamoclit pennata | 一年生弱缠绕藤本，喜 光，喜温暖，不择土壤。 | 围栏 | 30cm～80cm | 自播能力 强，苗期 须间苗。 | 3 月～5 月 |\n| 重瓣旋花 | Convolvulaceae.s | 一年生弱缠绕藤本，喜 光，喜温湿，耐半阴。 | 围栏、棚架、阳 台 | 30cm～80cm | 可直播于 棚架、围 栏前，苗 期 6 片叶 时 须 摘 心。 | 3 月～5 月 |\n| 葫芦 | Lagenaria siceraria （Molina） | 一年生攀缘藤本，喜光， 喜温暖湿润，向阳。 | 廊架 | 30cm～80cm | 播 种 繁 殖，加底 肥。 | 4 月～~5 月 |\n| 丝瓜 | Luffa cylindrica | 一年生攀缘藤本，喜光， 耐热。需搭架生长。 | 围栏、花架 | 30cm～80cm | 播 种 繁 殖，加底 肥。 | 3 月～5 月 |\n| 苦瓜 | balsam pear | 一年生攀缘藤本，喜光， 喜温暖，不择土壤，需通 风。 | 廊架 | 30cm～80cm | 播 种 繁 殖，土壤 应深翻， 并加足腐 熟底肥。 | 4 月～5 月 |\n| 观赏南瓜 | Cucurbita moschata | 一年生弱缠绕藤本，喜 光，喜温暖，不择土壤， 需通风。 | 围栏 | 30cm～80cm | 自播能力 强，苗期 须间苗。 | 3 月～5 月 |\n| 牵牛花 | Pharbitis nil | 一年生缠绕藤本，喜光， 喜温暖，也耐半阴，不择 土壤。 | 围栏 | 30cm～80cm | 自播能力 强，苗期 须间苗。 | 3 月～5 月 |",
+      "markdown": "| 植物材料 | 学名 | 习性 | 园林应用 | 株距 | 栽培管理要点 |  |\n| --- | --- | --- | --- | --- | --- | --- |\n| 木本植物 |  |  |  |  |  |  |\n| 中国地锦 | Parthenocissus tricuspidata | 落叶藤本，耐阴，抗性强。 | 围栏、坡地、花 架、假山、墙垣 | 0.5m ～1.0m | 植于建筑物墙体北侧、 东侧。 |  |\n| 五叶地锦 | Parthenocissus quinquefolia | 落叶藤本，喜光略耐阴， 抗性强。 | 围栏、坡地、花 架、假山、墙垣 | 0.5m ～1.0m | 注意及时牵引。 |  |\n| 美国凌霄 | Campisis adicans | 落叶藤本，喜光，耐阴， 忌涝，越冬能力强，气生 根。 | 围栏、花架、假 山、墙垣 | 0.5m～1.0m | 苗期须置于半阴处，每 月施肥1～2 次。 |  |\n| 金银花 | Lonicera japonica | 常绿或半常绿缠绕藤本， 喜光，耐阴，耐旱，忌涝。 | 围栏、花架 | 0.5m～1.0m | 靠近依附物（载体）栽 植。 |  |\n| 紫藤 | Wisteria sinensis | 落叶藤本，喜光略耐阴， 耐寒抗旱。 | 花架、山石 | 1.5m～2.0m | 定植后设立支架，生长 期施肥2～3 次。 |  |\n| 大叶扶芳藤 | Euonymus fortunei var. radicans | 常绿藤本，不定根，攀附 性强，生长快，喜光，耐 阴，较耐寒。 | 山石、墙垣 | 0.5m～1.0m | 植于背风向阳处。 |  |\n| 小叶扶芳藤 | Euonymus ortunei | 常绿藤本，不定根多，生 长较慢。喜光，耐阴，耐 寒性强。地被、护坡亦可。 | 山石、墙垣 | 0.5m～1.0m | 植于背风向阳处。 |  |\n| 花蓼 | Polygonim plebeium | 落叶藤本，喜光，耐阴， 抗性强。 | 围栏、坡地、花 架 | 0.5m～1.0m | 枝条50cm 长时，需稍 加牵引。 |  |\n| 南蛇藤 | Gelastrus orbiculatus | 落叶藤本，喜光，耐半阴， 抗性强。 | 围栏、花架、墙 垣、山石 | 0.5m～1.0m | 栽植后须设置支架或 依附物。 |  |\n| 葡萄 | Vitis vinifera | 落叶大藤本，喜光，喜干 燥及夏季高温。 | 棚架 | 1.5m～2.0m | 保持通风透光，土壤肥 沃。 |  |\n| 蛇葡萄 | Ampelopsis glandulosa | 落叶藤本，抗性强。 | 围栏、坡地、花 架 | 0.5m～1.0m | 生长迅速，注意修剪。 |  |\n| 金红久忍冬 | Lonicera ×heckrottii | 落叶缠绕藤本，藤条长可 达2 m～5m，花期6 月～ 9 月，红花，具香味。耐 阴，耐旱、耐寒，也可作 地被。 | 围栏、花架 | 0.5m～1.0m | 植于半阴处。 |  |\n| 垂红忍冬 | Lonicera brownii ‘Dropmore Scarlet’ | 落叶缠绕藤本，藤条长可 达2 m～5m，攀缘力强。 花期6 月～9 月，桔红花， 具香味。耐阴，耐旱、耐 寒，也可作地被。 | 围栏、花架 | 0.5m～1.0m | 植于半阴处。 |  |\n| 苔尔蔓忍冬 | Lonicerra ×tellmanniana | 耐阴。 | 围栏、花架 | 0.5m～1.0m | 植于半阴处。 |  |\n| 藤本月季 | Morden cvs.of Chlimbers and Ramblers | 落叶藤本，喜光，喜温暖。 耐寒、耐旱，抗病性强。 可借助人工牵引攀缘栏 杆、墙面。 | 围栏、花架 | 0.5m～1.0m | 靠近依附 物（载体） 栽植。 |  |\n| 草本植物 |  |  |  |  |  |  |\n| 羽叶茑萝 | Quamoclit pennata | 一年生弱缠绕藤本，喜 光，喜温暖，不择土壤。 | 围栏 | 30cm～80cm | 自播能力 强，苗期 须间苗。 | 3 月～5 月 |\n| 重瓣旋花 | Convolvulaceae.s | 一年生弱缠绕藤本，喜 光，喜温湿，耐半阴。 | 围栏、棚架、阳 台 | 30cm～80cm | 可直播于 棚架、围 栏前，苗 期 6 片叶 时 须 摘 心。 | 3 月～5 月 |\n| 葫芦 | Lagenaria siceraria （Molina） | 一年生攀缘藤本，喜光， 喜温暖湿润，向阳。 | 廊架 | 30cm～80cm | 播 种 繁 殖，加底 肥。 | 4 月～~5 月 |\n| 丝瓜 | Luffa cylindrica | 一年生攀缘藤本，喜光， 耐热。需搭架生长。 | 围栏、花架 | 30cm～80cm | 播 种 繁 殖，加底 肥。 | 3 月～5 月 |\n| 苦瓜 | balsam pear | 一年生攀缘藤本，喜光， 喜温暖，不择土壤，需通 风。 | 廊架 | 30cm～80cm | 播 种 繁 殖，土壤 应深翻， 并加足腐 熟底肥。 | 4 月～5 月 |\n| 观赏南瓜 | Cucurbita moschata | 一年生弱缠绕藤本，喜 光，喜温暖，不择土壤， 需通风。 | 围栏 | 30cm～80cm | 自播能力 强，苗期 须间苗。 | 3 月～5 月 |\n| 牵牛花 | Pharbitis nil | 一年生缠绕藤本，喜光， 喜温暖，也耐半阴，不择 土壤。 | 围栏 | 30cm～80cm | 自播能力 强，苗期 须间苗。 | 3 月～5 月 |",
       "units": [],
       "footnotes": [],
       "bbox": [
-        51.2,
-        119.4,
-        529.8,
-        513.1
+        65.5,
+        237.0,
+        544.1,
+        733.8
       ],
       "page_bboxes": {
+        "20": [
+          65.5,
+          237.0,
+          544.1,
+          733.8
+        ],
         "21": [
           51.2,
           119.4,
@@ -5298,7 +5673,9 @@
         ]
       },
       "caption_found": true,
-      "continued_from": [],
+      "continued_from": [
+        21
+      ],
       "column_count": 7,
       "has_note_marker": false
     }
@@ -5592,12 +5969,7 @@
     {
       "part": "正文",
       "page": 4,
-      "text": "3.1"
-    },
-    {
-      "part": "正文",
-      "page": 4,
-      "text": "居住区绿地  green space in resident areas"
+      "text": "3.1 居住区绿地  green space in resident areas"
     },
     {
       "part": "正文",
@@ -5612,12 +5984,7 @@
     {
       "part": "正文",
       "page": 4,
-      "text": "3.2"
-    },
-    {
-      "part": "正文",
-      "page": 4,
-      "text": "种植屋面  green roof"
+      "text": "3.2 种植屋面  green roof"
     },
     {
       "part": "正文",
@@ -5627,12 +5994,7 @@
     {
       "part": "正文",
       "page": 4,
-      "text": "3.3"
-    },
-    {
-      "part": "正文",
-      "page": 4,
-      "text": "雨水控制与利用  stormwater management and harvest"
+      "text": "3.3 雨水控制与利用  stormwater management and harvest"
     },
     {
       "part": "正文",
@@ -5642,12 +6004,7 @@
     {
       "part": "正文",
       "page": 5,
-      "text": "3.4"
-    },
-    {
-      "part": "正文",
-      "page": 5,
-      "text": "弃流  removal"
+      "text": "3.4 弃流  removal"
     },
     {
       "part": "正文",
@@ -5657,12 +6014,7 @@
     {
       "part": "正文",
       "page": 5,
-      "text": "3.5"
-    },
-    {
-      "part": "正文",
-      "page": 5,
-      "text": "设计降雨重现期  designed recurrence interval of rainfall"
+      "text": "3.5 设计降雨重现期  designed recurrence interval of rainfall"
     },
     {
       "part": "正文",
@@ -5946,166 +6298,6 @@
     },
     {
       "part": "正文",
-      "page": 14,
-      "text": "1.50"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "3.5"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "0.50"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "通讯电缆"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "1.50"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "3.5"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "0.50"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "给水管"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "1.50"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "2.0"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "排水管"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "1.50"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "3.0"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "排水盲沟"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "1.00"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "3.0"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "消防笼头"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "1.20"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "2.0"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "1.20"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "煤气管道(低中压)"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "1.20"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "3.0"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "1.00"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "热力管"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "1.20"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "5.0"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "2.00"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "注: 乔木与地下管线的距离是指乔木树干基部的外缘与管线外缘的净距离。灌木或绿篱与地下管线的距离是指地表处"
-    },
-    {
-      "part": "正文",
-      "page": 14,
-      "text": "分蘖枝干中最外的枝干基部的外缘与管线外缘的净距离。"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "B"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "C"
-    },
-    {
-      "part": "正文",
       "page": 15,
       "text": "(规范性附录)"
     },
@@ -6143,151 +6335,6 @@
       "part": "正文",
       "page": 15,
       "text": "测量水准点"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "2.00"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "2.00"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "1.00"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "地上杆柱"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "2.00"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "2.00"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "挡土墙"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "1.00"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "3.00"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "0.50"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "楼房"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "5.00"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "5.00"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "1.50"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "平房"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "2.00"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "5.00"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "围墙(高度小于2m)"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "1.00"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "2.00"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "0.75"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "排水明沟"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "1.00"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "1.00"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "0.50"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "注:乔木与地下管线的距离是指乔木树干基部的外缘与管线外缘的净距离。灌木或绿篱与地下管线的距离是指地表处分"
-    },
-    {
-      "part": "正文",
-      "page": 15,
-      "text": "蘖枝干中最外的枝干基部的外缘与管线外缘的净距离。"
-    },
-    {
-      "part": "正文",
-      "page": 16,
-      "text": "C"
-    },
-    {
-      "part": "正文",
-      "page": 16,
-      "text": "D"
     },
     {
       "part": "正文",

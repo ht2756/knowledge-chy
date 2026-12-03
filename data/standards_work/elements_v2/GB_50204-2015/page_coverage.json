@@ -2910,6 +2910,7 @@
       "double_spread": false,
       "book_page": 5,
       "clause_nos": [
+        "3.0.6",
         "3.0.7",
         "3.0.8",
         "3.0.9"
@@ -3067,7 +3068,6 @@
       "double_spread": false,
       "book_page": 15,
       "clause_nos": [
-        "5.3.4",
         "5.3.5",
         "5.4.1"
       ]
@@ -3193,6 +3193,7 @@
       "double_spread": false,
       "book_page": 23,
       "clause_nos": [
+        "6.2.8",
         "6.3.1",
         "6.3.2",
         "6.3.3",
@@ -3633,8 +3634,8 @@
       "double_spread": false,
       "book_page": 1,
       "clause_nos": [
+        "1.458.1.2",
         "8.1.1",
-        "8.1.2",
         "8.1.3"
       ]
     },

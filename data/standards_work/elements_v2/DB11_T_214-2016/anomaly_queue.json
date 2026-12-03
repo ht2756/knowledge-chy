@@ -3,32 +3,12 @@
   "extractor_version": "v2.0.0",
   "items": [
     {
-      "type": "table_duplicate",
-      "severity": "error",
-      "detail": "表号重复：附录/C.1",
-      "part": "附录",
-      "clause_no": "",
-      "page": 19,
-      "suggested_action": "确认是跨页续表未合并还是重复提取",
-      "source": "check"
-    },
-    {
-      "type": "table_duplicate",
-      "severity": "error",
-      "detail": "表号重复：附录/D.1",
-      "part": "附录",
-      "clause_no": "",
-      "page": 21,
-      "suggested_action": "确认是跨页续表未合并还是重复提取",
-      "source": "check"
-    },
-    {
       "type": "dirty_text_layer",
       "severity": "warn",
       "detail": "表 D.1 文本层存在 OCR 污染字符：~",
       "part": "附录",
       "clause_no": "",
-      "page": 21,
+      "page": 20,
       "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
       "source": "check",
       "needs_review": true
@@ -42,6 +22,66 @@
       "page": 10,
       "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
       "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "1.3.0 正文行首出现独立条号「1.003.0」，疑似吞条",
+      "part": "附录",
+      "clause_no": "1.3.0",
+      "page": 14,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "2.2.0 正文行首出现独立条号「2.002.00」，疑似吞条",
+      "part": "附录",
+      "clause_no": "2.2.0",
+      "page": 15,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "2.5.0 正文行首出现独立条号「2.005.00」，疑似吞条",
+      "part": "附录",
+      "clause_no": "2.5.0",
+      "page": 15,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 C.1 第 101 行列数 5 ≠ 表头列数 4",
+      "part": "附录",
+      "clause_no": "",
+      "page": 16,
+      "suggested_action": "核对合并单元格/列对齐，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 D.1 第 16 行列数 7 ≠ 表头列数 6",
+      "part": "附录",
+      "clause_no": "",
+      "page": 20,
+      "suggested_action": "核对合并单元格/列对齐，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "附录重复条号 1.503.50.50：按续行并入原条（第 14 页起），未新建条文",
+      "part": "附录",
+      "clause_no": "1.503.50.50",
+      "page": 14,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
     },
     {
       "type": "toc_body_mismatch",

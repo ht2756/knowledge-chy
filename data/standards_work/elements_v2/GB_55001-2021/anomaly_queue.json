@@ -3,19 +3,9 @@
   "extractor_version": "v2.0.0",
   "items": [
     {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "3.1.12 正文内出现污染条号「3. I. 12」，疑似吞条",
-      "part": "正文",
-      "clause_no": "3.1.12",
-      "page": 20,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
       "type": "toc_body_mismatch",
       "severity": "error",
-      "detail": "目录有「section 1.10 专门领域的作用 . . . . . . . . . 2」，正文未解析到对应条目",
+      "detail": "目录有「section 1.10 专门领域的作用 2」，正文未解析到对应条目",
       "part": "",
       "clause_no": "",
       "page": 9,
@@ -115,7 +105,7 @@
     {
       "type": "clause_number_normalized",
       "severity": "warn",
-      "detail": "1.0.3 条号原文存在污染写法「1. o. 3」，已正确切分",
+      "detail": "1.0.3 条号原文存在污染写法「1.o.3」，已正确切分",
       "part": "正文",
       "clause_no": "1.0.3",
       "page": 11,
@@ -479,6 +469,56 @@
     {
       "type": "swallowed_clause",
       "severity": "warn",
+      "detail": "3.1.14 正文行首出现独立条号「0.50.5」，疑似吞条",
+      "part": "正文",
+      "clause_no": "3.1.14",
+      "page": 21,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "4.2.3 正文行首出现独立条号「0.60.5」，疑似吞条",
+      "part": "正文",
+      "clause_no": "4.2.3",
+      "page": 24,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "35.0.7 正文行首出现独立条号「0.50.0」，疑似吞条",
+      "part": "正文",
+      "clause_no": "35.0.7",
+      "page": 26,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "35.0.7 正文行首出现独立条号「35.00.7」，疑似吞条",
+      "part": "正文",
+      "clause_no": "35.0.7",
+      "page": 26,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "2.0.7 正文行首出现独立条号「2.00.7」，疑似吞条",
+      "part": "正文",
+      "clause_no": "2.0.7",
+      "page": 28,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
       "detail": "2.2.1 正文行首出现「第7 条」，疑似吞条",
       "part": "条文说明",
       "clause_no": "2.2.1",
@@ -591,7 +631,7 @@
       "severity": "warn",
       "detail": "表题「表4.2.3」未找到对应表格对象",
       "part": "正文",
-      "clause_no": "4.2.3",
+      "clause_no": "4.0.70.6",
       "page": 26,
       "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
       "source": "extract"
@@ -669,37 +709,7 @@
     {
       "type": "toc_title_mismatch",
       "severity": "warn",
-      "detail": "chapter 1 标题不一致：目录「总则· 2 基本规定」/ 正文「总则」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 2.2 标题不一致：目录「安全等级与设计丁-作年限 . . . . . . . . .」/ 正文「安全等级与设计工作年限」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 2.4 标题不一致：目录「作用和作用组合 . . . . . . . . .」/ 正文「作用和作用组合」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 2.5 标题不一致：目录「材料和岩土的性能及结构几何参数 . . . . . . . . .」/ 正文「材料和岩土的性能及结构几何参数」",
+      "detail": "section 2.2 标题不一致：目录「安全等级与设计丁-作年限」/ 正文「安全等级与设计工作年限」",
       "part": "",
       "clause_no": "",
       "page": 9,
@@ -729,7 +739,7 @@
     {
       "type": "toc_title_mismatch",
       "severity": "warn",
-      "detail": "section 4.8 标题不一致：目录「偶然作用 . . . . . . . . . 2」/ 正文「偶然作用」",
+      "detail": "section 4.8 标题不一致：目录「偶然作用 2」/ 正文「偶然作用」",
       "part": "",
       "clause_no": "",
       "page": 9,
@@ -813,26 +823,6 @@
       "part": "",
       "clause_no": "",
       "page": 12,
-      "suggested_action": "确认目录是否缺项",
-      "source": "check"
-    },
-    {
-      "type": "toc_body_mismatch",
-      "severity": "info",
-      "detail": "正文有 section 2.1「基本要求」，目录未列",
-      "part": "",
-      "clause_no": "",
-      "page": 12,
-      "suggested_action": "确认目录是否缺项",
-      "source": "check"
-    },
-    {
-      "type": "toc_body_mismatch",
-      "severity": "info",
-      "detail": "正文有 section 3.1「极限状态的分项系数设计方法」，目录未列",
-      "part": "",
-      "clause_no": "",
-      "page": 18,
       "suggested_action": "确认目录是否缺项",
       "source": "check"
     },

@@ -3,16 +3,6 @@
   "extractor_version": "v2.0.0",
   "items": [
     {
-      "type": "toc_body_mismatch",
-      "severity": "error",
-      "detail": "目录有「section 7.1 一般规定 ]」，正文未解析到对应条目",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
-      "source": "check"
-    },
-    {
       "type": "clause_number_gap",
       "severity": "warn",
       "detail": "2.1.2 → 2.1.4 跳号（缺 1 条）",
@@ -357,9 +347,9 @@
     {
       "type": "dirty_text_layer",
       "severity": "warn",
-      "detail": "1.317.16 文本层存在 OCR 污染字符：:;、:;、~",
+      "detail": "2.125.19 文本层存在 OCR 污染字符：:;、:;、~",
       "part": "附录",
-      "clause_no": "1.317.16",
+      "clause_no": "2.125.19",
       "page": 26,
       "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
       "source": "check",
@@ -377,144 +367,24 @@
       "needs_review": true
     },
     {
-      "type": "toc_title_mismatch",
+      "type": "swallowed_clause",
       "severity": "warn",
-      "detail": "appendix A 标题不一致：目录「推定区间系数表 . . . .」/ 正文「推定区间系数表」",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
+      "detail": "6.2.4 正文行首出现独立条号「4.0.2」，疑似吞条",
+      "part": "正文",
+      "clause_no": "6.2.4",
+      "page": 17,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
       "source": "check"
     },
     {
-      "type": "toc_title_mismatch",
+      "type": "toc_missing",
       "severity": "warn",
-      "detail": "appendix B 标题不一致：目录「芯样试件抗折强度测试方法 .」/ 正文「芯样试件抗折强度测试方法」",
+      "detail": "未解析到目录条目，无法做目录与正文对账",
       "part": "",
       "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 1 标题不一致：目录「0 6. 4 钻芯修正法」/ 正文「总则」",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 2 标题不一致：目录「术语和科号 .」/ 正文「术语和符号」",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 4 标题不一致：目录「J芯样钻取 ·」/ 正文「芯样钻取」",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 5 标题不一致：目录「心样加工和试件」/ 正文「芯样加工和试件」",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 6 标题不一致：目录「抗月1虽度检测 . .」/ 正文「抗压强度检测」",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 7 标题不一致：目录「劈裂抗拉强度检测. . . .」/ 正文「劈裂抗拉强度检测」",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 8 标题不一致：目录「抗折强度检测 . . .」/ 正文「抗折强度检测」",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 2.2 标题不一致：目录「科号」/ 正文「符」",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 6.2 标题不一致：目录「芯样岚件试验和抗压强度值计算」/ 正文「芯样试件试验和抗压强度值计算」",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 6.3 标题不一致：目录「棍凝土抗压强度推定值」/ 正文「混凝土抗压强度推定值」",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 7.2 标题不一致：目录「心样试件试验和劈裂抗拉强度值计算」/ 正文「芯样试件试验和劈裂抗拉强度值计算」",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 7.3 标题不一致：目录「混凝土劈裂抗拉强度推定值 .」/ 正文「混凝土劈裂抗拉强度推定值」",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
+      "page": null,
+      "suggested_action": "确认目次页是否有可识别文本层或补 OCR",
+      "source": "extract"
     },
     {
       "type": "ocr_suspect",

@@ -1,0 +1,33 @@
+计划 31 份（inventory=/Users/huangtao/Desktop/房屋安全知识库/data/standards_work/inventory/standards_inventory.json）
+[1/31] ok   CECS 161-2004  clauses=89 tables=0 err=0 warn=2 0.2s
+[2/31] ok   DB11/637-2015  clauses=489 tables=75 err=0 warn=47 5.9s
+[3/31] ok   DB11/T 1446-2017  clauses=60 tables=0 err=3 warn=8 0.7s
+[4/31] ok   DB11/T 1190.1-2015  clauses=132 tables=22 err=0 warn=9 7.0s
+[5/31] ok   DB11/T 214-2016  clauses=129 tables=4 err=0 warn=7 0.7s
+[6/31] ok   GB 50003-2011  clauses=376 tables=47 err=0 warn=116 21.9s
+[7/31] ok   GB 50011-2001  clauses=565 tables=88 err=1 warn=24 6.9s
+[8/31] ok   GB 50011-2010  clauses=1000 tables=108 err=0 warn=78 11.6s
+[9/31] ok   GB 50009-2012  clauses=286 tables=48 err=0 warn=166 48.8s
+[10/31] ok   GB 50165-1992  clauses=415 tables=0 err=0 warn=7 4.2s
+[11/31] ok   CECS 148-2003  clauses=111 tables=0 err=8 warn=36 84.1s
+[12/31] ok   GB 50204-2015  clauses=310 tables=0 err=0 warn=74 28.9s
+[13/31] ok   DB11/509-2017  clauses=957 tables=30 err=0 warn=145 93.0s
+[14/31] ok   GB 50300-2013  clauses=88 tables=11 err=0 warn=75 17.7s
+[15/31] ok   GB 50207-2012  clauses=641 tables=15 err=3 warn=147 36.1s
+[16/31] ok   GB 55001-2021  clauses=221 tables=0 err=1 warn=73 8.1s
+[17/31] ok   GB/T 20621-2006  clauses=0 tables=0 err=1 warn=1 0.2s
+[18/31] ok   GB/T 21431-2023  clauses=27 tables=12 err=0 warn=2 1.8s
+[19/31] ok   GB/T 50315-2011  clauses=314 tables=11 err=0 warn=104 11.8s
+[20/31] ok   GB 50345-2012  clauses=558 tables=44 err=0 warn=111 49.2s
+[21/31] ok   GB 50550-2010  clauses=917 tables=20 err=83 warn=335 52.3s
+[22/31] ok   JGJ 125-99  clauses=54 tables=0 err=0 warn=2 0.1s
+[23/31] ok   GB/T 50621-2010  clauses=145 tables=35 err=0 warn=85 28.1s
+[24/31] ok   GB/T 50784-2013  clauses=529 tables=7 err=0 warn=66 39.5s
+[25/31] ok   JGJ 145-2013  clauses=375 tables=24 err=0 warn=108 43.1s
+[26/31] ok   JGJ 3-2002  clauses=26 tables=3 err=0 warn=25 32.9s
+[27/31] ok   JGJ/T 139-2001  clauses=471 tables=0 err=0 warn=47 4.0s
+[28/31] ok   JGJ/T 384-2016  clauses=99 tables=0 err=0 warn=38 2.8s
+[29/31] ok   JGJ/T 324-2014  clauses=226 tables=0 err=1 warn=29 8.0s
+[30/31] ok   GB 50017-2017  clauses=891 tables=95 err=0 warn=230 168.1s
+[31/31] ok   JGJ 3-2010  clauses=875 tables=35 err=6 warn=270 34.9s
+完成：ok=31 failed=0 skipped=0 → /Users/huangtao/Desktop/房屋安全知识库/data/standards_work/elements_v2/batch_summary.json

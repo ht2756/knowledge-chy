@@ -17,7 +17,8 @@ def test_detect_doc_type_routes():
                            ["第一章 总则", "第一条 为加强管理，制定本办法。"])[0] == schema.DOC_POLICY
     assert detect_doc_type("建村函〔2019〕200号", "农村住房技术导则.pdf",
                            ["一、总则", "（一）目的", "为规范鉴定，制定本导则。"])[0] == schema.DOC_UNNUMBERED
-    assert detect_doc_type("DB11/T 637-2015（局部修订）", "a.pdf", [])[0] == schema.DOC_PARTIAL
+    assert detect_doc_type("DB11/T 637-2015（局部修订）", "a.pdf", [],
+                           page_count=40)[0] == schema.DOC_PARTIAL
 
 
 def test_engineering_standard_parts_mandatory_and_toc(make_pdf):

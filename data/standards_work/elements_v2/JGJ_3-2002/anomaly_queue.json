@@ -3,14 +3,24 @@
   "extractor_version": "v2.0.0",
   "items": [
     {
-      "type": "partial_revision_unresolved",
-      "severity": "error",
-      "detail": "未识别出带修订动作的目标准条号，局部修订件无法自动绑定",
-      "part": "局部修订",
-      "clause_no": "",
-      "page": null,
-      "suggested_action": "人工确认目标标准号与修订条号，补充局部修订对照表",
-      "source": "extract"
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.2.8 → 7.2.18 跳号（缺 9 条）",
+      "part": "正文",
+      "clause_no": "7.2.18",
+      "page": 88,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "7.2.22 → 7.2.26 跳号（缺 3 条）",
+      "part": "正文",
+      "clause_no": "7.2.26",
+      "page": 91,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
     },
     {
       "type": "ocr_suspect",
@@ -193,264 +203,64 @@
       "source": "extract"
     },
     {
-      "type": "swallowed_clause",
+      "type": "table_caption_missing",
       "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「11.3.1」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "detail": "第 86 页表格缺少表号",
+      "part": "正文",
+      "clause_no": "",
+      "page": 86,
+      "suggested_action": "补录表号或确认是否续表",
       "source": "check"
     },
     {
-      "type": "swallowed_clause",
+      "type": "table_caption_missing",
       "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「3.3.8」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "detail": "第 86 页表格缺少表题",
+      "part": "",
+      "clause_no": "",
+      "page": 86,
+      "suggested_action": "补录表号/表题或确认是否属于续表",
+      "source": "extract"
+    },
+    {
+      "type": "table_caption_missing",
+      "severity": "warn",
+      "detail": "表 ? 表题与表格对象未配对",
+      "part": "正文",
+      "clause_no": "",
+      "page": 86,
+      "suggested_action": "",
       "source": "check"
     },
     {
-      "type": "swallowed_clause",
+      "type": "table_incomplete",
       "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「4.4.1」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "detail": "表 ? 缺少表题",
+      "part": "正文",
+      "clause_no": "",
+      "page": 86,
+      "suggested_action": "",
       "source": "check"
     },
     {
-      "type": "swallowed_clause",
+      "type": "toc_missing",
       "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「4.4.2」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
+      "detail": "未解析到目录条目，无法做目录与正文对账",
+      "part": "",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "确认目次页是否有可识别文本层或补 OCR",
+      "source": "extract"
     },
     {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「4.4.3」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「4.4.4」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「4.4.5」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「6.1.1」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「6.1.2」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「6.1.3」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「6.5.5」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「7.2.18」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「7.2.19」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「7.2.20」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「7.2.21」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「7.2.22」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「7.2.26」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「7.2.27」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「7.2.6」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「7.2.7」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「7.2.8」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「9.1.1」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「9.1.2」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「9.1.3」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「9.1.4」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "warn",
-      "detail": "S1.1 正文行首出现独立条号「9.1.5」，疑似吞条",
-      "part": "局部修订",
-      "clause_no": "S1.1",
-      "page": 7,
-      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
-      "source": "check"
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 7.2.27：按续行并入原条（第 92 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "7.2.27",
+      "page": 92,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
     }
   ]
 }

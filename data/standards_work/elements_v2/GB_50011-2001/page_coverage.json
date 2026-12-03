@@ -2928,7 +2928,7 @@
     {
       "page": 1,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 106,
@@ -2950,7 +2950,7 @@
     {
       "page": 3,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 530,
@@ -2961,7 +2961,7 @@
     {
       "page": 4,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 831,
@@ -2972,7 +2972,7 @@
     {
       "page": 5,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 192,
@@ -3027,1496 +3027,1950 @@
     {
       "page": 10,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 560,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "1.0.1",
+        "1.0.2",
+        "1.0.3",
+        "1.0.4",
+        "1.0.5",
+        "1.0.6"
       ]
     },
     {
       "page": 11,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 762,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "1.0.6",
+        "2.1.1",
+        "2.1.10",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.1.5",
+        "2.1.6",
+        "2.1.7",
+        "2.1.8",
+        "2.1.9",
+        "2.2.1"
       ]
     },
     {
       "page": 12,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 344,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "2.2.1",
+        "2.2.2",
+        "2.2.3",
+        "2.2.4"
       ]
     },
     {
       "page": 13,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 271,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "2.2.4",
+        "2.2.5"
       ]
     },
     {
       "page": 14,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 732,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "2.2.5",
+        "3.1.1",
+        "3.1.2",
+        "3.1.3",
+        "3.1.4",
+        "3.2.1",
+        "3.2.2"
       ]
     },
     {
       "page": 15,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 806,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "3.2.2",
+        "3.2.3",
+        "3.2.4",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.4",
+        "3.4.1"
       ]
     },
     {
       "page": 16,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 869,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "3.4.1",
+        "3.4.2",
+        "3.4.3"
       ]
     },
     {
       "page": 17,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 680,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "3.4.3",
+        "3.4.4",
+        "3.4.5",
+        "3.4.6",
+        "3.5.1",
+        "3.5.2",
+        "3.5.3",
+        "3.5.4"
       ]
     },
     {
       "page": 18,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 747,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "3.5.4",
+        "3.5.5",
+        "3.5.6",
+        "3.6.1",
+        "3.6.2",
+        "3.6.3",
+        "3.6.4",
+        "3.6.5",
+        "3.6.6"
       ]
     },
     {
       "page": 19,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 703,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "3.6.6",
+        "3.7.1",
+        "3.7.2",
+        "3.7.3",
+        "3.7.4",
+        "3.7.5",
+        "3.7.6",
+        "3.8.1",
+        "3.8.2",
+        "3.9.1",
+        "3.9.2"
       ]
     },
     {
       "page": 20,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 699,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "3.10.1",
+        "3.9.2",
+        "3.9.3",
+        "3.9.4",
+        "3.9.5",
+        "3.9.6"
       ]
     },
     {
       "page": 21,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 548,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "3.10.1",
+        "4.1.1",
+        "4.1.2",
+        "4.1.3"
       ]
     },
     {
       "page": 22,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 710,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "4.1.3",
+        "4.1.4",
+        "4.1.5",
+        "4.1.6"
       ]
     },
     {
       "page": 23,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 647,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "4.1.6",
+        "4.1.7",
+        "4.1.8",
+        "4.1.9",
+        "4.2.1"
       ]
     },
     {
       "page": 24,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 718,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "4.2.1",
+        "4.2.2",
+        "4.2.3",
+        "4.2.4",
+        "4.3.1"
       ]
     },
     {
       "page": 25,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 760,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "4.3.1",
+        "4.3.2",
+        "4.3.3",
+        "4.3.4"
       ]
     },
     {
       "page": 26,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 773,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "4.3.4",
+        "4.3.5",
+        "4.3.6"
       ]
     },
     {
       "page": 27,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 776,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "4.3.6",
+        "4.3.7",
+        "4.3.8",
+        "4.3.9"
       ]
     },
     {
       "page": 28,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 724,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "4.3.10",
+        "4.3.11",
+        "4.3.9",
+        "4.4.1",
+        "4.4.2",
+        "4.4.3"
       ]
     },
     {
       "page": 29,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 735,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "4.4.3",
+        "4.4.4",
+        "4.4.5",
+        "4.4.6"
       ]
     },
     {
       "page": 30,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 12,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "4.4.6"
       ]
     },
     {
       "page": 31,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 718,
       "double_spread": false,
       "book_page": 60,
       "clause_nos": [
-        "S1.1"
+        "4.4.6",
+        "5.1.1",
+        "5.1.2"
       ]
     },
     {
       "page": 32,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 727,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "5.1.2",
+        "5.1.3",
+        "5.1.4"
       ]
     },
     {
       "page": 33,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 407,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "5.1.5"
       ]
     },
     {
       "page": 34,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 440,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "5.1.5",
+        "5.1.6",
+        "5.1.7",
+        "5.2.1",
+        "7.106.0"
       ]
     },
     {
       "page": 35,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 652,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "5.2.1",
+        "5.2.2"
       ]
     },
     {
       "page": 36,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 693,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "5.2.2",
+        "5.2.3"
       ]
     },
     {
       "page": 37,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 679,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "5.2.3",
+        "5.2.4",
+        "5.2.5"
       ]
     },
     {
       "page": 38,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 692,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "5.2.5",
+        "5.2.6",
+        "5.2.7"
       ]
     },
     {
       "page": 39,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 380,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "5.2.7",
+        "5.3.1",
+        "5.3.2"
       ]
     },
     {
       "page": 40,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 686,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "1.30.0",
+        "1.30.5",
+        "5.3.2",
+        "5.3.3",
+        "5.4.1"
       ]
     },
     {
       "page": 41,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 588,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "1.30.5",
+        "5.4.2",
+        "5.4.3",
+        "5.5.1"
       ]
     },
     {
       "page": 42,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 752,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "5.5.1",
+        "5.5.2",
+        "5.5.3",
+        "5.5.4"
       ]
     },
     {
       "page": 43,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 570,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "1.301.602.0",
+        "1.802.2.20",
+        "5.5.4",
+        "5.5.5"
       ]
     },
     {
       "page": 44,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 480,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "5.5.5",
+        "6.1.1",
+        "6.1.2"
       ]
     },
     {
       "page": 45,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 677,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "6.1.2",
+        "6.1.3"
       ]
     },
     {
       "page": 46,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 800,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "2.52.5",
+        "6.1.3",
+        "6.1.4",
+        "6.1.5",
+        "6.1.6",
+        "6.1.7",
+        "6.1.8"
       ]
     },
     {
       "page": 47,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 831,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "6.1.10",
+        "6.1.11",
+        "6.1.12",
+        "6.1.13",
+        "6.1.14",
+        "6.1.8",
+        "6.1.9"
       ]
     },
     {
       "page": 48,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 824,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "6.1.14",
+        "6.1.15",
+        "6.1.16",
+        "6.1.17",
+        "6.2.1",
+        "6.2.2",
+        "6.2.3",
+        "6.2.4",
+        "6.2.6"
       ]
     },
     {
       "page": 49,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 850,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "6.2.3",
+        "6.2.4",
+        "6.2.5",
+        "6.2.6",
+        "6.2.7"
       ]
     },
     {
       "page": 50,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 652,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "6.2.6",
+        "6.2.7",
+        "6.2.8",
+        "6.2.9"
       ]
     },
     {
       "page": 51,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 837,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "6.2.10",
+        "6.2.11",
+        "6.2.12",
+        "6.2.13",
+        "6.2.14",
+        "6.2.8"
       ]
     },
     {
       "page": 52,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 623,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "6.2.14",
+        "6.2.15",
+        "6.3.1",
+        "6.3.2",
+        "6.3.3"
       ]
     },
     {
       "page": 53,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 827,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "6.3.3",
+        "6.3.4",
+        "6.3.5",
+        "6.3.6",
+        "6.3.7"
       ]
     },
     {
       "page": 54,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 887,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "6.3.7",
+        "6.3.8",
+        "6.3.9"
       ]
     },
     {
       "page": 55,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 581,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "6.3.10",
+        "6.3.11",
+        "6.3.12",
+        "6.3.9"
       ]
     },
     {
       "page": 56,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 931,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "6.3.12",
+        "6.3.13",
+        "6.3.14",
+        "6.4.1",
+        "6.4.2"
       ]
     },
     {
       "page": 57,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 749,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "6.4.2",
+        "6.4.3",
+        "6.4.4",
+        "6.4.5",
+        "6.4.6",
+        "6.4.7"
       ]
     },
     {
       "page": 58,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 356,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "6.4.7",
+        "6.4.8"
       ]
     },
     {
       "page": 59,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 649,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "6.4.10",
+        "6.4.11",
+        "6.4.8",
+        "6.4.9",
+        "6.5.1",
+        "6.5.2"
       ]
     },
     {
       "page": 60,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 755,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "6.4.8",
+        "6.5.2",
+        "6.5.3",
+        "6.6.1",
+        "6.6.2",
+        "6.6.3",
+        "6.6.4",
+        "6.6.5",
+        "6.6.6",
+        "6.6.7",
+        "6.6.8",
+        "6.6.9",
+        "6.7.1"
       ]
     },
     {
       "page": 61,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 569,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "6.7.1",
+        "6.7.2",
+        "6.7.3",
+        "6.7.4",
+        "6.7.5",
+        "6.7.6"
       ]
     },
     {
       "page": 62,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 832,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "6.7.6",
+        "7.1.1",
+        "7.1.2"
       ]
     },
     {
       "page": 63,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 745,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "7.1.2",
+        "7.1.3",
+        "7.1.4",
+        "7.1.5",
+        "7.1.6",
+        "7.1.7"
       ]
     },
     {
       "page": 64,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 793,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "7.1.10",
+        "7.1.7",
+        "7.1.8",
+        "7.1.9"
       ]
     },
     {
       "page": 65,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 787,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "7.1.10",
+        "7.2.1",
+        "7.2.2",
+        "7.2.3",
+        "7.2.4",
+        "7.2.5"
       ]
     },
     {
       "page": 66,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 677,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "7.2.5",
+        "7.2.6",
+        "7.2.7",
+        "7.2.8"
       ]
     },
     {
       "page": 67,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 627,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "7.2.8",
+        "7.2.9"
       ]
     },
     {
       "page": 68,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 693,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "7.2.10",
+        "7.2.11",
+        "7.2.9"
       ]
     },
     {
       "page": 69,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 721,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "7.2.11",
+        "7.2.12",
+        "7.3.1",
+        "7.3.2"
       ]
     },
     {
       "page": 70,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 740,
       "double_spread": false,
       "book_page": 12,
       "clause_nos": [
-        "S1.1"
+        "7.3.2",
+        "7.3.3",
+        "7.3.4"
       ]
     },
     {
       "page": 71,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 780,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "7.3.4",
+        "7.3.5",
+        "7.3.6",
+        "7.3.7",
+        "7.3.8",
+        "7.3.9"
       ]
     },
     {
       "page": 72,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 774,
       "double_spread": false,
       "book_page": 6,
       "clause_nos": [
-        "S1.1"
+        "1.40.6",
+        "1.80.8",
+        "7.3.10",
+        "7.3.11",
+        "7.3.12",
+        "7.3.13",
+        "7.3.14",
+        "7.3.9"
       ]
     },
     {
       "page": 73,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 746,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "7.4.1",
+        "7.4.2",
+        "7.4.3"
       ]
     },
     {
       "page": 74,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 808,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "7.4.3",
+        "7.4.4",
+        "7.4.5",
+        "7.4.6",
+        "7.4.7",
+        "7.5.1"
       ]
     },
     {
       "page": 75,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 897,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "7.5.1",
+        "7.5.2",
+        "7.5.3",
+        "7.5.4",
+        "7.5.5",
+        "7.5.6",
+        "7.5.7"
       ]
     },
     {
       "page": 76,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 477,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "7.5.7",
+        "7.5.8",
+        "7.6.1",
+        "7.6.2",
+        "7.6.3",
+        "7.6.4"
       ]
     },
     {
       "page": 77,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 733,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "6.56.5.5",
+        "7.6.4",
+        "8.1.1",
+        "8.1.2",
+        "8.1.3",
+        "8.1.4",
+        "8.1.5",
+        "8.1.6"
       ]
     },
     {
       "page": 78,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 887,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "8.1.10",
+        "8.1.6",
+        "8.1.7",
+        "8.1.8",
+        "8.1.9",
+        "8.2.1",
+        "8.2.2",
+        "8.2.3"
       ]
     },
     {
       "page": 79,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 783,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "8.2.3",
+        "8.2.4",
+        "8.2.5"
       ]
     },
     {
       "page": 80,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 628,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "8.2.5",
+        "8.2.6"
       ]
     },
     {
       "page": 81,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 705,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "8.2.6",
+        "8.2.7",
+        "8.2.8"
       ]
     },
     {
       "page": 82,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 649,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "8.2.8"
       ]
     },
     {
       "page": 83,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 589,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "8.2.8",
+        "8.3.1"
       ]
     },
     {
       "page": 84,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 645,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "8.3.1",
+        "8.3.2",
+        "8.3.3"
       ]
     },
     {
       "page": 85,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 524,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "8.3.3",
+        "8.3.4"
       ]
     },
     {
       "page": 86,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 593,
       "double_spread": false,
       "book_page": 235,
       "clause_nos": [
-        "S1.1"
+        "8.3.4",
+        "8.3.5",
+        "8.3.6",
+        "8.3.7",
+        "8.3.8",
+        "8.4.1",
+        "8.4.2"
       ]
     },
     {
       "page": 87,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 750,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "8.4.2",
+        "8.4.3",
+        "8.4.4",
+        "8.5.1"
       ]
     },
     {
       "page": 88,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 785,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "8.5.1",
+        "8.5.2",
+        "8.5.3",
+        "8.5.4"
       ]
     },
     {
       "page": 89,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 470,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "8.5.4",
+        "8.5.5",
+        "8.5.6",
+        "8.5.7"
       ]
     },
     {
       "page": 90,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 594,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "8.5.7",
+        "9.1.1",
+        "9.1.2",
+        "9.1.3"
       ]
     },
     {
       "page": 91,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 789,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "9.1.10",
+        "9.1.3",
+        "9.1.4",
+        "9.1.5",
+        "9.1.6",
+        "9.1.7",
+        "9.1.8",
+        "9.1.9"
       ]
     },
     {
       "page": 92,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 656,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "9.1.10",
+        "9.1.11",
+        "9.1.12",
+        "9.1.13",
+        "9.1.14",
+        "9.1.15",
+        "9.1.16"
       ]
     },
     {
       "page": 93,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 760,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "9.1.16",
+        "9.1.17",
+        "9.1.18",
+        "9.1.19"
       ]
     },
     {
       "page": 94,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 600,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "9.1.19"
       ]
     },
     {
       "page": 95,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 768,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "9.1.19",
+        "9.1.20",
+        "9.1.21",
+        "9.1.22",
+        "9.1.23"
       ]
     },
     {
       "page": 96,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 661,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "9.1.23",
+        "9.1.24",
+        "9.1.25",
+        "9.1.26"
       ]
     },
     {
       "page": 97,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 752,
       "double_spread": false,
       "book_page": 12,
       "clause_nos": [
-        "S1.1"
+        "9.1.26",
+        "9.1.27",
+        "9.1.28"
       ]
     },
     {
       "page": 98,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 738,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "9.1.28",
+        "9.2.1",
+        "9.2.2",
+        "9.2.3",
+        "9.2.4",
+        "9.2.5"
       ]
     },
     {
       "page": 99,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 566,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "9.2.10",
+        "9.2.11",
+        "9.2.12",
+        "9.2.5",
+        "9.2.6",
+        "9.2.7",
+        "9.2.8",
+        "9.2.9"
       ]
     },
     {
       "page": 100,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 659,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "9.2.12",
+        "9.2.13",
+        "9.2.14"
       ]
     },
     {
       "page": 101,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 717,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "9.3.1",
+        "9.3.2",
+        "9.3.3",
+        "9.3.4",
+        "9.3.5"
       ]
     },
     {
       "page": 102,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 780,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "9.3.10",
+        "9.3.11",
+        "9.3.12",
+        "9.3.13",
+        "9.3.5",
+        "9.3.6",
+        "9.3.7",
+        "9.3.8",
+        "9.3.9"
       ]
     },
     {
       "page": 103,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 618,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "9.3.13",
+        "9.3.14",
+        "9.3.15",
+        "9.3.16",
+        "9.3.17"
       ]
     },
     {
       "page": 104,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 334,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "9.3.17",
+        "9.3.18"
       ]
     },
     {
       "page": 105,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 620,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "10.1.1",
+        "10.1.2",
+        "10.1.3",
+        "10.1.4",
+        "10.1.5",
+        "10.1.6",
+        "10.1.7",
+        "10.2.1",
+        "10.2.2",
+        "10.2.3",
+        "9.3.18"
       ]
     },
     {
       "page": 106,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 798,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "10.2.3",
+        "10.2.4",
+        "10.2.5",
+        "10.3.1",
+        "10.3.2",
+        "10.3.3",
+        "10.3.4",
+        "10.3.5",
+        "10.3.6",
+        "10.3.7"
       ]
     },
     {
       "page": 107,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 87,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "10.3.7",
+        "10.3.8"
       ]
     },
     {
       "page": 108,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 728,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "10.3.8",
+        "11.1.1",
+        "11.1.10",
+        "11.1.2",
+        "11.1.3",
+        "11.1.4",
+        "11.1.5",
+        "11.1.6",
+        "11.1.7",
+        "11.1.8",
+        "11.1.9"
       ]
     },
     {
       "page": 109,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 708,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "11.1.10",
+        "11.2.1",
+        "11.2.10",
+        "11.2.11",
+        "11.2.12",
+        "11.2.2",
+        "11.2.3",
+        "11.2.4",
+        "11.2.5",
+        "11.2.6",
+        "11.2.7",
+        "11.2.8",
+        "11.2.9",
+        "11.3.1"
       ]
     },
     {
       "page": 110,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 584,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "11.3.1",
+        "11.3.10",
+        "11.3.11",
+        "11.3.2",
+        "11.3.3",
+        "11.3.4",
+        "11.3.5",
+        "11.3.6",
+        "11.3.7",
+        "11.3.8",
+        "11.3.9"
       ]
     },
     {
       "page": 111,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 707,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "11.3.11",
+        "12.1.1",
+        "12.1.2",
+        "12.1.3",
+        "12.1.4"
       ]
     },
     {
       "page": 112,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 542,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "12.1.4",
+        "12.1.5",
+        "12.1.6",
+        "12.2.1",
+        "12.2.2"
       ]
     },
     {
       "page": 113,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 860,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "12.2.2",
+        "12.2.3",
+        "12.2.4"
       ]
     },
     {
       "page": 114,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 927,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "12.2.4",
+        "12.2.5",
+        "12.2.6"
       ]
     },
     {
       "page": 115,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 795,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "12.2.6",
+        "12.2.7",
+        "12.2.8"
       ]
     },
     {
       "page": 116,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 806,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "12.2.8",
+        "12.2.9",
+        "12.3.1",
+        "12.3.2",
+        "12.3.3"
       ]
     },
     {
       "page": 117,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 649,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "12.3.3",
+        "12.3.4",
+        "12.3.5"
       ]
     },
     {
       "page": 118,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 637,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "12.3.5",
+        "12.3.6",
+        "12.3.7",
+        "12.3.8",
+        "12.3.9"
       ]
     },
     {
       "page": 119,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 694,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "12.3.9",
+        "13.1.1",
+        "13.1.2",
+        "13.1.3",
+        "13.2.1",
+        "13.2.2"
       ]
     },
     {
       "page": 120,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 811,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "13.2.2",
+        "13.2.3",
+        "13.2.4",
+        "13.2.5"
       ]
     },
     {
       "page": 121,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 851,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "13.2.5",
+        "13.2.6",
+        "13.3.1",
+        "13.3.2",
+        "13.3.3"
       ]
     },
     {
       "page": 122,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 801,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "13.3.3"
       ]
     },
     {
       "page": 123,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 775,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "13.3.4",
+        "13.3.5",
+        "13.3.6",
+        "13.4.1",
+        "13.4.2"
       ]
     },
     {
       "page": 124,
       "role": "body",
-      "part": "局部修订",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 375,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "13.4.2",
+        "13.4.3",
+        "13.4.4",
+        "13.4.5",
+        "13.4.6"
       ]
     },
     {
@@ -4529,7 +4983,9 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "13.4.6",
+        "A.0.1",
+        "A.0.2"
       ]
     },
     {
@@ -4542,7 +4998,8 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "A.0.2",
+        "A.0.3"
       ]
     },
     {
@@ -4555,7 +5012,9 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "A.0.3",
+        "A.0.4",
+        "A.0.5"
       ]
     },
     {
@@ -4568,7 +5027,9 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "A.0.5",
+        "A.0.6",
+        "A.0.7"
       ]
     },
     {
@@ -4581,7 +5042,10 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "A.0.10",
+        "A.0.7",
+        "A.0.8",
+        "A.0.9"
       ]
     },
     {
@@ -4594,7 +5058,9 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "A.0.10",
+        "A.0.11",
+        "A.0.12"
       ]
     },
     {
@@ -4607,7 +5073,9 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "A.0.12",
+        "A.0.13",
+        "A.0.14"
       ]
     },
     {
@@ -4620,7 +5088,9 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "A.0.14",
+        "A.0.15",
+        "A.0.16"
       ]
     },
     {
@@ -4633,7 +5103,9 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "A.0.16",
+        "A.0.17",
+        "A.0.18"
       ]
     },
     {
@@ -4646,7 +5118,9 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "A.0.18",
+        "A.0.19",
+        "A.0.20"
       ]
     },
     {
@@ -4659,7 +5133,9 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "A.0.20",
+        "A.0.21",
+        "A.0.22"
       ]
     },
     {
@@ -4672,7 +5148,8 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "A.0.22",
+        "A.0.23"
       ]
     },
     {
@@ -4685,7 +5162,8 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "A.0.23",
+        "A.0.24"
       ]
     },
     {
@@ -4698,7 +5176,9 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "A.0.24",
+        "A.0.25",
+        "A.0.26"
       ]
     },
     {
@@ -4711,7 +5191,9 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "A.0.26",
+        "A.0.27",
+        "A.0.28"
       ]
     },
     {
@@ -4724,7 +5206,8 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "A.0.28",
+        "A.0.29"
       ]
     },
     {
@@ -4737,7 +5220,11 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "A.0.29",
+        "B.0.1",
+        "B.0.2",
+        "B.0.3",
+        "B.0.4"
       ]
     },
     {
@@ -4750,7 +5237,12 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "B.0.4",
+        "C.1.1",
+        "C.1.2",
+        "C.1.3",
+        "C.2.1",
+        "C.2.2"
       ]
     },
     {
@@ -4763,7 +5255,8 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "C.2.2",
+        "C.2.3"
       ]
     },
     {
@@ -4776,7 +5269,9 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "C.2.3",
+        "D.1.1",
+        "D.1.2"
       ]
     },
     {
@@ -4789,7 +5284,12 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "D.1.2",
+        "D.1.3",
+        "D.1.4",
+        "D.2.1",
+        "D.2.2",
+        "D.2.3"
       ]
     },
     {
@@ -4802,7 +5302,9 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "D.2.3",
+        "D.3.1",
+        "D.3.2"
       ]
     },
     {
@@ -4815,7 +5317,16 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "D.3.2",
+        "E.1.1",
+        "E.1.2",
+        "E.1.3",
+        "E.1.4",
+        "E.1.5",
+        "E.2.1",
+        "E.2.2",
+        "E.2.3",
+        "E.2.4"
       ]
     },
     {
@@ -4828,7 +5339,10 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "E.2.4",
+        "E.2.5",
+        "E.2.6",
+        "E.2.7"
       ]
     },
     {
@@ -4841,7 +5355,10 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "E.2.7",
+        "F.1.1",
+        "F.1.2",
+        "F.1.3"
       ]
     },
     {
@@ -4854,7 +5371,12 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "F.1.3",
+        "F.1.4",
+        "F.2.1",
+        "F.2.2",
+        "F.2.3",
+        "F.2.4"
       ]
     },
     {
@@ -4867,7 +5389,12 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "F.2.4",
+        "F.2.5",
+        "F.3.1",
+        "F.3.2",
+        "F.3.3",
+        "F.3.4"
       ]
     },
     {
@@ -4880,7 +5407,11 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "F.3.4",
+        "F.3.5",
+        "F.3.6",
+        "F.3.7",
+        "F.3.8"
       ]
     },
     {
@@ -4893,7 +5424,7 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "F.3.8"
       ]
     },
     {
@@ -4906,7 +5437,8 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "F.3.8",
+        "G.0.1"
       ]
     },
     {
@@ -4919,7 +5451,9 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "G.0.1",
+        "G.0.2",
+        "G.0.3"
       ]
     },
     {
@@ -4932,7 +5466,7 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "G.0.3"
       ]
     },
     {
@@ -4945,7 +5479,10 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "G.0.3",
+        "H.1.1",
+        "H.2.1",
+        "H.2.2"
       ]
     },
     {
@@ -4958,7 +5495,9 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "H.2.2",
+        "H.2.3",
+        "H.2.4"
       ]
     },
     {
@@ -4971,7 +5510,11 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "1.52.2.0",
+        "1.52.2.5",
+        "2.2.53.0",
+        "H.2.4",
+        "H.3.1"
       ]
     },
     {
@@ -4984,7 +5527,9 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "1.52.2.0",
+        "J.1.1",
+        "J.1.2"
       ]
     },
     {
@@ -4997,7 +5542,8 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "5.1.3",
+        "J.1.2"
       ]
     },
     {
@@ -5010,7 +5556,11 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "5.1.3",
+        "J.2.1",
+        "J.2.2",
+        "J.2.3",
+        "J.3.1"
       ]
     },
     {
@@ -5023,7 +5573,8 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "J.3.1",
+        "J.3.2"
       ]
     },
     {
@@ -5036,7 +5587,11 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "J.3.2",
+        "K.0.1",
+        "K.0.2",
+        "K.0.3",
+        "K.0.4"
       ]
     },
     {
@@ -5049,7 +5604,7 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "K.0.4"
       ]
     },
     {
@@ -5062,7 +5617,8 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "K.0.4",
+        "L.1.1"
       ]
     },
     {
@@ -5075,7 +5631,10 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "L.1.1",
+        "L.1.2",
+        "L.1.3",
+        "L.1.4"
       ]
     },
     {
@@ -5088,7 +5647,12 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "L.1.4",
+        "L.1.5",
+        "L.1.6",
+        "L.2.1",
+        "L.2.2",
+        "L.2.3"
       ]
     },
     {
@@ -5101,7 +5665,7 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "L.2.3"
       ]
     },
     {
@@ -5114,7 +5678,7 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "L.2.3"
       ]
     },
     {
@@ -5127,7 +5691,7 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "S1.1"
+        "L.2.3"
       ]
     }
   ]

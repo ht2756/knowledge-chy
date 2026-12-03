@@ -5,6 +5,16 @@
     {
       "type": "toc_body_mismatch",
       "severity": "error",
+      "detail": "目录有「chapter 1 览则ee 这」，正文未解析到对应条目",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "error",
       "detail": "目录有「chapter 3 材料 os」，正文未解析到对应条目",
       "part": "",
       "clause_no": "",
@@ -15,7 +25,7 @@
     {
       "type": "toc_body_mismatch",
       "severity": "error",
-      "detail": "目录有「chapter 7 基础和支座设计Ne」，正文未解析到对应条目",
+      "detail": "目录有「chapter 7 基础和支座设计N」，正文未解析到对应条目",
       "part": "",
       "clause_no": "",
       "page": 5,
@@ -25,7 +35,47 @@
     {
       "type": "toc_body_mismatch",
       "severity": "error",
-      "detail": "目录有「section 4.2 风荷载 ee」，正文未解析到对应条目",
+      "detail": "目录有「section 4.2 风荷载」，正文未解析到对应条目",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "error",
+      "detail": "目录有「section 5.3 构造规定 Ne」，正文未解析到对应条目",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "error",
+      "detail": "目录有「section 5.4 恋形规定 ee ee 二」，正文未解析到对应条目",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "error",
+      "detail": "目录有「section 6.3 受压查构件 pe ec」，正文未解析到对应条目",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "核对正文标题是否被 OCR/排版拆分，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "error",
+      "detail": "目录有「section 6.4 焊颖和螺栓连接」，正文未解析到对应条目",
       "part": "",
       "clause_no": "",
       "page": 5,
@@ -335,6 +385,66 @@
       "page": 63,
       "suggested_action": "核对原页表格是否由线条/文本框构成，必要时人工补录",
       "source": "extract"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 2 标题不一致：目录「术语、符号 国」/ 正文「术语、符号」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 5 标题不一致：目录「基本设计规定 N」/ 正文「基本设计规定」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "chapter 6 标题不一致：目录「构件和连接设计 p」/ 正文「构件和连接设计」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 4.3 标题不一致：目录「地震作用 ee -」/ 正文「地震作用」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 6.1 标题不一致：目录「结构设计pe 和」/ 正文「结构设计 =」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "section 6.2 标题不一致：目录「受轴力构件 e」/ 正文「受辅力构件」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
     },
     {
       "type": "clause_repeat_merged",
@@ -749,7 +859,7 @@
     {
       "type": "toc_body_mismatch",
       "severity": "info",
-      "detail": "正文有 chapter 2「术语、符号」，目录未列",
+      "detail": "正文有 section 2.2「符 号 吕」，目录未列",
       "part": "",
       "clause_no": "",
       "page": 8,
@@ -759,10 +869,20 @@
     {
       "type": "toc_body_mismatch",
       "severity": "info",
-      "detail": "正文有 section 2.2「符 号 吕」，目录未列",
+      "detail": "正文有 section 5.1「一般规定 上」，目录未列",
       "part": "",
       "clause_no": "",
-      "page": 8,
+      "page": 28,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 5.2「结构形式 2」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 29,
       "suggested_action": "确认目录是否缺项",
       "source": "check"
     },

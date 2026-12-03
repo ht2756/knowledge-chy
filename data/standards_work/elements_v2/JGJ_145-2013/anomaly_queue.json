@@ -3,43 +3,23 @@
   "extractor_version": "v2.0.0",
   "items": [
     {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "6.1.2 正文内出现污染条号「6. l. 2」，疑似吞条",
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "3.1.4 → 3.1.8 跳号（缺 3 条）",
       "part": "正文",
-      "clause_no": "6.1.2",
-      "page": 40,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
+      "clause_no": "3.1.8",
+      "page": 28,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
       "source": "check"
     },
     {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "6.1.3 正文内出现污染条号「6. l. 3」，疑似吞条",
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "5.3.8 → 5.3.82 跳号（缺 73 条）",
       "part": "正文",
-      "clause_no": "6.1.3",
-      "page": 41,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "6.1.3 正文内出现污染条号「6. l. 4」，疑似吞条",
-      "part": "正文",
-      "clause_no": "6.1.3",
-      "page": 41,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "6.1.5 正文内出现污染条号「6. l. 5」，疑似吞条",
-      "part": "正文",
-      "clause_no": "6.1.5",
-      "page": 42,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
+      "clause_no": "5.3.82",
+      "page": 38,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
       "source": "check"
     },
     {
@@ -729,6 +709,26 @@
     {
       "type": "swallowed_clause",
       "severity": "warn",
+      "detail": "1.1.0 正文行首出现独立条号「1.01.0」，疑似吞条",
+      "part": "正文",
+      "clause_no": "1.1.0",
+      "page": 28,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "3.1.8 正文行首出现独立条号「3.01.8」，疑似吞条",
+      "part": "正文",
+      "clause_no": "3.1.8",
+      "page": 28,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
       "detail": "6.1.3 正文行首出现独立条号「6.1.5」，疑似吞条",
       "part": "正文",
       "clause_no": "6.1.3",
@@ -843,6 +843,16 @@
       "part": "正文",
       "clause_no": "6.2.4",
       "page": 58,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "2.6.0 正文行首出现独立条号「2.06.0」，疑似吞条",
+      "part": "正文",
+      "clause_no": "2.6.0",
+      "page": 59,
       "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
       "source": "check"
     },
@@ -1079,16 +1089,6 @@
     {
       "type": "toc_title_mismatch",
       "severity": "warn",
-      "detail": "section 3.2 标题不一致：目录「机械锚栓· 3.3 化学锚栓」/ 正文「机械锚栓」",
-      "part": "",
-      "clause_no": "",
-      "page": 6,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
       "detail": "appendix C 标题不一致：目录「锚国承载力现场检验方法及评定标准」/ 正文「锚固承载力现场检验方法及评定标准」",
       "part": "",
       "clause_no": "",
@@ -1103,16 +1103,6 @@
       "part": "",
       "clause_no": "",
       "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 3.3 标题不一致：目录「Adhesive Anchor」/ 正文「化学锚栓」",
-      "part": "",
-      "clause_no": "",
-      "page": 8,
       "suggested_action": "人工核对标题用字",
       "source": "check"
     },
@@ -1133,6 +1123,36 @@
       "part": "正文",
       "clause_no": "3.3.7",
       "page": 20,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 1.31.2：按续行并入原条（第 28 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "1.31.2",
+      "page": 28,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 2.51.5：按续行并入原条（第 28 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "2.51.5",
+      "page": 28,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "正文重复条号 3.1.8：按续行并入原条（第 28 页起），未新建条文",
+      "part": "正文",
+      "clause_no": "3.1.8",
+      "page": 28,
       "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
       "source": "extract"
     },
@@ -1189,16 +1209,6 @@
     {
       "type": "clause_repeat_merged",
       "severity": "info",
-      "detail": "正文重复条号 5.3.8：按续行并入原条（第 37 页起），未新建条文",
-      "part": "正文",
-      "clause_no": "5.3.8",
-      "page": 38,
-      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
-      "source": "extract"
-    },
-    {
-      "type": "clause_repeat_merged",
-      "severity": "info",
       "detail": "正文重复条号 3.2.3：按续行并入原条（第 16 页起），未新建条文",
       "part": "正文",
       "clause_no": "3.2.3",
@@ -1233,16 +1243,6 @@
       "part": "正文",
       "clause_no": "6.1.21",
       "page": 52,
-      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
-      "source": "extract"
-    },
-    {
-      "type": "clause_repeat_merged",
-      "severity": "info",
-      "detail": "正文重复条号 6.1.27：按续行并入原条（第 54 页起），未新建条文",
-      "part": "正文",
-      "clause_no": "6.1.27",
-      "page": 55,
       "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
       "source": "extract"
     },
@@ -1325,6 +1325,16 @@
       "page": 141,
       "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
       "source": "extract"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 3.3「化学锚栓」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 17,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
     },
     {
       "type": "toc_body_mismatch",

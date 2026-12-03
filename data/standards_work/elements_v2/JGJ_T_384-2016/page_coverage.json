@@ -1106,6 +1106,7 @@
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
+        "6.2.4",
         "6.3.2"
       ]
     },
@@ -1215,7 +1216,6 @@
       "double_spread": false,
       "book_page": 17,
       "clause_nos": [
-        "1.22.155",
         "A.0.1",
         "A.0.2"
       ]
@@ -1230,9 +1230,8 @@
       "double_spread": false,
       "book_page": 18,
       "clause_nos": [
-        "1.22.155",
-        "1.317.16",
-        "2.125.19"
+        "2.125.19",
+        "A.0.2"
       ]
     },
     {
@@ -1341,6 +1340,7 @@
       "double_spread": false,
       "book_page": 3,
       "clause_nos": [
+        "1.0.3",
         "3.0.6",
         "3.0.7"
       ]
@@ -1355,6 +1355,7 @@
       "double_spread": false,
       "book_page": 4,
       "clause_nos": [
+        "3.0.7",
         "4.0.4",
         "4.0.5",
         "4.0.6",
@@ -1372,6 +1373,7 @@
       "double_spread": false,
       "book_page": 5,
       "clause_nos": [
+        "4.0.8",
         "5.0.1",
         "5.0.2",
         "5.0.3",
@@ -1390,6 +1392,7 @@
       "double_spread": false,
       "book_page": 6,
       "clause_nos": [
+        "5.0.6",
         "6.1.1",
         "6.1.2",
         "6.2.1",
@@ -1450,6 +1453,7 @@
       "double_spread": false,
       "book_page": 7,
       "clause_nos": [
+        "6.4.2",
         "7.1.1",
         "7.1.2",
         "7.2.2",
@@ -1469,6 +1473,7 @@
       "double_spread": false,
       "book_page": 8,
       "clause_nos": [
+        "7.3.4",
         "8.0.1",
         "8.0.2",
         "8.0.5"

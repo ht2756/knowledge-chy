@@ -262,6 +262,20 @@ def build_summary(selected: list[BatchItem], results: list[ItemResult], *,
     ok = [r for r in results if r.status == "ok"]
     failed = [r for r in results if r.status == "failed"]
     skipped = [r for r in results if r.status == "skipped"]
+    try:
+        from pipeline.standards.build_ocr_handoff import (load_json,
+                                                          select_full_scans)
+        scan_ids = {str(edition["edition_id"])
+                    for edition, _ in select_full_scans(load_json(Path(inventory)))}
+    except Exception:  # noqa: BLE001 —— 汇总不应因台账口径失败
+        scan_ids = set()
+    items = []
+    for result in results:
+        row = result.to_dict()
+        row["cohort"] = "scan" if result.edition_id in scan_ids else "text_layer"
+        items.append(row)
+    text_items = [row for row in items if row["cohort"] == "text_layer"]
+    scan_items = [row for row in items if row["cohort"] == "scan"]
     return {
         "generated_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
         "inventory": str(inventory),
@@ -271,7 +285,13 @@ def build_summary(selected: list[BatchItem], results: list[ItemResult], *,
         "ok": len(ok),
         "failed": len(failed),
         "skipped": len(skipped),
-        "items": [r.to_dict() for r in results],
+        "cohorts": {
+            "text_layer": {"files": len(text_items),
+                           "errors": sum(row["errors"] for row in text_items)},
+            "scan": {"files": len(scan_items),
+                     "errors": sum(row["errors"] for row in scan_items)},
+        },
+        "items": items,
     }
 
 

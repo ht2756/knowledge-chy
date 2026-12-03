@@ -72,7 +72,7 @@
     },
     {
       "physical_page": 5,
-      "role": "appendix",
+      "role": "toc",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 83,
@@ -89,7 +89,7 @@
     },
     {
       "physical_page": 6,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 156,
@@ -106,7 +106,7 @@
     },
     {
       "physical_page": 7,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 393,
@@ -123,7 +123,7 @@
     },
     {
       "physical_page": 8,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 413,
@@ -140,7 +140,7 @@
     },
     {
       "physical_page": 9,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 302,
@@ -157,7 +157,7 @@
     },
     {
       "physical_page": 10,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 240,
@@ -174,7 +174,7 @@
     },
     {
       "physical_page": 11,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 337,
@@ -191,7 +191,7 @@
     },
     {
       "physical_page": 12,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 443,
@@ -208,7 +208,7 @@
     },
     {
       "physical_page": 13,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 328,
@@ -225,7 +225,7 @@
     },
     {
       "physical_page": 14,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 348,
@@ -242,7 +242,7 @@
     },
     {
       "physical_page": 15,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 419,
@@ -259,7 +259,7 @@
     },
     {
       "physical_page": 16,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 272,
@@ -276,7 +276,7 @@
     },
     {
       "physical_page": 17,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 359,
@@ -293,7 +293,7 @@
     },
     {
       "physical_page": 18,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 262,
@@ -310,7 +310,7 @@
     },
     {
       "physical_page": 19,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 344,
@@ -327,7 +327,7 @@
     },
     {
       "physical_page": 20,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 190,
@@ -344,7 +344,7 @@
     },
     {
       "physical_page": 21,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 365,
@@ -361,7 +361,7 @@
     },
     {
       "physical_page": 22,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 480,
@@ -378,7 +378,7 @@
     },
     {
       "physical_page": 23,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 426,
@@ -395,7 +395,7 @@
     },
     {
       "physical_page": 24,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 332,
@@ -412,7 +412,7 @@
     },
     {
       "physical_page": 25,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 358,
@@ -429,7 +429,7 @@
     },
     {
       "physical_page": 26,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 306,
@@ -446,7 +446,7 @@
     },
     {
       "physical_page": 27,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 459,
@@ -463,7 +463,7 @@
     },
     {
       "physical_page": 28,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 382,
@@ -480,7 +480,7 @@
     },
     {
       "physical_page": 29,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 520,
@@ -497,7 +497,7 @@
     },
     {
       "physical_page": 30,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 488,
@@ -514,7 +514,7 @@
     },
     {
       "physical_page": 31,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 390,
@@ -531,7 +531,7 @@
     },
     {
       "physical_page": 32,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 224,
@@ -548,7 +548,7 @@
     },
     {
       "physical_page": 33,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 89,
@@ -565,7 +565,7 @@
     },
     {
       "physical_page": 34,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 279,
@@ -582,7 +582,7 @@
     },
     {
       "physical_page": 35,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 191,
@@ -601,7 +601,7 @@
     },
     {
       "physical_page": 36,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 5,
@@ -618,7 +618,7 @@
     },
     {
       "physical_page": 37,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 237,
@@ -635,7 +635,7 @@
     },
     {
       "physical_page": 38,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 328,
@@ -652,7 +652,7 @@
     },
     {
       "physical_page": 39,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 188,
@@ -669,7 +669,7 @@
     },
     {
       "physical_page": 40,
-      "role": "appendix",
+      "role": "body",
       "extraction": "hybrid",
       "readable": "ocr_suspect",
       "char_count": 65,
@@ -688,7 +688,7 @@
     },
     {
       "physical_page": 41,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 194,
@@ -707,7 +707,7 @@
     },
     {
       "physical_page": 42,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 42,
@@ -724,7 +724,7 @@
     },
     {
       "physical_page": 43,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 254,
@@ -744,7 +744,7 @@
     },
     {
       "physical_page": 44,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 715,
@@ -765,7 +765,7 @@
     },
     {
       "physical_page": 45,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 793,
@@ -785,7 +785,7 @@
     },
     {
       "physical_page": 46,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 715,
@@ -804,7 +804,7 @@
     },
     {
       "physical_page": 47,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 378,
@@ -823,7 +823,7 @@
     },
     {
       "physical_page": 48,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 616,
@@ -844,7 +844,7 @@
     },
     {
       "physical_page": 49,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 755,
@@ -863,7 +863,7 @@
     },
     {
       "physical_page": 50,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 155,
@@ -882,7 +882,7 @@
     },
     {
       "physical_page": 51,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 647,
@@ -902,7 +902,7 @@
     },
     {
       "physical_page": 52,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 202,
@@ -921,7 +921,7 @@
     },
     {
       "physical_page": 53,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 623,
@@ -940,7 +940,7 @@
     },
     {
       "physical_page": 54,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 738,
@@ -959,7 +959,7 @@
     },
     {
       "physical_page": 55,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 337,
@@ -978,7 +978,7 @@
     },
     {
       "physical_page": 56,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 666,
@@ -998,7 +998,7 @@
     },
     {
       "physical_page": 57,
-      "role": "appendix",
+      "role": "body",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 226,
@@ -1063,8 +1063,8 @@
     },
     {
       "page": 5,
-      "role": "appendix",
-      "part": "附录",
+      "role": "toc",
+      "part": "",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 83,
@@ -1074,598 +1074,1139 @@
     },
     {
       "page": 6,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 156,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.1",
+        "S1.2"
+      ]
     },
     {
       "page": 7,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 393,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.2",
+        "S1.3",
+        "S1.4",
+        "S1.5",
+        "S1.6"
+      ]
     },
     {
       "page": 8,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 413,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.10",
+        "S1.6",
+        "S1.7",
+        "S1.8",
+        "S1.9"
+      ]
     },
     {
       "page": 9,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 302,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.10",
+        "S1.11",
+        "S1.12",
+        "S1.13",
+        "S1.14",
+        "S1.15",
+        "S1.16",
+        "S1.17"
+      ]
     },
     {
       "page": 10,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 240,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.17",
+        "S1.18",
+        "S1.19",
+        "S1.20",
+        "S1.21",
+        "S1.22",
+        "S1.23",
+        "S1.24",
+        "S1.25",
+        "S1.26",
+        "S1.27",
+        "S1.28",
+        "S1.29"
+      ]
     },
     {
       "page": 11,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 337,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.29",
+        "S1.30",
+        "S1.31",
+        "S1.32",
+        "S1.33",
+        "S1.34",
+        "S1.35",
+        "S1.36",
+        "S1.37"
+      ]
     },
     {
       "page": 12,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 443,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.37",
+        "S1.38",
+        "S1.39"
+      ]
     },
     {
       "page": 13,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 328,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.39",
+        "S1.40",
+        "S1.41"
+      ]
     },
     {
       "page": 14,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 348,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.41",
+        "S1.42",
+        "S1.43"
+      ]
     },
     {
       "page": 15,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 419,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.43",
+        "S1.44",
+        "S1.45"
+      ]
     },
     {
       "page": 16,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 272,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.45"
+      ]
     },
     {
       "page": 17,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 359,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.45",
+        "S1.46",
+        "S1.47",
+        "S1.48",
+        "S1.49"
+      ]
     },
     {
       "page": 18,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 262,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.49",
+        "S1.50",
+        "S1.51",
+        "S1.52"
+      ]
     },
     {
       "page": 19,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 344,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.52",
+        "S1.53",
+        "S1.54",
+        "S1.55",
+        "S1.56"
+      ]
     },
     {
       "page": 20,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 190,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.56",
+        "S1.57",
+        "S1.58"
+      ]
     },
     {
       "page": 21,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 365,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.58",
+        "S1.59",
+        "S1.60",
+        "S1.61",
+        "S1.62"
+      ]
     },
     {
       "page": 22,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 480,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.62"
+      ]
     },
     {
       "page": 23,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 426,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.62"
+      ]
     },
     {
       "page": 24,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 332,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.62",
+        "S1.63",
+        "S1.64"
+      ]
     },
     {
       "page": 25,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 358,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.64",
+        "S1.65",
+        "S1.66",
+        "S1.67",
+        "S1.68"
+      ]
     },
     {
       "page": 26,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 306,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.68",
+        "S1.69",
+        "S1.70",
+        "S1.71",
+        "S1.72",
+        "S1.73",
+        "S1.74",
+        "S1.75",
+        "S1.76",
+        "S1.77",
+        "S1.78",
+        "S1.79",
+        "S1.80",
+        "S1.81",
+        "S1.82",
+        "S1.83",
+        "S1.84"
+      ]
     },
     {
       "page": 27,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 459,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.84",
+        "S1.85",
+        "S1.86",
+        "S1.87",
+        "S1.88",
+        "S1.89",
+        "S1.90"
+      ]
     },
     {
       "page": 28,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 382,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.90",
+        "S1.91",
+        "S1.92",
+        "S1.93",
+        "S1.94",
+        "S1.95",
+        "S1.96",
+        "S1.97",
+        "S1.98"
+      ]
     },
     {
       "page": 29,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 520,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.98",
+        "S1.99"
+      ]
     },
     {
       "page": 30,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 488,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.99"
+      ]
     },
     {
       "page": 31,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 390,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.100",
+        "S1.101",
+        "S1.102",
+        "S1.103",
+        "S1.104",
+        "S1.105",
+        "S1.106",
+        "S1.99"
+      ]
     },
     {
       "page": 32,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 224,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.106",
+        "S1.107",
+        "S1.108"
+      ]
     },
     {
       "page": 33,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 89,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.108",
+        "S1.109",
+        "S1.110",
+        "S1.111",
+        "S1.112",
+        "S1.113",
+        "S1.114"
+      ]
     },
     {
       "page": 34,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 279,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.114",
+        "S1.115",
+        "S1.116",
+        "S1.117",
+        "S1.118",
+        "S1.119"
+      ]
     },
     {
       "page": 35,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 191,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.119",
+        "S1.120",
+        "S1.121",
+        "S1.122",
+        "S1.123"
+      ]
     },
     {
       "page": 36,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 5,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.123"
+      ]
     },
     {
       "page": 37,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 237,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.124",
+        "S1.125",
+        "S1.126",
+        "S1.127",
+        "S1.128",
+        "S1.129",
+        "S1.130"
+      ]
     },
     {
       "page": 38,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 328,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.130",
+        "S1.131"
+      ]
     },
     {
       "page": 39,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 188,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.131",
+        "S1.132"
+      ]
     },
     {
       "page": 40,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "hybrid",
       "readable": "ocr_suspect",
       "char_count": 65,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.133",
+        "S1.134",
+        "S1.135",
+        "S1.136"
+      ]
     },
     {
       "page": 41,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 194,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.136",
+        "S1.137",
+        "S1.138",
+        "S1.139",
+        "S1.140",
+        "S1.141",
+        "S1.142",
+        "S1.143"
+      ]
     },
     {
       "page": 42,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 42,
       "double_spread": false,
       "book_page": 5,
-      "clause_nos": []
+      "clause_nos": [
+        "S1.143",
+        "S1.144",
+        "S2.145",
+        "S3.146",
+        "S4.147",
+        "S5.148",
+        "S6.149"
+      ]
     },
     {
       "page": 43,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 254,
       "double_spread": false,
       "book_page": 1,
       "clause_nos": [
-        "1.0.1"
+        "S7.150",
+        "S7.151",
+        "S7.152",
+        "S7.153",
+        "S8.154",
+        "S8.155",
+        "S8.156",
+        "S8.157",
+        "S8.158",
+        "S9.159",
+        "S9.160",
+        "S9.161"
       ]
     },
     {
       "page": 44,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 715,
       "double_spread": false,
       "book_page": 2,
       "clause_nos": [
-        "2.1.2"
+        "S10.162",
+        "S10.163",
+        "S10.164",
+        "S10.165",
+        "S10.166",
+        "S11.167",
+        "S11.168",
+        "S12.169",
+        "S12.170",
+        "S13.171",
+        "S14.172",
+        "S15.173",
+        "S15.174",
+        "S16.175",
+        "S17.176",
+        "S17.177",
+        "S17.178",
+        "S17.179",
+        "S17.180",
+        "S17.181",
+        "S17.182",
+        "S18.183",
+        "S18.184",
+        "S19.185",
+        "S20.186",
+        "S21.187",
+        "S21.188",
+        "S21.189",
+        "S21.190",
+        "S21.191",
+        "S21.192"
       ]
     },
     {
       "page": 45,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 793,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "2.1.2",
-        "2.4.12"
+        "S22.193",
+        "S22.194",
+        "S23.195",
+        "S23.196",
+        "S23.197",
+        "S23.198",
+        "S23.199",
+        "S23.200",
+        "S23.201",
+        "S23.202",
+        "S24.203",
+        "S25.204",
+        "S25.205",
+        "S25.206",
+        "S25.207",
+        "S26.208",
+        "S27.209",
+        "S28.210",
+        "S28.211",
+        "S28.212",
+        "S28.213",
+        "S28.214",
+        "S29.215",
+        "S29.216",
+        "S29.217",
+        "S29.218",
+        "S29.219",
+        "S29.220",
+        "S30.221",
+        "S31.222",
+        "S31.223",
+        "S31.224",
+        "S31.225",
+        "S31.226",
+        "S32.227",
+        "S32.228",
+        "S33.229",
+        "S33.230",
+        "S33.231"
       ]
     },
     {
       "page": 46,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 715,
       "double_spread": false,
       "book_page": 2,
       "clause_nos": [
-        "2.4.12"
+        "S33.231",
+        "S33.232",
+        "S33.233",
+        "S34.234",
+        "S34.235",
+        "S34.236",
+        "S34.237",
+        "S34.238",
+        "S34.239",
+        "S35.240",
+        "S35.241",
+        "S35.242",
+        "S35.243",
+        "S35.244",
+        "S35.245",
+        "S35.246",
+        "S35.247",
+        "S35.248",
+        "S35.249",
+        "S35.250",
+        "S36.251",
+        "S36.252",
+        "S36.253",
+        "S37.254",
+        "S37.255",
+        "S37.256",
+        "S37.257",
+        "S37.258",
+        "S37.259",
+        "S37.260"
       ]
     },
     {
       "page": 47,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 378,
       "double_spread": false,
       "book_page": 2,
       "clause_nos": [
-        "2.4.12"
+        "S37.260",
+        "S37.261",
+        "S37.262",
+        "S38.263",
+        "S39.264",
+        "S39.265",
+        "S39.266",
+        "S39.267",
+        "S39.268",
+        "S39.269",
+        "S39.270",
+        "S39.271",
+        "S39.272",
+        "S39.273",
+        "S39.274",
+        "S39.275",
+        "S39.276"
       ]
     },
     {
       "page": 48,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 616,
       "double_spread": false,
       "book_page": 3,
       "clause_nos": [
-        "3.1.1",
-        "3.1.2"
+        "S40.277",
+        "S41.278",
+        "S41.279",
+        "S41.280",
+        "S41.281",
+        "S41.282",
+        "S41.283",
+        "S41.284",
+        "S41.285",
+        "S41.286",
+        "S41.287",
+        "S41.288",
+        "S42.289",
+        "S42.290",
+        "S42.291",
+        "S42.292",
+        "S42.293",
+        "S42.294",
+        "S42.295",
+        "S42.296",
+        "S42.297",
+        "S42.298",
+        "S42.299",
+        "S42.300",
+        "S42.301",
+        "S42.302"
       ]
     },
     {
       "page": 49,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 755,
       "double_spread": false,
       "book_page": 3,
       "clause_nos": [
-        "3.1.2"
+        "S42.302",
+        "S42.303",
+        "S42.304",
+        "S42.305",
+        "S42.306",
+        "S42.307",
+        "S42.308",
+        "S42.309",
+        "S42.310",
+        "S42.311",
+        "S42.312",
+        "S42.313",
+        "S42.314",
+        "S42.315",
+        "S42.316",
+        "S42.317",
+        "S42.318",
+        "S42.319",
+        "S42.320",
+        "S42.321",
+        "S42.322",
+        "S42.323",
+        "S42.324",
+        "S42.325",
+        "S42.326",
+        "S42.327",
+        "S42.328",
+        "S42.329",
+        "S42.330",
+        "S42.331"
       ]
     },
     {
       "page": 50,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 155,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "3.1.2"
+        "S42.331",
+        "S42.332",
+        "S42.333",
+        "S42.334",
+        "S42.335",
+        "S42.336"
       ]
     },
     {
       "page": 51,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 647,
       "double_spread": false,
       "book_page": 4,
       "clause_nos": [
-        "4.1.2"
+        "S44.337",
+        "S45.338",
+        "S45.339",
+        "S45.340",
+        "S45.341",
+        "S45.342",
+        "S45.343",
+        "S45.344",
+        "S45.345",
+        "S45.346",
+        "S45.347",
+        "S45.348",
+        "S45.349",
+        "S45.350",
+        "S45.351",
+        "S45.352",
+        "S46.353",
+        "S47.354",
+        "S47.355",
+        "S47.356",
+        "S47.357",
+        "S47.358",
+        "S47.359",
+        "S47.360",
+        "S47.361",
+        "S47.362"
       ]
     },
     {
       "page": 52,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 202,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S47.362",
+        "S47.363",
+        "S47.364",
+        "S47.365",
+        "S47.366",
+        "S47.367",
+        "S47.368",
+        "S47.369"
+      ]
     },
     {
       "page": 53,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 623,
       "double_spread": false,
       "book_page": 5,
-      "clause_nos": []
+      "clause_nos": [
+        "S48.370",
+        "S49.371",
+        "S49.372",
+        "S49.373",
+        "S49.374",
+        "S49.375",
+        "S49.376",
+        "S49.377",
+        "S49.378",
+        "S49.379",
+        "S49.380",
+        "S49.381",
+        "S49.382",
+        "S49.383",
+        "S49.384",
+        "S49.385",
+        "S49.386",
+        "S49.387",
+        "S49.388",
+        "S49.389",
+        "S49.390",
+        "S49.391",
+        "S49.392",
+        "S49.393",
+        "S49.394",
+        "S50.395"
+      ]
     },
     {
       "page": 54,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 738,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S50.395",
+        "S50.396",
+        "S50.397",
+        "S50.398",
+        "S50.399",
+        "S51.400",
+        "S51.401",
+        "S51.402",
+        "S51.403",
+        "S51.404",
+        "S51.405",
+        "S51.406",
+        "S51.407",
+        "S51.408",
+        "S51.409",
+        "S51.410",
+        "S51.411",
+        "S51.412",
+        "S51.413",
+        "S51.414",
+        "S51.415",
+        "S51.416",
+        "S51.417",
+        "S51.418",
+        "S51.419",
+        "S51.420",
+        "S51.421",
+        "S51.422",
+        "S51.423",
+        "S51.424"
+      ]
     },
     {
       "page": 55,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 337,
       "double_spread": false,
       "book_page": null,
-      "clause_nos": []
+      "clause_nos": [
+        "S51.424",
+        "S51.425",
+        "S51.426",
+        "S51.427",
+        "S51.428",
+        "S51.429",
+        "S51.430",
+        "S51.431",
+        "S51.432",
+        "S51.433",
+        "S51.434",
+        "S51.435",
+        "S51.436",
+        "S51.437"
+      ]
     },
     {
       "page": 56,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 666,
       "double_spread": false,
       "book_page": 6,
       "clause_nos": [
-        "6.1.2"
+        "S52.438",
+        "S52.439",
+        "S52.440",
+        "S52.441",
+        "S53.442",
+        "S54.443",
+        "S54.444",
+        "S54.445",
+        "S54.446",
+        "S54.447",
+        "S54.448",
+        "S54.449",
+        "S54.450",
+        "S54.451",
+        "S54.452",
+        "S54.453",
+        "S54.454",
+        "S54.455",
+        "S55.456",
+        "S55.457",
+        "S55.458",
+        "S55.459",
+        "S55.460",
+        "S55.461",
+        "S55.462",
+        "S55.463"
       ]
     },
     {
       "page": 57,
-      "role": "appendix",
-      "part": "附录",
+      "role": "body",
+      "part": "正文",
       "extraction": "text_layer",
       "readable": "readable",
       "char_count": 226,
       "double_spread": false,
       "book_page": null,
       "clause_nos": [
-        "6.1.2"
+        "S55.463",
+        "S55.464",
+        "S55.465",
+        "S55.466",
+        "S55.467",
+        "S55.468",
+        "S55.469",
+        "S55.470",
+        "S55.471"
       ]
     }
   ]

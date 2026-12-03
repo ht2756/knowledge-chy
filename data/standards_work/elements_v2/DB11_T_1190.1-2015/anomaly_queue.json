@@ -3,26 +3,6 @@
   "extractor_version": "v2.0.0",
   "items": [
     {
-      "type": "table_duplicate",
-      "severity": "error",
-      "detail": "表号重复：正文/1",
-      "part": "正文",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "确认是跨页续表未合并还是重复提取",
-      "source": "check"
-    },
-    {
-      "type": "table_duplicate",
-      "severity": "error",
-      "detail": "表号重复：正文/12",
-      "part": "正文",
-      "clause_no": "",
-      "page": 17,
-      "suggested_action": "确认是跨页续表未合并还是重复提取",
-      "source": "check"
-    },
-    {
       "type": "dirty_text_layer",
       "severity": "warn",
       "detail": "8.1.1 文本层存在 OCR 污染字符：~",
@@ -95,6 +75,26 @@
       "clause_no": "8.1.2",
       "page": 18,
       "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 1 第 6 行列数 4 ≠ 表头列数 5",
+      "part": "正文",
+      "clause_no": "",
+      "page": 8,
+      "suggested_action": "核对合并单元格/列对齐，必要时人工补录",
+      "source": "check"
+    },
+    {
+      "type": "table_incomplete",
+      "severity": "warn",
+      "detail": "表 12 第 3 行列数 4 ≠ 表头列数 3",
+      "part": "正文",
+      "clause_no": "",
+      "page": 16,
+      "suggested_action": "核对合并单元格/列对齐，必要时人工补录",
       "source": "check"
     },
     {
@@ -214,16 +214,6 @@
       "part": "",
       "clause_no": "",
       "page": 33,
-      "suggested_action": "确认目录是否缺项",
-      "source": "check"
-    },
-    {
-      "type": "toc_body_mismatch",
-      "severity": "info",
-      "detail": "正文有 section D.9「柱偏转时的重力恢复力矩计算」，目录未列",
-      "part": "",
-      "clause_no": "",
-      "page": 35,
       "suggested_action": "确认目录是否缺项",
       "source": "check"
     }

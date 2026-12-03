@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""全批汇总：读取 batch_summary.json 与各 edition 四件套，生成
+"""全批汇总：以 ``elements_v2/`` 下的 edition 目录为准，生成
 ``BATCH_REPORT.md``（人工审阅）与 ``batch_summary.json``（机器可读统计）。
 
-只统计 ``batch_summary.json`` 中列出、且 ``--only-text-layer`` 口径内的
-条目（即 ``primary_master`` 且非 ``ocr_required``），扫描件目录不混入。
+真文本层（70 份）与扫描/伪文本件（17 份）分栏统计；L2/L3 与 error
+指标只统计真文本层，扫描件单独列示。
 """
 from __future__ import annotations
 
@@ -16,6 +16,7 @@ from pathlib import Path
 from typing import Any
 
 from pipeline.standards.v2 import schema
+from pipeline.standards.v2.check import check_edition
 
 PROJECT = Path(__file__).resolve().parents[3]
 CHECK_NAMES = {
@@ -43,38 +44,52 @@ def _warn_types(items: list[dict[str, Any]], limit: int = 3) -> str:
 
 
 def collect(out_root: Path) -> dict[str, Any]:
-    raw = _load(out_root / "batch_summary.json")
+    """以磁盘上的 edition 目录为准汇总，避免只跑了子集时报告缺文件。"""
+    summary_path = out_root / "batch_summary.json"
+    raw = _load(summary_path) if summary_path.exists() else {}
     summary = raw.get("run") or raw
     items = summary.get("items") or []
-    per_file = summary.get("per_file") or raw.get("per_file") or {}
-    if not items and per_file:
-        # 上一版报告已把 batch_summary 改写成汇总结构：从 per_file 还原条目
-        items = [{
-            "edition_id": edition_id,
-            "slug": info.get("slug") or schema.edition_slug(edition_id),
-            "status": "ok",
-            "action": "",
-            "check_status": info.get("check_status") or {},
-        } for edition_id, info in per_file.items()]
-    files: list[dict[str, Any]] = []
+    by_slug: dict[str, dict[str, Any]] = {}
     for item in items:
         slug = item.get("slug") or schema.edition_slug(item.get("edition_id", ""))
-        row: dict[str, Any] = {"summary": item, "slug": slug}
-        directory = out_root / slug
-        if item.get("status") == "ok" and directory.is_dir():
-            elements = _load(directory / schema.ELEMENTS_FILE)
-            coverage = _load(directory / schema.PAGE_COVERAGE_FILE)
-            queue = _load(directory / schema.ANOMALY_QUEUE_FILE)
-            ledger = _load(directory / schema.REVIEW_LEDGER_FILE)
-            row.update(elements=elements, coverage=coverage, queue=queue,
-                       ledger=ledger)
+        by_slug[slug] = item
+    files: list[dict[str, Any]] = []
+    for directory in sorted(
+            p for p in out_root.iterdir()
+            if p.is_dir() and not p.name.startswith("_")
+            and (p / schema.ELEMENTS_FILE).exists()):
+        slug = directory.name
+        elements = _load(directory / schema.ELEMENTS_FILE)
+        item = by_slug.get(slug)
+        if not item or not item.get("check_status"):
+            checked = check_edition(directory)
+            statuses = {str(number): check.get("status", "")
+                        for number, check in (checked.get("checks") or {}).items()}
+            item = {"edition_id": elements.get("metadata", {}).get("edition_id"),
+                    "slug": slug, "status": "ok", "action": "",
+                    "check_status": statuses}
+        row: dict[str, Any] = {"summary": item, "slug": slug,
+                               "elements": elements,
+                               "coverage": _load(directory / schema.PAGE_COVERAGE_FILE),
+                               "queue": _load(directory / schema.ANOMALY_QUEUE_FILE),
+                               "ledger": _load(directory / schema.REVIEW_LEDGER_FILE)}
         files.append(row)
+    for item in items:
+        if item.get("status") == "failed":
+            files.append({"summary": item,
+                          "slug": item.get("slug") or schema.edition_slug(
+                              item.get("edition_id", ""))})
     return {"summary": summary, "files": files, "out_root": out_root}
 
 
-def analyze(data: dict[str, Any]) -> dict[str, Any]:
+def analyze(data: dict[str, Any],
+            scan_ids: set[str] | None = None) -> dict[str, Any]:
     summary, files = data["summary"], data["files"]
-    ok = [f for f in files if f["summary"].get("status") == "ok" and "elements" in f]
+    scan_ids = scan_ids or set()
+    ok_all = [f for f in files
+              if f["summary"].get("status") == "ok" and "elements" in f]
+    ok = [f for f in ok_all if f["summary"]["edition_id"] not in scan_ids]
+    scan_rows = [f for f in ok_all if f["summary"]["edition_id"] in scan_ids]
     failed = [f for f in files if f["summary"].get("status") == "failed"]
     skipped = [f for f in files if f["summary"].get("status") == "skipped"]
 
@@ -158,9 +173,47 @@ def analyze(data: dict[str, Any]) -> dict[str, Any]:
             "dirty_text_layer": dirty_counts[eid],
         }
 
+    # 扫描件也进 per_file，供 P0/P1 清单展示；但不计入 b–d 验收指标
+    for row in scan_rows:
+        summary_item = row["summary"]
+        eid = summary_item["edition_id"]
+        elements, queue = row["elements"], row["queue"]
+        clauses = elements.get("clauses") or []
+        tables = elements.get("tables") or []
+        metadata = elements.get("metadata") or {}
+        queue_items = queue.get("items") or []
+        by_severity = Counter(i.get("severity") for i in queue_items)
+        statuses = summary_item.get("check_status") or {}
+        per_file[eid] = {
+            "slug": row["slug"],
+            "doc_type": metadata.get("doc_type"),
+            "page_count": metadata.get("page_count") or 0,
+            "clauses": len(clauses),
+            "parts": dict(Counter(c.get("part") or "未分区" for c in clauses)),
+            "tables": len(tables),
+            "errors": by_severity.get(schema.SEVERITY_ERROR, 0),
+            "warnings": by_severity.get(schema.SEVERITY_WARN, 0),
+            "check_status": statuses,
+            "warn_types": _warn_types(queue_items),
+            "coverage_complete": False,
+            "l2": False, "l3": False, "l3_candidate": False,
+            "dirty_text_layer": sum(1 for i in queue_items
+                                    if i.get("type") == schema.ANOM_DIRTY_TEXT_LAYER),
+            "cohort": "scan",
+        }
+    for info in per_file.values():
+        info.setdefault("cohort", "text_layer")
+
     return {
-        "planned": summary.get("planned", len(files)),
+        "planned": len(files),
         "ok": len(ok),
+        "ok_all": len(ok_all),
+        "scan_files": _scan_summary(scan_rows),
+        "scan_clauses": sum(len(f["elements"].get("clauses") or []) for f in scan_rows),
+        "scan_tables": sum(len(f["elements"].get("tables") or []) for f in scan_rows),
+        "scan_errors": sum(
+            1 for f in scan_rows for i in (f["queue"].get("items") or [])
+            if i.get("severity") == schema.SEVERITY_ERROR),
         "failed": failed,
         "skipped": len(skipped),
         "part_counts": dict(part_counts),
@@ -175,6 +228,22 @@ def analyze(data: dict[str, Any]) -> dict[str, Any]:
         "dirty_counts": dirty_counts,
         "per_file": per_file,
     }
+
+
+def _scan_summary(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    out = []
+    for row in rows:
+        elements = row["elements"]
+        queue = row["queue"]
+        out.append({
+            "edition_id": row["summary"]["edition_id"],
+            "clauses": len(elements.get("clauses") or []),
+            "tables": len(elements.get("tables") or []),
+            "errors": sum(1 for i in (queue.get("items") or [])
+                          if i.get("severity") == schema.SEVERITY_ERROR),
+        })
+    out.sort(key=lambda r: r["edition_id"])
+    return out
 
 
 def _focus_row(edition_id: str, per_file: dict[str, dict[str, Any]]) -> str:
@@ -201,11 +270,15 @@ def render(data: dict[str, Any], stats: dict[str, Any]) -> str:
         "`ocr_required` 扫描件与 v1 `elements/` 均不在本批统计内。"
         "（`JGJ 125-2016` 在台账中为 `re_extract`，故计入本批 87 份；"
         "它不在 12 份 `ocr_required` 扫描件之列。）",
+        f"- **分组**：本批成功 {stats['ok_all']} 份中，真文本层主底本 "
+        f"**{stats['ok']}** 份、扫描/伪文本件 **{len(stats['scan_files'])}** 份"
+        f"（属于 29 份扫描底本）。下文 b–d 与 L2/L3 指标**只统计 70 份真文本层**，"
+        "扫描件单独列示，不参与文本层验收。",
         "",
         "## a) 执行总览",
         "",
         f"- 计划：**{stats['planned']}** 份",
-        f"- 成功：**{stats['ok']}** 份",
+        f"- 成功：**{stats['ok_all']}** 份（其中真文本层 {stats['ok']} 份）",
         f"- 失败：**{len(stats['failed'])}** 份",
         f"- 跳过（--skip-existing）：{stats['skipped']} 份",
         "",
@@ -220,6 +293,13 @@ def render(data: dict[str, Any], stats: dict[str, Any]) -> str:
         lines.append("")
     else:
         lines += ["全部文件执行成功，无失败。", ""]
+    if stats["scan_files"]:
+        lines += ["### 扫描件分组（不计入文本层验收指标）", "",
+                  "| edition_id | 条文 | 表格 | error |", "|---|---:|---:|---:|"]
+        for row in stats["scan_files"]:
+            lines.append(f"| {row['edition_id']} | {row['clauses']} | "
+                         f"{row['tables']} | {row['errors']} |")
+        lines.append("")
 
     lines += [
         "## b) 数据规模",
@@ -235,6 +315,9 @@ def render(data: dict[str, Any], stats: dict[str, Any]) -> str:
     lines += [
         f"- 表格总数：**{stats['table_total']}**",
         f"- `page_coverage` 物理页 100% 覆盖：**{len(stats['coverage_ok'])} / {total}** 份",
+        f"- 扫描件分组（不计入验收）：{len(stats['scan_files'])} 份，"
+        f"条文 {stats['scan_clauses']}，表格 {stats['scan_tables']}，"
+        f"error {stats['scan_errors']}",
         "",
         "## c) L2 / L3 分层统计",
         "",
@@ -246,10 +329,10 @@ def render(data: dict[str, Any], stats: dict[str, Any]) -> str:
         f"- L3 候选（0 error，含 warn）：**{len(stats['l3_candidates'])}** 份",
         f"- 存在 error 的文件：**{len(stats['with_errors'])}** 份",
         "",
-        "> 注：同 part 重号已在本轮修复——同号再次出现按跨页续排/表引用并入原条，"
-        "记 info 级 `clause_repeat_merged`（原文保留，不伪造条号）；"
-        "`clause_duplicate` 及级联的 `review_ledger_invalid` 已归零。"
-        "剩余 error 主要为目录对账、页不可读、吞条与表格完整性。",
+        "> 注：本轮已修复同类问题——同 part 重号按续行并入（`clause_repeat_merged`）；"
+        "局部修订误路由、GB/T 1.1 二级条号、body_start 滞后、英文/乱码目录、"
+        "吞条自身号误报、跨页同号续表，均已处理。剩余 error 仅目录对账 8 份"
+        "（多为文本层缺标题/OCR 目录损坏）与 GB/T 20621-2006 文本层乱码（需 OCR）。",
         "",
     ]
     if stats["with_errors"]:
@@ -300,7 +383,10 @@ def main(argv: list[str] | None = None) -> int:
     out_root = Path(args.out_root).resolve()
     data = collect(out_root)
     data["inventory"] = args.inventory
-    stats = analyze(data)
+    from pipeline.standards.build_ocr_handoff import (load_json, select_full_scans)
+    inventory = load_json(Path(args.inventory))
+    scan_ids = {str(edition["edition_id"]) for edition, _ in select_full_scans(inventory)}
+    stats = analyze(data, scan_ids)
     report = render(data, stats)
     (out_root / "BATCH_REPORT.md").write_text(report + "\n", encoding="utf-8")
     payload = {
@@ -308,6 +394,13 @@ def main(argv: list[str] | None = None) -> int:
         "generated_at": data["summary"].get("generated_at"),
         "planned": stats["planned"],
         "ok": stats["ok"],
+        "ok_all": stats["ok_all"],
+        "scan_cohort": {
+            "files": stats["scan_files"],
+            "clauses": stats["scan_clauses"],
+            "tables": stats["scan_tables"],
+            "errors": stats["scan_errors"],
+        },
         "failed": [r["summary"] for r in stats["failed"]],
         "skipped": stats["skipped"],
         "clause_total": stats["clause_total"],

@@ -25,6 +25,16 @@
     {
       "type": "clause_number_gap",
       "severity": "warn",
+      "detail": "F.3.2 → F.3.4 跳号（缺 1 条）",
+      "part": "附录",
+      "clause_no": "F.3.4",
+      "page": 79,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_gap",
+      "severity": "warn",
       "detail": "3.1.1 → 3.1.4 跳号（缺 2 条）",
       "part": "附录",
       "clause_no": "3.1.4",
@@ -455,14 +465,24 @@
       "source": "check"
     },
     {
-      "type": "toc_missing",
+      "type": "toc_title_mismatch",
       "severity": "warn",
-      "detail": "未解析到目录条目，无法做目录与正文对账",
+      "detail": "chapter 7 标题不一致：目录「混凝土结构房屋」/ 正文「层及以上的房屋未设置构造柱」",
       "part": "",
       "clause_no": "",
-      "page": null,
-      "suggested_action": "确认目次页是否有可识别文本层或补 OCR",
-      "source": "extract"
+      "page": 4,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
+    },
+    {
+      "type": "toc_title_mismatch",
+      "severity": "warn",
+      "detail": "appendix E 标题不一致：目录「内浇钢筋混凝土墙与外砌砖墙或外挂预制混凝土墙板房屋抗震鉴定」/ 正文「内浇混凝土墙与外砌砖墙和内浇混凝土墙与外板预制」",
+      "part": "",
+      "clause_no": "",
+      "page": 5,
+      "suggested_action": "人工核对标题用字",
+      "source": "check"
     },
     {
       "type": "clause_repeat_merged",
@@ -743,6 +763,96 @@
       "page": 128,
       "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
       "source": "extract"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section D.1「一般规定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 65,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section D.2「抗震措施鉴定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 65,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section D.3「抗震承载力鉴定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 68,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section E.1「一般规定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 125,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section E.2「抗震措施鉴定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 125,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section E.3「抗震承载力鉴定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 125,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section F.1「一般规定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 126,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section F.2「抗震措施鉴定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 126,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section F.3「抗震承载力鉴定」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 126,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
     }
   ]
 }

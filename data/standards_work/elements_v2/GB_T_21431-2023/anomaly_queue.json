@@ -3,44 +3,26 @@
   "extractor_version": "v2.0.0",
   "items": [
     {
-      "type": "structure_error",
-      "severity": "error",
-      "detail": "零条文：结构拆分未产出任何条文/块",
-      "part": "",
-      "clause_no": "",
-      "page": null,
-      "suggested_action": "检查 doc_type 路由与正文起始页，必要时人工补录",
-      "source": "check"
-    },
-    {
-      "type": "doc_type_low_confidence",
+      "type": "dirty_text_layer",
       "severity": "warn",
-      "detail": "文档类型路由证据不足，按 engineering_standard 解析：无明确路由证据，默认按工程标准解析",
-      "part": "",
-      "clause_no": "",
-      "page": null,
-      "suggested_action": "用 --doc-type 显式指定后重跑",
-      "source": "extract"
+      "detail": "1.7 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "1.7",
+      "page": 11,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
     },
     {
-      "type": "toc_body_mismatch",
-      "severity": "info",
-      "detail": "正文有 appendix I「」，目录未列",
-      "part": "",
-      "clause_no": "",
-      "page": 62,
-      "suggested_action": "确认目录是否缺项",
-      "source": "check"
-    },
-    {
-      "type": "toc_body_mismatch",
-      "severity": "info",
-      "detail": "正文有 appendix J「」，目录未列",
-      "part": "",
-      "clause_no": "",
-      "page": 63,
-      "suggested_action": "确认目录是否缺项",
-      "source": "check"
+      "type": "dirty_text_layer",
+      "severity": "warn",
+      "detail": "42.51.5 文本层存在 OCR 污染字符：~",
+      "part": "正文",
+      "clause_no": "42.51.5",
+      "page": 28,
+      "suggested_action": "对照原页图像核验；该条/该表已标记 needs_review",
+      "source": "check",
+      "needs_review": true
     }
   ]
 }

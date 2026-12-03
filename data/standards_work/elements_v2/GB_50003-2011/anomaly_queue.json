@@ -3,16 +3,6 @@
   "extractor_version": "v2.0.0",
   "items": [
     {
-      "type": "swallowed_clause",
-      "severity": "error",
-      "detail": "10.1.2 正文内出现污染条号「10. l. 2」，疑似吞条",
-      "part": "正文",
-      "clause_no": "10.1.2",
-      "page": 94,
-      "suggested_action": "按该条号拆分条文，原文保留，人工核对原页",
-      "source": "check"
-    },
-    {
       "type": "clause_number_gap",
       "severity": "warn",
       "detail": "6.5.3 → 6.5.5 跳号（缺 1 条）",
@@ -722,9 +712,49 @@
     {
       "type": "swallowed_clause",
       "severity": "warn",
+      "detail": "1.131.0 正文行首出现独立条号「1.131.00」，疑似吞条",
+      "part": "正文",
+      "clause_no": "1.131.0",
+      "page": 26,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
       "detail": "3.2.3 正文行首出现独立条号「3.2.1」，疑似吞条",
       "part": "正文",
       "clause_no": "3.2.3",
+      "page": 28,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "3.2.5 正文行首出现独立条号「0.450.35」，疑似吞条",
+      "part": "正文",
+      "clause_no": "3.2.5",
+      "page": 28,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "3.2.5 正文行首出现独立条号「0.500.30」，疑似吞条",
+      "part": "正文",
+      "clause_no": "3.2.5",
+      "page": 28,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "3.2.5 正文行首出现独立条号「0.600.50」，疑似吞条",
+      "part": "正文",
+      "clause_no": "3.2.5",
       "page": 28,
       "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
       "source": "check"
@@ -786,6 +816,16 @@
       "part": "正文",
       "clause_no": "10.5.4",
       "page": 116,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "1.901.13 正文行首出现独立条号「0.100.08」，疑似吞条",
+      "part": "附录",
+      "clause_no": "1.901.13",
+      "page": 124,
       "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
       "source": "check"
     },
@@ -1072,27 +1112,7 @@
     {
       "type": "toc_title_mismatch",
       "severity": "warn",
-      "detail": "chapter 4 标题不一致：目录「基本设计规定」/ 正文「毛料石、毛石砌体采用的砂浆强度等级」",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
       "detail": "section 2.2 标题不一致：目录「符号」/ 正文「符」",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 3.1 标题不一致：目录「材料强度等级 .11」/ 正文「材料强度等级」",
       "part": "",
       "clause_no": "",
       "page": 7,
@@ -1166,46 +1186,6 @@
       "part": "",
       "clause_no": "",
       "page": 8,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 7 标题不一致：目录「Ring Beams 、 Beams」/ 正文「圈梁、过梁、墙梁及挑梁」",
-      "part": "",
-      "clause_no": "",
-      "page": 9,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 10.2 标题不一致：目录「Brick Masonry Members」/ 正文「砖砌体构件」",
-      "part": "",
-      "clause_no": "",
-      "page": 10,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 7.2 标题不一致：目录「Lintels」/ 正文「过梁」",
-      "part": "",
-      "clause_no": "",
-      "page": 10,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "section 8.2 标题不一致：目录「Composite Brick Masonry Members」/ 正文「组合砖砌体构件」",
-      "part": "",
-      "clause_no": "",
-      "page": 10,
       "suggested_action": "人工核对标题用字",
       "source": "check"
     },
@@ -1362,16 +1342,6 @@
     {
       "type": "clause_repeat_merged",
       "severity": "info",
-      "detail": "正文重复条号 10.1.5：按续行并入原条（第 97 页起），未新建条文",
-      "part": "正文",
-      "clause_no": "10.1.5",
-      "page": 97,
-      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
-      "source": "extract"
-    },
-    {
-      "type": "clause_repeat_merged",
-      "severity": "info",
       "detail": "正文重复条号 10.3.2：按续行并入原条（第 107 页起），未新建条文",
       "part": "正文",
       "clause_no": "10.3.2",
@@ -1412,10 +1382,50 @@
     {
       "type": "toc_body_mismatch",
       "severity": "info",
+      "detail": "正文有 chapter 7「圈梁、过梁、墙梁及挑梁」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 61,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 7.2「过梁」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 62,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 8.2「组合砖砌体构件」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 75,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
       "detail": "正文有 section 9.2「正截面受压承载力计算」，目录未列",
       "part": "",
       "clause_no": "",
       "page": 82,
+      "suggested_action": "确认目录是否缺项",
+      "source": "check"
+    },
+    {
+      "type": "toc_body_mismatch",
+      "severity": "info",
+      "detail": "正文有 section 10.2「砖砌体构件」，目录未列",
+      "part": "",
+      "clause_no": "",
+      "page": 101,
       "suggested_action": "确认目录是否缺项",
       "source": "check"
     }

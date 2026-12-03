@@ -1744,7 +1744,7 @@
     {
       "clause_no": "3.3.3",
       "part": "正文",
-      "text_sha256": "58f7a63a153f357accd107f45e7e0d885b2c99d1fcb3ad80773a5ecb616218cb",
+      "text_sha256": "8d4dc3c3867bef0779edf81aa801f9068748154eaa213b263ca8effca0c33573",
       "page_from": 17,
       "page_to": 17,
       "verified": false,
@@ -1810,7 +1810,7 @@
     {
       "clause_no": "3.3.9",
       "part": "正文",
-      "text_sha256": "a02f3416640e04338f0e4abc16f70ff5ef9ea5d7c73d464471d2689d69b4c58e",
+      "text_sha256": "645cc3d6b5d88f298e15d1aafef6b7d06d3a45758000d6dc34fe48e5937ce407",
       "page_from": 20,
       "page_to": 22,
       "verified": false,
@@ -2008,7 +2008,7 @@
     {
       "clause_no": "4.3.6",
       "part": "正文",
-      "text_sha256": "a96b4b4343587fc4ad8de4bd01c33d88acaee063f5aed93ff09a00c091476d76",
+      "text_sha256": "d68202a5ba05a3cc53684392d83d6b720710c4c9de4f5ed01ec55b246ad6b790",
       "page_from": 27,
       "page_to": 27,
       "verified": false,
@@ -2050,9 +2050,53 @@
       "ai_diff_note": null
     },
     {
+      "clause_no": "1.1.0",
+      "part": "正文",
+      "text_sha256": "912b8316365bc5ca8714337c332e88557f0c3f76bbbe21cb4fbfebf88573d67d",
+      "page_from": 28,
+      "page_to": 28,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
       "clause_no": "4.3.10",
       "part": "正文",
       "text_sha256": "66e1f8a210e737ccdfb717a2378f868940281d1990f859ec40207f298038752f",
+      "page_from": 28,
+      "page_to": 28,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "3.1.8",
+      "part": "正文",
+      "text_sha256": "62b92def08f15b3d0845dc0cd2aaec1f164f421c8ef0bc240870a95370db5925",
+      "page_from": 28,
+      "page_to": 28,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.51.5",
+      "part": "正文",
+      "text_sha256": "d5fbadaa80229cb1e455ce2237e115066760e3af5fa418c8b94087b3ca434e98",
+      "page_from": 28,
+      "page_to": 28,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "1.31.2",
+      "part": "正文",
+      "text_sha256": "290c8effbd7dea5caa2a8a7ca2aafe43a4980b23fa4e0c49d4e5c773f3b77186",
       "page_from": 28,
       "page_to": 28,
       "verified": false,
@@ -2195,7 +2239,7 @@
     {
       "clause_no": "5.2.3",
       "part": "正文",
-      "text_sha256": "cd538fe50787b2c29971aaa42bd0cc33ecb3e5560171f5e4ab913b30cb806db7",
+      "text_sha256": "61d9bbcf5a4f64cce827813062ac8d1703bfd6155aed650168ac479b08f77499",
       "page_from": 32,
       "page_to": 32,
       "verified": false,
@@ -2294,8 +2338,19 @@
     {
       "clause_no": "5.3.8",
       "part": "正文",
-      "text_sha256": "2f7d593623645667bdcd8de99afca247561890c95b7606c38b93ed857e0405f6",
+      "text_sha256": "5d2e5772648a6bed099e8600bd490f72e3772f15df450dec5770860acf99e0fc",
       "page_from": 37,
+      "page_to": 38,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "5.3.82",
+      "part": "正文",
+      "text_sha256": "f2f70c2f89f7992d256b6f82d398079517cf45883bc46ec3c55c72efc90c86ea",
+      "page_from": 38,
       "page_to": 38,
       "verified": false,
       "reviewed_by": "",
@@ -2569,7 +2624,7 @@
     {
       "clause_no": "6.1.21",
       "part": "正文",
-      "text_sha256": "7edef658426cc190cff726359a61c32660f170e54339020c248662db9d920043",
+      "text_sha256": "15272798ae75b358b2a67fb1f09d6d7fa7367d62252d5e09ce5ae16b86090c7d",
       "page_from": 52,
       "page_to": 53,
       "verified": false,
@@ -2635,8 +2690,19 @@
     {
       "clause_no": "6.1.27",
       "part": "正文",
-      "text_sha256": "78f727a24a1447d7c425aa2bf52eb2242d9a4b1b16982a6de6f153521f92ae31",
+      "text_sha256": "846b6776e24b5d97c0ca2788f26e1f0433b06a57339be587366d593f425e0d12",
       "page_from": 54,
+      "page_to": 55,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "6.1.272",
+      "part": "正文",
+      "text_sha256": "86ae88ab57f238aa717094ba5dc1e6a1a05a9ff0e7f3d4b8177fb33250f0e03a",
+      "page_from": 55,
       "page_to": 56,
       "verified": false,
       "reviewed_by": "",
@@ -2701,7 +2767,7 @@
     {
       "clause_no": "6.2.4",
       "part": "正文",
-      "text_sha256": "b4c36a3d33fe3fe1693a3651788cc0ca2899002ff7cdce5245a4b46ea9cb98b0",
+      "text_sha256": "95c3908ee2ad95ff383e01ec8600fcf12ed811a9c775fa828c8bac1ac394cfad",
       "page_from": 58,
       "page_to": 59,
       "verified": false,
@@ -2712,7 +2778,18 @@
     {
       "clause_no": "6.2.5",
       "part": "正文",
-      "text_sha256": "0958cd835b49925ecca8dcba67fc815d391d034f8d7aecb7f9ed1ada22b64514",
+      "text_sha256": "9fe99c37ab722f3ca963c1834bf5f611efc904f2f7834cd0dcf3d25d2641a067",
+      "page_from": 59,
+      "page_to": 59,
+      "verified": false,
+      "reviewed_by": "",
+      "reviewed_on": null,
+      "ai_diff_note": null
+    },
+    {
+      "clause_no": "2.6.0",
+      "part": "正文",
+      "text_sha256": "b4a06a5b7efa780ba764baaf0581d24a3b650b18c088043ab8c29e1a14f3cb13",
       "page_from": 59,
       "page_to": 59,
       "verified": false,
@@ -2723,7 +2800,7 @@
     {
       "clause_no": "6.2.6",
       "part": "正文",
-      "text_sha256": "e67c8995b2b468ea36fc6fabaac5fb0cb05007d556c8522a6ba00a922f1a7b8c",
+      "text_sha256": "74fe06aadf902e7a43a14dfdf317aad9f82dff09872adfb787569b574846f200",
       "page_from": 59,
       "page_to": 60,
       "verified": false,
@@ -2756,7 +2833,7 @@
     {
       "clause_no": "6.2.9",
       "part": "正文",
-      "text_sha256": "8e0b9a627fd4023a68837672c9f41bb9415fa27480ec8c73c409808ff45af5df",
+      "text_sha256": "c2488d69547b2cd83b1e65663c2af3af0221b90d8da9a17b4744434dbc1640e3",
       "page_from": 61,
       "page_to": 62,
       "verified": false,
@@ -2921,7 +2998,7 @@
     {
       "clause_no": "6.3.1",
       "part": "正文",
-      "text_sha256": "244714e96d2f9ecdf0de61db7c27fe2e94ccb4a1ba8bd66a1bbd8735e65cd588",
+      "text_sha256": "80e9aa6c05bc265bb0fde53f53dbbcd11ef9414bc145beccfdc1dca4162816ba",
       "page_from": 67,
       "page_to": 67,
       "verified": false,
@@ -3702,7 +3779,7 @@
     {
       "clause_no": "A.1.5",
       "part": "附录",
-      "text_sha256": "f7c782eb9c51d5b8a3e4a0d689dd85d6e8d09cec6eff7119790d4a9d27a25e84",
+      "text_sha256": "fc2d2de4829ef0deb7664b4c72ae0761cc24c0d096632bb1219565cd407dde14",
       "page_from": 89,
       "page_to": 90,
       "verified": false,
@@ -3845,7 +3922,7 @@
     {
       "clause_no": "B.1.3",
       "part": "附录",
-      "text_sha256": "72c73e6adc986798378e7dbd7a73c86f8ba14eddfbdbe636de174f4b5f3b78da",
+      "text_sha256": "6d4a575ad1b6f6c0cf45b6b56aa97cdc08fc40306e873a23e5378ae181bd70fc",
       "page_from": 95,
       "page_to": 95,
       "verified": false,
@@ -4593,7 +4670,7 @@
     {
       "clause_no": "5.3.1",
       "part": "条文说明",
-      "text_sha256": "5cf65f5c875f99214ba78e70e56dcf869692ade4019f1b6172bb6290460fbc5f",
+      "text_sha256": "e212c9e65202fce7254f3043c988551e9d3dfdd36d55102989336968461403eb",
       "page_from": 129,
       "page_to": 129,
       "verified": false,
@@ -5417,5 +5494,5 @@
     }
   ],
   "verified_count": 0,
-  "ledger_sha256": "07102cd4e7e640093772a07e981d23d1a6e0e61517f99c39b4ed8806a69e3b2b"
+  "ledger_sha256": "4a99ae4e45727a7330f31b0aba0ba648f067c10a6ccd187a25e28a2e7030342c"
 }

@@ -315,6 +315,39 @@ def check_monotonic(elements: dict[str, Any]) -> list[dict[str, Any]]:
 # ---------------------------------------------------------------------------
 # 4) 吞条扫描
 # ---------------------------------------------------------------------------
+def _norm_swallow(text: str) -> str:
+    normalized = re.sub(r"\s*[.．]\s*", ".", text)
+    for letter, digit in (("o", "0"), ("O", "0"), ("l", "1"), ("I", "1")):
+        normalized = normalized.replace(letter, digit)
+    return normalized
+
+
+def _same_clause(normalized: str, own: str) -> bool:
+    """污染号是否就是本条自己的条号（含 05 与 15 这类首位 OCR 丢字）。"""
+    own_norm = _norm_swallow(own)
+    if normalized == own_norm:
+        return True
+    a, b = normalized.split("."), own_norm.split(".")
+    if len(a) != len(b) or a[1:] != b[1:]:
+        return False
+    left = a[0].lstrip("0") or "0"
+    right = b[0].lstrip("0") or "0"
+    return left == right or left.endswith(right) or right.endswith(left)
+
+
+def _is_reference_occurrence(line: str, match: re.Match[str]) -> bool:
+    """第X条/表X/图X/式(X) 以及公式编号，都是引用而非被吞的独立条文。"""
+    before = line[:match.start()].rstrip()
+    after = line[match.end():].lstrip()
+    if before.endswith("第"):
+        return True
+    if after.startswith("条"):
+        return True
+    if re.match(r"^[-–—]\s*\d", after):
+        return True
+    return before.endswith(("表", "图", "式", "见", "按", "符合", "执行", "采用", "参", "照"))
+
+
 def check_swallowed(elements: dict[str, Any]) -> list[dict[str, Any]]:
     items: list[dict[str, Any]] = []
     for clause in elements.get("clauses") or []:
@@ -326,15 +359,20 @@ def check_swallowed(elements: dict[str, Any]) -> list[dict[str, Any]]:
         lines = [line for line in text.splitlines() if line.strip()]
         for line_no, line in enumerate(lines):
             for match in POLLUTED_SWALLOW.finditer(line):
-                normalized = re.sub(r"\s*[.．]\s*", ".", match.group(0))
-                for letter, digit in (("o", "0"), ("O", "0"), ("l", "1"), ("I", "1")):
-                    normalized = normalized.replace(letter, digit)
-                if line_no == 0 and normalized == own:
-                    items.append(_item(
-                        schema.ANOM_CLAUSE_NORMALIZED, schema.SEVERITY_WARN,
-                        f"{own} 条号原文存在污染写法「{match.group(0)}」，已正确切分",
-                        part=part, clause_no=own, page=clause.get("page_from"),
-                        suggested_action="对照原页确认条号，保留原文并登记差异"))
+                normalized = _norm_swallow(match.group(0))
+                if _same_clause(normalized, own):
+                    if line_no == 0:
+                        items.append(_item(
+                            schema.ANOM_CLAUSE_NORMALIZED, schema.SEVERITY_WARN,
+                            f"{own} 条号原文存在污染写法「{match.group(0)}」，已正确切分",
+                            part=part, clause_no=own, page=clause.get("page_from"),
+                            suggested_action="对照原页确认条号，保留原文并登记差异"))
+                    continue
+                if _is_reference_occurrence(line, match):
+                    continue
+                rest = line[match.end():]
+                if not re.search(r"[一-鿿]{2,}", rest):
+                    # 目录式编号、公式标签或孤立编号列表，不是被吞的条文
                     continue
                 items.append(_item(
                     schema.ANOM_SWALLOWED_CLAUSE, schema.SEVERITY_ERROR,

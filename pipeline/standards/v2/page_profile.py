@@ -35,8 +35,11 @@ STANDARD_CODE_LINE = re.compile(
     r"\s*/?\s*T?\s*\d{1,6}(?:\.\d+)?\s*[—–\-]\s*\d{2,4}\s*$", re.I)
 PAGE_NO_LINE = re.compile(
     r"^\s*(?:[-—–]\s*\d{1,4}\s*[-—–]|\d{1,4}|第\s*\d{1,4}\s*页(?:\s*共\s*\d{1,4}\s*页)?)\s*$")
-TOC_LEADER = re.compile(r"[·.…•]{3,}")
+# 反复出现但承载结构的纯编号行（条号/章号/公式编号），不能当页眉页脚删掉
+STRUCTURAL_NUMBER = re.compile(r"^[\d\s.．oOlIsS$]+$")
+TOC_LEADER = re.compile(r"(?:[·.…•⋯]\s*){3,}|[-—–_]{4,}")
 TOC_TITLE = re.compile(r"目\s*[次录]")
+ENGLISH_CONTENTS = re.compile(r"c\s*o\s*n\s*t\s*e\s*n\s*t\s*s", re.I)
 # “条文说明”也可能带中文序号前缀，如 GB 55021 的“四、条文说明”
 EXPLANATION_TITLE = re.compile(
     r"^\s*(?:[一二三四五六七八九十]+[、.．]\s*)?"
@@ -322,6 +325,31 @@ def _toc_leader_lines(lines: Iterable[TextLine]) -> int:
     return sum(1 for line in lines if TOC_LEADER.search(line.text))
 
 
+def _is_english_contents(region: PageRegion) -> bool:
+    """英文 CONTENTS 页：低中文占比 + 大量拉丁字母，或标题含 Contents。"""
+    if region.page_index > 25:
+        return False
+    text = region.clean_text or ""
+    compact = re.sub(r"\s+", "", text).lower()
+    if "contents" in compact:
+        return True
+    cjk = len(re.findall(r"[一-鿿]", text))
+    latin = len(re.findall(r"[A-Za-z]", text))
+    return latin >= 20 and cjk <= latin * 0.15
+
+
+def _looks_like_toc_continuation(region: PageRegion) -> bool:
+    """目录续页：大量「第X章/第X节」或编号行，但几乎没有条文句。"""
+    lines = [line.text.strip() for line in region.clean_lines if line.text.strip()]
+    if not lines:
+        return False
+    heads = sum(1 for line in lines[:20]
+                if re.match(r"^\s*第\s*[一二三四五六七八九十百零〇\d]+\s*[章节]", line)
+                or re.match(r"^\s*附\s*录\s*[A-Z]", line))
+    sentences = sum(1 for line in lines[:20] if len(line) > 40)
+    return heads >= 3 and sentences <= 1
+
+
 def _classify_role(index: int, region: PageRegion) -> str:
     text = region.clean_text
     body = nonws(text)
@@ -329,10 +357,14 @@ def _classify_role(index: int, region: PageRegion) -> str:
         return schema.ROLE_BLANK
     if region.extraction == schema.EXTRACTION_TEXT_LAYER and _looks_cover(text, index):
         return schema.ROLE_COVER
+    if index < 20 and _is_english_contents(region):
+        return schema.ROLE_TOC
     if (TOC_TITLE.search(text) and
             (_toc_leader_lines(region.clean_lines) >= 3 or index < 12)):
         return schema.ROLE_TOC
     if index < 12 and _toc_leader_lines(region.clean_lines) >= 3:
+        return schema.ROLE_TOC
+    if index < 20 and _looks_like_toc_continuation(region):
         return schema.ROLE_TOC
     if PREFACE_TITLE.search(text) and index < 12:
         return schema.ROLE_PREFACE
@@ -407,6 +439,9 @@ def _is_header_footer(text: str, freq: dict[str, int], total_pages: int,
     if any(pattern.search(stripped) for pattern in WEB_FOOTER_PATTERNS):
         return True
     if len(stripped) <= 40 and freq.get(stripped, 0) >= max(3, int(total_pages * 0.6)):
+        # 每页都出现的“3.”“．1”是条号碎片，删掉就再也拼不回条文号
+        if STRUCTURAL_NUMBER.match(stripped) and any(c in stripped for c in ".．"):
+            return False
         return True
     return False
 
@@ -593,18 +628,70 @@ def _page_texts(regions: list[PageRegion]) -> dict[int, str]:
     return texts
 
 
-def detect_part_boundaries(page_texts: dict[int, str]) -> dict[str, Any]:
+BODY_HEAD = re.compile(
+    r"^\s*(?:1\s*总\s*则|1\s+范\s*围)\s*$"
+    r"|^\s*第\s*一\s*章\s*总\s*则"
+    r"|^\s*1\s*总\s*$"
+    r"|^\s*1\s*[.．]\s*[O0o]\s*[.．]\s*1(?:\s|$)"
+    r"|^\s*1\s*[.．]\s*0\s*[.．]\s*1(?:\s|$)")
+
+
+def _body_like_page(text: str) -> bool:
+    lines = [line.strip() for line in text.splitlines() if line.strip()][:10]
+    if not lines:
+        return False
+    for line in lines:
+        if BODY_HEAD.search(line):
+            return True
+        if (re.match(r"^\s*1\s*$", line) and len(lines) > 1
+                and re.match(r"^\s*(?:总|范)", lines[1])):
+            return True
+        if re.match(r"^\s*1\s*[.．]\s*[O0o]\s*$", line):
+            return True
+        if re.match(r"^\s*第\s*[一二三四五六七八九十]+\s*章", line):
+            return True
+    joined = re.sub(r"\s+", "", "".join(lines[:3]))
+    return joined.startswith("总则") or joined.startswith("范围")
+
+
+def _english_heavy(text: str) -> bool:
+    cjk = len(re.findall(r"[一-鿿]", text))
+    latin = len(re.findall(r"[A-Za-z]", text))
+    return latin >= 20 and cjk <= latin * 0.15
+
+
+def detect_part_boundaries(page_texts: dict[int, str],
+                           regions: list[PageRegion] | None = None
+                           ) -> dict[str, Any]:
     """定位正文起点与条文说明起点（物理页，1-based）。"""
-    try:
-        from pipeline.standards.extract_elements import find_body_start
-    except Exception:  # pragma: no cover - v1 始终存在
-        find_body_start = None
     pages = [page_texts.get(i, "") for i in range(1, len(page_texts) + 1)]
-    if find_body_start is not None:
-        start_index, _ = find_body_start(pages)
-    else:  # pragma: no cover
-        start_index = 0
-    body_start = start_index + 1
+    body_start: int | None = None
+    roles_by_page: dict[int, set[str]] = {}
+    if regions:
+        for region in regions:
+            roles_by_page.setdefault(region.physical_page, set()).add(region.role)
+        # 正文起点 = 第一个不是封面/前言/目录/空白、且出现“1 总则/1 范围/1.0.1”的页。
+        # 比“最后一个目录页+1”稳妥：目录后可能还有编制说明，条文说明也自带目录。
+        for page_no in range(1, len(pages) + 1):
+            roles = roles_by_page.get(page_no, set())
+            if roles & {schema.ROLE_COVER, schema.ROLE_PREFACE,
+                        schema.ROLE_TOC, schema.ROLE_BLANK}:
+                continue
+            if _english_heavy(pages[page_no - 1]):
+                continue
+            if _body_like_page(pages[page_no - 1]):
+                body_start = page_no
+                break
+    if body_start is None:
+        try:
+            from pipeline.standards.extract_elements import find_body_start
+        except Exception:  # pragma: no cover - v1 始终存在
+            find_body_start = None
+        if find_body_start is not None:
+            start_index, _ = find_body_start(pages)
+            body_start = start_index + 1
+        else:  # pragma: no cover
+            body_start = 1
     explanation: int | None = None
     source = ""
     for page_no in range(body_start, len(pages) + 1):
@@ -669,6 +756,7 @@ def detect_part_boundaries(page_texts: dict[int, str]) -> dict[str, Any]:
 
 def _apply_roles(regions: list[PageRegion], boundaries: dict[str, Any]) -> None:
     explanation_start = boundaries.get("explanation_start_page")
+    body_start = boundaries.get("body_start_page") or 1
     appendix_from: int | None = None
     for region in sorted(regions, key=lambda r: (r.physical_page,
                                                  0 if r.side == "left" else 1)):
@@ -678,6 +766,9 @@ def _apply_roles(regions: list[PageRegion], boundaries: dict[str, Any]) -> None:
             continue
         if explanation_start and page_no >= explanation_start:
             region.role = schema.ROLE_EXPLANATION
+            continue
+        # 正文起点之前的前置页不能因为目录里出现“附录A”就被判成附录
+        if page_no < body_start:
             continue
         first = [line.text.strip() for line in region.clean_lines
                  if line.text.strip()][:2]
@@ -716,7 +807,7 @@ def profile_pdf(pdf: str | Path | fitz.Document, *, enable_ocr: bool = True,
         region.role = _classify_role(region.page_index, region)
 
     page_texts = _page_texts(regions)
-    boundaries = detect_part_boundaries(page_texts)
+    boundaries = detect_part_boundaries(page_texts, regions)
     _apply_roles(regions, boundaries)
 
     return {

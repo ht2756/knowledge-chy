@@ -3,13 +3,13 @@
   "extractor_version": "v2.0.0",
   "items": [
     {
-      "type": "table_duplicate",
-      "severity": "error",
-      "detail": "表号重复：条文说明/12.2.5",
-      "part": "条文说明",
-      "clause_no": "",
-      "page": 271,
-      "suggested_action": "确认是跨页续表未合并还是重复提取",
+      "type": "clause_number_gap",
+      "severity": "warn",
+      "detail": "1.30.0 → 1.30.5 跳号（缺 4 条）",
+      "part": "正文",
+      "clause_no": "1.30.5",
+      "page": 37,
+      "suggested_action": "确认缺号条文是否被吞并或本就不存在",
       "source": "check"
     },
     {
@@ -365,6 +365,16 @@
     {
       "type": "clause_number_out_of_order",
       "severity": "warn",
+      "detail": "1.52.2.5 → 1.52.2.0 条号未递增",
+      "part": "附录",
+      "clause_no": "1.52.2.0",
+      "page": 138,
+      "suggested_action": "核对是否跨页/OCR 导致条号错位",
+      "source": "check"
+    },
+    {
+      "type": "clause_number_out_of_order",
+      "severity": "warn",
       "detail": "14.1.5 → 14.1.4 条号未递增",
       "part": "条文说明",
       "clause_no": "14.1.4",
@@ -390,6 +400,26 @@
       "part": "正文",
       "clause_no": "3.10.3",
       "page": 21,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "F.3.3 正文行首出现独立条号「0.100.10」，疑似吞条",
+      "part": "附录",
+      "clause_no": "F.3.3",
+      "page": 128,
+      "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
+      "source": "check"
+    },
+    {
+      "type": "swallowed_clause",
+      "severity": "warn",
+      "detail": "F.3.3 正文行首出现独立条号「0.110.13」，疑似吞条",
+      "part": "附录",
+      "clause_no": "F.3.3",
+      "page": 128,
       "suggested_action": "确认该行是否应为独立条文；若是交叉引用请在台账标注",
       "source": "check"
     },
@@ -684,23 +714,13 @@
       "source": "check"
     },
     {
-      "type": "toc_title_mismatch",
+      "type": "table_incomplete",
       "severity": "warn",
-      "detail": "chapter 6 标题不一致：目录「多层和高层钢筋混凝土房屋」/ 正文「度」",
-      "part": "",
+      "detail": "表 12.2.5 第 7 行列数 3 ≠ 表头列数 4",
+      "part": "条文说明",
       "clause_no": "",
-      "page": 6,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 7 标题不一致：目录「多层砌体房屋和底部框架砌体房屋」/ 正文「度」",
-      "part": "",
-      "clause_no": "",
-      "page": 6,
-      "suggested_action": "人工核对标题用字",
+      "page": 271,
+      "suggested_action": "核对合并单元格/列对齐，必要时人工补录",
       "source": "check"
     },
     {
@@ -727,26 +747,6 @@
       "type": "toc_title_mismatch",
       "severity": "warn",
       "detail": "chapter 14 标题不一致：目录「地下建筑结构」/ 正文「地下建筑」",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 8 标题不一致：目录「多层和高层钢结构房屋」/ 正文「度」",
-      "part": "",
-      "clause_no": "",
-      "page": 7,
-      "suggested_action": "人工核对标题用字",
-      "source": "check"
-    },
-    {
-      "type": "toc_title_mismatch",
-      "severity": "warn",
-      "detail": "chapter 9 标题不一致：目录「单层工业厂房」/ 正文「度」",
       "part": "",
       "clause_no": "",
       "page": 7,
@@ -806,10 +806,40 @@
     {
       "type": "clause_repeat_merged",
       "severity": "info",
+      "detail": "附录重复条号 1.52.2.5：按续行并入原条（第 138 页起），未新建条文",
+      "part": "附录",
+      "clause_no": "1.52.2.5",
+      "page": 138,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
       "detail": "附录重复条号 J.2.4：按续行并入原条（第 138 页起），未新建条文",
       "part": "附录",
       "clause_no": "J.2.4",
       "page": 138,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "附录重复条号 1.1.1.0：按续行并入原条（第 148 页起），未新建条文",
+      "part": "附录",
+      "clause_no": "1.1.1.0",
+      "page": 148,
+      "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
+      "source": "extract"
+    },
+    {
+      "type": "clause_repeat_merged",
+      "severity": "info",
+      "detail": "附录重复条号 1.21.1.0：按续行并入原条（第 148 页起），未新建条文",
+      "part": "附录",
+      "clause_no": "1.21.1.0",
+      "page": 148,
       "suggested_action": "对照原页确认是否为跨页续排/表引用；原文已保留，无需伪造条号",
       "source": "extract"
     },

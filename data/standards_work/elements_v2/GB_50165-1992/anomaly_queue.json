@@ -3,16 +3,6 @@
   "extractor_version": "v2.0.0",
   "items": [
     {
-      "type": "structure_error",
-      "severity": "error",
-      "detail": "零条文：结构拆分未产出任何条文/块",
-      "part": "",
-      "clause_no": "",
-      "page": null,
-      "suggested_action": "检查 doc_type 路由与正文起始页，必要时人工补录",
-      "source": "check"
-    },
-    {
       "type": "ocr_suspect",
       "severity": "warn",
       "detail": "第 83 页使用 OCR（low_text），文本未经人工核验",
@@ -60,6 +50,26 @@
       "clause_no": "",
       "page": 87,
       "suggested_action": "对照原页图像核验，review_ledger 中不得自动置 verified",
+      "source": "extract"
+    },
+    {
+      "type": "text_layer_unreadable_numbering",
+      "severity": "warn",
+      "detail": "正文文本层未识别到可切分的法定条号（数字缺失或被排版打散），已按章节与段落生成 415 个 synthetic 块",
+      "part": "正文",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "需要法定条号时须 OCR 或人工补录；synthetic 块不可作为条号引用",
+      "source": "extract"
+    },
+    {
+      "type": "toc_missing",
+      "severity": "warn",
+      "detail": "未解析到目录条目，无法做目录与正文对账",
+      "part": "",
+      "clause_no": "",
+      "page": null,
+      "suggested_action": "确认目次页是否有可识别文本层或补 OCR",
       "source": "extract"
     }
   ]

@@ -25,8 +25,2916 @@
     ]
   },
   "chapters": [],
-  "appendices": [],
-  "clauses": [],
+  "appendices": [
+    {
+      "level": "appendix",
+      "id": "A",
+      "title": "喷射混凝土抗压强度标准试块制作",
+      "part": "附录",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 30,
+      "synthetic_id": false,
+      "normative": null
+    }
+  ],
+  "clauses": [
+    {
+      "clause_no": "S1.1",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "总",
+      "raw_text": "总\n则",
+      "clean_text": "总\n则",
+      "text_sha256": "5a8960dcb71c2856c0ce504a4dbe48248b514be71fd272717470674a6db38b7c",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            226.3,
+            136.1,
+            282.4,
+            150.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.2",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "为在混凝土结构和砌体结构的加固修复设计和施工中正",
+      "raw_text": "为在混凝土结构和砌体结构的加固修复设计和施工中正\n确使用喷射混凝土技术干喷工艺以下同\n使结构加固工程做到\n技术先进经济合理确保质量制定本规程\n本规程适用于采用喷射混凝土技术对建筑物的混凝土结\n构和砌体结构进行加固修复的工程设计与施工\n对铁路工程公路工程水利水电工程等的混凝土结构和砌体\n结构采用喷射混凝土技术进行结构加固修复时亦可参照本规程\n的有关规定执行\n在采用喷射混凝土技术对建筑物的混凝土结构和砌体结\n构进行加固修复时除应遵守本规程外尚应遵守国家现行有关标\n准的强制性规定\n对于特殊环境如腐蚀高温等中的混凝土结构和砌体结构\n采用喷射混凝土技术进行结构加固修复时除应遵守本规程外尚\n应遵守国家现行专门标准的规定\n术语及符号",
+      "clean_text": "为在混凝土结构和砌体结构的加固修复设计和施工中正\n确使用喷射混凝土技术干喷工艺以下同\n使结构加固工程做到\n技术先进经济合理确保质量制定本规程\n本规程适用于采用喷射混凝土技术对建筑物的混凝土结\n构和砌体结构进行加固修复的工程设计与施工\n对铁路工程公路工程水利水电工程等的混凝土结构和砌体\n结构采用喷射混凝土技术进行结构加固修复时亦可参照本规程\n的有关规定执行\n在采用喷射混凝土技术对建筑物的混凝土结构和砌体结\n构进行加固修复时除应遵守本规程外尚应遵守国家现行有关标\n准的强制性规定\n对于特殊环境如腐蚀高温等中的混凝土结构和砌体结构\n采用喷射混凝土技术进行结构加固修复时除应遵守本规程外尚\n应遵守国家现行专门标准的规定\n术语及符号",
+      "text_sha256": "8d5aa61ddd731f03c68039c9c255574035903cc64972e8532e5cffe1c6d2b7c9",
+      "page_from": 6,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            96.6,
+            185.1,
+            391.2,
+            400.8
+          ]
+        },
+        {
+          "page": 7,
+          "bbox": [
+            219.3,
+            136.1,
+            289.4,
+            150.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.3",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "术",
+      "raw_text": "术\n语",
+      "clean_text": "术\n语",
+      "text_sha256": "89627c0db1a12b2f035f1f3cf1858d802dd4f8cfe7c3e08d37b5f865ba6706b7",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            236.0,
+            192.7,
+            278.1,
+            203.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.4",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "喷射混凝土干喷工艺",
+      "raw_text": "喷射混凝土干喷工艺\n采用压缩空气将按一定比例配合的混凝土拌合料通过管道\n输送并以高速高压喷射到受喷表面的一种混凝土",
+      "clean_text": "喷射混凝土干喷工艺\n采用压缩空气将按一定比例配合的混凝土拌合料通过管道\n输送并以高速高压喷射到受喷表面的一种混凝土",
+      "text_sha256": "f00fb98a41ba4f5dc521573a81091dcefa357db7df08c0156aeb3cc30f081bbc",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            96.6,
+            216.4,
+            391.2,
+            258.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.5",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "符",
+      "raw_text": "符\n号",
+      "clean_text": "符\n号",
+      "text_sha256": "ecda00245383a557b31b8a1c8812803e88d4ef8a4dbdd4c3209e3bac757b4db3",
+      "page_from": 7,
+      "page_to": 7,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            236.0,
+            271.1,
+            278.1,
+            281.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.6",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "作用效应和抗力",
+      "raw_text": "作用效应和抗力\n构件的轴向力设计值\n原构件加固前的轴向力设计值若采用卸载加固时为\n卸载后值\n剪力设计值\n弯矩设计值\n原构件加固前的弯矩设计值若采用卸载加固时为卸\n载后值\n材料性能\n喷射混凝土弹性模量\n原构件混凝土弹性模量实测值\n加固钢筋弹性模量\n原构件钢筋弹性模量\n边长为\n的混凝土立方体抗压强度\n喷射混凝土轴心抗压强度设计值\n原构件混凝土轴心抗压强度设计值\n喷射混凝土抗拉强度设计值\n加固用纵向钢筋抗拉抗压强度设计值\n原构件纵向钢筋抗拉抗压强度设计值\n几何参数\n原构件的截面面积\n喷射混凝土截面面积\n原构件纵向钢筋截面面积\n加固用纵向钢筋截面面积\n砖砌体截面面积\n计算系数及其他\n轴心受压构件的稳定系数\n加固用混凝土和纵向钢筋的强度利用系数\n其他有关符号参见现行国家标准混凝土结构设计规范\n的规定\n材\n料",
+      "clean_text": "作用效应和抗力\n构件的轴向力设计值\n原构件加固前的轴向力设计值若采用卸载加固时为\n卸载后值\n剪力设计值\n弯矩设计值\n原构件加固前的弯矩设计值若采用卸载加固时为卸\n载后值\n材料性能\n喷射混凝土弹性模量\n原构件混凝土弹性模量实测值\n加固钢筋弹性模量\n原构件钢筋弹性模量\n边长为\n的混凝土立方体抗压强度\n喷射混凝土轴心抗压强度设计值\n原构件混凝土轴心抗压强度设计值\n喷射混凝土抗拉强度设计值\n加固用纵向钢筋抗拉抗压强度设计值\n原构件纵向钢筋抗拉抗压强度设计值\n几何参数\n原构件的截面面积\n喷射混凝土截面面积\n原构件纵向钢筋截面面积\n加固用纵向钢筋截面面积\n砖砌体截面面积\n计算系数及其他\n轴心受压构件的稳定系数\n加固用混凝土和纵向钢筋的强度利用系数\n其他有关符号参见现行国家标准混凝土结构设计规范\n的规定\n材\n料",
+      "text_sha256": "5c222804d703417d91e30074dbf8c2623d76a4480988b9f0d61b78eb872b6662",
+      "page_from": 7,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 7,
+          "bbox": [
+            133.4,
+            294.8,
+            391.2,
+            558.2
+          ]
+        },
+        {
+          "page": 8,
+          "bbox": [
+            119.9,
+            106.2,
+            385.4,
+            310.0
+          ]
+        },
+        {
+          "page": 9,
+          "bbox": [
+            226.3,
+            128.2,
+            282.4,
+            142.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.7",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "喷射混凝土用原材料",
+      "raw_text": "喷射混凝土用原材料",
+      "clean_text": "喷射混凝土用原材料",
+      "text_sha256": "88bf790f74a2fc72fc391bd46597c827241cab01ae4d989a9d30130234e43dbb",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            209.7,
+            178.0,
+            304.4,
+            188.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.8",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "喷射混凝土的原材料包括水泥粗骨料细骨料和拌合水",
+      "raw_text": "喷射混凝土的原材料包括水泥粗骨料细骨料和拌合水\n喷射混凝土用的水泥品种和性能应符合下列要求\n应优先采用硅酸盐或普通硅酸盐水泥也可采用矿渣硅酸\n盐水泥或火山灰质硅酸盐水泥\n当有防腐耐高温等要求时应采\n用特种水泥\n水泥强度等级应不低于\n其性能应符合国家现行有\n关水泥标准的规定\n喷射混凝土用的骨料及其质量除应符合国家现行有关标\n准的规定外尚应符合下列要求\n细骨料应采用坚硬耐久性好的中粗砂细度模数不宜小于\n使用时砂子含水率宜控制在\n粗骨料应采用坚硬耐久性好的卵石或碎石粒径不应大于\n当使用短纤维材料时粗骨料粒径不应大于\n不得使\n用含有活性二氧化硅石材制成的粗骨料\n粗骨料的级配宜采用连\n续级配且应满足表\n的要求\n粗骨料的材质应满足表\n的要求\n表\n粗骨料通过各筛径的累计重量百分率",
+      "clean_text": "喷射混凝土的原材料包括水泥粗骨料细骨料和拌合水\n喷射混凝土用的水泥品种和性能应符合下列要求\n应优先采用硅酸盐或普通硅酸盐水泥也可采用矿渣硅酸\n盐水泥或火山灰质硅酸盐水泥\n当有防腐耐高温等要求时应采\n用特种水泥\n水泥强度等级应不低于\n其性能应符合国家现行有\n关水泥标准的规定\n喷射混凝土用的骨料及其质量除应符合国家现行有关标\n准的规定外尚应符合下列要求\n细骨料应采用坚硬耐久性好的中粗砂细度模数不宜小于\n使用时砂子含水率宜控制在\n粗骨料应采用坚硬耐久性好的卵石或碎石粒径不应大于\n当使用短纤维材料时粗骨料粒径不应大于\n不得使\n用含有活性二氧化硅石材制成的粗骨料\n粗骨料的级配宜采用连\n续级配且应满足表\n的要求\n粗骨料的材质应满足表\n的要求\n表\n粗骨料通过各筛径的累计重量百分率",
+      "text_sha256": "3387a158c48b2fa4ac835dce001f06e1fda783d30378844eeb91b85333650fc9",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            96.6,
+            201.7,
+            391.2,
+            466.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.9",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "筛网孔径",
+      "raw_text": "筛网孔径",
+      "clean_text": "筛网孔径",
+      "text_sha256": "f8e636b8376cf0f0d629533baeb31540a727d8dc4281c2275350530919e7b571",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            99.9,
+            479.1,
+            131.8,
+            487.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.10",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "优",
+      "raw_text": "优",
+      "clean_text": "优",
+      "text_sha256": "2bfc0b68d9b872d633e68678445aeb257b79820e4e94606c9d53d07d964232b6",
+      "page_from": 9,
+      "page_to": 9,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            111.9,
+            515.6,
+            119.9,
+            523.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.11",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "良",
+      "raw_text": "良\n表\n喷射混凝土用粗骨料的材质要求",
+      "clean_text": "良\n表\n喷射混凝土用粗骨料的材质要求",
+      "text_sha256": "32f7cfe887ad9df2b4ebb93d064f6219afaeac1f28f392cc008901df1d9bdfb7",
+      "page_from": 9,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 9,
+          "bbox": [
+            111.9,
+            541.5,
+            119.9,
+            549.5
+          ]
+        },
+        {
+          "page": 10,
+          "bbox": [
+            155.1,
+            106.3,
+            332.5,
+            115.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.12",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "项",
+      "raw_text": "项\n目\n石子\n碎石\n卵石\n砂子",
+      "clean_text": "项\n目\n石子\n碎石\n卵石\n砂子",
+      "text_sha256": "c253d0978898d75a9a7df8f2e897c92ea1a3cfc16c0e3f7bce1b73a1f6eb571c",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            163.8,
+            124.6,
+            377.5,
+            148.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.13",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "强",
+      "raw_text": "强\n度\n岩石试块边长\n的立方体在饱和\n状态下的抗压强度与喷射混凝土抗压强度\n设计强度之比不小于",
+      "clean_text": "强\n度\n岩石试块边长\n的立方体在饱和\n状态下的抗压强度与喷射混凝土抗压强度\n设计强度之比不小于",
+      "text_sha256": "700c3d367522c93d485ae8b3c2a5d49c6dc5e5f0bff119b7c0241444835ca74d",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            101.9,
+            157.3,
+            264.4,
+            191.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.14",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "软弱颗粒含量按重量计不大于",
+      "raw_text": "软弱颗粒含量按重量计不大于\n针状片状颗粒含量按重量计不大于\n泥土杂物含量用冲洗法试验按重量计不大于",
+      "clean_text": "软弱颗粒含量按重量计不大于\n针状片状颗粒含量按重量计不大于\n泥土杂物含量用冲洗法试验按重量计不大于",
+      "text_sha256": "fb495f08c8fa9a894ea7dc066e41db1843a62ed33eeb49881dca8ea24a85b728",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            103.2,
+            200.5,
+            264.4,
+            239.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.15",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "硫化物和硫酸盐含量折算",
+      "raw_text": "硫化物和硫酸盐含量折算\n按重量计不大\n于",
+      "clean_text": "硫化物和硫酸盐含量折算\n按重量计不大\n于",
+      "text_sha256": "ded5dceb9889ccd7737eda5f28c9dfc2241e6b56da2d8c2d067b64762bc53339",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            103.2,
+            259.6,
+            264.4,
+            281.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.16",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "有机质含量用比色法试验",
+      "raw_text": "有机质含量用比色法试验\n颜色不深于标准色如深于标准\n色则对混凝土进行强度试验加\n以复核",
+      "clean_text": "有机质含量用比色法试验\n颜色不深于标准色如深于标准\n色则对混凝土进行强度试验加\n以复核",
+      "text_sha256": "14dcbc654272f7aa6559c1547da943c93d20e7b8bd56c8d24b497a9fc64f1f79",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            103.2,
+            289.0,
+            384.2,
+            323.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.17",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "注",
+      "raw_text": "注\n对有抗冻性能要求的喷射混凝土所采用的碎石和卵石除符合上述要\n求外尚应有足够的坚实性即在硫酸钠溶液中浸泡至饱和又使其干燥\n反复循环\n次后其重量损失不得超过\n石子中不得掺入煅烧过的白云石或石灰石块碎石中不宜含有石粉卵石\n中不得含有石粉卵石中也不得含有黏土团块或冲洗不掉的黏土薄膜",
+      "clean_text": "注\n对有抗冻性能要求的喷射混凝土所采用的碎石和卵石除符合上述要\n求外尚应有足够的坚实性即在硫酸钠溶液中浸泡至饱和又使其干燥\n反复循环\n次后其重量损失不得超过\n石子中不得掺入煅烧过的白云石或石灰石块碎石中不宜含有石粉卵石\n中不得含有石粉卵石中也不得含有黏土团块或冲洗不掉的黏土薄膜",
+      "text_sha256": "ae5b0ec3beec39ccc8a144e18305fa732c1fddb8e11bb12fa8d7814bda3c6cc4",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            116.9,
+            333.7,
+            386.8,
+            394.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.18",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "喷射混凝土拌合用水的水质应与普通混凝土相同必须符",
+      "raw_text": "喷射混凝土拌合用水的水质应与普通混凝土相同必须符\n合现行行业标准混凝土拌合用水标准\n的规定\n不得采用\n污水\n值小于\n的酸性水硫酸盐按\n含量计大于水重\n的水和海水等",
+      "clean_text": "喷射混凝土拌合用水的水质应与普通混凝土相同必须符\n合现行行业标准混凝土拌合用水标准\n的规定\n不得采用\n污水\n值小于\n的酸性水硫酸盐按\n含量计大于水重\n的水和海水等",
+      "text_sha256": "66260a13c198bd9eb9bbc524c0c7f1af8ccfcb3eb78cfa3205efc95d8194be5d",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            96.6,
+            405.5,
+            391.2,
+            463.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.19",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "喷射混凝土用外加剂",
+      "raw_text": "喷射混凝土用外加剂",
+      "clean_text": "喷射混凝土用外加剂",
+      "text_sha256": "865588ed4c07592835c1d3e305c30c0edf849a3e613fa664285f7aed6a6dfbb8",
+      "page_from": 10,
+      "page_to": 10,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            209.7,
+            476.8,
+            304.4,
+            487.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.20",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "当喷射混凝土中掺加速凝剂时应采用无机盐类速凝剂",
+      "raw_text": "当喷射混凝土中掺加速凝剂时应采用无机盐类速凝剂\n并应符合下列规定\n选择速凝剂时应考虑所用水泥与速凝剂的相容性且掺入\n速凝剂的喷射混凝土的性能必须符合设计要求\n所采用的速凝剂应有出厂合格证在使用前应按出厂使用\n说明书的要求进行水泥凝结时间检验其初凝时间不应超过\n终凝时间不应超过\n粉状速凝剂在运输和存放过程中应保持干燥防止受潮变\n质过期或受潮变质的速凝剂不得使用\n速凝剂的掺量宜控制在水泥重量的\n最佳掺量\n应在施工前通过试验确定\n当喷射混凝土中掺加增黏剂黏稠剂时应符合下列规\n定\n所采用增黏剂黏稠剂应有出厂合格证掺入增黏剂黏\n稠剂的喷射混凝土的性能必须符合设计要求\n粉状增黏剂黏稠剂在运输和存放过程中应保持干燥防\n止受潮变质过期或受潮变质的增黏剂黏稠剂不得使用\n当喷射混凝土中掺加膨胀剂时应符合下列要求\n所使用的膨胀剂应有出厂合格证掺入膨胀剂的喷射混凝\n土的性能必须符合设计要求\n粉状膨胀剂在运输和存放过程中应保持干燥防止受潮\n变质过期或受潮变质的膨胀剂不得使用\n膨胀剂的掺量应按出厂说明书的规定使用最佳掺量应在\n施工前通过试验确定\n掺入膨胀剂的喷射混凝土的性能应符合设\n计要求",
+      "clean_text": "当喷射混凝土中掺加速凝剂时应采用无机盐类速凝剂\n并应符合下列规定\n选择速凝剂时应考虑所用水泥与速凝剂的相容性且掺入\n速凝剂的喷射混凝土的性能必须符合设计要求\n所采用的速凝剂应有出厂合格证在使用前应按出厂使用\n说明书的要求进行水泥凝结时间检验其初凝时间不应超过\n终凝时间不应超过\n粉状速凝剂在运输和存放过程中应保持干燥防止受潮变\n质过期或受潮变质的速凝剂不得使用\n速凝剂的掺量宜控制在水泥重量的\n最佳掺量\n应在施工前通过试验确定\n当喷射混凝土中掺加增黏剂黏稠剂时应符合下列规\n定\n所采用增黏剂黏稠剂应有出厂合格证掺入增黏剂黏\n稠剂的喷射混凝土的性能必须符合设计要求\n粉状增黏剂黏稠剂在运输和存放过程中应保持干燥防\n止受潮变质过期或受潮变质的增黏剂黏稠剂不得使用\n当喷射混凝土中掺加膨胀剂时应符合下列要求\n所使用的膨胀剂应有出厂合格证掺入膨胀剂的喷射混凝\n土的性能必须符合设计要求\n粉状膨胀剂在运输和存放过程中应保持干燥防止受潮\n变质过期或受潮变质的膨胀剂不得使用\n膨胀剂的掺量应按出厂说明书的规定使用最佳掺量应在\n施工前通过试验确定\n掺入膨胀剂的喷射混凝土的性能应符合设\n计要求",
+      "text_sha256": "20d15cadf27075e5fbe23d1ce338a022cb7c2608775d47463ff3582bfe849a6e",
+      "page_from": 10,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 10,
+          "bbox": [
+            96.6,
+            500.5,
+            391.2,
+            558.5
+          ]
+        },
+        {
+          "page": 11,
+          "bbox": [
+            96.6,
+            106.2,
+            391.2,
+            432.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.21",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "喷射混凝土用短纤维材料",
+      "raw_text": "喷射混凝土用短纤维材料",
+      "clean_text": "喷射混凝土用短纤维材料",
+      "text_sha256": "7247c95e2b580dd097529bbb4427e7756b4e1a5e956b16e26722f3dca3b3a03b",
+      "page_from": 11,
+      "page_to": 11,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            199.1,
+            445.5,
+            314.9,
+            456.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.22",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "当喷射混凝土中掺加钢纤维时应符合下列规定",
+      "raw_text": "当喷射混凝土中掺加钢纤维时应符合下列规定\n钢纤维的直径宜为\n长度宜为\n长径比宜控制在\n钢纤维的抗拉强度不应低于\n钢纤维不应有锈蚀和油渍不得含有其他杂物\n钢纤维的掺量按体积百分率计宜为\n当喷射混凝土中掺加合成短纤维时短纤维应符合下列规\n定\n纤度\n单根纤维拉断力\n长度\n具有良好的耐酸碱性和化学稳定性\n经改性处理具有良好的分散性不结团\n经抗紫外线耐老化添加剂处理\n掺加量宜为每立方米喷射混凝土\n可与水泥粗细骨料一起搅拌搅拌时间延长",
+      "clean_text": "当喷射混凝土中掺加钢纤维时应符合下列规定\n钢纤维的直径宜为\n长度宜为\n长径比宜控制在\n钢纤维的抗拉强度不应低于\n钢纤维不应有锈蚀和油渍不得含有其他杂物\n钢纤维的掺量按体积百分率计宜为\n当喷射混凝土中掺加合成短纤维时短纤维应符合下列规\n定\n纤度\n单根纤维拉断力\n长度\n具有良好的耐酸碱性和化学稳定性\n经改性处理具有良好的分散性不结团\n经抗紫外线耐老化添加剂处理\n掺加量宜为每立方米喷射混凝土\n可与水泥粗细骨料一起搅拌搅拌时间延长",
+      "text_sha256": "2b5ee5cb47c0f088562d9be5af39726c4141eec6841191ad15e31b1b5bac0af7",
+      "page_from": 11,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 11,
+          "bbox": [
+            96.6,
+            469.1,
+            343.9,
+            558.6
+          ]
+        },
+        {
+          "page": 12,
+          "bbox": [
+            96.6,
+            106.2,
+            391.2,
+            258.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.23",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "喷射混凝土配合比设计",
+      "raw_text": "喷射混凝土配合比设计",
+      "clean_text": "喷射混凝土配合比设计",
+      "text_sha256": "e4b9dcc802fec4353807aca33e2a2881d7b2b0028173a65e7f85b9a711ef4618",
+      "page_from": 12,
+      "page_to": 12,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            204.4,
+            271.9,
+            309.7,
+            282.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.24",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "喷射混凝土的配合比宜通过试配试喷确定其强度应符合",
+      "raw_text": "喷射混凝土的配合比宜通过试配试喷确定其强度应符合\n设计要求且应满足节约水泥回弹量少黏附性好等要求在特殊\n情况下还应满足抗冻性和抗渗性等要求\n喷射混凝土的配合比应符合下列规定\n胶骨比宜为\n砂率宜为\n水灰比宜为\n当喷射混凝土掺入外加剂和短纤维时其掺量和配合比应\n通过试配试喷确定\n施工机具",
+      "clean_text": "喷射混凝土的配合比宜通过试配试喷确定其强度应符合\n设计要求且应满足节约水泥回弹量少黏附性好等要求在特殊\n情况下还应满足抗冻性和抗渗性等要求\n喷射混凝土的配合比应符合下列规定\n胶骨比宜为\n砂率宜为\n水灰比宜为\n当喷射混凝土掺入外加剂和短纤维时其掺量和配合比应\n通过试配试喷确定\n施工机具",
+      "text_sha256": "dad75d8983a04b62880eb18abbaa81acd130706d76ad17001ae1eb4d951c2d23",
+      "page_from": 12,
+      "page_to": 13,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 12,
+          "bbox": [
+            96.6,
+            295.6,
+            391.2,
+            432.4
+          ]
+        },
+        {
+          "page": 13,
+          "bbox": [
+            219.3,
+            136.1,
+            289.4,
+            150.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.25",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "混凝土喷射机的选用应符合下列技术规定",
+      "raw_text": "混凝土喷射机的选用应符合下列技术规定\n生产能力不应小于\n允许输送骨料的最大粒径为\n水平输料距离不宜小于\n竖向输料距离不宜小于",
+      "clean_text": "混凝土喷射机的选用应符合下列技术规定\n生产能力不应小于\n允许输送骨料的最大粒径为\n水平输料距离不宜小于\n竖向输料距离不宜小于",
+      "text_sha256": "de2945af577fba007214560d97d55dfcbe3f5db0474452a10bdb9ebcd080c11f",
+      "page_from": 13,
+      "page_to": 13,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": [
+            133.4,
+            185.1,
+            391.2,
+            243.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.26",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "有良好的密封性和连续均匀输料能力",
+      "raw_text": "有良好的密封性和连续均匀输料能力\n空气压缩机的选用应符合下列规定\n单台供风量不宜小于\n压缩空气进入喷射机前必须进行油水分离\n应能供给稳定的风压风压不宜小于\n当多台喷射机同时工作时空气压缩机的供风量应为各台\n喷射机用风量之和的\n倍\n搅拌机应选用与混凝土喷射机生产能力相匹配密封性能\n好粉尘小的强制式混凝土搅拌机且宜选用容量不小于\n生\n产能力为\n的强制式混凝土搅拌机\n输料管的承压能力不宜小于\n管径应满足输送设\n计最大粒径骨料的要求并应具有良好的耐磨性能\n供水设施应能保证连续供水且喷头处的水压宜为\n喷射混凝土加固设计",
+      "clean_text": "有良好的密封性和连续均匀输料能力\n空气压缩机的选用应符合下列规定\n单台供风量不宜小于\n压缩空气进入喷射机前必须进行油水分离\n应能供给稳定的风压风压不宜小于\n当多台喷射机同时工作时空气压缩机的供风量应为各台\n喷射机用风量之和的\n倍\n搅拌机应选用与混凝土喷射机生产能力相匹配密封性能\n好粉尘小的强制式混凝土搅拌机且宜选用容量不小于\n生\n产能力为\n的强制式混凝土搅拌机\n输料管的承压能力不宜小于\n管径应满足输送设\n计最大粒径骨料的要求并应具有良好的耐磨性能\n供水设施应能保证连续供水且喷头处的水压宜为\n喷射混凝土加固设计",
+      "text_sha256": "e609ebbcebaa07cda2fea2369d64db490bdc5415e206f626314a3cd9d478c904",
+      "page_from": 13,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 13,
+          "bbox": [
+            96.6,
+            264.0,
+            391.2,
+            463.9
+          ]
+        },
+        {
+          "page": 14,
+          "bbox": [
+            191.2,
+            128.2,
+            317.4,
+            142.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.27",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "一般规定",
+      "raw_text": "一般规定",
+      "clean_text": "一般规定",
+      "text_sha256": "8f97ce8ad3ab8c7ef330f1b5679b9d2ed6dfce6ae1a5377eb128f786610a12f9",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            230.7,
+            177.2,
+            283.4,
+            187.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.28",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "当采用喷射混凝土工法进行结构构件加固时其承载力的",
+      "raw_text": "当采用喷射混凝土工法进行结构构件加固时其承载力的\n计算应符合现行国家标准混凝土结构设计规范\n的基\n本规定\n采用喷射混凝土加固结构构件的设计应遵守下列原则\n结构计算简图应根据结构的实际受力状况确定\n结构构件的强度计算应综合考虑结构构件截面在加固前\n己有的应力加固截面的应变滞后加固部分与原结构共同工作的\n程度\n喷射混凝土加固设计和施工时应优先采用卸荷加固方\n法\n验算结构承载力时应综合考虑实际的荷载偏心结构变\n形温度作用等引起的附加内力\n应根据加固后结构自重增大构件刚度变化等实际情况\n对加固结构及其相关结构和建筑物的地基基础进行验算\n加固和修复采用的喷射混凝土强度等级不应低于\n并\n应较被加固结构的混凝土强度等级高\n级\n喷射混凝土的最小设计厚度应符合下列规定\n用于结构构件强度加固时喷射混凝土的设计厚度不应小\n于\n用于结构耐久性修复时喷射混凝土的设计厚度不宜小于",
+      "clean_text": "当采用喷射混凝土工法进行结构构件加固时其承载力的\n计算应符合现行国家标准混凝土结构设计规范\n的基\n本规定\n采用喷射混凝土加固结构构件的设计应遵守下列原则\n结构计算简图应根据结构的实际受力状况确定\n结构构件的强度计算应综合考虑结构构件截面在加固前\n己有的应力加固截面的应变滞后加固部分与原结构共同工作的\n程度\n喷射混凝土加固设计和施工时应优先采用卸荷加固方\n法\n验算结构承载力时应综合考虑实际的荷载偏心结构变\n形温度作用等引起的附加内力\n应根据加固后结构自重增大构件刚度变化等实际情况\n对加固结构及其相关结构和建筑物的地基基础进行验算\n加固和修复采用的喷射混凝土强度等级不应低于\n并\n应较被加固结构的混凝土强度等级高\n级\n喷射混凝土的最小设计厚度应符合下列规定\n用于结构构件强度加固时喷射混凝土的设计厚度不应小\n于\n用于结构耐久性修复时喷射混凝土的设计厚度不宜小于",
+      "text_sha256": "79e2e12a463a777a57c53c87036319e851ddfe5b3ede980b4d26ed0cdce4f692",
+      "page_from": 14,
+      "page_to": 14,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            96.6,
+            200.9,
+            391.2,
+            511.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.29",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "对所加固的结构表面宜采用涂刷界面剂或栽插锚固筋的",
+      "raw_text": "对所加固的结构表面宜采用涂刷界面剂或栽插锚固筋的\n方法增强新旧结构层的粘结\n加固计算",
+      "clean_text": "对所加固的结构表面宜采用涂刷界面剂或栽插锚固筋的\n方法增强新旧结构层的粘结\n加固计算",
+      "text_sha256": "caabdbe0bf90d94e9906903b2f6bf29a075ba2222c3b93473904c8947efe3a9d",
+      "page_from": 14,
+      "page_to": 15,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 14,
+          "bbox": [
+            96.6,
+            532.2,
+            391.2,
+            558.6
+          ]
+        },
+        {
+          "page": 15,
+          "bbox": [
+            230.7,
+            114.1,
+            283.4,
+            124.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.30",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "混凝土结构构件的加固应按下列规定计算",
+      "raw_text": "混凝土结构构件的加固应按下列规定计算\n当采用喷射混凝土加固钢筋混凝土轴心受压构件时其正\n截面承载力应按下列公式计算",
+      "clean_text": "混凝土结构构件的加固应按下列规定计算\n当采用喷射混凝土加固钢筋混凝土轴心受压构件时其正\n截面承载力应按下列公式计算",
+      "text_sha256": "63845856ebb79224ca79a89a9c2ad94d22c2e0ddaf27968df19b92041d4c9a48",
+      "page_from": 15,
+      "page_to": 15,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": [
+            96.6,
+            137.8,
+            391.2,
+            179.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.31",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "式中",
+      "raw_text": "式中\n构件的轴向力设计值\n构件的稳定系数以加固后截面为准按现行国家标\n准混凝土结构设计规范\n的规定采用\n原构件混凝土的轴心抗压强度设计值\n原构件的截面面积\n原构件纵向钢筋的抗压强度设计值\n原构件纵向钢筋的截面面积\n喷射混凝土的截面面积\n喷射混凝土的轴心抗压强度设计值\n构件加固用纵向钢筋的抗压强度设计值\n构件加固用纵向钢筋的截面面积\n考虑后加固部分应变滞后和新旧混凝土协同工作差\n异时加固用喷射混凝土和纵向钢筋的强度利用系\n数可近似取\n当采用卸荷加固时该系数可\n根据卸荷后原构件的实际应力水平或有关的可靠试\n验数据适当提高\n当采用喷射混凝土加固钢筋混凝土偏心受压构件时应按\n整体截面根据现行国家标准混凝土结构设计规范\n中\n有关公式进行正截面承载力计算其中新增加的喷射混凝土和纵\n向钢筋的强度设计值应按下列规定予以折减\n加固后为大偏心受压构件时受压区新增喷射混凝土和纵\n向钢筋的抗压强度设计值和受拉区新增纵向钢筋的抗拉强度设计\n值应乘以折减系数\n加固后为小偏心受压构件时受压区新增喷射混凝土和纵\n向钢筋的抗压强度设计值乘以折减系数\n受拉区新增纵向钢\n筋的抗拉强度设计值应乘以折减系数\n当采用喷射混凝土加固梁板受弯构件时应根据结构的实\n际情况分别在受压区或受拉区采用两种不同的加固形式对在受\n压区加固的受弯构件其承载力抗裂度裂缝宽度及变形计算和\n验算可按现行国家标准混凝土结构设计规范\n中关于\n叠合构件的规定执行对在受拉区加固的受弯构件计算其承载力\n时新增纵向钢筋的抗拉强度设计值应乘以折减系数\n当采用喷射混凝土夹板墙对墙砌体进行抗震加固时楼层\n抗震能力的增强系数可按下列公式计算",
+      "clean_text": "式中\n构件的轴向力设计值\n构件的稳定系数以加固后截面为准按现行国家标\n准混凝土结构设计规范\n的规定采用\n原构件混凝土的轴心抗压强度设计值\n原构件的截面面积\n原构件纵向钢筋的抗压强度设计值\n原构件纵向钢筋的截面面积\n喷射混凝土的截面面积\n喷射混凝土的轴心抗压强度设计值\n构件加固用纵向钢筋的抗压强度设计值\n构件加固用纵向钢筋的截面面积\n考虑后加固部分应变滞后和新旧混凝土协同工作差\n异时加固用喷射混凝土和纵向钢筋的强度利用系\n数可近似取\n当采用卸荷加固时该系数可\n根据卸荷后原构件的实际应力水平或有关的可靠试\n验数据适当提高\n当采用喷射混凝土加固钢筋混凝土偏心受压构件时应按\n整体截面根据现行国家标准混凝土结构设计规范\n中\n有关公式进行正截面承载力计算其中新增加的喷射混凝土和纵\n向钢筋的强度设计值应按下列规定予以折减\n加固后为大偏心受压构件时受压区新增喷射混凝土和纵\n向钢筋的抗压强度设计值和受拉区新增纵向钢筋的抗拉强度设计\n值应乘以折减系数\n加固后为小偏心受压构件时受压区新增喷射混凝土和纵\n向钢筋的抗压强度设计值乘以折减系数\n受拉区新增纵向钢\n筋的抗拉强度设计值应乘以折减系数\n当采用喷射混凝土加固梁板受弯构件时应根据结构的实\n际情况分别在受压区或受拉区采用两种不同的加固形式对在受\n压区加固的受弯构件其承载力抗裂度裂缝宽度及变形计算和\n验算可按现行国家标准混凝土结构设计规范\n中关于\n叠合构件的规定执行对在受拉区加固的受弯构件计算其承载力\n时新增纵向钢筋的抗拉强度设计值应乘以折减系数\n当采用喷射混凝土夹板墙对墙砌体进行抗震加固时楼层\n抗震能力的增强系数可按下列公式计算",
+      "text_sha256": "09f7d20d60508b4ca11dc87e671c8ef7aa999c90af3f0a756f4352e35f6cf4a7",
+      "page_from": 15,
+      "page_to": 16,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 15,
+          "bbox": [
+            96.6,
+            201.4,
+            391.2,
+            558.7
+          ]
+        },
+        {
+          "page": 16,
+          "bbox": [
+            96.6,
+            106.2,
+            391.2,
+            274.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.32",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "式中",
+      "raw_text": "式中\n面层加固的第\n楼层抗震能力的增强系数\n第\n层中第\n加固墙段的增强系数按表\n采\n用\n第\n楼层中在验算方向上面层加固的抗震墙道数\n第\n楼层第\n墙段在\n层高处的净截面面积\n第\n楼层中在验算方向上原有抗震墙在\n层高处\n的净截面总面积\n表\n墙体加固后的增强系数",
+      "clean_text": "式中\n面层加固的第\n楼层抗震能力的增强系数\n第\n层中第\n加固墙段的增强系数按表\n采\n用\n第\n楼层中在验算方向上面层加固的抗震墙道数\n第\n楼层第\n墙段在\n层高处的净截面面积\n第\n楼层中在验算方向上原有抗震墙在\n层高处\n的净截面总面积\n表\n墙体加固后的增强系数",
+      "text_sha256": "f232cb65f85662a30eb06e8dd887748f620dc1c94b403c20803460f3c7068c64",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            96.6,
+            315.0,
+            391.2,
+            434.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.33",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "原墙体砌筑砂浆的强度等级",
+      "raw_text": "原墙体砌筑砂浆的强度等级\n加固墙段的增强系数",
+      "clean_text": "原墙体砌筑砂浆的强度等级\n加固墙段的增强系数",
+      "text_sha256": "b25eba7a4bf318e0a7f363e3b1e2421794aff11bba05264557a3477df7d45489",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            123.9,
+            443.7,
+            351.6,
+            451.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.34",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "构造要求",
+      "raw_text": "构造要求",
+      "clean_text": "构造要求",
+      "text_sha256": "f499ed93a6dd6c3b043b06bc8f33d61e2ac4e026a756021e85eb91464ff44400",
+      "page_from": 16,
+      "page_to": 16,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            230.7,
+            524.4,
+            283.4,
+            535.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.35",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "梁加固时纵向受力筋宜采用热轧带肋钢筋其直径宜与",
+      "raw_text": "梁加固时纵向受力筋宜采用热轧带肋钢筋其直径宜与\n≤500mm\n1\n2",
+      "clean_text": "梁加固时纵向受力筋宜采用热轧带肋钢筋其直径宜与\n≤500mm\n1\n2",
+      "text_sha256": "1744d7231c71fb37400afc0ab6bfba1cda20005e78f67c8b23b2edd1a4b23cfd",
+      "page_from": 16,
+      "page_to": 17,
+      "book_page_from": null,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 16,
+          "bbox": [
+            133.8,
+            548.1,
+            391.2,
+            558.7
+          ]
+        },
+        {
+          "page": 17,
+          "bbox": [
+            150.7,
+            424.6,
+            222.3,
+            504.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.36",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "原受力筋",
+      "raw_text": "原受力筋\n焊接短筋\n原受力筋",
+      "clean_text": "原受力筋\n焊接短筋\n原受力筋",
+      "text_sha256": "ad19a46a89d4df04d4799b707bddb14a685562833464b754cf18735cabb9eb44",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": [
+            146.3,
+            454.6,
+            376.2,
+            469.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.37",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "新加受",
+      "raw_text": "新加受\n力  筋\n梁中原纵向钢筋接近最小直径不宜小于\n沿纵向受力筋宜\n通长配置加固钢箍\n当采用\n形加固钢箍时其强度等级和直径\n应与原箍筋相同当采用自封闭加固钢箍时其直径不宜小于",
+      "clean_text": "新加受\n力  筋\n梁中原纵向钢筋接近最小直径不宜小于\n沿纵向受力筋宜\n通长配置加固钢箍\n当采用\n形加固钢箍时其强度等级和直径\n应与原箍筋相同当采用自封闭加固钢箍时其直径不宜小于",
+      "text_sha256": "2561b565361f00bc30b6085b9247479b8ff750d2ac928baeb88c733ef6618b98",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": [
+            96.6,
+            106.2,
+            391.2,
+            496.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.38",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "梁纵向加固钢筋的锚固构造应符合下列规定",
+      "raw_text": "梁纵向加固钢筋的锚固构造应符合下列规定\n对简支梁应符合下列要求\n简支梁的加固纵向受力筋可采用短钢筋或\n形钢筋与梁中\n原纵向受力筋焊接\n形筋直径应与被连接钢筋中直径较小的钢\n筋相同当采用双面焊时焊缝长度不应小于\n靠近支座的三个\n锚固点间距不应大于\n图\n加固纵向受力筋的箍筋应采用\n形箍筋与原箍筋焊接焊\n接时宜采用双面焊焊缝长度不应小于\n当采用单面焊时焊缝\n长度不应小于\n对连续梁应符合下列要求\n连续梁正负弯矩区的加固纵向受力筋应采用\n形箍筋与\n原梁箍筋焊接图\n连续梁端跨端支座的加固纵向受力筋除采用\n形箍筋与\n原箍筋连接外尚应采用短钢筋或\n形钢筋与梁中原纵向受力筋\n连接图",
+      "clean_text": "梁纵向加固钢筋的锚固构造应符合下列规定\n对简支梁应符合下列要求\n简支梁的加固纵向受力筋可采用短钢筋或\n形钢筋与梁中\n原纵向受力筋焊接\n形筋直径应与被连接钢筋中直径较小的钢\n筋相同当采用双面焊时焊缝长度不应小于\n靠近支座的三个\n锚固点间距不应大于\n图\n加固纵向受力筋的箍筋应采用\n形箍筋与原箍筋焊接焊\n接时宜采用双面焊焊缝长度不应小于\n当采用单面焊时焊缝\n长度不应小于\n对连续梁应符合下列要求\n连续梁正负弯矩区的加固纵向受力筋应采用\n形箍筋与\n原梁箍筋焊接图\n连续梁端跨端支座的加固纵向受力筋除采用\n形箍筋与\n原箍筋连接外尚应采用短钢筋或\n形钢筋与梁中原纵向受力筋\n连接图",
+      "text_sha256": "512b1d2c77816cd16ce83752626f7dee5ed2ed4e436053040f2158b3b9e48176",
+      "page_from": 17,
+      "page_to": 17,
+      "book_page_from": 2,
+      "book_page_to": 2,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": [
+            96.6,
+            170.3,
+            391.2,
+            405.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.39",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "正文",
+      "heading": "图",
+      "raw_text": "图\n简支梁纵向受力筋焊接短筋锚固\n对框架梁应符合下列要求\n框架梁抗正负弯矩的加固纵向受力筋应分别配置\n抗正弯矩\n4\n3\n4",
+      "clean_text": "图\n简支梁纵向受力筋焊接短筋锚固\n对框架梁应符合下列要求\n框架梁抗正负弯矩的加固纵向受力筋应分别配置\n抗正弯矩\n4\n3\n4",
+      "text_sha256": "876ddd252aad946b2d351c45e602a2aedbcf0df315b3ea925f6158f41b2999ae",
+      "page_from": 17,
+      "page_to": 18,
+      "book_page_from": 2,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 17,
+          "bbox": [
+            117.6,
+            517.0,
+            391.2,
+            558.5
+          ]
+        },
+        {
+          "page": 18,
+          "bbox": [
+            148.6,
+            132.1,
+            182.0,
+            205.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.40",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "原受力筋",
+      "raw_text": "原受力筋",
+      "clean_text": "原受力筋",
+      "text_sha256": "cdb64aa80ebd2de35171eb2de548c1fc8a3caccb957ae1dcd95a522a59c355ad",
+      "page_from": 18,
+      "page_to": 18,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 18,
+          "bbox": [
+            345.5,
+            157.1,
+            373.5,
+            163.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.41",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "新加受力筋",
+      "raw_text": "新加受力筋",
+      "clean_text": "新加受力筋",
+      "text_sha256": "57a9ac99dcda67ad92ea651bf93038d67b2aa5be6873532e133f46d5a9b0ce65",
+      "page_from": 18,
+      "page_to": 18,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 18,
+          "bbox": [
+            341.3,
+            191.4,
+            376.5,
+            197.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.42",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "3",
+      "raw_text": "3\n3\n4\n4\n焊接Z形筋\n原受力筋",
+      "clean_text": "3\n3\n4\n4\n焊接Z形筋\n原受力筋",
+      "text_sha256": "5a1ae1bad2401814288b5e18456b203912867aff5767ec372f5805db8364e41a",
+      "page_from": 18,
+      "page_to": 18,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 18,
+          "bbox": [
+            145.6,
+            160.8,
+            343.5,
+            218.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.43",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "新加受力筋",
+      "raw_text": "新加受力筋\nU形箍筋\n新加受力钢筋\n图\n简支梁纵向受力筋焊接\n形筋锚固\n的加固纵向受力筋宜沿梁长配置除采用\n形箍筋与框架原箍筋\n连接外在梁柱节点处加固纵向受力筋尚应采用浆锚方式或采用\n螺杆端锚方式进行锚固图",
+      "clean_text": "新加受力筋\nU形箍筋\n新加受力钢筋\n图\n简支梁纵向受力筋焊接\n形筋锚固\n的加固纵向受力筋宜沿梁长配置除采用\n形箍筋与框架原箍筋\n连接外在梁柱节点处加固纵向受力筋尚应采用浆锚方式或采用\n螺杆端锚方式进行锚固图",
+      "text_sha256": "392d620e86d9dcfa01800804b20292022310484cd13f78c8391e4b9b52230992",
+      "page_from": 18,
+      "page_to": 18,
+      "book_page_from": 4,
+      "book_page_to": 4,
+      "page_spans": [
+        {
+          "page": 18,
+          "bbox": [
+            96.6,
+            226.9,
+            391.2,
+            452.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.44",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "图",
+      "raw_text": "图\n连续梁焊接\n形箍筋的构造\n加固柱时纵向受力钢筋宜采用热轧带肋钢筋其最小直\n径不宜小于\n最大直径不宜大于\n封闭箍筋直径不宜\n小于\n形箍筋直径宜与原柱中箍筋直径相同\n加固受力钢\n筋与原受力钢筋间的间距不宜小于\n双螺帽",
+      "clean_text": "图\n连续梁焊接\n形箍筋的构造\n加固柱时纵向受力钢筋宜采用热轧带肋钢筋其最小直\n径不宜小于\n最大直径不宜大于\n封闭箍筋直径不宜\n小于\n形箍筋直径宜与原柱中箍筋直径相同\n加固受力钢\n筋与原受力钢筋间的间距不宜小于\n双螺帽",
+      "text_sha256": "d45df7a3cbdf7eccb7906c2b960e010cce91b18c35fcb97c8b8da1dbea448a3d",
+      "page_from": 18,
+      "page_to": 19,
+      "book_page_from": 4,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 18,
+          "bbox": [
+            96.6,
+            470.4,
+            391.2,
+            542.5
+          ]
+        },
+        {
+          "page": 19,
+          "bbox": [
+            99.7,
+            160.6,
+            121.1,
+            167.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.45",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "螺丝端杆",
+      "raw_text": "螺丝端杆",
+      "clean_text": "螺丝端杆",
+      "text_sha256": "5f2b6ed357a07c110a93aeba2ec3eba790fb0a5ac5905e0c001cb2b5e42fdefd",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            167.2,
+            184.1,
+            195.8,
+            191.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.46",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "新加受力筋",
+      "raw_text": "新加受力筋\n大梁\n柱",
+      "clean_text": "新加受力筋\n大梁\n柱",
+      "text_sha256": "52f6b4f952458200fa9752b5995d59a29fbcac64df2adbc5d5e44e4c7444a1c5",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            142.0,
+            126.8,
+            231.5,
+            208.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.47",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "环氧树脂浆锚",
+      "raw_text": "环氧树脂浆锚\n柱\n大梁\n新加受力筋",
+      "clean_text": "环氧树脂浆锚\n柱\n大梁\n新加受力筋",
+      "text_sha256": "93c129c3e3052e077e37c870b94ea969b9e1d0b143032eaac81cd9028263197b",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            280.8,
+            126.9,
+            370.9,
+            195.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.48",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "≥50~100",
+      "raw_text": "≥50～100\n≥50～100\n原柱宽\n下节点\n地面标高",
+      "clean_text": "≥50~100\n≥50~100\n原柱宽\n下节点\n地面标高",
+      "text_sha256": "639c4874db9755747375c277fec82438f7373007ced3c0d6d729cd02e4f5909f",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            100.0,
+            438.1,
+            207.0,
+            512.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.49",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "基础顶面",
+      "raw_text": "基础顶面\n钢箍\n加强箍",
+      "clean_text": "基础顶面\n钢箍\n加强箍",
+      "text_sha256": "b252f3e35d498797cbdff54122c104efafa44a93d9ff608e2643d77463ccc2d4",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            167.0,
+            332.4,
+            214.0,
+            471.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.50",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "加强筋",
+      "raw_text": "加强筋\n新加受力筋\n加强箍\n中节点\n钢箍\n上节点",
+      "clean_text": "加强筋\n新加受力筋\n加强箍\n中节点\n钢箍\n上节点",
+      "text_sha256": "74f90b0106028890fb3dcd132b02642e9e68a00aa6f5efb1e022b073d28b9e34",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            101.9,
+            271.4,
+            215.4,
+            444.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.51",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "加强箍",
+      "raw_text": "加强箍\n新加受力筋\n焊接",
+      "clean_text": "加强箍\n新加受力筋\n焊接",
+      "text_sha256": "d494b76e01481ea6d101682c80a65e4a95d67698052f00e03f2d02a3b3ed6fa2",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            101.9,
+            244.7,
+            186.9,
+            309.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.52",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "1",
+      "raw_text": "1\n1\n≥50\n≥50",
+      "clean_text": "1\n1\n≥50\n≥50",
+      "text_sha256": "52df03f8f31a879e53263c543ddbe9bf1280c6a83ddd05454655f5ed8a885f7a",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            127.4,
+            312.1,
+            356.1,
+            412.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.53",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "≥50",
+      "raw_text": "≥50\n≥50\n新加受力筋",
+      "clean_text": "≥50\n≥50\n新加受力筋",
+      "text_sha256": "42ed5bde341d7df6ad8ec05f34e23834b86522027513ac910b437a81c9a5adc5",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            255.6,
+            295.0,
+            361.9,
+            390.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.54",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "钢箍",
+      "raw_text": "钢箍",
+      "clean_text": "钢箍",
+      "text_sha256": "8f4d8925ec96ae72e34dcbe8534b2ff41149fb36ad4b42afcb99b3c9d8d2bb35",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            338.5,
+            336.6,
+            353.4,
+            344.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.55",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "原柱宽",
+      "raw_text": "原柱宽\n原柱",
+      "clean_text": "原柱宽\n原柱",
+      "text_sha256": "4ab5b933be729815e1a649e52b1db9bbdbd0ce04a133d0bbbe2001cc3598899b",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            299.4,
+            341.9,
+            321.7,
+            389.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.56",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "1- 1",
+      "raw_text": "1- 1\n图\n框架梁新加受力筋的锚固",
+      "clean_text": "1- 1\n图\n框架梁新加受力筋的锚固",
+      "text_sha256": "75b3dbc6229ca38ffaa2b06855d7b652c40862e0bbd942a30dc58bea981fb739",
+      "page_from": 19,
+      "page_to": 19,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            168.6,
+            222.4,
+            318.9,
+            399.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.57",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "图",
+      "raw_text": "图\n柱加固的配筋构造\n原墙",
+      "clean_text": "图\n柱加固的配筋构造\n原墙",
+      "text_sha256": "fdca5f8f3586445077465c56c7401526b0df1186efa8a485433176b9f4c440c1",
+      "page_from": 19,
+      "page_to": 20,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 19,
+          "bbox": [
+            186.2,
+            526.4,
+            301.3,
+            535.4
+          ]
+        },
+        {
+          "page": 20,
+          "bbox": [
+            320.9,
+            339.2,
+            334.1,
+            345.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.58",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "锚栓或锚筋",
+      "raw_text": "锚栓或锚筋\n新加钢筋网\nM8@800× 800\n对于采用喷射混凝土围套的加固柱新加纵向受力钢筋可采\n用焊接封闭箍筋进行连接图\n对于框架柱加固受力钢筋应通长设置即下端应伸至基础顶\n面并锚于基础内中间应穿过各楼层上端应伸入加固层楼板或屋\n面板内并环抱梁且与梁中主梁相互搭焊\n在上节点和中节点处\n图\n应在梁高范围内附加膨胀螺栓与柱锚固并在楼层\n梁上下面柱的主筋上各加设一道加强箍\n从室内地坪至基础顶\n面应增加\n厚的钢筋混凝土围套锚固图\n下节\n点\n墙和板加固时其配筋构造应符合下列规定\n板加固时受力钢筋直径不宜小于\n墙加固时受力\n钢筋直径不宜小于\n对于单面采用钢筋网混凝土夹板加固的混凝土墙或板可\n通过设置于墙或板中的锚栓或锚筋与钢筋网焊接图",
+      "clean_text": "锚栓或锚筋\n新加钢筋网\nM8@800× 800\n对于采用喷射混凝土围套的加固柱新加纵向受力钢筋可采\n用焊接封闭箍筋进行连接图\n对于框架柱加固受力钢筋应通长设置即下端应伸至基础顶\n面并锚于基础内中间应穿过各楼层上端应伸入加固层楼板或屋\n面板内并环抱梁且与梁中主梁相互搭焊\n在上节点和中节点处\n图\n应在梁高范围内附加膨胀螺栓与柱锚固并在楼层\n梁上下面柱的主筋上各加设一道加强箍\n从室内地坪至基础顶\n面应增加\n厚的钢筋混凝土围套锚固图\n下节\n点\n墙和板加固时其配筋构造应符合下列规定\n板加固时受力钢筋直径不宜小于\n墙加固时受力\n钢筋直径不宜小于\n对于单面采用钢筋网混凝土夹板加固的混凝土墙或板可\n通过设置于墙或板中的锚栓或锚筋与钢筋网焊接图",
+      "text_sha256": "e6957de7aafab3ab7dacd2b3c57e7360a35a5c8ca8b4df10e9e2aa45524a1e47",
+      "page_from": 20,
+      "page_to": 20,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 20,
+          "bbox": [
+            96.6,
+            106.2,
+            391.2,
+            417.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.59",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "图",
+      "raw_text": "图\n墙或板加固钢筋网的锚固\n在夹板墙加固钢筋网穿墙过楼板处可采用锚栓锚固角\n钢然后将钢筋网与角钢焊接连接\n焊缝长度不应小于\n图",
+      "clean_text": "图\n墙或板加固钢筋网的锚固\n在夹板墙加固钢筋网穿墙过楼板处可采用锚栓锚固角\n钢然后将钢筋网与角钢焊接连接\n焊缝长度不应小于\n图",
+      "text_sha256": "8f895d38ab73a1ca331f87a0b1bba0bbc029425bfaab79870eb51fc4ffd1ff07",
+      "page_from": 20,
+      "page_to": 20,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 20,
+          "bbox": [
+            96.6,
+            440.4,
+            391.2,
+            480.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.60",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "当采用喷射混凝土配筋夹板墙对砖墙进行抗震加固时其",
+      "raw_text": "当采用喷射混凝土配筋夹板墙对砖墙进行抗震加固时其\n构造应满足下列要求\n喷射混凝土的强度等级应不低于\n夹板墙每一侧喷射\n混凝土的厚度不应小于\n喷射混凝土墙面应采用单排钢筋\n≤1000\n楼板",
+      "clean_text": "当采用喷射混凝土配筋夹板墙对砖墙进行抗震加固时其\n构造应满足下列要求\n喷射混凝土的强度等级应不低于\n夹板墙每一侧喷射\n混凝土的厚度不应小于\n喷射混凝土墙面应采用单排钢筋\n≤1000\n楼板",
+      "text_sha256": "fe849823704f17c08333bf25ab176099fadb91e362854d5f0fcfd11ad6235e1b",
+      "page_from": 20,
+      "page_to": 21,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 20,
+          "bbox": [
+            96.6,
+            501.2,
+            391.2,
+            558.7
+          ]
+        },
+        {
+          "page": 21,
+          "bbox": [
+            191.5,
+            183.8,
+            304.4,
+            276.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.61",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "原墙",
+      "raw_text": "原墙\n M12锚栓\n  @1000\n 交错排列\n    角钢\n  75×50×6\n乳胶水泥粘贴\n钢筋网Φ8～14\n  @250～300",
+      "clean_text": "原墙\n M12锚栓\n  @1000\n 交错排列\n    角钢\n  75×50×6\n乳胶水泥粘贴\n钢筋网Φ8~14\n  @250~300",
+      "text_sha256": "c5fcc4e37735da07960d7e7a66a6923a83672248d19d06ba176a3257af344d3a",
+      "page_from": 21,
+      "page_to": 21,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 21,
+          "bbox": [
+            275.9,
+            128.7,
+            378.8,
+            245.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.62",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "墙厚",
+      "raw_text": "墙厚\n50\n50\n原横墙\n M12锚栓@1000\n   交错排列\n    角钢\n  75×50×6\n乳胶水泥粘贴\n纵墙\n楼板节点",
+      "clean_text": "墙厚\n50\n50\n原横墙\n M12锚栓@1000\n   交错排列\n    角钢\n  75×50×6\n乳胶水泥粘贴\n纵墙\n楼板节点",
+      "text_sha256": "5aaf79c5ca3e651ef6794cb9589306b2a693a0b8e9608076318a61b258922df7",
+      "page_from": 21,
+      "page_to": 21,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 21,
+          "bbox": [
+            162.4,
+            304.4,
+            317.1,
+            445.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.63",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "墙节点",
+      "raw_text": "墙节点\n图\n夹板墙加固钢筋网过楼板墙与角钢焊接连接\n网片其竖向钢筋直径\n横向钢筋直径\n对由多层夹板墙加固的墙体竖向加固钢筋穿过楼板时可\n采用间隔等截面集中配置短钢筋的连接构造图\n集中配\n置短钢筋截面总面积不得小于钢筋网同方向钢筋的截面总面积\n穿过楼板集中配置短钢筋的间距可取钢筋网同方向钢筋间距的\n集中穿板钢筋\n≥400",
+      "clean_text": "墙节点\n图\n夹板墙加固钢筋网过楼板墙与角钢焊接连接\n网片其竖向钢筋直径\n横向钢筋直径\n对由多层夹板墙加固的墙体竖向加固钢筋穿过楼板时可\n采用间隔等截面集中配置短钢筋的连接构造图\n集中配\n置短钢筋截面总面积不得小于钢筋网同方向钢筋的截面总面积\n穿过楼板集中配置短钢筋的间距可取钢筋网同方向钢筋间距的\n集中穿板钢筋\n≥400",
+      "text_sha256": "832aec8611a2824a876551a40bc590fd35fdfee6adc4593b2040b9b4ed52a7b8",
+      "page_from": 21,
+      "page_to": 22,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 21,
+          "bbox": [
+            96.6,
+            458.5,
+            391.2,
+            558.7
+          ]
+        },
+        {
+          "page": 22,
+          "bbox": [
+            265.7,
+            184.5,
+            363.5,
+            201.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.64",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "≥400",
+      "raw_text": "≥400",
+      "clean_text": "≥400",
+      "text_sha256": "889b7bc88df4b402d4419dc274d0cda02eb3e2726596478d85ef6fdf8785d447",
+      "page_from": 22,
+      "page_to": 22,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 22,
+          "bbox": [
+            356.8,
+            220.5,
+            363.1,
+            237.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.65",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "焊接",
+      "raw_text": "焊接\n楼板孔",
+      "clean_text": "焊接\n楼板孔",
+      "text_sha256": "829218da38b8edd74fc422ef42d193c074c6858f624dbb4fae21f106f8646481",
+      "page_from": 22,
+      "page_to": 22,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 22,
+          "bbox": [
+            258.4,
+            223.4,
+            279.2,
+            259.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.66",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "≤1000",
+      "raw_text": "≤1000\n混凝土墙\n楼板\n钢筋网Φ8～14\n  @250～300\n倍且不宜大于\n短钢筋两端在墙内的锚固长度不\n应小于\n倍短钢筋直径",
+      "clean_text": "≤1000\n混凝土墙\n楼板\n钢筋网Φ8~14\n  @250~300\n倍且不宜大于\n短钢筋两端在墙内的锚固长度不\n应小于\n倍短钢筋直径",
+      "text_sha256": "5ac5fe2cf6ab25a94593b348c7c521aba42cb1b4eb874eda9c1390a761eb9380",
+      "page_from": 22,
+      "page_to": 22,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 22,
+          "bbox": [
+            96.6,
+            106.2,
+            391.2,
+            292.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.67",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "图",
+      "raw_text": "图\n夹板墙加固钢筋网过楼板的穿孔集中配筋\n对由多层夹板墙加固的墙体横向分布钢筋沿高度每隔\n应另设\n的拉结筋与两端的原墙体连接其一端锚\n入夹板墙的长度不应小于\n并与横向分布钢筋连接另一端\n应锚固在端部的原墙体内\n夹板墙钢筋网宜采用直径为\n的\n形锚筋或\n形穿墙筋\n与原墙体连接其间距应为同方向钢筋间距的\n倍且不宜大\n于\n并宜呈梅花状布置\n形锚筋在墙内的锚固长度不应\n小于\n夹板墙应有基础且应与原墙基础连接\n施工技术",
+      "clean_text": "图\n夹板墙加固钢筋网过楼板的穿孔集中配筋\n对由多层夹板墙加固的墙体横向分布钢筋沿高度每隔\n应另设\n的拉结筋与两端的原墙体连接其一端锚\n入夹板墙的长度不应小于\n并与横向分布钢筋连接另一端\n应锚固在端部的原墙体内\n夹板墙钢筋网宜采用直径为\n的\n形锚筋或\n形穿墙筋\n与原墙体连接其间距应为同方向钢筋间距的\n倍且不宜大\n于\n并宜呈梅花状布置\n形锚筋在墙内的锚固长度不应\n小于\n夹板墙应有基础且应与原墙基础连接\n施工技术",
+      "text_sha256": "4d9ba502b6617f8d05282fe13038c336dc1dab0087617f793c8bf014bcd85645",
+      "page_from": 22,
+      "page_to": 23,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 22,
+          "bbox": [
+            96.6,
+            310.9,
+            391.2,
+            461.9
+          ]
+        },
+        {
+          "page": 23,
+          "bbox": [
+            219.3,
+            128.2,
+            289.4,
+            142.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.68",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "施工准备",
+      "raw_text": "施工准备",
+      "clean_text": "施工准备",
+      "text_sha256": "178c15c408c8291de99d41d9bc9bdf0c62b30c8a00a4c026457231ad92801f2b",
+      "page_from": 23,
+      "page_to": 23,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 23,
+          "bbox": [
+            230.7,
+            177.2,
+            283.4,
+            187.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.69",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "喷射混凝土加固修复工程施工前应编制施工技术方案其",
+      "raw_text": "喷射混凝土加固修复工程施工前应编制施工技术方案其\n内容包括\n施工范围和结构部位\n施工技术要点原材料质量要求等\n施工场地布置原材料堆放机具配管布置等\n脚手架搭设方案\n施工安全和环保措施\n加固修复结构构件的表面应按下列方法处理\n混凝土结构的表面必须清除装饰层露出原结构层后进行\n凿毛处理再用压缩空气和水交替冲洗干净\n对砌体结构表面除清除装饰层外还应对受浸蚀砌体或\n疏松灰缝进行处理\n灰缝的处理深度宜为\n当结构加固部位的配筋有锈蚀现象时钢筋表面应除锈\n当结构中钢筋锈蚀造成的截面面积削弱达原截面的\n以上时\n应补配钢筋\n喷射混凝土前应支设边框模板边框模板应牢固在大面\n积加固时应设置喷射厚度标志其间距宜为\n喷射混凝土前应对空压机喷射机进行试运转\n经检验运\n转正常后应对混凝土拌合料输送管道进行送风试验对水管进行\n通水试验不得出现漏风漏水情况\n在喷射作业前应检查结构加固配筋与锚固件的连接是否\n牢固可靠\n当喷射机司机与喷射手不能直接联系时应配备联络装\n置\n作业区应有良好的通风和照明",
+      "clean_text": "喷射混凝土加固修复工程施工前应编制施工技术方案其\n内容包括\n施工范围和结构部位\n施工技术要点原材料质量要求等\n施工场地布置原材料堆放机具配管布置等\n脚手架搭设方案\n施工安全和环保措施\n加固修复结构构件的表面应按下列方法处理\n混凝土结构的表面必须清除装饰层露出原结构层后进行\n凿毛处理再用压缩空气和水交替冲洗干净\n对砌体结构表面除清除装饰层外还应对受浸蚀砌体或\n疏松灰缝进行处理\n灰缝的处理深度宜为\n当结构加固部位的配筋有锈蚀现象时钢筋表面应除锈\n当结构中钢筋锈蚀造成的截面面积削弱达原截面的\n以上时\n应补配钢筋\n喷射混凝土前应支设边框模板边框模板应牢固在大面\n积加固时应设置喷射厚度标志其间距宜为\n喷射混凝土前应对空压机喷射机进行试运转\n经检验运\n转正常后应对混凝土拌合料输送管道进行送风试验对水管进行\n通水试验不得出现漏风漏水情况\n在喷射作业前应检查结构加固配筋与锚固件的连接是否\n牢固可靠\n当喷射机司机与喷射手不能直接联系时应配备联络装\n置\n作业区应有良好的通风和照明",
+      "text_sha256": "1e54a6b3236cbed19221227ff25f941625dfa41148f7a97ce3218a8dbe4aa729",
+      "page_from": 23,
+      "page_to": 24,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 23,
+          "bbox": [
+            96.6,
+            200.9,
+            391.2,
+            558.6
+          ]
+        },
+        {
+          "page": 24,
+          "bbox": [
+            96.6,
+            106.2,
+            270.2,
+            132.7
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.70",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "喷射作业",
+      "raw_text": "喷射作业",
+      "clean_text": "喷射作业",
+      "text_sha256": "60f5a036bbcd7f9ec969faa7c8a6c4c4b90d5a83b23cd471482d284cde2d401a",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": [
+            230.7,
+            146.0,
+            283.4,
+            156.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.71",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "在喷射作业前应对受喷表面进行喷水湿润喷射作业应按",
+      "raw_text": "在喷射作业前应对受喷表面进行喷水湿润喷射作业应按\n施工技术方案要求分片分段进行且应按先侧面后顶面的喷射顺\n序自下而上施工\n当设计的加固修复层厚度大于\n时可分层喷射\n一\n次喷射厚度可按表\n的规定选用\n表\n一次喷射厚度",
+      "clean_text": "在喷射作业前应对受喷表面进行喷水湿润喷射作业应按\n施工技术方案要求分片分段进行且应按先侧面后顶面的喷射顺\n序自下而上施工\n当设计的加固修复层厚度大于\n时可分层喷射\n一\n次喷射厚度可按表\n的规定选用\n表\n一次喷射厚度",
+      "text_sha256": "d7a238c192250c06ab2b93322f7d20ab4e2371c2f9556e7b92c679c6c3f82bd1",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": [
+            96.6,
+            169.6,
+            391.2,
+            258.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.72",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "配比成分",
+      "raw_text": "配比成分\n部位\n不掺速凝剂\n掺速凝剂",
+      "clean_text": "配比成分\n部位\n不掺速凝剂\n掺速凝剂",
+      "text_sha256": "ed15612c19c1eef69c04d0357fb0424df9e031f036deb043c49f929421a9437f",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": [
+            121.9,
+            266.7,
+            361.5,
+            288.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.73",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "侧立面",
+      "raw_text": "侧立面",
+      "clean_text": "侧立面",
+      "text_sha256": "5713b021d0e2cf462840de49072ee92d17f3f3eb0d55794d237956a594bbaa11",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": [
+            143.8,
+            302.0,
+            167.8,
+            310.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.74",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "顶",
+      "raw_text": "顶\n面",
+      "clean_text": "顶\n面",
+      "text_sha256": "9067f84addbaa671daed1f2efcfa4d726640aa974db91d5c6ff68926838104ac",
+      "page_from": 24,
+      "page_to": 24,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": [
+            143.8,
+            322.0,
+            167.8,
+            330.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.75",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "当分层喷射时前后两层喷射的时间间隔不应少于混凝土",
+      "raw_text": "当分层喷射时前后两层喷射的时间间隔不应少于混凝土\n的终凝时间\n当在混凝土终凝\n后再进行喷射时应先喷水湿润\n前一层混凝土的表面\n当在间隔时间内前层混凝土表面有污染\n时应采用风水清洗干净\n混凝土喷射操作应遵守下列规定\n混凝土喷射手必须经过专业培训方可上岗\n应保持喷头具有良好的工作性能\n喷头与受喷面应基本垂直喷射距离宜保持\n喷射时喷射手应控制好水灰比保持喷射混凝土表面平\n整湿润光泽无干块滑移流淌现象\n应控制喷射混凝土作业的回弹率墙面不宜大于\n楼\n板向上喷射或拱面不宜大于\n落地的回弹料宜及时收集并\n打碎防止结块\n回弹料应过筛分类其粒径满足本规程第\n条第\n款要求的可再利用已污染的回弹料不得再用于结构加固\n喷射混凝土的养护应遵守下列规定\n喷射混凝土厚度达到设计要求后应刮抹修平\n修平应在\n混凝土初凝后及时进行\n修平时不得扰动新鲜混凝土的内部结构\n及其与基层的粘结\n待最后一层喷射混凝土终凝\n后应淋水养护养护时间\n不应少于\n当气温低于\n时不宜喷水养护应采取保水养护\n短纤维混凝土的喷射作业除材料应满足本规程第\n节\n的有关规定外尚应符合下列规定\n所用短纤维长度应基本一致并不得含有杂质不得受污\n染\n纤维在混合料中应分布均匀不得成团",
+      "clean_text": "当分层喷射时前后两层喷射的时间间隔不应少于混凝土\n的终凝时间\n当在混凝土终凝\n后再进行喷射时应先喷水湿润\n前一层混凝土的表面\n当在间隔时间内前层混凝土表面有污染\n时应采用风水清洗干净\n混凝土喷射操作应遵守下列规定\n混凝土喷射手必须经过专业培训方可上岗\n应保持喷头具有良好的工作性能\n喷头与受喷面应基本垂直喷射距离宜保持\n喷射时喷射手应控制好水灰比保持喷射混凝土表面平\n整湿润光泽无干块滑移流淌现象\n应控制喷射混凝土作业的回弹率墙面不宜大于\n楼\n板向上喷射或拱面不宜大于\n落地的回弹料宜及时收集并\n打碎防止结块\n回弹料应过筛分类其粒径满足本规程第\n条第\n款要求的可再利用已污染的回弹料不得再用于结构加固\n喷射混凝土的养护应遵守下列规定\n喷射混凝土厚度达到设计要求后应刮抹修平\n修平应在\n混凝土初凝后及时进行\n修平时不得扰动新鲜混凝土的内部结构\n及其与基层的粘结\n待最后一层喷射混凝土终凝\n后应淋水养护养护时间\n不应少于\n当气温低于\n时不宜喷水养护应采取保水养护\n短纤维混凝土的喷射作业除材料应满足本规程第\n节\n的有关规定外尚应符合下列规定\n所用短纤维长度应基本一致并不得含有杂质不得受污\n染\n纤维在混合料中应分布均匀不得成团",
+      "text_sha256": "aebda4e77871e04d5edf684741b360efac638fd0ea975925d2ac33322d7a57f2",
+      "page_from": 24,
+      "page_to": 25,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 24,
+          "bbox": [
+            96.6,
+            341.4,
+            391.2,
+            558.5
+          ]
+        },
+        {
+          "page": 25,
+          "bbox": [
+            96.6,
+            106.2,
+            391.2,
+            290.4
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.76",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "安全措施",
+      "raw_text": "安全措施",
+      "clean_text": "安全措施",
+      "text_sha256": "7d847e17dcffceff28765c8a202bcb89274e2a1b8d5cc2bd14d21a14ab469412",
+      "page_from": 25,
+      "page_to": 25,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 25,
+          "bbox": [
+            230.7,
+            303.4,
+            283.4,
+            314.0
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.77",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "用于喷射混凝土作业的台架必须牢固可靠并应设置安",
+      "raw_text": "用于喷射混凝土作业的台架必须牢固可靠并应设置安\n全护栏\n施工中应经常检查输料管接头和出料弯头的磨损情况\n当有磨薄击穿或松脱等现象时应及时处理\n应定期检查电源线路设备的电器部位确保用电安全\n施工中检修机械或设备故障时必须在断电停风条件下\n进行\n检修完毕向机械设备送电送风前应先通知有关人员\n当采用加大风压处理堵管故障时应先停风关机将输料软\n管顺直并锤击管路堵塞部位使堵塞料松散加大风压清除堵塞\n料时操作人员必须紧按喷头\n喷头前方不得有人疏通管道的风\n压不得超过\n喷射加固作业区的粉尘浓度不应大于\n作业人\n员应配戴防尘口罩防尘帽等防护用具\n喷射作业区应有良好的通风和有效的降低粉尘量措施\n质量检查和验收",
+      "clean_text": "用于喷射混凝土作业的台架必须牢固可靠并应设置安\n全护栏\n施工中应经常检查输料管接头和出料弯头的磨损情况\n当有磨薄击穿或松脱等现象时应及时处理\n应定期检查电源线路设备的电器部位确保用电安全\n施工中检修机械或设备故障时必须在断电停风条件下\n进行\n检修完毕向机械设备送电送风前应先通知有关人员\n当采用加大风压处理堵管故障时应先停风关机将输料软\n管顺直并锤击管路堵塞部位使堵塞料松散加大风压清除堵塞\n料时操作人员必须紧按喷头\n喷头前方不得有人疏通管道的风\n压不得超过\n喷射加固作业区的粉尘浓度不应大于\n作业人\n员应配戴防尘口罩防尘帽等防护用具\n喷射作业区应有良好的通风和有效的降低粉尘量措施\n质量检查和验收",
+      "text_sha256": "09646946bea7206d07fd1d6921fee32b3e7133dedf063c4fab039e88551a396a",
+      "page_from": 25,
+      "page_to": 26,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 25,
+          "bbox": [
+            96.6,
+            327.1,
+            391.2,
+            542.8
+          ]
+        },
+        {
+          "page": 26,
+          "bbox": [
+            205.3,
+            128.2,
+            303.4,
+            142.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.78",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "质量检查",
+      "raw_text": "质量检查",
+      "clean_text": "质量检查",
+      "text_sha256": "91aa2ff085d42515dee9f7686c9af4fc908fbf8080aa467dfe501b732b9c92c7",
+      "page_from": 26,
+      "page_to": 26,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 26,
+          "bbox": [
+            230.7,
+            177.2,
+            283.4,
+            187.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.79",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "喷射混凝土的原材料检验应遵守下列规定",
+      "raw_text": "喷射混凝土的原材料检验应遵守下列规定\n每批材料均应进行质量检查合格后方可使用\n水泥进场时必须有质量合格证明书并应对其品种级别\n包装或散装仓号出厂日期等进行检查\n当发现问题时应进行复\n验并按其复验结果使用\n每批进场的粗细骨料应有质量合格证明或按批进行现场\n检验当符合本规程第\n条规定的质量要求时方可使用\n当喷射混凝土施工使用非饮用水时应对水质进行检验其\n中的\n值和水中硫酸盐按\n的含量计应符合本规程第\n条的要求并不得采用污水和海水\n外加剂的质量应符合现行国家标准的要求外加剂的品种\n和掺量应根据对喷射混凝土性能的要求施工和气候条件喷射混\n凝土所采用的原材料及其配合比等因素根据本规程第\n节的\n规定确定\n喷射混凝土的混合料的配合比及拌合的均匀性每工作班\n的检查次数不宜少于两次条件变化时应及时检查\n喷射混凝土加固层厚度的检验方法及允许偏差应符合下\n列规定\n喷射混凝土施工时可用测针预埋短钢筋和砂浆饼厚度\n标志等方法控制喷射层厚度当无厚度检控标志时应在喷射施工\n结束后\n以内钻孔检查喷射加固层厚度\n喷射混凝土加固层厚度的检查部位应根据不同构件的加\n固面确定\n检查点间距不得大于\n单个构件每一加固面的检查\n点不宜少于\n个\n喷射混凝土加固层厚度的允许偏差值为\n或\n当设计有特殊规定时应符合其规定的值但设计规定的允\n许偏差值不得大于本规程的规定值\n喷射混凝土强度的检验应遵守下列规定\n喷射混凝土必须做抗压强度试验当设计有特殊要求时\n应增做相应性能要求的试验\n采用同材料同配合比同喷射工艺的喷射混凝土可划分\n为一个验收批在同一验收批中每一工作班的每\n或小于\n混凝土应至少制取一组\n块用于检验混凝土强度的试块\n用于检验喷射混凝土抗压强度的试块应在喷射现场随机\n制取\n喷射混凝土抗压强度是指在与实际工程相同的条件下向\n规定尺寸的模具中喷筑混凝土板件并在标准养护条件下养护\n后切割成边长\n的立方体试块或钻取成\n的芯样试块用标准试验方法测得的极限抗压强度附录\n每组\n个试块应在由同一批混凝土喷筑的同一块板件上\n制取对有明显缺陷的试块应予舍弃每组试块的喷射混凝土强度\n代表值应按下列规定确定\n取\n个试块抗压强度的平均值\n当\n个试块抗压强度的最大值或最小值之一与中间值之\n差超过中间值的\n时取中间值\n当\n个试块抗压强度的最大值和最小值与中间值之差均\n超过中间值的\n时该组试块不应该作为强度评定的依据\n喷射混凝土强度的合格判定应按承重构件和非承重构件\n分别进行\n承重构件加固用喷射混凝土的强度当同时满足下列公式\n的要求时该批混凝土的质量应判为合格\n当同批试块组数\n时\n式中\n同一验收批喷射混凝土强度代表值的平均值",
+      "clean_text": "喷射混凝土的原材料检验应遵守下列规定\n每批材料均应进行质量检查合格后方可使用\n水泥进场时必须有质量合格证明书并应对其品种级别\n包装或散装仓号出厂日期等进行检查\n当发现问题时应进行复\n验并按其复验结果使用\n每批进场的粗细骨料应有质量合格证明或按批进行现场\n检验当符合本规程第\n条规定的质量要求时方可使用\n当喷射混凝土施工使用非饮用水时应对水质进行检验其\n中的\n值和水中硫酸盐按\n的含量计应符合本规程第\n条的要求并不得采用污水和海水\n外加剂的质量应符合现行国家标准的要求外加剂的品种\n和掺量应根据对喷射混凝土性能的要求施工和气候条件喷射混\n凝土所采用的原材料及其配合比等因素根据本规程第\n节的\n规定确定\n喷射混凝土的混合料的配合比及拌合的均匀性每工作班\n的检查次数不宜少于两次条件变化时应及时检查\n喷射混凝土加固层厚度的检验方法及允许偏差应符合下\n列规定\n喷射混凝土施工时可用测针预埋短钢筋和砂浆饼厚度\n标志等方法控制喷射层厚度当无厚度检控标志时应在喷射施工\n结束后\n以内钻孔检查喷射加固层厚度\n喷射混凝土加固层厚度的检查部位应根据不同构件的加\n固面确定\n检查点间距不得大于\n单个构件每一加固面的检查\n点不宜少于\n个\n喷射混凝土加固层厚度的允许偏差值为\n或\n当设计有特殊规定时应符合其规定的值但设计规定的允\n许偏差值不得大于本规程的规定值\n喷射混凝土强度的检验应遵守下列规定\n喷射混凝土必须做抗压强度试验当设计有特殊要求时\n应增做相应性能要求的试验\n采用同材料同配合比同喷射工艺的喷射混凝土可划分\n为一个验收批在同一验收批中每一工作班的每\n或小于\n混凝土应至少制取一组\n块用于检验混凝土强度的试块\n用于检验喷射混凝土抗压强度的试块应在喷射现场随机\n制取\n喷射混凝土抗压强度是指在与实际工程相同的条件下向\n规定尺寸的模具中喷筑混凝土板件并在标准养护条件下养护\n后切割成边长\n的立方体试块或钻取成\n的芯样试块用标准试验方法测得的极限抗压强度附录\n每组\n个试块应在由同一批混凝土喷筑的同一块板件上\n制取对有明显缺陷的试块应予舍弃每组试块的喷射混凝土强度\n代表值应按下列规定确定\n取\n个试块抗压强度的平均值\n当\n个试块抗压强度的最大值或最小值之一与中间值之\n差超过中间值的\n时取中间值\n当\n个试块抗压强度的最大值和最小值与中间值之差均\n超过中间值的\n时该组试块不应该作为强度评定的依据\n喷射混凝土强度的合格判定应按承重构件和非承重构件\n分别进行\n承重构件加固用喷射混凝土的强度当同时满足下列公式\n的要求时该批混凝土的质量应判为合格\n当同批试块组数\n时\n式中\n同一验收批喷射混凝土强度代表值的平均值",
+      "text_sha256": "dba4386796be7a33fbc34e3652316622963bc7a5b064923da2814a4ffc2e8108",
+      "page_from": 26,
+      "page_to": 28,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 26,
+          "bbox": [
+            96.6,
+            200.9,
+            391.2,
+            558.6
+          ]
+        },
+        {
+          "page": 27,
+          "bbox": [
+            96.6,
+            106.2,
+            391.2,
+            558.7
+          ]
+        },
+        {
+          "page": 28,
+          "bbox": [
+            96.6,
+            137.3,
+            372.0,
+            147.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.80",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "同一验收批喷射混凝土强度代表值的标准差",
+      "raw_text": "同一验收批喷射混凝土强度代表值的标准差",
+      "clean_text": "同一验收批喷射混凝土强度代表值的标准差",
+      "text_sha256": "d948a1e96fc5c174d35fc28c8b1f0824a7e6e93a2a8ff163ec3754f715781d9b",
+      "page_from": 28,
+      "page_to": 28,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 28,
+          "bbox": [
+            166.8,
+            167.7,
+            372.0,
+            178.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.81",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "设计的喷射混凝土强度标准值",
+      "raw_text": "设计的喷射混凝土强度标准值\n同一验收批喷射混凝土强度的最小值\n合格判定系数按表\n取用\n表\n合格判定系数",
+      "clean_text": "设计的喷射混凝土强度标准值\n同一验收批喷射混凝土强度的最小值\n合格判定系数按表\n取用\n表\n合格判定系数",
+      "text_sha256": "8e610587d51f06a766afcf53d3eb4c7c3f5595e8da8052a63194e6dd1e96cea8",
+      "page_from": 28,
+      "page_to": 28,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 28,
+          "bbox": [
+            165.9,
+            198.1,
+            334.3,
+            253.5
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.82",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "试件组数",
+      "raw_text": "试件组数",
+      "clean_text": "试件组数",
+      "text_sha256": "9f8ce2b59c2caf02487a76dff2ba69cfe1625d451ce34f1e06be69f603147de8",
+      "page_from": 28,
+      "page_to": 28,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 28,
+          "bbox": [
+            119.9,
+            262.1,
+            151.8,
+            270.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.83",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "当同批试块组数",
+      "raw_text": "当同批试块组数\n时",
+      "clean_text": "当同批试块组数\n时",
+      "text_sha256": "46d62766884ebf64e10ca61af24b156432e3ab0c16efb60a96cd128dd2556383",
+      "page_from": 28,
+      "page_to": 28,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 28,
+          "bbox": [
+            117.6,
+            310.6,
+            233.5,
+            321.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.84",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "非承重构件加固用喷射混凝土的强度当同时满足下列公",
+      "raw_text": "非承重构件加固用喷射混凝土的强度当同时满足下列公\n式的要求时该批混凝土的质量应判定为合格",
+      "clean_text": "非承重构件加固用喷射混凝土的强度当同时满足下列公\n式的要求时该批混凝土的质量应判定为合格",
+      "text_sha256": "ba5f636749347c4e4aaf6310fd735f27c1d46839b5c3e1276d1c7b9a7c73ca83",
+      "page_from": 28,
+      "page_to": 28,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 28,
+          "bbox": [
+            96.6,
+            358.5,
+            391.2,
+            384.9
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.85",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "当对喷射混凝土试块强度的代表性有怀疑时可采用直接",
+      "raw_text": "当对喷射混凝土试块强度的代表性有怀疑时可采用直接\n从喷射混凝土构件上钻取芯样的方法对受检构件喷射混凝土的\n强度进行推定",
+      "clean_text": "当对喷射混凝土试块强度的代表性有怀疑时可采用直接\n从喷射混凝土构件上钻取芯样的方法对受检构件喷射混凝土的\n强度进行推定",
+      "text_sha256": "32bffeaf5e5a00491645249574ce4feba16e9784c4f30b50949625e16d34a868",
+      "page_from": 28,
+      "page_to": 28,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 28,
+          "bbox": [
+            96.6,
+            422.2,
+            391.2,
+            464.2
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.86",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "工程验收",
+      "raw_text": "工程验收",
+      "clean_text": "工程验收",
+      "text_sha256": "764d2f28a3ecd976e83bd7c824361f0bfaf2030775dda39e78f1a39b232656d4",
+      "page_from": 28,
+      "page_to": 28,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 28,
+          "bbox": [
+            230.7,
+            477.2,
+            283.4,
+            487.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.87",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "结构加固修复工程竣工后应按设计要求和质量合格条件",
+      "raw_text": "结构加固修复工程竣工后应按设计要求和质量合格条件\n进行分项工程验收\n结构加固修复工程验收时应具备下列文件资料并经检\n查符合本规程的规定和设计要求\n原材料出厂场合格证材料复检试验报告\n喷射混凝土强度和外观尺寸等的检查和试验报告\n隐蔽工程检查验收记录\n喷射混凝土加固修复工程的施工记录\n变更设计的文件和记录\n工程重大问题处理文件\n加固结构的竣工图\n对设计要求进行监控量测的工程项目验收时应同时提交\n相应的报告\n附录\n喷射混凝土抗压强度标准试块制作",
+      "clean_text": "结构加固修复工程竣工后应按设计要求和质量合格条件\n进行分项工程验收\n结构加固修复工程验收时应具备下列文件资料并经检\n查符合本规程的规定和设计要求\n原材料出厂场合格证材料复检试验报告\n喷射混凝土强度和外观尺寸等的检查和试验报告\n隐蔽工程检查验收记录\n喷射混凝土加固修复工程的施工记录\n变更设计的文件和记录\n工程重大问题处理文件\n加固结构的竣工图\n对设计要求进行监控量测的工程项目验收时应同时提交\n相应的报告\n附录\n喷射混凝土抗压强度标准试块制作",
+      "text_sha256": "77a94129fb04ddaa9ec8b77c7403348d3b57f59c181af99117dead4971e3c7bb",
+      "page_from": 28,
+      "page_to": 30,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 28,
+          "bbox": [
+            96.6,
+            500.9,
+            391.2,
+            558.7
+          ]
+        },
+        {
+          "page": 29,
+          "bbox": [
+            96.6,
+            106.2,
+            391.2,
+            243.0
+          ]
+        },
+        {
+          "page": 30,
+          "bbox": [
+            110.4,
+            136.1,
+            377.3,
+            150.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.88",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "标准试块采用的原材料配合比喷射条件应与实际工程相",
+      "raw_text": "标准试块采用的原材料配合比喷射条件应与实际工程相\n同\n标准试块应从现场喷射的混凝土板件中切割或钻取成形\n大板切割法的模具尺寸为\n长\n宽\n高\n钻取芯样法的模具尺寸为\n长\n宽\n高\n高度方向的一面敞开为喷筑面\n试块制作与加工的步骤如下\n在喷射作业现场将模具喷筑面朝下倾斜与水平面夹角\n约\n置于墙角\n先在模具外试喷待操作正常后将喷头移至模具位置由\n下而上逐层向模具内喷射混凝土\n将喷射满混凝土的模具移置安全可靠的地方用三角抹具\n刮平混凝土表面\n将混凝土大板移到试验室一昼夜后脱模\n在标准条件下\n养护\n且混凝土强度等级达\n以上时进行切割或钻取\n采取\n大板切割法时用切割机去掉周边和上表面底面可不切割后加\n工成边长为\n的立方体试块\n立方体试块的允许偏差边长\n不大于\n直角不大于\n采取取芯法时用芯机钻取\n的芯样将芯样端面切割并磨平端面不平整度为每\n长度不大于\n垂直度不大于\n继续在标准条件下养护至\n龄期然后进行抗压强度试\n验\n本规程用词说明",
+      "clean_text": "标准试块采用的原材料配合比喷射条件应与实际工程相\n同\n标准试块应从现场喷射的混凝土板件中切割或钻取成形\n大板切割法的模具尺寸为\n长\n宽\n高\n钻取芯样法的模具尺寸为\n长\n宽\n高\n高度方向的一面敞开为喷筑面\n试块制作与加工的步骤如下\n在喷射作业现场将模具喷筑面朝下倾斜与水平面夹角\n约\n置于墙角\n先在模具外试喷待操作正常后将喷头移至模具位置由\n下而上逐层向模具内喷射混凝土\n将喷射满混凝土的模具移置安全可靠的地方用三角抹具\n刮平混凝土表面\n将混凝土大板移到试验室一昼夜后脱模\n在标准条件下\n养护\n且混凝土强度等级达\n以上时进行切割或钻取\n采取\n大板切割法时用切割机去掉周边和上表面底面可不切割后加\n工成边长为\n的立方体试块\n立方体试块的允许偏差边长\n不大于\n直角不大于\n采取取芯法时用芯机钻取\n的芯样将芯样端面切割并磨平端面不平整度为每\n长度不大于\n垂直度不大于\n继续在标准条件下养护至\n龄期然后进行抗压强度试\n验\n本规程用词说明",
+      "text_sha256": "9cc91801a2b54fc3dcc48ac48a06aa6dc8e02c0669a635a9b2aefb2548f7c6f8",
+      "page_from": 30,
+      "page_to": 31,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 30,
+          "bbox": [
+            96.6,
+            185.1,
+            391.5,
+            511.3
+          ]
+        },
+        {
+          "page": 31,
+          "bbox": [
+            194.8,
+            136.1,
+            292.9,
+            150.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "S1.89",
+      "part": "正文",
+      "synthetic_id": true,
+      "parent_id": "3 ≤500mm",
+      "heading": "一为便于在执行本规程条文时区别对待对要求严格程度不",
+      "raw_text": "一为便于在执行本规程条文时区别对待对要求严格程度不\n同的用词说明如下\n表示很严格非这样做不可的\n正面词采用必须\n反面词采用严禁\n表示严格在正常情况下均应这样做的\n正面词采用应\n反面词采用不应或不得\n表示允许稍有选择在条件许可时首先应这样做的\n正面词采用宜\n反面词采用不宜\n二条文中指明应按其他有关标准执行时写法为应符合\n的规定或应按\n执行\n非必须按所指定的标准执行时\n写法为可参照\n执行",
+      "clean_text": "一为便于在执行本规程条文时区别对待对要求严格程度不\n同的用词说明如下\n表示很严格非这样做不可的\n正面词采用必须\n反面词采用严禁\n表示严格在正常情况下均应这样做的\n正面词采用应\n反面词采用不应或不得\n表示允许稍有选择在条件许可时首先应这样做的\n正面词采用宜\n反面词采用不宜\n二条文中指明应按其他有关标准执行时写法为应符合\n的规定或应按\n执行\n非必须按所指定的标准执行时\n写法为可参照\n执行",
+      "text_sha256": "33a9c6159bd3d6ada0df35f536f0ddf8ecfbfad67503c6a903466a8153bb6899",
+      "page_from": 31,
+      "page_to": 31,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 31,
+          "bbox": [
+            96.6,
+            185.1,
+            391.2,
+            400.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    }
+  ],
   "tables": [],
   "terms": [],
   "referenced_standards": [],
@@ -3672,11 +6580,6 @@
       "part": "正文",
       "page": 29,
       "text": "相应的报告"
-    },
-    {
-      "part": "正文",
-      "page": 30,
-      "text": "附录"
     },
     {
       "part": "正文",

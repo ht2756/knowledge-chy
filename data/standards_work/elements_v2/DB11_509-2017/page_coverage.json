@@ -234,7 +234,7 @@
     },
     {
       "physical_page": 13,
-      "role": "body",
+      "role": "toc",
       "extraction": "ocr",
       "readable": "ocr_suspect",
       "char_count": 725,
@@ -253,7 +253,7 @@
     },
     {
       "physical_page": 14,
-      "role": "body",
+      "role": "toc",
       "extraction": "ocr",
       "readable": "ocr_suspect",
       "char_count": 953,
@@ -272,7 +272,7 @@
     },
     {
       "physical_page": 15,
-      "role": "body",
+      "role": "toc",
       "extraction": "ocr",
       "readable": "ocr_suspect",
       "char_count": 1047,
@@ -291,7 +291,7 @@
     },
     {
       "physical_page": 16,
-      "role": "body",
+      "role": "toc",
       "extraction": "ocr",
       "readable": "ocr_suspect",
       "char_count": 961,
@@ -310,7 +310,7 @@
     },
     {
       "physical_page": 17,
-      "role": "body",
+      "role": "toc",
       "extraction": "ocr",
       "readable": "ocr_suspect",
       "char_count": 928,
@@ -329,7 +329,7 @@
     },
     {
       "physical_page": 18,
-      "role": "body",
+      "role": "toc",
       "extraction": "ocr",
       "readable": "ocr_suspect",
       "char_count": 693,
@@ -5253,8 +5253,8 @@
     },
     {
       "page": 13,
-      "role": "body",
-      "part": "正文",
+      "role": "toc",
+      "part": "",
       "extraction": "ocr",
       "readable": "ocr_suspect",
       "char_count": 725,
@@ -5264,8 +5264,8 @@
     },
     {
       "page": 14,
-      "role": "body",
-      "part": "正文",
+      "role": "toc",
+      "part": "",
       "extraction": "ocr",
       "readable": "ocr_suspect",
       "char_count": 953,
@@ -5275,8 +5275,8 @@
     },
     {
       "page": 15,
-      "role": "body",
-      "part": "正文",
+      "role": "toc",
+      "part": "",
       "extraction": "ocr",
       "readable": "ocr_suspect",
       "char_count": 1047,
@@ -5286,8 +5286,8 @@
     },
     {
       "page": 16,
-      "role": "body",
-      "part": "正文",
+      "role": "toc",
+      "part": "",
       "extraction": "ocr",
       "readable": "ocr_suspect",
       "char_count": 961,
@@ -5297,8 +5297,8 @@
     },
     {
       "page": 17,
-      "role": "body",
-      "part": "正文",
+      "role": "toc",
+      "part": "",
       "extraction": "ocr",
       "readable": "ocr_suspect",
       "char_count": 928,
@@ -5308,8 +5308,8 @@
     },
     {
       "page": 18,
-      "role": "body",
-      "part": "正文",
+      "role": "toc",
+      "part": "",
       "extraction": "ocr",
       "readable": "ocr_suspect",
       "char_count": 693,
@@ -5870,7 +5870,6 @@
       "double_spread": false,
       "book_page": 3,
       "clause_nos": [
-        "6.2.7",
         "6.3.1",
         "6.3.2",
         "6.3.3",
@@ -5955,7 +5954,6 @@
       "double_spread": false,
       "book_page": 3,
       "clause_nos": [
-        "6.3.20",
         "7.1.1",
         "7.1.2",
         "7.1.3",

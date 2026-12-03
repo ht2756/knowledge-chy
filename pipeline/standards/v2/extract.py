@@ -50,11 +50,16 @@ APPX_CLAUSE_HEAD = re.compile(
     r"^\s*([A-Z])\s*[.．]\s*(\d{1,2}(?:\s*[.．]\s*\d{1,2}){1,2})(?=[\s　]|$|[^\d.．])")
 APPX_HEAD = re.compile(
     r"^\s*附\s*录\s*([A-Z])\s*(?:[（(]([^）)]{1,12})[）)])?\s*(.*)$")
+APPX_HEAD_NO_LETTER = re.compile(r"^\s*附\s*录\s*$")
 APPX_SECTION_HEAD = re.compile(r"^\s*([A-Z]\.\d{1,2})\s+(\S.{0,40})$")
 BRACKET_HEAD = re.compile(
     r"^\s*(\d{1,2}(?:\s*[.．]\s*\d{1,2}){1,3})\s*【([^】]{1,24})】\s*(.*)$")
 POLICY_CHAPTER_HEAD = re.compile(
     r"^\s*第\s*([一二三四五六七八九十百零〇]+|\d{1,3})\s*章\s*(.*)$")
+OLD_CHAPTER_HEAD = re.compile(
+    r"^\s*第\s*([一二三四五六七八九十百零〇]+|\d{1,3})\s*章\s*(.*)$")
+OLD_SECTION_HEAD = re.compile(
+    r"^\s*第\s*([一二三四五六七八九十百零〇]+|\d{1,3})\s*节\s*(.*)$")
 POLICY_CLAUSE_HEAD = re.compile(
     r"^\s*第\s*([一二三四五六七八九十百零〇]+|\d{1,3})\s*条\s*(.*)$")
 OLD_CLAUSE_HEAD = re.compile(
@@ -265,10 +270,12 @@ def parse_toc(profiles: dict[str, Any],
             for raw in _toc_logical_lines(region.clean_lines):
                 if not raw:
                     continue
-                has_leader = bool(re.search(r"[·.…•]{3,}", raw))
-                text = re.sub(r"[·.…•]{2,}", " ", raw)
+                has_leader = bool(TOC_LEADER_RUN.search(raw))
+                text = re.sub(TOC_LEADER_RUN, " ", raw)
                 text = re.sub(r"\s+", " ", text).strip()
                 if not text:
+                    continue
+                if _is_english_toc_line(text):
                     continue
                 book_page = None
                 m_page = re.search(r"\s+(\d{1,4})\s*$", text)
@@ -280,6 +287,11 @@ def parse_toc(profiles: dict[str, Any],
                     text = text[:m_page.start()].strip()
                 entry = _parse_toc_entry(text, page, book_page, has_leader)
                 if not entry:
+                    continue
+                if (not entry["title"] and entry["level"] != "appendix"):
+                    continue
+                if (entry["level"] != "appendix"
+                        and not re.search(r"[一-鿿]", entry["title"])):
                     continue
                 key = (entry["level"], entry["id"])
                 if key in seen:
@@ -327,43 +339,85 @@ def _toc_logical_lines(lines: Iterable[TextLine]) -> list[str]:
     return out
 
 
+TOC_LEADER_RUN = re.compile(r"(?:[·.…•⋯]\s*){3,}|[-—–_]{4,}")
+TOC_ENGLISH = re.compile(r"[A-Za-z]")
+
+
+def _latin_ratio(text: str) -> float:
+    latin = len(TOC_ENGLISH.findall(text))
+    cjk = len(re.findall(r"[一-鿿]", text))
+    return latin / (latin + cjk) if latin + cjk else 0.0
+
+
+def _is_english_toc_line(text: str) -> bool:
+    return _latin_ratio(text) > 0.6 and len(TOC_ENGLISH.findall(text)) >= 4
+
+
+def _clean_toc_title(text: str) -> str:
+    title = _collapse(text)
+    title = title.strip("“”\"'‘’ ,，;；:：")
+    title = re.sub(r"[\s.·…•⋯\-—–_]*(?:[pP]{1,3}|[eE]{1,3})\s*$", "", title)
+    title = re.sub(r"\s*(?:[.·…•⋯]|[-—–_]{3,}).*$", "", title)
+    return title.strip()
+
+
 def _parse_toc_entry(text: str, physical_page: int, book_page: int | None,
                      has_leader: bool) -> dict[str, Any] | None:
     m = APPX_HEAD.match(text)
-    if m and (has_leader or book_page is not None):
-        return {"level": "appendix", "id": m.group(1),
-                "title": _collapse(m.group(3)), "book_page": book_page,
-                "physical_page": physical_page}
+    if m:
+        title = _clean_toc_title(m.group(3))
+        if title or has_leader or book_page is not None:
+            return {"level": "appendix", "id": m.group(1),
+                    "title": title, "book_page": book_page,
+                    "physical_page": physical_page}
     m = SECTION_HEAD.match(text)
-    if m and (has_leader or book_page is not None):
-        sid, _ = _normalize_number_token(m.group(1))
-        return {"level": "section", "id": sid or m.group(1),
-                "title": _collapse(m.group(2)), "book_page": book_page,
-                "physical_page": physical_page}
+    if m:
+        title = _clean_toc_title(m.group(2))
+        if title and len(title) <= 40 and not PUNCT_END.search(title):
+            sid, _ = _normalize_number_token(m.group(1))
+            return {"level": "section", "id": sid or m.group(1),
+                    "title": title, "book_page": book_page,
+                    "physical_page": physical_page}
+    m = OLD_SECTION_HEAD.match(text)
+    if m:
+        title = _clean_toc_title(m.group(2))
+        if title and len(title) <= 40 and not PUNCT_END.search(title):
+            return {"level": "section", "id": f"第{m.group(1)}节",
+                    "title": title, "book_page": book_page,
+                    "physical_page": physical_page}
     m = APPX_SECTION_HEAD.match(text)
-    if m and (has_leader or book_page is not None):
-        return {"level": "section", "id": re.sub(r"\s+", "", m.group(1)),
-                "title": _collapse(m.group(2)), "book_page": book_page,
-                "physical_page": physical_page}
+    if m:
+        title = _clean_toc_title(m.group(2))
+        if title and len(title) <= 40:
+            return {"level": "section", "id": re.sub(r"\s+", "", m.group(1)),
+                    "title": title, "book_page": book_page,
+                    "physical_page": physical_page}
     m = POLICY_CHAPTER_HEAD.match(text)
-    if m and (has_leader or book_page is not None):
-        return {"level": "chapter", "id": f"第{m.group(1)}章",
-                "title": _collapse(m.group(2)), "book_page": book_page,
-                "physical_page": physical_page}
+    if m:
+        title = _clean_toc_title(m.group(2))
+        if title and len(title) <= 40 and not PUNCT_END.search(title):
+            return {"level": "chapter", "id": f"第{m.group(1)}章",
+                    "title": title, "book_page": book_page,
+                    "physical_page": physical_page}
     m = CHAPTER_HEAD.match(text)
-    if m and (has_leader or book_page is not None):
-        return {"level": "chapter", "id": m.group(1),
-                "title": _collapse(m.group(2)), "book_page": book_page,
-                "physical_page": physical_page}
+    if m:
+        title = _clean_toc_title(m.group(2))
+        if title and len(title) <= 40 and not PUNCT_END.search(title):
+            number = _normalize_chapter_token(m.group(1)) or m.group(1)
+            return {"level": "chapter", "id": number,
+                    "title": title, "book_page": book_page,
+                    "physical_page": physical_page}
     m = POLICY_ITEM_HEAD.match(text)
-    if m and (has_leader or book_page is not None):
-        return {"level": "chapter", "id": f"{m.group(1)}、",
-                "title": _collapse(m.group(2)), "book_page": book_page,
-                "physical_page": physical_page}
+    if m:
+        title = _clean_toc_title(m.group(2))
+        if title and len(title) <= 40 and not PUNCT_END.search(title):
+            return {"level": "chapter", "id": f"{m.group(1)}、",
+                    "title": title, "book_page": book_page,
+                    "physical_page": physical_page}
     m = POLICY_CLAUSE_HEAD.match(text)
     if m and (has_leader or book_page is not None):
         return {"level": "clause", "id": f"第{m.group(1)}条",
-                "title": _collapse(m.group(2)), "book_page": book_page,
+                "title": _clean_toc_title(m.group(2)), "book_page": book_page,
                 "physical_page": physical_page}
     return None
 
@@ -382,6 +436,60 @@ def _page_part(page: int, boundaries: dict[str, Any], doc_type: str) -> str:
     if start and page >= start:
         return schema.PART_EXPLANATION
     return schema.PART_BODY
+
+
+NUM_FRAGMENT = re.compile(r"^[\d\s.．oOlIsS$]+$")
+
+
+def _union_bbox(lines: list[TextLine]) -> tuple[float, float, float, float] | None:
+    boxes = [line.bbox for line in lines if line.bbox]
+    if not boxes:
+        return None
+    return (min(b[0] for b in boxes), min(b[1] for b in boxes),
+            max(b[2] for b in boxes), max(b[3] for b in boxes))
+
+
+def _join_number_fragments(lines: list[TextLine]) -> list[TextLine]:
+    """拼接被排版打散的条号碎片：``3.`` + ``3`` → ``3.3``，再接标题。
+
+    GB/T 50621 这类 PDF 会把 ``1.0.1`` 拆成 ``1 ．O`` + ``．1`` 两行；
+    GB/T 21431 会把 ``3.3`` 拆成 ``3.`` + ``3``。只在碎片本身含小数点时拼接，
+    避免把页脚页码等纯数字行误连。
+    """
+    out: list[TextLine] = []
+    index = 0
+    while index < len(lines):
+        line = lines[index]
+        text = line.text.strip()
+        if text and NUM_FRAGMENT.match(text) and any(c in text for c in ".．"):
+            parts = [text]
+            end = index + 1
+            while end < len(lines):
+                nxt = lines[end].text.strip()
+                if nxt and NUM_FRAGMENT.match(nxt):
+                    parts.append(nxt)
+                    end += 1
+                else:
+                    break
+            merged = re.sub(r"\s+", "", "".join(parts))
+            probe = re.sub(r"[oO]", "0", merged)
+            probe = re.sub(r"[lI]", "1", probe)
+            if (end < len(lines)
+                    and re.match(r"^\d{1,2}(?:[.．]\d{1,2}){1,2}$", probe)):
+                nxt = lines[end].text.strip()
+                if (nxt and not re.match(r"^[\d.．]", nxt)
+                        and len(nxt) <= 80 and not re.search(r"[。；;]$", nxt)):
+                    merged = f"{merged} {nxt}"
+                    end += 1
+            out.append(TextLine(text=merged, raw="\n".join(
+                part.text for part in lines[index:end]),
+                bbox=_union_bbox(lines[index:end]), bold=line.bold,
+                page=line.page))
+            index = end
+            continue
+        out.append(line)
+        index += 1
+    return out
 
 
 def _build_stream(profiles: dict[str, Any], boundaries: dict[str, Any],
@@ -408,7 +516,7 @@ def _build_stream(profiles: dict[str, Any], boundaries: dict[str, Any],
         if explanation and explanation_body and explanation <= page < explanation_body:
             continue
         part = _page_part(page, boundaries, doc_type)
-        for line in region.clean_lines:
+        for line in _join_number_fragments(region.clean_lines):
             line.page = page
             stream.append(StreamItem(line=line, page=page,
                                      page_part=part, side=region.side))
@@ -442,7 +550,8 @@ def _is_fake_clause_no(clause_no: str | None) -> bool:
 
 
 def _clause_head(text: str, doc_type: str, *,
-                 in_appendix: bool = False) -> tuple[str, str, bool, str] | None:
+                 in_appendix: bool = False,
+                 two_level: bool = False) -> tuple[str, str, bool, str] | None:
     """返回 (clause_no, rest, normalized, kind)。"""
     if doc_type in (schema.DOC_ENGINEERING, schema.DOC_PARTIAL):
         m = APPX_CLAUSE_HEAD.match(text)
@@ -474,6 +583,13 @@ def _clause_head(text: str, doc_type: str, *,
             rest = m.group(2).strip()
             if no and not _is_fake_clause_no(no) and not _is_reference_rest(rest):
                 return no, rest, changed, "old"
+        if two_level:
+            # GB/T 1.1 编写规范的老件只有两级条号（4.1、5.2），按条文单元处理
+            m = NUM2_HEAD.match(text)
+            if m:
+                no, changed = _normalize_number_token(m.group(1))
+                if no and not _is_fake_clause_no(no) and not _is_reference_rest(m.group(2)):
+                    return no, m.group(2).strip(), changed, "numeric"
     if doc_type == schema.DOC_POLICY:
         m = BRACKET_HEAD.match(text)
         if m:
@@ -512,7 +628,10 @@ def _accept_chapter(num: str, title: str, stream: list[StreamItem], index: int,
     if toc_entry:
         if _title_matches(toc_entry.get("title", ""), title):
             return True
-        # 标题对不上时，只允许“顺序正确且后面紧跟条文”的情况（OCR 标题缺失）
+        # 目录标题被 OCR 污染时，允许按顺序 + 后接条文兜底；
+        # 但正文长句（含《》，。等）不能当章标题，避免 DB11/T 637 式误抓。
+        if re.search(r"[《》，。；：、,;]", title) or len(title) > 20:
+            return False
         sequential = (current is None or
                       (num.isdigit() and current.isdigit()
                        and int(num) == int(current) + 1))
@@ -641,6 +760,8 @@ def _appendix_heading(text: str):
     title = _collapse(m.group(3))
     if not title:
         return m
+    if "附录" in title:
+        return None
     if len(title) > 30 or PUNCT_END.search(title):
         return None
     if re.match(r"^(?:的|中|所|规定|要求|进行|和|及|或|、|，|,|；|;)", title):
@@ -698,6 +819,49 @@ def _neighbor_table_title(stream: list[StreamItem], index: int) -> str:
 # ---------------------------------------------------------------------------
 # 四类解析器
 # ---------------------------------------------------------------------------
+def _join_split_title(lines: Iterable[str]) -> str:
+    """章标题被拆成“总/则”等多行时，拼回短标题。"""
+    parts: list[str] = []
+    for text in lines:
+        stripped = text.strip()
+        if not stripped:
+            continue
+        if len(stripped) > 6 or PUNCT_END.search(stripped):
+            break
+        if re.match(r"^(?:第|[一二三四五六七八九十]+[、.．]|\d)", stripped):
+            break
+        parts.append(stripped)
+        if len("".join(parts)) >= 8:
+            break
+    return "".join(parts)
+
+
+def _clause_like_three_level(text: str) -> bool:
+    m = NUM_HEAD.match(text)
+    if not m:
+        return False
+    number, _ = _normalize_number_token(m.group(1))
+    if not number:
+        return False
+    parts = number.split(".")
+    if len(parts) < 3 or len(parts[0]) > 2 or int(parts[0]) > 30:
+        return False
+    if any(len(part) > 2 or int(part) > 40 for part in parts[1:]):
+        return False
+    rest = text[m.end():].strip()
+    if not rest or _is_reference_rest(rest):
+        return False
+    return bool(re.search(r"[一-鿿]", rest))
+
+
+def _clause_like_two_level(text: str) -> bool:
+    m = NUM2_HEAD.match(text)
+    if not m:
+        return False
+    rest = m.group(2).strip()
+    return bool(re.search(r"[一-鿿]", rest)) and not _is_reference_rest(rest)
+
+
 def parse_engineering(profiles: dict[str, Any], boundaries: dict[str, Any],
                       toc: dict[str, Any]) -> ParsedDoc:
     parsed = ParsedDoc()
@@ -712,6 +876,13 @@ def parse_engineering(profiles: dict[str, Any], boundaries: dict[str, Any],
     page_part: str | None = None
     in_end_matter = False
     previous = ""
+
+    numeric3 = sum(1 for item in stream
+                   if _clause_like_three_level(item.line.text.strip()))
+    numeric2 = sum(1 for item in stream
+                   if not _clause_like_three_level(item.line.text.strip())
+                   and _clause_like_two_level(item.line.text.strip()))
+    use_two_level = numeric3 < 5 and numeric2 >= 3
 
     for index, item in enumerate(stream):
         text = item.line.text.strip()
@@ -739,7 +910,33 @@ def parse_engineering(profiles: dict[str, Any], boundaries: dict[str, Any],
         if in_end_matter:
             continue
 
+        if APPX_HEAD_NO_LETTER.match(text):
+            # 附录字母被排版吞掉时按出现顺序补 A/B/C…；字母只是定位符，
+            # 不伪造法定条号。标题取紧邻的短行。
+            letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+            used = {letter for _, letter in seen_appendices}
+            letter = next((item for item in letters if item not in used), None)
+            title = ""
+            for candidate in _next_nonempty(stream, index, 2):
+                if 2 <= len(candidate) <= 30 and not PUNCT_END.search(candidate):
+                    title = _collapse(candidate)
+                    break
+            if letter:
+                appx_part = _clause_part(item.page_part, letter)
+                if (appx_part, letter) not in seen_appendices:
+                    _flush(parsed, cur)
+                    cur = None
+                    cur_appendix = letter
+                    cur_chapter = cur_section = None
+                    seen_appendices.add((appx_part, letter))
+                    _add_chapter(parsed, "appendix", letter, title, appx_part,
+                                 item.page, toc_lookup)
+                    continue
+
         m_appx = _appendix_heading(text)
+        if m_appx and item.line.bbox and item.line.bbox[1] > 260:
+            # 正文中部的“附录X …”多半是交叉引用/表格行，不是附录起始页
+            m_appx = None
         if m_appx:
             appx_id = m_appx.group(1)
             appx_part = _clause_part(item.page_part, appx_id)
@@ -756,6 +953,34 @@ def parse_engineering(profiles: dict[str, Any], boundaries: dict[str, Any],
                          _collapse(m_appx.group(3)), appx_part,
                          item.page, toc_lookup, normative=normative)
             continue
+
+        m_oldch = OLD_CHAPTER_HEAD.match(text)
+        if m_oldch and cur_appendix is None:
+            num = f"第{m_oldch.group(1)}章"
+            title = _clean_heading_title(m_oldch.group(2))
+            if not title:
+                title = _join_split_title(_next_nonempty(stream, index, 3))
+            if title and len(title) <= 22 and not PUNCT_END.search(title):
+                _flush(parsed, cur)
+                cur = None
+                cur_chapter = num
+                cur_section = None
+                seen_chapters.add((item.page_part, num))
+                _add_chapter(parsed, "chapter", num, title, item.page_part,
+                             item.page, toc_lookup)
+                continue
+
+        m_olds = OLD_SECTION_HEAD.match(text)
+        if m_olds and cur_appendix is None:
+            sid = f"第{m_olds.group(1)}节"
+            title = _clean_heading_title(m_olds.group(2))
+            if title and len(title) <= 24 and not PUNCT_END.search(title):
+                _flush(parsed, cur)
+                cur = None
+                cur_section = sid
+                _add_chapter(parsed, "section", sid, title, item.page_part,
+                             item.page, toc_lookup)
+                continue
 
         # PDF 文本层常把章号单独成行，标题在下一行或被 OCR 打散。
         # 只在对得上目录、顺序正确、且后面紧跟条文、位置靠页首时认作章标题。
@@ -810,7 +1035,8 @@ def parse_engineering(profiles: dict[str, Any], boundaries: dict[str, Any],
             continue
 
         m_sec = SECTION_HEAD.match(text)
-        if m_sec and cur_appendix is None:
+        if (m_sec and cur_appendix is None
+                and not (use_two_level and NUM2_HEAD.match(text))):
             sid, _ = _normalize_number_token(m_sec.group(1))
             sid = sid or m_sec.group(1)
             sec_title = _clean_heading_title(m_sec.group(2))
@@ -844,7 +1070,8 @@ def parse_engineering(profiles: dict[str, Any], boundaries: dict[str, Any],
             continue
 
         head = _clause_head(text, schema.DOC_ENGINEERING,
-                            in_appendix=cur_appendix is not None)
+                            in_appendix=cur_appendix is not None,
+                            two_level=use_two_level)
         if head:
             clause_no, rest, changed, kind = head
             table_ref = bool(TABLE_REF_REST.match(rest)) and prev.rstrip().endswith("表")
@@ -886,6 +1113,7 @@ def parse_engineering(profiles: dict[str, Any], boundaries: dict[str, Any],
                                     "text": text})
 
     _flush(parsed, cur)
+    _synthesize_missing_parts(parsed, stream)
     return parsed
 
 
@@ -986,6 +1214,76 @@ def parse_policy(profiles: dict[str, Any], boundaries: dict[str, Any],
 
     _flush(parsed, cur)
     return parsed
+
+
+def _synthesize_missing_parts(parsed: ParsedDoc,
+                              stream: list[StreamItem]) -> None:
+    """文本层缺失数字/条号被排版打散时，按章节与语义段落生成 synthetic 块。
+
+    绝不伪造法定条号：块号用 ``S<章序>.<段序>``，``synthetic_id=true``，
+    并写入 ``text_layer_unreadable_numbering`` 警告，等待 OCR/人工补录。
+    """
+    by_part: dict[str, list[StreamItem]] = {}
+    for item in stream:
+        by_part.setdefault(item.page_part, []).append(item)
+    for part in (schema.PART_BODY, schema.PART_EXPLANATION):
+        items = by_part.get(part) or []
+        if any(d.part == part and any(line.text.strip() for line in d.lines)
+               for d in parsed.clauses):
+            continue
+        text_all = "\n".join(item.line.text for item in items)
+        if len(re.findall(r"[一-鿿]", text_all)) < 50:
+            continue
+        blocks: list[Draft] = []
+        chapter = ""
+        chapter_seq = 0
+        current: list[TextLine] = []
+        last: TextLine | None = None
+
+        def flush() -> None:
+            nonlocal current
+            lines = [line for line in current if line.text.strip()]
+            current = []
+            if not lines:
+                return
+            heading = lines[0].text.strip()[:60]
+            number = f"S{chapter_seq or 1}.{len(blocks) + 1}"
+            blocks.append(Draft(clause_no=number, part=part, heading=heading,
+                                lines=list(lines), chapter=chapter,
+                                synthetic_id=True,
+                                parent_id=chapter or part))
+
+        for item in items:
+            text = item.line.text.strip()
+            if not text:
+                continue
+            m_ch = OLD_CHAPTER_HEAD.match(text) or CHAPTER_HEAD.match(text)
+            if m_ch and len(text) <= 40 and _looks_like_heading_text(text):
+                flush()
+                chapter_seq += 1
+                chapter = text[:30]
+                continue
+            m_sec = OLD_SECTION_HEAD.match(text) or SECTION_HEAD.match(text)
+            if m_sec and len(text) <= 40:
+                flush()
+                continue
+            if current and last and last.bbox and item.line.bbox:
+                if item.line.bbox[1] - last.bbox[3] > 8:
+                    flush()
+            if not item.line.bbox:
+                item.line.bbox = None
+            current.append(item.line)
+            last = item.line
+        flush()
+        if not blocks:
+            continue
+        parsed.clauses.extend(blocks)
+        parsed.anomalies.append(schema.anomaly(
+            schema.ANOM_TEXT_LAYER_UNREADABLE, schema.SEVERITY_WARN,
+            f"{part}文本层未识别到可切分的法定条号（数字缺失或被排版打散），"
+            f"已按章节与段落生成 {len(blocks)} 个 synthetic 块",
+            part=part,
+            suggested_action="需要法定条号时须 OCR 或人工补录；synthetic 块不可作为条号引用"))
 
 
 def _accept_policy_item(title: str, stream: list[StreamItem], index: int,
@@ -1652,8 +1950,7 @@ def collect_tables(doc: fitz.Document, profiles: dict[str, Any],
         previous_same = next((t for t in reversed(tables)
                               if t["table_no"] == caption["table_no"]
                               and t["part"] == caption.get("part")
-                              and t["page_to"] in (page, page - 1)
-                              and t["column_count"] == current["column_count"]), None)
+                              and t["page_to"] in (page, page - 1)), None)
         if previous_same is not None:
             merge_into(previous_same, current)
             previous_same["caption_found"] = True
@@ -1704,7 +2001,42 @@ def collect_tables(doc: fitz.Document, profiles: dict[str, Any],
                 schema.ANOM_TABLE_CAPTION_MISSING, schema.SEVERITY_WARN,
                 f"第 {page} 页表格缺少表题", page=page,
                 suggested_action="补录表号/表题或确认是否属于续表"))
+    _dedupe_table_numbers(tables, parsed)
     return tables
+
+
+def _dedupe_table_numbers(tables: list[dict[str, Any]],
+                          parsed: ParsedDoc) -> None:
+    """非相邻页确实重号的表：加区分后缀并记 warn，不产生重复主键。
+
+    同时清掉“续表但无数据行”的空壳表，避免它们成为 error。
+    """
+    empty = [t for t in tables if t.get("continued_from") and not t.get("rows_json")]
+    for table in empty:
+        parsed.anomalies.append(schema.anomaly(
+            schema.ANOM_TABLE_INCOMPLETE, schema.SEVERITY_WARN,
+            f"表 {table.get('table_no') or '?'} 的续表未提取到数据行，已跳过空壳",
+            part=table.get("part"), page=table.get("page_from"),
+            suggested_action="核对原页续表是否由图片/线条构成"))
+    if empty:
+        tables[:] = [t for t in tables if t not in empty]
+    seen: dict[tuple[str, str], int] = {}
+    for table in tables:
+        table_no = table.get("table_no") or ""
+        if not table_no:
+            continue
+        key = (table.get("part") or "", table_no)
+        count = seen.get(key, 0) + 1
+        seen[key] = count
+        if count == 1:
+            continue
+        table["table_no"] = f"{table_no}〔{count}〕"
+        parsed.anomalies.append(schema.anomaly(
+            schema.ANOM_TABLE_DUPLICATE, schema.SEVERITY_WARN,
+            f"表号 {table_no} 在第 {table.get('page_from')} 页重复且非相邻续表，"
+            f"已加后缀「〔{count}〕」区分",
+            part=table.get("part"), page=table.get("page_from"),
+            suggested_action="人工确认是否为同一张表的不同片段"))
 
 
 # ---------------------------------------------------------------------------
@@ -1877,23 +2209,50 @@ def collect_referenced_standards(profiles: dict[str, Any],
 # ---------------------------------------------------------------------------
 # 文档类型与元数据
 # ---------------------------------------------------------------------------
+OLD_CLAUSE_HIT = re.compile(r"第\s*\d{1,2}(?:\s*[.．]\s*\d{1,2}){1,2}\s*条")
+CODE_HINT = re.compile(
+    r"(?:^|[^A-Za-z])(GB|JGJ|DB11|CECS|CJJ|JG)\s*/?\s*T?\s*\d", re.I)
+
+
+def _inventory_role(entry: dict[str, Any] | None,
+                    pdf_sha256: str | None) -> str | None:
+    if not entry:
+        return None
+    for item in entry.get("files") or []:
+        if pdf_sha256 and (item.get("file_sha256") or "").lower() == pdf_sha256.lower():
+            return item.get("role")
+    files = entry.get("files") or []
+    return files[0].get("role") if len(files) == 1 else None
+
+
 def detect_doc_type(edition_id: str, pdf_name: str,
-                    page_texts: list[str]) -> tuple[str, str, str]:
+                    page_texts: list[str], *, page_count: int | None = None,
+                    inventory_role: str | None = None
+                    ) -> tuple[str, str, str]:
     """返回 (doc_type, evidence, confidence)。"""
     head = "\n".join(page_texts[:3])
     short = f"{edition_id} {pdf_name}"
-    if "局部修订" in short or re.search(r"局部修订", head):
-        return schema.DOC_PARTIAL, "filename/cover contains 局部修订", "high"
+    # 局部修订必须有台账角色或“文件名 + 短件”双重证据；封面/前言出现
+    # “局部修订”字样不足以把整本标准误判成补丁。
+    partial = (inventory_role == "partial_revision"
+               or ("局部修订" in short and page_count is not None and page_count < 60))
+    if partial:
+        return schema.DOC_PARTIAL, "台账角色或短件局部修订文件", "high"
     body = "\n".join(page_texts)
     numeric = len(re.findall(r"(?m)^\s*\d{1,2}(?:\.\s*\d{1,2}){2}\s+\S", body))
+    old_style = len(OLD_CLAUSE_HIT.findall(body))
     policy = len(re.findall(r"第[一二三四五六七八九十百零〇]+条", body))
     chinese_chapter = len(re.findall(r"第[一二三四五六七八九十百零〇]+章", body))
     item_head = len(re.findall(r"(?m)^\s*[一二三四五六七八九十]+、\S", body))
+    code_hint = bool(CODE_HINT.search(short))
     if numeric >= 5:
         return schema.DOC_ENGINEERING, f"正文 3 级条号 {numeric} 处", "high"
-    if numeric >= 1 and re.search(
-            r"(GB|JGJ|JG|DB\d{2}|CECS|CJJ|CJ)\s*/?\s*T?\s*\d", short, re.I):
-        return schema.DOC_ENGINEERING, f"标准编号 + 3 级条号 {numeric} 处", "high"
+    if code_hint and (numeric >= 1 or old_style >= 3 or chinese_chapter >= 1):
+        return (schema.DOC_ENGINEERING,
+                f"标准编号 + 条号证据（三级 {numeric} / 旧式 {old_style} / "
+                f"章 {chinese_chapter}）", "high")
+    if code_hint:
+        return schema.DOC_ENGINEERING, "标准编号优先判定为工程标准", "normal"
     if policy > 0:
         return schema.DOC_POLICY, f"第X条 {policy} 处", "high"
     if chinese_chapter > 0:
@@ -2197,14 +2556,17 @@ def analyze_document(pdf: str | Path, edition_id: str, *,
     for page in range(1, profiles["page_count"] + 1):
         page_texts.append("\n".join(r.clean_text for r in profiles["regions"]
                                     if r.physical_page == page))
-    detected, evidence, confidence = detect_doc_type(edition_id, pdf_path.name, page_texts)
-    doc_type = doc_type or detected
-    boundaries = profiles["boundaries"]
-    toc = parse_toc(profiles, boundaries)
     inventory_entry = None
     if inventory is not None:
         inventory_entry = load_inventory_entry(
             inventory, edition_id, schema.file_sha256(pdf_path))
+    role = _inventory_role(inventory_entry, schema.file_sha256(pdf_path))
+    detected, evidence, confidence = detect_doc_type(
+        edition_id, pdf_path.name, page_texts,
+        page_count=profiles["page_count"], inventory_role=role)
+    doc_type = doc_type or detected
+    boundaries = profiles["boundaries"]
+    toc = parse_toc(profiles, boundaries)
     metadata = extract_metadata(pdf_path, edition_id, profiles, doc_type, boundaries,
                                 toc, inventory_entry=inventory_entry)
 
