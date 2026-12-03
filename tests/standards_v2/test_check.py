@@ -138,10 +138,11 @@ def edition(workdir):
             "ledger": ledger}
 
 
-def test_all_six_checks_pass(edition):
+def test_all_checks_pass(edition):
     result = check_edition(edition["dir"])
     assert {n: c["status"] for n, c in result["checks"].items()} == {
-        1: "pass", 2: "pass", 3: "pass", 4: "pass", 5: "pass", 6: "pass"}
+        1: "pass", 2: "pass", 3: "pass", 4: "pass", 5: "pass", 6: "pass",
+        7: "pass"}
     assert result["items"] == []
 
 

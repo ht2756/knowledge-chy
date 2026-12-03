@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""阶段 E：6 项自动机检。
+"""阶段 E：自动机检。
 
 用法::
 
@@ -14,6 +14,7 @@
 4. 正文吞条模式扫描（含 1. o. 2）
 5. 表格完整性
 6. 正文 / 条文说明分界
+7. 文本层 OCR 污染扫描（数字/比较符前的 诊/娑/多/士/飞/;;/?:/~）
 
 结果合并回该 edition 的 ``anomaly_queue.json``，汇总写到
 ``<root>/_check/<slug>.md``；存在 error 时退出码 1。
@@ -38,6 +39,7 @@ CHECK_NAMES = {
     4: "正文吞条模式扫描",
     5: "表格完整性",
     6: "正文 / 条文说明分界",
+    7: "文本层 OCR 污染扫描",
 }
 
 POLLUTED_SWALLOW = re.compile(
@@ -45,6 +47,9 @@ POLLUTED_SWALLOW = re.compile(
 BARE_CLAUSE_LINE = re.compile(
     r"^\s*(\d{1,3}(?:\s*[.．]\s*\d{1,3}){2})(?=[\s　]|$)")
 POLICY_CLAUSE_LINE = re.compile(r"^\s*(第\s*(?:[一二三四五六七八九十百零〇]+|\d{1,3})\s*条)")
+# PDF 自带脏 OCR 文本层：数字/比较符前残留 诊/娑/多/士/飞 或 ;; ?: ~ 等符号
+DIRTY_TEXT_LAYER = re.compile(
+    r"(?:[诊娑多士飞]|;;|::|\?:|:;|\?\?|~)\s*(?=\d|[<>=≤≥])")
 
 
 # ---------------------------------------------------------------------------
@@ -547,6 +552,52 @@ def check_part_boundary(elements: dict[str, Any],
 
 
 # ---------------------------------------------------------------------------
+# 7) 文本层 OCR 污染
+# ---------------------------------------------------------------------------
+def _dirty_hits(text: str | None) -> list[str]:
+    return [match.group(0).strip() for match in DIRTY_TEXT_LAYER.finditer(text or "")]
+
+
+def _dirty_item(detail: str, *, part: str = "", clause_no: str = "",
+                page: int | None = None) -> dict[str, Any]:
+    item = _item(schema.ANOM_DIRTY_TEXT_LAYER, schema.SEVERITY_WARN, detail,
+                 part=part, clause_no=clause_no, page=page,
+                 suggested_action="对照原页图像核验；该条/该表已标记 needs_review")
+    item["needs_review"] = True
+    return item
+
+
+def check_dirty_text_layer(elements: dict[str, Any]) -> list[dict[str, Any]]:
+    """扫描文本层自带的 OCR 污染（如 GB 55021 附表里的 士2/多17/诊2.5）。"""
+    items: list[dict[str, Any]] = []
+    for clause in elements.get("clauses") or []:
+        hits = _dirty_hits(clause.get("clean_text"))
+        if not hits:
+            continue
+        shown = "、".join(hits[:5])
+        suffix = f" 等 {len(hits)} 处" if len(hits) > 5 else ""
+        items.append(_dirty_item(
+            f"{clause.get('clause_no')} 文本层存在 OCR 污染字符：{shown}{suffix}",
+            part=clause.get("part") or "", clause_no=clause.get("clause_no") or "",
+            page=clause.get("page_from")))
+    for table in elements.get("tables") or []:
+        cells = [cell for row in (table.get("headers") or [])
+                 + (table.get("rows_json") or []) for cell in row]
+        cells += list(table.get("footnotes") or [])
+        cells.append(table.get("title") or "")
+        hits = [hit for cell in cells for hit in _dirty_hits(cell)]
+        if not hits:
+            continue
+        shown = "、".join(hits[:5])
+        suffix = f" 等 {len(hits)} 处" if len(hits) > 5 else ""
+        table_no = table.get("table_no") or f"第{table.get('page_from')}页表"
+        items.append(_dirty_item(
+            f"表 {table_no} 文本层存在 OCR 污染字符：{shown}{suffix}",
+            part=table.get("part") or "", page=table.get("page_from")))
+    return items
+
+
+# ---------------------------------------------------------------------------
 # 汇总
 # ---------------------------------------------------------------------------
 def check_edition(directory: Path) -> dict[str, Any]:
@@ -585,6 +636,7 @@ def check_edition(directory: Path) -> dict[str, Any]:
         4: check_swallowed(elements),
         5: check_tables(elements),
         6: check_part_boundary(elements, ledger),
+        7: check_dirty_text_layer(elements),
     }
     doc_type = (elements.get("metadata") or {}).get("doc_type")
     if doc_type in (schema.DOC_ENGINEERING, schema.DOC_POLICY,
@@ -640,7 +692,7 @@ def render_report(directory: Path, result: dict[str, Any],
         f"- 表格：{len((result.get('elements') or {}).get('tables') or [])}",
         f"- error：{errors}；warn：{warnings}",
         "",
-        "## 6 项机检",
+        "## 自动机检",
         "",
         "| # | 检查项 | 状态 | error | warn |",
         "|---|---|---|---|---|",

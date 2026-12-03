@@ -435,6 +435,11 @@ def _is_reference_rest(rest: str) -> bool:
     return bool(rest and REFERENCE_REST.match(rest.strip()))
 
 
+def _is_fake_clause_no(clause_no: str | None) -> bool:
+    """章号从 0 开头（如 0.25.8 / 0.20.6）是表格钢筋标注等被误认成条文。"""
+    return bool(clause_no) and str(clause_no).split(".", 1)[0] == "0"
+
+
 def _clause_head(text: str, doc_type: str, *,
                  in_appendix: bool = False) -> tuple[str, str, bool, str] | None:
     """返回 (clause_no, rest, normalized, kind)。"""
@@ -452,12 +457,12 @@ def _clause_head(text: str, doc_type: str, *,
         m = BRACKET_HEAD.match(text)
         if m:
             no, changed = _normalize_number_token(m.group(1))
-            if no:
+            if no and not _is_fake_clause_no(no):
                 return no, f"【{m.group(2)}】{m.group(3).strip()}", changed, "bracket"
         m = NUM_HEAD.match(text)
         if m:
             no, changed = _normalize_number_token(m.group(1))
-            if no:
+            if no and not _is_fake_clause_no(no):
                 rest = text[m.end():].strip()
                 if not _is_reference_rest(rest):
                     rest = re.sub(r"^[条節节]\s*", "", rest)
@@ -466,13 +471,13 @@ def _clause_head(text: str, doc_type: str, *,
         if m:
             no, changed = _normalize_number_token(m.group(1).replace(" ", ""))
             rest = m.group(2).strip()
-            if no and not _is_reference_rest(rest):
+            if no and not _is_fake_clause_no(no) and not _is_reference_rest(rest):
                 return no, rest, changed, "old"
     if doc_type == schema.DOC_POLICY:
         m = BRACKET_HEAD.match(text)
         if m:
             no, changed = _normalize_number_token(m.group(1))
-            if no:
+            if no and not _is_fake_clause_no(no):
                 return no, f"【{m.group(2)}】{m.group(3).strip()}", changed, "bracket"
         m = POLICY_CLAUSE_HEAD.match(text)
         if m:
@@ -480,7 +485,7 @@ def _clause_head(text: str, doc_type: str, *,
         m = NUM2_HEAD.match(text)
         if m:
             no, changed = _normalize_number_token(m.group(1))
-            if no:
+            if no and not _is_fake_clause_no(no):
                 return no, m.group(2).strip(), changed, "numeric"
     return None
 
@@ -629,6 +634,9 @@ def _normalize_table_caption(text: str) -> tuple[str, str, bool] | None:
                 r"为|应|宜|可|不|和|及|或|与|、|，|,|；|;|表)", title):
         return None
     if title and not re.search(r"[\w一-鿿]", title):
+        return None
+    # 表题是短名词短语；带句读或过长多为正文里的“按表X…”引用
+    if len(title) > 40 or re.search(r"[。；;！？!?]", title):
         return None
     table_no = _normalize_table_no(m.group(2))
     suffix = re.fullmatch(r"[一—–-]\s*(\d+)", title)
@@ -1177,8 +1185,42 @@ def _mandatory(draft: Draft, code: str | None, doc_type: str) -> bool | None:
     return None
 
 
+def _table_box_index(tables: list[dict[str, Any]]) -> dict[int, list[list[float]]]:
+    """按物理页汇总已归属 tables[] 的表格 bbox，用于从条文中剔除表内散字。"""
+    index: dict[int, list[list[float]]] = {}
+    for table in tables:
+        page_boxes = table.get("page_bboxes") or {}
+        if not page_boxes and table.get("bbox"):
+            page_boxes = {table.get("page_from"): table["bbox"]}
+        for page, box in page_boxes.items():
+            try:
+                page_no = int(page)
+            except (TypeError, ValueError):
+                continue
+            if box:
+                index.setdefault(page_no, []).append(list(box))
+    return index
+
+
+def _line_in_table(line: TextLine,
+                   table_boxes: dict[int, list[list[float]]]) -> bool:
+    if not line.bbox or not line.page:
+        return False
+    boxes = table_boxes.get(line.page)
+    if not boxes:
+        return False
+    center_x = (line.bbox[0] + line.bbox[2]) / 2
+    center_y = (line.bbox[1] + line.bbox[3]) / 2
+    for x0, y0, x1, y1 in boxes:
+        if x0 - 2 <= center_x <= x1 + 2 and y0 - 2 <= center_y <= y1 + 2:
+            return True
+    return False
+
+
 def finalize_clauses(parsed: ParsedDoc, profiles: dict[str, Any],
-                     metadata: dict[str, Any], doc_type: str) -> list[dict[str, Any]]:
+                     metadata: dict[str, Any], doc_type: str,
+                     *, table_boxes: dict[int, list[list[float]]] | None = None,
+                     ) -> list[dict[str, Any]]:
     page_regions = _page_regions(profiles)
     book_pages: dict[int, int | None] = {}
     for page, regions in page_regions.items():
@@ -1200,7 +1242,11 @@ def finalize_clauses(parsed: ParsedDoc, profiles: dict[str, Any],
         readable_bad = any(
             _combine_readable(page_regions.get(page, [])) != schema.READABLE
             for page in pages)
-        clean_text = "\n".join(line.text for line in draft.lines)
+        clean_lines = [line for line in draft.lines
+                       if not (table_boxes and _line_in_table(line, table_boxes))]
+        if not clean_lines:
+            clean_lines = draft.lines[:1]
+        clean_text = "\n".join(line.text for line in clean_lines)
         raw_text = "\n".join((line.raw or line.text) for line in draft.lines)
         clause = {
             "clause_no": draft.clause_no,
@@ -1277,6 +1323,60 @@ def _pad(row: list[str], width: int) -> list[str]:
     return list(row) + [""] * (width - len(row))
 
 
+def _compress_empty_columns(headers: list[list[str]],
+                            rows: list[list[str]]) -> tuple[list[list[str]], list[list[str]]]:
+    """删除整列为空的“幽灵列”，并保持表头与数据行同步裁列。
+
+    表头为空且数据极其稀疏（<= 1 格或 5% 行）的列视为合并单元格产生的
+    幽灵列；若该列仍有孤立数值，先把它并到同行最近的空单元格，避免丢数据。
+    """
+    width = max([len(row) for row in headers + rows] or [0])
+    if width <= 1:
+        return headers, rows
+    header_filled = [
+        any(column < len(row) and (row[column] or "").strip() for row in headers)
+        for column in range(width)
+    ]
+    filled = [
+        sum(1 for row in rows if column < len(row) and (row[column] or "").strip())
+        for column in range(width)
+    ]
+    sparse_limit = max(1, len(rows) // 20)
+    candidates = {column for column in range(width)
+                  if not header_filled[column] and filled[column] <= sparse_limit}
+    keep = [column for column in range(width) if column not in candidates]
+    if not keep:
+        return headers, rows
+    for column in sorted(candidates):
+        populated = [(index, row[column]) for index, row in enumerate(rows)
+                     if column < len(row) and (row[column] or "").strip()]
+        if not populated:
+            continue
+        if len(populated) > 1:
+            keep.append(column)
+            continue
+        index, value = populated[0]
+        targets = [target for target in keep
+                   if (rows[index][target] if target < len(rows[index]) else "") == ""]
+        if not targets:
+            keep.append(column)
+            continue
+        target = min(targets, key=lambda item: (0 if item > column else 1,
+                                                abs(item - column)))
+        row = rows[index]
+        if target >= len(row):
+            row.extend([""] * (target - len(row) + 1))
+        row[target] = value
+    if len(keep) == width:
+        return headers, rows
+    keep.sort()
+
+    def cut(row: list[str]) -> list[str]:
+        return [row[column] if column < len(row) else "" for column in keep]
+
+    return [cut(row) for row in headers], [cut(row) for row in rows]
+
+
 def table_markdown(headers: list[list[str]], rows: list[list[str]]) -> str:
     if not headers and not rows:
         return ""
@@ -1309,6 +1409,29 @@ def _extract_units(texts: Iterable[str]) -> list[str]:
     return units
 
 
+_HEADING_STOP_PREFIX = re.compile(
+    r"^(?:应|宜|可|不|对|当|在|根据|经|若|如|由|为|其|本|该|按|以|使|所|表中)")
+
+
+def _looks_like_heading_text(title: str) -> bool:
+    title = _collapse(title or "")
+    return bool(title) and len(title) <= 30 and not PUNCT_END.search(title) \
+        and not _HEADING_STOP_PREFIX.match(title)
+
+
+def _breaks_table_block(text: str) -> bool:
+    """表注之后遇到新表题/条文/章节目录，说明表格块已结束。"""
+    if _clause_head(text, schema.DOC_ENGINEERING) or _normalize_table_caption(text):
+        return True
+    for pattern in (CHAPTER_HEAD, SECTION_HEAD, APPX_SECTION_HEAD):
+        match = pattern.match(text)
+        if match and _looks_like_heading_text(match.groups()[-1]):
+            return True
+    if _appendix_heading(text):
+        return True
+    return False
+
+
 def _line_after_table(lines: list[TextLine], table_bbox: list[float] | None,
                       caption_text: str = "") -> tuple[list[str], bool]:
     notes: list[str] = []
@@ -1330,15 +1453,16 @@ def _line_after_table(lines: list[TextLine], table_bbox: list[float] | None,
             started = True
             notes.append(text)
             continue
-        if started:
-            if re.match(r"^\d{1,2}\s*[.、]", text) and len(text) < 200:
-                notes.append(text)
-                continue
-            if len(text) < 120 and not _clause_head(text, schema.DOC_ENGINEERING):
-                notes.append(text)
-                continue
+        if _breaks_table_block(text):
             break
-        if _clause_head(text, schema.DOC_ENGINEERING) or _normalize_table_caption(text):
+        if started:
+            # 注序号只认 “1.” “2、”，不能把 “3.5.7” 这类条号当表注吞掉
+            if re.match(r"^\d{1,2}\s*[.、](?!\d)", text) and len(text) < 200:
+                notes.append(text)
+                continue
+            if len(text) < 120:
+                notes.append(text)
+                continue
             break
     return notes, marker
 
@@ -1375,6 +1499,7 @@ def collect_tables(doc: fitz.Document, profiles: dict[str, Any],
         header_count = _header_row_count(rows)
         headers = rows[:header_count]
         data = rows[header_count:]
+        headers, data = _compress_empty_columns(headers, data)
         bbox = [round(float(v), 1) for v in table.bbox]
         footnotes, marker = _line_after_table(page_lines.get(caption["page"], []),
                                               bbox, caption.get("caption_text", ""))
@@ -1396,6 +1521,7 @@ def collect_tables(doc: fitz.Document, profiles: dict[str, Any],
                                     + [cell for row in headers for cell in row]),
             "footnotes": footnotes,
             "bbox": bbox,
+            "page_bboxes": {caption["page"]: bbox},
             "caption_found": True,
             "continued_from": [],
             "column_count": width,
@@ -1414,6 +1540,8 @@ def collect_tables(doc: fitz.Document, profiles: dict[str, Any],
             data = data[1:]
         previous["rows_json"].extend(data)
         previous["page_to"] = max(previous["page_to"], current["page_to"])
+        if current.get("bbox"):
+            previous.setdefault("page_bboxes", {})[current["page_from"]] = current["bbox"]
         previous.setdefault("continued_from", [])
         if current["page_from"] != previous["page_from"]:
             previous["continued_from"].append(current["page_from"])
@@ -1424,7 +1552,12 @@ def collect_tables(doc: fitz.Document, profiles: dict[str, Any],
         for unit in current.get("units", []):
             if unit not in previous["units"]:
                 previous["units"].append(unit)
-        previous["markdown"] = table_markdown(previous["headers"], previous["rows_json"])
+        headers, rows = _compress_empty_columns(previous["headers"],
+                                                previous["rows_json"])
+        previous["headers"] = headers
+        previous["rows_json"] = rows
+        previous["column_count"] = max([len(row) for row in headers + rows] or [0])
+        previous["markdown"] = table_markdown(headers, rows)
 
     for caption in captions:
         page = caption["page"]
@@ -1492,6 +1625,7 @@ def collect_tables(doc: fitz.Document, profiles: dict[str, Any],
             header_count = _header_row_count(rows)
             headers = rows[:header_count]
             data = rows[header_count:]
+            headers, data = _compress_empty_columns(headers, data)
             width = max([len(row) for row in headers + data] or [0])
             previous = next((t for t in reversed(tables)
                              if t["page_to"] in (page, page - 1)
@@ -1510,6 +1644,7 @@ def collect_tables(doc: fitz.Document, profiles: dict[str, Any],
                 "headers": headers, "rows_json": data,
                 "markdown": table_markdown(headers, data), "units": [],
                 "footnotes": [], "bbox": [round(float(v), 1) for v in table.bbox],
+                "page_bboxes": {page: [round(float(v), 1) for v in table.bbox]},
                 "caption_found": False, "continued_from": [],
                 "column_count": width, "has_note_marker": False,
             }
@@ -1721,9 +1856,36 @@ def detect_doc_type(edition_id: str, pdf_name: str,
     return schema.DOC_ENGINEERING, "无明确路由证据，默认按工程标准解析", "low"
 
 
+def load_inventory_entry(path: str | Path, edition_id: str,
+                         pdf_sha256: str | None = None) -> dict[str, Any] | None:
+    """从台账 JSON 回填版次元数据；按 edition_id / PDF SHA / 编号+年份匹配。"""
+    inventory_path = Path(path)
+    if not inventory_path.exists():
+        raise ValueError(f"inventory not found: {inventory_path}")
+    payload = schema.read_json(inventory_path)
+    editions = payload.get("editions") if isinstance(payload, dict) else payload
+    if not isinstance(editions, list):
+        raise ValueError(f"inventory has no editions list: {inventory_path}")
+    wanted = _code_key(edition_id)
+    for entry in editions:
+        if not isinstance(entry, dict):
+            continue
+        if _code_key(str(entry.get("edition_id") or "")) == wanted:
+            return entry
+    if pdf_sha256:
+        for entry in editions:
+            if not isinstance(entry, dict):
+                continue
+            for item in entry.get("files") or []:
+                if (item.get("file_sha256") or "").lower() == pdf_sha256.lower():
+                    return entry
+    return None
+
+
 def extract_metadata(pdf: Path, edition_id: str, profiles: dict[str, Any],
                      doc_type: str, boundaries: dict[str, Any],
-                     toc: dict[str, Any]) -> dict[str, Any]:
+                     toc: dict[str, Any],
+                     inventory_entry: dict[str, Any] | None = None) -> dict[str, Any]:
     head = "\n".join(r.clean_text for r in profiles["regions"][:6])
     raw_head = "\n".join(r.raw_text for r in profiles["regions"][:6])
     doc_no_match = (DOC_NO_RE.search(edition_id) or DOC_NO_RE.search(head)
@@ -1759,6 +1921,11 @@ def extract_metadata(pdf: Path, edition_id: str, profiles: dict[str, Any],
             name = stem.split("_", 1)[1]
         else:
             name = edition_id
+    status = "unknown"
+    if inventory_entry:
+        # 台账是版次名称/状态的权威来源，优先于封面启发式
+        name = str(inventory_entry.get("name_zh") or name)
+        status = str(inventory_entry.get("status") or status)
     version = None
     if doc_type in (schema.DOC_POLICY, schema.DOC_UNNUMBERED):
         m_year = re.search(r"〔(\d{4})〕", (code or "") + " " + edition_id)
@@ -1797,7 +1964,7 @@ def extract_metadata(pdf: Path, edition_id: str, profiles: dict[str, Any],
         "standard_code": code,
         "name_zh": name,
         "version": version,
-        "status": "unknown",
+        "status": status,
         "source_pdf": source,
         "source_pdf_sha256": schema.file_sha256(pdf),
         "page_count": profiles["page_count"],
@@ -1971,7 +2138,8 @@ def _sha256_text(text: str) -> str:
 def analyze_document(pdf: str | Path, edition_id: str, *,
                      doc_type: str | None = None,
                      enable_ocr: bool = True,
-                     ocr_fn=None) -> dict[str, Any]:
+                     ocr_fn=None,
+                     inventory: str | Path | None = None) -> dict[str, Any]:
     pdf_path = Path(pdf).resolve()
     profiles = profile_pdf(pdf_path, enable_ocr=enable_ocr, ocr_fn=ocr_fn)
     page_texts = []
@@ -1982,7 +2150,12 @@ def analyze_document(pdf: str | Path, edition_id: str, *,
     doc_type = doc_type or detected
     boundaries = profiles["boundaries"]
     toc = parse_toc(profiles, boundaries)
-    metadata = extract_metadata(pdf_path, edition_id, profiles, doc_type, boundaries, toc)
+    inventory_entry = None
+    if inventory is not None:
+        inventory_entry = load_inventory_entry(
+            inventory, edition_id, schema.file_sha256(pdf_path))
+    metadata = extract_metadata(pdf_path, edition_id, profiles, doc_type, boundaries,
+                                toc, inventory_entry=inventory_entry)
 
     if doc_type == schema.DOC_ENGINEERING:
         parsed = parse_engineering(profiles, boundaries, toc)
@@ -2002,12 +2175,13 @@ def analyze_document(pdf: str | Path, edition_id: str, *,
             f"文档类型路由证据不足，按 {doc_type} 解析：{evidence}",
             suggested_action="用 --doc-type 显式指定后重跑"))
 
-    clauses = finalize_clauses(parsed, profiles, metadata, doc_type)
     doc = fitz.open(str(pdf_path))
     try:
         tables = collect_tables(doc, profiles, parsed)
     finally:
         doc.close()
+    clauses = finalize_clauses(parsed, profiles, metadata, doc_type,
+                               table_boxes=_table_box_index(tables))
     attach_table_refs(clauses, tables)
     referenced = collect_referenced_standards(profiles, clauses,
                                               metadata.get("standard_code"))
@@ -2059,9 +2233,12 @@ def write_outputs(result: dict[str, Any], out_root: str | Path) -> Path:
 def extract_document(pdf: str | Path, edition_id: str, *,
                      out_root: str | Path | None = None,
                      doc_type: str | None = None, force: bool = False,
-                     enable_ocr: bool = True, ocr_fn=None) -> tuple[dict[str, Any], Path | None]:
+                     enable_ocr: bool = True, ocr_fn=None,
+                     inventory: str | Path | None = None,
+                     ) -> tuple[dict[str, Any], Path | None]:
     result = analyze_document(pdf, edition_id, doc_type=doc_type,
-                              enable_ocr=enable_ocr, ocr_fn=ocr_fn)
+                              enable_ocr=enable_ocr, ocr_fn=ocr_fn,
+                              inventory=inventory)
     out_dir = None
     if out_root is not None:
         target = Path(out_root).resolve() / result["slug"]
@@ -2078,6 +2255,9 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--edition-id", required=True)
     ap.add_argument("--out-root", default=str(PROJECT / schema.DEFAULT_OUT_ROOT))
     ap.add_argument("--doc-type", choices=schema.DOC_TYPES)
+    ap.add_argument("--inventory",
+                    help="台账 JSON（如 data/standards_work/inventory/standards_inventory.json），"
+                         "用于回填 name_zh 与 status")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--no-ocr", action="store_true", help="禁用 OCR（仅用于文本层 PDF 调试）")
     args = ap.parse_args(argv)
@@ -2085,7 +2265,7 @@ def main(argv: list[str] | None = None) -> int:
         result, out_dir = extract_document(
             args.pdf, args.edition_id, out_root=args.out_root,
             doc_type=args.doc_type, force=args.force,
-            enable_ocr=not args.no_ocr)
+            enable_ocr=not args.no_ocr, inventory=args.inventory)
     except FileExistsError as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2

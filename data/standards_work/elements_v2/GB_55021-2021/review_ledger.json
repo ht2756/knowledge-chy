@@ -886,7 +886,7 @@
     {
       "clause_no": "4.1.1",
       "part": "正文",
-      "text_sha256": "6bb71a599b3387a942ff674d736b17cd98de3f2d1687a04a6afeccc403abb086",
+      "text_sha256": "e7983338819cb035a68ec046391654cd018cff6a8c7336cb263f1af656b178cb",
       "page_from": 16,
       "page_to": 17,
       "verified": false,
@@ -1887,7 +1887,7 @@
     {
       "clause_no": "A.0.2",
       "part": "附录",
-      "text_sha256": "2c626d3a2ceda3876e61009437fbc0400c94ea55a9f3c76ec70906290437d588",
+      "text_sha256": "0e36d84c1815909ee7d09f0754e00a8729edc0ec762575b87a0fb607d5d55831",
       "page_from": 38,
       "page_to": 39,
       "verified": false,
@@ -1898,7 +1898,7 @@
     {
       "clause_no": "A.0.3",
       "part": "附录",
-      "text_sha256": "05fb275851707e35a34a4fb410d9806f5ac12c82c3664ca4264e5b8b25580df3",
+      "text_sha256": "f90bb43f8bbafcbffb5c40e4904ff186e0b8d21930b0f9900086b3e0c1bebfb4",
       "page_from": 39,
       "page_to": 39,
       "verified": false,
@@ -1909,7 +1909,7 @@
     {
       "clause_no": "B.0.2",
       "part": "附录",
-      "text_sha256": "599dfb8b724fe1f09bbcf0fc4a9337539a83c53f57c522b9280a0e3178a7a3fe",
+      "text_sha256": "f7633c8bfbb651d1ec0a03971aca57fde10885fc399a9691f2edae07975d68a5",
       "page_from": 40,
       "page_to": 42,
       "verified": false,
@@ -1920,7 +1920,7 @@
     {
       "clause_no": "B.0.3",
       "part": "附录",
-      "text_sha256": "b7e6501e1c3f098b0ecd192629f42a693fc11e34188656c63597301a02944a05",
+      "text_sha256": "aece14b718b4caffe65925e7c3789a6729b46095336b24159efcc016526b0779",
       "page_from": 43,
       "page_to": 44,
       "verified": false,
@@ -1942,7 +1942,7 @@
     {
       "clause_no": "B.0.5",
       "part": "附录",
-      "text_sha256": "3b7bca2102f9b3b791dd5bd51b3064e81402d6592330e87b80b7a6ff83bc8a27",
+      "text_sha256": "3ede5bda4f86a80b8048c2caf00a9709d08832408a4fa80a33dc29e2594211a8",
       "page_from": 44,
       "page_to": 45,
       "verified": false,
@@ -1953,7 +1953,7 @@
     {
       "clause_no": "B.0.6",
       "part": "附录",
-      "text_sha256": "308c9cbd943fd6e8734c9efb2dce68c3edd865fe541dc3f14309f056c8b6344d",
+      "text_sha256": "89160af256ba9e4519003b4fdb4b70c5564d7ec5a0f265ab7a2f81dabede436c",
       "page_from": 45,
       "page_to": 46,
       "verified": false,
@@ -3151,5 +3151,5 @@
     }
   ],
   "verified_count": 0,
-  "ledger_sha256": "9b05cdbcc4c66dfa0671446af7a5878217e60bf44f479d291497c494107c6f43"
+  "ledger_sha256": "ce12d4bbe0db081e622535b2fc5e35573739420d41cc0135f54b9461f28aa007"
 }

@@ -7972,8 +7972,6 @@
       "double_spread": false,
       "book_page": 168,
       "clause_nos": [
-        "0.20.6",
-        "0.25.8",
         "G.2.3"
       ]
     },
@@ -7987,7 +7985,7 @@
       "double_spread": false,
       "book_page": 169,
       "clause_nos": [
-        "0.20.6",
+        "G.2.3",
         "G.2.4"
       ]
     },
