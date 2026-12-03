@@ -211,12 +211,39 @@ def import_reviewed_ledger(conn, *, raw: bytes, expected_sha256: str, pdf_root: 
         if (stored['revoked_at'] is not None or stored['edition_version'] != edition['version']
                 or stored['review_kind'] != review_kind):
             raise ValueError('review ledger revoked or bound to a different edition version/kind')
+        has_verification_tier = bool(
+            conn.execute(
+                sql(
+                    """
+                    SELECT EXISTS (
+                        SELECT 1
+                        FROM information_schema.columns
+                        WHERE table_schema = current_schema()
+                          AND table_name = 'clauses'
+                          AND column_name = 'verification_tier'
+                    )
+                    """
+                )
+            ).scalar_one()
+        )
+        update_sql = (
+            """
+            UPDATE clauses SET review_ledger_sha256 = :digest,
+                review_text_sha256 = :text_digest,
+                transcription_verified = true,
+                verification_tier = 'verified_citable'
+            WHERE clause_id = :clause_id
+            """
+            if has_verification_tier
+            else """
+            UPDATE clauses SET review_ledger_sha256 = :digest,
+                review_text_sha256 = :text_digest,
+                transcription_verified = true
+            WHERE clause_id = :clause_id
+            """
+        )
         for binding in bindings:
-            conn.execute(sql("""
-                UPDATE clauses SET review_ledger_sha256 = :digest,
-                    review_text_sha256 = :text_digest, transcription_verified = true
-                WHERE clause_id = :clause_id
-            """), binding)
+            conn.execute(sql(update_sql), binding)
         for page in ledger.pages:
             if page.state == 'readable' and page.review is not None:
                 conn.execute(sql("""
