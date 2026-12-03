@@ -5,7 +5,8 @@ import json
 import fitz
 
 from pipeline.standards.v2 import schema
-from pipeline.standards.v2.check import check_dirty_text_layer
+from pipeline.standards.v2.check import (DIRTY_TEXT_LAYER, _dirty_hits,
+                                         check_dirty_text_layer)
 from pipeline.standards.v2.extract import (_clause_head, _compress_empty_columns,
                                            _line_after_table, _line_in_table,
                                            _table_box_index, analyze_document,
@@ -35,6 +36,44 @@ def test_line_after_table_stops_at_following_clause_and_section():
             [_line("注：1 表中数值为设计值。", 310), _line(follow, 330)],
             [0, 100, 520, 300])
         assert notes == ["注：1 表中数值为设计值。"], follow
+
+
+def test_line_after_table_stops_after_single_unnumbered_note():
+    notes, _ = _line_after_table(
+        [_line("注:上部砖房部分的层高,不宜超过3.6m。", 310),
+         _line("1  后续正文款:应按现行标准执行。", 330)],
+        [0, 100, 520, 300])
+    assert notes == ["注:上部砖房部分的层高,不宜超过3.6m。"]
+    # 项号 1) 同样截断
+    notes, _ = _line_after_table(
+        [_line("注:上部砖房部分的层高,不宜超过3.6m。", 310),
+         _line("1)后续正文项", 330)],
+        [0, 100, 520, 300])
+    assert notes == ["注:上部砖房部分的层高,不宜超过3.6m。"]
+
+
+def test_line_after_table_keeps_numbered_note_items():
+    notes, _ = _line_after_table(
+        [_line("注1  表中数值为设计值。", 310),
+         _line("1  本行属于注内编号项。", 330)],
+        [0, 100, 520, 300])
+    assert notes == ["注1  表中数值为设计值。", "1  本行属于注内编号项。"]
+
+
+def test_dirty_text_layer_ignores_legal_numeric_ranges():
+    assert DIRTY_TEXT_LAYER.search("3~8") is None
+    assert DIRTY_TEXT_LAYER.search("1989~2001") is None
+    assert DIRTY_TEXT_LAYER.search("~2200") is not None
+    assert DIRTY_TEXT_LAYER.search("~15") is not None
+    assert DIRTY_TEXT_LAYER.search("士2") is not None
+
+
+def test_dirty_hits_ignores_legal_unit_ranges():
+    for text in ("2002 年~2010 年", "3.9m~7.2m", "300mm~400mm",
+                 "0.10%~0.15%", "1 个 ~2 个", "7 度~9 度"):
+        assert _dirty_hits(text) == [], text
+    assert _dirty_hits("~2200")
+    assert _dirty_hits("(23 士2)°C")
 
 
 def test_clause_head_rejects_zero_chapter_numbers():

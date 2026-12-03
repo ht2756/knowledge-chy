@@ -48,8 +48,11 @@ BARE_CLAUSE_LINE = re.compile(
     r"^\s*(\d{1,3}(?:\s*[.．]\s*\d{1,3}){2})(?=[\s　]|$)")
 POLICY_CLAUSE_LINE = re.compile(r"^\s*(第\s*(?:[一二三四五六七八九十百零〇]+|\d{1,3})\s*条)")
 # PDF 自带脏 OCR 文本层：数字/比较符前残留 诊/娑/多/士/飞 或 ;; ?: ~ 等符号
+# ~ 只在前面不是数字时算污染（放过 3~8、1989~2001 这类合法区间）
 DIRTY_TEXT_LAYER = re.compile(
-    r"(?:[诊娑多士飞]|;;|::|\?:|:;|\?\?|~)\s*(?=\d|[<>=≤≥])")
+    r"(?:[诊娑多士飞]|;;|::|\?:|:;|\?\?|(?<!\d)~)\s*(?=\d|[<>=≤≥])")
+# 带单位/量词前缀的 ~ 仍是合法数值区间：7 度~9 度、3.9m~7.2m、0.1%~0.15%、1 个 ~2 个
+_LEGAL_RANGE_PREFIX = re.compile(r"(?:\d|年|月|日|[mM]|%|％|个|度)\s*$")
 
 
 # ---------------------------------------------------------------------------
@@ -555,7 +558,16 @@ def check_part_boundary(elements: dict[str, Any],
 # 7) 文本层 OCR 污染
 # ---------------------------------------------------------------------------
 def _dirty_hits(text: str | None) -> list[str]:
-    return [match.group(0).strip() for match in DIRTY_TEXT_LAYER.finditer(text or "")]
+    text = text or ""
+    hits: list[str] = []
+    for match in DIRTY_TEXT_LAYER.finditer(text):
+        token = match.group(0).strip()
+        if token == "~":
+            prefix = text[max(0, match.start() - 6):match.start()]
+            if _LEGAL_RANGE_PREFIX.search(prefix):
+                continue
+        hits.append(token)
+    return hits
 
 
 def _dirty_item(detail: str, *, part: str = "", clause_no: str = "",

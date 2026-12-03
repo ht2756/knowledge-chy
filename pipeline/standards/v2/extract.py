@@ -1437,6 +1437,7 @@ def _line_after_table(lines: list[TextLine], table_bbox: list[float] | None,
     notes: list[str] = []
     marker = False
     started = False
+    single_unnumbered = False
     bottom = table_bbox[3] if table_bbox else 0.0
     for line in lines:
         text = line.text.strip()
@@ -1451,11 +1452,20 @@ def _line_after_table(lines: list[TextLine], table_bbox: list[float] | None,
         if re.match(r"^注\s*\d*\s*[:：]?", text):
             marker = True
             started = True
+            if re.match(r"^注\s*[:：]", text):
+                # “注:”开头且无 1/2 序号的单条表注
+                single_unnumbered = True
             notes.append(text)
             continue
         if _breaks_table_block(text):
             break
         if started:
+            if (single_unnumbered and notes
+                    and notes[-1].rstrip().endswith("。")
+                    and (re.match(r"^\d+\s{2,}", text)
+                         or re.match(r"^\d+[)）]", text))):
+                # 无序号表注已收尾，后面的正文款号/项号不属于表注
+                break
             # 注序号只认 “1.” “2、”，不能把 “3.5.7” 这类条号当表注吞掉
             if re.match(r"^\d{1,2}\s*[.、](?!\d)", text) and len(text) < 200:
                 notes.append(text)
