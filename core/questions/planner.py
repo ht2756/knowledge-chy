@@ -16,6 +16,7 @@ from .models import (
     Tier2Candidate,
 )
 from .slots import (
+    ASSESSMENT_PURPOSE_SLOT,
     TIER1_QUESTIONS_DEF,
     TIER1_SLOTS,
     TIER2_SLOTS,
@@ -230,6 +231,8 @@ def plan_questions(
     facts: Sequence[Mapping[str, Any]],
     intent: str = "new_case",
     emergency_active: bool = False,
+    stop_on_emergency: bool = True,
+    skip_subject_confirmation: bool = False,
     building_bound: bool = False,
     known_part: str | None = None,
     known_build_year_era: str | None = None,
@@ -262,7 +265,7 @@ def plan_questions(
             stop_reason=f"intent_{intent}",
         )
 
-    if emergency_active:
+    if emergency_active and stop_on_emergency:
         return QuestionPlan(
             tier="stopped",
             mode="stopped",
@@ -274,10 +277,40 @@ def plan_questions(
     track_set = set(tracks or ["repair_fund"])
     answered_keys, answered_qids = _answered_keys_and_qids(facts)
 
+    has_pending_purpose = any(
+        (
+            f.get("fact_key") == ASSESSMENT_PURPOSE_SLOT.fact_key
+            or f.get("question_id") == ASSESSMENT_PURPOSE_SLOT.question_id
+        )
+        and str(f.get("verify_status") or "") == "pending"
+        for f in facts
+    )
+    if (
+        (has_pending_purpose or (skip_subject_confirmation and intent in {"new_case", "recurrence_check", "emergency_report"}))
+        and ASSESSMENT_PURPOSE_SLOT.fact_key not in answered_keys
+        and ASSESSMENT_PURPOSE_SLOT.question_id not in answered_qids
+    ):
+        return QuestionPlan(
+            tier="tier1",
+            mode="purpose_clarification",
+            questions=(_slot_to_card(ASSESSMENT_PURPOSE_SLOT),),
+        )
+
     # Pre-populated context facts do not need redundant Tier 1 asking
     implicit_known_keys: set[str] = set()
-    if building_bound:
+    if building_bound or skip_subject_confirmation:
         implicit_known_keys.add("building.subject_confirmed")
+    if skip_subject_confirmation:
+        for f in facts:
+            if str(f.get("verify_status") or "") != "confirmed":
+                continue
+            fk = str(f.get("fact_key") or "")
+            fv = f.get("fact_value")
+            val = fv.get("value") if isinstance(fv, dict) else fv
+            if fk == "damage.involves_load_bearing" and val == "否":
+                implicit_known_keys.add("damage.load_bearing_part")
+            elif fk == "damage.part" and val in {"承重墙", "基础"}:
+                implicit_known_keys.add("damage.involves_load_bearing")
     if known_part and not is_unknown_value(known_part):
         implicit_known_keys.add("damage.part")
     if known_build_year_era and not is_unknown_value(known_build_year_era):

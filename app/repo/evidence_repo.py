@@ -13,6 +13,7 @@ from typing import Any
 from sqlalchemy import Connection, text
 
 from app.config import get_settings
+from app.services.auth import is_all_org_access
 
 from core.evidence_cells import is_safe_excel_cell
 from core.ontology import is_unknown_value
@@ -509,18 +510,23 @@ def get_evidence_token(
     evidence_id: str,
     org_code: str,
 ) -> dict[str, Any] | None:
-    """Fetch an evidence token strictly scoped to org_code."""
+    """Fetch an evidence token strictly scoped to org_code (or global '*' access)."""
+    params: dict[str, Any] = {"evidence_id": evidence_id}
+    org_sql = ""
+    if not is_all_org_access(org_code):
+        org_sql = " AND org_code = :org_code"
+        params["org_code"] = org_code
     row = conn.execute(
         text(
-            """
+            f"""
             SELECT evidence_id, org_code, case_id, building_id, kind, target_ref
             FROM evidence_token
             WHERE evidence_id = :evidence_id
-              AND org_code = :org_code
+              {org_sql}
             LIMIT 1
             """
         ),
-        {"evidence_id": evidence_id, "org_code": org_code},
+        params,
     ).mappings().first()
     return dict(row) if row is not None else None
 
@@ -591,6 +597,39 @@ def _scrub_neighbor_text(text_val: str, forbidden: list[str]) -> str:
     return cleaned
 
 
+def _scrub_optional_neighbor_text(value: Any, forbidden: list[str]) -> str | None:
+    """Scrub an optional neighbor text field, returning ``None`` when empty."""
+    if value is None:
+        return None
+    cleaned = _scrub_neighbor_text(str(value), forbidden)
+    return cleaned or None
+
+
+def get_standard_edition_displays(
+    conn: Connection,
+    edition_ids: list[str],
+) -> list[dict[str, Any]]:
+    """Resolve edition ids to public standard code/name/version for display."""
+    unique_ids = list(
+        dict.fromkeys(str(x).strip() for x in edition_ids if str(x or "").strip())
+    )
+    if not unique_ids:
+        return []
+    rows = conn.execute(
+        text(
+            """
+            SELECT se.edition_id, s.code, s.name, se.version, se.status
+            FROM standard_edition se
+            JOIN standards s ON s.standard_id = se.standard_id
+            WHERE se.edition_id = ANY(:ids)
+            """
+        ),
+        {"ids": unique_ids},
+    ).mappings().all()
+    by_id = {str(r["edition_id"]): dict(r) for r in rows}
+    return [by_id[edition_id] for edition_id in unique_ids if edition_id in by_id]
+
+
 def _safe_neighbor_alias(
     raw_alias: Any,
     *,
@@ -636,9 +675,14 @@ def _resolve_case_fact_record(
     if not fact_key:
         return None
 
+    params_cf: dict[str, Any] = {"fact_id": fact_id, "case_id": scoped_case_id}
+    org_sql = ""
+    if not is_all_org_access(org_code):
+        org_sql = " AND ac.org_code = :org_code"
+        params_cf["org_code"] = org_code
     row = conn.execute(
         text(
-            """
+            f"""
             SELECT
                 cf.fact_id,
                 cf.case_id,
@@ -656,11 +700,11 @@ def _resolve_case_fact_record(
             JOIN assessment_case ac ON ac.case_id = cf.case_id
             WHERE cf.fact_id = :fact_id
               AND cf.case_id = :case_id
-              AND ac.org_code = :org_code
+              {org_sql}
             LIMIT 1
             """
         ),
-        {"fact_id": fact_id, "case_id": scoped_case_id, "org_code": org_code},
+        params_cf,
     ).mappings().first()
     if row is None:
         return None
@@ -733,9 +777,14 @@ def _resolve_neighbor_chunk_record(
     except (KeyError, TypeError, ValueError):
         return None
 
+    params_nb: dict[str, Any] = {"chunk_id": chunk_id, "case_id": scoped_case_id}
+    org_sql = ""
+    if not is_all_org_access(org_code):
+        org_sql = " AND ac.org_code = :org_code"
+        params_nb["org_code"] = org_code
     row = conn.execute(
         text(
-            """
+            f"""
             SELECT
                 kc.chunk_id,
                 kc.publish_id,
@@ -755,22 +804,36 @@ def _resolve_neighbor_chunk_record(
                 ac.case_id,
                 ac.publish_id AS case_publish_id,
                 ac.building_id AS case_building_id,
-                ac.tracks AS case_tracks
+                ac.tracks AS case_tracks,
+                pts.grade_code AS nb_grade_code,
+                pts.grade_raw AS nb_grade_raw,
+                pts.conclusion_raw AS nb_conclusion_raw,
+                pts.suggestion AS nb_suggestion,
+                pts.project_type AS nb_project_type,
+                pts.damage_desc AS nb_damage_desc,
+                pts.appraisal_name AS nb_appraisal_name,
+                pts.appraisal_type AS nb_appraisal_type,
+                pts.editions AS nb_editions
             FROM kb_chunk kc
             JOIN assessment_case ac ON ac.case_id = :case_id
+            LEFT JOIN published_timeline_snapshot pts
+              ON pts.publish_id = kc.publish_id
+             AND pts.building_id = kc.building_id
+             AND pts.track = kc.track
+             AND pts.inspection_id = kc.inspection_id
             WHERE kc.chunk_id = :chunk_id
-              AND ac.org_code = :org_code
+              {org_sql}
             LIMIT 1
             """
         ),
-        {"chunk_id": chunk_id, "case_id": scoped_case_id, "org_code": org_code},
+        params_nb,
     ).mappings().first()
     if row is None:
         return None
 
     if str(row["corpus"]) != "case" or not bool(row["active"]):
         return None
-    if str(row.get("chunk_org_code") or "") != org_code:
+    if not is_all_org_access(org_code) and str(row.get("chunk_org_code") or "") != org_code:
         return None
     if row["case_publish_id"] is None or int(row["publish_id"]) != int(row["case_publish_id"]):
         return None
@@ -805,6 +868,12 @@ def _resolve_neighbor_chunk_record(
     )
     summary = _scrub_neighbor_text(str(row.get("content") or ""), forbidden)
     det_date = row["detection_date"].isoformat() if row.get("detection_date") is not None else None
+    editions = [
+        cleaned
+        for raw in (row.get("nb_editions") or [])
+        if (cleaned := _scrub_optional_neighbor_text(raw, forbidden))
+    ]
+    edition_details = get_standard_edition_displays(conn, editions)
 
     return {
         "evidence_id": ev_id,
@@ -819,6 +888,16 @@ def _resolve_neighbor_chunk_record(
         "summary": summary,
         "detection_date": det_date,
         "date_unknown": det_date is None,
+        "project_type": _scrub_optional_neighbor_text(row.get("nb_project_type"), forbidden),
+        "damage_desc": _scrub_optional_neighbor_text(row.get("nb_damage_desc"), forbidden),
+        "appraisal_name": _scrub_optional_neighbor_text(row.get("nb_appraisal_name"), forbidden),
+        "appraisal_type": _scrub_optional_neighbor_text(row.get("nb_appraisal_type"), forbidden),
+        "grade_code": row.get("nb_grade_code"),
+        "grade_raw": _scrub_optional_neighbor_text(row.get("nb_grade_raw"), forbidden),
+        "conclusion_raw": _scrub_optional_neighbor_text(row.get("nb_conclusion_raw"), forbidden),
+        "suggestion": _scrub_optional_neighbor_text(row.get("nb_suggestion"), forbidden),
+        "editions": editions,
+        "edition_details": edition_details,
         "available": True,
         "reason": None,
         "_internal": {
@@ -872,27 +951,30 @@ def resolve_evidence_detail(
         if publish_id is None:
             raise PublishVersionUnavailableError("证据令牌缺少治理发布版本号，无法验证快照归属")
 
+        params_ex: dict[str, Any] = {
+            "publish_id": int(publish_id),
+            "batch_id": batch_id,
+            "sheet": sheet,
+            "row_no": row_no,
+        }
+        org_sql = ""
+        if not is_all_org_access(org_code):
+            org_sql = " AND pts.org_scope = 'assigned' AND pts.org_code = :org_code"
+            params_ex["org_code"] = org_code
         row = conn.execute(
             text(
-                """
+                f"""
                 SELECT pts.payload, pts.source_file, pts.source_sha256
                 FROM published_timeline_snapshot pts
                 WHERE pts.publish_id = :publish_id
                   AND pts.batch_id = :batch_id
                   AND pts.sheet = :sheet
                   AND pts.row_no = :row_no
-                  AND pts.org_scope = 'assigned'
-                  AND pts.org_code = :org_code
+                  {org_sql}
                 LIMIT 1
                 """
             ),
-            {
-                "publish_id": int(publish_id),
-                "batch_id": batch_id,
-                "sheet": sheet,
-                "row_no": row_no,
-                "org_code": org_code,
-            },
+            params_ex,
         ).mappings().first()
         if row is None:
             raise PublishVersionUnavailableError(
@@ -1163,9 +1245,20 @@ def resolve_evidence_record_for_claim(
         except (KeyError, TypeError, ValueError):
             return None
 
+        params_rec: dict[str, Any] = {
+            "publish_id": int(publish_id),
+            "building_id": int(case_building_id),
+            "batch_id": batch_id,
+            "sheet": sheet,
+            "row_no": row_no,
+        }
+        org_sql = ""
+        if not is_all_org_access(org_code):
+            org_sql = " AND pts.org_scope = 'assigned' AND pts.org_code = :org_code"
+            params_rec["org_code"] = org_code
         row = conn.execute(
             text(
-                """
+                f"""
                 SELECT pts.building_id, pts.detection_date, pts.payload
                 FROM published_timeline_snapshot pts
                 WHERE pts.publish_id = :publish_id
@@ -1173,19 +1266,11 @@ def resolve_evidence_record_for_claim(
                   AND pts.batch_id = :batch_id
                   AND pts.sheet = :sheet
                   AND pts.row_no = :row_no
-                  AND pts.org_scope = 'assigned'
-                  AND pts.org_code = :org_code
+                  {org_sql}
                 LIMIT 1
                 """
             ),
-            {
-                "publish_id": int(publish_id),
-                "building_id": int(case_building_id),
-                "batch_id": batch_id,
-                "sheet": sheet,
-                "row_no": row_no,
-                "org_code": org_code,
-            },
+            params_rec,
         ).mappings().first()
         if row is None:
             return None

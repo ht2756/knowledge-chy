@@ -9,6 +9,7 @@ from .builder import (
     render_self_history_line,
     resolve_abolished_edition_notices,
 )
+from .excel_conclusion import build_excel_conclusion
 from .models import (
     DEFAULT_TEMPLATE_VERSION,
     S7_TEMPLATE_VERSION,
@@ -48,6 +49,7 @@ __all__ = [
     "validate_claims",
     "validate_template_version",
     # Controlled rendering & builders
+    "build_excel_conclusion",
     "build_s3_report_json",
     "build_s7_multitrack_report_json",
     "render_clause_line",

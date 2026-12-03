@@ -8,11 +8,16 @@ from pydantic import BaseModel, Field
 
 
 class BuildingSummary(BaseModel):
-    """Sanitized building summary with masked alias (zero A/B/AM/AT/BG columns)."""
+    """Building summary with optional unmasked building_code/address when enabled."""
 
     building_id: int
     building_alias: str
     short_alias: str
+    building_code: str | None = None
+    zhuang_id: str | None = None
+    unique_code: str | None = None
+    address: str | None = None
+    display_name: str | None = None
     structure_type: str | None = None
     build_year: int | None = None
     floors_count: int | None = None
@@ -97,6 +102,7 @@ class TimelineEventOut(BaseModel):
     defect_tags: list[str] = Field(default_factory=list)
     suggestion: str | None = None
     appraisal_name: str | None = None
+    appraisal_type: str | None = None
     project_type: str | None = None
     damage_desc: str | None = None
     conclusion_raw: str | None = None
@@ -115,6 +121,11 @@ class TimelineResponse(BaseModel):
     building_id: int
     building_alias: str
     short_alias: str
+    building_code: str | None = None
+    zhuang_id: str | None = None
+    unique_code: str | None = None
+    address: str | None = None
+    display_name: str | None = None
     publish_id: int | None = None
     track: str | None = None
     total_events: int = 0

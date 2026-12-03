@@ -10,7 +10,7 @@ from .reports import ReportRevisionSummary
 
 
 class CreateCaseRequest(BaseModel):
-    """Create a Wave-02 S3 assessment case (repair_fund only)."""
+    """Create a Wave-02 S3 or Wave-04 S7 assessment case."""
 
     model_config = ConfigDict(extra="forbid")
 
@@ -19,6 +19,8 @@ class CreateCaseRequest(BaseModel):
     case_mode: Literal["history_playback", "new_case", "recurrence_check"] = "new_case"
     initial_description: str = ""
     edition_overrides: list[str] = Field(default_factory=list)
+    purpose_ambiguous: bool = False
+    initial_purpose: str | None = None
 
 
 class CreateCaseResponse(BaseModel):
@@ -27,6 +29,10 @@ class CreateCaseResponse(BaseModel):
     case_id: int
     building_id: int | None = None
     building_alias: str
+    short_alias: str | None = None
+    building_code: str | None = None
+    address: str | None = None
+    display_name: str | None = None
     publish_id: int
     tracks: list[str]
     selected_editions: list[dict[str, Any]] = Field(default_factory=list)
@@ -110,6 +116,16 @@ class EvidenceItemOut(BaseModel):
     defect_tags: list[str] = Field(default_factory=list)
     detection_date: str | None = None
     date_unknown: bool | None = None
+    project_type: str | None = None
+    damage_desc: str | None = None
+    appraisal_name: str | None = None
+    appraisal_type: str | None = None
+    grade_code: str | None = None
+    grade_raw: str | None = None
+    conclusion_raw: str | None = None
+    suggestion: str | None = None
+    editions: list[str] = Field(default_factory=list)
+    edition_details: list[dict[str, Any]] = Field(default_factory=list)
 
 
 class CaseFactOut(BaseModel):
@@ -261,6 +277,18 @@ class NeighborReferenceOut(BaseModel):
     summary: str
     detection_date: str | None = None
     date_unknown: bool = True
+    project_type: str | None = None
+    damage_desc: str | None = None
+    appraisal_name: str | None = None
+    appraisal_type: str | None = None
+    grade_code: str | None = None
+    grade_raw: str | None = None
+    conclusion_raw: str | None = None
+    suggestion: str | None = None
+    editions: list[str] = Field(default_factory=list)
+    edition_details: list[dict[str, Any]] = Field(default_factory=list)
+    address: str | None = None
+    building_code: str | None = None
     note: str = "邻楼历史仅作参考，严禁写入本楼事实或定级结论"
 
 
@@ -308,6 +336,11 @@ class CaseDetailResponse(BaseModel):
     building_id: int | None = None
     building_alias: str
     short_alias: str
+    building_code: str | None = None
+    zhuang_id: str | None = None
+    unique_code: str | None = None
+    address: str | None = None
+    display_name: str | None = None
     publish_id: int | None = None
     tracks: list[str] = Field(default_factory=list)
     selected_editions: list[dict[str, Any]] = Field(default_factory=list)

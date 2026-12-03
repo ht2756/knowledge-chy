@@ -18,6 +18,7 @@ from app.repo.evidence_repo import (
     resolve_evidence_record_for_claim,
 )
 from app.repo.report_repo import get_forbidden_identifiers_for_case
+from app.services.auth import is_all_org_access
 from app.services.s3_qa import DISCLAIMER_TEXT, EMERGENCY_WARNING_TEXT, evaluate_s3_turn
 from core.ontology import is_unknown_value
 from core.questions import QUESTION_BY_ID, SLOT_BY_KEY
@@ -145,18 +146,22 @@ def _collect_building_history_editions(
     """Fetch historical standard editions and repair suggestion presence for a building."""
     if building_id is None:
         return [], False
+    params: dict[str, Any] = {"publish_id": publish_id, "building_id": building_id}
+    org_sql = ""
+    if not is_all_org_access(org_code):
+        org_sql = " AND org_scope = 'assigned' AND org_code = :org_code"
+        params["org_code"] = org_code
     rows = conn.execute(
         text(
-            """
+            f"""
             SELECT editions, editions_raw, suggestion
             FROM published_timeline_snapshot
             WHERE publish_id = :publish_id
               AND building_id = :building_id
-              AND org_scope = 'assigned'
-              AND org_code = :org_code
+              {org_sql}
             """
         ),
-        {"publish_id": publish_id, "building_id": building_id, "org_code": org_code},
+        params,
     ).mappings().all()
     editions: list[str] = []
     has_suggestion = False
@@ -449,11 +454,17 @@ def build_frozen_report_json(
         verified_alias = "未绑定台账楼幢（新建房屋试点）"
         short_alias = "新建评估房屋"
 
-    forbidden = get_forbidden_identifiers_for_case(
-        conn,
-        case_id=case_id,
-        building_id=int(building_id) if building_id is not None else None,
-        org_code=org_code,
+    from app.config import get_settings
+
+    forbidden = (
+        []
+        if get_settings().internal_unmasked_mode
+        else get_forbidden_identifiers_for_case(
+            conn,
+            case_id=case_id,
+            building_id=int(building_id) if building_id is not None else None,
+            org_code=org_code,
+        )
     )
 
     if "workflow_version" not in case_row:

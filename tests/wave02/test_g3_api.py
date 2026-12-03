@@ -1535,6 +1535,28 @@ def _make_78_row(
     return row
 
 
+def _make_safety_78_row(rec_id: str, zhuang_id: str, unique_code: str) -> list[Any]:
+    row: list[Any] = [None] * 78
+    row[0] = rec_id
+    row[1] = zhuang_id
+    row[2] = "正常维护。"
+    row[7] = "《房屋结构综合安全性鉴定标准》DB11/637-2024"
+    row[8] = "6"
+    row[10] = date(2023, 10, 15)
+    row[12] = "安全性"
+    row[14] = "砖混结构"
+    row[15] = "1998"
+    row[29] = "主体结构基本完好"
+    row[30] = "108100101101"
+    row[31] = "Bsu级"
+    row[36] = "日常"
+    row[38] = unique_code
+    row[58] = "01047"
+    row[59] = "Bsu级"
+    row[63] = "10910163"
+    return row
+
+
 def _write_78_xlsx(path: Path, rows: list[list[Any]]) -> Path:
     wb = openpyxl.Workbook()
     ws = wb.active

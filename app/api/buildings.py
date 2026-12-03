@@ -21,7 +21,7 @@ router = APIRouter(prefix="/buildings", tags=["buildings"])
 def list_buildings(
     q: str = Query(default="", description="按脱敏别名、结构、建造年代或年份区间搜索"),
     track: str | None = Query(default=None, description="可选轨道过滤"),
-    limit: int = Query(default=50, ge=1, le=200),
+    limit: int = Query(default=50, ge=1, le=5000),
     current_user: SessionUser = Depends(get_current_user),
 ) -> BuildingListResponse:
     """List or search buildings visible to the authenticated user's org."""

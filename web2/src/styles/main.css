@@ -1,0 +1,130 @@
+:root {
+  /* 对话式工作台：参考 DeepSeek 的浅色聊天界面 */
+  --bg-page: #ffffff;
+  --bg-sidebar: #f7f7f8;
+  --bg-subtle: #f5f6f8;
+  --bg-hover: #ececf1;
+  --bg-bubble: #eff3f8;
+  --bg-user-bubble: #edf2f9;
+  --bg-card: #ffffff;
+  --border-color: #e9e9ee;
+  --border-strong: #d9d9e2;
+  --text-primary: #1f2328;
+  --text-secondary: #4b5563;
+  --text-muted: #8b909a;
+  --brand-primary: #4d6bfe;
+  --brand-strong: #3554e8;
+  --brand-soft: #eef2ff;
+  --success: #16a34a;
+  --warning: #d97706;
+  --danger: #dc2626;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 26px;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-mono: 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace;
+
+  /* Element Plus 主色跟随工作台 */
+  --el-color-primary: #4d6bfe;
+  --el-color-primary-light-3: #8295fe;
+  --el-color-primary-light-5: #a9b7ff;
+  --el-color-primary-light-7: #cdd6ff;
+  --el-color-primary-light-8: #dfe5ff;
+  --el-color-primary-light-9: #eef2ff;
+  --el-color-primary-dark-2: #3554e8;
+  --el-border-radius-base: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100%;
+  overflow: hidden;
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+a {
+  color: var(--brand-primary);
+  text-decoration: none;
+}
+
+.muted-text {
+  color: var(--text-muted);
+  font-size: 12.5px;
+}
+
+.mono-badge {
+  font-family: var(--font-mono);
+}
+
+/* 隐藏滚动条但保留滚动，聊天区更安静 */
+.chat-scroll,
+.rules-scroll,
+.result-list {
+  scrollbar-width: thin;
+  scrollbar-color: #d7d7df transparent;
+}
+
+.chat-scroll::-webkit-scrollbar,
+.rules-scroll::-webkit-scrollbar,
+.result-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-scroll::-webkit-scrollbar-thumb,
+.rules-scroll::-webkit-scrollbar-thumb,
+.result-list::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: #d7d7df;
+}
+
+.chat-scroll::-webkit-scrollbar-track,
+.rules-scroll::-webkit-scrollbar-track,
+.result-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.el-message {
+  border-radius: 12px;
+}
+
+.el-drawer.rules-drawer {
+  background: var(--bg-sidebar);
+}
+
+.el-drawer.rules-drawer .el-drawer__body {
+  padding: 0;
+  overflow: hidden;
+}

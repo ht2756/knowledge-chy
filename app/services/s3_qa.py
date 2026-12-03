@@ -5,8 +5,9 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import Any
 
-from sqlalchemy import Connection
+from sqlalchemy import Connection, text
 
+from app.config import get_settings
 from app.repo.building_repo import (
     assert_publish_snapshot_exists,
     get_building_summary,
@@ -53,6 +54,8 @@ from core.rules import evaluate_case_rules
 def _format_facts_out(facts: list[dict[str, Any]]) -> list[dict[str, Any]]:
     out: list[dict[str, Any]] = []
     for f in facts:
+        if str(f.get("verify_status") or "") == "pending":
+            continue
         qid = f.get("question_id")
         fkey = str(f["fact_key"])
         qdef = QUESTION_BY_ID.get(str(qid)) if qid else None
@@ -176,8 +179,8 @@ def _extract_history_from_timeline(
     timeline: dict[str, Any] | None,
     short_alias: str,
     building_alias: str,
-) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[str], list[str]]:
-    """Build sanitized history items & Excel cell evidence items strictly from DB timeline."""
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[str], list[dict[str, Any]]]:
+    """Build sanitized history items, structured chronological events, & cell evidence from DB timeline."""
     if timeline is None:
         return [], [], [], []
 
@@ -185,6 +188,7 @@ def _extract_history_from_timeline(
         timeline.get("unknown_date_events") or []
     )
     history_items: list[dict[str, Any]] = []
+    history_events: list[dict[str, Any]] = []
     cell_ev_items: list[dict[str, Any]] = []
     cited_clause_nos: list[str] = []
     seen_ev: set[str] = set()
@@ -293,9 +297,69 @@ def _extract_history_from_timeline(
                 }
             )
 
-    return history_items, cell_ev_items, cited_clause_nos, [
-        ev.get("detection_date") or "日期未知" for ev in all_events
-    ]
+        basis_list = list(ev.get("editions_raw") or ev.get("editions") or [])
+        if not basis_list and cells_by_col.get("H", {}).get("value"):
+            basis_list = [str(cells_by_col["H"]["value"]).strip()]
+        basis_text = "、".join(str(b).strip() for b in basis_list if str(b).strip())
+        project_type_val = str(
+            ev.get("project_type") or cells_by_col.get("AK", {}).get("value") or ""
+        ).strip()
+        appraisal_name_val = str(
+            ev.get("appraisal_name") or cells_by_col.get("M", {}).get("value") or ""
+        ).strip()
+        appraisal_type_val = str(
+            ev.get("appraisal_type") or cells_by_col.get("L", {}).get("value") or ""
+        ).strip()
+        damage_val = str(
+            ev.get("damage_desc") or cells_by_col.get("AD", {}).get("value") or ""
+        ).strip()
+        conclusion_name_val = str(
+            cells_by_col.get("AF", {}).get("value")
+            or cells_by_col.get("BH", {}).get("value")
+            or cells_by_col.get("BR", {}).get("value")
+            or ev.get("grade_raw")
+            or ""
+        ).strip()
+        conclusion_raw_val = str(
+            ev.get("conclusion_raw") or ev.get("grade_raw") or conclusion_name_val or ""
+        ).strip()
+        history_events.append(
+            {
+                "event_key": ev.get("event_key") or f"ev_{sheet}_{row_no}",
+                "detection_date": ev.get("detection_date"),
+                "date_label": ev.get("detection_date") or "日期未知",
+                "date_unknown": bool(ev.get("date_unknown") or ev.get("detection_date") is None),
+                "track": ev.get("track"),
+                "damage_desc": damage_val,
+                "project_type": project_type_val,
+                "appraisal_name": appraisal_name_val,
+                "appraisal_type": appraisal_type_val,
+                "basis_list": basis_list,
+                "basis_text": basis_text,
+                "conclusion_raw": conclusion_raw_val,
+                "conclusion_name": conclusion_name_val,
+                "grade_raw": str(ev.get("grade_raw") or "").strip(),
+                "grade_code": str(ev.get("grade_code") or "").strip(),
+                "check_rating_result": str(cells_by_col.get("AH", {}).get("value") or "").strip(),
+                "suggestion": str(ev.get("suggestion") or cells_by_col.get("C", {}).get("value") or "").strip(),
+                "history_status": str(cells_by_col.get("W", {}).get("value") or "").strip(),
+                "warranty_period": str(cells_by_col.get("AO", {}).get("value") or "").strip(),
+                "sheet": sheet,
+                "row_no": row_no,
+                "cell_citations": [
+                    {
+                        "cell": c["cell"],
+                        "col_letter": c["col_letter"],
+                        "header": c.get("header"),
+                        "value": c.get("value"),
+                        "evidence_id": c["evidence_id"],
+                    }
+                    for c in (ev.get("cell_citations") or [])
+                ],
+            }
+        )
+
+    return history_items, cell_ev_items, cited_clause_nos, history_events
 
 
 @dataclass
@@ -383,7 +447,7 @@ def evaluate_s3_turn(
     elif user_text is not None and is_old_standard_request(user_text, resolved_intent):
         resolved_intent = "old_standard"
 
-    history_items, cell_evs, cited_clause_nos, _dates = _extract_history_from_timeline(
+    history_items, cell_evs, cited_clause_nos, history_events = _extract_history_from_timeline(
         timeline,
         short_alias,
         building_alias,
@@ -429,6 +493,7 @@ def evaluate_s3_turn(
             building_alias=building_alias,
             short_alias=short_alias,
             history_items=history_items,
+            history_events=history_events,
             report_clauses=report_clauses,
             all_evidence=all_evidence,
             facts=facts,
@@ -459,6 +524,7 @@ def evaluate_s3_turn(
             building_alias=building_alias,
             short_alias=short_alias,
             history_items=history_items,
+            history_events=history_events,
             report_clauses=report_clauses,
             all_evidence=all_evidence,
             facts=facts,
@@ -522,6 +588,7 @@ def evaluate_s3_turn(
             building_alias=building_alias,
             short_alias=short_alias,
             history_items=history_items,
+            history_events=history_events,
             report_clauses=report_clauses,
             all_evidence=all_evidence,
             facts=facts,
@@ -651,6 +718,7 @@ def evaluate_s3_turn(
         building_alias=building_alias,
         short_alias=short_alias,
         history_items=history_items,
+        history_events=history_events,
         report_clauses=report_clauses,
         all_evidence=all_evidence,
         facts=facts,
@@ -673,6 +741,7 @@ def _build_turn_output(
     building_alias: str,
     short_alias: str,
     history_items: list[dict[str, Any]],
+    history_events: list[dict[str, Any]] | None = None,
     report_clauses: list[dict[str, Any]],
     all_evidence: list[dict[str, Any]],
     facts: list[dict[str, Any]],
@@ -716,6 +785,7 @@ def _build_turn_output(
                 }
                 for item in history_items
             ],
+            "events": list(history_events or []),
         },
         "risk_and_gaps": {
             "title": "风险与缺证判断",
@@ -807,14 +877,16 @@ def _resolve_s6_intent(
     if clarification_choice in {"compare_reference", "new_case"}:
         return "new_case"
     resolved = resolve_intent(text or "", requested_intent)
-    if resolved == "out_of_scope" and "safety" in tracks:
+    if resolved == "out_of_scope":
         t = (text or "").strip()
-        safety_kws = (
+        domain_kws = (
             "裂缝", "开裂", "倾斜", "沉降", "承重", "梁", "柱", "墙", "楼板",
             "基础", "安全", "鉴定", "砖混", "混凝土", "年代", "结构", "评估",
             "检测", "损坏", "脱落", "掉块", "异响", "对比", "参考", "邻楼",
+            "日常", "巡检", "修缮", "维修", "漏水", "渗水", "空鼓", "屋面",
+            "排查", "两者", "两项", "跳过",
         )
-        if any(k in t for k in safety_kws):
+        if any(k in t for k in domain_kws):
             return "new_case"
     return resolved
 
@@ -943,6 +1015,8 @@ def _collect_neighbor_references_and_candidates(
     candidates: list[Tier2Candidate] = []
     seen_eids: set[str] = set()
 
+    unmasked = get_settings().internal_unmasked_mode
+    neighbor_meta_by_id: dict[int, dict[str, str]] = {}
     for t in tracks:
         rows = list_authorized_neighbor_chunks(
             conn,
@@ -952,6 +1026,21 @@ def _collect_neighbor_references_and_candidates(
             track=t,
             limit=30,
         )
+        if unmasked and rows:
+            nb_ids = sorted({int(r["building_id"]) for r in rows if r.get("building_id") is not None})
+            if nb_ids:
+                brows = conn.execute(
+                    text("SELECT building_id, zhuang_id, unique_code, address FROM buildings WHERE building_id = ANY(:bids)"),
+                    {"bids": nb_ids},
+                ).mappings().all()
+                for br in brows:
+                    code = str(br["zhuang_id"] or br["unique_code"] or f"#{br['building_id']}").strip()
+                    addr = str(br["address"] or "").strip()
+                    neighbor_meta_by_id[int(br["building_id"])] = {
+                        "label": f"{addr}（编号 {code}）" if addr else f"编号 {code}",
+                        "address": addr,
+                        "code": code,
+                    }
         for r in rows:
             grade = r.get("grade_code")
             if grade:
@@ -986,10 +1075,18 @@ def _collect_neighbor_references_and_candidates(
             )
             if proj is None:
                 continue
+            neighbor_meta = (
+                neighbor_meta_by_id.get(int(r["building_id"]))
+                if unmasked and r.get("building_id") is not None
+                else None
+            )
+            nb_alias = neighbor_meta["label"] if neighbor_meta else proj["neighbor_alias"]
             neighbor_refs.append(
                 {
                     "evidence_id": ev_id,
-                    "neighbor_alias": proj["neighbor_alias"],
+                    "neighbor_alias": nb_alias,
+                    "address": neighbor_meta["address"] if neighbor_meta else None,
+                    "building_code": neighbor_meta["code"] if neighbor_meta else None,
                     "track": proj.get("track"),
                     "edition_era": proj.get("edition_era"),
                     "structure_type": proj.get("structure_type"),
@@ -999,6 +1096,16 @@ def _collect_neighbor_references_and_candidates(
                     "summary": proj["summary"],
                     "detection_date": proj.get("detection_date"),
                     "date_unknown": bool(proj.get("date_unknown", True)),
+                    "project_type": proj.get("project_type"),
+                    "damage_desc": proj.get("damage_desc"),
+                    "appraisal_name": proj.get("appraisal_name"),
+                    "appraisal_type": proj.get("appraisal_type"),
+                    "grade_code": proj.get("grade_code"),
+                    "grade_raw": proj.get("grade_raw"),
+                    "conclusion_raw": proj.get("conclusion_raw"),
+                    "suggestion": proj.get("suggestion"),
+                    "editions": list(proj.get("editions") or []),
+                    "edition_details": list(proj.get("edition_details") or []),
                     "note": "邻楼历史仅作参考，严禁写入本楼事实或定级结论",
                 }
             )
@@ -1019,6 +1126,16 @@ def _collect_neighbor_references_and_candidates(
                     "defect_tags": list(proj.get("defect_tags") or []),
                     "detection_date": proj.get("detection_date"),
                     "date_unknown": bool(proj.get("date_unknown", True)),
+                    "project_type": proj.get("project_type"),
+                    "damage_desc": proj.get("damage_desc"),
+                    "appraisal_name": proj.get("appraisal_name"),
+                    "appraisal_type": proj.get("appraisal_type"),
+                    "grade_code": proj.get("grade_code"),
+                    "grade_raw": proj.get("grade_raw"),
+                    "conclusion_raw": proj.get("conclusion_raw"),
+                    "suggestion": proj.get("suggestion"),
+                    "editions": list(proj.get("editions") or []),
+                    "edition_details": list(proj.get("edition_details") or []),
                 }
             )
     return neighbor_refs, neighbor_ev_items, candidates
@@ -1068,8 +1185,12 @@ def evaluate_s6_turn(
             strict_snapshot=True,
         )
     else:
-        building_alias = "未绑定台账楼幢（新建评估）"
-        short_alias = "新建评估房屋"
+        if get_settings().internal_unmasked_mode:
+            building_alias = "未绑定楼幢（可补充编号或直接评估）"
+            short_alias = "未绑定楼幢"
+        else:
+            building_alias = "未绑定台账楼幢（新建评估）"
+            short_alias = "新建评估房屋"
         timeline = None
 
     # Check building switch clarification first
@@ -1102,6 +1223,8 @@ def evaluate_s6_turn(
             "mentioned_building": (pending_clarification_state or {}).get("mentioned_building") or switch_det.mentioned_building,
         }
 
+    halt_on_emergency = not get_settings().internal_unmasked_mode
+
     # Check active facts and rules
     rule_eval = evaluate_case_rules(
         tracks=tracks,
@@ -1109,11 +1232,12 @@ def evaluate_s6_turn(
         user_text=user_text,
         intent=requested_intent if requested_intent != "auto" else "new_case",
         emergency_from_text=emergency_from_text,
+        halt_on_emergency=halt_on_emergency,
     )
     emergency_active = rule_eval.emergency_active
-    warning = EMERGENCY_WARNING_TEXT if emergency_active else None
+    warning = EMERGENCY_WARNING_TEXT if (emergency_active and halt_on_emergency) else None
 
-    history_items, cell_evs, cited_clause_nos, _dates = _extract_history_from_timeline(
+    history_items, cell_evs, cited_clause_nos, history_events = _extract_history_from_timeline(
         timeline,
         short_alias,
         building_alias,
@@ -1141,10 +1265,11 @@ def evaluate_s6_turn(
         user_text=user_text,
         intent=resolved_intent,
         emergency_from_text=emergency_from_text,
+        halt_on_emergency=halt_on_emergency,
         has_historical_repair_suggestion=has_hist_suggestion,
     )
     emergency_active = rule_eval.emergency_active
-    warning = EMERGENCY_WARNING_TEXT if emergency_active else None
+    warning = EMERGENCY_WARNING_TEXT if (emergency_active and halt_on_emergency) else None
 
     clause_evs, report_clauses = _build_multitrack_clause_evidence(
         conn,
@@ -1157,9 +1282,12 @@ def evaluate_s6_turn(
     )
 
     # Ensure case_fact evidence tokens exist for confirmed/unknown facts
-    facts_out = _format_facts_out(facts)
+    facts_non_pending = [
+        f for f in facts if str(f.get("verify_status") or "") != "pending"
+    ]
+    facts_out = _format_facts_out(facts_non_pending)
     fact_evs: list[dict[str, Any]] = []
-    for f, fout in zip(facts, facts_out):
+    for f, fout in zip(facts_non_pending, facts_out):
         if fout["verify_status"] not in {"confirmed", "unknown"}:
             continue
         eid = fout.get("evidence_id")
@@ -1221,6 +1349,7 @@ def evaluate_s6_turn(
             building_alias=building_alias,
             short_alias=short_alias,
             history_items=history_items,
+            history_events=history_events,
             report_clauses=report_clauses,
             all_evidence=all_evidence,
             facts=facts,
@@ -1252,6 +1381,7 @@ def evaluate_s6_turn(
             building_alias=building_alias,
             short_alias=short_alias,
             history_items=history_items,
+            history_events=history_events,
             report_clauses=report_clauses,
             all_evidence=all_evidence,
             facts=facts,
@@ -1273,6 +1403,8 @@ def evaluate_s6_turn(
         facts=facts,
         intent=resolved_intent,
         emergency_active=emergency_active,
+        stop_on_emergency=halt_on_emergency,
+        skip_subject_confirmation=not halt_on_emergency,
         building_bound=building_id is not None,
         known_build_year_era=known_build_year_era,
         known_structure_type=known_structure_type,
@@ -1306,37 +1438,77 @@ def evaluate_s6_turn(
         self_report_lines.append(f"{fout['label']}：{fout['value']}（状态：{fout['verify_status']}）")
 
     lines: list[str] = []
-    if emergency_active:
+    if emergency_active and halt_on_emergency:
         lines.append(EMERGENCY_WARNING_TEXT)
         lines.append("")
     if resolved_new_case:
         mentioned = (active_clarification or {}).get("mentioned_building") or "目标新楼幢"
-        lines.append(f"【已确认新建事项方向】未将 {mentioned} 情况写入当前事项事实表；请前往选房页为 {mentioned} 单独建档。")
+        lines.append(f"【已确认新建事项方向】未将 {mentioned} 情况写入当前事项事实表；请为 {mentioned} 单独建档。")
         lines.append("")
     elif resolved_compare:
         lines.append("【已确认仅作邻楼对比参考】已隔离展示授权邻楼参考，严禁写入本楼事实或定级结论。")
         lines.append("")
 
-    lines.append("【本次自述（当前输入与已确认事实）】")
-    for sline in self_report_lines or ["暂未录入自述或确认事实"]:
-        lines.append(f"- {sline}")
-    lines.append("")
-    lines.append("【档案记载（仅历史记录，不作本次结论）】")
-    if history_items:
-        for item in history_items:
-            lines.append(f"- [{item['date']}｜{item['cell_ref']}] {item['field_label']}：{item['content']}")
+    if resolved_intent == "history_playback":
+        if history_events:
+            lines.append(f"已调取 {short_alias} 共 {len(history_events)} 条历史档案记载（完整字段见右侧「历史档案记载」）：")
+            for hev in history_events:
+                parts = [
+                    hev.get("date_label") or "日期未知",
+                    hev.get("damage_desc") or "未记录损坏描述",
+                ]
+                if hev.get("project_type"):
+                    parts.append(f"项目类型：{hev['project_type']}")
+                if hev.get("appraisal_name") or hev.get("appraisal_type"):
+                    parts.append(f"鉴定类型：{hev.get('appraisal_name') or hev.get('appraisal_type')}")
+                if hev.get("basis_text"):
+                    parts.append(f"依据：{hev['basis_text']}")
+                concl = hev.get("conclusion_name") or hev.get("conclusion_raw") or hev.get("grade_raw")
+                if concl:
+                    parts.append(f"结论：{concl}")
+                lines.append("- " + " ｜ ".join(parts))
+        else:
+            if building_id is None:
+                lines.append("当前尚未绑定具体楼幢，请直接输入要查询的楼幢编号或地址，我将为您定位并调取历史档案。")
+            else:
+                lines.append(f"当前 {short_alias} 暂无已发布的历史检测档案。")
+    elif pending_qs:
+        first_qid = str(pending_qs[0].get("question_id") or "")
+        hist_hint = (
+            f"已调取 {len(history_events)} 条历史档案（详见右侧「历史档案记载」）。"
+            if history_events
+            else "暂未检索到该楼已发布的历史档案。"
+        )
+        if first_qid == "q_assessment_purpose":
+            lines.append(f"已关联 {short_alias}，{hist_hint}")
+            lines.append("为确保后续核查口径与适用标准准确，请先确认本次需求类型（也可直接跳过）：")
+        elif user_text and user_text.startswith("事实确认/更新："):
+            confirmed_txt = user_text.removeprefix("事实确认/更新：").strip()
+            lines.append(f"已记录：{confirmed_txt}。请继续确认下一项：")
+        else:
+            lines.append(f"已收到您的描述并关联 {short_alias}，{hist_hint}")
+            lines.append("请先确认以下现场信息，确认完成后将为您整理规则核查结论：")
     else:
-        lines.append("- 未检索到本楼已发布的历史台账记录。")
-    lines.append("")
-    lines.append("【规则核查与缺证判断】")
-    for rc in rule_eval.risk_conclusions:
-        lines.append(f"- {rc}")
-    for tv in rule_eval.track_verdicts.values():
-        lines.append(f"- [{tv.track}] {tv.summary_text}")
-    if rule_eval.missing_materials:
-        lines.append("【待补材料与核实清单】")
-        for idx, m in enumerate(rule_eval.missing_materials, start=1):
-            lines.append(f"{idx}. {m}")
+        lines.append("【本次自述（当前输入与已确认事实）】")
+        for sline in self_report_lines or ["暂未录入自述或确认事实"]:
+            lines.append(f"- {sline}")
+        lines.append("")
+        lines.append("【档案记载（仅历史记录，不作本次结论）】")
+        if history_items:
+            for item in history_items:
+                lines.append(f"- [{item['date']}｜{item['cell_ref']}] {item['field_label']}：{item['content']}")
+        else:
+            lines.append("- 未检索到本楼已发布的历史台账记录。")
+        lines.append("")
+        lines.append("【研判结论】" if not halt_on_emergency else "【规则核查与缺证判断】")
+        for rc in rule_eval.risk_conclusions:
+            lines.append(f"- {rc}")
+        for tv in rule_eval.track_verdicts.values():
+            lines.append(f"- [{tv.track}] {tv.summary_text}")
+        if rule_eval.missing_materials:
+            lines.append("【待补材料与核实清单】")
+            for idx, m in enumerate(rule_eval.missing_materials, start=1):
+                lines.append(f"{idx}. {m}")
 
     # Build controlled claims (current_case facts + self_history + neighbor_case + standard_clause)
     claims: list[dict[str, Any]] = []
@@ -1411,7 +1583,7 @@ def evaluate_s6_turn(
         )
 
     out = _build_turn_output(
-        status="emergency" if emergency_active else ("asking" if pending_qs else "answered"),
+        status="emergency" if (emergency_active and halt_on_emergency) else ("asking" if pending_qs else "answered"),
         intent=resolved_intent,
         emergency_active=emergency_active,
         warning=warning,
@@ -1419,6 +1591,7 @@ def evaluate_s6_turn(
         building_alias=building_alias,
         short_alias=short_alias,
         history_items=history_items,
+        history_events=history_events,
         report_clauses=report_clauses,
         all_evidence=all_evidence,
         facts=facts,

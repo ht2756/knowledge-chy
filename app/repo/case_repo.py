@@ -8,6 +8,7 @@ from typing import Any
 from sqlalchemy import Connection, text
 
 from app.repo.evidence_repo import ensure_case_fact_evidence_token
+from app.services.auth import is_all_org_access
 
 
 def get_active_publish_id(conn: Connection) -> int | None:
@@ -169,6 +170,11 @@ def get_case_for_org(
 ) -> dict[str, Any] | None:
     """Fetch an assessment_case strictly scoped to org_code."""
     lock_sql = " FOR UPDATE" if for_update else ""
+    params: dict[str, Any] = {"case_id": case_id}
+    org_sql = ""
+    if not is_all_org_access(org_code):
+        org_sql = " AND org_code = :org_code"
+        params["org_code"] = org_code
     row = conn.execute(
         text(
             f"""
@@ -179,11 +185,11 @@ def get_case_for_org(
                 created_by, created_at, updated_at
             FROM assessment_case
             WHERE case_id = :case_id
-              AND org_code = :org_code
+              {org_sql}
             LIMIT 1{lock_sql}
             """
         ),
-        {"case_id": case_id, "org_code": org_code},
+        params,
     ).mappings().first()
     return dict(row) if row is not None else None
 
@@ -236,9 +242,14 @@ def get_conversation_with_case_for_org(
     org_code: str,
 ) -> dict[str, Any] | None:
     """Fetch conversation joined with org-scoped assessment_case."""
+    params: dict[str, Any] = {"conversation_id": conversation_id}
+    org_sql = ""
+    if not is_all_org_access(org_code):
+        org_sql = " AND ac.org_code = :org_code"
+        params["org_code"] = org_code
     row = conn.execute(
         text(
-            """
+            f"""
             SELECT
                 c.conversation_id,
                 c.case_id,
@@ -257,11 +268,11 @@ def get_conversation_with_case_for_org(
             FROM conversation c
             JOIN assessment_case ac ON ac.case_id = c.case_id
             WHERE c.conversation_id = :conversation_id
-              AND ac.org_code = :org_code
+              {org_sql}
             LIMIT 1
             """
         ),
-        {"conversation_id": conversation_id, "org_code": org_code},
+        params,
     ).mappings().first()
     return dict(row) if row is not None else None
 
@@ -683,27 +694,92 @@ def bump_case_fact_version(
     new_status: str = "confirming_facts",
 ) -> int | None:
     """Optimistic lock update on assessment_case.fact_version."""
+    params: dict[str, Any] = {
+        "case_id": case_id,
+        "expected_fact_version": expected_fact_version,
+        "new_status": new_status,
+    }
+    org_sql = ""
+    if not is_all_org_access(org_code):
+        org_sql = " AND org_code = :org_code"
+        params["org_code"] = org_code
     row = conn.execute(
         text(
-            """
+            f"""
             UPDATE assessment_case
             SET fact_version = fact_version + 1,
                 status = :new_status,
                 updated_at = now()
             WHERE case_id = :case_id
-              AND org_code = :org_code
+              {org_sql}
               AND fact_version = :expected_fact_version
             RETURNING fact_version
             """
         ),
-        {
-            "case_id": case_id,
-            "org_code": org_code,
-            "expected_fact_version": expected_fact_version,
-            "new_status": new_status,
-        },
+        params,
     ).first()
     return int(row[0]) if row is not None else None
+
+
+def bind_case_building(
+    conn: Connection,
+    *,
+    case_id: int,
+    org_code: str,
+    building_id: int,
+) -> None:
+    """Bind a building_id onto a previously unbound assessment_case."""
+    params: dict[str, Any] = {"case_id": case_id, "building_id": building_id}
+    org_sql = ""
+    if not is_all_org_access(org_code):
+        org_sql = " AND org_code = :org_code"
+        params["org_code"] = org_code
+    conn.execute(
+        text(
+            f"""
+            UPDATE assessment_case
+            SET building_id = :building_id,
+                updated_at = now()
+            WHERE case_id = :case_id
+              {org_sql}
+              AND building_id IS NULL
+            """
+        ),
+        params,
+    )
+
+
+def update_case_tracks_and_editions(
+    conn: Connection,
+    *,
+    case_id: int,
+    org_code: str,
+    tracks: list[str],
+    selected_editions: list[dict[str, Any]],
+) -> None:
+    """Update assessment_case tracks and selected_editions when purpose is clarified."""
+    params: dict[str, Any] = {
+        "case_id": case_id,
+        "tracks": tracks,
+        "selected_editions": json.dumps(selected_editions, ensure_ascii=False),
+    }
+    org_sql = ""
+    if not is_all_org_access(org_code):
+        org_sql = " AND org_code = :org_code"
+        params["org_code"] = org_code
+    conn.execute(
+        text(
+            f"""
+            UPDATE assessment_case
+            SET tracks = :tracks,
+                selected_editions = CAST(:selected_editions AS JSONB),
+                updated_at = now()
+            WHERE case_id = :case_id
+              {org_sql}
+            """
+        ),
+        params,
+    )
 
 
 def update_case_status(
@@ -894,6 +970,22 @@ def verify_user_and_case_access(
     case_id: int,
 ) -> bool:
     """Verify active user membership and org-scoped access to case_id."""
+    if is_all_org_access(org_code):
+        row = conn.execute(
+            text(
+                """
+                SELECT 1
+                FROM users u
+                JOIN assessment_case ac ON ac.case_id = :case_id
+                WHERE u.user_id = :user_id
+                  AND u.org_code = :org_code
+                  AND u.active = true
+                LIMIT 1
+                """
+            ),
+            {"user_id": user_id, "org_code": org_code, "case_id": case_id},
+        ).first()
+        return row is not None
     row = conn.execute(
         text(
             """
@@ -1253,11 +1345,14 @@ def list_authorized_neighbor_chunks(
     if publish_id is None:
         return []
     params: dict[str, Any] = {
-        "org_code": org_code,
         "publish_id": int(publish_id),
         "track": track,
         "limit": max(1, int(limit)),
     }
+    org_sql = ""
+    if not is_all_org_access(org_code):
+        org_sql = " AND kc.org_code = :org_code"
+        params["org_code"] = org_code
     excl_sql = ""
     if exclude_building_id is not None:
         excl_sql = " AND kc.building_id <> :exclude_building_id"
@@ -1292,10 +1387,10 @@ def list_authorized_neighbor_chunks(
              AND pts.inspection_id = kc.inspection_id
             WHERE kc.corpus = 'case'
               AND kc.active = true
-              AND kc.org_code = :org_code
               AND kc.publish_id = :publish_id
               AND kc.track = :track
               AND wi.status = 'ready'
+              {org_sql}
               {excl_sql}
             ORDER BY kc.building_id, (kc.view = 'summary') DESC, kc.detection_date DESC NULLS LAST, kc.chunk_id ASC
             LIMIT :limit

@@ -192,6 +192,20 @@ def test_evidence_projections_and_redaction_isolation(
     assert jnb["neighbor_alias"] == "邻楼参考-B1"
     assert jnb["detection_date"] == "2022-05-10"
     assert jnb["date_unknown"] is False
+    assert jnb["grade_code"] == "Csu"
+    assert jnb["conclusion_raw"] == "Csu"
+    assert jnb["damage_desc"] == "B楼独有记录：B楼山墙斜向裂缝"
+    assert jnb["suggestion"] == "建议对邻楼裂缝进行加固"
+    assert jnb["editions"] == ["DB11/ 637-2015"]
+    assert jnb["edition_details"] == [
+        {
+            "edition_id": "DB11/ 637-2015",
+            "code": "DB11/T 637-2024",
+            "name": "房屋结构综合安全性鉴定标准",
+            "version": "2015",
+            "status": "废止",
+        }
+    ]
     assert "target_ref" not in jnb
     assert "pdf_url" not in jnb or jnb["pdf_url"] is None
     assert "building_id" not in jnb

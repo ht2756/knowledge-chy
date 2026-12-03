@@ -14,8 +14,13 @@ from sqlalchemy.exc import IntegrityError
 from app.api.deps import build_capabilities_payload, get_current_user
 from app.config import get_settings
 from app.db import db_begin, db_connect, run_db_read
-from app.repo.building_repo import assert_publish_snapshot_exists, get_building_summary
+from app.repo.building_repo import (
+    assert_publish_snapshot_exists,
+    get_building_summary,
+    search_buildings,
+)
 from app.repo.case_repo import (
+    bind_case_building,
     bump_case_fact_version,
     create_assessment_case,
     create_conversation,
@@ -36,6 +41,7 @@ from app.repo.case_repo import (
     record_fact_and_bump_version,
     set_pending_building_clarification,
     update_case_status,
+    update_case_tracks_and_editions,
     update_turn_snapshot_response,
 )
 from app.repo.evidence_repo import get_verified_clauses_for_edition
@@ -61,16 +67,168 @@ from app.services.s3_qa import (
     normalize_fact_answer,
 )
 from app.services.sse_service import stream_case_events
-from core.questions import SLOT_BY_KEY, UNKNOWN_ANSWER_OPTIONS, detect_building_switch_intent
+from core.questions import (
+    SLOT_BY_KEY,
+    UNKNOWN_ANSWER_OPTIONS,
+    detect_building_switch_intent,
+    extract_facts_from_user_text,
+    resolve_tracks_for_purpose,
+)
+from core.report import build_excel_conclusion
 
 router = APIRouter(tags=["cases"])
 
 VALID_TRACKS = frozenset({"repair_fund", "safety"})
 
 
+def _try_bind_building_from_text(
+    conn: Any,
+    *,
+    org_code: str,
+    user_text: str,
+) -> dict[str, Any] | None:
+    """Match an authorized building by zhuang_id, unique_code, or address mentioned in text."""
+    raw = (user_text or "").strip()
+    if not raw:
+        return None
+    low = raw.lower()
+    candidates = search_buildings(conn, org_code=org_code, q="", limit=None)
+    matched: list[dict[str, Any]] = []
+    for b in candidates:
+        tokens = [
+            str(b.get("zhuang_id") or "").strip(),
+            str(b.get("unique_code") or "").strip(),
+            str(b.get("address") or "").strip(),
+        ]
+        if any(tok and len(tok) >= 4 and tok.lower() in low for tok in tokens):
+            matched.append(b)
+    if len(matched) == 1:
+        return matched[0]
+    return None
+
+
 def _payload_sha256(data: dict[str, Any]) -> str:
     canonical = json.dumps(data, ensure_ascii=False, sort_keys=True)
     return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
+
+
+def _extract_and_record_user_facts(
+    conn: Any,
+    *,
+    case_row: dict[str, Any],
+    org_code: str,
+    user_text: str,
+    current_fv: int,
+    actor: str,
+    facts: list[dict[str, Any]],
+) -> tuple[int, list[dict[str, Any]]]:
+    """Extract facts from user text without overwriting confirmed/unknown answers."""
+    existing_keys = {
+        str(f.get("fact_key") or "")
+        for f in facts
+        if str(f.get("verify_status") or "") in {"confirmed", "unknown"}
+    }
+    extracted = extract_facts_from_user_text(
+        user_text,
+        tracks=("repair_fund", "safety"),
+    )
+    updated = False
+    for qid, fkey, norm_val, v_status in extracted:
+        if fkey in existing_keys:
+            continue
+        new_fv, _bumped = record_fact_and_bump_version(
+            conn,
+            case_id=int(case_row["case_id"]),
+            org_code=org_code,
+            question_id=qid,
+            fact_key=fkey,
+            fact_value={"value": norm_val},
+            source="user",
+            verify_status=v_status,
+            current_fact_version=current_fv,
+            from_status=str(case_row["status"]),
+            actor=actor,
+            building_id=case_row.get("building_id"),
+        )
+        current_fv = new_fv
+        case_row["fact_version"] = new_fv
+        case_row["status"] = "confirming_facts"
+        existing_keys.add(fkey)
+        updated = True
+        if fkey == "assessment.purpose_type":
+            new_tracks, _ = resolve_tracks_for_purpose(
+                norm_val,
+                fallback=list(case_row.get("tracks") or ["repair_fund"]),
+            )
+            if new_tracks != list(case_row.get("tracks") or []):
+                new_eds = get_active_editions_for_tracks(conn, new_tracks)
+                update_case_tracks_and_editions(
+                    conn,
+                    case_id=int(case_row["case_id"]),
+                    org_code=org_code,
+                    tracks=new_tracks,
+                    selected_editions=new_eds,
+                )
+                case_row["tracks"] = new_tracks
+                case_row["selected_editions"] = new_eds
+    if updated:
+        return current_fv, list_active_facts(conn, case_id=int(case_row["case_id"]))
+    return current_fv, facts
+
+
+def _apply_preliminary_excel_conclusion(
+    conn: Any,
+    *,
+    conversation_id: int,
+    case_row: dict[str, Any],
+    qa: Any,
+    facts: list[dict[str, Any]],
+    inference_tracks: list[dict[str, Any]],
+) -> None:
+    """Attach Excel 5-column preliminary conclusion & concise answer in unmasked mode."""
+    if not get_settings().internal_unmasked_mode:
+        return
+    if getattr(qa, "questions", None):
+        return
+    if getattr(qa, "intent", "") in {"history_playback", "out_of_scope", "old_standard"}:
+        return
+    pending = getattr(qa, "pending_building_clarification", None)
+    if isinstance(pending, dict) and pending.get("status") == "pending":
+        return
+
+    user_msgs = [
+        str(m.get("content") or "").strip()
+        for m in list_messages(conn, conversation_id=conversation_id)
+        if str(m.get("role") or "") == "user"
+        and str(m.get("content") or "").strip()
+        and not str(m.get("content") or "").strip().startswith("事实确认/更新：")
+    ]
+    initial_desc = user_msgs[0] if user_msgs else ""
+    history_events = (
+        (qa.sections_preview or {}).get("history_playback", {}).get("events") or []
+    )
+    excel = build_excel_conclusion(
+        tracks=list(case_row.get("tracks") or ["repair_fund", "safety"]),
+        facts=facts,
+        inference_tracks=inference_tracks,
+        history_events=history_events,
+        initial_description=initial_desc,
+        building_label=str(getattr(qa, "building_alias", "") or ""),
+        emergency_active=bool(getattr(qa, "emergency_active", False)),
+    )
+    if isinstance(qa.sections_preview, dict):
+        qa.sections_preview["excel_conclusion"] = excel
+    if isinstance(qa.report_sections, dict):
+        qa.report_sections["excel_conclusion"] = excel
+    qa.answer = (
+        f"【{excel['title']}｜{excel['severity_badge']}】\n"
+        f"- 现场检查检测情况及主要损坏：{excel['damage_and_inspection']}\n"
+        f"- 鉴定结论：{excel['conclusion_code']}\n"
+        f"- 鉴定结论名称：{excel['conclusion_name']}\n"
+        f"- 鉴定结论解释：{excel['conclusion_explanation']}\n"
+        f"- 验算评级结果：{excel['rating_result']}\n"
+        f"- 处理建议结论：{excel['suggestion_conclusion']}"
+    )
 
 
 def _serialize_turn_response(
@@ -169,6 +327,10 @@ def create_case(
             if workflow_version == "s3"
             else "未绑定台账楼幢（新建评估）"
         )
+        short_alias = "新建评估房屋"
+        building_code = None
+        address = None
+        display_name = None
         if payload.building_id is not None:
             b_summary = get_building_summary(
                 conn,
@@ -182,6 +344,10 @@ def create_case(
                     detail="未找到该楼幢或当前机构无权访问",
                 )
             building_alias = b_summary["building_alias"]
+            short_alias = b_summary["short_alias"]
+            building_code = b_summary.get("building_code")
+            address = b_summary.get("address")
+            display_name = b_summary.get("display_name")
 
         selected_editions = get_active_editions_for_tracks(conn, tracks)
         created = create_assessment_case(
@@ -196,11 +362,49 @@ def create_case(
             initial_description=payload.initial_description,
             workflow_version=workflow_version,
         )
+        new_case_id = int(created["case_id"])
+        if workflow_version != "s3":
+            if payload.purpose_ambiguous:
+                insert_confirmed_fact_for_version(
+                    conn,
+                    case_id=new_case_id,
+                    question_id="q_assessment_purpose",
+                    fact_key="assessment.purpose_type",
+                    fact_value={"value": None},
+                    source="system",
+                    verify_status="pending",
+                    fact_version=int(created["fact_version"]),
+                    org_code=current_user.org_code,
+                    building_id=payload.building_id,
+                )
+            elif payload.initial_purpose and payload.initial_purpose.strip():
+                try:
+                    p_val, p_status = normalize_fact_answer(
+                        "q_assessment_purpose", payload.initial_purpose.strip()
+                    )
+                except ValueError:
+                    p_val, p_status = payload.initial_purpose.strip(), "confirmed"
+                insert_confirmed_fact_for_version(
+                    conn,
+                    case_id=new_case_id,
+                    question_id="q_assessment_purpose",
+                    fact_key="assessment.purpose_type",
+                    fact_value={"value": p_val},
+                    source="user",
+                    verify_status=p_status,
+                    fact_version=int(created["fact_version"]),
+                    org_code=current_user.org_code,
+                    building_id=payload.building_id,
+                )
 
     return CreateCaseResponse(
         case_id=int(created["case_id"]),
         building_id=created["building_id"],
         building_alias=building_alias,
+        short_alias=short_alias,
+        building_code=building_code,
+        address=address,
+        display_name=display_name,
         publish_id=int(created["publish_id"]),
         tracks=list(created["tracks"]),
         selected_editions=list(created["selected_editions"] or []),
@@ -272,6 +476,11 @@ def get_case_detail(
             else "未绑定台账楼幢（新建评估）"
         )
         short_alias = "新建评估房屋"
+        building_code = None
+        zhuang_id = None
+        unique_code = None
+        address = None
+        display_name = None
         if case_row["building_id"] is not None:
             b_summary = get_building_summary(
                 conn,
@@ -283,6 +492,11 @@ def get_case_detail(
             assert b_summary is not None
             building_alias = b_summary["building_alias"]
             short_alias = b_summary["short_alias"]
+            building_code = b_summary.get("building_code")
+            zhuang_id = b_summary.get("zhuang_id")
+            unique_code = b_summary.get("unique_code")
+            address = b_summary.get("address")
+            display_name = b_summary.get("display_name")
 
         conv = get_latest_conversation_for_case(conn, case_id=case_id)
         messages_raw = (
@@ -366,6 +580,8 @@ def get_case_detail(
         facts_rows = list_active_facts(conn, case_id=case_id)
         facts_out: list[dict[str, Any]] = []
         for f in facts_rows:
+            if str(f.get("verify_status") or "") == "pending":
+                continue
             qid = f.get("question_id")
             fkey = str(f["fact_key"])
             qdef = QUESTION_BY_ID.get(str(qid)) if qid else None
@@ -399,6 +615,11 @@ def get_case_detail(
         building_id=case_row["building_id"],
         building_alias=building_alias,
         short_alias=short_alias,
+        building_code=building_code,
+        zhuang_id=zhuang_id,
+        unique_code=unique_code,
+        address=address,
+        display_name=display_name,
         publish_id=case_row["publish_id"],
         tracks=tracks,
         selected_editions=list(case_row["selected_editions"] or []),
@@ -621,6 +842,28 @@ def send_message(
             else:
                 # Wave-04 S6 multi-track flow
                 pending_clar = case_row.get("pending_building_clarification")
+                just_bound_building = False
+                if (
+                    case_row.get("building_id") is None
+                    and get_settings().internal_unmasked_mode
+                    and payload.text
+                ):
+                    matched_b = _try_bind_building_from_text(
+                        conn,
+                        org_code=current_user.org_code,
+                        user_text=payload.text,
+                    )
+                    if matched_b is not None:
+                        new_bid = int(matched_b["building_id"])
+                        bind_case_building(
+                            conn,
+                            case_id=case_id,
+                            org_code=current_user.org_code,
+                            building_id=new_bid,
+                        )
+                        case_row["building_id"] = new_bid
+                        just_bound_building = True
+
                 short_alias = None
                 if case_row.get("building_id") is not None:
                     bs = get_building_summary(
@@ -636,7 +879,9 @@ def send_message(
                     current_building_label=short_alias,
                 )
                 need_clarify_pause = bool(
-                    switch_det.needs_clarification and payload.clarification_choice is None
+                    not just_bound_building
+                    and switch_det.needs_clarification
+                    and payload.clarification_choice is None
                 )
 
                 if emergency_from_text and not need_clarify_pause:
@@ -666,13 +911,101 @@ def send_message(
                 )
 
                 facts = list_active_facts(conn, case_id=case_id)
+                pending_purpose = any(
+                    f.get("question_id") == "q_assessment_purpose"
+                    and str(f.get("verify_status") or "") == "pending"
+                    for f in facts
+                )
+                effective_intent = payload.intent
+                if just_bound_building and effective_intent == "auto":
+                    if str(case_row.get("case_mode") or "") == "history_playback":
+                        effective_intent = "history_playback"
+                    else:
+                        latest_snap = get_latest_turn_snapshot(conn, case_id=case_id)
+                        prev_snap_intent = (
+                            str((latest_snap or {}).get("response_json", {}).get("intent") or "")
+                        )
+                        if prev_snap_intent == "history_playback":
+                            effective_intent = "history_playback"
+                        elif any(k in (payload.text or "") for k in ("历史", "档案", "回放", "台账")):
+                            effective_intent = "history_playback"
+                        else:
+                            effective_intent = "new_case"
+                if pending_purpose and not need_clarify_pause and payload.text:
+                    txt_clean = payload.text.strip()
+                    matched_purpose: str | None = None
+                    if any(k in txt_clean for k in ("两者", "两项", "都要")):
+                        matched_purpose = "维修资金+安全鉴定"
+                    elif any(k in txt_clean for k in ("维修资金", "维修基金", "专项维修", "公维")):
+                        matched_purpose = "专项维修资金使用"
+                    elif any(k in txt_clean for k in ("安全鉴定", "安全性鉴定", "结构安全", "危房", "抗震")):
+                        matched_purpose = "房屋安全鉴定"
+                    elif any(k in txt_clean for k in ("日常", "巡检", "一般修缮")):
+                        matched_purpose = "日常巡检/一般修缮"
+                    elif any(k in txt_clean for k in ("只看历史", "仅查历史", "查历史")):
+                        matched_purpose = "仅查历史档案"
+                    elif any(k in txt_clean for k in ("跳过", "不知道", "不确定")):
+                        matched_purpose = "不知道"
+                    if matched_purpose is not None:
+                        p_val, p_status = normalize_fact_answer("q_assessment_purpose", matched_purpose)
+                        new_fv, _bumped = record_fact_and_bump_version(
+                            conn,
+                            case_id=case_id,
+                            org_code=current_user.org_code,
+                            question_id="q_assessment_purpose",
+                            fact_key="assessment.purpose_type",
+                            fact_value={"value": p_val},
+                            source="user",
+                            verify_status=p_status,
+                            current_fact_version=current_fv,
+                            from_status=str(case_row["status"]),
+                            actor=current_user.username,
+                            building_id=case_row.get("building_id"),
+                        )
+                        current_fv = new_fv
+                        case_row["fact_version"] = new_fv
+                        new_tracks, intent_override = resolve_tracks_for_purpose(
+                            p_val,
+                            fallback=list(case_row.get("tracks") or ["repair_fund"]),
+                        )
+                        if new_tracks != list(case_row.get("tracks") or []):
+                            new_eds = get_active_editions_for_tracks(conn, new_tracks)
+                            update_case_tracks_and_editions(
+                                conn,
+                                case_id=case_id,
+                                org_code=current_user.org_code,
+                                tracks=new_tracks,
+                                selected_editions=new_eds,
+                            )
+                            case_row["tracks"] = new_tracks
+                            case_row["selected_editions"] = new_eds
+                        if intent_override and effective_intent == "auto":
+                            effective_intent = intent_override
+                        facts = list_active_facts(conn, case_id=case_id)
+
+                if (
+                    get_settings().internal_unmasked_mode
+                    and not need_clarify_pause
+                    and payload.text
+                    and effective_intent not in {"history_playback", "old_standard", "out_of_scope"}
+                ):
+                    current_fv, facts = _extract_and_record_user_facts(
+                        conn,
+                        case_row=case_row,
+                        org_code=current_user.org_code,
+                        user_text=payload.text,
+                        current_fv=current_fv,
+                        actor=current_user.username,
+                        facts=facts,
+                    )
+
                 qa = evaluate_s6_turn(
                     conn,
                     case_row=case_row,
                     org_code=current_user.org_code,
                     facts=facts,
                     user_text=payload.text,
-                    requested_intent=payload.intent,
+                    requested_intent=effective_intent,
                     emergency_from_text=emergency_from_text,
                     clarification_choice=payload.clarification_choice,
                     pending_clarification_state=pending_clar if isinstance(pending_clar, dict) else None,
@@ -706,6 +1039,14 @@ def send_message(
                         user_text=payload.text,
                         intent=qa.intent,
                         emergency_from_text=emergency_from_text,
+                    )
+                    _apply_preliminary_excel_conclusion(
+                        conn,
+                        conversation_id=conversation_id,
+                        case_row=case_row,
+                        qa=qa,
+                        facts=facts,
+                        inference_tracks=inference_tracks,
                     )
 
                 assistant_msg = insert_message(
@@ -928,6 +1269,25 @@ def confirm_case_fact(
         case_row_updated = dict(case_row)
         case_row_updated["fact_version"] = new_fv
 
+        if payload.question_id == "q_assessment_purpose" and workflow_version != "s3":
+            new_tracks, intent_override = resolve_tracks_for_purpose(
+                display_val,
+                fallback=list(case_row.get("tracks") or ["repair_fund"]),
+            )
+            if new_tracks != list(case_row.get("tracks") or []):
+                new_eds = get_active_editions_for_tracks(conn, new_tracks)
+                update_case_tracks_and_editions(
+                    conn,
+                    case_id=case_id,
+                    org_code=current_user.org_code,
+                    tracks=new_tracks,
+                    selected_editions=new_eds,
+                )
+                case_row_updated["tracks"] = new_tracks
+                case_row_updated["selected_editions"] = new_eds
+            if intent_override:
+                prev_intent = intent_override
+
         if workflow_version == "s3":
             qa = evaluate_s3_turn(
                 conn,
@@ -957,6 +1317,14 @@ def confirm_case_fact(
                 facts=facts,
                 evidence_refs=[e["evidence_id"] for e in qa.evidence],
                 intent=prev_intent,
+            )
+            _apply_preliminary_excel_conclusion(
+                conn,
+                conversation_id=conversation_id,
+                case_row=case_row_updated,
+                qa=qa,
+                facts=facts,
+                inference_tracks=inference_tracks,
             )
             next_status = "asking" if qa.questions else "inferring"
 

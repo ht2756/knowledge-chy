@@ -7,6 +7,34 @@ from fractions import Fraction
 CLASSES = {'repair_fund': ('eligible', 'ineligible'), 'safety': ('Asu', 'Bsu', 'Csu', 'Dsu')}
 FACTS = ('within_warranty', 'private_noncommon', 'improper_use_or_third_party')
 
+# 前两名接近的判定阈值。top<60% 必须同时满足前两名差距 <20 个百分点，
+# 否则一个 60%/15% 的明确倾向会被误判成“接近”。
+NEAR_TIE_TOP_PROB = 0.60
+NEAR_TIE_GAP = 0.10
+NEAR_TIE_TOP_GAP = 0.20
+
+
+def is_near_tie_distribution(distribution) -> bool:
+    """Return True when the top two grades are too close to publish one as the sole tendency."""
+    pairs = sorted(
+        (
+            (str(label), float(weight or 0.0))
+            for label, weight in (distribution or {}).items()
+            if float(weight or 0.0) > 0
+        ),
+        key=lambda item: item[1],
+        reverse=True,
+    )
+    if len(pairs) < 2:
+        return False
+    top_prob = pairs[0][1]
+    # Round before comparing so an exact 0.10 gap is not flipped by binary float noise
+    # (0.60 - 0.50 == 0.09999999999999998).
+    gap = round(top_prob - pairs[1][1], 6)
+    if gap < NEAR_TIE_GAP:
+        return True
+    return top_prob < NEAR_TIE_TOP_PROB and gap < NEAR_TIE_TOP_GAP
+
 
 @dataclass(frozen=True)
 class Neighbor:

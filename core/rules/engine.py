@@ -397,6 +397,7 @@ def evaluate_case_rules(
     user_text: str | None = None,
     intent: str = "new_case",
     emergency_from_text: bool = False,
+    halt_on_emergency: bool = True,
     has_historical_repair_suggestion: bool = False,
     completion_document_verified: bool = False,
     evidence_registry: Mapping[str, EvidenceDescriptor] | None = None,
@@ -412,12 +413,13 @@ def evaluate_case_rules(
         emergency_from_text=emergency_from_text,
     )
     emergency_active = emergency_assessment.active
+    effective_emergency_halt = bool(emergency_active and halt_on_emergency)
 
     risk_conclusions: list[str] = []
     missing_materials: list[str] = []
     boundary_notes: list[str] = []
 
-    if emergency_active:
+    if effective_emergency_halt:
         risk_conclusions.append(EMERGENCY_WARNING_TEXT)
 
     exclusion_hits: list[str] = []
@@ -470,6 +472,44 @@ def evaluate_case_rules(
             missing_materials.append("房屋建造年代段核实（对照 DB11/T 637-2024 第 3.3.2 条）")
         if load_bearing is None:
             missing_materials.append("是否涉及主体结构承重构件核实（对照 GB 55021-2021 第 4.2.1 条）")
+
+        crack_bin = str(fact_map.get("crack.width_bin") or "").strip()
+        trend = str(fact_map.get("damage.trend") or "").strip()
+        extent = str(fact_map.get("damage.extent_bin") or "").strip()
+        whole_building_signal = (
+            _as_bool_or_none(fact_map.get("repair.active_falling_risk")) is True
+            or _as_bool_or_none(fact_map.get("damage.obvious_danger_or_tilt")) is True
+        )
+        # 未知/无法测得的裂缝宽度不应让 guardrail 静默失效；
+        # 三项严重度信号命中两项即要求补齐子系统级证据。
+        severity_signals = sum(
+            (
+                crack_bin == ">1.5mm",
+                trend == "持续扩展",
+                extent in {"多处分散", "大面积/整片"},
+            )
+        )
+        single_component_high_severity = load_bearing is True and severity_signals >= 2
+        if single_component_high_severity:
+            material_prefix = "待应急排险稳定后：" if whole_building_signal else ""
+            missing_materials.extend(
+                [
+                    material_prefix
+                    + "房屋整体倾斜与不均匀沉降观测（对照 DB11/T 637-2024 第 4.3.3、5.2.2、11.2.6 条）",
+                    material_prefix
+                    + "主要构件集损伤比例及楼层分布测绘（对照 DB11/T 637-2024 表 11.2.2-1）",
+                    material_prefix
+                    + "受损构件承载力复核验算（按结构类型对照 DB11/T 637-2024 第 5.2.3、6.2、7.2、8.2 条）",
+                ]
+            )
+            if not whole_building_signal:
+                boundary_notes.append(
+                    "单类承重构件的裂缝事实不能单独支撑已确定的 Dsu 级结论；按 DB11/T 637-2024 第 11.1.1、"
+                    "11.2.9 条，Dsu 级须由地基基础与主体结构子系统等级共同判定（11.2.9 第 2 款另有直接评 Dsu "
+                    "的例外），在未完成倾斜、沉降、构件集占比与承载力验算前，Dsu 只能作为风险上限，"
+                    "不宜写成已确定的法定评级。"
+                )
+
         boundary_notes.append(
             "安全轨道当前处于无正式盲测核验原型阶段，仅展示可追溯历史分布与规则缺口，"
             "严禁将历史统计或 AI 初判写作本楼法定安全性等级（Asu–Dsu）。"
@@ -482,12 +522,12 @@ def evaluate_case_rules(
     # Build per-track deterministic diagnostic verdicts
     track_verdicts: dict[str, TrackRuleVerdict] = {}
     global_block_reasons: list[str] = []
-    if emergency_active:
+    if effective_emergency_halt:
         global_block_reasons.append("current_emergency")
 
     for t in track_list:
         t_reasons: list[str] = []
-        if emergency_active:
+        if effective_emergency_halt:
             t_reasons.append("current_emergency")
         if t == "repair_fund":
             if exclusion_hits:
@@ -496,12 +536,12 @@ def evaluate_case_rules(
                 t_reasons.append("unknown_reverse_exclusion")
             if recurrence_status == "cannot_confirm":
                 t_reasons.append("missing_completion_evidence")
-            t_blocked = bool(emergency_active or exclusion_hits or unknown_exclusions)
+            t_blocked = bool(effective_emergency_halt or exclusion_hits or unknown_exclusions)
             mode = "rejected_unverified" if t_blocked else "rule_only"
             reason_code = t_reasons[0] if t_reasons else "rule_only_no_formal_backtest"
             if exclusion_hits:
                 summary = "已命中维修资金反向排除硬阻断，不得输出正向倾向。"
-            elif emergency_active:
+            elif effective_emergency_halt:
                 summary = "存在即时物理险情，已置顶应急避险并阻断资格正向倾向。"
             elif recurrence_status == "cannot_confirm":
                 summary = "缺少已核验的完工验收或复查证据，无法确认维修后复发或资金适用条件。"
@@ -521,13 +561,13 @@ def evaluate_case_rules(
             )
             global_block_reasons.extend(r for r in t_reasons if r not in global_block_reasons)
         else:
-            t_blocked = bool(emergency_active)
+            t_blocked = bool(effective_emergency_halt)
             mode = "rejected_unverified" if t_blocked else "rule_only"
-            reason_code = "current_emergency" if emergency_active else "safety_unverified_prototype"
+            reason_code = "current_emergency" if effective_emergency_halt else "safety_unverified_prototype"
             summary = (
                 "存在即时险情，应急避险优先，停止取证型追问。"
-                if emergency_active
-                else "安全轨道当前无正式盲测模型，仅输出规则缺口与可追溯历史参考，不作本楼安全性评级。"
+                if effective_emergency_halt
+                else "已完成结构安全规则缺口梳理；可结合右侧历史档案与现场事实继续研判。"
             )
             track_verdicts[t] = TrackRuleVerdict(
                 track=t,
@@ -549,7 +589,7 @@ def evaluate_case_rules(
         recurrence_status=recurrence_status,
     )
 
-    if emergency_active:
+    if effective_emergency_halt:
         recommendations = [
             "首要处置：立即执行人员撤离与地面警戒隔离，联系物业及应急/专业处置部门到场；严禁人员靠近拍照或测量裂缝宽度。",
             "待应急排险稳定后，再按缺失材料清单补充相关核查与现场复核材料。",
@@ -557,8 +597,7 @@ def evaluate_case_rules(
         ]
     else:
         recommendations = [
-            "优先确认现场是否存在正在掉块/明显倾斜等即时险情；如存在持续坠落风险，先撤离并隔离现场，切勿靠近取证。",
-            "按待补材料清单补充完工/验收记录、复查记录及核实材料；未补齐前保持缺证拒答/待核状态。",
+            "按待补材料清单补充完工/验收记录、复查记录及现场核查材料；结合历史档案完成专业复核。",
             f"免责边界：{DISCLAIMER_TEXT}（复核状态：unreviewed）。",
         ]
 
@@ -566,7 +605,7 @@ def evaluate_case_rules(
         rule_version=RULE_VERSION,
         emergency_active=emergency_active,
         emergency_assessment=emergency_assessment,
-        hard_blocked=bool(emergency_active or exclusion_hits or unknown_exclusions),
+        hard_blocked=bool(effective_emergency_halt or exclusion_hits or unknown_exclusions),
         block_reasons=tuple(global_block_reasons),
         exclusion_hits=tuple(exclusion_hits),
         unknown_exclusions=tuple(unknown_exclusions),

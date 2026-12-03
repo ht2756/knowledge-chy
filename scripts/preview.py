@@ -152,7 +152,8 @@ def start() -> dict:
         env = {k: os.environ[k] for k in ("PATH", "HOME", "LANG") if k in os.environ}
         env.update(DATABASE_URL=database_url, APP_ENV="dev", PYTHON_DOTENV_DISABLED="1",
                    SESSION_SECRET=secrets.token_urlsafe(40), REPORT_OUTPUT_DIR=str(RUNTIME / "reports"),
-                   WAVE04_PROTOTYPE_ENABLED="true", FIELD_REVIEW_WRITE_ENABLED="false", LLM_OUTBOUND_ENABLED="false")
+                   WAVE04_PROTOTYPE_ENABLED="true", FIELD_REVIEW_WRITE_ENABLED="false", LLM_OUTBOUND_ENABLED="false",
+                   INTERNAL_UNMASKED_MODE="true")
         (RUNTIME / "reports").mkdir(exist_ok=True)
         # Preserve existing immutable downloads in the clone as well as DB rows.
         original_reports = ROOT / "data" / "reports"
@@ -176,9 +177,9 @@ def start() -> dict:
             digest = hashlib.pbkdf2_hmac("sha256", login_password.encode(), bytes.fromhex(salt), 260000).hex()
             with engine.begin() as conn:
                 conn.execute(text("""INSERT INTO users(username,password_hash,org_code,role,active)
-                    VALUES('preview_analyst',:hash,'01029','analyst',true)
+                    VALUES('preview_analyst',:hash,'*','analyst',true)
                     ON CONFLICT(username) DO UPDATE SET password_hash=EXCLUDED.password_hash, active=true,
-                        role='analyst',org_code='01029'"""), {"hash": f"pbkdf2_sha256$260000${salt}${digest}"})
+                        role='analyst',org_code='*'"""), {"hash": f"pbkdf2_sha256$260000${salt}${digest}"})
             state.update(username="preview_analyst", password=login_password)
         finally:
             engine.dispose()
@@ -227,7 +228,16 @@ def refresh(state: dict) -> dict:
     env.update(DATABASE_URL=f"postgresql+psycopg://postgres:{variables['POSTGRES_PASSWORD']}@127.0.0.1:{port}/wave04_preview",
                APP_ENV="dev", PYTHON_DOTENV_DISABLED="1", SESSION_SECRET=state["session_secret"],
                REPORT_OUTPUT_DIR=str(RUNTIME / "reports"), WAVE04_PROTOTYPE_ENABLED="true",
-               FIELD_REVIEW_WRITE_ENABLED="false", LLM_OUTBOUND_ENABLED="false")
+               FIELD_REVIEW_WRITE_ENABLED="false", LLM_OUTBOUND_ENABLED="false", INTERNAL_UNMASKED_MODE="true")
+    from sqlalchemy import create_engine, text
+    engine = create_engine(env["DATABASE_URL"])
+    try:
+        with engine.begin() as conn:
+            conn.execute(
+                text("UPDATE users SET org_code='*', role='analyst', active=true WHERE username='preview_analyst'")
+            )
+    finally:
+        engine.dispose()
     api_port = urlparse(state["api_url"]).port
     state["processes"][0] = launch([str(ROOT / ".venv/bin/python"), "-m", "uvicorn", "app.main:app",
         "--host", "127.0.0.1", "--port", str(api_port), "--timeout-graceful-shutdown", "2", "--reload", "--reload-dir", str(ROOT / "app"),

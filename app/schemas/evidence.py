@@ -78,6 +78,16 @@ class NeighborChunkEvidenceOut(BaseModel):
     summary: str
     detection_date: str | None = None
     date_unknown: bool = True
+    project_type: str | None = None
+    damage_desc: str | None = None
+    appraisal_name: str | None = None
+    appraisal_type: str | None = None
+    grade_code: str | None = None
+    grade_raw: str | None = None
+    conclusion_raw: str | None = None
+    suggestion: str | None = None
+    editions: list[str] = Field(default_factory=list)
+    edition_details: list[dict[str, Any]] = Field(default_factory=list)
     available: bool = True
     reason: str | None = None
 

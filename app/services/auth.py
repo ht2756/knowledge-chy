@@ -16,8 +16,15 @@ from app.config import DEV_APP_ENVS, Settings, get_settings
 SESSION_SALT = "hskb-s3-session-v1"
 LOGIN_WINDOW_SECONDS = 60.0
 LOGIN_MAX_FAILURES = 5
+ALL_ORG_CODE = "*"
+ALL_ORG_CODES = frozenset({"*", "ALL"})
 _FAILED_LOGINS: dict[str, deque[float]] = defaultdict(deque)
 _RATE_LOCK = Lock()
+
+
+def is_all_org_access(org_code: str | None) -> bool:
+    """Return True when the account has global access across all orgs/scopes."""
+    return str(org_code or "").strip() in ALL_ORG_CODES
 
 
 def is_deterministic_pilot_hash(username: str, stored_hash: str) -> bool:

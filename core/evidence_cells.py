@@ -1,7 +1,7 @@
 """Columns approved for redacted timeline and evidence displays."""
 
 HIGHLIGHT_CELL_COLS = ['K', 'AD', 'W', 'AO', 'H', 'AH', 'AF', 'C']
-CONTEXT_CELL_COLS = ['P', 'I', 'R', 'O', 'AK', 'BE', 'M', 'BS', 'BR']
+CONTEXT_CELL_COLS = ['P', 'I', 'R', 'O', 'AK', 'BE', 'M', 'L', 'BH', 'BS', 'BR']
 PUBLIC_COLUMNS = frozenset(HIGHLIGHT_CELL_COLS + CONTEXT_CELL_COLS)
 
 

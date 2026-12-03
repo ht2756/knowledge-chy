@@ -52,6 +52,7 @@ class Settings:
     wave04_prototype_enabled: bool = False
     field_review_write_enabled: bool = False
     field_review_kind: str = "test"
+    internal_unmasked_mode: bool = False
     llm_gateway_policy_version: str = "wave04-v1"
     llm_outbound_enabled: bool = False
     llm_base_url: str = ""
@@ -120,6 +121,10 @@ def get_settings() -> Settings:
         default=False,
     )
     field_review_kind = (os.environ.get("FIELD_REVIEW_KIND") or "test").strip().lower()
+    internal_unmasked_mode = _parse_bool(
+        os.environ.get("INTERNAL_UNMASKED_MODE"),
+        default=(app_env != "test"),
+    )
     _validate_runtime_security(
         app_env,
         session_secret,
@@ -175,6 +180,7 @@ def get_settings() -> Settings:
         wave04_prototype_enabled=wave04_prototype_enabled,
         field_review_write_enabled=field_review_write_enabled,
         field_review_kind=field_review_kind,
+        internal_unmasked_mode=internal_unmasked_mode,
         llm_gateway_policy_version=llm_gateway_policy_version,
         llm_outbound_enabled=llm_outbound_enabled,
         llm_base_url=llm_base_url,

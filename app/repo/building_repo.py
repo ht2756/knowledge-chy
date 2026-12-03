@@ -18,6 +18,7 @@ from app.repo.evidence_repo import (
     get_verified_clauses_for_edition,
     is_safe_excel_cell,
 )
+from app.services.auth import is_all_org_access
 
 # Historical columns highlighted in S0-A / S0-B
 from core.evidence_cells import HIGHLIGHT_CELL_COLS, CONTEXT_CELL_COLS
@@ -102,27 +103,30 @@ def resolve_s0_building_id(
 ) -> int | None:
     """Dynamically locate the S0 pilot building_id from the given publish_id snapshot."""
     sha, sheet, row_no = _s0_source_coords()
+    params: dict[str, Any] = {
+        "publish_id": publish_id,
+        "sha": sha,
+        "sheet": sheet,
+        "row_no": row_no,
+    }
+    org_sql = ""
+    if not is_all_org_access(org_code):
+        org_sql = " AND pts.org_scope = 'assigned' AND pts.org_code = :org_code"
+        params["org_code"] = org_code
     row = conn.execute(
         text(
-            """
+            f"""
             SELECT pts.building_id
             FROM published_timeline_snapshot pts
             WHERE pts.publish_id = :publish_id
-              AND pts.org_scope = 'assigned'
-              AND pts.org_code = :org_code
+              {org_sql}
               AND pts.source_sha256 = :sha
               AND pts.sheet = :sheet
               AND pts.row_no = :row_no
             LIMIT 1
             """
         ),
-        {
-            "publish_id": publish_id,
-            "org_code": org_code,
-            "sha": sha,
-            "sheet": sheet,
-            "row_no": row_no,
-        },
+        params,
     ).first()
     return int(row[0]) if row is not None and row[0] is not None else None
 
@@ -159,12 +163,20 @@ def format_masked_aliases(
     floors_count: int | None,
     structure_type: str | None,
     is_s0_pilot: bool,
+    zhuang_id: str | None = None,
+    unique_code: str | None = None,
+    address: str | None = None,
 ) -> tuple[str, str]:
-    """Build sanitized building alias strings without any A/B/AM/AT/BG columns."""
+    """Build building alias strings; uses real building code & address in internal unmasked mode."""
     year_txt = f"{build_year}年建" if build_year else "年代未知"
     floors_txt = f"{floors_count}层" if floors_count else "层数未知"
     struct_txt = structure_type.strip() if structure_type else "结构未知"
-    short_alias = "试点 A 楼" if is_s0_pilot else f"楼幢 #{building_id}"
+    if get_settings().internal_unmasked_mode:
+        code = str(zhuang_id or unique_code or f"#{building_id}").strip()
+        addr = (address or "").strip()
+        short_alias = f"{addr}（编号 {code}）" if addr else f"编号 {code}"
+    else:
+        short_alias = "试点 A 楼" if is_s0_pilot else f"楼幢 #{building_id}"
     full_alias = f"{short_alias}｜{year_txt} · {floors_txt} · {struct_txt}"
     return full_alias, short_alias
 
@@ -187,14 +199,23 @@ def get_building_summary(
         pid = assert_publish_snapshot_exists(conn, pid_opt)
 
     s0_bid = resolve_s0_building_id(conn, org_code, publish_id=pid)
+    params: dict[str, Any] = {"publish_id": pid, "building_id": building_id}
+    org_sql = ""
+    if not is_all_org_access(org_code):
+        org_sql = " AND pts.org_scope = 'assigned' AND pts.org_code = :org_code"
+        params["org_code"] = org_code
     rows = conn.execute(
         text(
-            """
+            f"""
             SELECT
                 pts.building_id,
                 pts.track,
                 pts.detection_date,
                 pts.payload,
+                b.zhuang_id,
+                b.unique_code,
+                b.address,
+                b.address_norm,
                 b.structure_type,
                 b.build_year,
                 b.floors_count,
@@ -203,12 +224,11 @@ def get_building_summary(
             LEFT JOIN buildings b ON b.building_id = pts.building_id
             WHERE pts.publish_id = :publish_id
               AND pts.building_id = :building_id
-              AND pts.org_scope = 'assigned'
-              AND pts.org_code = :org_code
+              {org_sql}
             ORDER BY (pts.detection_date IS NULL) ASC, pts.detection_date DESC, pts.row_no ASC
             """
         ),
-        {"publish_id": pid, "building_id": building_id, "org_code": org_code},
+        params,
     ).mappings().all()
 
     if not rows:
@@ -227,17 +247,30 @@ def get_building_summary(
     known_dates = [r["detection_date"] for r in rows if r["detection_date"] is not None]
     latest = max(known_dates) if known_dates else None
     is_s0 = s0_bid is not None and int(building_id) == s0_bid
+    unmasked = get_settings().internal_unmasked_mode
+    zid = str(first.get("zhuang_id") or "").strip() or None
+    ucode = str(first.get("unique_code") or "").strip() or None
+    addr = str(first.get("address") or "").strip() or None
+    bcode = (zid or ucode or f"#{building_id}") if unmasked else None
     alias, short_alias = format_masked_aliases(
         building_id=int(building_id),
         build_year=year,
         floors_count=floors,
         structure_type=struct,
         is_s0_pilot=is_s0,
+        zhuang_id=zid,
+        unique_code=ucode,
+        address=addr,
     )
     return {
         "building_id": int(building_id),
         "building_alias": alias,
         "short_alias": short_alias,
+        "building_code": bcode,
+        "zhuang_id": zid if unmasked else None,
+        "unique_code": ucode if unmasked else None,
+        "address": addr if unmasked else None,
+        "display_name": short_alias if unmasked else None,
         "structure_type": struct,
         "build_year": year,
         "floors_count": floors,
@@ -258,9 +291,9 @@ def search_buildings(
     org_code: str,
     q: str = "",
     track: str | None = None,
-    limit: int = 50,
+    limit: int | None = 50,
 ) -> list[dict[str, Any]]:
-    """Search org-scoped buildings strictly from the active published_timeline_snapshot."""
+    """Search org-scoped buildings (or all buildings for '*' full access)."""
     pid = resolve_active_publish_id(conn)
     if pid is None:
         return []
@@ -269,7 +302,11 @@ def search_buildings(
     q_clean = (q or "").strip()
 
     where_extra = []
-    params: dict[str, Any] = {"publish_id": pid, "org_code": org_code}
+    params: dict[str, Any] = {"publish_id": pid}
+    if not is_all_org_access(org_code):
+        where_extra.append("pts.org_scope = 'assigned'")
+        where_extra.append("pts.org_code = :org_code")
+        params["org_code"] = org_code
     if track and track.strip() and track.strip().lower() != "all":
         where_extra.append("pts.track = :track")
         params["track"] = track.strip()
@@ -280,6 +317,10 @@ def search_buildings(
             f"""
             SELECT
                 pts.building_id,
+                b.zhuang_id,
+                b.unique_code,
+                b.address,
+                b.address_norm,
                 b.structure_type,
                 b.build_year,
                 b.floors_count,
@@ -295,10 +336,8 @@ def search_buildings(
             FROM published_timeline_snapshot pts
             LEFT JOIN buildings b ON b.building_id = pts.building_id
             WHERE pts.publish_id = :publish_id
-              AND pts.org_scope = 'assigned'
-              AND pts.org_code = :org_code
               {extra_sql}
-            GROUP BY pts.building_id, b.structure_type, b.build_year, b.floors_count, b.building_category
+            GROUP BY pts.building_id, b.zhuang_id, b.unique_code, b.address, b.address_norm, b.structure_type, b.build_year, b.floors_count, b.building_category
             ORDER BY
                 CASE WHEN pts.building_id = :s0_bid THEN 0 ELSE 1 END,
                 (count(*) - count(pts.detection_date)) DESC,
@@ -313,10 +352,16 @@ def search_buildings(
     year_match = re.fullmatch(r"(\d{4})", q_clean)
     id_match = re.fullmatch(r"#?(\d+)", q_clean) if not year_match else None
 
+    unmasked = get_settings().internal_unmasked_mode
     results: list[dict[str, Any]] = []
     for row in rows:
         bid = int(row["building_id"])
         is_s0 = s0_bid is not None and bid == s0_bid
+        zid = str(row.get("zhuang_id") or "").strip() or None
+        ucode = str(row.get("unique_code") or "").strip() or None
+        addr = str(row.get("address") or "").strip() or None
+        addr_norm = str(row.get("address_norm") or "").strip() or None
+        bcode = (zid or ucode or f"#{bid}") if unmasked else None
         struct, year, floors, category = _extract_attrs_from_payload(
             row.get("sample_payload"),
             fallback_row=dict(row),
@@ -327,6 +372,9 @@ def search_buildings(
             floors_count=floors,
             structure_type=struct,
             is_s0_pilot=is_s0,
+            zhuang_id=zid,
+            unique_code=ucode,
+            address=addr,
         )
         unk_cnt = int(row["unknown_date_count"])
         if q_clean:
@@ -341,18 +389,26 @@ def search_buildings(
                 matched = bid == int(id_match.group(1))
             elif q_clean in {"日期未知", "未知日期"}:
                 matched = unk_cnt > 0
-            else:
-                searchable = " ".join(
-                    [
-                        alias,
-                        short_alias,
-                        str(struct or ""),
-                        str(category or ""),
-                        " ".join(row["tracks"] or []),
-                        str(row["damage_concat"] or ""),
-                        str(row["suggestion_concat"] or ""),
-                    ]
-                ).lower()
+
+            if not matched:
+                searchable_parts = [
+                    alias,
+                    short_alias,
+                    str(struct or ""),
+                    str(category or ""),
+                    " ".join(row["tracks"] or []),
+                    str(row["damage_concat"] or ""),
+                    str(row["suggestion_concat"] or ""),
+                ]
+                if unmasked:
+                    searchable_parts.extend([
+                        str(zid or ""),
+                        str(ucode or ""),
+                        str(addr or ""),
+                        str(addr_norm or ""),
+                        str(bid),
+                    ])
+                searchable = " ".join(searchable_parts).lower()
                 matched = q_low in searchable
             if not matched:
                 continue
@@ -363,6 +419,11 @@ def search_buildings(
                 "building_id": bid,
                 "building_alias": alias,
                 "short_alias": short_alias,
+                "building_code": bcode,
+                "zhuang_id": zid if unmasked else None,
+                "unique_code": ucode if unmasked else None,
+                "address": addr if unmasked else None,
+                "display_name": short_alias if unmasked else None,
                 "structure_type": struct,
                 "build_year": year,
                 "floors_count": floors,
@@ -376,7 +437,7 @@ def search_buildings(
                 "publish_id": pid,
             }
         )
-        if len(results) >= limit:
+        if limit is not None and len(results) >= limit:
             break
     return results
 
@@ -473,8 +534,11 @@ def get_building_timeline(
     params: dict[str, Any] = {
         "publish_id": pid,
         "building_id": building_id,
-        "org_code": org_code,
     }
+    org_sql = ""
+    if not is_all_org_access(org_code):
+        org_sql = " AND pts.org_scope = 'assigned' AND pts.org_code = :org_code"
+        params["org_code"] = org_code
     track_sql = ""
     if track_clean:
         track_sql = " AND pts.track = :track"
@@ -499,6 +563,7 @@ def get_building_timeline(
                 pts.edition_matches_matrix,
                 pts.batch_id,
                 pts.appraisal_name,
+                pts.appraisal_type,
                 pts.project_type,
                 pts.damage_desc,
                 pts.conclusion_raw,
@@ -510,8 +575,7 @@ def get_building_timeline(
             FROM published_timeline_snapshot pts
             WHERE pts.publish_id = :publish_id
               AND pts.building_id = :building_id
-              AND pts.org_scope = 'assigned'
-              AND pts.org_code = :org_code
+              {org_sql}
               {track_sql}
             ORDER BY
                 (pts.detection_date IS NULL) ASC,
@@ -627,6 +691,7 @@ def get_building_timeline(
             "defect_tags": list(r["defect_tags"] or []),
             "suggestion": r["suggestion"],
             "appraisal_name": r["appraisal_name"],
+            "appraisal_type": r["appraisal_type"],
             "project_type": r["project_type"],
             "damage_desc": r["damage_desc"],
             "conclusion_raw": r["conclusion_raw"],
@@ -683,6 +748,11 @@ def get_building_timeline(
         "building_id": building_id,
         "building_alias": summary["building_alias"],
         "short_alias": summary["short_alias"],
+        "building_code": summary.get("building_code"),
+        "zhuang_id": summary.get("zhuang_id"),
+        "unique_code": summary.get("unique_code"),
+        "address": summary.get("address"),
+        "display_name": summary.get("display_name"),
         "publish_id": pid,
         "track": track_clean,
         "total_events": len(known_events) + len(unknown_events),

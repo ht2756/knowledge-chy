@@ -111,9 +111,9 @@ TIER1_SLOTS: tuple[SlotSpec, ...] = (
         tier=1,
         priority=10,
         tracks=("repair_fund", "safety"),
-        label="当前是否存在即时险情",
-        prompt="现场当前是否正在掉块、往下掉或存在明显倾斜/承重构件断裂/地基下沉/结构异响等即时险情？",
-        why_asked="若存在即时险情，须立即置顶应急避险提示并停止靠近拍照或测量（272号第2.3条 / GB 55021 第2.0.4条）。",
+        label="当前是否存在活动性险情",
+        prompt="现场当前是否正在掉块、往下掉或存在明显倾斜/承重构件断裂/地基下沉/结构异响等现象？",
+        why_asked="用于识别当前是否处于持续掉块、明显倾斜或构件断裂等活动期损伤，作为后续修缮紧迫度与结构安全研判依据。",
         clause_ref="京建发〔2010〕272号 第2.3条；DB11/T 637-2024 第11.2.9条",
         options=(
             QuestionOption("是", "是（正在掉块/存在即时险情）"),
@@ -410,11 +410,51 @@ TIER2_SLOTS: tuple[SlotSpec, ...] = (
     ),
 )
 
+ASSESSMENT_PURPOSE_SLOT = SlotSpec(
+    slot_id="t0_assessment_purpose",
+    question_id="q_assessment_purpose",
+    fact_key="assessment.purpose_type",
+    tier=1,
+    priority=5,
+    tracks=("repair_fund", "safety"),
+    label="鉴定与项目类型",
+    prompt="请问本次主要是哪种评估或鉴定需求？",
+    why_asked="不同业务类型适用的标准与核查重点不同（如专项维修资金适用京建发〔2010〕272号，日常排查与房屋安全鉴定适用结构安全标准）；如暂不确定也可先跳过。",
+    clause_ref="业务分类与轨道路由",
+    options=(
+        QuestionOption("专项维修资金使用", "专项维修资金使用（核查共用部位维修条件）"),
+        QuestionOption("房屋安全鉴定", "房屋安全鉴定（评估结构安全等级）"),
+        QuestionOption("日常巡检/一般修缮", "日常巡检 / 一般修缮排查"),
+        QuestionOption("维修资金+安全鉴定", "两者都需要（维修资金 + 安全鉴定）"),
+        QuestionOption("仅查历史档案", "先只看历史档案记录"),
+    ),
+    is_evidence_gathering=True,
+)
+
+
+def resolve_tracks_for_purpose(
+    purpose_value: str | None,
+    *,
+    fallback: list[str] | None = None,
+) -> tuple[list[str], str | None]:
+    """Map user-selected purpose/appraisal type to target tracks and optional intent override."""
+    val = str(purpose_value or "").strip()
+    if val == "专项维修资金使用":
+        return ["repair_fund"], None
+    if val in {"房屋安全鉴定", "日常巡检/一般修缮"}:
+        return ["safety"], None
+    if val == "维修资金+安全鉴定":
+        return ["repair_fund", "safety"], None
+    if val == "仅查历史档案":
+        return list(fallback or ["repair_fund"]), "history_playback"
+    return list(fallback or ["repair_fund"]), None
+
+
 SLOT_BY_KEY: dict[str, SlotSpec] = {
-    slot.fact_key: slot for slot in (*TIER1_SLOTS, *TIER2_SLOTS)
+    slot.fact_key: slot for slot in (ASSESSMENT_PURPOSE_SLOT, *TIER1_SLOTS, *TIER2_SLOTS)
 }
 
-for _slot in (*TIER1_SLOTS, *TIER2_SLOTS):
+for _slot in (ASSESSMENT_PURPOSE_SLOT, *TIER1_SLOTS, *TIER2_SLOTS):
     if _slot.question_id not in QUESTION_BY_ID:
         QUESTION_BY_ID[_slot.question_id] = {
             "question_id": _slot.question_id,
@@ -437,6 +477,24 @@ def normalize_fact_answer(question_id: str, raw_val: Any) -> tuple[str, str]:
     )
     if status == "unknown":
         return value, status
+    if question_id == "q_assessment_purpose":
+        purpose_aliases = {
+            "专项维修资金": "专项维修资金使用",
+            "维修资金": "专项维修资金使用",
+            "专项维修": "专项维修资金使用",
+            "安全鉴定": "房屋安全鉴定",
+            "房屋安全性鉴定": "房屋安全鉴定",
+            "结构安全": "房屋安全鉴定",
+            "日常": "日常巡检/一般修缮",
+            "日常巡检": "日常巡检/一般修缮",
+            "日常修缮": "日常巡检/一般修缮",
+            "一般修缮": "日常巡检/一般修缮",
+            "两者都需要": "维修资金+安全鉴定",
+            "两项都需要": "维修资金+安全鉴定",
+            "历史档案": "仅查历史档案",
+            "查历史": "仅查历史档案",
+        }
+        value = purpose_aliases.get(value, value)
     if question_id == "q_completion_or_review_record":
         if value in {"是", "有（用户自述，系统未核验原件）", "已完工"}:
             return "有（用户自述，系统未核验原件）", "confirmed"
