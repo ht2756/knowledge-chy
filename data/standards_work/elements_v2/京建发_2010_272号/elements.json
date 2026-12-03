@@ -1,0 +1,1174 @@
+{
+  "metadata": {
+    "edition_id": "京建发〔2010〕272号",
+    "standard_code": "京建发〔2010〕272号",
+    "name_zh": "北京市住宅专项维修资金使用审核标准",
+    "version": "2010",
+    "status": "unknown",
+    "source_pdf": "data/standards/pdfs/京建发〔2010〕272号_北京市住宅专项维修资金使用审核标准.pdf",
+    "source_pdf_sha256": "02349cefbf094389cf5d754d000402c3df730c5c572d40170445d54edd6051dc",
+    "page_count": 6,
+    "doc_type": "policy_notice",
+    "extractor_version": "v2.0.0",
+    "ocr_engine_version": "tesseract 5.5.2",
+    "publish_date": "2010-05-19",
+    "implement_date": "2010-05-19",
+    "part_boundaries": {
+      "body_start_page": 1,
+      "explanation_start_page": null,
+      "explanation_source": null,
+      "drafting_note_start_page": null,
+      "explanation_body_start_page": null
+    },
+    "toc_pages": []
+  },
+  "chapters": [
+    {
+      "level": "chapter",
+      "id": "1",
+      "title": "总则",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 1,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "2",
+      "title": "基本规定",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 1,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "3",
+      "title": "工程项目范围",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 2,
+      "synthetic_id": false
+    },
+    {
+      "level": "chapter",
+      "id": "4",
+      "title": "工程维修条件",
+      "part": "正文",
+      "toc_page": null,
+      "toc_physical_page": null,
+      "body_page": 3,
+      "synthetic_id": false
+    }
+  ],
+  "appendices": [],
+  "clauses": [
+    {
+      "clause_no": "1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "1",
+      "heading": "【目的】为明确住宅专项维修资金使用范围和使用条件,规范资金使用审核",
+      "raw_text": "1.1【目的】为明确住宅专项维修资金使用范围和使用条件，规范资金使用审核\n行为，根据《住宅专项维修资金管理办法》（建设部、 财政部令第165号）、\n《北京市住宅专项维修资金管理办法》（京建物[2009]836号），编制本标准。",
+      "clean_text": "1.1【目的】为明确住宅专项维修资金使用范围和使用条件,规范资金使用审核\n行为,根据《住宅专项维修资金管理办法》(建设部、 财政部令第165号)、\n《北京市住宅专项维修资金管理办法》(京建物[2009]836号),编制本标准。",
+      "text_sha256": "a83b4e7d6048ec98c838980782f26ce243fcc01059e87e70caaaea97f9343add",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            95.8,
+            419.3,
+            516.2,
+            476.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "1",
+      "heading": "【适用范围】本市行政区域内,商品住宅、售后公有住房的住宅专项维修资",
+      "raw_text": "1.2【适用范围】本市行政区域内，商品住宅、售后公有住房的住宅专项维修资\n金使用审核，适用本标准。\n因住宅所有权人或使用人使用不当，对住宅共用部位、共用设施设备造成损坏\n的，由责任人承担维修责任，不适用本标准。",
+      "clean_text": "1.2【适用范围】本市行政区域内,商品住宅、售后公有住房的住宅专项维修资\n金使用审核,适用本标准。\n因住宅所有权人或使用人使用不当,对住宅共用部位、共用设施设备造成损坏\n的,由责任人承担维修责任,不适用本标准。",
+      "text_sha256": "aea86a3cb324d1eb66eabe01dfbd54e9512e1e8e850207b63da8fb41faaff85a",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            95.8,
+            486.0,
+            516.2,
+            570.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2",
+      "heading": "【质量保修执行标准】本标准中质量保修期限执行《房屋建筑工程质量保修",
+      "raw_text": "2.1【质量保修执行标准】本标准中质量保修期限执行《房屋建筑工程质量保修\n办法》（建设部令第80号）、 《商品住宅工程质量保修规程》（DB11/641－\n2009）的相关规定。\n《住宅质量保证书》中承诺的质量保修期限高于上述规章、标准的，以《住宅质\n量保证书》承诺的期限为准。",
+      "clean_text": "2.1【质量保修执行标准】本标准中质量保修期限执行《房屋建筑工程质量保修\n办法》(建设部令第80号)、 《商品住宅工程质量保修规程》(DB11/641-\n2009)的相关规定。\n《住宅质量保证书》中承诺的质量保修期限高于上述规章、标准的,以《住宅质\n量保证书》承诺的期限为准。",
+      "text_sha256": "b4b22d9c9f42131317fb4853df6305689bc7bae885a6a232996e45cf6189c0e5",
+      "page_from": 1,
+      "page_to": 1,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            95.8,
+            606.0,
+            516.2,
+            710.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [
+        {
+          "type": "standard",
+          "target": "DB11/641-2009"
+        }
+      ],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2",
+      "heading": "【审批条件】住宅保修期满后,住宅共用部位、共用设施设备出现本标准规",
+      "raw_text": "2.2【审批条件】住宅保修期满后，住宅共用部位、共用设施设备出现本标准规\n定的情形的，经住宅专项维修资金列支范围内专有 部分占建筑物总面积三分之\n二以上的业主且占总人数三分之二以上的业主讨论通过，可以使用住宅专项维修\n资金进行维修、更新、改造。",
+      "clean_text": "2.2【审批条件】住宅保修期满后,住宅共用部位、共用设施设备出现本标准规\n定的情形的,经住宅专项维修资金列支范围内专有 部分占建筑物总面积三分之\n二以上的业主且占总人数三分之二以上的业主讨论通过,可以使用住宅专项维修\n资金进行维修、更新、改造。",
+      "text_sha256": "e4d14824caeabf97faffbdc5aefeef2f688f5de46c29dc8fac221b192936091e",
+      "page_from": 1,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 1,
+          "bbox": [
+            95.8,
+            720.0,
+            516.2,
+            757.1
+          ]
+        },
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            66.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "2.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2",
+      "heading": "【紧急情况】发生下列危及房屋使用安全或严重影响使用功能情况之一的,",
+      "raw_text": "2.3【紧急情况】发生下列危及房屋使用安全或严重影响使用功能情况之一的，\n不需住宅专项维修资金列支范围内专有部分占建筑物总 面积三分之二以上的业\n主且占总人数三分之二以上的业主讨论通过，可以使用住宅专项维修资金进行维\n修。\n1屋面、外墙防水局部损坏、渗漏严重，经多次补漏后仍难以解决的；\n2电梯发生冲顶、蹲底或意外灾害危及人身安全的；定期检验时被责令停梯整改\n的；\n3高层住宅发生供水主管道严重漏水，水泵（包括生活泵、消防泵、喷淋泵、稳\n压泵、中水泵等）发生泵体漏水、泵电机烧毁等情况，导致供水中断的；\n4楼体单侧外墙饰面五分之一以上面积有脱落危险的；\n5专用排水设施因坍塌、堵塞、爆裂等造成功能障碍，危及人身财产安全的；\n6消防系统出现功能障碍，消防管理部门要求对消防设施设备维修及更新、改造\n的。",
+      "clean_text": "2.3【紧急情况】发生下列危及房屋使用安全或严重影响使用功能情况之一的,\n不需住宅专项维修资金列支范围内专有部分占建筑物总 面积三分之二以上的业\n主且占总人数三分之二以上的业主讨论通过,可以使用住宅专项维修资金进行维\n修。\n1屋面、外墙防水局部损坏、渗漏严重,经多次补漏后仍难以解决的;\n2电梯发生冲顶、蹲底或意外灾害危及人身安全的;定期检验时被责令停梯整改\n的;\n3高层住宅发生供水主管道严重漏水,水泵(包括生活泵、消防泵、喷淋泵、稳\n压泵、中水泵等)发生泵体漏水、泵电机烧毁等情况,导致供水中断的;\n4楼体单侧外墙饰面五分之一以上面积有脱落危险的;\n5专用排水设施因坍塌、堵塞、爆裂等造成功能障碍,危及人身财产安全的;\n6消防系统出现功能障碍,消防管理部门要求对消防设施设备维修及更新、改造\n的。",
+      "text_sha256": "f5540dbe50c42241aff5e595ea856512ff400477178f7c6f5783a5c3d095200d",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            75.8,
+            516.2,
+            373.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "2.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "2",
+      "heading": "【鉴定】建筑结构、电梯和对修缮范围有争议的项目,使用专项维修资金进",
+      "raw_text": "2.4【鉴定】建筑结构、电梯和对修缮范围有争议的项目，使用专项维修资金进\n行维修、更新、改造，应经相关专业部门鉴定并出具鉴定报告。",
+      "clean_text": "2.4【鉴定】建筑结构、电梯和对修缮范围有争议的项目,使用专项维修资金进\n行维修、更新、改造,应经相关专业部门鉴定并出具鉴定报告。",
+      "text_sha256": "553877830c572c39765957c401e42e14e9ce94df0c222089125a3e07bfe595fa",
+      "page_from": 2,
+      "page_to": 2,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 2,
+          "bbox": [
+            95.8,
+            383.3,
+            516.2,
+            420.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.1.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【质量保修期限】设计文件确定的建筑设计使用年限。",
+      "raw_text": "4.1.1【质量保修期限】设计文件确定的建筑设计使用年限。",
+      "clean_text": "4.1.1【质量保修期限】设计文件确定的建筑设计使用年限。",
+      "text_sha256": "8ed4d3dfa10c0185c4b2ac05bcc036248f7e2f4e96574edcf1ce0514a1fbf342",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            129.0,
+            405.9,
+            145.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.1.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【维修条件】保修期满后,地基出现不均匀沉降,且经房屋安全鉴定机构定",
+      "raw_text": "4.1.2【维修条件】保修期满后，地基出现不均匀沉降，且经房屋安全鉴定机构定\n期观测表明沉降不稳定，可对地基采取 加固措施；基础承载力不足，产生竖向\n裂缝或斜裂缝，经房屋鉴定机构鉴定，不能满足安全承载要求，可对基础进行加\n固。\n4.2主体结构工程",
+      "clean_text": "4.1.2【维修条件】保修期满后,地基出现不均匀沉降,且经房屋安全鉴定机构定\n期观测表明沉降不稳定,可对地基采取 加固措施;基础承载力不足,产生竖向\n裂缝或斜裂缝,经房屋鉴定机构鉴定,不能满足安全承载要求,可对基础进行加\n固。\n4.2主体结构工程",
+      "text_sha256": "df33b969114ff9a61427b8a3e36399224c4bfde5bf51c912a02133b19e232534",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            155.3,
+            516.2,
+            259.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.2.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【质量保修期限】设计文件确定的建筑设计使用年限。",
+      "raw_text": "4.2.1【质量保修期限】设计文件确定的建筑设计使用年限。",
+      "clean_text": "4.2.1【质量保修期限】设计文件确定的建筑设计使用年限。",
+      "text_sha256": "228abdd9fa113687b25a1528ac31d403b58bb0ffb7e1486c37b7dfc4d6c7195a",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            269.3,
+            405.9,
+            286.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.2.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【维修条件】保修期满后,主体结构构件出现开裂、位移、变形、钢筋锈",
+      "raw_text": "4.2.2【维修条件】保修期满后，主体结构构件出现开裂、位移、变形、钢筋锈\n蚀、表面风化酥碱，经房屋安全鉴定机构鉴定， 不满足《民用建筑可靠性鉴定\n标准》相关规定的，可采取局部加固或整体加固。\n4.3防水工程",
+      "clean_text": "4.2.2【维修条件】保修期满后,主体结构构件出现开裂、位移、变形、钢筋锈\n蚀、表面风化酥碱,经房屋安全鉴定机构鉴定, 不满足《民用建筑可靠性鉴定\n标准》相关规定的,可采取局部加固或整体加固。\n4.3防水工程",
+      "text_sha256": "d0080451675b01ffce74073eb50ad012fb66626fde3ff7f3670ae94d1de4e132",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            295.5,
+            516.2,
+            379.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.3.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【质量保修期限】不低于5年。",
+      "raw_text": "4.3.1【质量保修期限】不低于5年。",
+      "clean_text": "4.3.1【质量保修期限】不低于5年。",
+      "text_sha256": "2c34bb5a9a471a024abc3b71ce3a584e8a5f42a4e86fdbe0b461e8188d011d91",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            389.3,
+            279.5,
+            406.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.3.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【维修条件】保修期满后,屋面防水出现以下情况之一时,应重做整个屋面",
+      "raw_text": "4.3.2【维修条件】保修期满后，屋面防水出现以下情况之一时，应重做整个屋面\n防水：\n1防水层普遍老化，断裂、翘边和封口脱开，有严重空鼓现象，漏雨房间数量累\n积达到顶层房间总数的30%以上，且局部补漏仍难解决的，可申请屋面防水整体\n翻修。\n2重做屋面防水时，应对破损的屋面天沟、檐沟、檐口、女儿墙、水落口、伸出\n屋面管道等进行全面修补，水落管残缺破损的应更换。",
+      "clean_text": "4.3.2【维修条件】保修期满后,屋面防水出现以下情况之一时,应重做整个屋面\n防水:\n1防水层普遍老化,断裂、翘边和封口脱开,有严重空鼓现象,漏雨房间数量累\n积达到顶层房间总数的30%以上,且局部补漏仍难解决的,可申请屋面防水整体\n翻修。\n2重做屋面防水时,应对破损的屋面天沟、檐沟、檐口、女儿墙、水落口、伸出\n屋面管道等进行全面修补,水落管残缺破损的应更换。",
+      "text_sha256": "3514be86c4c5fa34a14daa83d4dd77a0bbce46c676ddb67f6a4ec0068fa21fbc",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            415.5,
+            516.2,
+            566.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.3.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【维修条件】保修期满后,外墙渗漏房间数达到外墙房间的20%以上,且经",
+      "raw_text": "4.3.3【维修条件】保修期满后，外墙渗漏房间数达到外墙房间的20%以上，且经\n局部补漏不能彻底根治的，应重做整幢楼外墙防水。",
+      "clean_text": "4.3.3【维修条件】保修期满后,外墙渗漏房间数达到外墙房间的20%以上,且经\n局部补漏不能彻底根治的,应重做整幢楼外墙防水。",
+      "text_sha256": "cadbf58e4d2435fc8216d67eeecc47bd55b71f4167c8aec3645c63a743a1c799",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            576.0,
+            516.2,
+            613.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.3.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【维修条件】保修期满后,地下室地面积水,且经局部补漏仍无法解决的,",
+      "raw_text": "4.3.4【维修条件】保修期满后，地下室地面积水，且经局部补漏仍无法解决的，\n应重做地下室防水。\n4.4保温工程",
+      "clean_text": "4.3.4【维修条件】保修期满后,地下室地面积水,且经局部补漏仍无法解决的,\n应重做地下室防水。\n4.4保温工程",
+      "text_sha256": "f65e4a66ef777d1f32fb3bb510a8c1e6d81e7c2e679f645dc5263d94fc6b2754",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            623.3,
+            516.2,
+            686.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.4.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【质量保修期限】不低于5年。",
+      "raw_text": "4.4.1【质量保修期限】不低于5年。",
+      "clean_text": "4.4.1【质量保修期限】不低于5年。",
+      "text_sha256": "88e7b9d551e20395086a808d8ed915bbe731fb4bdc5084717d55f5a87ebc9eef",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            696.0,
+            279.5,
+            712.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.4.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【维修条件】保修期满后,屋面保温层损坏面积达到30%以上,应重做屋面",
+      "raw_text": "4.4.2【维修条件】保修期满后，屋面保温层损坏面积达到30%以上，应重做屋面\n保温。屋面保温维修工程应与屋面防水维修工程同步进行。",
+      "clean_text": "4.4.2【维修条件】保修期满后,屋面保温层损坏面积达到30%以上,应重做屋面\n保温。屋面保温维修工程应与屋面防水维修工程同步进行。",
+      "text_sha256": "23ff17935a16e21e0c846f8065af20e7309e95b2312ad9ebc00e9efef7d578bb",
+      "page_from": 3,
+      "page_to": 3,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 3,
+          "bbox": [
+            95.8,
+            722.3,
+            516.2,
+            760.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.4.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【维修条件】保修期满后,外墙保温层损坏面积达到20%以上,应重做外墙",
+      "raw_text": "4.4.3【维修条件】保修期满后，外墙保温层损坏面积达到20%以上，应重做外墙\n保温。",
+      "clean_text": "4.4.3【维修条件】保修期满后,外墙保温层损坏面积达到20%以上,应重做外墙\n保温。",
+      "text_sha256": "f9d9ca16acd48a10dfa5bcc8e25e191ab990f56ee192edd0fd8d817d4a12a76a",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            66.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.4.4",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【改造】增加保温层。",
+      "raw_text": "4.4.4【改造】增加保温层。\n4.5装饰装修工程",
+      "clean_text": "4.4.4【改造】增加保温层。\n4.5装饰装修工程",
+      "text_sha256": "4f924c5e9905d336c5d3e0d324e88a4a7bd87c966568530525093706eb2eb3de",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            75.8,
+            237.9,
+            119.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.5.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【质量保修期限】除有专门规定质量保修期限的分项工程应遵从其规定外,",
+      "raw_text": "4.5.1【质量保修期限】除有专门规定质量保修期限的分项工程应遵从其规定外，\n住宅楼内共用部位装修工程质量保修期限 不低于2年；住宅楼外共用部位涂料装\n修质量保修期限不低于2年；住宅楼外共用部位其他材料装修质量保修期限不低\n于5年； 除五金件质量保修期限不低于2年外，共用部位门窗质量保修期限不低\n于5年。",
+      "clean_text": "4.5.1【质量保修期限】除有专门规定质量保修期限的分项工程应遵从其规定外,\n住宅楼内共用部位装修工程质量保修期限 不低于2年;住宅楼外共用部位涂料装\n修质量保修期限不低于2年;住宅楼外共用部位其他材料装修质量保修期限不低\n于5年; 除五金件质量保修期限不低于2年外,共用部位门窗质量保修期限不低\n于5年。",
+      "text_sha256": "2f79de3f639eb3d3b00e0a5fb83423e5770f3fa73077bce77f454a81a720a357",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            129.0,
+            516.2,
+            227.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.5.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【维修条件】保修期满后,住宅楼内共用部位装修工程出现下列情况时,应",
+      "raw_text": "4.5.2【维修条件】保修期满后，住宅楼内共用部位装修工程出现下列情况时，应\n进行维修：\n1门窗、窗纱出现变形、损坏、缺失，应进行维修、补全。\n2饰面砖、吊顶、门廊挑檐、地面、楼梯踏步及扶手等各项目50%以上经过修补\n的，应重做。\n3墙面50%以上面积经过修补的，应进行整幢住宅内墙粉饰。",
+      "clean_text": "4.5.2【维修条件】保修期满后,住宅楼内共用部位装修工程出现下列情况时,应\n进行维修:\n1门窗、窗纱出现变形、损坏、缺失,应进行维修、补全。\n2饰面砖、吊顶、门廊挑檐、地面、楼梯踏步及扶手等各项目50%以上经过修补\n的,应重做。\n3墙面50%以上面积经过修补的,应进行整幢住宅内墙粉饰。",
+      "text_sha256": "dc14ce2acda293923dfcd453d1c8f9977d33bf367692e71762602c3a14c6bac9",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            237.0,
+            516.2,
+            373.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.5.3",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【维修条件】保修期满后,住宅外共用部位装修工程出现下列情况时,应进",
+      "raw_text": "4.5.3【维修条件】保修期满后，住宅外共用部位装修工程出现下列情况时，应进\n行维修：\n1外墙饰面砖等破损量超过总量的30%时，应重做。外墙涂料污损面积超过外墙\n总面积的30%时，应进行整幢住宅外墙粉饰。\n2护栏、扶手定期油饰；定期检查固定连接部件；锈蚀破损严重的，应更换。\n4.6室外工程",
+      "clean_text": "4.5.3【维修条件】保修期满后,住宅外共用部位装修工程出现下列情况时,应进\n行维修:\n1外墙饰面砖等破损量超过总量的30%时,应重做。外墙涂料污损面积超过外墙\n总面积的30%时,应进行整幢住宅外墙粉饰。\n2护栏、扶手定期油饰;定期检查固定连接部件;锈蚀破损严重的,应更换。\n4.6室外工程",
+      "text_sha256": "fba237a79204cd9f041124e08ab746da282a7e9b73d4d5b3b00d939d9baeadca",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            383.3,
+            516.2,
+            520.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.6.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【质量保修期限】不低于2年。",
+      "raw_text": "4.6.1【质量保修期限】不低于2年。",
+      "clean_text": "4.6.1【质量保修期限】不低于2年。",
+      "text_sha256": "527da588a13c469eee77334ac8eba2a8133aa64151b7e83446d5f052f77e4685",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            529.5,
+            279.5,
+            546.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.6.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【维修条件】保修期满后,小区内道路、场地,公共区域的阶梯及扶手、围",
+      "raw_text": "4.6.2【维修条件】保修期满后，小区内道路、场地，公共区域的阶梯及扶手、围\n墙、院门不能保证使用安全及功能时，应进行翻修。\n4.7建筑给水及排水工程",
+      "clean_text": "4.6.2【维修条件】保修期满后,小区内道路、场地,公共区域的阶梯及扶手、围\n墙、院门不能保证使用安全及功能时,应进行翻修。\n4.7建筑给水及排水工程",
+      "text_sha256": "42e4dcb308ad190d9f478aa81f7b7db64aac0e6af5ed70c3485c2ef7ea82c3f2",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            555.8,
+            516.2,
+            619.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.7.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【质量保修期限】除采取隐蔽方式安装的给排水管道和共用部位的给排水管",
+      "raw_text": "4.7.1【质量保修期限】除采取隐蔽方式安装的给排水管道和共用部位的给排水管\n道质量保修期限不低于10年外，建筑给水及 排水工程质量保修期限不低于2年；\n若管线设置在主体结构内，其质量保修期限应与主体结构设计使用年限相同。",
+      "clean_text": "4.7.1【质量保修期限】除采取隐蔽方式安装的给排水管道和共用部位的给排水管\n道质量保修期限不低于10年外,建筑给水及 排水工程质量保修期限不低于2年;\n若管线设置在主体结构内,其质量保修期限应与主体结构设计使用年限相同。",
+      "text_sha256": "ab20d7d78c45d0413a6d1101ad017b4e0ddf14b8e9df2a5fc0d059fb3578acbe",
+      "page_from": 4,
+      "page_to": 4,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            629.3,
+            516.2,
+            686.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.7.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【维修条件】保修期满后,建筑给水及排水工程出现下列情况时,应进行维",
+      "raw_text": "4.7.2【维修条件】保修期满后，建筑给水及排水工程出现下列情况时，应进行维\n修、更新、改造：\n1管道。明敷设管局部出现沙眼、漏水、严重锈蚀；暗敷设管漏水。\n2水箱、水池。水箱局部变形、漏水，保温层破损；水箱、水池内壁材质发生化\n学变化不满足卫生标准。\n3节门锈蚀启闭不灵活，漏水。\n4控制柜内元器件损坏。\n5压力表损坏。\n6中水设备。\na.格栅。链条式除污机链瓣断裂。\nb. 调节池。刮泥机损坏；行走机构损坏；电气设备损坏。\nc. 曝气设施损坏。\nd. 鼓风设施损坏。\ne. 沉淀池。吸刮泥机损坏。\nf. 消毒机损坏。\n4.8电梯工程",
+      "clean_text": "4.7.2【维修条件】保修期满后,建筑给水及排水工程出现下列情况时,应进行维\n修、更新、改造:\n1管道。明敷设管局部出现沙眼、漏水、严重锈蚀;暗敷设管漏水。\n2水箱、水池。水箱局部变形、漏水,保温层破损;水箱、水池内壁材质发生化\n学变化不满足卫生标准。\n3节门锈蚀启闭不灵活,漏水。\n4控制柜内元器件损坏。\n5压力表损坏。\n6中水设备。\na.格栅。链条式除污机链瓣断裂。\nb. 调节池。刮泥机损坏;行走机构损坏;电气设备损坏。\nc. 曝气设施损坏。\nd. 鼓风设施损坏。\ne. 沉淀池。吸刮泥机损坏。\nf. 消毒机损坏。\n4.8电梯工程",
+      "text_sha256": "956c09710c6991c3d50b02fce9881ce043a667d0ee261117b0b44c1a54c382ca",
+      "page_from": 4,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 4,
+          "bbox": [
+            95.8,
+            696.0,
+            516.2,
+            760.1
+          ]
+        },
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            29.3,
+            516.2,
+            356.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.8.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【质量保修期限】不低于3年。",
+      "raw_text": "4.8.1【质量保修期限】不低于3年。",
+      "clean_text": "4.8.1【质量保修期限】不低于3年。",
+      "text_sha256": "0a02c3ef0887dfcfb03c16326057abcc6e8b43e52d9a6ec21fdf3028a348d685",
+      "page_from": 5,
+      "page_to": 5,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            366.0,
+            279.5,
+            382.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.8.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【维修条件】保修期满后,电梯设备下列部件出现磨损、损坏,应进行维",
+      "raw_text": "4.8.2【维修条件】保修期满后，电梯设备下列部件出现磨损、损坏，应进行维\n修、更新、改造：\n1曳引机。\n2制动器。\n3电动机。\n4导向轮、曳引轮。\n5钢丝绳。\n6限速系统。\n7控制柜。\n8选层系统。\n9操纵盘与显示系统。\n10层、轿门系统。\n11导靴。\n12导轨。\n13对重。\n14安全装置。\n15控制电缆及井道配线。\n16缓冲器。\n17轿厢。\n4.9电气工程",
+      "clean_text": "4.8.2【维修条件】保修期满后,电梯设备下列部件出现磨损、损坏,应进行维\n修、更新、改造:\n1曳引机。\n2制动器。\n3电动机。\n4导向轮、曳引轮。\n5钢丝绳。\n6限速系统。\n7控制柜。\n8选层系统。\n9操纵盘与显示系统。\n10层、轿门系统。\n11导靴。\n12导轨。\n13对重。\n14安全装置。\n15控制电缆及井道配线。\n16缓冲器。\n17轿厢。\n4.9电气工程",
+      "text_sha256": "342b271a8bcb7bc64cc1cfcca9b38cc6746357af7e0c1f5555b5b72b4812d227",
+      "page_from": 5,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 5,
+          "bbox": [
+            95.8,
+            393.0,
+            516.2,
+            746.6
+          ]
+        },
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            29.3,
+            227.0,
+            178.1
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.9.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【质量保修期限】除电线、电缆质量保修期限不低于5年外,电气工程质量",
+      "raw_text": "4.9.1【质量保修期限】除电线、电缆质量保修期限不低于5年外，电气工程质量\n保修期限不低于2年。",
+      "clean_text": "4.9.1【质量保修期限】除电线、电缆质量保修期限不低于5年外,电气工程质量\n保修期限不低于2年。",
+      "text_sha256": "9d465218b154fc4e46e10b85ea589665b46a2a36338d2ecc5977cf408b119e80",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            187.5,
+            516.2,
+            224.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.9.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【维修条件】保修期满后,电气工程出现下列情况时,应进行维修、更新、",
+      "raw_text": "4.9.2【维修条件】保修期满后，电气工程出现下列情况时，应进行维修、更新、\n改造：\n1配电柜内元器件损坏。\n2配电线路老化、损坏。\n3电缆损坏。\n4 π接箱内元器件损坏。\n5避雷系统接闪器与其它金属物的连接断开；接闪器的焊缝断开、严重锈蚀；引\n下线弯曲、严重锈蚀；引下线、接闪器和接地装置的焊接处严重锈蚀。\n4.10智能建筑工程",
+      "clean_text": "4.9.2【维修条件】保修期满后,电气工程出现下列情况时,应进行维修、更新、\n改造:\n1配电柜内元器件损坏。\n2配电线路老化、损坏。\n3电缆损坏。\n4 π接箱内元器件损坏。\n5避雷系统接闪器与其它金属物的连接断开;接闪器的焊缝断开、严重锈蚀;引\n下线弯曲、严重锈蚀;引下线、接闪器和接地装置的焊接处严重锈蚀。\n4.10智能建筑工程",
+      "text_sha256": "105b1fb06ebf7eed14bfdfc86b29b62915571211a861f255eaa5a41b58a4e3d2",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            234.8,
+            516.2,
+            450.3
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.10.1",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【质量保修期限】不低于2年。",
+      "raw_text": "4.10.1【质量保修期限】不低于2年。",
+      "clean_text": "4.10.1【质量保修期限】不低于2年。",
+      "text_sha256": "cfbfe5c66ddfa7495b7070fbe03dadfb7725e1c6c3311924ab09f91ec57cf417",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            459.8,
+            285.2,
+            476.6
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    },
+    {
+      "clause_no": "4.10.2",
+      "part": "正文",
+      "synthetic_id": false,
+      "parent_id": "4",
+      "heading": "【维修条件】保修期满后,智能建筑工程设备设施损坏、老化严重,达到",
+      "raw_text": "4.10.2【维修条件】保修期满后，智能建筑工程设备设施损坏、老化严重，达到\n使用寿命时，应进行维修、更新、改造。",
+      "clean_text": "4.10.2【维修条件】保修期满后,智能建筑工程设备设施损坏、老化严重,达到\n使用寿命时,应进行维修、更新、改造。",
+      "text_sha256": "6f27a72abc2c0dc0982c18f7a044d834e0b98b4a0e09bb294a469b094d268d70",
+      "page_from": 6,
+      "page_to": 6,
+      "book_page_from": null,
+      "book_page_to": null,
+      "page_spans": [
+        {
+          "page": 6,
+          "bbox": [
+            95.8,
+            486.0,
+            516.2,
+            523.8
+          ]
+        }
+      ],
+      "tables": [],
+      "cross_refs": [],
+      "is_mandatory": null,
+      "extraction_source": "text_layer",
+      "needs_review": false
+    }
+  ],
+  "tables": [],
+  "terms": [],
+  "referenced_standards": [
+    {
+      "code": "DB11/641-2009",
+      "name": "",
+      "first_page": 1
+    }
+  ],
+  "formulas": [],
+  "toc": {
+    "pages": [],
+    "entries": []
+  },
+  "preamble": [
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "北京市住宅专项维修资金使用审核标准"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "各区县建委、房管局,各有关单位:"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "为做好住宅专项维修资金使用审核工作, 根据《住宅专项维修资金管理办法》"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "(建设部、财政部令第165号)、《北京市住宅专项维修资金管理办法》(京建"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "物[2009] 836号)有关规定,市住房城乡建设委制定了《北京市住宅专项维修资"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "金使用审核标准》,现印发给你们,请遵照执行。"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "附件:北京市住宅专项维修资金使用审核标准"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "二〇一〇年五月十九日"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "附件:"
+    },
+    {
+      "part": "正文",
+      "page": 1,
+      "text": "北京市住宅专项维修资金使用审核标准"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "3.1地基、基础"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "地基:支撑基础的土体或岩体。"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "基础:将结构所承受的各种作用力传递到地基上的结构组成部分。"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "3.2主体结构工程,承受各种作用的基本结构部分,包括承重墙、梁、板、柱。"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "3.3防水工程,包括建筑屋面、外墙面和地下室的防水。"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "3.4保温工程,包括屋面、外墙面保温。"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "3.5装饰装修工程,分为住宅内共用部位装修和住宅外共用部位装修工程,包括"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "地面、抹灰、门窗、吊顶、饰面板(砖)等。"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "3.6室外工程,包括小区内道路、场地,公共区域的阶梯及扶手、围墙、院门。"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "3.7建筑给水及排水工程,包括给排水设备及附属设备、管道设施等。"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "3.8电梯工程,包括电梯主机、导轨、门系统、轿厢、安全部件等。"
+    },
+    {
+      "part": "正文",
+      "page": 2,
+      "text": "3.9电气工程,包括电线、电缆、配电箱(柜)等。"
+    },
+    {
+      "part": "正文",
+      "page": 3,
+      "text": "3.10智能建筑工程,包括视频监控系统、防盗报警系统、门禁控制系统、楼宇对"
+    },
+    {
+      "part": "正文",
+      "page": 3,
+      "text": "讲系统、火灾自动报警系统、楼宇自动化系统等。"
+    },
+    {
+      "part": "正文",
+      "page": 3,
+      "text": "4.1地基、基础"
+    }
+  ],
+  "partial_revision": null
+}

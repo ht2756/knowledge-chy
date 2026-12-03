@@ -26,7 +26,12 @@ web2/node_modules/
 web2/dist/
 
 # Local data: raw workbooks, standards PDFs, client report samples, OCR output
-data/
+# Raw inputs stay out of git; public structured artifacts are allowed below.
+/data/*
+!/data/standards_work/
+/data/standards_work/*
+!/data/standards_work/inventory/
+!/data/standards_work/elements_v2/
 
 # OS / scratch
 .DS_Store

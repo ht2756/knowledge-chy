@@ -1,0 +1,6378 @@
+{
+ "meta": {
+  "generated_at": "2026-12-03T09:31:31+08:00",
+  "generator": "phaseA_inventory_v1",
+  "source_roots": [
+   "data/standards/pdfs",
+   "data/standards/pdfs/_source",
+   "data/standards/pdfs/_superseded",
+   "data/standards_work/supplements",
+   "data/standards_work/_candidates"
+  ],
+  "excel_rows": 41626,
+  "excel_columns": [
+   "房屋安全鉴定依据名称",
+   "房屋抗震鉴定依据"
+  ],
+  "read_only": true,
+  "note": "仅登记与冻结，未拆分、未 OCR、未重跑 extract_elements、未改动任何现有 PDF/JSON/CSV。PDF 页级文字层密度由 PyMuPDF 只读读取 get_text('text') 字符数统计。SHA256 为完整 64 位，流式读取。"
+ },
+ "editions": [
+  {
+   "edition_id": "CECS 1171-2022",
+   "standard_code": "CECS",
+   "name_zh": "既有石材幕墙安全性鉴定标准",
+   "version": "2022",
+   "category": "协会标准",
+   "category_raw": "协会标准",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 2,
+   "excel_names": [
+    "既有石材幕墙安全性鉴定标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "CECS 1171-2022",
+     "file_name": "T_CECS 1171-2022_既有石材幕墙安全性鉴定标准.pdf",
+     "file_path": "data/standards/pdfs/T_CECS 1171-2022_既有石材幕墙安全性鉴定标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "19ae5df94a3dc984484d77bc3f980f4ae48c6f8ded21fd180db72257f48b9524",
+     "file_size": 6548686,
+     "page_count": 51,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 51,
+     "text_layer_unique_chars": 0,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "ocr_required",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "ocr_required"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "CECS 148-2003",
+   "standard_code": "CECS",
+   "name_zh": "户外广告设施钢结构技术规程",
+   "version": "2003",
+   "category": "协会标准",
+   "category_raw": "协会标准",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "CECS 148-2003",
+     "file_name": "CECS 148-2003_户外广告设施钢结构技术规程.pdf",
+     "file_path": "data/standards/pdfs/CECS 148-2003_户外广告设施钢结构技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "f85542d58138950436080db9fd63ce43165224596ec7145133b03a678ccc81f8",
+     "file_size": 3101312,
+     "page_count": 65,
+     "encrypted": false,
+     "text_layer_avg_chars": 134.2,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 100,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/CECS_148-2003_户外广告设施钢结构技术规程.json",
+     "existing_clauses": 169,
+     "ocr_sidecar": "data/standards_work/ocr_text/CECS 148-2003_户外广告设施钢结构技术规程.txt",
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "CECS 161-2004",
+   "standard_code": "CECS",
+   "name_zh": "喷射混凝土加固技术规程",
+   "version": "2004",
+   "category": "协会标准",
+   "category_raw": "协会标准",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "CECS 161-2004",
+     "file_name": "CECS 161-2004_喷射混凝土加固技术规程.pdf",
+     "file_path": "data/standards/pdfs/CECS 161-2004_喷射混凝土加固技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "fac265b2f3e3856b56d210461e135ff1f00ccdbb1f977fe1c7420be8a7683cd0",
+     "file_size": 774494,
+     "page_count": 31,
+     "encrypted": false,
+     "text_layer_avg_chars": 366.4,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 789,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/CECS_161-2004_喷射混凝土加固技术规程.json",
+     "existing_clauses": 65,
+     "ocr_sidecar": "data/standards_work/ocr_text/CECS 161-2004_喷射混凝土加固技术规程.txt",
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "CECS 252-2009",
+   "standard_code": "CECS",
+   "name_zh": "火灾后建筑结构鉴定标准",
+   "version": "2009",
+   "category": "协会标准",
+   "category_raw": "协会标准",
+   "status": "superseded",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [
+    "CECS 252-2019"
+   ],
+   "excel_reference_count": 5,
+   "excel_names": [
+    "火灾后建筑结构鉴定标准"
+   ],
+   "level": "L1",
+   "gap_reason": "历史版，未获取；已被 CECS 252-2019 替代",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "CECS 252-2019",
+   "standard_code": "CECS",
+   "name_zh": "火灾后工程结构鉴定标准",
+   "version": "2019",
+   "category": "协会标准",
+   "category_raw": "协会标准",
+   "status": "current",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [
+    "CECS 252-2009"
+   ],
+   "replaced_by": [],
+   "excel_reference_count": 8,
+   "excel_names": [
+    "火灾后工程结构鉴定标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "CECS 252-2019",
+     "file_name": "T_CECS 252-2019_火灾后工程结构鉴定标准.pdf",
+     "file_path": "data/standards/pdfs/T_CECS 252-2019_火灾后工程结构鉴定标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "16f40933f31a7cf44078639dfc84a978689115b093f9ce90df98de1072931ce4",
+     "file_size": 23817761,
+     "page_count": 130,
+     "encrypted": false,
+     "text_layer_avg_chars": 17.0,
+     "text_layer_low_pages": 130,
+     "text_layer_unique_chars": 16,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/T_CECS_252-2019_火灾后工程结构鉴定标准.json",
+     "existing_clauses": 105,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "CECS 641-2019",
+   "standard_code": "CECS",
+   "name_zh": "箱式钢结构集成模块建筑技术规程",
+   "version": "2019",
+   "category": "协会标准",
+   "category_raw": "协会标准",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 2,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "CECS 641-2019",
+     "file_name": "T_CECS 641-2019_箱式钢结构集成模块建筑技术规程.pdf",
+     "file_path": "data/standards/pdfs/T_CECS 641-2019_箱式钢结构集成模块建筑技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "05084f7c40f71c14fffea96805afef1f19a6931ceb319c70065bc95938fb8f40",
+     "file_size": 26868759,
+     "page_count": 127,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 127,
+     "text_layer_unique_chars": 0,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/T_CECS_641-2019_箱式钢结构集成模块建筑技术规程.json",
+     "existing_clauses": 204,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/509-2017",
+   "standard_code": "DB11/509",
+   "name_zh": "房屋建筑修缮工程定案和施工质量验收规程",
+   "version": "2017",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "superseded",
+   "publish_date": "2017-06-28",
+   "implement_date": "2017-10-01",
+   "replaces": [],
+   "replaced_by": [
+    "DB11/T 509-2025"
+   ],
+   "excel_reference_count": 2540,
+   "excel_names": [
+    "房屋建筑修缮工程定案和施工质量验收规程",
+    "房屋建筑修缮工程定案和施工工程质量验收规程",
+    "房屋建筑修缮工程定案和施工质量验收规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/509-2017",
+     "file_name": "DB11_509-2017_房屋建筑修缮工程定案和施工质量验收规程.pdf",
+     "file_path": "data/standards/pdfs/DB11_509-2017_房屋建筑修缮工程定案和施工质量验收规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "bf6b138ad45698cae8a99ab88c32f81b210516773fdcf79d903d12b912ffde2a",
+     "file_size": 2005307,
+     "page_count": 253,
+     "encrypted": false,
+     "text_layer_avg_chars": 589.0,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1590,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_509-2017_房屋建筑修缮工程定案和施工质量验收规程.json",
+     "existing_clauses": 901,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/637",
+   "standard_code": "DB11/637",
+   "name_zh": "房屋结构综合安全性鉴定标准",
+   "version": "",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 11,
+   "excel_names": [
+    "房屋结构综合安全性鉴定标准"
+   ],
+   "level": "L1",
+   "gap_reason": "无年份写法（11 处），分别指向 DB11/637-2015 或 DB11/T 637-2024；两版均有文件",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "DB11/637-2015",
+   "standard_code": "DB11/637",
+   "name_zh": "房屋结构综合安全性鉴定标准",
+   "version": "2015",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "superseded",
+   "publish_date": "2015-04-30",
+   "implement_date": "2015-06-01",
+   "replaces": [],
+   "replaced_by": [
+    "DB11/T 637-2024"
+   ],
+   "excel_reference_count": 6841,
+   "excel_names": [
+    "房屋结构综合安全性鉴定标准",
+    "房屋结构安全性鉴定标准",
+    "房屋结构综合性安全性鉴定标准",
+    "建筑抗震鉴定标准",
+    "房屋结构综合安全鉴定标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/637-2015",
+     "file_name": "DB11_637-2015_房屋结构综合安全性鉴定标准.pdf",
+     "file_path": "data/standards/pdfs/DB11_637-2015_房屋结构综合安全性鉴定标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "ed1d4684d3e0104a076aad26748bcdca5f5fe6ab50779e1d5b36d24492c8091d",
+     "file_size": 1016857,
+     "page_count": 128,
+     "encrypted": false,
+     "text_layer_avg_chars": 1207.2,
+     "text_layer_low_pages": 1,
+     "text_layer_unique_chars": 1331,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_637-2015_房屋结构综合安全性鉴定标准.json",
+     "existing_clauses": 539,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 1004-2023",
+   "standard_code": "DB11/T 1004",
+   "name_zh": "房屋建筑使用安全检查评定技术规程",
+   "version": "2023",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "unknown",
+   "publish_date": "2023-04-04",
+   "implement_date": "2023-07-01",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 4,
+   "excel_names": [
+    "房屋建筑使用安全检查评定技术规程"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 1004-2023",
+     "file_name": "DB11_T 1004-2023_房屋建筑使用安全检查评定技术规程.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 1004-2023_房屋建筑使用安全检查评定技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "32b7a40f0285d8c0cd94abbfa68f1926fa925fda17ad89f56003d2a027eac4e9",
+     "file_size": 811622,
+     "page_count": 140,
+     "encrypted": false,
+     "text_layer_avg_chars": 974.8,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1389,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_1004-2023_房屋建筑使用安全检查评定技术规程.json",
+     "existing_clauses": 368,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 1087-2014",
+   "standard_code": "DB11/T 1087",
+   "name_zh": "公共建筑装饰工程质量验收标准",
+   "version": "2014",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "unknown",
+   "publish_date": "2014-03-26",
+   "implement_date": "2014-07-01",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [
+    "公共建筑装饰工程质量验收标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 1087-2014",
+     "file_name": "DB11_T 1087-2014_公共建筑装饰工程质量验收标准.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 1087-2014_公共建筑装饰工程质量验收标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "a1fc3d347486d280c27a0a09c47b365926b3b2126d368d9726c56157af0aaf8f",
+     "file_size": 841170,
+     "page_count": 150,
+     "encrypted": false,
+     "text_layer_avg_chars": 866.5,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1453,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_1087-2014_公共建筑装饰工程质量验收标准.json",
+     "existing_clauses": 1009,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 1100-2014",
+   "standard_code": "DB11/T 1100",
+   "name_zh": "城市附属绿地设计规范",
+   "version": "2014",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 4,
+   "excel_names": [
+    "城市附属绿地设计规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 1100-2014",
+     "file_name": "DB11_T 1100-2014_城市附属绿地设计规范.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 1100-2014_城市附属绿地设计规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "ca064501d1a44bfd8f272ef444b99a10a01a588ab1506024c398c89f96df2b09",
+     "file_size": 253748,
+     "page_count": 20,
+     "encrypted": false,
+     "text_layer_avg_chars": 782.0,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 921,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_1100-2014_城市附属绿地设计规范.json",
+     "existing_clauses": 82,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 1190.1-2015",
+   "standard_code": "DB11/T 1190.1",
+   "name_zh": "古建筑结构安全性鉴定技术规范 第1部分：木结构",
+   "version": "2015",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "unknown",
+   "publish_date": "2015-04-30",
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [
+    "古建筑结构安全性鉴定技术规范第1部分:木结构"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 1190.1-2015",
+     "file_name": "DB11_T 1190.1-2015_古建筑结构安全性鉴定技术规范 第1部分：木结构.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 1190.1-2015_古建筑结构安全性鉴定技术规范 第1部分：木结构.pdf",
+     "root_kind": "main",
+     "file_sha256": "eaa5e923a02aca3ecc2661688a2c23553681b352e9103b9cc0d072a206a10dfd",
+     "file_size": 1504611,
+     "page_count": 35,
+     "encrypted": false,
+     "text_layer_avg_chars": 890.3,
+     "text_layer_low_pages": 1,
+     "text_layer_unique_chars": 946,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_1190.1-2015_古建筑结构安全性鉴定技术规范_第1部分_木结构.json",
+     "existing_clauses": 127,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 1446-2017",
+   "standard_code": "DB11/T 1446",
+   "name_zh": "回弹法、超声回弹综合法检测泵送混凝土抗压强度技术规程",
+   "version": "2017",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "unknown",
+   "publish_date": "2017-06-29",
+   "implement_date": "2017-10-01",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 14,
+   "excel_names": [
+    "回弹法、超声回弹综合法检测泵送混凝土抗压强度技术规程"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 1446-2017",
+     "file_name": "DB11_T 1446-2017_回弹法、超声回弹综合法检测泵送混凝土抗压强度技术规程.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 1446-2017_回弹法、超声回弹综合法检测泵送混凝土抗压强度技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "f8dbccb78c52d6ba8fab1b8a3d4b08d065d27a0b8df9620136a35f755c406866",
+     "file_size": 1075290,
+     "page_count": 61,
+     "encrypted": false,
+     "text_layer_avg_chars": 2255.9,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 840,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_1446-2017_回弹法_超声回弹综合法检测泵送混凝土抗压强度技术规程.json",
+     "existing_clauses": 58,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 1689-2019",
+   "standard_code": "DB11/T 1689",
+   "name_zh": "文物建筑抗震鉴定技术规范",
+   "version": "2019",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 4,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 1689-2019",
+     "file_name": "DB11_T 1689-2019_文物建筑抗震鉴定技术规范.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 1689-2019_文物建筑抗震鉴定技术规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "5ee4e94a25b48c37d44e9305b4eb25ab48c6d594ddb208a59227a8a34edec4ed",
+     "file_size": 323553,
+     "page_count": 31,
+     "encrypted": false,
+     "text_layer_avg_chars": 1041.3,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 976,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_1689-2019_文物建筑抗震鉴定技术规范.json",
+     "existing_clauses": 184,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 1812-2020",
+   "standard_code": "DB11/T 1812",
+   "name_zh": "既有玻璃幕墙安全性检测与鉴定技术规程",
+   "version": "2020",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "unknown",
+   "publish_date": "2020-12-25",
+   "implement_date": "2021-04-01",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 37,
+   "excel_names": [
+    "既有玻璃幕墙安全性检测与鉴定技术规程",
+    "既有玻璃幕墙结构检测与鉴定技术规程",
+    "既有玻璃幕墙安全性监测与鉴定技术规程"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 1812-2020",
+     "file_name": "DB11_T 1812-2020_既有玻璃幕墙安全性检测与鉴定技术规程.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 1812-2020_既有玻璃幕墙安全性检测与鉴定技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "d2ecf8a5ccffc0fa9b3b9028ec34b616baafffab512a24fc7773d71da936d0a0",
+     "file_size": 374225,
+     "page_count": 40,
+     "encrypted": false,
+     "text_layer_avg_chars": 874.9,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 985,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_1812-2020_既有玻璃幕墙安全性检测与鉴定技术规程.json",
+     "existing_clauses": 125,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 214-2016",
+   "standard_code": "DB11/T 214",
+   "name_zh": "居住区绿地设计规范",
+   "version": "2016",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 3,
+   "excel_names": [
+    "居住区绿地设计规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 214-2016",
+     "file_name": "DB11_T 214-2016_居住区绿地设计规范.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 214-2016_居住区绿地设计规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "0e00dc05d13a7f12204c23505f81893f150574abfe33f62b64439ce5aa0cffec",
+     "file_size": 302781,
+     "page_count": 22,
+     "encrypted": false,
+     "text_layer_avg_chars": 996.1,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1075,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_214-2016_居住区绿地设计规范.json",
+     "existing_clauses": 115,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 2294-2024",
+   "standard_code": "DB11/T 2294",
+   "name_zh": "装配式混凝土结构检测技术标准",
+   "version": "2024",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "unknown",
+   "publish_date": "2024-07-01",
+   "implement_date": "2024-10-01",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 2294-2024",
+     "file_name": "DB11_T 2294-2024_装配式混凝土结构检测技术标准.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 2294-2024_装配式混凝土结构检测技术标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "e5d64563ff5fa2910c272775bc767f6633d27beb0dc69c9232a9e9715d5ec53a",
+     "file_size": 966967,
+     "page_count": 91,
+     "encrypted": false,
+     "text_layer_avg_chars": 849.1,
+     "text_layer_low_pages": 1,
+     "text_layer_unique_chars": 1203,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_2294-2024_装配式混凝土结构检测技术标准.json",
+     "existing_clauses": 297,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 243-2014",
+   "standard_code": "DB11/T 243",
+   "name_zh": "户外广告设施技术规范",
+   "version": "2014",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 235,
+   "excel_names": [
+    "户外广告设施技术规范",
+    "户外广告牌技术规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 243-2014",
+     "file_name": "DB11_T 243-2014_户外广告设施技术规范.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 243-2014_户外广告设施技术规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "8d5eebfb86f70fa2fdfc3d0da5488c1dfa7222bc1f91e66090b03cfc153b80b1",
+     "file_size": 465903,
+     "page_count": 48,
+     "encrypted": false,
+     "text_layer_avg_chars": 882.4,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1148,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_243-2014_户外广告设施技术规范.json",
+     "existing_clauses": 267,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 365-2016",
+   "standard_code": "DB11/T 365",
+   "name_zh": "钢筋保护层厚度和钢筋直径检测技术规程",
+   "version": "2016",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "unknown",
+   "publish_date": "2016-10-20",
+   "implement_date": "2017-02-01",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 12,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 365-2016",
+     "file_name": "DB11_T 365-2016_钢筋保护层厚度和钢筋直径检测技术规程.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 365-2016_钢筋保护层厚度和钢筋直径检测技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "22d7d41f94a3fe6c311b93f1080c9ba6dfc26504b45e227d973532cd9d763d50",
+     "file_size": 216891,
+     "page_count": 28,
+     "encrypted": false,
+     "text_layer_avg_chars": 584.3,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 687,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_365-2016_钢筋保护层厚度和钢筋直径检测技术规程.json",
+     "existing_clauses": 80,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 509-2025",
+   "standard_code": "DB11/T 509",
+   "name_zh": "房屋建筑修缮工程定案和施工质量验收规程",
+   "version": "2025",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "current",
+   "publish_date": "2025-06-26",
+   "implement_date": "2025-10-01",
+   "replaces": [
+    "DB11/509-2017"
+   ],
+   "replaced_by": [],
+   "excel_reference_count": 1000,
+   "excel_names": [
+    "房屋建筑修缮工程定案和施工质量验收规程"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 509-2025",
+     "file_name": "DB11_T 509-2025_房屋建筑修缮工程定案和施工质量验收规程.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 509-2025_房屋建筑修缮工程定案和施工质量验收规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "a677d69f57797378e1fb40b487639c2814aac00f6b145ec898c8c476561b589e",
+     "file_size": 2451541,
+     "page_count": 156,
+     "encrypted": false,
+     "text_layer_avg_chars": 1130.5,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1529,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_509-2025_房屋建筑修缮工程定案和施工质量验收规程.json",
+     "existing_clauses": 1035,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 512-2024",
+   "standard_code": "DB11/T 512",
+   "name_zh": "建筑装饰工程石材应用技术规程",
+   "version": "2024",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "unknown",
+   "publish_date": "2024-12-26",
+   "implement_date": "2025-04-01",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 512-2024",
+     "file_name": "DB11_T 512-2024_建筑装饰工程石材应用技术规程.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 512-2024_建筑装饰工程石材应用技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "2121e40235965e7f72192cca2707f3b73743ba95f0905ae854029dcb6baf9254",
+     "file_size": 1045135,
+     "page_count": 100,
+     "encrypted": false,
+     "text_layer_avg_chars": 1001.0,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1371,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_512-2024_建筑装饰工程石材应用技术规程.json",
+     "existing_clauses": 504,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 637-2009",
+   "standard_code": "DB11/T 637",
+   "name_zh": "房屋结构安全鉴定标准",
+   "version": "2009",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "superseded",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [
+    "DB11/T 637-2024"
+   ],
+   "excel_reference_count": 221,
+   "excel_names": [
+    "房屋结构安全鉴定标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 637-2009",
+     "file_name": "DB11_T 637-2009_房屋结构安全鉴定标准.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 637-2009_房屋结构安全鉴定标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "c3364f8c68266ec4d5d9a6709fb4d42f603ad324e2f77525cbb012dd6a30145a",
+     "file_size": 884934,
+     "page_count": 79,
+     "encrypted": false,
+     "text_layer_avg_chars": 527.7,
+     "text_layer_low_pages": 2,
+     "text_layer_unique_chars": 1063,
+     "role": "primary_master",
+     "role_reason": "79 页北京住建委官方件为主底本；77 页标准网件仅补封面/发布通知，条文说明同样止于第 8 章",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_637-2009_房屋结构安全鉴定标准.json",
+     "existing_clauses": 139,
+     "ocr_sidecar": null,
+     "notes": "79 页北京住建委官方件为主底本；77 页标准网件仅补封面/发布通知，条文说明同样止于第 8 章"
+    },
+    {
+     "edition_id": "DB11/T 637-2009",
+     "file_name": "DB11_T 637-2009_房屋结构安全鉴定标准_标准网原件.pdf",
+     "file_path": "data/standards/pdfs/_source/DB11_T 637-2009_房屋结构安全鉴定标准_标准网原件.pdf",
+     "root_kind": "source",
+     "file_sha256": "7e2028bc7b558ab4342935f375b6d4e57f1b1185cf3e5c0adef9555e5316d0d2",
+     "file_size": 2588355,
+     "page_count": 77,
+     "encrypted": false,
+     "text_layer_avg_chars": 12.3,
+     "text_layer_low_pages": 77,
+     "text_layer_unique_chars": 20,
+     "role": "alt_source",
+     "role_reason": "同版另一来源（标准网），用于补齐封面或对照核验",
+     "action": "ocr_required",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": "同版元素 JSON 对应另一来源文件（json: data/standards_work/elements/DB11_T_637-2009_房屋结构安全鉴定标准.json, 79 页/884934 字节），本文件未单独抽取"
+    }
+   ],
+   "file_count": 2,
+   "actions": [
+    "ocr_required",
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 637-2024",
+   "standard_code": "DB11/T 637",
+   "name_zh": "房屋结构综合安全性鉴定标准",
+   "version": "2024",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "current",
+   "publish_date": "2024-07-01",
+   "implement_date": "2024-10-01",
+   "replaces": [
+    "DB11/637-2015",
+    "DB11/T 637-2009"
+   ],
+   "replaced_by": [],
+   "excel_reference_count": 16927,
+   "excel_names": [
+    "房屋结构综合安全性鉴定标准",
+    "房屋结构安全性鉴定标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 637-2024",
+     "file_name": "DB11_T 637-2024_房屋结构综合安全性鉴定标准.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 637-2024_房屋结构综合安全性鉴定标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "a919043c819a10927eb4b6ad36a62fa569c5d2d1a4715e543523cfcdbc534b68",
+     "file_size": 2124459,
+     "page_count": 281,
+     "encrypted": false,
+     "text_layer_avg_chars": 765.7,
+     "text_layer_low_pages": 1,
+     "text_layer_unique_chars": 1389,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_637-2024_房屋结构综合安全性鉴定标准.json",
+     "existing_clauses": 613,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 689-2009",
+   "standard_code": "DB11/T 689",
+   "name_zh": "建筑抗震鉴定与加固技术规程",
+   "version": "2009",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 34,
+   "excel_names": [
+    "建筑抗震鉴定与加固技术规程"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 689-2009",
+     "file_name": "DB11_T 689-2009_建筑抗震鉴定与加固技术规程.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 689-2009_建筑抗震鉴定与加固技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "fb50b9cd7d2ceb9ebf54218f32aaf38eef71564a8017c7e4c8e8a9ab4896e34d",
+     "file_size": 10183897,
+     "page_count": 198,
+     "encrypted": false,
+     "text_layer_avg_chars": 691.2,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1417,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "re_extract",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_689-2009_建筑抗震鉴定与加固技术规程.json",
+     "existing_clauses": 193,
+     "ocr_sidecar": null,
+     "notes": "已知抽取缺陷：第 10 章 19 个条款号丢失首位「1」"
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "re_extract"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 822-2012",
+   "standard_code": "DB11/T 822",
+   "name_zh": "房屋建筑安全评估技术规程(待核)",
+   "version": "2012",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 2,
+   "excel_names": [
+    "房屋建筑安全评估技术规程"
+   ],
+   "level": "L1",
+   "gap_reason": "编号疑误：疑为 DB11/T 882-2012（已有文件）",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "DB11/T 849-2021",
+   "standard_code": "DB11/T 849",
+   "name_zh": "房屋结构检测与鉴定操作规程",
+   "version": "2021",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "unknown",
+   "publish_date": "2021-03-29",
+   "implement_date": "2021-07-01",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 58,
+   "excel_names": [
+    "房屋结构检测与鉴定操作规程",
+    "房屋鉴定与结构检测操作规程"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 849-2021",
+     "file_name": "DB11_T 849-2021_房屋结构检测与鉴定操作规程.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 849-2021_房屋结构检测与鉴定操作规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "035999135c12dd9a33fd28674831a58501df05ab245c68f2800f21a890f2f565",
+     "file_size": 1305071,
+     "page_count": 100,
+     "encrypted": false,
+     "text_layer_avg_chars": 673.0,
+     "text_layer_low_pages": 4,
+     "text_layer_unique_chars": 1240,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_849-2021_房屋结构检测与鉴定操作规程.json",
+     "existing_clauses": 248,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 882-2012",
+   "standard_code": "DB11/T 882",
+   "name_zh": "房屋建筑安全评估技术规程",
+   "version": "2012",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "superseded",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [
+    "DB11/T 882-2023"
+   ],
+   "excel_reference_count": 38,
+   "excel_names": [
+    "房屋建筑安全评估技术规程"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 882-2012",
+     "file_name": "DB11_T 882-2012_房屋建筑安全评估技术规程.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 882-2012_房屋建筑安全评估技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "1c33182e7eba0e436b14418682f3110dd82f2b364aba83d487769ed9c0994035",
+     "file_size": 5508085,
+     "page_count": 104,
+     "encrypted": false,
+     "text_layer_avg_chars": 539.0,
+     "text_layer_low_pages": 3,
+     "text_layer_unique_chars": 411,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_882-2012_房屋建筑安全评估技术规程.json",
+     "existing_clauses": 209,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "DB11/T 882-2023",
+   "standard_code": "DB11/T 882",
+   "name_zh": "房屋建筑安全评估技术规程",
+   "version": "2023",
+   "category": "北京地标",
+   "category_raw": "北京地标",
+   "status": "current",
+   "publish_date": "2023-04-04",
+   "implement_date": "2023-07-01",
+   "replaces": [
+    "DB11/T 882-2012"
+   ],
+   "replaced_by": [],
+   "excel_reference_count": 517,
+   "excel_names": [
+    "房屋建筑安全评估技术规程"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "DB11/T 882-2023",
+     "file_name": "DB11_T 882-2023_房屋建筑安全评估技术规程.pdf",
+     "file_path": "data/standards/pdfs/DB11_T 882-2023_房屋建筑安全评估技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "56ecd5f45edc1bf7f7430eef4b4e6c95d4079126f21b99036c9a38b55e2529e6",
+     "file_size": 513353,
+     "page_count": 83,
+     "encrypted": false,
+     "text_layer_avg_chars": 1101.8,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1246,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/DB11_T_882-2023_房屋建筑安全评估技术规程.json",
+     "existing_clauses": 290,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 16776-2005",
+   "standard_code": "GB 16776",
+   "name_zh": "建筑用硅酮结构密封胶",
+   "version": "2005",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 3,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": "未获取；多渠道检索无果",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "GB 50003-2011",
+   "standard_code": "GB 50003",
+   "name_zh": "砌体结构设计规范",
+   "version": "2011",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 38,
+   "excel_names": [
+    "砌体结构设计规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50003-2011",
+     "file_name": "GB 50003-2011_砌体结构设计规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50003-2011_砌体结构设计规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "a7835a1d5c0f9accbe513d67b863be95711d362ed77227da7388acaa4c85e49e",
+     "file_size": 6230587,
+     "page_count": 203,
+     "encrypted": false,
+     "text_layer_avg_chars": 708.7,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1491,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50003-2011_砌体结构设计规范.json",
+     "existing_clauses": 355,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50009-2012",
+   "standard_code": "GB 50009",
+   "name_zh": "建筑结构荷载规范",
+   "version": "2012",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [
+    "建筑结构荷载规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50009-2012",
+     "file_name": "GB 50009-2012_建筑结构荷载规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50009-2012_建筑结构荷载规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "1aa4d4e63753ec320424ebf164ff180fe718e6343aa37dca6f587d95d36d3c73",
+     "file_size": 8867484,
+     "page_count": 261,
+     "encrypted": false,
+     "text_layer_avg_chars": 648.8,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1995,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "first_extract",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "first_extract"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50010-2010",
+   "standard_code": "GB 50010",
+   "name_zh": "混凝土结构设计规范",
+   "version": "2010",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": "2010-08-18",
+   "implement_date": "2011-07-01",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 208,
+   "excel_names": [
+    "混凝土结构设计规范",
+    "混凝土结构设计规范(2015年版)",
+    "混凝土结构设计标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50010-2010",
+     "file_name": "GB 50010-2010_混凝土结构设计规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50010-2010_混凝土结构设计规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "17e89e9d7657cc7aa102e5ad9a156c09afe13e893a1173352af4f7d554cedeaf",
+     "file_size": 28422160,
+     "page_count": 442,
+     "encrypted": false,
+     "text_layer_avg_chars": 17.0,
+     "text_layer_low_pages": 442,
+     "text_layer_unique_chars": 16,
+     "role": "primary_master",
+     "role_reason": "442 页 2015 年版正文为主底本；40 页 2024 局部修订条文单列",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50010-2010_混凝土结构设计规范.json",
+     "existing_clauses": 763,
+     "ocr_sidecar": "data/standards_work/ocr_text/GB 50010-2010_混凝土结构设计规范.txt",
+     "notes": "442 页 2015 年版正文为主底本；40 页 2024 局部修订条文单列"
+    },
+    {
+     "edition_id": "GB 50010-2010",
+     "file_name": "GB 50010-2010_2024年局部修订条文.pdf",
+     "file_path": "data/standards_work/supplements/GB 50010-2010_2024年局部修订条文.pdf",
+     "root_kind": "supplement",
+     "file_sha256": "84c4b76867dbac1290142d44bdb66b65b90ae4611818d21de623f9438e5001c2",
+     "file_size": 6400443,
+     "page_count": 40,
+     "encrypted": false,
+     "text_layer_avg_chars": 46.0,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 17,
+     "role": "partial_revision",
+     "role_reason": "局部修订条文/扫描件，按 partial_revision 独立留档",
+     "action": "ocr_required",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": "data/standards_work/ocr_text/GB 50010-2010_混凝土结构设计规范.txt",
+     "notes": null
+    }
+   ],
+   "file_count": 2,
+   "actions": [
+    "ocr_required",
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50011",
+   "standard_code": "GB 50011",
+   "name_zh": "建筑抗震设计规范",
+   "version": "",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 14,
+   "excel_names": [
+    "建筑抗震设计规范"
+   ],
+   "level": "L1",
+   "gap_reason": "无年份写法（14 处），指向 2001 或 2010 版；两版均有文件",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "edition_alias_no_own_file",
+   "missing_source": true
+  },
+  {
+   "edition_id": "GB 50011-2000",
+   "standard_code": "GB 50011",
+   "name_zh": "建筑抗震设计规范(疑为2001)",
+   "version": "2000",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [
+    "建筑抗震设计规范"
+   ],
+   "level": "L1",
+   "gap_reason": "编号疑误：无 2000 版，实为 GB 50011-2001（已有文件）",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "GB 50011-2001",
+   "standard_code": "GB 50011",
+   "name_zh": "建筑抗震设计规范",
+   "version": "2001",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "superseded",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [
+    "GB 50011-2010"
+   ],
+   "excel_reference_count": 21,
+   "excel_names": [
+    "建筑抗震设计规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50011-2001",
+     "file_name": "GB 50011-2001_建筑抗震设计规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50011-2001_建筑抗震设计规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "95775046b624a4d8852e21018edcf1a079b4002e5ea07f64a7ee3cf6451fec7f",
+     "file_size": 1401926,
+     "page_count": 171,
+     "encrypted": false,
+     "text_layer_avg_chars": 948.5,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1825,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50011-2001_建筑抗震设计规范.json",
+     "existing_clauses": 569,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50011-2010",
+   "standard_code": "GB 50011",
+   "name_zh": "建筑抗震设计规范",
+   "version": "2010",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "current",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [
+    "GB 50011-2001"
+   ],
+   "replaced_by": [],
+   "excel_reference_count": 1364,
+   "excel_names": [
+    "建筑抗震设计规范",
+    "建筑抗震设计标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50011-2010",
+     "file_name": "GB 50011-2010_建筑抗震设计规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50011-2010_建筑抗震设计规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "69f462eb1ac53b99969262bdaa496f3e718b2a1207e5df72ab3d464d6d643fef",
+     "file_size": 2903490,
+     "page_count": 289,
+     "encrypted": false,
+     "text_layer_avg_chars": 1266.7,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 2239,
+     "role": "primary_master",
+     "role_reason": "289 页 2010 原版为主底本；537 页 2016 局部修订扫描件作为 partial_revision 单列",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50011-2010_建筑抗震设计规范.json",
+     "existing_clauses": 999,
+     "ocr_sidecar": null,
+     "notes": "289 页 2010 原版为主底本；537 页 2016 局部修订扫描件作为 partial_revision 单列"
+    },
+    {
+     "edition_id": "GB 50011-2010",
+     "file_name": "GB 50011-2010_2016局部修订扫描版_537页.pdf",
+     "file_path": "data/standards_work/supplements/GB 50011-2010_2016局部修订扫描版_537页.pdf",
+     "root_kind": "supplement",
+     "file_sha256": "9a80316c9b812559a6042d37ff817a2917873a24ab8f92cf972ed5ebf746010b",
+     "file_size": 20152223,
+     "page_count": 537,
+     "encrypted": false,
+     "text_layer_avg_chars": 106.0,
+     "text_layer_low_pages": 498,
+     "text_layer_unique_chars": 1742,
+     "role": "partial_revision",
+     "role_reason": "局部修订条文/扫描件，按 partial_revision 独立留档",
+     "action": "ocr_required",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 2,
+   "actions": [
+    "ocr_required",
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50017-2017",
+   "standard_code": "GB 50017",
+   "name_zh": "钢结构设计标准",
+   "version": "2017",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": "2017-12-12",
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 33,
+   "excel_names": [
+    "钢结构设计标准",
+    "钢结构设计规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50017-2017",
+     "file_name": "GB 50017-2017_钢结构设计标准.pdf",
+     "file_path": "data/standards/pdfs/GB 50017-2017_钢结构设计标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "12e37527482377dc5d9c940ae3bde2cb74ce18623a279c48a31c64764526a7ef",
+     "file_size": 26172792,
+     "page_count": 534,
+     "encrypted": false,
+     "text_layer_avg_chars": 708.4,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1830,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50017-2017_钢结构设计标准.json",
+     "existing_clauses": 832,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50023-2009",
+   "standard_code": "GB 50023",
+   "name_zh": "建筑抗震鉴定标准",
+   "version": "2009",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": "2009-06-05",
+   "implement_date": "2009-07-01",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 8770,
+   "excel_names": [
+    "建筑抗震鉴定标准",
+    "建筑抗震鉴定规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50023-2009",
+     "file_name": "GB 50023-2009_建筑抗震鉴定标准.pdf",
+     "file_path": "data/standards/pdfs/GB 50023-2009_建筑抗震鉴定标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "823d5b642d4553ef843e3cf67a41c1c97946fa001398493e4ff6d3e8b81829d5",
+     "file_size": 8452214,
+     "page_count": 218,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 218,
+     "text_layer_unique_chars": 0,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50023-2009_建筑抗震鉴定标准.json",
+     "existing_clauses": 343,
+     "ocr_sidecar": "data/standards_work/ocr_text/GB 50023-2009_建筑抗震鉴定标准.txt",
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50050-2010",
+   "standard_code": "GB 50050",
+   "name_zh": "工业循环冷却水处理设计规范(数据名称疑误)",
+   "version": "2010",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [
+    "建筑结构加固工程施工质量验收规范"
+   ],
+   "level": "L1",
+   "gap_reason": "编号疑误：数据名称与编号冲突，实为 GB 50550-2010（已有文件 320 页）",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "GB 50096-2011",
+   "standard_code": "GB 50096",
+   "name_zh": "住宅设计规范",
+   "version": "2011",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [
+    "住宅设计规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50096-2011",
+     "file_name": "GB 50096-2011_住宅设计规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50096-2011_住宅设计规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "b6d1589014f8e445c26bec3238a1b5459ed511b4fade0bc6a0721a533b6ae375",
+     "file_size": 535783,
+     "page_count": 50,
+     "encrypted": false,
+     "text_layer_avg_chars": 1141.3,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1357,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50096-2011_住宅设计规范.json",
+     "existing_clauses": 398,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50108-2008",
+   "standard_code": "GB 50108",
+   "name_zh": "地下工程防水技术规范",
+   "version": "2008",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 2,
+   "excel_names": [
+    "地下工程防水技术规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50108-2008",
+     "file_name": "GB 50108-2008_地下工程防水技术规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50108-2008_地下工程防水技术规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "70396bfcabf7a4198bbd3c4fec9cdee18bef09bb3ac2b9bfdb8da17558c5c845",
+     "file_size": 6489524,
+     "page_count": 175,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 175,
+     "text_layer_unique_chars": 0,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50108-2008_地下工程防水技术规范.json",
+     "existing_clauses": 315,
+     "ocr_sidecar": "data/standards_work/ocr_text/GB 50108-2008_地下工程防水技术规范.txt",
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50144-2008",
+   "standard_code": "GB 50144",
+   "name_zh": "工业建筑可靠性鉴定标准",
+   "version": "2008",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "superseded",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [
+    "GB 50144-2019"
+   ],
+   "excel_reference_count": 4,
+   "excel_names": [
+    "工业建筑可靠性鉴定标准"
+   ],
+   "level": "L1",
+   "gap_reason": "历史版，未获取；已被 GB 50144-2019 替代",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "GB 50144-2019",
+   "standard_code": "GB 50144",
+   "name_zh": "工业建筑可靠性鉴定标准",
+   "version": "2019",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "current",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [
+    "GB 50144-2008"
+   ],
+   "replaced_by": [],
+   "excel_reference_count": 31,
+   "excel_names": [
+    "工业建筑可靠性鉴定标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50144-2019",
+     "file_name": "GB 50144-2019_工业建筑可靠性鉴定标准.pdf",
+     "file_path": "data/standards/pdfs/GB 50144-2019_工业建筑可靠性鉴定标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "932b465bf30cfbe3ab36dd7b09050e407694df9aa899447a1d6229878f9f2ce8",
+     "file_size": 12733260,
+     "page_count": 88,
+     "encrypted": false,
+     "text_layer_avg_chars": 45.7,
+     "text_layer_low_pages": 1,
+     "text_layer_unique_chars": 30,
+     "role": "primary_master",
+     "role_reason": "88 页协会官网件为主底本（正文+附录完整）；87 页标准网件同样缺条文说明，仅作对照",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50144-2019_工业建筑可靠性鉴定标准.json",
+     "existing_clauses": 215,
+     "ocr_sidecar": "data/standards_work/ocr_text/GB 50144-2019_工业建筑可靠性鉴定标准.txt",
+     "notes": "88 页协会官网件为主底本（正文+附录完整）；87 页标准网件同样缺条文说明，仅作对照"
+    },
+    {
+     "edition_id": "GB 50144-2019",
+     "file_name": "GB 50144-2019_工业建筑可靠性鉴定标准_标准网版本_87页缺条文说明.pdf",
+     "file_path": "data/standards/pdfs/_source/GB 50144-2019_工业建筑可靠性鉴定标准_标准网版本_87页缺条文说明.pdf",
+     "root_kind": "source",
+     "file_sha256": "24e710fda6ed231e74a4fb8aede779b883fa6c5f1976db7d9935d30c2094d53a",
+     "file_size": 19407281,
+     "page_count": 87,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 87,
+     "text_layer_unique_chars": 0,
+     "role": "alt_source",
+     "role_reason": "同版另一来源（标准网），用于补齐封面或对照核验",
+     "action": "ocr_required",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": "data/standards_work/ocr_text/GB 50144-2019_工业建筑可靠性鉴定标准.txt",
+     "notes": "同版元素 JSON 对应另一来源文件（json: data/standards_work/elements/GB_50144-2019_工业建筑可靠性鉴定标准.json, 88 页/12733260 字节），本文件未单独抽取"
+    }
+   ],
+   "file_count": 2,
+   "actions": [
+    "ocr_required",
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50165-1992",
+   "standard_code": "GB 50165",
+   "name_zh": "古建筑木结构维护与加固技术规范",
+   "version": "1992",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [
+    "古建筑木结构维护与加固技术规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50165-1992",
+     "file_name": "GB 50165-1992_古建筑木结构维护与加固技术规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50165-1992_古建筑木结构维护与加固技术规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "4e56ca6fc2b661a4e35c3581b20b3500e6db4623c9699997a77ddbb69a25b8da",
+     "file_size": 3313660,
+     "page_count": 90,
+     "encrypted": false,
+     "text_layer_avg_chars": 427.6,
+     "text_layer_low_pages": 3,
+     "text_layer_unique_chars": 1393,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50165-1992_古建筑木结构维护与加固技术规范.json",
+     "existing_clauses": 194,
+     "ocr_sidecar": "data/standards_work/ocr_text/GB 50165-1992_古建筑木结构维护与加固技术规范.txt",
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50203-2002",
+   "standard_code": "GB 50203",
+   "name_zh": "砌体工程施工质量验收规范",
+   "version": "2002",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "superseded",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [
+    "GB 50203-2011"
+   ],
+   "excel_reference_count": 1,
+   "excel_names": [
+    "砌体工程施工质量验收规范"
+   ],
+   "level": "L1",
+   "gap_reason": "历史版，未获取；已被 GB 50203-2011 替代",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "GB 50203-2011",
+   "standard_code": "GB 50203",
+   "name_zh": "砌体结构工程施工质量验收规范",
+   "version": "2011",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "current",
+   "publish_date": "2011-02-18",
+   "implement_date": null,
+   "replaces": [
+    "GB 50203-2002"
+   ],
+   "replaced_by": [],
+   "excel_reference_count": 9,
+   "excel_names": [
+    "砌体结构工程施工质量验收规范",
+    "砌体工程施工质量验收规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50203-2011",
+     "file_name": "GB 50203-2011_砌体结构工程施工质量验收规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50203-2011_砌体结构工程施工质量验收规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "c0f5839ecbcc5f6ef2e499a11a1f71aadb7118a7efdf9db8903ebaa0d06e8a3a",
+     "file_size": 3478643,
+     "page_count": 92,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 92,
+     "text_layer_unique_chars": 0,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50203-2011_砌体结构工程施工质量验收规范.json",
+     "existing_clauses": 240,
+     "ocr_sidecar": "data/standards_work/ocr_text/GB 50203-2011_砌体结构工程施工质量验收规范.txt",
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50204-2002",
+   "standard_code": "GB 50204",
+   "name_zh": "混凝土结构工程施工质量验收规范",
+   "version": "2002",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "superseded",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [
+    "GB 50204-2015"
+   ],
+   "excel_reference_count": 4,
+   "excel_names": [
+    "混凝土结构工程施工质量验收规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50204-2002",
+     "file_name": "GB 50204-2002_混凝土结构工程施工质量验收规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50204-2002_混凝土结构工程施工质量验收规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "2d1e2b0bed4bcc41df9845f12706f00394862f362ed7868cd53900fec62bb819",
+     "file_size": 1414959,
+     "page_count": 58,
+     "encrypted": false,
+     "text_layer_avg_chars": 822.7,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 951,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50204-2002_混凝土结构工程施工质量验收规范.json",
+     "existing_clauses": 173,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50204-2015",
+   "standard_code": "GB 50204",
+   "name_zh": "混凝土结构工程施工质量验收规范",
+   "version": "2015",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "current",
+   "publish_date": "2014-12-31",
+   "implement_date": null,
+   "replaces": [
+    "GB 50204-2002"
+   ],
+   "replaced_by": [],
+   "excel_reference_count": 415,
+   "excel_names": [
+    "混凝土结构工程施工质量验收规范",
+    "混凝土结构工程施工质量验收标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50204-2015",
+     "file_name": "GB 50204-2015_混凝土结构工程施工质量验收规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50204-2015_混凝土结构工程施工质量验收规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "d71aac089181de2c2fccba9d2efcdd8568b397e4937b52079179fde76b2ad9cc",
+     "file_size": 4653870,
+     "page_count": 140,
+     "encrypted": false,
+     "text_layer_avg_chars": 604.6,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1555,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50204-2015_混凝土结构工程施工质量验收规范.json",
+     "existing_clauses": 288,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50205-2001",
+   "standard_code": "GB 50205",
+   "name_zh": "钢结构工程施工质量验收规范",
+   "version": "2001",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "superseded",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [
+    "GB 50205-2020"
+   ],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50205-2001",
+     "file_name": "GB 50205-2001_钢结构工程施工质量验收规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50205-2001_钢结构工程施工质量验收规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "22ab4c340546c052e4aa00ada99cfeba0343df08642f5d706418ef7044f24930",
+     "file_size": 1072267,
+     "page_count": 132,
+     "encrypted": false,
+     "text_layer_avg_chars": 631.9,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1183,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50205-2001_钢结构工程施工质量验收规范.json",
+     "existing_clauses": 359,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50205-2020",
+   "standard_code": "GB 50205",
+   "name_zh": "钢结构工程施工质量验收标准",
+   "version": "2020",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "current",
+   "publish_date": "2020-01-16",
+   "implement_date": "2020-08-01",
+   "replaces": [
+    "GB 50205-2001"
+   ],
+   "replaced_by": [],
+   "excel_reference_count": 45,
+   "excel_names": [
+    "钢结构工程施工质量验收标准",
+    "钢结构工程施工质量验收规范",
+    "砌体结构工程施工质量验收标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50205-2020",
+     "file_name": "GB 50205-2020_钢结构工程施工质量验收标准.pdf",
+     "file_path": "data/standards/pdfs/GB 50205-2020_钢结构工程施工质量验收标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "0e200cc51b87bb184d94d9b1430d800f81b9aab8dd8c41b5df3936867838f55e",
+     "file_size": 8538463,
+     "page_count": 208,
+     "encrypted": false,
+     "text_layer_avg_chars": 587.1,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1397,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50205-2020_钢结构工程施工质量验收标准.json",
+     "existing_clauses": 446,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50207-2012",
+   "standard_code": "GB 50207",
+   "name_zh": "屋面工程质量验收规范",
+   "version": "2012",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": "2012-05-28",
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50207-2012",
+     "file_name": "GB 50207-2012_屋面工程质量验收规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50207-2012_屋面工程质量验收规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "5c3050d72ab4ea8b832b488fa027b8fb9f53424c5dd7ca518a9f70d4d620c397",
+     "file_size": 7131875,
+     "page_count": 130,
+     "encrypted": false,
+     "text_layer_avg_chars": 649.6,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1348,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50207-2012_屋面工程质量验收规范.json",
+     "existing_clauses": 583,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50209-2010",
+   "standard_code": "GB 50209",
+   "name_zh": "建筑地面工程施工质量验收规范",
+   "version": "2010",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": "2010-12-01",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 5,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50209-2010",
+     "file_name": "GB 50209-2010_建筑地面工程施工质量验收规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50209-2010_建筑地面工程施工质量验收规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "0ce1f1df0795a0527a71265403918c9afc9d18df89bfe5934dbc15119293179a",
+     "file_size": 3676700,
+     "page_count": 136,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 136,
+     "text_layer_unique_chars": 0,
+     "role": "primary_master",
+     "role_reason": "136 页标准网件（内封与公告第 607 号正确）为主底本；138 页旧件内封误印为砌体规范，已退役",
+     "action": "ocr_required",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": "136 页标准网件（内封与公告第 607 号正确）为主底本；138 页旧件内封误印为砌体规范，已退役；同版元素 JSON 对应另一来源文件（json: data/standards_work/elements/GB_50209-2010_建筑地面工程施工质量验收规范.json, 138 页/809645 字节），本文件未单独抽取"
+    },
+    {
+     "edition_id": "GB 50209-2010",
+     "file_name": "GB 50209-2010_建筑地面工程施工质量验收规范_标准网原件.pdf",
+     "file_path": "data/standards/pdfs/_source/GB 50209-2010_建筑地面工程施工质量验收规范_标准网原件.pdf",
+     "root_kind": "source",
+     "file_sha256": "0ce1f1df0795a0527a71265403918c9afc9d18df89bfe5934dbc15119293179a",
+     "file_size": 3676700,
+     "page_count": 136,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 136,
+     "text_layer_unique_chars": 0,
+     "role": "alt_source",
+     "role_reason": "与主底本字节相同的重复副本",
+     "action": "reuse_and_audit",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": "与主底本字节完全相同（SHA256 相同），属重复副本；同版元素 JSON 对应另一来源文件（json: data/standards_work/elements/GB_50209-2010_建筑地面工程施工质量验收规范.json, 138 页/809645 字节），本文件未单独抽取"
+    },
+    {
+     "edition_id": "GB 50209-2010",
+     "file_name": "GB 50209-2010_建筑地面工程施工质量验收规范_138页_内封误印.pdf",
+     "file_path": "data/standards/pdfs/_superseded/GB 50209-2010_建筑地面工程施工质量验收规范_138页_内封误印.pdf",
+     "root_kind": "superseded",
+     "file_sha256": "75559b1d38af2bfff4b99759790a417e342eba3937da8cfaea19deb45c1d3a6d",
+     "file_size": 809645,
+     "page_count": 138,
+     "encrypted": false,
+     "text_layer_avg_chars": 794.2,
+     "text_layer_low_pages": 1,
+     "text_layer_unique_chars": 1206,
+     "role": "deprecated_copy",
+     "role_reason": "被主底本替代的历史旧件（页数/内封/完整性不足）",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50209-2010_建筑地面工程施工质量验收规范.json",
+     "existing_clauses": 867,
+     "ocr_sidecar": null,
+     "notes": "已被主底本替代，仅保留历史比对，不进入抽取队列"
+    }
+   ],
+   "file_count": 3,
+   "actions": [
+    "ocr_required",
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50209-2015",
+   "standard_code": "GB 50209",
+   "name_zh": "建筑地面工程施工质量验收规范(年份疑误)",
+   "version": "2015",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [
+    "民用建筑可靠性鉴定标准"
+   ],
+   "level": "L1",
+   "gap_reason": "年份疑误：建筑地面规范无 2015 版，实为 GB 50209-2010（已有文件）",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "GB 50210-2001",
+   "standard_code": "GB 50210",
+   "name_zh": "建筑装饰装修工程质量验收规范",
+   "version": "2001",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "superseded",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [
+    "GB 50210-2018"
+   ],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": "未获取；业务件 39 页拼合缺页，按 2026-12-03 决策改用 GB 50210-2018",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "GB 50210-2018",
+   "standard_code": "GB 50210",
+   "name_zh": "建筑装饰装修工程质量验收标准",
+   "version": "2018",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "current",
+   "publish_date": "2018-02-08",
+   "implement_date": null,
+   "replaces": [
+    "GB 50210-2001"
+   ],
+   "replaced_by": [],
+   "excel_reference_count": 69,
+   "excel_names": [
+    "建筑装饰装修工程质量验收标准",
+    "建筑装饰装修工程施工质量验收规范",
+    "建筑装饰装修工程质量验收规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50210-2018",
+     "file_name": "GB 50210-2018_建筑装饰装修工程质量验收标准.pdf",
+     "file_path": "data/standards/pdfs/GB 50210-2018_建筑装饰装修工程质量验收标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "1304fc937241f08147e0f36a211970c09d1551c2340dcf5e09cb1bb37719cb04",
+     "file_size": 6322559,
+     "page_count": 136,
+     "encrypted": false,
+     "text_layer_avg_chars": 559.7,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1297,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50210-2018_建筑装饰装修工程质量验收标准.json",
+     "existing_clauses": 566,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50261-2017",
+   "standard_code": "GB 50261",
+   "name_zh": "自动喷水灭火系统施工及验收规范",
+   "version": "2017",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 0,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": "Excel 原写 GB/T 50261-2010（该编号不存在），实际取得 2017 版；原引用意图待业务确认",
+   "files": [
+    {
+     "edition_id": "GB 50261-2017",
+     "file_name": "GB 50261-2017_自动喷水灭火系统施工及验收规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50261-2017_自动喷水灭火系统施工及验收规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "e258e3dccc34e3fe3454f0d0a9206fb5fc93dfef6e4ab439c11b658fb3bd3813",
+     "file_size": 8444925,
+     "page_count": 145,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 145,
+     "text_layer_unique_chars": 0,
+     "role": "primary_master",
+     "role_reason": "唯一有效底本；其余同版文件为字节完全相同的重复副本",
+     "action": "ocr_required",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": null
+    },
+    {
+     "edition_id": "GB 50261-2017",
+     "file_name": "GB 50261-2017_自动喷水灭火系统施工及验收规范_标准网原件.pdf",
+     "file_path": "data/standards/pdfs/_source/GB 50261-2017_自动喷水灭火系统施工及验收规范_标准网原件.pdf",
+     "root_kind": "source",
+     "file_sha256": "e258e3dccc34e3fe3454f0d0a9206fb5fc93dfef6e4ab439c11b658fb3bd3813",
+     "file_size": 8444925,
+     "page_count": 145,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 145,
+     "text_layer_unique_chars": 0,
+     "role": "alt_source",
+     "role_reason": "与主底本字节相同的重复副本",
+     "action": "reuse_and_audit",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": "与主底本字节完全相同（SHA256 相同），属重复副本"
+    }
+   ],
+   "file_count": 2,
+   "actions": [
+    "ocr_required",
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50292-1999",
+   "standard_code": "GB 50292",
+   "name_zh": "民用建筑可靠性鉴定标准",
+   "version": "1999",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "superseded",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [
+    "GB 50292-2015"
+   ],
+   "excel_reference_count": 131,
+   "excel_names": [
+    "民用建筑可靠性鉴定标准"
+   ],
+   "level": "L1",
+   "gap_reason": "历史版，未获取（下载总表：未获取）；已被 GB 50292-2015 替代",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "GB 50292-2015",
+   "standard_code": "GB 50292",
+   "name_zh": "民用建筑可靠性鉴定标准",
+   "version": "2015",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "current",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [
+    "GB 50292-1999"
+   ],
+   "replaced_by": [],
+   "excel_reference_count": 875,
+   "excel_names": [
+    "民用建筑可靠性鉴定标准",
+    "民用可靠性鉴定标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50292-2015",
+     "file_name": "GB 50292-2015_民用建筑可靠性鉴定标准(住建部公告版).pdf",
+     "file_path": "data/standards/pdfs/GB 50292-2015_民用建筑可靠性鉴定标准(住建部公告版).pdf",
+     "root_kind": "main",
+     "file_sha256": "3964ab58a760162b678e675b33a21a16a8d47e6dd36cd3b13d522bc495c40115",
+     "file_size": 16802516,
+     "page_count": 117,
+     "encrypted": false,
+     "text_layer_avg_chars": 46.0,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 17,
+     "role": "alt_source",
+     "role_reason": "官方公告浏览版，缺封面/条文说明，仅作对照",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50292-2015_民用建筑可靠性鉴定标准_住建部公告版_.json",
+     "existing_clauses": 229,
+     "ocr_sidecar": "data/standards_work/ocr_text/GB 50292-2015_民用建筑可靠性鉴定标准(住建部公告版).txt",
+     "notes": null
+    },
+    {
+     "edition_id": "GB 50292-2015",
+     "file_name": "GB 50292-2015_民用建筑可靠性鉴定标准.pdf",
+     "file_path": "data/standards/pdfs/GB 50292-2015_民用建筑可靠性鉴定标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "79a74cdac39e19e369bfdf7f7e147c046b89226049a468c6fe8ec3f7d0498f67",
+     "file_size": 13831949,
+     "page_count": 212,
+     "encrypted": false,
+     "text_layer_avg_chars": 17.0,
+     "text_layer_low_pages": 212,
+     "text_layer_unique_chars": 16,
+     "role": "primary_master",
+     "role_reason": "212 页协会官网扫描完整版为主底本；117 页住建部公告浏览版无封面/条文说明，仅作对照",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50292-2015_民用建筑可靠性鉴定标准.json",
+     "existing_clauses": 360,
+     "ocr_sidecar": "data/standards_work/ocr_text/GB 50292-2015_民用建筑可靠性鉴定标准(住建部公告版).txt",
+     "notes": "212 页协会官网扫描完整版为主底本；117 页住建部公告浏览版无封面/条文说明，仅作对照"
+    }
+   ],
+   "file_count": 2,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50300-2013",
+   "standard_code": "GB 50300",
+   "name_zh": "建筑工程施工质量验收统一标准",
+   "version": "2013",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 8,
+   "excel_names": [
+    "建筑工程施工质量验收统一标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50300-2013",
+     "file_name": "GB 50300-2013_建筑工程施工质量验收统一标准.pdf",
+     "file_path": "data/standards/pdfs/GB 50300-2013_建筑工程施工质量验收统一标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "601d66445bcfaed9adae5efd1030230ccb379972e73acdd4714069b2bd1eaf24",
+     "file_size": 3103514,
+     "page_count": 63,
+     "encrypted": false,
+     "text_layer_avg_chars": 584.8,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1166,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50300-2013_建筑工程施工质量验收统一标准.json",
+     "existing_clauses": 71,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50341-2014",
+   "standard_code": "GB 50341",
+   "name_zh": "立式圆筒形钢制焊接油罐设计规范",
+   "version": "2014",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 8,
+   "excel_names": [
+    "立式圆筒形钢制焊接油罐设计规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50341-2014",
+     "file_name": "GB 50341-2014_立式圆筒形钢制焊接油罐设计规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50341-2014_立式圆筒形钢制焊接油罐设计规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "dd01b1d5839b6e5a98b727466aad3024f94e696f48dda2c52e6e48c6f7006916",
+     "file_size": 9246733,
+     "page_count": 243,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 243,
+     "text_layer_unique_chars": 0,
+     "role": "primary_master",
+     "role_reason": "243 页标准网件（封面/公告/条文说明完整）为主底本；同页数 upbz 元数据旧件退役",
+     "action": "ocr_required",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": "data/standards_work/ocr_text/GB 50341-2014_立式圆筒形钢制焊接油罐设计规范.txt",
+     "notes": "243 页标准网件（封面/公告/条文说明完整）为主底本；同页数 upbz 元数据旧件退役；同版元素 JSON 对应另一来源文件（json: data/standards_work/elements/GB_50341-2014_立式圆筒形钢制焊接油罐设计规范.json, 243 页/9246829 字节），本文件未单独抽取"
+    },
+    {
+     "edition_id": "GB 50341-2014",
+     "file_name": "GB 50341-2014_立式圆筒形钢制焊接油罐设计规范_标准网原件.pdf",
+     "file_path": "data/standards/pdfs/_source/GB 50341-2014_立式圆筒形钢制焊接油罐设计规范_标准网原件.pdf",
+     "root_kind": "source",
+     "file_sha256": "dd01b1d5839b6e5a98b727466aad3024f94e696f48dda2c52e6e48c6f7006916",
+     "file_size": 9246733,
+     "page_count": 243,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 243,
+     "text_layer_unique_chars": 0,
+     "role": "alt_source",
+     "role_reason": "与主底本字节相同的重复副本",
+     "action": "reuse_and_audit",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": "data/standards_work/ocr_text/GB 50341-2014_立式圆筒形钢制焊接油罐设计规范.txt",
+     "notes": "与主底本字节完全相同（SHA256 相同），属重复副本；同版元素 JSON 对应另一来源文件（json: data/standards_work/elements/GB_50341-2014_立式圆筒形钢制焊接油罐设计规范.json, 243 页/9246829 字节），本文件未单独抽取"
+    },
+    {
+     "edition_id": "GB 50341-2014",
+     "file_name": "GB 50341-2014_立式圆筒形钢制焊接油罐设计规范_243页_upbz元数据.pdf",
+     "file_path": "data/standards/pdfs/_superseded/GB 50341-2014_立式圆筒形钢制焊接油罐设计规范_243页_upbz元数据.pdf",
+     "root_kind": "superseded",
+     "file_sha256": "c15068cd2b02732110cb533578a7d25581bee6164ea1f961066881c2fd6d0942",
+     "file_size": 9246829,
+     "page_count": 243,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 243,
+     "text_layer_unique_chars": 0,
+     "role": "deprecated_copy",
+     "role_reason": "被主底本替代的历史旧件（页数/内封/完整性不足）",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50341-2014_立式圆筒形钢制焊接油罐设计规范.json",
+     "existing_clauses": 464,
+     "ocr_sidecar": "data/standards_work/ocr_text/GB 50341-2014_立式圆筒形钢制焊接油罐设计规范.txt",
+     "notes": "已被主底本替代，仅保留历史比对，不进入抽取队列"
+    }
+   ],
+   "file_count": 3,
+   "actions": [
+    "ocr_required",
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50345-2012",
+   "standard_code": "GB 50345",
+   "name_zh": "屋面工程技术规范",
+   "version": "2012",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 2,
+   "excel_names": [
+    "屋面工程技术规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50345-2012",
+     "file_name": "GB 50345-2012_屋面工程技术规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50345-2012_屋面工程技术规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "62b034e0f2f03be1c08b46a2609c6ba4e934c1bb8808abbc87d561c29b987d00",
+     "file_size": 10900045,
+     "page_count": 176,
+     "encrypted": false,
+     "text_layer_avg_chars": 677.0,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1560,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50345-2012_屋面工程技术规范.json",
+     "existing_clauses": 522,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50550-2010",
+   "standard_code": "GB 50550",
+   "name_zh": "建筑结构加固工程施工质量验收规范",
+   "version": "2010",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 99,
+   "excel_names": [
+    "建筑结构加固工程施工质量验收规范",
+    "混凝土结构工程施工质量验收规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50550-2010",
+     "file_name": "GB 50550-2010_建筑结构加固工程施工质量验收规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50550-2010_建筑结构加固工程施工质量验收规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "6b529542f0f624a477ab2ee007d6793aebd22fb498b6e349a01d67c5bfa778e0",
+     "file_size": 12777417,
+     "page_count": 320,
+     "encrypted": false,
+     "text_layer_avg_chars": 619.2,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1997,
+     "role": "primary_master",
+     "role_reason": "320 页标准网完整件（含条文说明）为主底本；207 页缺条文说明旧件退役",
+     "action": "re_extract",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": "320 页标准网完整件（含条文说明）为主底本；207 页缺条文说明旧件退役；同版元素 JSON 对应另一来源文件（json: data/standards_work/elements/GB_50550-2010_建筑结构加固工程施工质量验收规范.json, 207 页/1681682 字节），本文件未单独抽取"
+    },
+    {
+     "edition_id": "GB 50550-2010",
+     "file_name": "GB 50550-2010_建筑结构加固工程施工质量验收规范_标准网原件.pdf",
+     "file_path": "data/standards/pdfs/_source/GB 50550-2010_建筑结构加固工程施工质量验收规范_标准网原件.pdf",
+     "root_kind": "source",
+     "file_sha256": "6b529542f0f624a477ab2ee007d6793aebd22fb498b6e349a01d67c5bfa778e0",
+     "file_size": 12777417,
+     "page_count": 320,
+     "encrypted": false,
+     "text_layer_avg_chars": 619.2,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1997,
+     "role": "alt_source",
+     "role_reason": "与主底本字节相同的重复副本",
+     "action": "reuse_and_audit",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": "与主底本字节完全相同（SHA256 相同），属重复副本；同版元素 JSON 对应另一来源文件（json: data/standards_work/elements/GB_50550-2010_建筑结构加固工程施工质量验收规范.json, 207 页/1681682 字节），本文件未单独抽取"
+    },
+    {
+     "edition_id": "GB 50550-2010",
+     "file_name": "GB 50550-2010_建筑结构加固工程施工质量验收规范_207页_缺条文说明.pdf",
+     "file_path": "data/standards/pdfs/_superseded/GB 50550-2010_建筑结构加固工程施工质量验收规范_207页_缺条文说明.pdf",
+     "root_kind": "superseded",
+     "file_sha256": "ad42b0983d6ef4892cc81ca3cf4908d978166b74ca6b80541e60467feda6b0dd",
+     "file_size": 1681682,
+     "page_count": 207,
+     "encrypted": false,
+     "text_layer_avg_chars": 671.6,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1404,
+     "role": "deprecated_copy",
+     "role_reason": "被主底本替代的历史旧件（页数/内封/完整性不足）",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50550-2010_建筑结构加固工程施工质量验收规范.json",
+     "existing_clauses": 815,
+     "ocr_sidecar": null,
+     "notes": "已被主底本替代，仅保留历史比对，不进入抽取队列"
+    }
+   ],
+   "file_count": 3,
+   "actions": [
+    "re_extract",
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 50924-2014",
+   "standard_code": "GB 50924",
+   "name_zh": "砌体结构工程施工规范",
+   "version": "2014",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": "2014-10-01",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 50924-2014",
+     "file_name": "GB 50924-2014_砌体结构工程施工规范.pdf",
+     "file_path": "data/standards/pdfs/GB 50924-2014_砌体结构工程施工规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "5f938dac4d0c6410d219e4e4278065b2c4cbb79e7c05d306f5c31dc53f67f50e",
+     "file_size": 5113629,
+     "page_count": 101,
+     "encrypted": false,
+     "text_layer_avg_chars": 571.7,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1303,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_50924-2014_砌体结构工程施工规范.json",
+     "existing_clauses": 433,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 51022-2015",
+   "standard_code": "GB 51022",
+   "name_zh": "门式刚架轻型房屋钢结构技术规范",
+   "version": "2015",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 4,
+   "excel_names": [
+    "门式刚架轻型房屋钢结构技术规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 51022-2015",
+     "file_name": "GB 51022-2015_门式刚架轻型房屋钢结构技术规范.pdf",
+     "file_path": "data/standards/pdfs/GB 51022-2015_门式刚架轻型房屋钢结构技术规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "4addabe437dd8db020ca1d1f0d572ac25d9663613019a111c6bf5f600362df56",
+     "file_size": 32533987,
+     "page_count": 179,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 179,
+     "text_layer_unique_chars": 0,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "ocr_required",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "ocr_required"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 55001-2021",
+   "standard_code": "GB 55001",
+   "name_zh": "工程结构通用规范",
+   "version": "2021",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": "2021-04-09",
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 2,
+   "excel_names": [
+    "工程结构通用规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 55001-2021",
+     "file_name": "GB 55001-2021_工程结构通用规范.pdf",
+     "file_path": "data/standards/pdfs/GB 55001-2021_工程结构通用规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "2e35e433247ddcea3753dfde63010d985ba964c8e17056e904e1f9dd67bf43b8",
+     "file_size": 1997096,
+     "page_count": 73,
+     "encrypted": false,
+     "text_layer_avg_chars": 600.6,
+     "text_layer_low_pages": 2,
+     "text_layer_unique_chars": 1216,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_55001-2021_工程结构通用规范.json",
+     "existing_clauses": 196,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 55021-2021",
+   "standard_code": "GB 55021",
+   "name_zh": "既有建筑鉴定与加固通用规范",
+   "version": "2021",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": "2021-09-08",
+   "implement_date": "2022-04-01",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 161,
+   "excel_names": [
+    "既有建筑鉴定与加固通用规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 55021-2021",
+     "file_name": "GB 55021-2021_既有建筑鉴定与加固通用规范.pdf",
+     "file_path": "data/standards/pdfs/GB 55021-2021_既有建筑鉴定与加固通用规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "ff80c335a139465ecc8590a62dda545ce4dbc168e86189cdcb0c00ebc53db788",
+     "file_size": 2176149,
+     "page_count": 74,
+     "encrypted": false,
+     "text_layer_avg_chars": 625.1,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1243,
+     "role": "primary_master",
+     "role_reason": "74 页官方印刷版为主底本；40 页住建部公告浏览版无条文说明，仅作对照",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_55021-2021_既有建筑鉴定与加固通用规范.json",
+     "existing_clauses": 211,
+     "ocr_sidecar": null,
+     "notes": "74 页官方印刷版为主底本；40 页住建部公告浏览版无条文说明，仅作对照"
+    },
+    {
+     "edition_id": "GB 55021-2021",
+     "file_name": "GB 55021-2021_住建部公告浏览版_40页.pdf",
+     "file_path": "data/standards_work/supplements/GB 55021-2021_住建部公告浏览版_40页.pdf",
+     "root_kind": "supplement",
+     "file_sha256": "46077c197d81fa7e5f6970a8a2297a96f1e48e1077ab5e1838b57419a4ee794b",
+     "file_size": 6163224,
+     "page_count": 40,
+     "encrypted": false,
+     "text_layer_avg_chars": 46.0,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 17,
+     "role": "alt_source",
+     "role_reason": "官方公告浏览版，缺封面/条文说明，仅作对照",
+     "action": "ocr_required",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": "同版元素 JSON 对应另一来源文件（json: data/standards_work/elements/GB_55021-2021_既有建筑鉴定与加固通用规范.json, 74 页/2176149 字节），本文件未单独抽取"
+    }
+   ],
+   "file_count": 2,
+   "actions": [
+    "ocr_required",
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB 55022-2021",
+   "standard_code": "GB 55022",
+   "name_zh": "既有建筑维护与改造通用规范",
+   "version": "2021",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": "2021-09-08",
+   "implement_date": "2022-04-01",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [
+    "既有建筑维护与改造通用规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB 55022-2021",
+     "file_name": "GB 55022-2021_既有建筑维护与改造通用规范.pdf",
+     "file_path": "data/standards/pdfs/GB 55022-2021_既有建筑维护与改造通用规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "35392147c50c6e5fd0bd2bcd204a138f3b815a5b3c3a6c6b6a48db186bb07af5",
+     "file_size": 1499625,
+     "page_count": 53,
+     "encrypted": false,
+     "text_layer_avg_chars": 568.4,
+     "text_layer_low_pages": 1,
+     "text_layer_unique_chars": 1096,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_55022-2021_既有建筑维护与改造通用规范.json",
+     "existing_clauses": 181,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB/T 11263-2017",
+   "standard_code": "GB/T 11263",
+   "name_zh": "热轧H型钢和剖分T型钢",
+   "version": "2017",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [
+    "热轧H型钢和部分T型钢"
+   ],
+   "level": "L1",
+   "gap_reason": "未获取；与房屋安全主题关联弱，单次引用",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "GB/T 14124-2009",
+   "standard_code": "GB/T 14124",
+   "name_zh": "（名称待核，Excel 清单为 ?）",
+   "version": "2009",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": "未获取；名称本身待核（清单记为 ?）",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "GB/T 20621-2006",
+   "standard_code": "GB/T 20621",
+   "name_zh": "化学法复合二氧化氯发生器",
+   "version": "2006",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 0,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": "Excel 原写 GB/T 20621-2010（该版不存在），实际取得 2006 版；与房屋安全主题关联弱",
+   "files": [
+    {
+     "edition_id": "GB/T 20621-2006",
+     "file_name": "GB_T 20621-2006_化学法复合二氧化氯发生器.pdf",
+     "file_path": "data/standards/pdfs/GB_T 20621-2006_化学法复合二氧化氯发生器.pdf",
+     "root_kind": "main",
+     "file_sha256": "95c3b15821ae674a86e5659dad5f8f05b722b1f3296c27c2cb5cfb5e404bcf6e",
+     "file_size": 496365,
+     "page_count": 12,
+     "encrypted": false,
+     "text_layer_avg_chars": 772.8,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 96,
+     "role": "primary_master",
+     "role_reason": "唯一有效底本；其余同版文件为字节完全相同的重复副本",
+     "action": "first_extract",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": null
+    },
+    {
+     "edition_id": "GB/T 20621-2006",
+     "file_name": "GB_T 20621-2006_化学法复合二氧化氯发生器_标准网原件.pdf",
+     "file_path": "data/standards/pdfs/_source/GB_T 20621-2006_化学法复合二氧化氯发生器_标准网原件.pdf",
+     "root_kind": "source",
+     "file_sha256": "95c3b15821ae674a86e5659dad5f8f05b722b1f3296c27c2cb5cfb5e404bcf6e",
+     "file_size": 496365,
+     "page_count": 12,
+     "encrypted": false,
+     "text_layer_avg_chars": 772.8,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 96,
+     "role": "alt_source",
+     "role_reason": "与主底本字节相同的重复副本",
+     "action": "reuse_and_audit",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": "与主底本字节完全相同（SHA256 相同），属重复副本"
+    }
+   ],
+   "file_count": 2,
+   "actions": [
+    "first_extract",
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB/T 20621-2010",
+   "standard_code": "GB/T 20621",
+   "name_zh": "化学法复合二氧化氯发生器",
+   "version": "2010",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": "编号疑误：该编号无此版，实际取得 GB/T 20621-2006（已有文件）",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "edition_alias_no_own_file",
+   "missing_source": true
+  },
+  {
+   "edition_id": "GB/T 21086-2007",
+   "standard_code": "GB/T 21086",
+   "name_zh": "建筑幕墙",
+   "version": "2007",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": "2007-09-11",
+   "implement_date": "2008-02-01",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 66,
+   "excel_names": [
+    "建筑幕墙",
+    "既有玻璃幕墙安全性检测与鉴定技术规程"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB/T 21086-2007",
+     "file_name": "GB_T 21086-2007_建筑幕墙.pdf",
+     "file_path": "data/standards/pdfs/GB_T 21086-2007_建筑幕墙.pdf",
+     "root_kind": "main",
+     "file_sha256": "60d138230559bb59b9b043192aa2f3a79216b6bf9b63dca2574f68154b541f2f",
+     "file_size": 2796414,
+     "page_count": 50,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 50,
+     "text_layer_unique_chars": 0,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_T_21086-2007_建筑幕墙.json",
+     "existing_clauses": 312,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB/T 21431-2023",
+   "standard_code": "GB/T 21431",
+   "name_zh": "建筑物雷电防护装置检测技术规范",
+   "version": "2023",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 10,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB/T 21431-2023",
+     "file_name": "GB_T 21431-2023_建筑物雷电防护装置检测技术规范.pdf",
+     "file_path": "data/standards/pdfs/GB_T 21431-2023_建筑物雷电防护装置检测技术规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "45cc6d9b5d5adb89db1a78b9a2bda9d980a5d62f3b0720e7ee7b04ce86936be3",
+     "file_size": 1473094,
+     "page_count": 76,
+     "encrypted": false,
+     "text_layer_avg_chars": 822.3,
+     "text_layer_low_pages": 1,
+     "text_layer_unique_chars": 1268,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "first_extract",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "first_extract"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB/T 50010-2010",
+   "standard_code": "GB/T 50010",
+   "name_zh": "混凝土结构设计标准(待核)",
+   "version": "2010",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 42,
+   "excel_names": [
+    "混凝土结构设计标准"
+   ],
+   "level": "L1",
+   "gap_reason": "名称写作「混凝土结构设计标准(待核)」与编号不符；文件同 GB 50010-2010",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "edition_alias_no_own_file",
+   "missing_source": true
+  },
+  {
+   "edition_id": "GB/T 50152-2012",
+   "standard_code": "GB/T 50152",
+   "name_zh": "混凝土结构试验方法标准",
+   "version": "2012",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": "2012-01-21",
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 5,
+   "excel_names": [
+    "混凝土结构试验方法标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB/T 50152-2012",
+     "file_name": "GB_T 50152-2012_混凝土结构试验方法标准.pdf",
+     "file_path": "data/standards/pdfs/GB_T 50152-2012_混凝土结构试验方法标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "dc807e897dafc57e04a04d6e5685af29e2f71c11df46401fb5d33d3ed60e7d75",
+     "file_size": 8577078,
+     "page_count": 130,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 130,
+     "text_layer_unique_chars": 0,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_T_50152-2012_混凝土结构试验方法标准.json",
+     "existing_clauses": 301,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB/T 50261-2010",
+   "standard_code": "GB/T 50261",
+   "name_zh": "自动喷水灭火系统施工及验收规范",
+   "version": "2010",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": "编号疑误：该编号不成立，实际取得 GB 50261-2017（已有文件）",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "edition_alias_no_own_file",
+   "missing_source": true
+  },
+  {
+   "edition_id": "GB/T 50315-2011",
+   "standard_code": "GB/T 50315",
+   "name_zh": "砌体工程现场检测技术标准",
+   "version": "2011",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 41,
+   "excel_names": [
+    "砌体工程现场检测技术标准",
+    "砌体结构现场检测技术标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB/T 50315-2011",
+     "file_name": "GB_T 50315-2011_砌体工程现场检测技术标准.pdf",
+     "file_path": "data/standards/pdfs/GB_T 50315-2011_砌体工程现场检测技术标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "011f9df3bec26d98abfc14bf05ed80d0eb217546262069ce4b6630b45d80cded",
+     "file_size": 3073832,
+     "page_count": 116,
+     "encrypted": false,
+     "text_layer_avg_chars": 608.9,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1213,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_T_50315-2011_砌体工程现场检测技术标准.json",
+     "existing_clauses": 297,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB/T 50344-2004",
+   "standard_code": "GB/T 50344",
+   "name_zh": "建筑结构检测技术标准",
+   "version": "2004",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "superseded",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [
+    "GB/T 50344-2019"
+   ],
+   "excel_reference_count": 20,
+   "excel_names": [
+    "建筑结构检测技术标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB/T 50344-2004",
+     "file_name": "GB_T 50344-2004_建筑结构检测技术标准.pdf",
+     "file_path": "data/standards/pdfs/GB_T 50344-2004_建筑结构检测技术标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "4eca85851c29197b259914609e59e6df3cfe18000ceaacdef8c8c7f0973b08ed",
+     "file_size": 2726992,
+     "page_count": 121,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 121,
+     "text_layer_unique_chars": 0,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_T_50344-2004_建筑结构检测技术标准.json",
+     "existing_clauses": 404,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB/T 50344-2019",
+   "standard_code": "GB/T 50344",
+   "name_zh": "建筑结构检测技术标准",
+   "version": "2019",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "current",
+   "publish_date": "2019-11-22",
+   "implement_date": null,
+   "replaces": [
+    "GB/T 50344-2004"
+   ],
+   "replaced_by": [],
+   "excel_reference_count": 659,
+   "excel_names": [
+    "建筑结构检测技术标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB/T 50344-2019",
+     "file_name": "GB_T 50344-2019_建筑结构检测技术标准.pdf",
+     "file_path": "data/standards/pdfs/GB_T 50344-2019_建筑结构检测技术标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "3da30157055accb73584b7cbda205528daf059d481ec84182a1ae45b5c40878a",
+     "file_size": 11620193,
+     "page_count": 297,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.6,
+     "text_layer_low_pages": 296,
+     "text_layer_unique_chars": 75,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_T_50344-2019_建筑结构检测技术标准.json",
+     "existing_clauses": 1071,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB/T 50621-2010",
+   "standard_code": "GB/T 50621",
+   "name_zh": "钢结构现场检测技术标准",
+   "version": "2010",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 45,
+   "excel_names": [
+    "钢结构现场检测技术标准",
+    "钢结构现场技术标准",
+    "混凝土结构现场检测技术标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB/T 50621-2010",
+     "file_name": "GB_T 50621-2010_钢结构现场检测技术标准.pdf",
+     "file_path": "data/standards/pdfs/GB_T 50621-2010_钢结构现场检测技术标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "15d876b410f80d8eb07d3bb328c84ac073e4b29ec411fabbfe6cc88d50410e55",
+     "file_size": 4119402,
+     "page_count": 98,
+     "encrypted": false,
+     "text_layer_avg_chars": 588.6,
+     "text_layer_low_pages": 2,
+     "text_layer_unique_chars": 1268,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_T_50621-2010_钢结构现场检测技术标准.json",
+     "existing_clauses": 272,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB/T 50784-2013",
+   "standard_code": "GB/T 50784",
+   "name_zh": "混凝土结构现场检测技术标准",
+   "version": "2013",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 169,
+   "excel_names": [
+    "混凝土结构现场检测技术标准",
+    "混凝土019结构现场检测技术标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB/T 50784-2013",
+     "file_name": "GB_T 50784-2013_混凝土结构现场检测技术标准.pdf",
+     "file_path": "data/standards/pdfs/GB_T 50784-2013_混凝土结构现场检测技术标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "ee07c3f5d106b3dd3e0086575624289605f5eedd2c0741b4b748512d6fd8ddce",
+     "file_size": 7366066,
+     "page_count": 148,
+     "encrypted": false,
+     "text_layer_avg_chars": 655.9,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1302,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/GB_T_50784-2013_混凝土结构现场检测技术标准.json",
+     "existing_clauses": 516,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB/T 51446-2021",
+   "standard_code": "GB/T 51446",
+   "name_zh": "钢管混凝土混合结构技术标准",
+   "version": "2021",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB/T 51446-2021",
+     "file_name": "GB_T 51446-2021_钢管混凝土混合结构技术标准.pdf",
+     "file_path": "data/standards/pdfs/GB_T 51446-2021_钢管混凝土混合结构技术标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "249b911161626af030ce952c936d38dfb37c358265950588c6c7debef97db494",
+     "file_size": 14144033,
+     "page_count": 136,
+     "encrypted": false,
+     "text_layer_avg_chars": 46.0,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 17,
+     "role": "primary_master",
+     "role_reason": "唯一有效底本；其余同版文件为字节完全相同的重复副本",
+     "action": "ocr_required",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": null
+    },
+    {
+     "edition_id": "GB/T 51446-2021",
+     "file_name": "GB_T 51446-2021_钢管混凝土混合结构技术标准_住建部信息公开原件.pdf",
+     "file_path": "data/standards/pdfs/_source/GB_T 51446-2021_钢管混凝土混合结构技术标准_住建部信息公开原件.pdf",
+     "root_kind": "source",
+     "file_sha256": "249b911161626af030ce952c936d38dfb37c358265950588c6c7debef97db494",
+     "file_size": 14144033,
+     "page_count": 136,
+     "encrypted": false,
+     "text_layer_avg_chars": 46.0,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 17,
+     "role": "alt_source",
+     "role_reason": "与主底本字节相同的重复副本",
+     "action": "reuse_and_audit",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": "与主底本字节完全相同（SHA256 相同），属重复副本"
+    }
+   ],
+   "file_count": 2,
+   "actions": [
+    "ocr_required",
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GB/T 531.1-2008",
+   "standard_code": "GB/T 531.1",
+   "name_zh": "硫化橡胶或热塑性橡胶 压入硬度试验方法(待核)",
+   "version": "2008",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": "未获取；与房屋安全主题关联弱，单次引用",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "GB/T 709-2019",
+   "standard_code": "GB/T 709",
+   "name_zh": "热轧钢板和钢带的尺寸、外形、重量及允许偏差",
+   "version": "2019",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [
+    "热轧钢板和钢带的尺寸、外形、重量及允许偏差"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "GB/T 709-2019",
+     "file_name": "GB_T 709-2019_热轧钢板和钢带的尺寸、外形、重量及允许偏差.pdf",
+     "file_path": "data/standards/pdfs/GB_T 709-2019_热轧钢板和钢带的尺寸、外形、重量及允许偏差.pdf",
+     "root_kind": "main",
+     "file_sha256": "ff682efab7e96d4ab559e5f232092d6e22fb6899209fe3d1747cbbf65248c42c",
+     "file_size": 862289,
+     "page_count": 16,
+     "encrypted": false,
+     "text_layer_avg_chars": 729.9,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 363,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "first_extract",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "first_extract"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "GBJ 204-83",
+   "standard_code": "GBJ 204",
+   "name_zh": "钢筋混凝土工程施工及验收规范",
+   "version": "83",
+   "category": "国标",
+   "category_raw": "国标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [
+    "钢筋混凝土工程施工及验收规范"
+   ],
+   "level": "L1",
+   "gap_reason": "未获取；年代久远，无公开电子件",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "JGJ 102-2003",
+   "standard_code": "JGJ 102",
+   "name_zh": "玻璃幕墙工程技术规范",
+   "version": "2003",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 52,
+   "excel_names": [
+    "玻璃幕墙工程技术规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ 102-2003",
+     "file_name": "JGJ 102-2003_玻璃幕墙工程技术规范.pdf",
+     "file_path": "data/standards/pdfs/JGJ 102-2003_玻璃幕墙工程技术规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "8ed5ac0b4da359e0f29d4a3399050ea7e51f2140a34a38ae723760b6086ef932",
+     "file_size": 2124167,
+     "page_count": 157,
+     "encrypted": false,
+     "text_layer_avg_chars": 752.6,
+     "text_layer_low_pages": 2,
+     "text_layer_unique_chars": 1317,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/JGJ_102-2003_玻璃幕墙工程技术规范.json",
+     "existing_clauses": 557,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ 113-2015",
+   "standard_code": "JGJ 113",
+   "name_zh": "建筑玻璃应用技术规程",
+   "version": "2015",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ 113-2015",
+     "file_name": "JGJ 113-2015_建筑玻璃应用技术规程.pdf",
+     "file_path": "data/standards/pdfs/JGJ 113-2015_建筑玻璃应用技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "67082195f952705d43aa0e4a961128b734205716106017a824463f8e67a01ae4",
+     "file_size": 2654823,
+     "page_count": 105,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.3,
+     "text_layer_low_pages": 105,
+     "text_layer_unique_chars": 13,
+     "role": "primary_master",
+     "role_reason": "唯一有效底本；其余同版文件为字节完全相同的重复副本",
+     "action": "ocr_required",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": null
+    },
+    {
+     "edition_id": "JGJ 113-2015",
+     "file_name": "JGJ 113-2015_建筑玻璃应用技术规程_标准网原件.pdf",
+     "file_path": "data/standards/pdfs/_source/JGJ 113-2015_建筑玻璃应用技术规程_标准网原件.pdf",
+     "root_kind": "source",
+     "file_sha256": "67082195f952705d43aa0e4a961128b734205716106017a824463f8e67a01ae4",
+     "file_size": 2654823,
+     "page_count": 105,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.3,
+     "text_layer_low_pages": 105,
+     "text_layer_unique_chars": 13,
+     "role": "alt_source",
+     "role_reason": "与主底本字节相同的重复副本",
+     "action": "reuse_and_audit",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": "与主底本字节完全相同（SHA256 相同），属重复副本"
+    }
+   ],
+   "file_count": 2,
+   "actions": [
+    "ocr_required",
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ 125-2016",
+   "standard_code": "JGJ 125",
+   "name_zh": "危险房屋鉴定标准",
+   "version": "2016",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "current",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [
+    "JGJ 125-99"
+   ],
+   "replaced_by": [],
+   "excel_reference_count": 1371,
+   "excel_names": [
+    "危险房屋鉴定标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ 125-2016",
+     "file_name": "JGJ 125-2016_危险房屋鉴定标准.pdf",
+     "file_path": "data/standards/pdfs/JGJ 125-2016_危险房屋鉴定标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "141ab4331a3b503ca6c939eeca6e319dbc56815c1f3cde0816275c43477faa03",
+     "file_size": 2843422,
+     "page_count": 52,
+     "encrypted": false,
+     "text_layer_avg_chars": 17.0,
+     "text_layer_low_pages": 52,
+     "text_layer_unique_chars": 16,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "re_extract",
+     "existing_elements_path": "data/standards_work/elements/JGJ_125-2016_危险房屋鉴定标准.json",
+     "existing_clauses": 85,
+     "ocr_sidecar": "data/standards_work/ocr_text/JGJ 125-2016_危险房屋鉴定标准.txt",
+     "notes": "已知抽取缺陷：正文第 5 章大面积漏抽，至少 12 条缺失"
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "re_extract"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ 125-99",
+   "standard_code": "JGJ 125",
+   "name_zh": "危险房屋鉴定标准(2004年版)",
+   "version": "99",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "superseded",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [
+    "JGJ 125-2016"
+   ],
+   "excel_reference_count": 1152,
+   "excel_names": [
+    "危险房屋鉴定标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ 125-99",
+     "file_name": "JGJ 125-99_危险房屋鉴定标准.pdf",
+     "file_path": "data/standards/pdfs/JGJ 125-99_危险房屋鉴定标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "7416f9024339e07dfb47fef982ec3deae30ce261b60da35ceb257e59c451ecf2",
+     "file_size": 888279,
+     "page_count": 23,
+     "encrypted": false,
+     "text_layer_avg_chars": 315.2,
+     "text_layer_low_pages": 1,
+     "text_layer_unique_chars": 592,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "re_extract",
+     "existing_elements_path": "data/standards_work/elements/JGJ_125-99_危险房屋鉴定标准.json",
+     "existing_clauses": 39,
+     "ocr_sidecar": "data/standards_work/ocr_text/JGJ 125-99_危险房屋鉴定标准.txt",
+     "notes": "已知抽取缺陷：第 3~5 章多处跳号，3.1.1 被 OCR 成 8.1.1"
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "re_extract"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ 126-2015",
+   "standard_code": "JGJ 126",
+   "name_zh": "外墙饰面砖工程施工及验收规范",
+   "version": "2015",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 2,
+   "excel_names": [
+    "外墙饰面砖工程施工及验收规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ 126-2015",
+     "file_name": "JGJ 126-2015_外墙饰面砖工程施工及验收规程.pdf",
+     "file_path": "data/standards/pdfs/JGJ 126-2015_外墙饰面砖工程施工及验收规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "36c18cebf37b1ca939e154320b4fbb5563bf2a0920b1a3641a875a7ffa15335e",
+     "file_size": 2512097,
+     "page_count": 41,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.8,
+     "text_layer_low_pages": 41,
+     "text_layer_unique_chars": 13,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "ocr_required",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "ocr_required"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ 133-2001",
+   "standard_code": "JGJ 133",
+   "name_zh": "金属与石材幕墙工程技术规范",
+   "version": "2001",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 34,
+   "excel_names": [
+    "金属与石材幕墙工程技术规程",
+    "金属与石材幕墙工程技术规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ 133-2001",
+     "file_name": "JGJ 133-2001_金属与石材幕墙工程技术规范.pdf",
+     "file_path": "data/standards/pdfs/JGJ 133-2001_金属与石材幕墙工程技术规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "94f0ec74e21bbc4f3d0b78d5008cf56d4819b380931fc8d60523c1455cc6ca49",
+     "file_size": 758654,
+     "page_count": 89,
+     "encrypted": false,
+     "text_layer_avg_chars": 860.0,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1211,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/JGJ_133-2001_金属与石材幕墙工程技术规范.json",
+     "existing_clauses": 353,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ 133-2013",
+   "standard_code": "JGJ 133",
+   "name_zh": "金属与石材幕墙工程技术规范(疑为2001)",
+   "version": "2013",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 21,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": "编号疑误：无 2013 版，实为 JGJ 133-2001（已有文件）",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "JGJ 145-2013",
+   "standard_code": "JGJ 145",
+   "name_zh": "混凝土结构后锚固技术规程",
+   "version": "2013",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": "2013-06-09",
+   "implement_date": "2013-12-01",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [
+    "混凝土结构后锚固技术规程"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ 145-2013",
+     "file_name": "JGJ 145-2013_混凝土结构后锚固技术规程.pdf",
+     "file_path": "data/standards/pdfs/JGJ 145-2013_混凝土结构后锚固技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "8d6420c2a07c813ae1d812cf19cabfb0cf6738c12cadec6de6e3b79fb985f3da",
+     "file_size": 7414107,
+     "page_count": 151,
+     "encrypted": false,
+     "text_layer_avg_chars": 606.1,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1308,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/JGJ_145-2013_混凝土结构后锚固技术规程.json",
+     "existing_clauses": 364,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ 18-2012",
+   "standard_code": "JGJ 18",
+   "name_zh": "钢筋焊接及验收规程",
+   "version": "2012",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 3,
+   "excel_names": [
+    "钢筋焊接及验收规程"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ 18-2012",
+     "file_name": "JGJ 18-2012_钢筋焊接及验收规程.pdf",
+     "file_path": "data/standards/pdfs/JGJ 18-2012_钢筋焊接及验收规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "fb5cf4815aa9ede451950d275d81dca2c4188330e2fad1011e6b75ca19eb3b0a",
+     "file_size": 1468984,
+     "page_count": 79,
+     "encrypted": false,
+     "text_layer_avg_chars": 856.4,
+     "text_layer_low_pages": 1,
+     "text_layer_unique_chars": 1241,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/JGJ_18-2012_钢筋焊接及验收规程.json",
+     "existing_clauses": 287,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ 255-2012",
+   "standard_code": "JGJ 255",
+   "name_zh": "采光顶与金属屋面技术规程",
+   "version": "2012",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 2,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ 255-2012",
+     "file_name": "JGJ 255-2012_采光顶与金属屋面技术规程.pdf",
+     "file_path": "data/standards/pdfs/JGJ 255-2012_采光顶与金属屋面技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "6b50c4e1e3b83993b9ef0e0a45dc1dbb6bc2d4485946376bc2d7748057696339",
+     "file_size": 5582103,
+     "page_count": 181,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.2,
+     "text_layer_low_pages": 181,
+     "text_layer_unique_chars": 13,
+     "role": "primary_master",
+     "role_reason": "唯一有效底本；其余同版文件为字节完全相同的重复副本",
+     "action": "ocr_required",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": null
+    },
+    {
+     "edition_id": "JGJ 255-2012",
+     "file_name": "JGJ 255-2012_采光顶与金属屋面技术规程_标准网原件.pdf",
+     "file_path": "data/standards/pdfs/_source/JGJ 255-2012_采光顶与金属屋面技术规程_标准网原件.pdf",
+     "root_kind": "source",
+     "file_sha256": "6b50c4e1e3b83993b9ef0e0a45dc1dbb6bc2d4485946376bc2d7748057696339",
+     "file_size": 5582103,
+     "page_count": 181,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.2,
+     "text_layer_low_pages": 181,
+     "text_layer_unique_chars": 13,
+     "role": "alt_source",
+     "role_reason": "与主底本字节相同的重复副本",
+     "action": "reuse_and_audit",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": "与主底本字节完全相同（SHA256 相同），属重复副本"
+    }
+   ],
+   "file_count": 2,
+   "actions": [
+    "ocr_required",
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ 3-2002",
+   "standard_code": "JGJ 3",
+   "name_zh": "高层建筑混凝土结构技术规程",
+   "version": "2002",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "superseded",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [
+    "JGJ 3-2010"
+   ],
+   "excel_reference_count": 4,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ 3-2002",
+     "file_name": "JGJ 3-2002_高层建筑混凝土结构技术规程.pdf",
+     "file_path": "data/standards/pdfs/JGJ 3-2002_高层建筑混凝土结构技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "e4e93df6a77820535606c2bb3bb2c52eae5702e15f6a51dd2c2eb0c691e1420f",
+     "file_size": 4006481,
+     "page_count": 161,
+     "encrypted": false,
+     "text_layer_avg_chars": 456.5,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1087,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/JGJ_3-2002_高层建筑混凝土结构技术规程.json",
+     "existing_clauses": 451,
+     "ocr_sidecar": "data/standards_work/ocr_text/JGJ 3-2002_高层建筑混凝土结构技术规程.txt",
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ 3-2010",
+   "standard_code": "JGJ 3",
+   "name_zh": "高层建筑混凝土结构技术规程",
+   "version": "2010",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "current",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [
+    "JGJ 3-2002"
+   ],
+   "replaced_by": [],
+   "excel_reference_count": 20,
+   "excel_names": [
+    "高层建筑混凝土结构技术规程"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ 3-2010",
+     "file_name": "JGJ 3-2010_高层建筑混凝土结构技术规程.pdf",
+     "file_path": "data/standards/pdfs/JGJ 3-2010_高层建筑混凝土结构技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "a684571036853e7344f286c4aefca616bd88e0eef7096770c59bb774afe12d94",
+     "file_size": 12116317,
+     "page_count": 360,
+     "encrypted": false,
+     "text_layer_avg_chars": 710.5,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1833,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/JGJ_3-2010_高层建筑混凝土结构技术规程.json",
+     "existing_clauses": 824,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ 376-2015",
+   "standard_code": "JGJ 376",
+   "name_zh": "建筑外墙外保温系统修缮标准",
+   "version": "2015",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [
+    "建筑外墙外保温系统修缮标准"
+   ],
+   "level": "L1",
+   "gap_reason": "未获取；多渠道检索无果",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "JGJ 7-2010",
+   "standard_code": "JGJ 7",
+   "name_zh": "空间网格结构技术规程",
+   "version": "2010",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ 7-2010",
+     "file_name": "JGJ 7-2010_空间网格结构技术规程.pdf",
+     "file_path": "data/standards/pdfs/JGJ 7-2010_空间网格结构技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "34d1b0196f1abf8713211c01387be967ef63feaf35e67bf60091509e1c486ba7",
+     "file_size": 5773857,
+     "page_count": 160,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.2,
+     "text_layer_low_pages": 160,
+     "text_layer_unique_chars": 13,
+     "role": "primary_master",
+     "role_reason": "唯一有效底本；其余同版文件为字节完全相同的重复副本",
+     "action": "ocr_required",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": null
+    },
+    {
+     "edition_id": "JGJ 7-2010",
+     "file_name": "JGJ 7-2010_空间网格结构技术规程_标准网原件.pdf",
+     "file_path": "data/standards/pdfs/_source/JGJ 7-2010_空间网格结构技术规程_标准网原件.pdf",
+     "root_kind": "source",
+     "file_sha256": "34d1b0196f1abf8713211c01387be967ef63feaf35e67bf60091509e1c486ba7",
+     "file_size": 5773857,
+     "page_count": 160,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.2,
+     "text_layer_low_pages": 160,
+     "text_layer_unique_chars": 13,
+     "role": "alt_source",
+     "role_reason": "与主底本字节相同的重复副本",
+     "action": "reuse_and_audit",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": "与主底本字节完全相同（SHA256 相同），属重复副本"
+    }
+   ],
+   "file_count": 2,
+   "actions": [
+    "ocr_required",
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ 8-2016",
+   "standard_code": "JGJ 8",
+   "name_zh": "建筑变形测量规范",
+   "version": "2016",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 16,
+   "excel_names": [
+    "建筑变形测量规范"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ 8-2016",
+     "file_name": "JGJ 8-2016_建筑变形测量规范.pdf",
+     "file_path": "data/standards/pdfs/JGJ 8-2016_建筑变形测量规范.pdf",
+     "root_kind": "main",
+     "file_sha256": "3336f7770879550a44c3c7a2109038eea2d6b11f0ffaf738ea0429daf925ecad",
+     "file_size": 10105740,
+     "page_count": 166,
+     "encrypted": false,
+     "text_layer_avg_chars": 604.2,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1468,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/JGJ_8-2016_建筑变形测量规范.json",
+     "existing_clauses": 401,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ/T 110-2017",
+   "standard_code": "JGJ/T 110",
+   "name_zh": "建筑工程饰面砖粘结强度检验标准",
+   "version": "2017",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 15,
+   "excel_names": [
+    "建筑工程饰面砖粘结强度检验标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ/T 110-2017",
+     "file_name": "JGJ_T 110-2017_建筑工程饰面砖粘结强度检验标准.pdf",
+     "file_path": "data/standards/pdfs/JGJ_T 110-2017_建筑工程饰面砖粘结强度检验标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "c6a9acc26a86f33f95e71994dd091e93656bebf3493ed6ec79d3fbe3d4f573fe",
+     "file_size": 1420574,
+     "page_count": 37,
+     "encrypted": false,
+     "text_layer_avg_chars": 359.3,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 897,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/JGJ_T_110-2017_建筑工程饰面砖粘结强度检验标准.json",
+     "existing_clauses": 33,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ/T 139-2001",
+   "standard_code": "JGJ/T 139",
+   "name_zh": "玻璃幕墙工程质量检验标准",
+   "version": "2001",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "superseded",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [
+    "JGJ/T 139-2020"
+   ],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ/T 139-2001",
+     "file_name": "JGJ_T 139-2001_玻璃幕墙工程质量检验标准.pdf",
+     "file_path": "data/standards/pdfs/JGJ_T 139-2001_玻璃幕墙工程质量检验标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "7779db2f0c01635a7dccc268c396c318f12a6123439c255e1d36473660c589c3",
+     "file_size": 1926102,
+     "page_count": 57,
+     "encrypted": false,
+     "text_layer_avg_chars": 434.3,
+     "text_layer_low_pages": 1,
+     "text_layer_unique_chars": 977,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/JGJ_T_139-2001_玻璃幕墙工程质量检验标准.json",
+     "existing_clauses": 162,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ/T 139-2020",
+   "standard_code": "JGJ/T 139",
+   "name_zh": "玻璃幕墙工程质量检验标准",
+   "version": "2020",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "current",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [
+    "JGJ/T 139-2001"
+   ],
+   "replaced_by": [],
+   "excel_reference_count": 14,
+   "excel_names": [
+    "玻璃幕墙工程质量检验标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ/T 139-2020",
+     "file_name": "JGJ_T 139-2020_玻璃幕墙工程质量检验标准.pdf",
+     "file_path": "data/standards/pdfs/JGJ_T 139-2020_玻璃幕墙工程质量检验标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "d3a6d2d8a4408be580fdf09fa4c0de3f064b4a39fc971aa32ff3a04dafd85c7e",
+     "file_size": 6127428,
+     "page_count": 43,
+     "encrypted": false,
+     "text_layer_avg_chars": 46.0,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 17,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "re_extract",
+     "existing_elements_path": "data/standards_work/elements/JGJ_T_139-2020_玻璃幕墙工程质量检验标准.json",
+     "existing_clauses": 104,
+     "ocr_sidecar": null,
+     "notes": "已知抽取缺陷：43 页节选，抽取未覆盖第 5 章（文件本身含第 5 章）"
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "re_extract"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ/T 152-2008",
+   "standard_code": "JGJ/T 152",
+   "name_zh": "混凝土中钢筋检测技术规程",
+   "version": "2008",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "superseded",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [
+    "JGJ/T 152-2019"
+   ],
+   "excel_reference_count": 3,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ/T 152-2008",
+     "file_name": "JGJ_T 152-2008_混凝土中钢筋检测技术规程.pdf",
+     "file_path": "data/standards/pdfs/JGJ_T 152-2008_混凝土中钢筋检测技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "33685b0730a2bb315784da04c6d5ec87b9242ce4c53b2a41470ad3e02b6a3bc9",
+     "file_size": 4747487,
+     "page_count": 19,
+     "encrypted": false,
+     "text_layer_avg_chars": 14.0,
+     "text_layer_low_pages": 19,
+     "text_layer_unique_chars": 10,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/JGJ_T_152-2008_混凝土中钢筋检测技术规程.json",
+     "existing_clauses": 52,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ/T 152-2019",
+   "standard_code": "JGJ/T 152",
+   "name_zh": "混凝土中钢筋检测技术标准",
+   "version": "2019",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "current",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [
+    "JGJ/T 152-2008"
+   ],
+   "replaced_by": [],
+   "excel_reference_count": 14,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ/T 152-2019",
+     "file_name": "JGJ_T 152-2019_混凝土中钢筋检测技术标准.pdf",
+     "file_path": "data/standards/pdfs/JGJ_T 152-2019_混凝土中钢筋检测技术标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "b0f1b5a3b7b3e93591c764dbed73c63d5c964c956c7cc6ba349f2cb56d74cc53",
+     "file_size": 10470775,
+     "page_count": 66,
+     "encrypted": false,
+     "text_layer_avg_chars": 17.0,
+     "text_layer_low_pages": 66,
+     "text_layer_unique_chars": 16,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/JGJ_T_152-2019_混凝土中钢筋检测技术标准.json",
+     "existing_clauses": 173,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ/T 188-2009",
+   "standard_code": "JGJ/T 188",
+   "name_zh": "施工现场临时建筑物技术规范",
+   "version": "2009",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [
+    "施工现场临时建筑物技术规范"
+   ],
+   "level": "L1",
+   "gap_reason": "未获取；多渠道检索无果",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "JGJ/T 23-2011",
+   "standard_code": "JGJ/T 23",
+   "name_zh": "回弹法检测混凝土抗压强度技术规程",
+   "version": "2011",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 43,
+   "excel_names": [
+    "回弹法检测混凝土抗压强度技术规程"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ/T 23-2011",
+     "file_name": "JGJ_T 23-2011_回弹法检测混凝土抗压强度技术规程.pdf",
+     "file_path": "data/standards/pdfs/JGJ_T 23-2011_回弹法检测混凝土抗压强度技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "afba7293377e9e7ec5393087c10a36ffc4609d4f36e20b77c053b402654e50c7",
+     "file_size": 4155998,
+     "page_count": 35,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 35,
+     "text_layer_unique_chars": 0,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/JGJ_T_23-2011_回弹法检测混凝土抗压强度技术规程.json",
+     "existing_clauses": 77,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ/T 322-2013",
+   "standard_code": "JGJ/T 322",
+   "name_zh": "混凝土中氯离子含量检测技术规程",
+   "version": "2013",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": "未获取；多渠道检索无果",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "JGJ/T 324-2014",
+   "standard_code": "JGJ/T 324",
+   "name_zh": "建筑幕墙工程检测方法标准",
+   "version": "2014",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 41,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ/T 324-2014",
+     "file_name": "JGJ_T 324-2014_建筑幕墙工程检测方法标准.pdf",
+     "file_path": "data/standards/pdfs/JGJ_T 324-2014_建筑幕墙工程检测方法标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "3cb0d3dde2612bd2e1ff6fe7b8504b4d06f138a6faac2d49abe73b71b8d6eae2",
+     "file_size": 2080794,
+     "page_count": 96,
+     "encrypted": false,
+     "text_layer_avg_chars": 537.6,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1117,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/JGJ_T_324-2014_建筑幕墙工程检测方法标准.json",
+     "existing_clauses": 196,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ/T 363-2014",
+   "standard_code": "JGJ/T 363",
+   "name_zh": "农村住房危险性鉴定标准",
+   "version": "2014",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 12,
+   "excel_names": [
+    "农村住房危险性鉴定标准"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ/T 363-2014",
+     "file_name": "JGJ_T 363-2014_农村住房危险性鉴定标准.pdf",
+     "file_path": "data/standards/pdfs/JGJ_T 363-2014_农村住房危险性鉴定标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "6ad3d9a3528f4022a2c894f418b3c5f41eecc11f79c8da53fb59510845b3a3b9",
+     "file_size": 3018889,
+     "page_count": 70,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.5,
+     "text_layer_low_pages": 70,
+     "text_layer_unique_chars": 13,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "ocr_required",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "ocr_required"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ/T 372-2016",
+   "standard_code": "JGJ/T 372",
+   "name_zh": "喷射混凝土应用技术规程",
+   "version": "2016",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": "2016-08-01",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ/T 372-2016",
+     "file_name": "JGJ_T 372-2016_喷射混凝土应用技术规程.pdf",
+     "file_path": "data/standards/pdfs/JGJ_T 372-2016_喷射混凝土应用技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "9b36446f4431f7c8b469ee38e155f48cf42a27109e79e0f11a3f1815fd1dcb81",
+     "file_size": 4842110,
+     "page_count": 98,
+     "encrypted": false,
+     "text_layer_avg_chars": 623.2,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1229,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/JGJ_T_372-2016_喷射混凝土应用技术规程.json",
+     "existing_clauses": 258,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ/T 384-2016",
+   "standard_code": "JGJ/T 384",
+   "name_zh": "钻芯法检测混凝土强度技术规程",
+   "version": "2016",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 6,
+   "excel_names": [
+    "钻芯法检测混凝土强度技术规程"
+   ],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "JGJ/T 384-2016",
+     "file_name": "JGJ_T 384-2016_钻芯法检测混凝土强度技术规程.pdf",
+     "file_path": "data/standards/pdfs/JGJ_T 384-2016_钻芯法检测混凝土强度技术规程.pdf",
+     "root_kind": "main",
+     "file_sha256": "342f9252a4af29feec8758d936480b0e7d73494ee676aa1c321edd8995bb1918",
+     "file_size": 6072421,
+     "page_count": 44,
+     "encrypted": false,
+     "text_layer_avg_chars": 535.9,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 973,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/JGJ_T_384-2016_钻芯法检测混凝土强度技术规程.json",
+     "existing_clauses": 89,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "JGJ/T 390-2016",
+   "standard_code": "JGJ/T 390",
+   "name_zh": "既有住宅建筑功能改造技术规范",
+   "version": "2016",
+   "category": "行标",
+   "category_raw": "行标",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [
+    "既有住宅建筑功能改造技术规范"
+   ],
+   "level": "L1",
+   "gap_reason": "未获取；多渠道检索无果",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "京建发〔2010〕272号",
+   "standard_code": "京建发〔2010〕272号",
+   "name_zh": "北京市住宅专项维修资金使用审核标准",
+   "version": "",
+   "category": "政策文件",
+   "category_raw": "政策文件",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": "2010-05-19",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 9810,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "京建发〔2010〕272号",
+     "file_name": "京建发〔2010〕272号_北京市住宅专项维修资金使用审核标准.pdf",
+     "file_path": "data/standards/pdfs/京建发〔2010〕272号_北京市住宅专项维修资金使用审核标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "02349cefbf094389cf5d754d000402c3df730c5c572d40170445d54edd6051dc",
+     "file_size": 190957,
+     "page_count": 6,
+     "encrypted": false,
+     "text_layer_avg_chars": 652.0,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 535,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/京建发_2010_272号_北京市住宅专项维修资金使用审核标准.json",
+     "existing_clauses": 31,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "京建发〔2011〕316号",
+   "standard_code": "京建发〔2011〕316号",
+   "name_zh": "北京市房屋建筑安全评估技术导则",
+   "version": "",
+   "category": "技术导则",
+   "category_raw": "技术导则",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 3,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "京建发〔2011〕316号",
+     "file_name": "京建发〔2011〕316号_北京市房屋建筑安全评估技术导则.pdf",
+     "file_path": "data/standards/pdfs/京建发〔2011〕316号_北京市房屋建筑安全评估技术导则.pdf",
+     "root_kind": "main",
+     "file_sha256": "d0884c8a8061dd6614d526a9d3ef60878731337ffbfb5657073e6c1dd60b4213",
+     "file_size": 1266153,
+     "page_count": 14,
+     "encrypted": false,
+     "text_layer_avg_chars": 2077.3,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 1007,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/京建发_2011_316号_北京市房屋建筑安全评估技术导则.json",
+     "existing_clauses": 40,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "京房修字〔1994〕495号",
+   "standard_code": "京房修字〔1994〕495号",
+   "name_zh": "北京市城镇房屋完损等级评定实施规定",
+   "version": "",
+   "category": "政策文件",
+   "category_raw": "政策文件",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1686,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": "仅有 3 页网页正文打印件（第一至十三条），无附表/红头/盖章；用户已去要原件（2026-12-03），等待中",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  },
+  {
+   "edition_id": "京房地修字〔1999〕第930号",
+   "standard_code": "京房地修字〔1999〕第930号",
+   "name_zh": "北京市城镇住宅楼房大、中修定案标准",
+   "version": "",
+   "category": "政策文件",
+   "category_raw": "政策文件",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 3587,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "京房地修字〔1999〕第930号",
+     "file_name": "京房地修字〔1999〕第930号_北京市城镇住宅楼房大、中修定案标准.pdf",
+     "file_path": "data/standards/pdfs/京房地修字〔1999〕第930号_北京市城镇住宅楼房大、中修定案标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "f0bab5e340b534a6468028d1d19808d41f954bf3c3ed8255b3f8ccca77201507",
+     "file_size": 146511,
+     "page_count": 5,
+     "encrypted": false,
+     "text_layer_avg_chars": 443.0,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 422,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/京房地修字_1999_第930号_北京市城镇住宅楼房大_中修定案标准.json",
+     "existing_clauses": 25,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "北京市人民政府令第229号",
+   "standard_code": "北京市人民政府令第229号",
+   "name_zh": "北京市房屋建筑使用安全管理办法",
+   "version": "",
+   "category": "政策文件",
+   "category_raw": "地方规章",
+   "status": "superseded",
+   "publish_date": null,
+   "implement_date": "2011-01-26",
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "北京市人民政府令第229号",
+     "file_name": "北京市人民政府令第229号_北京市房屋建筑使用安全管理办法.pdf",
+     "file_path": "data/standards/pdfs/北京市人民政府令第229号_北京市房屋建筑使用安全管理办法.pdf",
+     "root_kind": "main",
+     "file_sha256": "a79afc912dfedac1800dc906267b4c4ee6dd7704b3e9d7a35106d36804f5fa52",
+     "file_size": 189900,
+     "page_count": 6,
+     "encrypted": false,
+     "text_layer_avg_chars": 837.7,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 551,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/北京市人民政府令第229号_北京市房屋建筑使用安全管理办法.json",
+     "existing_clauses": 36,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "北京市建设工程质量条例",
+   "standard_code": "北京市建设工程质量条例",
+   "name_zh": "北京市建设工程质量条例",
+   "version": "",
+   "category": "政策文件",
+   "category_raw": "地方性法规",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "北京市建设工程质量条例",
+     "file_name": "北京市建设工程质量条例.pdf",
+     "file_path": "data/standards/pdfs/北京市建设工程质量条例.pdf",
+     "root_kind": "main",
+     "file_sha256": "428ce1e58b5634b707ccdd8d07ea3e715e8aab69b19687f29217d13466bccb92",
+     "file_size": 255884,
+     "page_count": 15,
+     "encrypted": false,
+     "text_layer_avg_chars": 871.5,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 638,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/北京市建设工程质量条例.json",
+     "existing_clauses": 106,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "城住字〔84〕第678号",
+   "standard_code": "城住字〔84〕第678号",
+   "name_zh": "房屋完损等级评定标准",
+   "version": "",
+   "category": "政策文件",
+   "category_raw": "政策文件",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 1695,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "城住字〔84〕第678号",
+     "file_name": "城住字〔84〕第678号_房屋完损等级评定标准.pdf",
+     "file_path": "data/standards/pdfs/城住字〔84〕第678号_房屋完损等级评定标准.pdf",
+     "root_kind": "main",
+     "file_sha256": "2f8ea48e6abebd4e09a17e1a95318a70a9bf601c30e2310b7760c95da7ff9d44",
+     "file_size": 214835,
+     "page_count": 9,
+     "encrypted": false,
+     "text_layer_avg_chars": 734.8,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 541,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/城住字_84_第678号_房屋完损等级评定标准.json",
+     "existing_clauses": 48,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "建村函〔2019〕200号",
+   "standard_code": "建村函〔2019〕200号",
+   "name_zh": "农村住房安全性鉴定技术导则",
+   "version": "",
+   "category": "技术导则",
+   "category_raw": "技术导则",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 2,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "建村函〔2019〕200号",
+     "file_name": "建村函〔2019〕200号_农村住房安全性鉴定技术导则.pdf",
+     "file_path": "data/standards/pdfs/建村函〔2019〕200号_农村住房安全性鉴定技术导则.pdf",
+     "root_kind": "main",
+     "file_sha256": "17638b01168e96baa180facd9b65b50083a0b06b9592330aa1e366e0e93e4404",
+     "file_size": 419201,
+     "page_count": 5,
+     "encrypted": false,
+     "text_layer_avg_chars": 1145.4,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 583,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "re_extract",
+     "existing_elements_path": "data/standards_work/elements/建村函_2019_200号_农村住房安全性鉴定技术导则.json",
+     "existing_clauses": 0,
+     "ocr_sidecar": null,
+     "notes": "已知抽取缺陷：现有元素 JSON 零条文（无编号导则须按节块拆分，标 synthetic_id）"
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "re_extract"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "建设部令第110号",
+   "standard_code": "建设部令第110号",
+   "name_zh": "住宅室内装饰装修管理办法",
+   "version": "",
+   "category": "政策文件",
+   "category_raw": "部门规章",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 89,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "建设部令第110号",
+     "file_name": "建设部令第110号_住宅室内装饰装修管理办法.pdf",
+     "file_path": "data/standards/pdfs/建设部令第110号_住宅室内装饰装修管理办法.pdf",
+     "root_kind": "main",
+     "file_sha256": "9f74147dad15da85f4436614ac77eeefe9772af256587fb72b5096e6614ca508",
+     "file_size": 165420,
+     "page_count": 9,
+     "encrypted": false,
+     "text_layer_avg_chars": 604.3,
+     "text_layer_low_pages": 0,
+     "text_layer_unique_chars": 503,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "reuse_and_audit",
+     "existing_elements_path": "data/standards_work/elements/建设部令第110号_住宅室内装饰装修管理办法.json",
+     "existing_clauses": 48,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "reuse_and_audit"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "建质质函〔2015〕70号",
+   "standard_code": "建质质函〔2015〕70号",
+   "name_zh": "城镇房屋结构安全排查技术要点（试行）",
+   "version": "",
+   "category": "技术导则",
+   "category_raw": "技术文件",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 2,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": null,
+   "files": [
+    {
+     "edition_id": "建质质函〔2015〕70号",
+     "file_name": "建质质函〔2015〕70号_城镇房屋结构安全排查技术要点（试行）_江苏省住建厅转发件.pdf",
+     "file_path": "data/standards/pdfs/建质质函〔2015〕70号_城镇房屋结构安全排查技术要点（试行）_江苏省住建厅转发件.pdf",
+     "root_kind": "main",
+     "file_sha256": "972b085bc7d9190d3b2cf9a2d0beb79947c843993fc2409c35a697e0e691cb0c",
+     "file_size": 578928,
+     "page_count": 19,
+     "encrypted": false,
+     "text_layer_avg_chars": 0.0,
+     "text_layer_low_pages": 19,
+     "text_layer_unique_chars": 0,
+     "role": "primary_master",
+     "role_reason": "该版次唯一来源文件",
+     "action": "ocr_required",
+     "existing_elements_path": null,
+     "existing_clauses": null,
+     "ocr_sidecar": null,
+     "notes": null
+    }
+   ],
+   "file_count": 1,
+   "actions": [
+    "ocr_required"
+   ],
+   "missing_scope": null,
+   "missing_source": false
+  },
+  {
+   "edition_id": "待核实文号-完损等级评定实施规定",
+   "standard_code": "待核实文号-完损等级评定实施规定",
+   "name_zh": "北京市城镇房屋完损等级评定实施规定",
+   "version": "",
+   "category": "政策文件",
+   "category_raw": "政策文件",
+   "status": "unknown",
+   "publish_date": null,
+   "implement_date": null,
+   "replaces": [],
+   "replaced_by": [],
+   "excel_reference_count": 11,
+   "excel_names": [],
+   "level": "L1",
+   "gap_reason": "Excel 中另有 11 次以名称出现、无文号，疑与 495 号同件；本轮不合并，待业务确认",
+   "files": [],
+   "file_count": 0,
+   "actions": [
+    "missing_source"
+   ],
+   "missing_scope": "download_missing_22",
+   "missing_source": true
+  }
+ ],
+ "unmatched_files": [
+  {
+   "file_path": "data/standards/pdfs/GB 50009-2012_建筑结构荷载规范.pdf",
+   "file_name": "GB 50009-2012_建筑结构荷载规范.pdf",
+   "edition_id": "GB 50009-2012",
+   "page_count": 261,
+   "text_layer_avg_chars": 648.8,
+   "action": "first_extract",
+   "unmatched_reason": "主目录 PDF 无同名元素 JSON（v1 抽取缺失）",
+   "note": "完整文件记录见 editions[].files 中同路径条目"
+  },
+  {
+   "file_path": "data/standards/pdfs/GB 50261-2017_自动喷水灭火系统施工及验收规范.pdf",
+   "file_name": "GB 50261-2017_自动喷水灭火系统施工及验收规范.pdf",
+   "edition_id": "GB 50261-2017",
+   "page_count": 145,
+   "text_layer_avg_chars": 0.0,
+   "action": "ocr_required",
+   "unmatched_reason": "主目录 PDF 无同名元素 JSON（v1 抽取缺失）",
+   "note": "完整文件记录见 editions[].files 中同路径条目"
+  },
+  {
+   "file_path": "data/standards/pdfs/GB 51022-2015_门式刚架轻型房屋钢结构技术规范.pdf",
+   "file_name": "GB 51022-2015_门式刚架轻型房屋钢结构技术规范.pdf",
+   "edition_id": "GB 51022-2015",
+   "page_count": 179,
+   "text_layer_avg_chars": 0.0,
+   "action": "ocr_required",
+   "unmatched_reason": "主目录 PDF 无同名元素 JSON（v1 抽取缺失）",
+   "note": "完整文件记录见 editions[].files 中同路径条目"
+  },
+  {
+   "file_path": "data/standards/pdfs/GB_T 20621-2006_化学法复合二氧化氯发生器.pdf",
+   "file_name": "GB_T 20621-2006_化学法复合二氧化氯发生器.pdf",
+   "edition_id": "GB/T 20621-2006",
+   "page_count": 12,
+   "text_layer_avg_chars": 772.8,
+   "action": "first_extract",
+   "unmatched_reason": "主目录 PDF 无同名元素 JSON（v1 抽取缺失）",
+   "note": "完整文件记录见 editions[].files 中同路径条目"
+  },
+  {
+   "file_path": "data/standards/pdfs/GB_T 21431-2023_建筑物雷电防护装置检测技术规范.pdf",
+   "file_name": "GB_T 21431-2023_建筑物雷电防护装置检测技术规范.pdf",
+   "edition_id": "GB/T 21431-2023",
+   "page_count": 76,
+   "text_layer_avg_chars": 822.3,
+   "action": "first_extract",
+   "unmatched_reason": "主目录 PDF 无同名元素 JSON（v1 抽取缺失）",
+   "note": "完整文件记录见 editions[].files 中同路径条目"
+  },
+  {
+   "file_path": "data/standards/pdfs/GB_T 51446-2021_钢管混凝土混合结构技术标准.pdf",
+   "file_name": "GB_T 51446-2021_钢管混凝土混合结构技术标准.pdf",
+   "edition_id": "GB/T 51446-2021",
+   "page_count": 136,
+   "text_layer_avg_chars": 46.0,
+   "action": "ocr_required",
+   "unmatched_reason": "主目录 PDF 无同名元素 JSON（v1 抽取缺失）",
+   "note": "完整文件记录见 editions[].files 中同路径条目"
+  },
+  {
+   "file_path": "data/standards/pdfs/GB_T 709-2019_热轧钢板和钢带的尺寸、外形、重量及允许偏差.pdf",
+   "file_name": "GB_T 709-2019_热轧钢板和钢带的尺寸、外形、重量及允许偏差.pdf",
+   "edition_id": "GB/T 709-2019",
+   "page_count": 16,
+   "text_layer_avg_chars": 729.9,
+   "action": "first_extract",
+   "unmatched_reason": "主目录 PDF 无同名元素 JSON（v1 抽取缺失）",
+   "note": "完整文件记录见 editions[].files 中同路径条目"
+  },
+  {
+   "file_path": "data/standards/pdfs/JGJ 113-2015_建筑玻璃应用技术规程.pdf",
+   "file_name": "JGJ 113-2015_建筑玻璃应用技术规程.pdf",
+   "edition_id": "JGJ 113-2015",
+   "page_count": 105,
+   "text_layer_avg_chars": 0.3,
+   "action": "ocr_required",
+   "unmatched_reason": "主目录 PDF 无同名元素 JSON（v1 抽取缺失）",
+   "note": "完整文件记录见 editions[].files 中同路径条目"
+  },
+  {
+   "file_path": "data/standards/pdfs/JGJ 126-2015_外墙饰面砖工程施工及验收规程.pdf",
+   "file_name": "JGJ 126-2015_外墙饰面砖工程施工及验收规程.pdf",
+   "edition_id": "JGJ 126-2015",
+   "page_count": 41,
+   "text_layer_avg_chars": 0.8,
+   "action": "ocr_required",
+   "unmatched_reason": "主目录 PDF 无同名元素 JSON（v1 抽取缺失）",
+   "note": "完整文件记录见 editions[].files 中同路径条目"
+  },
+  {
+   "file_path": "data/standards/pdfs/JGJ 255-2012_采光顶与金属屋面技术规程.pdf",
+   "file_name": "JGJ 255-2012_采光顶与金属屋面技术规程.pdf",
+   "edition_id": "JGJ 255-2012",
+   "page_count": 181,
+   "text_layer_avg_chars": 0.2,
+   "action": "ocr_required",
+   "unmatched_reason": "主目录 PDF 无同名元素 JSON（v1 抽取缺失）",
+   "note": "完整文件记录见 editions[].files 中同路径条目"
+  },
+  {
+   "file_path": "data/standards/pdfs/JGJ 7-2010_空间网格结构技术规程.pdf",
+   "file_name": "JGJ 7-2010_空间网格结构技术规程.pdf",
+   "edition_id": "JGJ 7-2010",
+   "page_count": 160,
+   "text_layer_avg_chars": 0.2,
+   "action": "ocr_required",
+   "unmatched_reason": "主目录 PDF 无同名元素 JSON（v1 抽取缺失）",
+   "note": "完整文件记录见 editions[].files 中同路径条目"
+  },
+  {
+   "file_path": "data/standards/pdfs/JGJ_T 363-2014_农村住房危险性鉴定标准.pdf",
+   "file_name": "JGJ_T 363-2014_农村住房危险性鉴定标准.pdf",
+   "edition_id": "JGJ/T 363-2014",
+   "page_count": 70,
+   "text_layer_avg_chars": 0.5,
+   "action": "ocr_required",
+   "unmatched_reason": "主目录 PDF 无同名元素 JSON（v1 抽取缺失）",
+   "note": "完整文件记录见 editions[].files 中同路径条目"
+  },
+  {
+   "file_path": "data/standards/pdfs/T_CECS 1171-2022_既有石材幕墙安全性鉴定标准.pdf",
+   "file_name": "T_CECS 1171-2022_既有石材幕墙安全性鉴定标准.pdf",
+   "edition_id": "CECS 1171-2022",
+   "page_count": 51,
+   "text_layer_avg_chars": 0.0,
+   "action": "ocr_required",
+   "unmatched_reason": "主目录 PDF 无同名元素 JSON（v1 抽取缺失）",
+   "note": "完整文件记录见 editions[].files 中同路径条目"
+  },
+  {
+   "file_path": "data/standards/pdfs/建质质函〔2015〕70号_城镇房屋结构安全排查技术要点（试行）_江苏省住建厅转发件.pdf",
+   "file_name": "建质质函〔2015〕70号_城镇房屋结构安全排查技术要点（试行）_江苏省住建厅转发件.pdf",
+   "edition_id": "建质质函〔2015〕70号",
+   "page_count": 19,
+   "text_layer_avg_chars": 0.0,
+   "action": "ocr_required",
+   "unmatched_reason": "主目录 PDF 无同名元素 JSON（v1 抽取缺失）",
+   "note": "完整文件记录见 editions[].files 中同路径条目"
+  }
+ ],
+ "missing_sources": [
+  {
+   "edition_id": "京房修字〔1994〕495号",
+   "name_zh": "北京市城镇房屋完损等级评定实施规定",
+   "category": "政策文件",
+   "excel_reference_count": 1686,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "仅有 3 页网页正文打印件（第一至十三条），无附表/红头/盖章；用户已去要原件（2026-12-03），等待中"
+  },
+  {
+   "edition_id": "GB 50292-1999",
+   "name_zh": "民用建筑可靠性鉴定标准",
+   "category": "国标",
+   "excel_reference_count": 131,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "历史版，未获取（下载总表：未获取）；已被 GB 50292-2015 替代"
+  },
+  {
+   "edition_id": "GB/T 50010-2010",
+   "name_zh": "混凝土结构设计标准(待核)",
+   "category": "国标",
+   "excel_reference_count": 42,
+   "level": "L1",
+   "missing_scope": "edition_alias_no_own_file",
+   "gap_reason": "名称写作「混凝土结构设计标准(待核)」与编号不符；文件同 GB 50010-2010"
+  },
+  {
+   "edition_id": "JGJ 133-2013",
+   "name_zh": "金属与石材幕墙工程技术规范(疑为2001)",
+   "category": "行标",
+   "excel_reference_count": 21,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "编号疑误：无 2013 版，实为 JGJ 133-2001（已有文件）"
+  },
+  {
+   "edition_id": "GB 50011",
+   "name_zh": "建筑抗震设计规范",
+   "category": "国标",
+   "excel_reference_count": 14,
+   "level": "L1",
+   "missing_scope": "edition_alias_no_own_file",
+   "gap_reason": "无年份写法（14 处），指向 2001 或 2010 版；两版均有文件"
+  },
+  {
+   "edition_id": "DB11/637",
+   "name_zh": "房屋结构综合安全性鉴定标准",
+   "category": "北京地标",
+   "excel_reference_count": 11,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "无年份写法（11 处），分别指向 DB11/637-2015 或 DB11/T 637-2024；两版均有文件"
+  },
+  {
+   "edition_id": "待核实文号-完损等级评定实施规定",
+   "name_zh": "北京市城镇房屋完损等级评定实施规定",
+   "category": "政策文件",
+   "excel_reference_count": 11,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "Excel 中另有 11 次以名称出现、无文号，疑与 495 号同件；本轮不合并，待业务确认"
+  },
+  {
+   "edition_id": "CECS 252-2009",
+   "name_zh": "火灾后建筑结构鉴定标准",
+   "category": "协会标准",
+   "excel_reference_count": 5,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "历史版，未获取；已被 CECS 252-2019 替代"
+  },
+  {
+   "edition_id": "GB 50144-2008",
+   "name_zh": "工业建筑可靠性鉴定标准",
+   "category": "国标",
+   "excel_reference_count": 4,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "历史版，未获取；已被 GB 50144-2019 替代"
+  },
+  {
+   "edition_id": "GB 16776-2005",
+   "name_zh": "建筑用硅酮结构密封胶",
+   "category": "国标",
+   "excel_reference_count": 3,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "未获取；多渠道检索无果"
+  },
+  {
+   "edition_id": "DB11/T 822-2012",
+   "name_zh": "房屋建筑安全评估技术规程(待核)",
+   "category": "北京地标",
+   "excel_reference_count": 2,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "编号疑误：疑为 DB11/T 882-2012（已有文件）"
+  },
+  {
+   "edition_id": "GB 50011-2000",
+   "name_zh": "建筑抗震设计规范(疑为2001)",
+   "category": "国标",
+   "excel_reference_count": 1,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "编号疑误：无 2000 版，实为 GB 50011-2001（已有文件）"
+  },
+  {
+   "edition_id": "GB 50050-2010",
+   "name_zh": "工业循环冷却水处理设计规范(数据名称疑误)",
+   "category": "国标",
+   "excel_reference_count": 1,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "编号疑误：数据名称与编号冲突，实为 GB 50550-2010（已有文件 320 页）"
+  },
+  {
+   "edition_id": "GB 50203-2002",
+   "name_zh": "砌体工程施工质量验收规范",
+   "category": "国标",
+   "excel_reference_count": 1,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "历史版，未获取；已被 GB 50203-2011 替代"
+  },
+  {
+   "edition_id": "GB 50209-2015",
+   "name_zh": "建筑地面工程施工质量验收规范(年份疑误)",
+   "category": "国标",
+   "excel_reference_count": 1,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "年份疑误：建筑地面规范无 2015 版，实为 GB 50209-2010（已有文件）"
+  },
+  {
+   "edition_id": "GB 50210-2001",
+   "name_zh": "建筑装饰装修工程质量验收规范",
+   "category": "国标",
+   "excel_reference_count": 1,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "未获取；业务件 39 页拼合缺页，按 2026-12-03 决策改用 GB 50210-2018"
+  },
+  {
+   "edition_id": "GB/T 11263-2017",
+   "name_zh": "热轧H型钢和剖分T型钢",
+   "category": "国标",
+   "excel_reference_count": 1,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "未获取；与房屋安全主题关联弱，单次引用"
+  },
+  {
+   "edition_id": "GB/T 14124-2009",
+   "name_zh": "（名称待核，Excel 清单为 ?）",
+   "category": "国标",
+   "excel_reference_count": 1,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "未获取；名称本身待核（清单记为 ?）"
+  },
+  {
+   "edition_id": "GB/T 20621-2010",
+   "name_zh": "化学法复合二氧化氯发生器",
+   "category": "国标",
+   "excel_reference_count": 1,
+   "level": "L1",
+   "missing_scope": "edition_alias_no_own_file",
+   "gap_reason": "编号疑误：该编号无此版，实际取得 GB/T 20621-2006（已有文件）"
+  },
+  {
+   "edition_id": "GB/T 50261-2010",
+   "name_zh": "自动喷水灭火系统施工及验收规范",
+   "category": "国标",
+   "excel_reference_count": 1,
+   "level": "L1",
+   "missing_scope": "edition_alias_no_own_file",
+   "gap_reason": "编号疑误：该编号不成立，实际取得 GB 50261-2017（已有文件）"
+  },
+  {
+   "edition_id": "GB/T 531.1-2008",
+   "name_zh": "硫化橡胶或热塑性橡胶 压入硬度试验方法(待核)",
+   "category": "国标",
+   "excel_reference_count": 1,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "未获取；与房屋安全主题关联弱，单次引用"
+  },
+  {
+   "edition_id": "GBJ 204-83",
+   "name_zh": "钢筋混凝土工程施工及验收规范",
+   "category": "国标",
+   "excel_reference_count": 1,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "未获取；年代久远，无公开电子件"
+  },
+  {
+   "edition_id": "JGJ 376-2015",
+   "name_zh": "建筑外墙外保温系统修缮标准",
+   "category": "行标",
+   "excel_reference_count": 1,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "未获取；多渠道检索无果"
+  },
+  {
+   "edition_id": "JGJ/T 188-2009",
+   "name_zh": "施工现场临时建筑物技术规范",
+   "category": "行标",
+   "excel_reference_count": 1,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "未获取；多渠道检索无果"
+  },
+  {
+   "edition_id": "JGJ/T 322-2013",
+   "name_zh": "混凝土中氯离子含量检测技术规程",
+   "category": "行标",
+   "excel_reference_count": 1,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "未获取；多渠道检索无果"
+  },
+  {
+   "edition_id": "JGJ/T 390-2016",
+   "name_zh": "既有住宅建筑功能改造技术规范",
+   "category": "行标",
+   "excel_reference_count": 1,
+   "level": "L1",
+   "missing_scope": "download_missing_22",
+   "gap_reason": "未获取；多渠道检索无果"
+  }
+ ],
+ "size_conflict": [
+  {
+   "edition_id": "GB 50209-2010",
+   "variants": [
+    {
+     "file_path": "data/standards/pdfs/GB 50209-2010_建筑地面工程施工质量验收规范.pdf",
+     "file_size": 3676700,
+     "page_count": 136,
+     "sha256_12": "0ce1f1df0795",
+     "role": "primary_master"
+    },
+    {
+     "file_path": "data/standards/pdfs/_source/GB 50209-2010_建筑地面工程施工质量验收规范_标准网原件.pdf",
+     "file_size": 3676700,
+     "page_count": 136,
+     "sha256_12": "0ce1f1df0795",
+     "role": "alt_source"
+    },
+    {
+     "file_path": "data/standards/pdfs/_superseded/GB 50209-2010_建筑地面工程施工质量验收规范_138页_内封误印.pdf",
+     "file_size": 809645,
+     "page_count": 138,
+     "sha256_12": "75559b1d38af",
+     "role": "deprecated_copy"
+    }
+   ],
+   "note": "136 页标准网件（内封与公告第 607 号正确）为主底本；138 页旧件内封误印为砌体规范，已退役"
+  },
+  {
+   "edition_id": "GB 50341-2014",
+   "variants": [
+    {
+     "file_path": "data/standards/pdfs/GB 50341-2014_立式圆筒形钢制焊接油罐设计规范.pdf",
+     "file_size": 9246733,
+     "page_count": 243,
+     "sha256_12": "dd01b1d5839b",
+     "role": "primary_master"
+    },
+    {
+     "file_path": "data/standards/pdfs/_source/GB 50341-2014_立式圆筒形钢制焊接油罐设计规范_标准网原件.pdf",
+     "file_size": 9246733,
+     "page_count": 243,
+     "sha256_12": "dd01b1d5839b",
+     "role": "alt_source"
+    },
+    {
+     "file_path": "data/standards/pdfs/_superseded/GB 50341-2014_立式圆筒形钢制焊接油罐设计规范_243页_upbz元数据.pdf",
+     "file_size": 9246829,
+     "page_count": 243,
+     "sha256_12": "c15068cd2b02",
+     "role": "deprecated_copy"
+    }
+   ],
+   "note": "243 页标准网件（封面/公告/条文说明完整）为主底本；同页数 upbz 元数据旧件退役"
+  },
+  {
+   "edition_id": "GB 50550-2010",
+   "variants": [
+    {
+     "file_path": "data/standards/pdfs/GB 50550-2010_建筑结构加固工程施工质量验收规范.pdf",
+     "file_size": 12777417,
+     "page_count": 320,
+     "sha256_12": "6b529542f0f6",
+     "role": "primary_master"
+    },
+    {
+     "file_path": "data/standards/pdfs/_source/GB 50550-2010_建筑结构加固工程施工质量验收规范_标准网原件.pdf",
+     "file_size": 12777417,
+     "page_count": 320,
+     "sha256_12": "6b529542f0f6",
+     "role": "alt_source"
+    },
+    {
+     "file_path": "data/standards/pdfs/_superseded/GB 50550-2010_建筑结构加固工程施工质量验收规范_207页_缺条文说明.pdf",
+     "file_size": 1681682,
+     "page_count": 207,
+     "sha256_12": "ad42b0983d6e",
+     "role": "deprecated_copy"
+    }
+   ],
+   "note": "320 页标准网完整件（含条文说明）为主底本；207 页缺条文说明旧件退役"
+  }
+ ],
+ "candidates": [
+  {
+   "file_path": "data/standards_work/_candidates/jgj125_2004_99jz.bin",
+   "file_type": "bin",
+   "file_size": 13160,
+   "file_sha256": "7710ec7a78784f44cdc06b09cd25bd2d88e67e5bf86e1d2fadb7f8f18b6e2685",
+   "guessed_subject": "JGJ 125 危险房屋鉴定标准（2004/99 版）相关取证件",
+   "action": "not_applicable",
+   "note": "非标准正文，候选取证件；不进入拆分队列，仅登记备查"
+  },
+  {
+   "file_path": "data/standards_work/_candidates/jgj125_2004_ynnu.docx",
+   "file_type": "docx",
+   "file_size": 19965,
+   "file_sha256": "2768757d3684c4e6519adcd9a2447ac0fe4d88bf9a13d61ca4b444fbe35402c6",
+   "guessed_subject": "JGJ 125 危险房屋鉴定标准（2004/99 版）相关取证件",
+   "action": "not_applicable",
+   "note": "非标准正文，候选取证件；不进入拆分队列，仅登记备查"
+  },
+  {
+   "file_path": "data/standards_work/_candidates/jgj125_preview.jpg",
+   "file_type": "jpg",
+   "file_size": 100031,
+   "file_sha256": "2701beb0c32ebbb4e7a06253b205a7d686fe6817b6b8be9b2363f00510975111",
+   "guessed_subject": "JGJ 125 危险房屋鉴定标准（2004/99 版）相关取证件",
+   "action": "not_applicable",
+   "note": "非标准正文，候选取证件；不进入拆分队列，仅登记备查"
+  },
+  {
+   "file_path": "data/standards_work/_candidates/jgj125_whpts.bin",
+   "file_type": "bin",
+   "file_size": 150,
+   "file_sha256": "61b30d408583991fd69f3dec694e154cb652471e663328ad9c8482c9021ab5db",
+   "guessed_subject": "JGJ 125 危险房屋鉴定标准（2004/99 版）相关取证件",
+   "action": "not_applicable",
+   "note": "非标准正文，候选取证件；不进入拆分队列，仅登记备查"
+  }
+ ],
+ "candidate_pdfs": [
+  {
+   "edition_id": null,
+   "file_name": "beijing_gazette_201905.pdf",
+   "file_path": "data/standards_work/_candidates/beijing_gazette_201905.pdf",
+   "root_kind": "candidate",
+   "file_sha256": "b978096394b9ec6b72967e2260d117ec05c49f0541a7aa3047c9611b8ad2b7ad",
+   "file_size": 2234837,
+   "page_count": 94,
+   "encrypted": false,
+   "text_layer_avg_chars": 824.8,
+   "text_layer_low_pages": 1,
+   "text_layer_unique_chars": 1526,
+   "role": "alt_source",
+   "role_reason": "候选取证件（北京市政府公报，含未入库政策文件的可选来源）",
+   "action": "reuse_and_audit",
+   "existing_elements_path": null,
+   "existing_clauses": null,
+   "ocr_sidecar": null,
+   "notes": "文件名标注 201905，实际内容为 2011-07-25 第 16 期；含京建发〔2011〕277号《北京市房屋建筑安全鉴定工作导则》，未在 Excel 台账内"
+  }
+ ],
+ "reconciliation": {
+  "excel_distinct_standard_versions": 111,
+  "policy_rows": 12,
+  "ledger_rows": 123,
+  "excel_count_vs_ledger_diff": [],
+  "download_missing_22": [
+   "CECS 252-2009",
+   "DB11/637",
+   "DB11/T 822-2012",
+   "GB 16776-2005",
+   "GB 50011-2000",
+   "GB 50050-2010",
+   "GB 50144-2008",
+   "GB 50203-2002",
+   "GB 50209-2015",
+   "GB 50210-2001",
+   "GB 50292-1999",
+   "GB/T 11263-2017",
+   "GB/T 14124-2009",
+   "GB/T 531.1-2008",
+   "GBJ 204-83",
+   "JGJ 133-2013",
+   "JGJ 376-2015",
+   "JGJ/T 188-2009",
+   "JGJ/T 322-2013",
+   "JGJ/T 390-2016",
+   "京房修字〔1994〕495号",
+   "待核实文号-完损等级评定实施规定"
+  ],
+  "edition_alias_no_own_file": [
+   "GB 50011",
+   "GB/T 20621-2010",
+   "GB/T 50010-2010",
+   "GB/T 50261-2010"
+  ]
+ },
+ "summary": {
+  "pdf_total": 118,
+  "pdf_by_root": {
+   "main": 100,
+   "source": 11,
+   "superseded": 3,
+   "supplement": 3,
+   "candidate": 1
+  },
+  "editions_total": 125,
+  "editions_with_files": 99,
+  "editions_missing_source": 26,
+  "missing_scope_counts": {
+   "download_missing_22": 22,
+   "edition_alias_no_own_file": 4
+  },
+  "files_total": 118,
+  "files_registered_in_editions": 117,
+  "files_unmatched": 14,
+  "action_counts": {
+   "reuse_and_audit": 91,
+   "ocr_required": 17,
+   "re_extract": 6,
+   "first_extract": 4
+  },
+  "role_counts": {
+   "primary_master": 99,
+   "alt_source": 14,
+   "deprecated_copy": 3,
+   "partial_revision": 2
+  },
+  "category_counts": {
+   "国标": 57,
+   "行标": 28,
+   "北京地标": 23,
+   "政策文件": 8,
+   "协会标准": 6,
+   "技术导则": 3
+  },
+  "unmatched_count": 14,
+  "missing_count": 26,
+  "missing_count_22": 22,
+  "size_conflict_count": 3,
+  "excel_rows": 41626,
+  "excel_distinct_standard_versions": 111,
+  "ledger_rows": 123,
+  "duplicate_sha_groups": {
+   "0ce1f1df0795": [
+    "data/standards/pdfs/GB 50209-2010_建筑地面工程施工质量验收规范.pdf",
+    "data/standards/pdfs/_source/GB 50209-2010_建筑地面工程施工质量验收规范_标准网原件.pdf"
+   ],
+   "e258e3dccc34": [
+    "data/standards/pdfs/GB 50261-2017_自动喷水灭火系统施工及验收规范.pdf",
+    "data/standards/pdfs/_source/GB 50261-2017_自动喷水灭火系统施工及验收规范_标准网原件.pdf"
+   ],
+   "dd01b1d5839b": [
+    "data/standards/pdfs/GB 50341-2014_立式圆筒形钢制焊接油罐设计规范.pdf",
+    "data/standards/pdfs/_source/GB 50341-2014_立式圆筒形钢制焊接油罐设计规范_标准网原件.pdf"
+   ],
+   "6b529542f0f6": [
+    "data/standards/pdfs/GB 50550-2010_建筑结构加固工程施工质量验收规范.pdf",
+    "data/standards/pdfs/_source/GB 50550-2010_建筑结构加固工程施工质量验收规范_标准网原件.pdf"
+   ],
+   "95c3b15821ae": [
+    "data/standards/pdfs/GB_T 20621-2006_化学法复合二氧化氯发生器.pdf",
+    "data/standards/pdfs/_source/GB_T 20621-2006_化学法复合二氧化氯发生器_标准网原件.pdf"
+   ],
+   "249b91116162": [
+    "data/standards/pdfs/GB_T 51446-2021_钢管混凝土混合结构技术标准.pdf",
+    "data/standards/pdfs/_source/GB_T 51446-2021_钢管混凝土混合结构技术标准_住建部信息公开原件.pdf"
+   ],
+   "67082195f952": [
+    "data/standards/pdfs/JGJ 113-2015_建筑玻璃应用技术规程.pdf",
+    "data/standards/pdfs/_source/JGJ 113-2015_建筑玻璃应用技术规程_标准网原件.pdf"
+   ],
+   "6b50c4e1e3b8": [
+    "data/standards/pdfs/JGJ 255-2012_采光顶与金属屋面技术规程.pdf",
+    "data/standards/pdfs/_source/JGJ 255-2012_采光顶与金属屋面技术规程_标准网原件.pdf"
+   ],
+   "34d1b0196f1a": [
+    "data/standards/pdfs/JGJ 7-2010_空间网格结构技术规程.pdf",
+    "data/standards/pdfs/_source/JGJ 7-2010_空间网格结构技术规程_标准网原件.pdf"
+   ]
+  }
+ }
+}

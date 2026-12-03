@@ -1,0 +1,145 @@
+﻿edition_id,file_name,file_path,sha256_12,pages,role,action,avg_chars,low_pages,existing_clauses,ocr_sidecar,gap_note
+CECS 1171-2022,T_CECS 1171-2022_既有石材幕墙安全性鉴定标准.pdf,data/standards/pdfs/T_CECS 1171-2022_既有石材幕墙安全性鉴定标准.pdf,19ae5df94a3d,51,primary_master,ocr_required,0.0,51,,,
+CECS 148-2003,CECS 148-2003_户外广告设施钢结构技术规程.pdf,data/standards/pdfs/CECS 148-2003_户外广告设施钢结构技术规程.pdf,f85542d58138,65,primary_master,reuse_and_audit,134.2,0,169,data/standards_work/ocr_text/CECS 148-2003_户外广告设施钢结构技术规程.txt,
+CECS 161-2004,CECS 161-2004_喷射混凝土加固技术规程.pdf,data/standards/pdfs/CECS 161-2004_喷射混凝土加固技术规程.pdf,fac265b2f3e3,31,primary_master,reuse_and_audit,366.4,0,65,data/standards_work/ocr_text/CECS 161-2004_喷射混凝土加固技术规程.txt,
+CECS 252-2019,T_CECS 252-2019_火灾后工程结构鉴定标准.pdf,data/standards/pdfs/T_CECS 252-2019_火灾后工程结构鉴定标准.pdf,16f40933f31a,130,primary_master,reuse_and_audit,17.0,130,105,,
+CECS 641-2019,T_CECS 641-2019_箱式钢结构集成模块建筑技术规程.pdf,data/standards/pdfs/T_CECS 641-2019_箱式钢结构集成模块建筑技术规程.pdf,05084f7c40f7,127,primary_master,reuse_and_audit,0.0,127,204,,
+DB11/509-2017,DB11_509-2017_房屋建筑修缮工程定案和施工质量验收规程.pdf,data/standards/pdfs/DB11_509-2017_房屋建筑修缮工程定案和施工质量验收规程.pdf,bf6b138ad456,253,primary_master,reuse_and_audit,589.0,0,901,,
+DB11/637-2015,DB11_637-2015_房屋结构综合安全性鉴定标准.pdf,data/standards/pdfs/DB11_637-2015_房屋结构综合安全性鉴定标准.pdf,ed1d4684d3e0,128,primary_master,reuse_and_audit,1207.2,1,539,,
+DB11/T 1004-2023,DB11_T 1004-2023_房屋建筑使用安全检查评定技术规程.pdf,data/standards/pdfs/DB11_T 1004-2023_房屋建筑使用安全检查评定技术规程.pdf,32b7a40f0285,140,primary_master,reuse_and_audit,974.8,0,368,,
+DB11/T 1087-2014,DB11_T 1087-2014_公共建筑装饰工程质量验收标准.pdf,data/standards/pdfs/DB11_T 1087-2014_公共建筑装饰工程质量验收标准.pdf,a1fc3d347486,150,primary_master,reuse_and_audit,866.5,0,1009,,
+DB11/T 1100-2014,DB11_T 1100-2014_城市附属绿地设计规范.pdf,data/standards/pdfs/DB11_T 1100-2014_城市附属绿地设计规范.pdf,ca064501d1a4,20,primary_master,reuse_and_audit,782.0,0,82,,
+DB11/T 1190.1-2015,DB11_T 1190.1-2015_古建筑结构安全性鉴定技术规范 第1部分：木结构.pdf,data/standards/pdfs/DB11_T 1190.1-2015_古建筑结构安全性鉴定技术规范 第1部分：木结构.pdf,eaa5e923a02a,35,primary_master,reuse_and_audit,890.3,1,127,,
+DB11/T 1446-2017,DB11_T 1446-2017_回弹法、超声回弹综合法检测泵送混凝土抗压强度技术规程.pdf,data/standards/pdfs/DB11_T 1446-2017_回弹法、超声回弹综合法检测泵送混凝土抗压强度技术规程.pdf,f8dbccb78c52,61,primary_master,reuse_and_audit,2255.9,0,58,,
+DB11/T 1689-2019,DB11_T 1689-2019_文物建筑抗震鉴定技术规范.pdf,data/standards/pdfs/DB11_T 1689-2019_文物建筑抗震鉴定技术规范.pdf,5ee4e94a25b4,31,primary_master,reuse_and_audit,1041.3,0,184,,
+DB11/T 1812-2020,DB11_T 1812-2020_既有玻璃幕墙安全性检测与鉴定技术规程.pdf,data/standards/pdfs/DB11_T 1812-2020_既有玻璃幕墙安全性检测与鉴定技术规程.pdf,d2ecf8a5ccff,40,primary_master,reuse_and_audit,874.9,0,125,,
+DB11/T 214-2016,DB11_T 214-2016_居住区绿地设计规范.pdf,data/standards/pdfs/DB11_T 214-2016_居住区绿地设计规范.pdf,0e00dc05d13a,22,primary_master,reuse_and_audit,996.1,0,115,,
+DB11/T 2294-2024,DB11_T 2294-2024_装配式混凝土结构检测技术标准.pdf,data/standards/pdfs/DB11_T 2294-2024_装配式混凝土结构检测技术标准.pdf,e5d64563ff5f,91,primary_master,reuse_and_audit,849.1,1,297,,
+DB11/T 243-2014,DB11_T 243-2014_户外广告设施技术规范.pdf,data/standards/pdfs/DB11_T 243-2014_户外广告设施技术规范.pdf,8d5eebfb86f7,48,primary_master,reuse_and_audit,882.4,0,267,,
+DB11/T 365-2016,DB11_T 365-2016_钢筋保护层厚度和钢筋直径检测技术规程.pdf,data/standards/pdfs/DB11_T 365-2016_钢筋保护层厚度和钢筋直径检测技术规程.pdf,22d7d41f94a3,28,primary_master,reuse_and_audit,584.3,0,80,,
+DB11/T 509-2025,DB11_T 509-2025_房屋建筑修缮工程定案和施工质量验收规程.pdf,data/standards/pdfs/DB11_T 509-2025_房屋建筑修缮工程定案和施工质量验收规程.pdf,a677d69f5779,156,primary_master,reuse_and_audit,1130.5,0,1035,,
+DB11/T 512-2024,DB11_T 512-2024_建筑装饰工程石材应用技术规程.pdf,data/standards/pdfs/DB11_T 512-2024_建筑装饰工程石材应用技术规程.pdf,2121e4023596,100,primary_master,reuse_and_audit,1001.0,0,504,,
+DB11/T 637-2009,DB11_T 637-2009_房屋结构安全鉴定标准.pdf,data/standards/pdfs/DB11_T 637-2009_房屋结构安全鉴定标准.pdf,c3364f8c6826,79,primary_master,reuse_and_audit,527.7,2,139,,79 页北京住建委官方件为主底本；77 页标准网件仅补封面/发布通知，条文说明同样止于第 8 章
+DB11/T 637-2009,DB11_T 637-2009_房屋结构安全鉴定标准_标准网原件.pdf,data/standards/pdfs/_source/DB11_T 637-2009_房屋结构安全鉴定标准_标准网原件.pdf,7e2028bc7b55,77,alt_source,ocr_required,12.3,77,,,"同版元素 JSON 对应另一来源文件（json: data/standards_work/elements/DB11_T_637-2009_房屋结构安全鉴定标准.json, 79 页/884934 字节），本文件未单独抽取"
+DB11/T 637-2024,DB11_T 637-2024_房屋结构综合安全性鉴定标准.pdf,data/standards/pdfs/DB11_T 637-2024_房屋结构综合安全性鉴定标准.pdf,a919043c819a,281,primary_master,reuse_and_audit,765.7,1,613,,
+DB11/T 689-2009,DB11_T 689-2009_建筑抗震鉴定与加固技术规程.pdf,data/standards/pdfs/DB11_T 689-2009_建筑抗震鉴定与加固技术规程.pdf,fb50b9cd7d2c,198,primary_master,re_extract,691.2,0,193,,已知抽取缺陷：第 10 章 19 个条款号丢失首位「1」
+DB11/T 849-2021,DB11_T 849-2021_房屋结构检测与鉴定操作规程.pdf,data/standards/pdfs/DB11_T 849-2021_房屋结构检测与鉴定操作规程.pdf,035999135c12,100,primary_master,reuse_and_audit,673.0,4,248,,
+DB11/T 882-2012,DB11_T 882-2012_房屋建筑安全评估技术规程.pdf,data/standards/pdfs/DB11_T 882-2012_房屋建筑安全评估技术规程.pdf,1c33182e7eba,104,primary_master,reuse_and_audit,539.0,3,209,,
+DB11/T 882-2023,DB11_T 882-2023_房屋建筑安全评估技术规程.pdf,data/standards/pdfs/DB11_T 882-2023_房屋建筑安全评估技术规程.pdf,56ecd5f45edc,83,primary_master,reuse_and_audit,1101.8,0,290,,
+GB 50003-2011,GB 50003-2011_砌体结构设计规范.pdf,data/standards/pdfs/GB 50003-2011_砌体结构设计规范.pdf,a7835a1d5c0f,203,primary_master,reuse_and_audit,708.7,0,355,,
+GB 50009-2012,GB 50009-2012_建筑结构荷载规范.pdf,data/standards/pdfs/GB 50009-2012_建筑结构荷载规范.pdf,1aa4d4e63753,261,primary_master,first_extract,648.8,0,,,
+GB 50010-2010,GB 50010-2010_混凝土结构设计规范.pdf,data/standards/pdfs/GB 50010-2010_混凝土结构设计规范.pdf,17e89e9d7657,442,primary_master,reuse_and_audit,17.0,442,763,data/standards_work/ocr_text/GB 50010-2010_混凝土结构设计规范.txt,442 页 2015 年版正文为主底本；40 页 2024 局部修订条文单列
+GB 50010-2010,GB 50010-2010_2024年局部修订条文.pdf,data/standards_work/supplements/GB 50010-2010_2024年局部修订条文.pdf,84c4b76867db,40,partial_revision,ocr_required,46.0,0,,data/standards_work/ocr_text/GB 50010-2010_混凝土结构设计规范.txt,
+GB 50011-2001,GB 50011-2001_建筑抗震设计规范.pdf,data/standards/pdfs/GB 50011-2001_建筑抗震设计规范.pdf,95775046b624,171,primary_master,reuse_and_audit,948.5,0,569,,
+GB 50011-2010,GB 50011-2010_建筑抗震设计规范.pdf,data/standards/pdfs/GB 50011-2010_建筑抗震设计规范.pdf,69f462eb1ac5,289,primary_master,reuse_and_audit,1266.7,0,999,,289 页 2010 原版为主底本；537 页 2016 局部修订扫描件作为 partial_revision 单列
+GB 50011-2010,GB 50011-2010_2016局部修订扫描版_537页.pdf,data/standards_work/supplements/GB 50011-2010_2016局部修订扫描版_537页.pdf,9a80316c9b81,537,partial_revision,ocr_required,106.0,498,,,
+GB 50017-2017,GB 50017-2017_钢结构设计标准.pdf,data/standards/pdfs/GB 50017-2017_钢结构设计标准.pdf,12e375274823,534,primary_master,reuse_and_audit,708.4,0,832,,
+GB 50023-2009,GB 50023-2009_建筑抗震鉴定标准.pdf,data/standards/pdfs/GB 50023-2009_建筑抗震鉴定标准.pdf,823d5b642d45,218,primary_master,reuse_and_audit,0.0,218,343,data/standards_work/ocr_text/GB 50023-2009_建筑抗震鉴定标准.txt,
+GB 50096-2011,GB 50096-2011_住宅设计规范.pdf,data/standards/pdfs/GB 50096-2011_住宅设计规范.pdf,b6d1589014f8,50,primary_master,reuse_and_audit,1141.3,0,398,,
+GB 50108-2008,GB 50108-2008_地下工程防水技术规范.pdf,data/standards/pdfs/GB 50108-2008_地下工程防水技术规范.pdf,70396bfcabf7,175,primary_master,reuse_and_audit,0.0,175,315,data/standards_work/ocr_text/GB 50108-2008_地下工程防水技术规范.txt,
+GB 50144-2019,GB 50144-2019_工业建筑可靠性鉴定标准.pdf,data/standards/pdfs/GB 50144-2019_工业建筑可靠性鉴定标准.pdf,932b465bf30c,88,primary_master,reuse_and_audit,45.7,1,215,data/standards_work/ocr_text/GB 50144-2019_工业建筑可靠性鉴定标准.txt,88 页协会官网件为主底本（正文+附录完整）；87 页标准网件同样缺条文说明，仅作对照
+GB 50144-2019,GB 50144-2019_工业建筑可靠性鉴定标准_标准网版本_87页缺条文说明.pdf,data/standards/pdfs/_source/GB 50144-2019_工业建筑可靠性鉴定标准_标准网版本_87页缺条文说明.pdf,24e710fda6ed,87,alt_source,ocr_required,0.0,87,,data/standards_work/ocr_text/GB 50144-2019_工业建筑可靠性鉴定标准.txt,"同版元素 JSON 对应另一来源文件（json: data/standards_work/elements/GB_50144-2019_工业建筑可靠性鉴定标准.json, 88 页/12733260 字节），本文件未单独抽取"
+GB 50165-1992,GB 50165-1992_古建筑木结构维护与加固技术规范.pdf,data/standards/pdfs/GB 50165-1992_古建筑木结构维护与加固技术规范.pdf,4e56ca6fc2b6,90,primary_master,reuse_and_audit,427.6,3,194,data/standards_work/ocr_text/GB 50165-1992_古建筑木结构维护与加固技术规范.txt,
+GB 50203-2011,GB 50203-2011_砌体结构工程施工质量验收规范.pdf,data/standards/pdfs/GB 50203-2011_砌体结构工程施工质量验收规范.pdf,c0f5839ecbcc,92,primary_master,reuse_and_audit,0.0,92,240,data/standards_work/ocr_text/GB 50203-2011_砌体结构工程施工质量验收规范.txt,
+GB 50204-2002,GB 50204-2002_混凝土结构工程施工质量验收规范.pdf,data/standards/pdfs/GB 50204-2002_混凝土结构工程施工质量验收规范.pdf,2d1e2b0bed4b,58,primary_master,reuse_and_audit,822.7,0,173,,
+GB 50204-2015,GB 50204-2015_混凝土结构工程施工质量验收规范.pdf,data/standards/pdfs/GB 50204-2015_混凝土结构工程施工质量验收规范.pdf,d71aac089181,140,primary_master,reuse_and_audit,604.6,0,288,,
+GB 50205-2001,GB 50205-2001_钢结构工程施工质量验收规范.pdf,data/standards/pdfs/GB 50205-2001_钢结构工程施工质量验收规范.pdf,22ab4c340546,132,primary_master,reuse_and_audit,631.9,0,359,,
+GB 50205-2020,GB 50205-2020_钢结构工程施工质量验收标准.pdf,data/standards/pdfs/GB 50205-2020_钢结构工程施工质量验收标准.pdf,0e200cc51b87,208,primary_master,reuse_and_audit,587.1,0,446,,
+GB 50207-2012,GB 50207-2012_屋面工程质量验收规范.pdf,data/standards/pdfs/GB 50207-2012_屋面工程质量验收规范.pdf,5c3050d72ab4,130,primary_master,reuse_and_audit,649.6,0,583,,
+GB 50209-2010,GB 50209-2010_建筑地面工程施工质量验收规范.pdf,data/standards/pdfs/GB 50209-2010_建筑地面工程施工质量验收规范.pdf,0ce1f1df0795,136,primary_master,ocr_required,0.0,136,,,"136 页标准网件（内封与公告第 607 号正确）为主底本；138 页旧件内封误印为砌体规范，已退役；同版元素 JSON 对应另一来源文件（json: data/standards_work/elements/GB_50209-2010_建筑地面工程施工质量验收规范.json, 138 页/809645 字节），本文件未单独抽取"
+GB 50209-2010,GB 50209-2010_建筑地面工程施工质量验收规范_标准网原件.pdf,data/standards/pdfs/_source/GB 50209-2010_建筑地面工程施工质量验收规范_标准网原件.pdf,0ce1f1df0795,136,alt_source,reuse_and_audit,0.0,136,,,"与主底本字节完全相同（SHA256 相同），属重复副本；同版元素 JSON 对应另一来源文件（json: data/standards_work/elements/GB_50209-2010_建筑地面工程施工质量验收规范.json, 138 页/809645 字节），本文件未单独抽取"
+GB 50209-2010,GB 50209-2010_建筑地面工程施工质量验收规范_138页_内封误印.pdf,data/standards/pdfs/_superseded/GB 50209-2010_建筑地面工程施工质量验收规范_138页_内封误印.pdf,75559b1d38af,138,deprecated_copy,reuse_and_audit,794.2,1,867,,已被主底本替代，仅保留历史比对，不进入抽取队列
+GB 50210-2018,GB 50210-2018_建筑装饰装修工程质量验收标准.pdf,data/standards/pdfs/GB 50210-2018_建筑装饰装修工程质量验收标准.pdf,1304fc937241,136,primary_master,reuse_and_audit,559.7,0,566,,
+GB 50261-2017,GB 50261-2017_自动喷水灭火系统施工及验收规范.pdf,data/standards/pdfs/GB 50261-2017_自动喷水灭火系统施工及验收规范.pdf,e258e3dccc34,145,primary_master,ocr_required,0.0,145,,,
+GB 50261-2017,GB 50261-2017_自动喷水灭火系统施工及验收规范_标准网原件.pdf,data/standards/pdfs/_source/GB 50261-2017_自动喷水灭火系统施工及验收规范_标准网原件.pdf,e258e3dccc34,145,alt_source,reuse_and_audit,0.0,145,,,与主底本字节完全相同（SHA256 相同），属重复副本
+GB 50292-2015,GB 50292-2015_民用建筑可靠性鉴定标准(住建部公告版).pdf,data/standards/pdfs/GB 50292-2015_民用建筑可靠性鉴定标准(住建部公告版).pdf,3964ab58a760,117,alt_source,reuse_and_audit,46.0,0,229,data/standards_work/ocr_text/GB 50292-2015_民用建筑可靠性鉴定标准(住建部公告版).txt,
+GB 50292-2015,GB 50292-2015_民用建筑可靠性鉴定标准.pdf,data/standards/pdfs/GB 50292-2015_民用建筑可靠性鉴定标准.pdf,79a74cdac39e,212,primary_master,reuse_and_audit,17.0,212,360,data/standards_work/ocr_text/GB 50292-2015_民用建筑可靠性鉴定标准(住建部公告版).txt,212 页协会官网扫描完整版为主底本；117 页住建部公告浏览版无封面/条文说明，仅作对照
+GB 50300-2013,GB 50300-2013_建筑工程施工质量验收统一标准.pdf,data/standards/pdfs/GB 50300-2013_建筑工程施工质量验收统一标准.pdf,601d66445bcf,63,primary_master,reuse_and_audit,584.8,0,71,,
+GB 50341-2014,GB 50341-2014_立式圆筒形钢制焊接油罐设计规范.pdf,data/standards/pdfs/GB 50341-2014_立式圆筒形钢制焊接油罐设计规范.pdf,dd01b1d5839b,243,primary_master,ocr_required,0.0,243,,data/standards_work/ocr_text/GB 50341-2014_立式圆筒形钢制焊接油罐设计规范.txt,"243 页标准网件（封面/公告/条文说明完整）为主底本；同页数 upbz 元数据旧件退役；同版元素 JSON 对应另一来源文件（json: data/standards_work/elements/GB_50341-2014_立式圆筒形钢制焊接油罐设计规范.json, 243 页/9246829 字节），本文件未单独抽取"
+GB 50341-2014,GB 50341-2014_立式圆筒形钢制焊接油罐设计规范_标准网原件.pdf,data/standards/pdfs/_source/GB 50341-2014_立式圆筒形钢制焊接油罐设计规范_标准网原件.pdf,dd01b1d5839b,243,alt_source,reuse_and_audit,0.0,243,,data/standards_work/ocr_text/GB 50341-2014_立式圆筒形钢制焊接油罐设计规范.txt,"与主底本字节完全相同（SHA256 相同），属重复副本；同版元素 JSON 对应另一来源文件（json: data/standards_work/elements/GB_50341-2014_立式圆筒形钢制焊接油罐设计规范.json, 243 页/9246829 字节），本文件未单独抽取"
+GB 50341-2014,GB 50341-2014_立式圆筒形钢制焊接油罐设计规范_243页_upbz元数据.pdf,data/standards/pdfs/_superseded/GB 50341-2014_立式圆筒形钢制焊接油罐设计规范_243页_upbz元数据.pdf,c15068cd2b02,243,deprecated_copy,reuse_and_audit,0.0,243,464,data/standards_work/ocr_text/GB 50341-2014_立式圆筒形钢制焊接油罐设计规范.txt,已被主底本替代，仅保留历史比对，不进入抽取队列
+GB 50345-2012,GB 50345-2012_屋面工程技术规范.pdf,data/standards/pdfs/GB 50345-2012_屋面工程技术规范.pdf,62b034e0f2f0,176,primary_master,reuse_and_audit,677.0,0,522,,
+GB 50550-2010,GB 50550-2010_建筑结构加固工程施工质量验收规范.pdf,data/standards/pdfs/GB 50550-2010_建筑结构加固工程施工质量验收规范.pdf,6b529542f0f6,320,primary_master,re_extract,619.2,0,,,"320 页标准网完整件（含条文说明）为主底本；207 页缺条文说明旧件退役；同版元素 JSON 对应另一来源文件（json: data/standards_work/elements/GB_50550-2010_建筑结构加固工程施工质量验收规范.json, 207 页/1681682 字节），本文件未单独抽取"
+GB 50550-2010,GB 50550-2010_建筑结构加固工程施工质量验收规范_标准网原件.pdf,data/standards/pdfs/_source/GB 50550-2010_建筑结构加固工程施工质量验收规范_标准网原件.pdf,6b529542f0f6,320,alt_source,reuse_and_audit,619.2,0,,,"与主底本字节完全相同（SHA256 相同），属重复副本；同版元素 JSON 对应另一来源文件（json: data/standards_work/elements/GB_50550-2010_建筑结构加固工程施工质量验收规范.json, 207 页/1681682 字节），本文件未单独抽取"
+GB 50550-2010,GB 50550-2010_建筑结构加固工程施工质量验收规范_207页_缺条文说明.pdf,data/standards/pdfs/_superseded/GB 50550-2010_建筑结构加固工程施工质量验收规范_207页_缺条文说明.pdf,ad42b0983d6e,207,deprecated_copy,reuse_and_audit,671.6,0,815,,已被主底本替代，仅保留历史比对，不进入抽取队列
+GB 50924-2014,GB 50924-2014_砌体结构工程施工规范.pdf,data/standards/pdfs/GB 50924-2014_砌体结构工程施工规范.pdf,5f938dac4d0c,101,primary_master,reuse_and_audit,571.7,0,433,,
+GB 51022-2015,GB 51022-2015_门式刚架轻型房屋钢结构技术规范.pdf,data/standards/pdfs/GB 51022-2015_门式刚架轻型房屋钢结构技术规范.pdf,4addabe437dd,179,primary_master,ocr_required,0.0,179,,,
+GB 55001-2021,GB 55001-2021_工程结构通用规范.pdf,data/standards/pdfs/GB 55001-2021_工程结构通用规范.pdf,2e35e433247d,73,primary_master,reuse_and_audit,600.6,2,196,,
+GB 55021-2021,GB 55021-2021_既有建筑鉴定与加固通用规范.pdf,data/standards/pdfs/GB 55021-2021_既有建筑鉴定与加固通用规范.pdf,ff80c335a139,74,primary_master,reuse_and_audit,625.1,0,211,,74 页官方印刷版为主底本；40 页住建部公告浏览版无条文说明，仅作对照
+GB 55021-2021,GB 55021-2021_住建部公告浏览版_40页.pdf,data/standards_work/supplements/GB 55021-2021_住建部公告浏览版_40页.pdf,46077c197d81,40,alt_source,ocr_required,46.0,0,,,"同版元素 JSON 对应另一来源文件（json: data/standards_work/elements/GB_55021-2021_既有建筑鉴定与加固通用规范.json, 74 页/2176149 字节），本文件未单独抽取"
+GB 55022-2021,GB 55022-2021_既有建筑维护与改造通用规范.pdf,data/standards/pdfs/GB 55022-2021_既有建筑维护与改造通用规范.pdf,35392147c50c,53,primary_master,reuse_and_audit,568.4,1,181,,
+GB/T 20621-2006,GB_T 20621-2006_化学法复合二氧化氯发生器.pdf,data/standards/pdfs/GB_T 20621-2006_化学法复合二氧化氯发生器.pdf,95c3b15821ae,12,primary_master,first_extract,772.8,0,,,
+GB/T 20621-2006,GB_T 20621-2006_化学法复合二氧化氯发生器_标准网原件.pdf,data/standards/pdfs/_source/GB_T 20621-2006_化学法复合二氧化氯发生器_标准网原件.pdf,95c3b15821ae,12,alt_source,reuse_and_audit,772.8,0,,,与主底本字节完全相同（SHA256 相同），属重复副本
+GB/T 21086-2007,GB_T 21086-2007_建筑幕墙.pdf,data/standards/pdfs/GB_T 21086-2007_建筑幕墙.pdf,60d138230559,50,primary_master,reuse_and_audit,0.0,50,312,,
+GB/T 21431-2023,GB_T 21431-2023_建筑物雷电防护装置检测技术规范.pdf,data/standards/pdfs/GB_T 21431-2023_建筑物雷电防护装置检测技术规范.pdf,45cc6d9b5d5a,76,primary_master,first_extract,822.3,1,,,
+GB/T 50152-2012,GB_T 50152-2012_混凝土结构试验方法标准.pdf,data/standards/pdfs/GB_T 50152-2012_混凝土结构试验方法标准.pdf,dc807e897daf,130,primary_master,reuse_and_audit,0.0,130,301,,
+GB/T 50315-2011,GB_T 50315-2011_砌体工程现场检测技术标准.pdf,data/standards/pdfs/GB_T 50315-2011_砌体工程现场检测技术标准.pdf,011f9df3bec2,116,primary_master,reuse_and_audit,608.9,0,297,,
+GB/T 50344-2004,GB_T 50344-2004_建筑结构检测技术标准.pdf,data/standards/pdfs/GB_T 50344-2004_建筑结构检测技术标准.pdf,4eca85851c29,121,primary_master,reuse_and_audit,0.0,121,404,,
+GB/T 50344-2019,GB_T 50344-2019_建筑结构检测技术标准.pdf,data/standards/pdfs/GB_T 50344-2019_建筑结构检测技术标准.pdf,3da30157055a,297,primary_master,reuse_and_audit,0.6,296,1071,,
+GB/T 50621-2010,GB_T 50621-2010_钢结构现场检测技术标准.pdf,data/standards/pdfs/GB_T 50621-2010_钢结构现场检测技术标准.pdf,15d876b410f8,98,primary_master,reuse_and_audit,588.6,2,272,,
+GB/T 50784-2013,GB_T 50784-2013_混凝土结构现场检测技术标准.pdf,data/standards/pdfs/GB_T 50784-2013_混凝土结构现场检测技术标准.pdf,ee07c3f5d106,148,primary_master,reuse_and_audit,655.9,0,516,,
+GB/T 51446-2021,GB_T 51446-2021_钢管混凝土混合结构技术标准.pdf,data/standards/pdfs/GB_T 51446-2021_钢管混凝土混合结构技术标准.pdf,249b91116162,136,primary_master,ocr_required,46.0,0,,,
+GB/T 51446-2021,GB_T 51446-2021_钢管混凝土混合结构技术标准_住建部信息公开原件.pdf,data/standards/pdfs/_source/GB_T 51446-2021_钢管混凝土混合结构技术标准_住建部信息公开原件.pdf,249b91116162,136,alt_source,reuse_and_audit,46.0,0,,,与主底本字节完全相同（SHA256 相同），属重复副本
+GB/T 709-2019,GB_T 709-2019_热轧钢板和钢带的尺寸、外形、重量及允许偏差.pdf,data/standards/pdfs/GB_T 709-2019_热轧钢板和钢带的尺寸、外形、重量及允许偏差.pdf,ff682efab7e9,16,primary_master,first_extract,729.9,0,,,
+JGJ 102-2003,JGJ 102-2003_玻璃幕墙工程技术规范.pdf,data/standards/pdfs/JGJ 102-2003_玻璃幕墙工程技术规范.pdf,8ed5ac0b4da3,157,primary_master,reuse_and_audit,752.6,2,557,,
+JGJ 113-2015,JGJ 113-2015_建筑玻璃应用技术规程.pdf,data/standards/pdfs/JGJ 113-2015_建筑玻璃应用技术规程.pdf,67082195f952,105,primary_master,ocr_required,0.3,105,,,
+JGJ 113-2015,JGJ 113-2015_建筑玻璃应用技术规程_标准网原件.pdf,data/standards/pdfs/_source/JGJ 113-2015_建筑玻璃应用技术规程_标准网原件.pdf,67082195f952,105,alt_source,reuse_and_audit,0.3,105,,,与主底本字节完全相同（SHA256 相同），属重复副本
+JGJ 125-2016,JGJ 125-2016_危险房屋鉴定标准.pdf,data/standards/pdfs/JGJ 125-2016_危险房屋鉴定标准.pdf,141ab4331a3b,52,primary_master,re_extract,17.0,52,85,data/standards_work/ocr_text/JGJ 125-2016_危险房屋鉴定标准.txt,已知抽取缺陷：正文第 5 章大面积漏抽，至少 12 条缺失
+JGJ 125-99,JGJ 125-99_危险房屋鉴定标准.pdf,data/standards/pdfs/JGJ 125-99_危险房屋鉴定标准.pdf,7416f9024339,23,primary_master,re_extract,315.2,1,39,data/standards_work/ocr_text/JGJ 125-99_危险房屋鉴定标准.txt,已知抽取缺陷：第 3~5 章多处跳号，3.1.1 被 OCR 成 8.1.1
+JGJ 126-2015,JGJ 126-2015_外墙饰面砖工程施工及验收规程.pdf,data/standards/pdfs/JGJ 126-2015_外墙饰面砖工程施工及验收规程.pdf,36c18cebf37b,41,primary_master,ocr_required,0.8,41,,,
+JGJ 133-2001,JGJ 133-2001_金属与石材幕墙工程技术规范.pdf,data/standards/pdfs/JGJ 133-2001_金属与石材幕墙工程技术规范.pdf,94f0ec74e21b,89,primary_master,reuse_and_audit,860.0,0,353,,
+JGJ 145-2013,JGJ 145-2013_混凝土结构后锚固技术规程.pdf,data/standards/pdfs/JGJ 145-2013_混凝土结构后锚固技术规程.pdf,8d6420c2a07c,151,primary_master,reuse_and_audit,606.1,0,364,,
+JGJ 18-2012,JGJ 18-2012_钢筋焊接及验收规程.pdf,data/standards/pdfs/JGJ 18-2012_钢筋焊接及验收规程.pdf,fb5cf4815aa9,79,primary_master,reuse_and_audit,856.4,1,287,,
+JGJ 255-2012,JGJ 255-2012_采光顶与金属屋面技术规程.pdf,data/standards/pdfs/JGJ 255-2012_采光顶与金属屋面技术规程.pdf,6b50c4e1e3b8,181,primary_master,ocr_required,0.2,181,,,
+JGJ 255-2012,JGJ 255-2012_采光顶与金属屋面技术规程_标准网原件.pdf,data/standards/pdfs/_source/JGJ 255-2012_采光顶与金属屋面技术规程_标准网原件.pdf,6b50c4e1e3b8,181,alt_source,reuse_and_audit,0.2,181,,,与主底本字节完全相同（SHA256 相同），属重复副本
+JGJ 3-2002,JGJ 3-2002_高层建筑混凝土结构技术规程.pdf,data/standards/pdfs/JGJ 3-2002_高层建筑混凝土结构技术规程.pdf,e4e93df6a778,161,primary_master,reuse_and_audit,456.5,0,451,data/standards_work/ocr_text/JGJ 3-2002_高层建筑混凝土结构技术规程.txt,
+JGJ 3-2010,JGJ 3-2010_高层建筑混凝土结构技术规程.pdf,data/standards/pdfs/JGJ 3-2010_高层建筑混凝土结构技术规程.pdf,a68457103685,360,primary_master,reuse_and_audit,710.5,0,824,,
+JGJ 7-2010,JGJ 7-2010_空间网格结构技术规程.pdf,data/standards/pdfs/JGJ 7-2010_空间网格结构技术规程.pdf,34d1b0196f1a,160,primary_master,ocr_required,0.2,160,,,
+JGJ 7-2010,JGJ 7-2010_空间网格结构技术规程_标准网原件.pdf,data/standards/pdfs/_source/JGJ 7-2010_空间网格结构技术规程_标准网原件.pdf,34d1b0196f1a,160,alt_source,reuse_and_audit,0.2,160,,,与主底本字节完全相同（SHA256 相同），属重复副本
+JGJ 8-2016,JGJ 8-2016_建筑变形测量规范.pdf,data/standards/pdfs/JGJ 8-2016_建筑变形测量规范.pdf,3336f7770879,166,primary_master,reuse_and_audit,604.2,0,401,,
+JGJ/T 110-2017,JGJ_T 110-2017_建筑工程饰面砖粘结强度检验标准.pdf,data/standards/pdfs/JGJ_T 110-2017_建筑工程饰面砖粘结强度检验标准.pdf,c6a9acc26a86,37,primary_master,reuse_and_audit,359.3,0,33,,
+JGJ/T 139-2001,JGJ_T 139-2001_玻璃幕墙工程质量检验标准.pdf,data/standards/pdfs/JGJ_T 139-2001_玻璃幕墙工程质量检验标准.pdf,7779db2f0c01,57,primary_master,reuse_and_audit,434.3,1,162,,
+JGJ/T 139-2020,JGJ_T 139-2020_玻璃幕墙工程质量检验标准.pdf,data/standards/pdfs/JGJ_T 139-2020_玻璃幕墙工程质量检验标准.pdf,d3a6d2d8a440,43,primary_master,re_extract,46.0,0,104,,已知抽取缺陷：43 页节选，抽取未覆盖第 5 章（文件本身含第 5 章）
+JGJ/T 152-2008,JGJ_T 152-2008_混凝土中钢筋检测技术规程.pdf,data/standards/pdfs/JGJ_T 152-2008_混凝土中钢筋检测技术规程.pdf,33685b0730a2,19,primary_master,reuse_and_audit,14.0,19,52,,
+JGJ/T 152-2019,JGJ_T 152-2019_混凝土中钢筋检测技术标准.pdf,data/standards/pdfs/JGJ_T 152-2019_混凝土中钢筋检测技术标准.pdf,b0f1b5a3b7b3,66,primary_master,reuse_and_audit,17.0,66,173,,
+JGJ/T 23-2011,JGJ_T 23-2011_回弹法检测混凝土抗压强度技术规程.pdf,data/standards/pdfs/JGJ_T 23-2011_回弹法检测混凝土抗压强度技术规程.pdf,afba7293377e,35,primary_master,reuse_and_audit,0.0,35,77,,
+JGJ/T 324-2014,JGJ_T 324-2014_建筑幕墙工程检测方法标准.pdf,data/standards/pdfs/JGJ_T 324-2014_建筑幕墙工程检测方法标准.pdf,3cb0d3dde261,96,primary_master,reuse_and_audit,537.6,0,196,,
+JGJ/T 363-2014,JGJ_T 363-2014_农村住房危险性鉴定标准.pdf,data/standards/pdfs/JGJ_T 363-2014_农村住房危险性鉴定标准.pdf,6ad3d9a3528f,70,primary_master,ocr_required,0.5,70,,,
+JGJ/T 372-2016,JGJ_T 372-2016_喷射混凝土应用技术规程.pdf,data/standards/pdfs/JGJ_T 372-2016_喷射混凝土应用技术规程.pdf,9b36446f4431,98,primary_master,reuse_and_audit,623.2,0,258,,
+JGJ/T 384-2016,JGJ_T 384-2016_钻芯法检测混凝土强度技术规程.pdf,data/standards/pdfs/JGJ_T 384-2016_钻芯法检测混凝土强度技术规程.pdf,342f9252a4af,44,primary_master,reuse_and_audit,535.9,0,89,,
+,beijing_gazette_201905.pdf,data/standards_work/_candidates/beijing_gazette_201905.pdf,b978096394b9,94,alt_source,reuse_and_audit,824.8,1,,,文件名标注 201905，实际内容为 2011-07-25 第 16 期；含京建发〔2011〕277号《北京市房屋建筑安全鉴定工作导则》，未在 Excel 台账内
+京建发〔2010〕272号,京建发〔2010〕272号_北京市住宅专项维修资金使用审核标准.pdf,data/standards/pdfs/京建发〔2010〕272号_北京市住宅专项维修资金使用审核标准.pdf,02349cefbf09,6,primary_master,reuse_and_audit,652.0,0,31,,
+京建发〔2011〕316号,京建发〔2011〕316号_北京市房屋建筑安全评估技术导则.pdf,data/standards/pdfs/京建发〔2011〕316号_北京市房屋建筑安全评估技术导则.pdf,d0884c8a8061,14,primary_master,reuse_and_audit,2077.3,0,40,,
+京房地修字〔1999〕第930号,京房地修字〔1999〕第930号_北京市城镇住宅楼房大、中修定案标准.pdf,data/standards/pdfs/京房地修字〔1999〕第930号_北京市城镇住宅楼房大、中修定案标准.pdf,f0bab5e340b5,5,primary_master,reuse_and_audit,443.0,0,25,,
+北京市人民政府令第229号,北京市人民政府令第229号_北京市房屋建筑使用安全管理办法.pdf,data/standards/pdfs/北京市人民政府令第229号_北京市房屋建筑使用安全管理办法.pdf,a79afc912dfe,6,primary_master,reuse_and_audit,837.7,0,36,,
+北京市建设工程质量条例,北京市建设工程质量条例.pdf,data/standards/pdfs/北京市建设工程质量条例.pdf,428ce1e58b56,15,primary_master,reuse_and_audit,871.5,0,106,,
+城住字〔84〕第678号,城住字〔84〕第678号_房屋完损等级评定标准.pdf,data/standards/pdfs/城住字〔84〕第678号_房屋完损等级评定标准.pdf,2f8ea48e6abe,9,primary_master,reuse_and_audit,734.8,0,48,,
+建村函〔2019〕200号,建村函〔2019〕200号_农村住房安全性鉴定技术导则.pdf,data/standards/pdfs/建村函〔2019〕200号_农村住房安全性鉴定技术导则.pdf,17638b01168e,5,primary_master,re_extract,1145.4,0,0,,已知抽取缺陷：现有元素 JSON 零条文（无编号导则须按节块拆分，标 synthetic_id）
+建设部令第110号,建设部令第110号_住宅室内装饰装修管理办法.pdf,data/standards/pdfs/建设部令第110号_住宅室内装饰装修管理办法.pdf,9f74147dad15,9,primary_master,reuse_and_audit,604.3,0,48,,
+建质质函〔2015〕70号,建质质函〔2015〕70号_城镇房屋结构安全排查技术要点（试行）_江苏省住建厅转发件.pdf,data/standards/pdfs/建质质函〔2015〕70号_城镇房屋结构安全排查技术要点（试行）_江苏省住建厅转发件.pdf,972b085bc7d9,19,primary_master,ocr_required,0.0,19,,,
+京房修字〔1994〕495号,,,,,,missing_source,,,,,仅有 3 页网页正文打印件（第一至十三条），无附表/红头/盖章；用户已去要原件（2026-12-03），等待中
+GB 50292-1999,,,,,,missing_source,,,,,历史版，未获取（下载总表：未获取）；已被 GB 50292-2015 替代
+GB/T 50010-2010,,,,,,missing_source,,,,,名称写作「混凝土结构设计标准(待核)」与编号不符；文件同 GB 50010-2010
+JGJ 133-2013,,,,,,missing_source,,,,,编号疑误：无 2013 版，实为 JGJ 133-2001（已有文件）
+GB 50011,,,,,,missing_source,,,,,无年份写法（14 处），指向 2001 或 2010 版；两版均有文件
+DB11/637,,,,,,missing_source,,,,,无年份写法（11 处），分别指向 DB11/637-2015 或 DB11/T 637-2024；两版均有文件
+待核实文号-完损等级评定实施规定,,,,,,missing_source,,,,,Excel 中另有 11 次以名称出现、无文号，疑与 495 号同件；本轮不合并，待业务确认
+CECS 252-2009,,,,,,missing_source,,,,,历史版，未获取；已被 CECS 252-2019 替代
+GB 50144-2008,,,,,,missing_source,,,,,历史版，未获取；已被 GB 50144-2019 替代
+GB 16776-2005,,,,,,missing_source,,,,,未获取；多渠道检索无果
+DB11/T 822-2012,,,,,,missing_source,,,,,编号疑误：疑为 DB11/T 882-2012（已有文件）
+GB 50011-2000,,,,,,missing_source,,,,,编号疑误：无 2000 版，实为 GB 50011-2001（已有文件）
+GB 50050-2010,,,,,,missing_source,,,,,编号疑误：数据名称与编号冲突，实为 GB 50550-2010（已有文件 320 页）
+GB 50203-2002,,,,,,missing_source,,,,,历史版，未获取；已被 GB 50203-2011 替代
+GB 50209-2015,,,,,,missing_source,,,,,年份疑误：建筑地面规范无 2015 版，实为 GB 50209-2010（已有文件）
+GB 50210-2001,,,,,,missing_source,,,,,未获取；业务件 39 页拼合缺页，按 2026-12-03 决策改用 GB 50210-2018
+GB/T 11263-2017,,,,,,missing_source,,,,,未获取；与房屋安全主题关联弱，单次引用
+GB/T 14124-2009,,,,,,missing_source,,,,,未获取；名称本身待核（清单记为 ?）
+GB/T 20621-2010,,,,,,missing_source,,,,,编号疑误：该编号无此版，实际取得 GB/T 20621-2006（已有文件）
+GB/T 50261-2010,,,,,,missing_source,,,,,编号疑误：该编号不成立，实际取得 GB 50261-2017（已有文件）
+GB/T 531.1-2008,,,,,,missing_source,,,,,未获取；与房屋安全主题关联弱，单次引用
+GBJ 204-83,,,,,,missing_source,,,,,未获取；年代久远，无公开电子件
+JGJ 376-2015,,,,,,missing_source,,,,,未获取；多渠道检索无果
+JGJ/T 188-2009,,,,,,missing_source,,,,,未获取；多渠道检索无果
+JGJ/T 322-2013,,,,,,missing_source,,,,,未获取；多渠道检索无果
+JGJ/T 390-2016,,,,,,missing_source,,,,,未获取；多渠道检索无果
