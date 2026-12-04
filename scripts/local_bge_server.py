@@ -59,6 +59,11 @@ BATCH_SIZE = max(1, int(os.environ.get("EMBED_BATCH_SIZE", "32")))
 TOKEN_BUDGET = max(1024, int(os.environ.get("EMBED_TOKEN_BUDGET", "16384")))
 MAX_LEN = max(32, int(os.environ.get("EMBED_MAX_LEN", "1024")))
 EMPTY_CACHE_EVERY = max(1, int(os.environ.get("EMBED_EMPTY_CACHE_EVERY", "20")))
+# A bulk request shorter than EMPTY_CACHE_EVERY batches would otherwise leave
+# the MPS allocator holding several GB of scratch after it finishes. Release
+# once at the end of such requests (>= this many batches); per-batch clears are
+# still avoided so steady-state throughput is unaffected.
+BULK_CACHE_MIN_BATCHES = max(2, int(os.environ.get("EMBED_BULK_CACHE_MIN_BATCHES", "8")))
 
 LOG = logging.getLogger("local_bge")
 STATE: dict[str, Any] = {
@@ -240,6 +245,10 @@ def _embed(texts: list[str]) -> list[list[float]]:
             if batch_index % EMPTY_CACHE_EVERY == 0 and DEVICE == "mps":
                 torch.mps.empty_cache()
                 LOG.debug("empty_cache after %d batches", batch_index)
+        if (DEVICE == "mps" and batch_index >= BULK_CACHE_MIN_BATCHES
+                and batch_index % EMPTY_CACHE_EVERY != 0):
+            torch.mps.empty_cache()
+            LOG.debug("empty_cache after bulk request of %d batches", batch_index)
     STATE["embeddings"] += len(texts)
     if any(vector is None for vector in vectors):
         raise RuntimeError("missing embedding")
@@ -311,6 +320,7 @@ def health():
         "max_length": MAX_LEN,
         "batch_size": BATCH_SIZE,
         "token_budget": TOKEN_BUDGET,
+        "bulk_cache_min_batches": BULK_CACHE_MIN_BATCHES,
         "pid": os.getpid(),
         "load_seconds": STATE["load_seconds"],
         "uptime_s": round(time.time() - STATE["loaded_at"], 1) if STATE["loaded_at"] else 0,
