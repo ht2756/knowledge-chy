@@ -477,6 +477,19 @@ def _seed_e2e_environment(conn) -> dict[str, Any]:
         {"iv": idx_ver, "pid": publish_id, "fp": json.dumps(fp)},
     )
     nb_content = "邻楼参考摘要：砖混结构1998年建造，墙体存在裂缝，历史参考评定Csu（仅作参考）。"
+    # 0012 replaced the snapshot FK with an inspections FK.
+    conn.execute(
+        text(
+            """
+            INSERT INTO inspections (
+                inspection_id, building_id, org_code, detection_date
+            )
+            VALUES (:insp_b1, :bid_b, '01029', DATE '2022-05-10')
+            ON CONFLICT (inspection_id) DO NOTHING
+            """
+        ),
+        {"insp_b1": f"insp_e2e_b1_{suffix}", "bid_b": bid_b},
+    )
     chunk_b_id = int(
         conn.scalar(
             text(
@@ -591,7 +604,7 @@ def e2e_stack():
 
         with eng.begin() as conn:
             rev = conn.scalar(text("SELECT version_num FROM alembic_version"))
-            assert rev == "0011_standards_retrieval_v2"
+            assert rev == "0012_case_5d_upgrade"
             os.environ["APP_ENV"] = "test"
             seed = _seed_e2e_environment(conn)
             from tests.wave04.review_fixture import install_synthetic_clause_reviews

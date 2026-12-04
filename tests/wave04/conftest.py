@@ -115,7 +115,7 @@ def isolated_pg() -> Iterator[tuple[Engine, str]]:
             run_alembic(url, "upgrade", "head")
             with eng.connect() as conn:
                 rev = conn.scalar(text("SELECT version_num FROM alembic_version"))
-                assert rev == "0011_standards_retrieval_v2"
+                assert rev == "0012_case_5d_upgrade"
             yield eng, url
         finally:
             eng.dispose()
@@ -542,6 +542,20 @@ def seed_s7_environment(conn: Connection) -> dict[str, Any]:
     )
     neighbor_content = "邻楼案例摘要：砖混结构1998年建造，外墙面砖空鼓开裂，历史评定参考。"
     neighbor_sha = hashlib.sha256(neighbor_content.encode("utf-8")).hexdigest()
+    # 0012 replaced the snapshot FK with an inspections FK; case chunks now need
+    # a real inspection identity even in fixture-only neighbor data.
+    conn.execute(
+        text(
+            """
+            INSERT INTO inspections (
+                inspection_id, building_id, org_code, detection_date
+            )
+            VALUES (:insp_b, :bid_b, '01029', DATE '2022-05-10')
+            ON CONFLICT (inspection_id) DO NOTHING
+            """
+        ),
+        {"insp_b": f"insp_b_{publish_id}", "bid_b": bid_b},
+    )
     chunk_b_id = int(
         conn.scalar(
             text(
