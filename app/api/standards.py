@@ -5,6 +5,7 @@ from __future__ import annotations
 from fastapi import APIRouter, Depends, HTTPException, Query
 
 from app.api.deps import get_current_user
+from app.config import get_settings
 from app.db import db_begin
 from app.schemas.cases import StandardSearchResponse
 from app.services.auth import SessionUser
@@ -48,6 +49,21 @@ def search_standards(
     ``EmbeddingServiceUnavailable`` and missing-ready-index failures are surfaced
     as 503; there is no silent keyword-only fallback for a failed hybrid query.
     """
+    # Empty-query contract: a query-less request with no filter is invalid in
+    # every mode. A query-less request WITH a track/edition filter is a
+    # legitimate filter-only browse (legacy clause path) and must stay
+    # supported, e.g. listing an edition's clauses and abolished notices.
+    max_chars = get_settings().standards_query_max_chars
+    if not q.strip():
+        if not track and not edition_id:
+            raise HTTPException(status_code=400, detail="检索词不能为空")
+    elif len(q) > max_chars:
+        raise HTTPException(
+            status_code=400,
+            detail=f"检索词长度不能超过 {max_chars} 个字符",
+        )
+    if not q.strip() and mode == "hybrid":
+        raise HTTPException(status_code=400, detail="混合检索需要非空检索词")
     with db_begin() as conn:
         try:
             use_hybrid = mode == "hybrid" or (

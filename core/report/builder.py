@@ -30,6 +30,20 @@ TRACK_DISPLAY_LABELS: dict[str, str] = {
     "safety": "房屋结构安全性鉴定（safety）",
 }
 
+# Sections that are preview-only. ``reference_clauses`` holds citable=false
+# reference clauses for a QA turn; they may be shown in
+# ``sections_preview`` but must never be frozen into a revision JSON or
+# exported to DOCX/PDF.
+_EXPORT_EXCLUDED_SECTIONS = frozenset({"reference_clauses"})
+
+
+def _sections_for_export(report_sections: Mapping[str, Any]) -> dict[str, Any]:
+    """Deep-copy report sections and drop preview-only, unverified sections."""
+    sections = deepcopy(dict(report_sections))
+    for key in _EXPORT_EXCLUDED_SECTIONS:
+        sections.pop(key, None)
+    return sections
+
 
 def render_self_history_line(
     *,
@@ -178,7 +192,7 @@ def build_s3_report_json(
         "emergency_active": bool(emergency_active),
         "emergency_warning": _clean_emergency_warning(bool(emergency_active), emergency_warning),
         "facts_summary": [dict(f) for f in facts_summary],
-        "sections": deepcopy(dict(report_sections)),
+        "sections": _sections_for_export(report_sections),
         "claims": [c.to_public_dict() for c in validated_claims],
     }
 

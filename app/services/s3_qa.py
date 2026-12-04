@@ -2,10 +2,15 @@
 
 from __future__ import annotations
 
+import logging
+import os
+import re
 from dataclasses import dataclass, field
 from typing import Any
 
+from psycopg.errors import InFailedSqlTransaction, QueryCanceled
 from sqlalchemy import Connection, text
+from sqlalchemy.exc import DBAPIError
 
 from app.config import get_settings
 from app.repo.building_repo import (
@@ -15,6 +20,7 @@ from app.repo.building_repo import (
 )
 from app.repo.case_repo import list_authorized_neighbor_chunks
 from app.services.standards_search_service import (
+    InvalidSearchInput,
     has_ready_standards_index,
     search_standards_hybrid,
 )
@@ -53,6 +59,45 @@ from core.report import (
     resolve_abolished_edition_notices,
 )
 from core.rules import evaluate_case_rules
+
+logger = logging.getLogger(__name__)
+
+# Free-form Q&A messages are much longer than a standards search query, so the
+# 300-char search limit must not be applied to user_text. Only NUL/C0 controls
+# are rejected outright; the cap here is a separate, deliberately generous one.
+_S3_QA_DEFAULT_MAX_INPUT_CHARS = 4000
+# Chat input may contain tabs/newlines; only NUL and non-whitespace C0 controls
+# are rejected. (The 300-char search limit never applies to free-form chat.)
+_USER_TEXT_CONTROL_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
+
+
+def _s3_qa_max_input_chars() -> int:
+    try:
+        return max(1, int(os.environ.get("S3_QA_MAX_INPUT_CHARS", str(_S3_QA_DEFAULT_MAX_INPUT_CHARS))))
+    except ValueError:
+        return _S3_QA_DEFAULT_MAX_INPUT_CHARS
+
+
+def _validate_user_text(value: str | None) -> str:
+    """Reject NUL/C0 controls and absurdly long chat input.
+
+    Security/search-limit validation for the extracted search query still runs
+    in ``standards_search_service._validate_search_text`` (300 chars); this
+    guard only protects the Q&A entry point from control characters and abuse.
+    """
+    cleaned = (value or "").strip()
+    if _USER_TEXT_CONTROL_RE.search(cleaned):
+        raise InvalidSearchInput("user_text 包含非法控制字符")
+    limit = _s3_qa_max_input_chars()
+    if len(cleaned) > limit:
+        raise InvalidSearchInput(f"user_text 长度不能超过 {limit} 个字符")
+    return cleaned
+
+
+class _EvidenceList(list):
+    """Evidence list carrying whether the optional reference lookup timed out."""
+
+    reference_timed_out: bool = False
 
 
 def _format_facts_out(facts: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -201,30 +246,73 @@ def _build_standard_reference_evidence(
     track: str | None,
     edition_ids: list[str] | None,
     top_k: int = 5,
-) -> list[dict[str, Any]]:
+    exclude_clause_keys: set[tuple[str, str]] | None = None,
+) -> tuple[list[dict[str, Any]], bool]:
     """Optional QA-auxiliary references from the M2.3 hybrid standards index.
 
-    These items are always ``citable=False`` / ``reference_only=True`` and are
-    never added to the formal ``report_clauses`` or exportable claims. A missing
-    ready index simply yields no optional references; once an index is ready,
-    embedding failures propagate as ``EmbeddingServiceUnavailable`` (fail-fast).
+    Returns ``(items, timed_out)``. Items are always ``citable=False`` /
+    ``reference_only=True`` and never enter the formal ``report_clauses`` or
+    exportable claims. A missing ready index yields no references. A statement
+    timeout only drops the optional references (savepoint rollback) and sets
+    ``timed_out=True``; embedding failures still propagate (fail-fast).
     """
     query_clean = (query or "").strip()
     if len(query_clean) < 6 or not any(hint in query_clean for hint in _STANDARD_QUERY_HINTS):
-        return []
+        return [], False
+    # The optional lookup is a search query, not the chat message: collapse
+    # whitespace (a multi-line question would otherwise fail the C0 guard) and
+    # cap it to the search limit. The generous chat cap stays at the entry.
+    search_query = " ".join(query_clean.split())[: get_settings().standards_query_max_chars].strip()
+    if not search_query:
+        return [], False
     if not has_ready_standards_index(conn):
-        return []
-    result = search_standards_hybrid(
-        conn,
-        org_code=org_code,
-        q=query_clean,
-        track=track,
-        edition_ids=edition_ids,
-        top_k=top_k,
-        citable_only=False,
-    )
+        return [], False
+    # A statement timeout aborts the enclosing transaction unless the optional
+    # lookup is isolated in a savepoint.
+    savepoint = conn.begin_nested()
+    try:
+        result = search_standards_hybrid(
+            conn,
+            org_code=org_code,
+            q=search_query,
+            track=track,
+            edition_ids=edition_ids,
+            top_k=top_k,
+            citable_only=False,
+        )
+    except (QueryCanceled, InFailedSqlTransaction):
+        savepoint.rollback()
+        logger.warning(
+            "optional standards reference lookup timed out; continuing without references"
+        )
+        return [], True
+    except DBAPIError as exc:
+        # SQLAlchemy wraps driver errors (e.g. sqlalchemy.exc.OperationalError
+        # with ``orig=QueryCanceled``); unwrap before deciding.
+        savepoint.rollback()
+        origin = getattr(exc, "orig", None)
+        if isinstance(origin, (QueryCanceled, InFailedSqlTransaction)):
+            logger.warning(
+                "optional standards reference lookup timed out; continuing without references"
+            )
+            return [], True
+        raise
+    except Exception:
+        savepoint.rollback()
+        raise
+    savepoint.commit()
+
+    exclude = exclude_clause_keys or set()
     items: list[dict[str, Any]] = []
     for item in result.get("items") or []:
+        key = (
+            str(item.get("edition_id") or ""),
+            str(item.get("clause_no") or ""),
+        )
+        if key[1] and key in exclude:
+            # Already present as a formal clause result; do not duplicate it as
+            # an unverified reference.
+            continue
         items.append(
             {
                 "evidence_id": None,
@@ -244,12 +332,16 @@ def _build_standard_reference_evidence(
                 "page_to": item.get("page_to"),
                 "locator": item.get("locator"),
                 "score": item.get("score"),
+                "collapsed_count": int(item.get("collapsed_count") or 0),
+                "folded_pages": list(item.get("folded_pages") or []),
+                "folded_page_from": item.get("folded_page_from"),
+                "folded_page_to": item.get("folded_page_to"),
                 "available": False,
                 "pdf_available": False,
                 "pdf_url": None,
             }
         )
-    return items
+    return items, False
 
 
 def _extract_history_from_timeline(
@@ -474,6 +566,7 @@ def evaluate_s3_turn(
     emergency_from_text: bool = False,
 ) -> QATurnOutput:
     """Evaluate a deterministic S3 Q&A turn from DB state and facts."""
+    _validate_user_text(user_text)
     case_id = int(case_row["case_id"])
     pinned_publish_id = assert_publish_snapshot_exists(conn, case_row.get("publish_id"))
     building_id = case_row.get("building_id")
@@ -550,14 +643,25 @@ def evaluate_s3_turn(
             default_label="核查对照条文（未确认当年引用或本案适用）",
         )
 
-    all_evidence = cell_evs + ev_clauses
-    all_evidence += _build_standard_reference_evidence(
+    all_evidence = _EvidenceList(cell_evs + ev_clauses)
+    formal_clause_keys = {
+        (
+            str(ev.get("edition_code") or ev.get("edition_id") or ""),
+            str(ev.get("clause_no") or ""),
+        )
+        for ev in all_evidence
+        if ev.get("kind") == "clause" and ev.get("clause_no")
+    }
+    reference_items, reference_timeout = _build_standard_reference_evidence(
         conn,
         org_code=org_code,
         query=user_text,
         track=_single_case_track(case_row.get("tracks")),
         edition_ids=None,
+        exclude_clause_keys=formal_clause_keys,
     )
+    all_evidence += reference_items
+    all_evidence.reference_timed_out = reference_timeout
     warning = EMERGENCY_WARNING_TEXT if emergency_active else None
 
     # Handle old/abolished standard request
@@ -927,6 +1031,11 @@ def _build_turn_output(
                     "page_to": ev.get("page_to"),
                     "summary": ev.get("summary"),
                     "locator": ev.get("locator"),
+                    "score": ev.get("score"),
+                    "collapsed_count": int(ev.get("collapsed_count") or 0),
+                    "folded_pages": list(ev.get("folded_pages") or []),
+                    "folded_page_from": ev.get("folded_page_from"),
+                    "folded_page_to": ev.get("folded_page_to"),
                 }
                 for ev in reference_evidence
             ],
@@ -940,6 +1049,8 @@ def _build_turn_output(
     }
     if "reference_clauses" in report_sections:
         sections_preview["reference_clauses"] = report_sections["reference_clauses"]
+    if getattr(all_evidence, "reference_timed_out", False):
+        sections_preview["reference_timeout"] = True
 
     claims: list[dict[str, Any]] = []
     for item in history_items:
@@ -1269,6 +1380,7 @@ def evaluate_s6_turn(
     include_neighbor_refs: bool = False,
 ) -> QATurnOutput:
     """Evaluate a Wave-04 S6 multi-track Q&A turn using ``core/`` ontology, rules, and planner."""
+    _validate_user_text(user_text)
     case_id = int(case_row["case_id"])
     pinned_publish_id = assert_publish_snapshot_exists(conn, case_row.get("publish_id"))
     tracks = [str(t).strip() for t in (case_row.get("tracks") or ["repair_fund"]) if str(t).strip()]
@@ -1444,19 +1556,30 @@ def evaluate_s6_turn(
         include_evidence_tokens=want_neighbors,
     )
 
-    all_evidence = cell_evs + fact_evs + neighbor_evs + clause_evs
+    all_evidence = _EvidenceList(cell_evs + fact_evs + neighbor_evs + clause_evs)
     selected_edition_ids = [
         str(ed["edition_id"]).strip()
         for ed in (case_row.get("selected_editions") or [])
         if isinstance(ed, dict) and ed.get("edition_id")
     ]
-    all_evidence += _build_standard_reference_evidence(
+    formal_clause_keys = {
+        (
+            str(ev.get("edition_code") or ev.get("edition_id") or ""),
+            str(ev.get("clause_no") or ""),
+        )
+        for ev in all_evidence
+        if ev.get("kind") == "clause" and ev.get("clause_no")
+    }
+    reference_items, reference_timeout = _build_standard_reference_evidence(
         conn,
         org_code=org_code,
         query=user_text,
         track=_single_case_track(tracks),
         edition_ids=selected_edition_ids,
+        exclude_clause_keys=formal_clause_keys,
     )
+    all_evidence += reference_items
+    all_evidence.reference_timed_out = reference_timeout
 
     # Handle pending building clarification pause (never pollute either building's facts!)
     if active_clarification and active_clarification.get("status") == "pending":

@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import json
+import logging
 import math
 import re
+import threading
 from typing import Any, Iterable, Sequence
 
 from sqlalchemy import Connection, text
@@ -19,6 +21,37 @@ from app.repo.evidence_repo import (
 from core.report import resolve_abolished_edition_notices
 from core.retrieval.embedding_client import EmbeddingClient, EmbeddingServiceUnavailable
 
+logger = logging.getLogger(__name__)
+
+# NUL and other C0 controls never belong in a search query; letting them reach
+# PostgreSQL raises psycopg.DataError and used to surface as a 500.
+_C0_CONTROL_RE = re.compile(r"[\x00-\x1f\x7f]")
+
+
+class InvalidSearchInput(ValueError):
+    """User input is invalid (NUL/C0 controls, overlong, or blank)."""
+
+
+def _validate_search_text(value: str | None, *, field: str = "q") -> str:
+    """Strip and reject NUL/C0 controls or overlong search text.
+
+    Blank text is allowed here (the legacy clause search treats it as "list
+    everything"); callers that require a query check emptiness themselves.
+    """
+    cleaned = (value or "").strip()
+    if _C0_CONTROL_RE.search(cleaned):
+        raise InvalidSearchInput(f"{field} 包含非法控制字符")
+    max_chars = get_settings().standards_query_max_chars
+    if len(cleaned) > max_chars:
+        raise InvalidSearchInput(f"{field} 长度不能超过 {max_chars} 个字符")
+    return cleaned
+
+
+def _escape_like(value: str) -> str:
+    """Escape LIKE wildcards so user text is matched literally (ESCAPE '\\')."""
+    return value.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
+
+
 
 def search_standards_clauses(
     conn: Connection,
@@ -32,7 +65,7 @@ def search_standards_clauses(
 ) -> dict[str, Any]:
     """Search standard clauses filtered by track, edition, and text while enforcing G3-04 redaction."""
     del org_code  # Standards catalog is shared; evidence tokens issued on demand are org-scoped below
-    q_clean = (q or "").strip()
+    q_clean = _validate_search_text(q)
     track_clean = track.strip() if track and track.strip() and track.strip().lower() != "all" else None
     ed_clean = edition_id.strip() if edition_id and edition_id.strip() else None
 
@@ -60,15 +93,15 @@ def search_standards_clauses(
         where_clauses.append(
             """
             (
-                c.clause_no ILIKE :q_like
-                OR c.edition_id ILIKE :q_like
-                OR s.name ILIKE :q_like
-                OR s.code ILIKE :q_like
-                OR (c.transcription_verified = true AND c.text_part = '正文' AND c.text ILIKE :q_like)
+                c.clause_no ILIKE :q_like ESCAPE '\\'
+                OR c.edition_id ILIKE :q_like ESCAPE '\\'
+                OR s.name ILIKE :q_like ESCAPE '\\'
+                OR s.code ILIKE :q_like ESCAPE '\\'
+                OR (c.transcription_verified = true AND c.text_part = '正文' AND c.text ILIKE :q_like ESCAPE '\\')
             )
             """
         )
-        params["q_like"] = f"%{q_clean}%"
+        params["q_like"] = f"%{_escape_like(q_clean)}%"
 
     if not include_unverified:
         where_clauses.append("c.transcription_verified = true AND c.text_part = '正文'")
@@ -228,8 +261,50 @@ def attach_search_evidence_tokens(
 RRF_K = 60
 VECTOR_RRF_WEIGHT = 1.0
 LEXICAL_RRF_WEIGHT = 0.8
+# Tables attached because a clause hit points at them are supporting evidence,
+# not primary hits: keep their RRF contribution well below vector/lexical.
+RELATED_TABLE_RRF_WEIGHT = 0.3
+RELATED_TABLE_SOURCE_LIMIT = 10
+RELATED_TABLE_ROW_LIMIT = 20
 DEFAULT_RECALL_LIMIT = 50
 _STATUS_WEIGHTS = {"现行": 1.0, "unknown": 0.85, "废止": 0.50}
+
+# Reuse one httpx connection pool per process instead of creating and closing a
+# client on every query. Tests can reset the cache via
+# ``_reset_embedding_client_cache``.
+_EMBEDDING_CLIENT_CACHE: dict[tuple[str, float, int, int], EmbeddingClient] = {}
+_EMBEDDING_CLIENT_LOCK = threading.Lock()
+
+
+def _shared_embedding_client(settings) -> EmbeddingClient:
+    key = (
+        str(settings.tei_base_url),
+        float(settings.embed_timeout_sec),
+        int(settings.embed_expected_dim),
+        int(settings.embed_batch_size),
+    )
+    with _EMBEDDING_CLIENT_LOCK:
+        client = _EMBEDDING_CLIENT_CACHE.get(key)
+        if client is None:
+            client = EmbeddingClient(
+                settings.tei_base_url,
+                timeout=settings.embed_timeout_sec,
+                expected_dim=settings.embed_expected_dim,
+                batch_size=settings.embed_batch_size,
+            )
+            _EMBEDDING_CLIENT_CACHE[key] = client
+        return client
+
+
+def _reset_embedding_client_cache() -> None:
+    """Drop cached clients (tests / configuration changes)."""
+    with _EMBEDDING_CLIENT_LOCK:
+        for client in _EMBEDDING_CLIENT_CACHE.values():
+            try:
+                client.close()
+            except Exception:  # pragma: no cover - defensive
+                pass
+        _EMBEDDING_CLIENT_CACHE.clear()
 
 _COMMON_SELECT = """
     c.chunk_id,
@@ -260,34 +335,66 @@ _COMMON_WHERE = """
     AND c.active
     AND (CAST(:view AS text) IS NULL OR c.view = CAST(:view AS text))
     AND (NOT :citable_only OR c.citable = true)
-    AND (
-        CAST(:track AS text) IS NULL
-        OR EXISTS (
-            SELECT 1 FROM track_standard_rule tsr
-            WHERE tsr.edition_id = c.edition_id AND tsr.track = CAST(:track AS text)
-        )
-    )
     AND (NOT :filter_editions OR c.edition_id = ANY(CAST(:edition_ids AS text[])))
 """
+
+# GUCs the retrieval path may touch. Every value is snapshotted before the
+# query and restored in ``finally`` so a failed query cannot leak planner or
+# HNSW state into the next statement on the same pooled connection.
+_HNSW_GUCS = ("hnsw.ef_search", "hnsw.iterative_scan", "hnsw.max_scan_tuples", "enable_seqscan")
+_RETRIEVAL_GUCS = _HNSW_GUCS + ("statement_timeout",)
+
+
+def _snapshot_gucs(conn: Connection, names: Sequence[str] = _RETRIEVAL_GUCS) -> dict[str, str | None]:
+    return {
+        name: conn.scalar(text("SELECT current_setting(:n, true)"), {"n": name})
+        for name in names
+    }
+
+
+def _set_local_guc(conn: Connection, name: str, value: str) -> None:
+    conn.execute(text("SELECT set_config(:n, :v, true)"), {"n": name, "v": value})
+
+
+def _restore_gucs(conn: Connection, snapshot: dict[str, str | None]) -> None:
+    for name, value in snapshot.items():
+        if value is None:
+            # The GUC was not registered when snapshotted (pgvector registers
+            # its hnsw.* settings on first use). We may have created a
+            # placeholder via set_config, so RESET it to the extension default.
+            try:
+                conn.execute(text(f"RESET {name}"))
+            except Exception:  # pragma: no cover - defensive
+                pass
+        else:
+            _set_local_guc(conn, name, value)
+
 
 
 class StandardsIndexUnavailable(RuntimeError):
     """No ready, published standards vector index can serve the query."""
 
 
-def _halfvec_type(conn: Connection) -> str:
-    value = conn.scalar(
+def _vector_types(conn: Connection) -> tuple[str, str]:
+    """Return (schema-qualified halfvec type, quoted extension schema).
+
+    The distance operator must be schema-qualified as ``OPERATOR(ext.<=>)``:
+    a bare ``<=>`` fails with UndefinedFunction when pgvector lives in a
+    schema outside the connection's search_path (e.g. Supabase ``extensions``).
+    """
+    row = conn.execute(
         text(
-            """SELECT format('%I.halfvec(%s)', n.nspname, :dim)
+            """SELECT format('%I.halfvec(%s)', n.nspname, :dim) AS halfvec,
+                      format('%I', n.nspname) AS vec_ns
                FROM pg_catalog.pg_extension e
                JOIN pg_catalog.pg_namespace n ON n.oid = e.extnamespace
                WHERE e.extname = 'vector'"""
         ),
         {"dim": int(get_settings().embed_expected_dim)},
-    )
-    if not isinstance(value, str) or not value:
+    ).mappings().one_or_none()
+    if row is None or not row.get("halfvec"):
         raise StandardsIndexUnavailable("pgvector extension is missing")
-    return value
+    return str(row["halfvec"]), str(row["vec_ns"])
 
 
 def _jieba_config(conn: Connection) -> str:
@@ -387,7 +494,87 @@ def _parse_clause_query(q: str) -> tuple[str | None, str | None]:
         return None, None
     clause = clause_tokens[0]
     standard = " ".join(token for token in tokens if token != clause).strip()
-    return clause, (f"%{standard}%" if standard else None)
+    return clause, (standard or None)
+
+
+def _resolve_filter_editions(
+    conn: Connection,
+    *,
+    track: str | None,
+    edition_ids: Sequence[str],
+) -> tuple[list[str], bool]:
+    """Resolve a track (and optional edition filter) to concrete edition ids.
+
+    Returns ``(editions, empty)``. ``empty=True`` means the combination cannot
+    match anything; callers must return an empty result instead of passing an
+    empty array to ``= ANY`` (which would silently match nothing anyway).
+    """
+    requested = [value for value in edition_ids if value]
+    if not track:
+        return list(dict.fromkeys(requested)), False
+    track_editions = {
+        str(value)
+        for value in conn.execute(
+            text("SELECT DISTINCT edition_id FROM track_standard_rule WHERE track = :t"),
+            {"t": track},
+        ).scalars().all()
+    }
+    if requested:
+        matched = sorted(track_editions.intersection(requested))
+    else:
+        matched = sorted(track_editions)
+    return matched, len(matched) == 0
+
+
+def _count_filtered_candidates(
+    conn: Connection,
+    *,
+    index_version: str,
+    view: str | None,
+    citable_only: bool,
+    edition_ids: Sequence[str],
+) -> int:
+    """Cheap selectivity probe; drives exact-vs-ANN routing (not the planner)."""
+    return int(
+        conn.scalar(
+            text(
+                """SELECT count(*)
+                   FROM kb_chunk c
+                   WHERE c.index_version = :index_version
+                     AND c.corpus = 'standard'
+                     AND c.active
+                     AND (CAST(:view AS text) IS NULL OR c.view = CAST(:view AS text))
+                     AND (NOT :citable_only OR c.citable = true)
+                     AND (NOT :filter_editions
+                          OR c.edition_id = ANY(CAST(:edition_ids AS text[])))"""
+            ),
+            {
+                "index_version": index_version,
+                "view": view,
+                "citable_only": bool(citable_only),
+                "filter_editions": bool(edition_ids),
+                "edition_ids": list(edition_ids),
+            },
+        )
+    )
+
+
+def _corpus_row_count(conn: Connection, *, index_version: str, model: str) -> int:
+    """Embedding rows served by an index; scales ``hnsw.max_scan_tuples``."""
+    return int(
+        conn.scalar(
+            text(
+                """SELECT count(*)
+                   FROM kb_chunk c
+                   JOIN kb_embedding b ON b.chunk_id = c.chunk_id AND b.corpus = 'standard'
+                   WHERE c.index_version = :index_version
+                     AND c.corpus = 'standard'
+                     AND c.active
+                     AND b.model = :model"""
+            ),
+            {"index_version": index_version, "model": model},
+        )
+    )
 
 
 def _vector_candidates(
@@ -395,6 +582,7 @@ def _vector_candidates(
     *,
     q_vec: str,
     halfvec: str,
+    vec_ns: str,
     index_version: str,
     model: str,
     view: str | None,
@@ -403,9 +591,106 @@ def _vector_candidates(
     edition_ids: Sequence[str],
     limit: int,
 ) -> list[dict[str, Any]]:
-    rows = conn.execute(
-        text(
-            f"""SELECT {_COMMON_SELECT}, b.emb <=> CAST(:q_vec AS {halfvec}) AS distance
+    """Route between exact filtering and HNSW ANN based on selectivity.
+
+    A post-filtered HNSW query silently truncates selective filters: with
+    ``track='repair_fund'`` (31 of 25,040 chunks) it returned 0 rows. Resolve
+    the filter to concrete edition ids first, count the filtered rows cheaply,
+    then use a materialized exact scan for small filters and iterative HNSW
+    for wide ones.
+    """
+    resolved_editions, empty = _resolve_filter_editions(
+        conn, track=track, edition_ids=edition_ids
+    )
+    if empty:
+        return []
+    filtered_count = _count_filtered_candidates(
+        conn,
+        index_version=index_version,
+        view=view,
+        citable_only=citable_only,
+        edition_ids=resolved_editions,
+    )
+    if filtered_count == 0:
+        return []
+    settings = get_settings()
+    exact = filtered_count <= settings.standards_exact_scan_max_rows
+    snapshot = _snapshot_gucs(conn, _HNSW_GUCS)
+    try:
+        if exact:
+            logger.debug(
+                "standards vector route=exact filtered=%s limit=%s",
+                filtered_count,
+                limit,
+            )
+            return _vector_candidates_exact(
+                conn,
+                q_vec=q_vec,
+                halfvec=halfvec,
+                vec_ns=vec_ns,
+                index_version=index_version,
+                model=model,
+                view=view,
+                citable_only=citable_only,
+                edition_ids=resolved_editions,
+                limit=limit,
+            )
+        corpus_rows = _corpus_row_count(conn, index_version=index_version, model=model)
+        logger.debug(
+            "standards vector route=ann filtered=%s corpus=%s limit=%s",
+            filtered_count,
+            corpus_rows,
+            limit,
+        )
+        _set_local_guc(conn, "enable_seqscan", "off")
+        _set_local_guc(conn, "hnsw.ef_search", str(max(100, int(limit) * 2)))
+        _set_local_guc(conn, "hnsw.iterative_scan", "relaxed_order")
+        _set_local_guc(conn, "hnsw.max_scan_tuples", str(max(40000, corpus_rows * 2)))
+        return _vector_candidates_ann(
+            conn,
+            q_vec=q_vec,
+            halfvec=halfvec,
+            vec_ns=vec_ns,
+            index_version=index_version,
+            model=model,
+            view=view,
+            citable_only=citable_only,
+            edition_ids=resolved_editions,
+            limit=limit,
+        )
+    finally:
+        _restore_gucs(conn, snapshot)
+
+
+def _exact_vector_sql(*, halfvec: str, vec_ns: str) -> str:
+    """Exact top-k SQL: materialize the filtered set, then sort by distance."""
+    return f"""WITH filtered AS MATERIALIZED (
+                    SELECT c.chunk_id
+                    FROM kb_chunk c
+                    WHERE c.index_version = :index_version
+                      AND c.corpus = 'standard'
+                      AND c.active
+                      AND (CAST(:view AS text) IS NULL OR c.view = CAST(:view AS text))
+                      AND (NOT :citable_only OR c.citable = true)
+                      AND (NOT :filter_editions
+                           OR c.edition_id = ANY(CAST(:edition_ids AS text[])))
+                )
+                SELECT {_COMMON_SELECT},
+                       b.emb OPERATOR({vec_ns}.<=>) CAST(:q_vec AS {halfvec}) AS distance
+                FROM filtered f
+                JOIN kb_embedding b ON b.chunk_id = f.chunk_id AND b.corpus = 'standard'
+                JOIN kb_chunk c ON c.chunk_id = f.chunk_id
+                JOIN standard_edition se ON se.edition_id = c.edition_id
+                JOIN standards s ON s.standard_id = se.standard_id
+                WHERE b.model = :model
+                ORDER BY distance
+                LIMIT :vec_limit"""
+
+
+def _ann_vector_sql(*, halfvec: str, vec_ns: str) -> str:
+    """HNSW SQL; requires ``hnsw.iterative_scan`` for selective filters."""
+    return f"""SELECT {_COMMON_SELECT},
+                       b.emb OPERATOR({vec_ns}.<=>) CAST(:q_vec AS {halfvec}) AS distance
                 FROM kb_embedding b
                 JOIN kb_chunk c ON c.chunk_id = b.chunk_id
                 JOIN standard_edition se ON se.edition_id = c.edition_id
@@ -413,22 +698,83 @@ def _vector_candidates(
                 WHERE {_COMMON_WHERE}
                   AND b.corpus = 'standard'
                   AND b.model = :model
-                ORDER BY b.emb <=> CAST(:q_vec AS {halfvec})
+                ORDER BY b.emb OPERATOR({vec_ns}.<=>) CAST(:q_vec AS {halfvec})
                 LIMIT :vec_limit"""
-        ),
+
+
+def _vector_candidates_exact(
+    conn: Connection,
+    *,
+    q_vec: str,
+    halfvec: str,
+    vec_ns: str,
+    index_version: str,
+    model: str,
+    view: str | None,
+    citable_only: bool,
+    edition_ids: Sequence[str],
+    limit: int,
+) -> list[dict[str, Any]]:
+    """Exact top-k: materialize the filtered set first, then sort by distance.
+
+    ``MATERIALIZED`` is what keeps the planner from turning this back into an
+    HNSW scan with a post-filter that truncates the result.
+    """
+    rows = conn.execute(
+        text(_exact_vector_sql(halfvec=halfvec, vec_ns=vec_ns)),
         {
             "q_vec": q_vec,
             "index_version": index_version,
             "model": model,
             "view": view,
             "citable_only": bool(citable_only),
-            "track": track,
             "filter_editions": bool(edition_ids),
             "edition_ids": list(edition_ids),
             "vec_limit": int(limit),
         },
     ).mappings().all()
     return [dict(row) for row in rows]
+
+
+def _vector_candidates_ann(
+    conn: Connection,
+    *,
+    q_vec: str,
+    halfvec: str,
+    vec_ns: str,
+    index_version: str,
+    model: str,
+    view: str | None,
+    citable_only: bool,
+    edition_ids: Sequence[str],
+    limit: int,
+) -> list[dict[str, Any]]:
+    rows = conn.execute(
+        text(_ann_vector_sql(halfvec=halfvec, vec_ns=vec_ns)),
+        {
+            "q_vec": q_vec,
+            "index_version": index_version,
+            "model": model,
+            "view": view,
+            "citable_only": bool(citable_only),
+            "filter_editions": bool(edition_ids),
+            "edition_ids": list(edition_ids),
+            "vec_limit": int(limit),
+        },
+    ).mappings().all()
+    return [dict(row) for row in rows]
+
+
+def _query_lexemes(conn: Connection, *, q_text: str, jieba_cfg: str) -> list[str]:
+    """Return non-blank jieba lexemes for the query (empty for stopwords)."""
+    values = conn.scalar(
+        text(
+            """SELECT tsvector_to_array(
+                          to_tsvector(CAST(:jieba_cfg AS regconfig), :q_text))"""
+        ),
+        {"jieba_cfg": jieba_cfg, "q_text": q_text},
+    ) or []
+    return [str(value) for value in values if str(value).strip()]
 
 
 def _lexical_candidates(
@@ -439,11 +785,28 @@ def _lexical_candidates(
     index_version: str,
     view: str | None,
     citable_only: bool,
-    track: str | None,
     edition_ids: Sequence[str],
     limit: int,
 ) -> list[dict[str, Any]]:
-    clause_token, standard_like = _parse_clause_query(q_text)
+    clause_token, standard_token = _parse_clause_query(q_text)
+    standard_like = f"%{_escape_like(standard_token)}%" if standard_token else None
+    lexeme_limit = get_settings().standards_lexeme_limit
+    lexeme_total = int(
+        conn.scalar(
+            text(
+                """SELECT cardinality(tsvector_to_array(
+                              to_tsvector(CAST(:jieba_cfg AS regconfig), :q_text)))"""
+            ),
+            {"jieba_cfg": jieba_cfg, "q_text": q_text},
+        )
+        or 0
+    )
+    if lexeme_total > lexeme_limit:
+        logger.info(
+            "standards lexical query truncated lexemes total=%s kept=%s",
+            lexeme_total,
+            lexeme_limit,
+        )
     rows = conn.execute(
         text(
             f"""WITH lexical_query AS (
@@ -451,10 +814,15 @@ def _lexical_candidates(
                         CAST(:jieba_cfg AS regconfig),
                         (
                             SELECT string_agg(quote_literal(lexeme), ' | ')
-                            FROM unnest(
-                                tsvector_to_array(to_tsvector(CAST(:jieba_cfg AS regconfig), :q_text))
-                            ) AS lexeme
-                            WHERE lexeme <> ''
+                            FROM (
+                                SELECT lexeme
+                                FROM unnest(
+                                    tsvector_to_array(to_tsvector(CAST(:jieba_cfg AS regconfig), :q_text))
+                                ) AS lexeme
+                                WHERE btrim(lexeme) <> ''
+                                ORDER BY length(lexeme) DESC, lexeme ASC
+                                LIMIT :lexeme_limit
+                            ) ranked
                         )
                     ) AS query
                 ),
@@ -485,7 +853,7 @@ def _lexical_candidates(
                             :filter_exact_clause
                             AND c.clause_no = CAST(:clause_token AS text)
                             AND (CAST(:standard_like AS text) IS NULL
-                                 OR c.content ILIKE CAST(:standard_like AS text))
+                                 OR c.content ILIKE CAST(:standard_like AS text) ESCAPE '\\')
                         )
                     ), false) AS exact_match
                 FROM kb_chunk c
@@ -496,7 +864,7 @@ def _lexical_candidates(
                       c.edition_id = :q_exact
                       OR c.clause_no = :q_exact
                       OR c.locator->>'table_no' = :q_exact
-                      OR c.content ILIKE :q_like
+                      OR c.content ILIKE :q_like ESCAPE '\\'
                       OR c.chunk_id IN (SELECT chunk_id FROM fts_hits)
                       OR (
                           :filter_exact_clause
@@ -517,7 +885,7 @@ def _lexical_candidates(
         ),
         {
             "q_exact": q_text,
-            "q_like": f"%{q_text}%",
+            "q_like": f"%{_escape_like(q_text)}%",
             "q_text": q_text,
             "jieba_cfg": jieba_cfg,
             "clause_token": clause_token or "",
@@ -526,11 +894,82 @@ def _lexical_candidates(
             "index_version": index_version,
             "view": view,
             "citable_only": bool(citable_only),
-            "track": track,
             "filter_editions": bool(edition_ids),
             "edition_ids": list(edition_ids),
+            "lexeme_limit": lexeme_limit,
             "lex_limit": int(limit),
         },
+    ).mappings().all()
+    return [dict(row) for row in rows]
+
+
+def _related_table_candidates(
+    conn: Connection,
+    *,
+    fused: Sequence[dict[str, Any]],
+    index_version: str,
+    view: str | None,
+    citable_only: bool,
+) -> list[dict[str, Any]]:
+    """Attach tables referenced by the top clause hits (Plan v2.2 §4.4).
+
+    A clause hit carries ``clause_no``; the table chunks that belong to it live
+    in ``view='table'`` with ``locator->>'parent_clause_no'`` set. When the
+    caller explicitly asks for ``view='clause'`` we must not smuggle tables in.
+    """
+    if view is not None:
+        return []
+    pairs: list[tuple[str, str]] = []
+    seen: set[tuple[str, str]] = set()
+    for candidate in fused:
+        row = candidate["row"]
+        if str(row.get("view") or "clause") == "table":
+            continue
+        edition_id = str(row.get("edition_id") or "")
+        clause_key = str(row.get("parent_clause_no") or row.get("clause_no") or "")
+        if not edition_id or not clause_key:
+            continue
+        pair = (edition_id, clause_key)
+        if pair in seen:
+            continue
+        seen.add(pair)
+        pairs.append(pair)
+        if len(pairs) >= RELATED_TABLE_SOURCE_LIMIT:
+            break
+    if not pairs:
+        return []
+    params: dict[str, Any] = {
+        "index_version": index_version,
+        "citable_only": bool(citable_only),
+        "row_limit": RELATED_TABLE_ROW_LIMIT,
+    }
+    conditions: list[str] = []
+    for index, (edition_id, clause_key) in enumerate(pairs):
+        params[f"rel_ed_{index}"] = edition_id
+        params[f"rel_key_{index}"] = clause_key
+        conditions.append(
+            f"(c.edition_id = :rel_ed_{index} AND "
+            f"COALESCE(c.locator->>'parent_clause_no', c.clause_no) = :rel_key_{index})"
+        )
+    rows = conn.execute(
+        text(
+            f"""SELECT {_COMMON_SELECT}
+                FROM kb_chunk c
+                JOIN standard_edition se ON se.edition_id = c.edition_id
+                JOIN standards s ON s.standard_id = se.standard_id
+                WHERE c.index_version = :index_version
+                  AND c.corpus = 'standard'
+                  AND c.active
+                  AND c.view = 'table'
+                  AND (NOT :citable_only OR c.citable = true)
+                  AND ({' OR '.join(conditions)})
+                ORDER BY c.edition_id ASC,
+                         COALESCE(c.locator->>'parent_clause_no', c.clause_no) ASC,
+                         c.locator->>'table_id' NULLS LAST,
+                         c.fragment_no ASC
+                LIMIT :row_limit"""
+        ),
+        params,
     ).mappings().all()
     return [dict(row) for row in rows]
 
@@ -546,6 +985,7 @@ def _distance_key(row: dict[str, Any]) -> float:
 def _fuse_candidates(
     vector_rows: Sequence[dict[str, Any]],
     lexical_rows: Sequence[dict[str, Any]],
+    related_rows: Sequence[dict[str, Any]] = (),
 ) -> list[dict[str, Any]]:
     """Reciprocal Rank Fusion with the three-tier edition status soft weight."""
     merged: dict[int, dict[str, Any]] = {}
@@ -570,6 +1010,16 @@ def _fuse_candidates(
         candidate["matched"].add("lexical")
         candidate["lexical_rank"] = rank
         candidate["exact_match"] = bool(candidate.get("exact_match") or row.get("exact_match"))
+    for rank, row in enumerate(related_rows, start=1):
+        key = int(row["chunk_id"])
+        candidate = merged.setdefault(
+            key,
+            {"row": row, "rrf": 0.0, "matched": set(),
+             "vector_rank": None, "lexical_rank": None},
+        )
+        candidate["rrf"] += RELATED_TABLE_RRF_WEIGHT / (RRF_K + rank)
+        candidate["matched"].add("related_table")
+        candidate["related_rank"] = rank
     for candidate in merged.values():
         candidate["status_weight"] = _status_weight(candidate["row"].get("edition_status"))
         # An exact standard/clause/table hit must not be buried by a
@@ -589,6 +1039,48 @@ def _fuse_candidates(
             int(candidate["row"]["chunk_id"]),
         ),
     )
+
+
+def _attach_related_tables(
+    folded: Sequence[dict[str, Any]],
+    related_by_parent: dict[tuple[str, str], list[dict[str, Any]]],
+    *,
+    top_k: int,
+) -> list[dict[str, Any]]:
+    """Insert a clause's related tables directly after the clause.
+
+    A flat RRF rank cannot surface them: the fused pool holds ~100 direct
+    candidates whose RRF scores (>=1/110) exceed even a rank-1 related table at
+    weight 0.3 (0.3/61). The relationship is structural (table belongs to
+    clause), so the table is attached after its parent clause while the low RRF
+    weight still orders multiple attached tables among themselves.
+    """
+    final: list[dict[str, Any]] = []
+    seen: set[int] = set()
+    for item in folded:
+        if len(final) >= top_k:
+            break
+        chunk_id = int(item["row"]["chunk_id"])
+        if chunk_id in seen:
+            continue
+        final.append(item)
+        seen.add(chunk_id)
+        row = item["row"]
+        if str(row.get("view") or "clause") == "table":
+            continue
+        parent_key = (
+            str(row.get("edition_id") or ""),
+            str(row.get("parent_clause_no") or row.get("clause_no") or ""),
+        )
+        for related in related_by_parent.get(parent_key, [])[:2]:
+            if len(final) >= top_k:
+                break
+            related_id = int(related["row"]["chunk_id"])
+            if related_id in seen:
+                continue
+            final.append(related)
+            seen.add(related_id)
+    return final
 
 
 def _fold_candidates(
@@ -728,11 +1220,11 @@ def search_standards_hybrid(
     503 rather than degrading to keyword-only search.
     """
     del org_code  # Standards catalog is shared; evidence tokens are issued by the API route
-    q_clean = (q or "").strip()
+    q_clean = _validate_search_text(q)
     if not q_clean:
-        raise ValueError("hybrid standards search requires a non-empty query")
+        raise InvalidSearchInput("hybrid standards search requires a non-empty query")
     if view not in (None, "clause", "table"):
-        raise ValueError("view must be 'clause', 'table', or None")
+        raise InvalidSearchInput("view must be 'clause', 'table', or None")
     top_k = max(1, min(int(top_k), 100))
     recall_limit = max(1, min(int(recall_limit), 200))
     group_limit = max(1, min(int(group_limit), 2))
@@ -747,64 +1239,103 @@ def search_standards_hybrid(
     )
     if not conn.in_transaction():
         raise ValueError("hybrid standards search requires an open transaction for SET LOCAL")
-    conn.execute(text("SET LOCAL hnsw.ef_search = 100"))
-    conn.execute(text("SET LOCAL enable_seqscan = off"))
 
     settings = get_settings()
-    owns_client = client is None
-    client = client or EmbeddingClient(
-        settings.tei_base_url,
-        timeout=settings.embed_timeout_sec,
-        expected_dim=settings.embed_expected_dim,
-        batch_size=settings.embed_batch_size,
+    # Resolve the track filter once, to concrete edition ids; the exact/ANN
+    # router below then only needs ``edition_id = ANY(...)``.
+    resolved_editions, empty_filter = _resolve_filter_editions(
+        conn, track=track_clean, edition_ids=editions
     )
-    try:
-        q_vec = client.embed_query(q_clean)
-    finally:
-        if owns_client:
-            try:
-                client.close()
-            except Exception:
-                pass
+    if empty_filter:
+        return {
+            "items": [],
+            "total": 0,
+            "abolished_notices": [],
+            "search_mode": "hybrid",
+            "index_version": resolved_version,
+            "model": resolved_model,
+        }
+
+    # Stopword/punctuation-only queries (e.g. "的了吗", "---") have no lexical
+    # signal; returning pure vector neighbours for them is noise. Return an
+    # empty set instead of embedding a query that has no retrieval value.
+    jieba_cfg = _jieba_config(conn)
+    if not _query_lexemes(conn, q_text=q_clean, jieba_cfg=jieba_cfg):
+        logger.info("standards hybrid query has no lexical signal: %r", q_clean)
+        return {
+            "items": [],
+            "total": 0,
+            "abolished_notices": [],
+            "search_mode": "hybrid",
+            "index_version": resolved_version,
+            "model": resolved_model,
+        }
+
+    # Shared process-level client: the HTTP connection pool is reused and the
+    # client is never closed per query (caller-supplied clients are not closed).
+    client = client or _shared_embedding_client(settings)
+    q_vec = client.embed_query(q_clean)
     if len(q_vec) != int(settings.embed_expected_dim):
         raise EmbeddingServiceUnavailable(
             f"query embedding dimension {len(q_vec)} != {settings.embed_expected_dim}"
         )
     if any(not math.isfinite(float(value)) for value in q_vec):
         raise EmbeddingServiceUnavailable("query embedding contains a non-finite value")
-    halfvec = _halfvec_type(conn)
-    jieba_cfg = _jieba_config(conn)
+    halfvec, vec_ns = _vector_types(conn)
     q_vec_json = json.dumps([float(value) for value in q_vec], allow_nan=False)
 
-    vector_rows = _vector_candidates(
-        conn,
-        q_vec=q_vec_json,
-        halfvec=halfvec,
-        index_version=resolved_version,
-        model=resolved_model,
-        view=view,
-        citable_only=citable_only,
-        track=track_clean,
-        edition_ids=editions,
-        limit=recall_limit,
-    )
-    # Restore planner defaults before the lexical path and any caller work that
-    # follows in the same transaction.
-    conn.execute(text("SET LOCAL enable_seqscan = on"))
-    conn.execute(text("SET LOCAL hnsw.ef_search = 40"))
-    lexical_rows = _lexical_candidates(
-        conn,
-        q_text=q_clean,
-        jieba_cfg=jieba_cfg,
-        index_version=resolved_version,
-        view=view,
-        citable_only=citable_only,
-        track=track_clean,
-        edition_ids=editions,
-        limit=recall_limit,
-    )
-    fused = _fuse_candidates(vector_rows, lexical_rows)
-    folded = _fold_candidates(fused, group_limit=group_limit)[:top_k]
+    timeout_snapshot = _snapshot_gucs(conn, ("statement_timeout",))
+    try:
+        if settings.search_statement_timeout_ms > 0:
+            _set_local_guc(
+                conn, "statement_timeout", str(settings.search_statement_timeout_ms)
+            )
+        vector_rows = _vector_candidates(
+            conn,
+            q_vec=q_vec_json,
+            halfvec=halfvec,
+            vec_ns=vec_ns,
+            index_version=resolved_version,
+            model=resolved_model,
+            view=view,
+            citable_only=citable_only,
+            track=None,
+            edition_ids=resolved_editions,
+            limit=recall_limit,
+        )
+        lexical_rows = _lexical_candidates(
+            conn,
+            q_text=q_clean,
+            jieba_cfg=jieba_cfg,
+            index_version=resolved_version,
+            view=view,
+            citable_only=citable_only,
+            edition_ids=resolved_editions,
+            limit=recall_limit,
+        )
+        preliminary = _fuse_candidates(vector_rows, lexical_rows)
+        related_rows = _related_table_candidates(
+            conn,
+            fused=preliminary[:10],
+            index_version=resolved_version,
+            view=view,
+            citable_only=citable_only,
+        )
+    finally:
+        _restore_gucs(conn, timeout_snapshot)
+    fused = _fuse_candidates(vector_rows, lexical_rows, related_rows)
+    folded = _fold_candidates(fused, group_limit=group_limit)
+    related_by_parent: dict[tuple[str, str], list[dict[str, Any]]] = {}
+    for candidate in folded:
+        if "related_table" not in candidate["matched"]:
+            continue
+        row = candidate["row"]
+        parent_key = (
+            str(row.get("edition_id") or ""),
+            str(row.get("parent_clause_no") or row.get("clause_no") or ""),
+        )
+        related_by_parent.setdefault(parent_key, []).append(candidate)
+    folded = _attach_related_tables(folded, related_by_parent, top_k=top_k)
 
     abolished_editions = sorted({
         str(candidate["row"].get("edition_id") or "")

@@ -5,11 +5,17 @@ from __future__ import annotations
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
+from psycopg.errors import DataError, QueryCanceled
+from sqlalchemy.exc import DataError as SADataError
+from sqlalchemy.exc import OperationalError as SAOperationalError
 
 from app.api.router import api_router
 from app.config import get_settings
 from app.repo.evidence_repo import PublishVersionUnavailableError
-from app.services.standards_search_service import StandardsIndexUnavailable
+from app.services.standards_search_service import (
+    InvalidSearchInput,
+    StandardsIndexUnavailable,
+)
 from core.retrieval.embedding_client import EmbeddingServiceUnavailable
 
 
@@ -60,6 +66,60 @@ def create_app() -> FastAPI:
             status_code=503,
             content={"detail": f"标准向量索引不可用：{exc}"},
         )
+
+    @application.exception_handler(InvalidSearchInput)
+    async def invalid_search_input_handler(
+        _request: Request,
+        exc: InvalidSearchInput,
+    ) -> JSONResponse:
+        return JSONResponse(status_code=400, content={"detail": str(exc)})
+
+    @application.exception_handler(DataError)
+    async def data_error_handler(
+        _request: Request,
+        _exc: DataError,
+    ) -> JSONResponse:
+        # NUL and similar values rejected by PostgreSQL must not surface as 500.
+        return JSONResponse(
+            status_code=400,
+            content={"detail": "请求包含数据库不支持的字符"},
+        )
+
+    @application.exception_handler(QueryCanceled)
+    async def query_canceled_handler(
+        _request: Request,
+        _exc: QueryCanceled,
+    ) -> JSONResponse:
+        return JSONResponse(
+            status_code=504,
+            content={"detail": "检索超时，请缩小查询范围后重试"},
+        )
+
+    # SQLAlchemy wraps DBAPI errors; unwrap the common input/timeout cases so
+    # they do not surface as 500 from pooled-connection statements.
+    @application.exception_handler(SADataError)
+    async def sa_data_error_handler(
+        _request: Request,
+        exc: SADataError,
+    ) -> JSONResponse:
+        if isinstance(exc.orig, DataError):
+            return JSONResponse(
+                status_code=400,
+                content={"detail": "请求包含数据库不支持的字符"},
+            )
+        raise exc
+
+    @application.exception_handler(SAOperationalError)
+    async def sa_operational_error_handler(
+        _request: Request,
+        exc: SAOperationalError,
+    ) -> JSONResponse:
+        if isinstance(exc.orig, QueryCanceled):
+            return JSONResponse(
+                status_code=504,
+                content={"detail": "检索超时，请缩小查询范围后重试"},
+            )
+        raise exc
 
     application.include_router(api_router)
 

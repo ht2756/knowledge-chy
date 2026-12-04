@@ -57,6 +57,19 @@ def determine_case_template_version(case_row: Mapping[str, Any]) -> str:
     return tpl
 
 
+def _strip_preview_only_sections(report_sections: dict[str, Any]) -> dict[str, Any]:
+    """Drop preview-only sections before freezing/exporting.
+
+    ``reference_clauses`` (citable=false, unverified standard references) is
+    intentionally kept in the QA turn preview (``sections_preview``) but must
+    not enter a frozen revision JSON or DOCX/PDF. The input dict is not
+    mutated.
+    """
+    sections = deepcopy(dict(report_sections))
+    sections.pop("reference_clauses", None)
+    return sections
+
+
 def _refresh_clause_references_from_disk(
     conn: Connection,
     report_sections: dict[str, Any],
@@ -489,7 +502,7 @@ def build_frozen_report_json(
     if template_version == DEFAULT_TEMPLATE_VERSION:
         if "_report_sections" in snap_json and "_facts_summary" in snap_json:
             building_alias = str(snap_json.get("_building_alias") or verified_alias)
-            report_sections = deepcopy(dict(snap_json["_report_sections"]))
+            report_sections = _strip_preview_only_sections(snap_json["_report_sections"])
             _refresh_clause_references_from_disk(conn, report_sections)
             facts_summary = list(snap_json["_facts_summary"])
             claims_to_validate: Sequence[Any] = (
@@ -511,7 +524,7 @@ def build_frozen_report_json(
                 emergency_from_text=bool(snap_json.get("emergency_active", False)),
             )
             building_alias = qa.building_alias
-            report_sections = qa.report_sections
+            report_sections = _strip_preview_only_sections(qa.report_sections)
             facts_summary = qa.facts_summary
             claims_to_validate = (
                 explicit_list if explicit_list is not None else list(qa.claims)

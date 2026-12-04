@@ -61,6 +61,7 @@ from app.services.crosscheck_service import run_case_crosscheck_outside_lock
 from app.services.inference_service import compute_case_inference, read_case_inference
 from app.services.s3_qa import (
     QUESTION_BY_ID,
+    _validate_user_text,
     detect_active_emergency,
     evaluate_s3_turn,
     evaluate_s6_turn,
@@ -229,6 +230,26 @@ def _apply_preliminary_excel_conclusion(
         f"- 验算评级结果：{excel['rating_result']}\n"
         f"- 处理建议结论：{excel['suggestion_conclusion']}"
     )
+
+
+def _evidence_ids_from(items: Any) -> list[str]:
+    """Collect non-empty evidence ids; optional references deliberately carry ``None``."""
+    ids: list[str] = []
+    for item in items or []:
+        value = (
+            item.get("evidence_id")
+            if isinstance(item, dict)
+            else getattr(item, "evidence_id", None)
+        )
+        if value:
+            ids.append(str(value))
+    return ids
+
+
+def _validated_turn_payload(resp_dict: dict[str, Any]) -> dict[str, Any]:
+    """Validate before persisting so a bad snapshot never lands in the database."""
+    TurnResponse.model_validate(resp_dict)
+    return resp_dict
 
 
 def _serialize_turn_response(
@@ -665,6 +686,8 @@ def send_message(
     current_user: SessionUser = Depends(get_current_user),
 ) -> TurnResponse:
     """Idempotently handle a controlled S3/S6 Q&A message and persist turn_snapshot."""
+    # Reject NUL/C0 before any DB write so a bad message cannot abort the insert.
+    _validate_user_text(payload.text)
     hash_input: dict[str, Any] = {"intent": payload.intent, "text": payload.text}
     if payload.clarification_choice is not None:
         hash_input["clarification_choice"] = payload.clarification_choice
@@ -807,7 +830,7 @@ def send_message(
                     content=qa.answer,
                     request_sha256=req_hash,
                 )
-                evidence_ids = [e["evidence_id"] for e in qa.evidence]
+                evidence_ids = _evidence_ids_from(qa.evidence)
                 resp_dict = _serialize_turn_response(
                     turn_id=0,
                     case_id=case_id,
@@ -816,6 +839,7 @@ def send_message(
                     fact_version=current_fv,
                     qa=qa,
                 )
+                resp_dict = _validated_turn_payload(resp_dict)
                 snap = insert_turn_snapshot(
                     conn,
                     conversation_id=conversation_id,
@@ -1035,7 +1059,7 @@ def send_message(
                         case_row=case_row,
                         org_code=current_user.org_code,
                         facts=facts,
-                        evidence_refs=[e["evidence_id"] for e in qa.evidence],
+                        evidence_refs=_evidence_ids_from(qa.evidence),
                         user_text=payload.text,
                         intent=qa.intent,
                         emergency_from_text=emergency_from_text,
@@ -1058,7 +1082,7 @@ def send_message(
                     content=qa.answer,
                     request_sha256=req_hash,
                 )
-                evidence_ids = [e["evidence_id"] for e in qa.evidence]
+                evidence_ids = _evidence_ids_from(qa.evidence)
                 resp_dict = _serialize_turn_response(
                     turn_id=0,
                     case_id=case_id,
@@ -1068,6 +1092,7 @@ def send_message(
                     qa=qa,
                     inference=inference_tracks,
                 )
+                resp_dict = _validated_turn_payload(resp_dict)
                 snap = insert_turn_snapshot(
                     conn,
                     conversation_id=conversation_id,
@@ -1315,7 +1340,7 @@ def confirm_case_fact(
                 case_row=case_row_updated,
                 org_code=current_user.org_code,
                 facts=facts,
-                evidence_refs=[e["evidence_id"] for e in qa.evidence],
+                evidence_refs=_evidence_ids_from(qa.evidence),
                 intent=prev_intent,
             )
             _apply_preliminary_excel_conclusion(
@@ -1345,7 +1370,7 @@ def confirm_case_fact(
             content=qa.answer,
             request_sha256=req_hash,
         )
-        evidence_ids = [e["evidence_id"] for e in qa.evidence]
+        evidence_ids = _evidence_ids_from(qa.evidence)
         resp_dict = _serialize_turn_response(
             turn_id=0,
             case_id=case_id,
@@ -1355,6 +1380,7 @@ def confirm_case_fact(
             qa=qa,
             inference=inference_tracks,
         )
+        resp_dict = _validated_turn_payload(resp_dict)
         snap = insert_turn_snapshot(
             conn,
             conversation_id=conversation_id,

@@ -14,6 +14,19 @@ from .db import REPO_ROOT, get_engine
 DEFAULT_S0_FIXTURE_PATH = REPO_ROOT / "tests" / "wave01" / "golden" / "s0_fixture.json"
 from core.evidence_cells import is_safe_excel_cell
 
+# The active timeline publish is the newest published governance publish that
+# actually carries timeline rows. Standards-index publishes (e.g. publish 43)
+# have zero snapshot rows and must not shadow the case timeline baseline.
+LATEST_TIMELINE_PUBLISH_SQL = """
+    SELECT max(gp.publish_id)
+    FROM governance_publish gp
+    WHERE gp.status = 'published'
+      AND EXISTS (
+          SELECT 1 FROM published_timeline_snapshot pts
+          WHERE pts.publish_id = gp.publish_id
+      )
+"""
+
 
 @dataclass
 class TimelineEvent:
@@ -235,7 +248,7 @@ def query_timeline(
                     t.raw_id,
                     t.sheet, t.row_no, t.payload, t.source_file, t.source_sha256
                 FROM published_timeline_snapshot t
-                WHERE t.publish_id = (SELECT max(publish_id) FROM governance_publish WHERE status='published')
+                WHERE t.publish_id = ({LATEST_TIMELINE_PUBLISH_SQL})
                   AND {where_sql}
                 ORDER BY
                     (t.detection_date IS NULL) ASC,

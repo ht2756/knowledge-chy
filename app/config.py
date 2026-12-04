@@ -71,6 +71,11 @@ class Settings:
     embed_timeout_sec: float = 30.0
     embed_batch_size: int = 32
     embed_expected_dim: int = 1024
+    # Standards hybrid retrieval routing (Plan 2 v2.2 R1) and input limits (R3)
+    standards_exact_scan_max_rows: int = 5000
+    standards_query_max_chars: int = 300
+    standards_lexeme_limit: int = 64
+    search_statement_timeout_ms: int = 5000
 
 
 def _validate_runtime_security(
@@ -173,6 +178,19 @@ def get_settings() -> Settings:
     embed_batch_size = max(1, int(os.environ.get("EMBED_BATCH_SIZE", "32")))
     embed_expected_dim = max(1, int(os.environ.get("EMBED_EXPECTED_DIM", "1024")))
 
+    standards_exact_scan_max_rows = max(
+        1, int(os.environ.get("STANDARDS_EXACT_SCAN_MAX_ROWS", "5000"))
+    )
+    standards_query_max_chars = max(
+        1, int(os.environ.get("STANDARDS_QUERY_MAX_CHARS", "300"))
+    )
+    standards_lexeme_limit = max(
+        1, int(os.environ.get("STANDARDS_LEXEME_LIMIT", "64"))
+    )
+    search_statement_timeout_ms = max(
+        0, int(os.environ.get("SEARCH_STATEMENT_TIMEOUT_MS", "5000"))
+    )
+
     return Settings(
         repo_root=REPO_ROOT,
         app_env=app_env,
@@ -207,4 +225,8 @@ def get_settings() -> Settings:
         embed_timeout_sec=embed_timeout_sec,
         embed_batch_size=embed_batch_size,
         embed_expected_dim=embed_expected_dim,
+        standards_exact_scan_max_rows=standards_exact_scan_max_rows,
+        standards_query_max_chars=standards_query_max_chars,
+        standards_lexeme_limit=standards_lexeme_limit,
+        search_statement_timeout_ms=search_statement_timeout_ms,
     )

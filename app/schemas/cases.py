@@ -84,8 +84,10 @@ class QuestionOut(BaseModel):
 class EvidenceItemOut(BaseModel):
     """Unified evidence item attached to a Q&A turn or case snapshot."""
 
-    evidence_id: str
-    kind: Literal["excel_cell", "clause", "case_fact", "neighbor_chunk"]
+    evidence_id: str | None = None
+    kind: Literal[
+        "excel_cell", "clause", "case_fact", "neighbor_chunk", "standard_reference"
+    ]
     title: str
     citation_label: str
     summary: str
@@ -126,6 +128,19 @@ class EvidenceItemOut(BaseModel):
     suggestion: str | None = None
     editions: list[str] = Field(default_factory=list)
     edition_details: list[dict[str, Any]] = Field(default_factory=list)
+    # Optional fields for standard_reference (M2.4 optional QA references)
+    edition_status: str | None = None
+    view: str | None = None
+    table_no: str | None = None
+    parent_clause_no: str | None = None
+    citable: bool | None = None
+    reference_only: bool = False
+    score: float | None = None
+    locator: Any | None = None
+    collapsed_count: int = 0
+    folded_pages: list[list[int]] = Field(default_factory=list)
+    folded_page_from: int | None = None
+    folded_page_to: int | None = None
 
 
 class CaseFactOut(BaseModel):

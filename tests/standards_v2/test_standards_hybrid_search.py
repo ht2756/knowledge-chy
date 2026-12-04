@@ -227,9 +227,21 @@ def test_s3_reference_helper_marks_unverified(monkeypatch):
     monkeypatch.setattr(s3, "has_ready_standards_index", lambda _conn: True)
     monkeypatch.setattr(s3, "search_standards_hybrid", lambda *_a, **_k: {"items": [fake_item]})
 
-    items = s3._build_standard_reference_evidence(
-        None, org_code="test", query="雪荷载标准值怎么取值", track=None, edition_ids=None,
+    class _Savepoint:
+        def rollback(self):
+            pass
+
+        def commit(self):
+            pass
+
+    class _Conn:
+        def begin_nested(self):
+            return _Savepoint()
+
+    items, timed_out = s3._build_standard_reference_evidence(
+        _Conn(), org_code="test", query="雪荷载标准值怎么取值", track=None, edition_ids=None,
     )
+    assert timed_out is False
     assert len(items) == 1
     assert items[0]["kind"] == "standard_reference"
     assert items[0]["citable"] is False
@@ -238,7 +250,7 @@ def test_s3_reference_helper_marks_unverified(monkeypatch):
     assert items[0]["locator"]
     assert s3._build_standard_reference_evidence(
         None, org_code="test", query="你好", track=None, edition_ids=None,
-    ) == []
+    ) == ([], False)
 
 
 def test_s3_turn_output_surfaces_reference_section():

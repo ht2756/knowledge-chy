@@ -23,6 +23,19 @@ from .db import get_engine
 from .excel import PayloadAccessor
 from .release import carry_snapshot, verify_manifest
 
+# Parent publish for lineage is the newest published governance publish that
+# actually has timeline rows. A standards-index publish has no snapshot and
+# must not become the parent (P1-6).
+LATEST_TIMELINE_PUBLISH_SQL = """
+    SELECT max(gp.publish_id)
+    FROM governance_publish gp
+    WHERE gp.status = 'published'
+      AND EXISTS (
+          SELECT 1 FROM published_timeline_snapshot pts
+          WHERE pts.publish_id = gp.publish_id
+      )
+"""
+
 
 @dataclass
 class TrackMappingStats:
@@ -244,7 +257,7 @@ def govern_batch(
         if not trial_mode:
             conn.execute(text("LOCK TABLE governance_publish IN SHARE ROW EXCLUSIVE MODE"))
             conn.execute(text("LOCK TABLE inspections IN SHARE MODE"))
-            parent = conn.execute(text("SELECT max(publish_id) FROM governance_publish WHERE status='published'" )).scalar_one()
+            parent = conn.execute(text(LATEST_TIMELINE_PUBLISH_SQL)).scalar_one()
         batch = conn.execute(
             text("SELECT batch_id, status, source_namespace, source_sha256 FROM import_batch WHERE batch_id = :bid FOR UPDATE"),
             {"bid": batch_id},

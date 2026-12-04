@@ -754,7 +754,12 @@
                     </div>
 
                     <div class="evidence-card-actions">
-                      <template v-if="ev.available === false">
+                      <template v-if="ev.kind === 'standard_reference'">
+                        <span class="evidence-chip evidence-chip--unavailable">
+                          待核验参考 · 不可作正式引用
+                        </span>
+                      </template>
+                      <template v-else-if="ev.available === false">
                         <span class="evidence-chip evidence-chip--unavailable">
                           原件不可查看 / 未核验
                         </span>
@@ -1285,6 +1290,7 @@ function evidenceKindTagType(kind) {
   if (kind === 'clause') return 'success'
   if (kind === 'case_fact') return 'primary'
   if (kind === 'neighbor_chunk') return 'warning'
+  if (kind === 'standard_reference') return 'warning'
   return 'info'
 }
 
@@ -1292,6 +1298,7 @@ function evidenceKindLabel(kind) {
   if (kind === 'clause') return '标准条文'
   if (kind === 'case_fact') return '本次事实'
   if (kind === 'neighbor_chunk') return '邻楼参考'
+  if (kind === 'standard_reference') return '待核验参考'
   return 'Excel 原格'
 }
 
@@ -1299,6 +1306,7 @@ function evidenceActionLabel(kind) {
   if (kind === 'clause') return '查看条文详情'
   if (kind === 'case_fact') return '查看事实快照'
   if (kind === 'neighbor_chunk') return '查看邻楼摘要'
+  if (kind === 'standard_reference') return '查看参考条文'
   return '查看单元格摘录'
 }
 

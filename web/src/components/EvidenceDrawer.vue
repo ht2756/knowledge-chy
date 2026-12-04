@@ -235,6 +235,52 @@
           </div>
         </template>
 
+        <!-- Unverified standard reference (optional M2.4 hybrid search) -->
+        <template v-else-if="evidence.kind === 'standard_reference'">
+          <el-alert
+            type="warning"
+            show-icon
+            :closable="false"
+            title="待核验参考（不可作正式引用）"
+            description="以下条目来自标准向量检索，citable=false，仅作检索参考，不构成鉴定依据；正式依据须以已核验条文为准。"
+            style="margin-bottom: 14px"
+          />
+          <div class="meta-box">
+            <el-descriptions :column="2" border size="small">
+              <el-descriptions-item label="标准版次" :span="2">
+                {{ evidence.edition_code || evidence.edition_id || '-' }}
+              </el-descriptions-item>
+              <el-descriptions-item label="视图">
+                {{ evidence.view === 'table' ? '附表' : '条文' }}
+              </el-descriptions-item>
+              <el-descriptions-item label="条号 / 表号">
+                {{ evidence.clause_no || evidence.table_no || '-' }}
+              </el-descriptions-item>
+              <el-descriptions-item v-if="evidence.parent_clause_no" label="关联条文">
+                {{ evidence.parent_clause_no }}
+              </el-descriptions-item>
+              <el-descriptions-item label="版次状态">
+                <el-tag size="small" :type="evidence.edition_status === '废止' ? 'danger' : 'info'">
+                  {{ evidence.edition_status || 'unknown' }}
+                </el-tag>
+              </el-descriptions-item>
+              <el-descriptions-item label="检索得分">
+                {{ evidence.score != null ? Number(evidence.score).toFixed(4) : '-' }}
+              </el-descriptions-item>
+              <el-descriptions-item label="PDF 物理页码">
+                <span v-if="evidence.page_from">
+                  第 {{ evidence.page_from }}<span v-if="evidence.page_to && evidence.page_to !== evidence.page_from">-{{ evidence.page_to }}</span> 页
+                </span>
+                <span v-else>未核定</span>
+              </el-descriptions-item>
+            </el-descriptions>
+          </div>
+          <div class="excerpt-box">
+            <div class="excerpt-label">检索片段摘要</div>
+            <div class="excerpt-content">{{ evidence.summary || '暂无摘要' }}</div>
+          </div>
+        </template>
+
         <!-- Fallback generic -->
         <template v-else>
           <pre class="raw-json">{{ JSON.stringify(evidence, null, 2) }}</pre>
@@ -277,11 +323,16 @@ const drawerTitle = computed(() => {
   if (evidence.value.kind === 'neighbor_chunk') {
     return `邻楼参考 · ${evidence.value.neighbor_alias || '脱敏案例'}`
   }
+  if (evidence.value.kind === 'standard_reference') {
+    return `待核验参考 · ${evidence.value.edition_code || ''} ${evidence.value.clause_no || ''}`.trim()
+  }
   return '证据原件摘录'
 })
 
 const isUnavailable = computed(() => {
   if (!evidence.value) return false
+  // Optional search references have no original to view; they are not "unavailable".
+  if (evidence.value.kind === 'standard_reference') return false
   if (evidence.value.available === false || evidence.value.unavailable === true) return true
   if (evidence.value.kind === 'clause' && evidence.value.transcription_verified === false) return true
   return false
