@@ -36,3 +36,8 @@ web2/dist/
 # OS / scratch
 .DS_Store
 webfree_unlock.png
+
+# Local embedding service (M2.2): venv, runtime state, optional model copies
+.venv_embed/
+.run/
+.models/
