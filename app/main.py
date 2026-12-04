@@ -9,6 +9,8 @@ from fastapi.responses import JSONResponse
 from app.api.router import api_router
 from app.config import get_settings
 from app.repo.evidence_repo import PublishVersionUnavailableError
+from app.services.standards_search_service import StandardsIndexUnavailable
+from core.retrieval.embedding_client import EmbeddingServiceUnavailable
 
 
 def create_app() -> FastAPI:
@@ -37,6 +39,26 @@ def create_app() -> FastAPI:
         return JSONResponse(
             status_code=409,
             content={"detail": str(exc)},
+        )
+
+    @application.exception_handler(EmbeddingServiceUnavailable)
+    async def embedding_service_unavailable_handler(
+        _request: Request,
+        _exc: EmbeddingServiceUnavailable,
+    ) -> JSONResponse:
+        return JSONResponse(
+            status_code=503,
+            content={"detail": "标准向量检索服务不可用，请稍后重试"},
+        )
+
+    @application.exception_handler(StandardsIndexUnavailable)
+    async def standards_index_unavailable_handler(
+        _request: Request,
+        exc: StandardsIndexUnavailable,
+    ) -> JSONResponse:
+        return JSONResponse(
+            status_code=503,
+            content={"detail": f"标准向量索引不可用：{exc}"},
         )
 
     application.include_router(api_router)

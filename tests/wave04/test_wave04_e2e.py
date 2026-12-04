@@ -591,7 +591,7 @@ def e2e_stack():
 
         with eng.begin() as conn:
             rev = conn.scalar(text("SELECT version_num FROM alembic_version"))
-            assert rev == "0010_standards_full_pipeline"
+            assert rev == "0011_standards_retrieval_v2"
             os.environ["APP_ENV"] = "test"
             seed = _seed_e2e_environment(conn)
             from tests.wave04.review_fixture import install_synthetic_clause_reviews

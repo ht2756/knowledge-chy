@@ -2,10 +2,14 @@
 
 from __future__ import annotations
 
-from typing import Any
+import json
+import math
+import re
+from typing import Any, Iterable, Sequence
 
 from sqlalchemy import Connection, text
 
+from app.config import get_settings
 from app.repo.evidence_repo import (
     _CLAUSE_REVIEW_SQL,
     _PAGES_READABLE_SQL,
@@ -13,6 +17,7 @@ from app.repo.evidence_repo import (
     evaluate_clause_row,
 )
 from core.report import resolve_abolished_edition_notices
+from core.retrieval.embedding_client import EmbeddingClient, EmbeddingServiceUnavailable
 
 
 def search_standards_clauses(
@@ -193,6 +198,12 @@ def attach_search_evidence_tokens(
 ) -> dict[str, Any]:
     """Issue org-scoped clause evidence tokens for returned search items (preserving G3-04 redaction)."""
     for item in search_result.get("items") or []:
+        if item.get("view") == "table" or not item.get("clause_no"):
+            # Table fragments are reference-only; clause evidence tokens require
+            # a real clause number and must not be fabricated for a table.
+            item["evidence_id"] = None
+            item["pdf_url"] = None
+            continue
         ev_id = ensure_clause_evidence_token(
             conn,
             org_code=org_code,
@@ -208,3 +219,608 @@ def attach_search_evidence_tokens(
         else:
             item["pdf_url"] = None
     return search_result
+
+
+# --------------------------------------------------------------------------- #
+# M2.4 hybrid retrieval (vector + lexical RRF, citable gate, table folding)
+# --------------------------------------------------------------------------- #
+
+RRF_K = 60
+VECTOR_RRF_WEIGHT = 1.0
+LEXICAL_RRF_WEIGHT = 0.8
+DEFAULT_RECALL_LIMIT = 50
+_STATUS_WEIGHTS = {"现行": 1.0, "unknown": 0.85, "废止": 0.50}
+
+_COMMON_SELECT = """
+    c.chunk_id,
+    c.view,
+    c.edition_id,
+    c.clause_id,
+    c.clause_no,
+    c.parent_id,
+    c.text_part,
+    c.citable,
+    c.content,
+    c.locator,
+    CAST(NULLIF(c.locator->>'page_from', '') AS integer) AS page_from,
+    CAST(NULLIF(c.locator->>'page_to', '') AS integer) AS page_to,
+    c.locator->>'table_id' AS table_id,
+    c.locator->>'table_no' AS table_no,
+    c.locator->>'parent_clause_no' AS parent_clause_no,
+    c.locator->>'title' AS title,
+    se.version AS edition_version,
+    se.status AS edition_status,
+    s.code AS standard_code,
+    s.name AS standard_name
+"""
+
+_COMMON_WHERE = """
+    c.index_version = :index_version
+    AND c.corpus = 'standard'
+    AND c.active
+    AND (CAST(:view AS text) IS NULL OR c.view = CAST(:view AS text))
+    AND (NOT :citable_only OR c.citable = true)
+    AND (
+        CAST(:track AS text) IS NULL
+        OR EXISTS (
+            SELECT 1 FROM track_standard_rule tsr
+            WHERE tsr.edition_id = c.edition_id AND tsr.track = CAST(:track AS text)
+        )
+    )
+    AND (NOT :filter_editions OR c.edition_id = ANY(CAST(:edition_ids AS text[])))
+"""
+
+
+class StandardsIndexUnavailable(RuntimeError):
+    """No ready, published standards vector index can serve the query."""
+
+
+def _halfvec_type(conn: Connection) -> str:
+    value = conn.scalar(
+        text(
+            """SELECT format('%I.halfvec(%s)', n.nspname, :dim)
+               FROM pg_catalog.pg_extension e
+               JOIN pg_catalog.pg_namespace n ON n.oid = e.extnamespace
+               WHERE e.extname = 'vector'"""
+        ),
+        {"dim": int(get_settings().embed_expected_dim)},
+    )
+    if not isinstance(value, str) or not value:
+        raise StandardsIndexUnavailable("pgvector extension is missing")
+    return value
+
+
+def _jieba_config(conn: Connection) -> str:
+    """Return a schema-qualified jieba text-search config.
+
+    The pg_jieba extension namespace need not be visible on the application's
+    search_path (the kb_chunk generated column is likewise built with a
+    qualified config), so never rely on a bare ``jiebacfg`` lookup.
+    """
+    value = conn.scalar(
+        text(
+            """SELECT format('%I.jiebacfg', n.nspname)
+               FROM pg_catalog.pg_extension e
+               JOIN pg_catalog.pg_namespace n ON n.oid = e.extnamespace
+               WHERE e.extname = 'pg_jieba'"""
+        )
+    )
+    if not isinstance(value, str) or not value:
+        raise StandardsIndexUnavailable("pg_jieba extension is missing")
+    return value
+
+
+def resolve_standards_index(
+    conn: Connection,
+    *,
+    index_version: str | None = None,
+    model: str | None = None,
+) -> tuple[str, str]:
+    """Resolve the latest ready/published index containing standard chunks.
+
+    Explicit overrides are validated; when absent, the newest ready index is
+    selected by publication time. No hardcoded ``wave02-standards-v1`` or
+    model pin lives in the service.
+    """
+    where = [
+        "i.status = 'ready'",
+        "p.status = 'published'",
+        "EXISTS (SELECT 1 FROM kb_chunk c "
+        "WHERE c.index_version = i.index_version AND c.corpus = 'standard')",
+    ]
+    params: dict[str, Any] = {}
+    if index_version:
+        where.append("i.index_version = :index_version")
+        params["index_version"] = index_version.strip()
+    if model:
+        where.append("i.model = :model")
+        params["model"] = model.strip()
+    row = conn.execute(
+        text(
+            f"""SELECT i.index_version, i.model
+                FROM wave03_index i
+                JOIN governance_publish p USING (publish_id)
+                WHERE {' AND '.join(where)}
+                ORDER BY p.published_at DESC, i.index_version DESC
+                LIMIT 1"""
+        ),
+        params,
+    ).mappings().one_or_none()
+    if row is None:
+        detail = "ready standards index not found"
+        if index_version:
+            detail = f"ready standards index {index_version!r} not found"
+        raise StandardsIndexUnavailable(detail)
+    return str(row["index_version"]), str(row["model"])
+
+
+def has_ready_standards_index(conn: Connection) -> bool:
+    """Cheap capability check used before attaching optional QA references."""
+    return bool(
+        conn.scalar(
+            text(
+                """SELECT 1
+                   FROM wave03_index i
+                   JOIN governance_publish p USING (publish_id)
+                   WHERE i.status = 'ready'
+                     AND p.status = 'published'
+                     AND EXISTS (
+                         SELECT 1 FROM kb_chunk c
+                         WHERE c.index_version = i.index_version
+                           AND c.corpus = 'standard'
+                     )
+                   LIMIT 1"""
+            )
+        )
+    )
+
+
+def _status_weight(status: Any) -> float:
+    return _STATUS_WEIGHTS.get(str(status or "unknown").strip(), 0.85)
+
+
+def _parse_clause_query(q: str) -> tuple[str | None, str | None]:
+    """Extract one clause number and the remaining standard token from a query."""
+    tokens = [token for token in q.split() if token]
+    clause_tokens = [token for token in tokens if re.fullmatch(r"\d+(?:\.\d+)+", token)]
+    if len(clause_tokens) != 1:
+        return None, None
+    clause = clause_tokens[0]
+    standard = " ".join(token for token in tokens if token != clause).strip()
+    return clause, (f"%{standard}%" if standard else None)
+
+
+def _vector_candidates(
+    conn: Connection,
+    *,
+    q_vec: str,
+    halfvec: str,
+    index_version: str,
+    model: str,
+    view: str | None,
+    citable_only: bool,
+    track: str | None,
+    edition_ids: Sequence[str],
+    limit: int,
+) -> list[dict[str, Any]]:
+    rows = conn.execute(
+        text(
+            f"""SELECT {_COMMON_SELECT}, b.emb <=> CAST(:q_vec AS {halfvec}) AS distance
+                FROM kb_embedding b
+                JOIN kb_chunk c ON c.chunk_id = b.chunk_id
+                JOIN standard_edition se ON se.edition_id = c.edition_id
+                JOIN standards s ON s.standard_id = se.standard_id
+                WHERE {_COMMON_WHERE}
+                  AND b.model = :model
+                ORDER BY b.emb <=> CAST(:q_vec AS {halfvec})
+                LIMIT :vec_limit"""
+        ),
+        {
+            "q_vec": q_vec,
+            "index_version": index_version,
+            "model": model,
+            "view": view,
+            "citable_only": bool(citable_only),
+            "track": track,
+            "filter_editions": bool(edition_ids),
+            "edition_ids": list(edition_ids),
+            "vec_limit": int(limit),
+        },
+    ).mappings().all()
+    return [dict(row) for row in rows]
+
+
+def _lexical_candidates(
+    conn: Connection,
+    *,
+    q_text: str,
+    jieba_cfg: str,
+    index_version: str,
+    view: str | None,
+    citable_only: bool,
+    track: str | None,
+    edition_ids: Sequence[str],
+    limit: int,
+) -> list[dict[str, Any]]:
+    clause_token, standard_like = _parse_clause_query(q_text)
+    rows = conn.execute(
+        text(
+            f"""WITH lexical_query AS (
+                    SELECT to_tsquery(
+                        CAST(:jieba_cfg AS regconfig),
+                        (
+                            SELECT string_agg(quote_literal(lexeme), ' | ')
+                            FROM unnest(
+                                tsvector_to_array(to_tsvector(CAST(:jieba_cfg AS regconfig), :q_text))
+                            ) AS lexeme
+                            WHERE lexeme <> ''
+                        )
+                    ) AS query
+                ),
+                fts_hits AS (
+                    SELECT c.chunk_id
+                    FROM kb_chunk c
+                    CROSS JOIN lexical_query lq
+                    WHERE c.index_version = :index_version
+                      AND c.corpus = 'standard'
+                      AND c.active
+                      AND c.tsv @@ lq.query
+                    LIMIT :lex_limit
+                )
+                SELECT {_COMMON_SELECT},
+                    COALESCE((
+                        c.edition_id = :q_exact
+                        OR c.clause_no = :q_exact
+                        OR c.locator->>'table_no' = :q_exact
+                        OR (
+                            :filter_exact_clause
+                            AND c.clause_no = CAST(:clause_token AS text)
+                            AND (CAST(:standard_like AS text) IS NULL
+                                 OR c.content ILIKE CAST(:standard_like AS text))
+                        )
+                    ), false) AS exact_match
+                FROM kb_chunk c
+                JOIN standard_edition se ON se.edition_id = c.edition_id
+                JOIN standards s ON s.standard_id = se.standard_id
+                WHERE {_COMMON_WHERE}
+                  AND (
+                      c.edition_id = :q_exact
+                      OR c.clause_no = :q_exact
+                      OR c.locator->>'table_no' = :q_exact
+                      OR c.content ILIKE :q_like
+                      OR c.chunk_id IN (SELECT chunk_id FROM fts_hits)
+                      OR (
+                          :filter_exact_clause
+                          AND c.clause_no = CAST(:clause_token AS text)
+                          AND (CAST(:standard_like AS text) IS NULL
+                               OR c.content ILIKE CAST(:standard_like AS text))
+                      )
+                  )
+                ORDER BY
+                    (c.edition_id = :q_exact OR c.clause_no = :q_exact
+                     OR c.locator->>'table_no' = :q_exact) DESC NULLS LAST,
+                    (:filter_exact_clause AND c.clause_no = CAST(:clause_token AS text)
+                     AND (CAST(:standard_like AS text) IS NULL
+                          OR c.content ILIKE CAST(:standard_like AS text))) DESC NULLS LAST,
+                    ts_rank_cd(c.tsv, (SELECT query FROM lexical_query)) DESC,
+                    c.edition_id ASC, c.clause_no ASC NULLS LAST, c.fragment_no ASC
+                LIMIT :lex_limit"""
+        ),
+        {
+            "q_exact": q_text,
+            "q_like": f"%{q_text}%",
+            "q_text": q_text,
+            "jieba_cfg": jieba_cfg,
+            "clause_token": clause_token or "",
+            "standard_like": standard_like,
+            "filter_exact_clause": bool(clause_token),
+            "index_version": index_version,
+            "view": view,
+            "citable_only": bool(citable_only),
+            "track": track,
+            "filter_editions": bool(edition_ids),
+            "edition_ids": list(edition_ids),
+            "lex_limit": int(limit),
+        },
+    ).mappings().all()
+    return [dict(row) for row in rows]
+
+
+def _distance_key(row: dict[str, Any]) -> float:
+    value = row.get("distance")
+    try:
+        return float(value) if value is not None else float("inf")
+    except (TypeError, ValueError):
+        return float("inf")
+
+
+def _fuse_candidates(
+    vector_rows: Sequence[dict[str, Any]],
+    lexical_rows: Sequence[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Reciprocal Rank Fusion with the three-tier edition status soft weight."""
+    merged: dict[int, dict[str, Any]] = {}
+    for rank, row in enumerate(vector_rows, start=1):
+        key = int(row["chunk_id"])
+        candidate = merged.setdefault(
+            key,
+            {"row": row, "rrf": 0.0, "matched": set(),
+             "vector_rank": None, "lexical_rank": None},
+        )
+        candidate["rrf"] += VECTOR_RRF_WEIGHT / (RRF_K + rank)
+        candidate["matched"].add("vector")
+        candidate["vector_rank"] = rank
+    for rank, row in enumerate(lexical_rows, start=1):
+        key = int(row["chunk_id"])
+        candidate = merged.setdefault(
+            key,
+            {"row": row, "rrf": 0.0, "matched": set(),
+             "vector_rank": None, "lexical_rank": None},
+        )
+        candidate["rrf"] += LEXICAL_RRF_WEIGHT / (RRF_K + rank)
+        candidate["matched"].add("lexical")
+        candidate["lexical_rank"] = rank
+        candidate["exact_match"] = bool(candidate.get("exact_match") or row.get("exact_match"))
+    for candidate in merged.values():
+        candidate["status_weight"] = _status_weight(candidate["row"].get("edition_status"))
+        # An exact standard/clause/table hit must not be buried by a
+        # semantically similar vector neighbour; the status weight still
+        # orders current > unknown > abolished among exact matches.
+        base = candidate["rrf"] + (1.0 if candidate.get("exact_match") else 0.0)
+        candidate["score"] = base * candidate["status_weight"]
+    return sorted(
+        merged.values(),
+        key=lambda candidate: (
+            -candidate["score"],
+            -candidate["status_weight"],
+            _distance_key(candidate["row"]),
+            str(candidate["row"].get("edition_id") or ""),
+            str(candidate["row"].get("view") or ""),
+            str(candidate["row"].get("clause_no") or ""),
+            int(candidate["row"]["chunk_id"]),
+        ),
+    )
+
+
+def _fold_candidates(
+    candidates: Sequence[dict[str, Any]],
+    *,
+    group_limit: int,
+) -> list[dict[str, Any]]:
+    """Keep at most ``group_limit`` fragments per table/clause and record folds."""
+    kept: list[dict[str, Any]] = []
+    first_by_group: dict[tuple[str, str], dict[str, Any]] = {}
+    counts: dict[tuple[str, str], int] = {}
+    for candidate in candidates:
+        row = candidate["row"]
+        view = str(row.get("view") or "clause")
+        group_value = row.get("table_id") if view == "table" else row.get("clause_id")
+        group_key = (view, str(group_value) if group_value else f"chunk:{row['chunk_id']}")
+        count = counts.get(group_key, 0)
+        if count < group_limit:
+            counts[group_key] = count + 1
+            item = dict(candidate)
+            item["collapsed_count"] = 0
+            item["folded_pages"] = []
+            kept.append(item)
+            first_by_group.setdefault(group_key, item)
+            continue
+        retained = first_by_group[group_key]
+        retained["collapsed_count"] += 1
+        page_from = row.get("page_from")
+        page_to = row.get("page_to")
+        if page_from is not None and page_to is not None:
+            pages = [int(page_from), int(page_to)]
+            if pages not in retained["folded_pages"]:
+                retained["folded_pages"].append(pages)
+    for item in kept:
+        pages = item["folded_pages"]
+        item["folded_page_from"] = min(page[0] for page in pages) if pages else None
+        item["folded_page_to"] = max(page[1] for page in pages) if pages else None
+    return kept
+
+
+def _row_to_item(
+    candidate: dict[str, Any],
+    *,
+    notices_by_ed: dict[str, dict[str, str]],
+) -> dict[str, Any]:
+    row = candidate["row"]
+    view = str(row.get("view") or "clause")
+    edition_id = str(row.get("edition_id") or "")
+    edition_status = str(row.get("edition_status") or "unknown")
+    citable = bool(row.get("citable"))
+    clause_no = str(row.get("clause_no") or "")
+    table_no = row.get("table_no")
+    parent_clause_no = row.get("parent_clause_no")
+    title = row.get("title")
+    if view == "table":
+        heading = f"表 {table_no or ''}".strip()
+        if title:
+            heading += f" {title}"
+        if parent_clause_no:
+            heading += f"（关联条文 {parent_clause_no}）"
+        schema_clause_no = str(parent_clause_no or clause_no or "")
+    else:
+        heading = f"第 {clause_no} 条" if clause_no else "条文"
+        if row.get("text_part") and row["text_part"] != "正文":
+            heading += f"（{row['text_part']}）"
+        schema_clause_no = clause_no
+    locator = row.get("locator") or {}
+    if isinstance(locator, str):
+        try:
+            locator = json.loads(locator)
+        except ValueError:
+            locator = {}
+    notice = notices_by_ed.get(edition_id) if edition_status == "废止" else None
+    return {
+        "evidence_id": None,
+        "edition_id": edition_id,
+        "standard_code": str(row.get("standard_code") or ""),
+        "standard_name": str(row.get("standard_name") or ""),
+        "version": str(row.get("edition_version") or ""),
+        "edition_status": edition_status,
+        "abolished_notice": (
+            notice["warning"] if notice
+            else ("已废止，仅作历史说明" if edition_status == "废止" else None)
+        ),
+        "current_edition_id": (
+            notice.get("current_edition_id") if notice
+            else ("待核" if edition_status == "废止" else None)
+        ),
+        "tracks": [],
+        "clause_no": schema_clause_no,
+        "text_part": str(row.get("text_part") or ""),
+        "heading": heading,
+        "text": row.get("content"),
+        "citable": citable,
+        "transcription_verified": citable,
+        "pdf_available": False,
+        "page_from": int(row["page_from"]) if row.get("page_from") is not None else None,
+        "page_to": int(row["page_to"]) if row.get("page_to") is not None else None,
+        "pdf_url": None,
+        "reason": None if citable else "待核验参考（citable=false，不可作正式引用）",
+        "view": view,
+        "table_id": row.get("table_id"),
+        "table_no": table_no,
+        "parent_clause_no": parent_clause_no,
+        "title": title,
+        "locator": locator,
+        "score": round(float(candidate["score"]), 6),
+        "matched_by": sorted(candidate["matched"]),
+        "collapsed_count": int(candidate.get("collapsed_count", 0)),
+        "folded_pages": list(candidate.get("folded_pages") or []),
+        "folded_page_from": candidate.get("folded_page_from"),
+        "folded_page_to": candidate.get("folded_page_to"),
+        "reference_only": not citable,
+    }
+
+
+def search_standards_hybrid(
+    conn: Connection,
+    *,
+    org_code: str,
+    q: str,
+    track: str | None = None,
+    edition_id: str | None = None,
+    edition_ids: Sequence[str] | None = None,
+    view: str | None = None,
+    citable_only: bool = False,
+    top_k: int = 10,
+    recall_limit: int = DEFAULT_RECALL_LIMIT,
+    group_limit: int = 1,
+    index_version: str | None = None,
+    model: str | None = None,
+    client: EmbeddingClient | None = None,
+) -> dict[str, Any]:
+    """Hybrid vector + lexical search with RRF, status weighting and folding.
+
+    ``EmbeddingServiceUnavailable`` is never swallowed: callers must surface a
+    503 rather than degrading to keyword-only search.
+    """
+    del org_code  # Standards catalog is shared; evidence tokens are issued by the API route
+    q_clean = (q or "").strip()
+    if not q_clean:
+        raise ValueError("hybrid standards search requires a non-empty query")
+    if view not in (None, "clause", "table"):
+        raise ValueError("view must be 'clause', 'table', or None")
+    top_k = max(1, min(int(top_k), 100))
+    recall_limit = max(1, min(int(recall_limit), 200))
+    group_limit = max(1, min(int(group_limit), 2))
+    track_clean = track.strip() if track and track.strip() and track.strip().lower() != "all" else None
+    editions = list(dict.fromkeys(
+        value.strip()
+        for value in [edition_id, *(edition_ids or [])]
+        if value and str(value).strip()
+    ))
+    resolved_version, resolved_model = resolve_standards_index(
+        conn, index_version=index_version, model=model
+    )
+    if not conn.in_transaction():
+        raise ValueError("hybrid standards search requires an open transaction for SET LOCAL")
+    conn.execute(text("SET LOCAL hnsw.ef_search = 100"))
+    conn.execute(text("SET LOCAL enable_seqscan = off"))
+
+    settings = get_settings()
+    owns_client = client is None
+    client = client or EmbeddingClient(
+        settings.tei_base_url,
+        timeout=settings.embed_timeout_sec,
+        expected_dim=settings.embed_expected_dim,
+        batch_size=settings.embed_batch_size,
+    )
+    try:
+        q_vec = client.embed_query(q_clean)
+    finally:
+        if owns_client:
+            try:
+                client.close()
+            except Exception:
+                pass
+    if len(q_vec) != int(settings.embed_expected_dim):
+        raise EmbeddingServiceUnavailable(
+            f"query embedding dimension {len(q_vec)} != {settings.embed_expected_dim}"
+        )
+    if any(not math.isfinite(float(value)) for value in q_vec):
+        raise EmbeddingServiceUnavailable("query embedding contains a non-finite value")
+    halfvec = _halfvec_type(conn)
+    jieba_cfg = _jieba_config(conn)
+    q_vec_json = json.dumps([float(value) for value in q_vec], allow_nan=False)
+
+    vector_rows = _vector_candidates(
+        conn,
+        q_vec=q_vec_json,
+        halfvec=halfvec,
+        index_version=resolved_version,
+        model=resolved_model,
+        view=view,
+        citable_only=citable_only,
+        track=track_clean,
+        edition_ids=editions,
+        limit=recall_limit,
+    )
+    # Restore planner defaults before the lexical path and any caller work that
+    # follows in the same transaction.
+    conn.execute(text("SET LOCAL enable_seqscan = on"))
+    conn.execute(text("SET LOCAL hnsw.ef_search = 40"))
+    lexical_rows = _lexical_candidates(
+        conn,
+        q_text=q_clean,
+        jieba_cfg=jieba_cfg,
+        index_version=resolved_version,
+        view=view,
+        citable_only=citable_only,
+        track=track_clean,
+        edition_ids=editions,
+        limit=recall_limit,
+    )
+    fused = _fuse_candidates(vector_rows, lexical_rows)
+    folded = _fold_candidates(fused, group_limit=group_limit)[:top_k]
+
+    abolished_editions = sorted({
+        str(candidate["row"].get("edition_id") or "")
+        for candidate in folded
+        if str(candidate["row"].get("edition_status") or "") == "废止"
+    })
+    notices = resolve_abolished_edition_notices(abolished_editions)
+    notices_by_ed = {notice["edition_id"]: notice for notice in notices}
+    for edition in abolished_editions:
+        if edition and edition not in notices_by_ed:
+            notice = {
+                "edition_id": edition,
+                "status": "废止",
+                "warning": "已废止，仅作历史说明",
+                "current_edition_id": "待核",
+            }
+            notices.append(notice)
+            notices_by_ed[edition] = notice
+
+    items = [_row_to_item(candidate, notices_by_ed=notices_by_ed) for candidate in folded]
+    return {
+        "items": items,
+        "total": len(items),
+        "abolished_notices": notices,
+        "search_mode": "hybrid",
+        "index_version": resolved_version,
+        "model": resolved_model,
+    }

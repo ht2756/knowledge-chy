@@ -115,7 +115,7 @@ def isolated_pg() -> Iterator[tuple[Engine, str]]:
             run_alembic(url, "upgrade", "head")
             with eng.connect() as conn:
                 rev = conn.scalar(text("SELECT version_num FROM alembic_version"))
-                assert rev == "0010_standards_full_pipeline"
+                assert rev == "0011_standards_retrieval_v2"
             yield eng, url
         finally:
             eng.dispose()

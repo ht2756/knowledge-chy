@@ -14,6 +14,10 @@ from app.repo.building_repo import (
     get_building_timeline,
 )
 from app.repo.case_repo import list_authorized_neighbor_chunks
+from app.services.standards_search_service import (
+    has_ready_standards_index,
+    search_standards_hybrid,
+)
 from app.repo.evidence_repo import (
     ensure_case_fact_evidence_token,
     ensure_clause_evidence_token,
@@ -173,6 +177,79 @@ def _build_clause_evidence_items(
             }
         )
     return ev_items, report_clauses
+
+
+_STANDARD_QUERY_HINTS = (
+    "标准", "规范", "条文", "限值", "要求", "鉴定", "评定", "裂缝",
+    "荷载", "等级", "类别", "检测", "加固", "抗震",
+)
+
+
+def _single_case_track(value: Any) -> str | None:
+    if isinstance(value, str):
+        value = [part.strip() for part in value.strip("{}").split(",") if part.strip()]
+    if isinstance(value, (list, tuple, set)) and len(value) == 1:
+        return str(next(iter(value))).strip() or None
+    return None
+
+
+def _build_standard_reference_evidence(
+    conn: Connection,
+    *,
+    org_code: str,
+    query: str | None,
+    track: str | None,
+    edition_ids: list[str] | None,
+    top_k: int = 5,
+) -> list[dict[str, Any]]:
+    """Optional QA-auxiliary references from the M2.3 hybrid standards index.
+
+    These items are always ``citable=False`` / ``reference_only=True`` and are
+    never added to the formal ``report_clauses`` or exportable claims. A missing
+    ready index simply yields no optional references; once an index is ready,
+    embedding failures propagate as ``EmbeddingServiceUnavailable`` (fail-fast).
+    """
+    query_clean = (query or "").strip()
+    if len(query_clean) < 6 or not any(hint in query_clean for hint in _STANDARD_QUERY_HINTS):
+        return []
+    if not has_ready_standards_index(conn):
+        return []
+    result = search_standards_hybrid(
+        conn,
+        org_code=org_code,
+        q=query_clean,
+        track=track,
+        edition_ids=edition_ids,
+        top_k=top_k,
+        citable_only=False,
+    )
+    items: list[dict[str, Any]] = []
+    for item in result.get("items") or []:
+        items.append(
+            {
+                "evidence_id": None,
+                "kind": "standard_reference",
+                "title": item.get("heading") or item.get("edition_id") or "标准参考",
+                "citation_label": "待核验参考（不可作依据）",
+                "summary": (item.get("text") or "").replace("\n", " ")[:140],
+                "edition_code": item.get("edition_id"),
+                "edition_status": item.get("edition_status"),
+                "view": item.get("view"),
+                "clause_no": item.get("clause_no") or "",
+                "table_no": item.get("table_no"),
+                "parent_clause_no": item.get("parent_clause_no"),
+                "citable": False,
+                "reference_only": True,
+                "page_from": item.get("page_from"),
+                "page_to": item.get("page_to"),
+                "locator": item.get("locator"),
+                "score": item.get("score"),
+                "available": False,
+                "pdf_available": False,
+                "pdf_url": None,
+            }
+        )
+    return items
 
 
 def _extract_history_from_timeline(
@@ -474,6 +551,13 @@ def evaluate_s3_turn(
         )
 
     all_evidence = cell_evs + ev_clauses
+    all_evidence += _build_standard_reference_evidence(
+        conn,
+        org_code=org_code,
+        query=user_text,
+        track=_single_case_track(case_row.get("tracks")),
+        edition_ids=None,
+    )
     warning = EMERGENCY_WARNING_TEXT if emergency_active else None
 
     # Handle old/abolished standard request
@@ -820,12 +904,42 @@ def _build_turn_output(
         },
     }
 
+    reference_evidence = [
+        ev for ev in all_evidence if ev.get("kind") == "standard_reference"
+    ]
+    if reference_evidence:
+        report_sections["reference_clauses"] = {
+            "title": "待核验参考条文/附表",
+            "intro": (
+                "以下条目来自 M2.3 全量标准向量检索，citable=false，"
+                "仅作检索参考，不构成正式引用。"
+            ),
+            "items": [
+                {
+                    "edition_code": ev.get("edition_code"),
+                    "view": ev.get("view"),
+                    "clause_no": ev.get("clause_no"),
+                    "table_no": ev.get("table_no"),
+                    "parent_clause_no": ev.get("parent_clause_no"),
+                    "edition_status": ev.get("edition_status"),
+                    "citable": False,
+                    "page_from": ev.get("page_from"),
+                    "page_to": ev.get("page_to"),
+                    "summary": ev.get("summary"),
+                    "locator": ev.get("locator"),
+                }
+                for ev in reference_evidence
+            ],
+        }
+
     sections_preview = {
         "history_playback": report_sections["history_playback"],
         "self_report": self_report_lines,
         "risk_and_gaps": report_sections["risk_and_gaps"],
         "clause_references": report_sections["clause_references"],
     }
+    if "reference_clauses" in report_sections:
+        sections_preview["reference_clauses"] = report_sections["reference_clauses"]
 
     claims: list[dict[str, Any]] = []
     for item in history_items:
@@ -945,7 +1059,7 @@ def _build_multitrack_clause_evidence(
         )
         if not verified:
             continue
-        limit_rows = verified if target_nos is not None else verified[:6]
+        limit_rows = verified
         for c in limit_rows:
             cno = str(c["clause_no"])
             label = "当年引用" if (ed_id == "京建发〔2010〕272号" and cno in cited_clause_nos) else "核查对照条文（未确认本案适用）"
@@ -1331,6 +1445,18 @@ def evaluate_s6_turn(
     )
 
     all_evidence = cell_evs + fact_evs + neighbor_evs + clause_evs
+    selected_edition_ids = [
+        str(ed["edition_id"]).strip()
+        for ed in (case_row.get("selected_editions") or [])
+        if isinstance(ed, dict) and ed.get("edition_id")
+    ]
+    all_evidence += _build_standard_reference_evidence(
+        conn,
+        org_code=org_code,
+        query=user_text,
+        track=_single_case_track(tracks),
+        edition_ids=selected_edition_ids,
+    )
 
     # Handle pending building clarification pause (never pollute either building's facts!)
     if active_clarification and active_clarification.get("status") == "pending":

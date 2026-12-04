@@ -392,6 +392,20 @@ class StandardClauseSearchItem(BaseModel):
     page_to: int | None = None
     pdf_url: str | None = None
     reason: str | None = None
+    # M2.4 hybrid retrieval metadata
+    view: str | None = None
+    table_id: str | None = None
+    table_no: str | None = None
+    parent_clause_no: str | None = None
+    title: str | None = None
+    locator: dict[str, Any] | None = None
+    score: float | None = None
+    matched_by: list[str] = Field(default_factory=list)
+    collapsed_count: int = 0
+    folded_pages: list[list[int]] = Field(default_factory=list)
+    folded_page_from: int | None = None
+    folded_page_to: int | None = None
+    reference_only: bool = False
 
 
 class StandardSearchResponse(BaseModel):
@@ -400,3 +414,6 @@ class StandardSearchResponse(BaseModel):
     items: list[StandardClauseSearchItem] = Field(default_factory=list)
     total: int = 0
     abolished_notices: list[dict[str, str]] = Field(default_factory=list)
+    search_mode: str = "clause"
+    index_version: str | None = None
+    model: str | None = None
