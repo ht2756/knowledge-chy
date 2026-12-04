@@ -6,6 +6,7 @@
 * **模型**：`BAAI/bge-m3`，`model_sha256=c16c0580…`，halfvec(1024)
 * **范围**：M2.4 混合检索、API 参数/503、s3_qa 动态参考；未改动 M2.3 灌库模块与迁移。
 * **后续修订（同日）**：完成 40 条已入库 `unknown` 版次状态清洗，并修复词法召回内层 `LIMIT` 无排序导致的 Top-5 漂移；见 §9。
+* **2026-12-04 口径修订**：迁移 `0012` 后向量路使用 `ix_kb_embedding_standard_hnsw`（`WHERE corpus='standard'` 分区索引），本文历史 EXPLAIN 中的 `ix_kb_embedding_emb_hnsw` 仅代表 `0011` 时期。Phase -1 起按过滤选择率分流：小过滤集走物化精确扫描，宽过滤集走 HNSW + `iterative_scan`，修复了 `track='repair_fund'` 召回 0 条的问题；见 `docs/2026-12-04-plan2-v2.2-remediation-plan-v3.md`。
 
 ---
 

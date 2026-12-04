@@ -10,7 +10,10 @@
 
 > 当前状态：M2.2 / M2.3 / M2.4 全链路已封板（索引 `wave02-standards-v1`，69 版次 / 25,040 chunks，HNSW 召回 ~1.7ms）。当前主线切回**重定 Excel 判定范围**，以下事项延后处理。
 
-## 1. 清洗 40 个 `unknown` 标准版次状态（建议与 OCR 第二波合并处理）
+## 1. 清洗 40 个 `unknown` 标准版次状态（已基本完成，剩 inventory 回写）
+
+- **状态（2026-12-04）**：已入库 69 个版次的 DB 状态已完成清洗（现行 56 / 废止 13 / unknown 0，commit `04a548b`）；DB 与 `kb_chunk.locator->>'edition_status'` 69/69 一致。
+- **剩余**：`standards_inventory.json` 仍有 10 条状态与 DB 不一致、2 条 ID 写法差异，按 P1-4 回写并以 DB 为权威做 CI 断言。
 
 - **背景**：首批已入库的 69 个版次中，有 40 个（10,736 条，含 `GB 50009-2012`、`DB11/T 1004-2023`、`GB 50165-1992` 等）的 `standard_edition.status` 为 `unknown`，目前检索走 `0.85` 兜底权重。
 - **操作**：

@@ -4,6 +4,7 @@
 * **方案**：`docs/2026-12-03-plan2-v2-standards-vector-retrieval-neon.md`（v2.2）
 * **范围**：仅 M2.3 切片、`import_batch → governance_publish → wave03_index` 建链、全量向量入库与 HNSW 实测；**未修改** M2.4 检索服务。
 * **结论**：M2.3 全量灌库完成，24,019 条原始条文/附表 → 25,040 个 chunk，`kb_chunk` 与 `kb_embedding` 1:1，案例基线未被劫持，HNSW 索引可用。
+* **2026-12-04 口径修订**：`25,040` 指 `corpus='standard'` 的 chunk 数；迁移 `0012` 后全局索引 `ix_kb_embedding_emb_hnsw` 已由两个分区索引（`ix_kb_embedding_standard_hnsw` / `ix_kb_embedding_case_hnsw`）取代，本文历史 EXPLAIN 中的索引名仅代表 `0011` 时期。`embedding_cache` 实测 26,814 行（含 Step 1 冒烟与历史测试内容），不再是“比 25,031 片多 6 行”。
 
 ---
 
@@ -127,7 +128,7 @@ Execution Time: 3.817 ms
 2. **OCR 畸形表头**：`GB 50003-2011::附录::D.0.1-2::131` 的整表被塞进 1,241 字表头单元格；已回退为“紧凑表号表头 + 完整表头转数据行”，每片仍 ≤900 字且内容不丢失。
 3. **超长表 Top-5 同表多片**：同一张超长表会以多个分片占满 Top-5；M2.4 需按 `table_id` / `parent_clause_no` 去重或做多样性重排。
 4. **HNSW 默认计划**：见第 6 节，需在 M2.4 显式禁用顺序扫描/排序。
-5. `embedding_cache` 比 25,031 片多 6 行，来自 Step 1 的 5 条冒烟及历史测试内容，不影响本次索引。
+5. `embedding_cache` 实测 26,814 行，包含 Step 1 的 5 条冒烟及历史测试内容，不影响本次索引。
 
 ## 10. 下一步（M2.4，待确认后执行）
 
