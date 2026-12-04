@@ -66,6 +66,11 @@ class Settings:
     db_pool_recycle: int = 1800
     sse_heartbeat_seconds: float = 15.0
     sse_poll_interval_seconds: float = 1.0
+    # Online embedding service (TEI /embed); see core/retrieval/embedding_client.py
+    tei_base_url: str = "http://127.0.0.1:8081"
+    embed_timeout_sec: float = 30.0
+    embed_batch_size: int = 32
+    embed_expected_dim: int = 1024
 
 
 def _validate_runtime_security(
@@ -163,6 +168,11 @@ def get_settings() -> Settings:
     sse_poll_interval_seconds = max(0.05, float(os.environ.get("SSE_POLL_INTERVAL_SECONDS", "1")))
     s7_template_version = (os.environ.get("S7_TEMPLATE_VERSION") or "s7_multitrack_v1").strip()
 
+    tei_base_url = (os.environ.get("TEI_BASE_URL") or "http://127.0.0.1:8081").strip()
+    embed_timeout_sec = max(0.1, float(os.environ.get("EMBED_TIMEOUT_SEC", "30.0")))
+    embed_batch_size = max(1, int(os.environ.get("EMBED_BATCH_SIZE", "32")))
+    embed_expected_dim = max(1, int(os.environ.get("EMBED_EXPECTED_DIM", "1024")))
+
     return Settings(
         repo_root=REPO_ROOT,
         app_env=app_env,
@@ -193,4 +203,8 @@ def get_settings() -> Settings:
         db_pool_recycle=db_pool_recycle,
         sse_heartbeat_seconds=sse_heartbeat_seconds,
         sse_poll_interval_seconds=sse_poll_interval_seconds,
+        tei_base_url=tei_base_url,
+        embed_timeout_sec=embed_timeout_sec,
+        embed_batch_size=embed_batch_size,
+        embed_expected_dim=embed_expected_dim,
     )

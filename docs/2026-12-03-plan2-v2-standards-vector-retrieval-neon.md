@@ -1,135 +1,131 @@
-# Plan 2 完整开发方案（v2 定稿）：标准库落库、混合向量检索与问答动态选条
+# Plan 2 (v2.2)：标准条文与附表向量检索实施方案（Neon / pgvector）
 
-* **文档日期**：2026-12-03
-* **适用仓库**：`knowledge-chy`（基于提交 `dfbca324`）
-* **范围边界**：本方案聚焦**标准库（条文 + 表格）的混合向量检索、问答动态选条接线，以及明日外部 OCR 回灌合流**；8 万行 Excel 历史案例的向量化（涉及机构权限隔离与脱敏评估）独立拆至 **Plan 3**。
-
----
-
-## 1. 当前基线与核心决策
-
-### 1.1 已有基线（截至 `dfbca324`）
-
-1. **PDF 拆分基线**：
-   * 台账共盘点 **125 个版次**（覆盖 123 条 Excel 业务依据），本地在库 99 份主底本 + 2 份局部修订。
-   * **70 份真文本层主底本**：**69 份已达 L2 并完成入库**（61 份 0 error），合计 **22,364 条条文**（正文 15,064 / 条文说明 5,411 / 附录 1,889）+ **1,655 张结构化表**；唯独被排除的 1 份为 **`GB/T 20621-2006`**（Excel 引用 0 次，且 PDF 原始文字层本身乱码）。
-   * **46 份外发 OCR 队列**（`ocr_pack_full.zip`）：29 份整本扫描 + 2 份局部修订 + 15 份局部脏页（共 4,746 页），预计次日回传 `pages.json`。
-2. **数据库与回链基线（M2.1 已完成）**：
-   * Alembic `0010_standards_full_pipeline.py` 已扩展 `clauses`、放宽 `kb_chunk` 支持 `view IN ('clause', 'table')`，新增 `clause_tables`、`inspection_clause_citations`、`standard_version_diff`、`standard_topic_map`。
-   * `pipeline/standards/ingest_v2.py` 已实现 69 份真文本层幂等入库与 `doc_sha256` 变更自动撤销旧核验台账。
-   * `core/extract/clause_citations.py` 与 `pipeline/ingest/backlink_citations.py` 已实现 Excel ↔ PDF 双向回链。
-
-### 1.2 三项核心架构拍板（P0 冲突消解）
-
-1. **尊重现有快照生命周期，不原地改 `kb_chunk`**：
-   * `kb_chunk` 外键绑定 `wave03_index`（先 `draft` 写入，完成后冻结为 `ready`）与 `governance_publish`，属于**不可变快照**。
-   * 每次标准库内容更新（如明日 OCR 回灌），**新建一个 `index_version` 快照并冻结切换**，而非原地 update `kb_chunk`；算向量时复用现有 `pipeline/model_cache.py` 按内容摘要命中本地缓存，未变更条文零重复推理。
-   * 表格切片的 `table_id` 写入 `kb_chunk` 现有的 `locator` JSONB 字段（不新增 `metadata` 列）；`kb_embedding` 保持现有 `(chunk_id, corpus, model, emb)` 结构，通过新增迁移 `0011` 补充 HNSW 索引。
-2. **双轨隔离核验红线（不碰现有 G3-04 保护）**：
-   * 现有 `app/services/standards_search_service.py` 的 `search_standards_clauses()`（供目录浏览 API 与 `test_review_standard_provenance.py` 使用）**保持原样，一行不改**，继续严格执行 G3-04（非 `transcription_verified` 或非“正文”一律置空 `text`）。
-   * **新建 QA 专用检索入口 `search_standards_for_qa()`**：
-     * **正式引用 / 报告冻结路径**：依然严格受 `transcription_verified = true AND text_part = '正文'` 及既有硬过滤约束，绝不放开；
-     * **QA 辅助参考路径**：允许返回 `nav_only` 正文、条文说明与表格作为 AI 定位上下文，但结果强制携带 `verification_tier = 'nav_only'` 与 `citable = false`，严禁进入正式报告冻结引用清单。
-3. **复用现有向量栈 + 明确 Fail-Fast 边界**：
-   * 沿用 `.env` 现有的 `TEI_BASE_URL`（默认 `http://127.0.0.1:8081`）与 `TEI_MODEL_ID=BAAI/bge-m3`，**不另起一套 `EMBEDDING_*` 环境变量**；本机 Mac 用原生 Python + MPS 服务监听 `8081` 顶替 `docker-compose.yml` 里的 `tei` profile（开发机不启 Docker `tei`，零端口冲突）。
-   * **Fail-Fast 边界**：纯精确标准号/条号/表号直达（走 SQL）不强依赖向量服务；**只要触发语义检索路，向量服务不可达、超时或维度不符一律直接报错（HTTP `503`），绝不静默降级**。
+* **文档版本**：v2.2（最终定稿：在 v2.1 基础上补齐 `0011` 扩展命名空间、`import_batch` 外键前置、HNSW 单键排序与 `ef_search`、`citable` 翻标事务顺序、确定性指纹口径 5 项代码级约束）
+* **修订日期**：2026-12-03
+* **核心目标**：在不阻塞于 OCR 第二波数据回归的前提下，先以现有 69 个标准版次（22,364 条条文 + 1,655 张附表）跑通「底层索引与缓存 → 全量向量入库 → 混合检索与附表召回」全链路；OCR 第二波就绪后通过内容摘要缓存实现幂等增量重刷。
 
 ---
 
-## 2. 运行时拓扑与迁移解耦
+## 1. 现状基线与 v2.2 修订要点
 
-### 2.1 本机运行时拓扑（M1 Pro 16 GB）
+### 1.1 已就绪资产（可直接复用）
+* **本地向量服务**：MPS `bge-m3` FP16 已运行于 `http://127.0.0.1:8081`，输出 1024 维，吞吐约 `20.9 条/s`；现有 24,019 条/表全量计算约 20 分钟。
+* **表结构与页码覆盖**：
+  * 数据库当前迁移版本 `0010`，`kb_chunk` 已放开 `view='table'`，`kb_embedding.emb` 已为 `halfvec(1024)`，pgvector `0.8.7` 原生支持 `halfvec` HNSW 索引。
+  * `clause_tables` 的 `table_id / parent_clause_no / table_no / markdown / footnotes` 齐全；条文与表格的 `page_from / page_to` 覆盖率 100%，`standard_page_audit` 有 7,547 页可读性记录。
+* **数据规模**：69 个入库版次（18 现行 / 11 废止 / 40 unknown），共 22,364 条条文 + 1,655 张附表（其中 1,070 张挂正文条，585 张挂条文说明/附录或 `clause_id` 为空）。
 
-* **Docker Desktop（保持现有栈，不新增容器）**：
-  * 复用现有 `house-safety-db`（PG16，5432 端口，已内置 `pgvector`、`pg_jieba`、`pg_trgm`），**不新开 PostgreSQL 实例**。
-  * 保持 `house-safety-report-worker` 与预览栈 `hskb-preview-*` 不变（预览应用停机须走 `python scripts/preview.py stop`）。
-* **macOS 原生进程（不放 Docker）**：
-  * 原生 Python 虚拟环境 + PyTorch MPS 启动 `scripts/local_tei_mps.py`，加载 `BAAI/bge-m3`（FP16，仅 1024 维 **dense** 向量，不加载 reranker，常驻内存控制在 3.5 GB 以内），监听 `127.0.0.1:8081`。
-
-### 2.2 未来迁往内网 GPU 服务器的解耦保障
-
-* **协议一致**：本地 MPS 服务兼容 `TEI` / OpenAI `/v1/embeddings`（及 `/embed`）接口，未来迁到内网 GPU 服务器只需修改 `.env` 中的 `TEI_BASE_URL`。
-* **防向量漂移**：沿用 `wave03_index.model` 的指纹机制（记录 `model_sha256` 与实现标识）。将来从本地 `sentence-transformers` 迁往服务器 TEI 时，**必须先跑一次 50 条样本的向量余弦等价抽检（相似度 ≥ 0.999）**，确认 pooling/归一化一致后才可复用存量向量，否则开新 `index_version` 重刷。
+### 1.2 核心修正清单（v2 → v2.2）
+1. **补齐 M2.2 遗留硬前置**：新增迁移 `0011` 与独立在线向量客户端；严禁复用离线 CLI `pipeline/model_cache.py`。
+2. **迁移 `0011` 命名空间安全与可回滚**：参照 `0005_wave03_store.py` 动态解析 `vector` 扩展所在 schema（`__VECTOR__`），避免 Neon/CI 因 `search_path` 差异报错；完整提供 `downgrade()`；删除多余的 `(emb::halfvec(1024))` 强转表达式。
+3. **`import_batch` 前置与独立快照隔离**：新建标准 `governance_publish` 前必须先建 `import_batch`；因案例侧 `resolve_active_publish_id` / `get_active_publish_id` 强依赖 `EXISTS published_timeline_snapshot`，无 timeline 行的标准 publish 天然不会劫持案例基线。
+4. **全确定性 5 键指纹**：`wave03_index` 当前 0 行，不存在可继承指纹；未涉案例键固定取空集常量 SHA256，且明确区分原始条文指纹与切片 manifest 指纹。
+5. **HNSW 单键排序与 `ef_search`**：向量召回子查询严格使用单键 `ORDER BY emb <=> :q LIMIT :k` 并配 `SET LOCAL hnsw.ef_search = 100`（避开默认 40 截断 `LIMIT 50`），并列项 tie-breaker 放外层或应用层。
+6. **`citable` 双轨与原子翻标**：本轮全量入库置 `citable=false`；未来核验台账建立后按单事务顺序 `standard_review_ledger → clauses → kb_chunk` 同步翻标，防止 G3-04 运行时口径与 `kb_chunk` 分叉。
 
 ---
 
-## 3. 分阶段实施清单
+## 2. M2.2 收尾：硬前置底座（先于 M2.3 执行）
 
-### Milestone 2.1：Schema 扩展 + 69 份入库 + Excel 回链（✅ 已完成）
+### 2.1 Alembic 迁移 `0011`
+基于当前最新迁移 `0010` 新增 `0011`，**必须参照 `migrations/versions/0005_wave03_store.py` 动态查询 `pg_extension` / `pg_namespace` 解析 `vector` 扩展的 `nspname`（如 `__VECTOR__`）**，对 `halfvec(1024)` 和 `halfvec_cosine_ops` 均做显式 schema 限定：
 
-* `migrations/versions/0010_standards_full_pipeline.py`
-* `pipeline/standards/ingest_v2.py`
-* `core/extract/clause_citations.py` + `pipeline/ingest/backlink_citations.py`
-
-### Milestone 2.2：迁移 `0011` + 原生 MPS `bge-m3` 服务
-
-1. **新增 Alembic 迁移：`migrations/versions/0011_standards_retrieval_v2.py`**
-   * `down_revision = "0010_standards_full_pipeline"`。
-   * 为 `kb_embedding` 添加 `halfvec(1024)` 的 HNSW 索引（`USING hnsw ((emb::halfvec(1024)) halfvec_cosine_ops)` 或按现有列类型建 `halfvec_cosine_ops` 索引），提供完整 `upgrade` / `downgrade`。
-2. **新增本地原生 MPS 服务：`scripts/local_tei_mps.py`**
-   * 加载 `BAAI/bge-m3`（支持 `BGE_M3_LOCAL_PATH` 指定本地拷贝权重，零公网下载），自动启用 `device="mps"` + `float16` + `normalize_embeddings=True`。
-   * 暴露 `GET /health`、`POST /v1/embeddings` 与 `POST /embed`（兼容现有 `pipeline/model_cache.py` / TEI 调用方）。
-   * 推理按 `batch_size=32` 分块，**每 10 个 batch** 调用一次 `torch.mps.empty_cache()`（避免每批调用拖慢吞吐）。
-3. **完善 `pipeline/model_cache.py` 的 Fail-Fast 行为**
-   * 确保在在线语义检索模式下，连接拒绝、超时（冷启动超时与在线超时分开配置）或返回维度 `!= 1024` 时，直接抛出 `EmbeddingServiceUnavailable`，不静默吞错。
-
-### Milestone 2.3：标准库快照灌库（复用 `wave03_index` + `model_cache`）
-
-1. **新增快照构建 CLI：`pipeline/indexing/build_standards_index.py`**
-   * 严格遵循 `wave03_store.py` 生命周期：创建 `governance_publish` + `wave03_index(status='draft')` → 批量写入 `kb_chunk` 与 `kb_embedding`（通过 `save_embedding`）→ 完成后冻结为 `status='ready'`。
-   * **数据源**：直接读取 PostgreSQL 的 `clauses`、`clause_tables`、`standard_edition`。
-   * **切片规则**：
-     * 条文（`corpus='standard'`, `view='clause'`）：`[{edition_id} {standard_name}] [{text_part}] 第{clause_no}条 {section_title}\n{clause_text}`；超长（> 1,200 字）按自然段/款号切片。
-     * 表格（`corpus='standard'`, `view='table'`）：`[{edition_id} {standard_name}] [{text_part}] 表{table_no} {title}\n{markdown}\n{footnotes}`；`table_id`、`parent_clause_no`、`table_no` 写入现有 `kb_chunk.locator` JSONB。
-   * **缓存加速**：调用 `pipeline/model_cache.py` 算向量，命中本地内容摘要缓存的条文直接复用向量，极大缩短次日 OCR 回灌后重建快照的耗时。
-   * 支持 `--index-version`、`--dry-run`、`--limit`（用于先跑小样本吞吐 spike）。
-
-### Milestone 2.4：新建 QA 专用混合检索入口与 `s3_qa.py` 接线
-
-1. **抽取公共 RRF 融合函数 + 新增 `search_standards_for_qa()`**
-   * 从 `pipeline/wave03_store.py:465` 的 `search_persisted_chunks` 抽离公共 RRF 融合（`k=60`）与软加权范式（`sc *= 1 + 0.02 * _soft(...)`），避免两套融合代码分叉。
-   * 在 `app/services/standards_search_service.py` 中**保留原 `search_standards_clauses()` 不动**，新增 `search_standards_for_qa()`：
-     * **精确号直达通道**：复用现有 `q.number` / `q.standard_no` 解析，命中标准号/条号/表号时直接 SQL 精确置顶（此路径不强依赖向量服务）。
-     * **双路并行召回（每路 `LIMIT 50`）**：字面路（`pg_jieba` + `pg_trgm`）+ 语义路（`bge-m3` dense 向量，Fail-Fast 报 `503`）。
-     * **过滤与加权叠加策略**：
-       * 正式可引用子集沿用 `wave03_store.py:591-602` 硬过滤（`applicability_status='confirmed'`、`se='现行'`、逐页可读审计通过、`transcription_verified=true`）；
-       * 辅助参考子集放宽至 `nav_only` 正文、表格与条文说明，但通过 `_soft(...)` 保证现行版 > 废止版、`verified_citable` > `nav_only`、正文/表格 > 条文说明，且返回结构显式标记 `citable: bool`。
-2. **改造 `app/services/s3_qa.py`（修复 `verified[:6]` 与 `cited_clause_nos` 遗漏）**
-   * 修复 `app/services/s3_qa.py:946-949` 真实缺陷：非 272 号版次不再传 `clause_nos=None` 后盲截前 6 条，改为**先按 `cited_clause_nos` 精确拉取已引用条文**，确保该引条文 100% 进入证据包。
-   * 接入 `search_standards_for_qa()` 动态补召回与当前问题高度相关的条文及关联附表（`clause_tables.parent_clause_no == clause_no`）。
-   * API 层捕获 `EmbeddingServiceUnavailable` 并统一返回 HTTP `503`。
-
-### Milestone 2.5：明日外部 OCR 回灌合流（独立转换层）
-
-1. **新增 OCR 转换层：`pipeline/standards/v2/ocr_to_profile.py`**
-   * 负责将外部回传的 `ocr_results/<slug>/pages.json` 转换为 `extract.py` 可消费的标准 `page_profile` 结构：
-     * 校验 `source_pdf_sha256`、`page_count`、`physical_page` 连续性；
-     * 处理阅读顺序、页眉/页脚剔除、无 `bbox` 兜底、双页合扫 `left/right` 拆分、以及跨页续表合并。
-2. **分类型回灌（严禁混跑）**：
-   * **29 份整本扫描件**（batch1 / batch2 / batch3 整本）：整本生成 `elements_v2/<slug>/` 并过 7 项机检。
-   * **2 份局部修订**（`GB_50010-2010_rev2024`、`GB_50011-2010_rev2016`）与 **15 份局部脏页**（batch4，406 页）：走**局部页替换逻辑**，仅替换指定物理页，保留其余干净页。
-3. **增量合流命令**（注意 `--only` 传 **`edition_id`** 而非 `slug`）：
-   ```bash
-   python -m pipeline.standards.ingest_v2 --include-scans --only <edition_id_1> --only <edition_id_2> ...
-   python -m pipeline.indexing.build_standards_index --index-version standards-bge-m3-v2
-   python -m pipeline.ingest.backlink_citations
+1. **`kb_embedding` 原生 HNSW 索引**：
+   ```sql
+   CREATE INDEX ix_kb_embedding_emb_hnsw
+   ON kb_embedding
+   USING hnsw (emb __VECTOR__.halfvec_cosine_ops)
+   WITH (m = 16, ef_construction = 64);
    ```
+   *严禁使用 `(emb::halfvec(1024))` 表达式索引。*
+2. **持久化向量缓存表 `embedding_cache`**：
+   * 字段：
+     * `content_sha256 CHAR(64) NOT NULL`
+     * `model_sha256 CHAR(64) NOT NULL`
+     * `dims SMALLINT NOT NULL DEFAULT 1024`
+     * `emb __VECTOR__.halfvec(1024) NOT NULL`
+     * `created_at TIMESTAMPTZ NOT NULL DEFAULT now()`
+   * 联合主键：`PRIMARY KEY (content_sha256, model_sha256)`。
+   * 作用：确保本地灌库中断续跑及 OCR 第二波回归重刷时，未变更文本 100% 命中缓存，零重复算力消耗。
+3. **完整 `downgrade()`**：
+   * 依次 `DROP TABLE IF EXISTS embedding_cache;` 与 `DROP INDEX IF EXISTS ix_kb_embedding_emb_hnsw;`。
+
+### 2.2 在线 Embedding Client 与 Fail-Fast 契约
+* **严禁修改 `pipeline/model_cache.py`**（保留离线管理员 CLI）。
+* **配置收敛（`app/config.py` & `.env.example`）**：
+  * `TEI_BASE_URL`（本地默认 `http://127.0.0.1:8081`，接口解耦以便平滑切换生产端 `bge-m3`）
+  * `EMBED_TIMEOUT_SEC`（默认 `30.0`）
+  * `EMBED_BATCH_SIZE`（默认 `32`）
+  * `EMBED_EXPECTED_DIM`（默认 `1024`）
+* **模块实现（`core/retrieval/embedding_client.py`）**：
+  * 定义异常 `EmbeddingServiceUnavailable(RuntimeError)`。
+  * 实现 `EmbeddingClient`（`embed_texts` / `embed_query`）与 `CachedEmbeddingService`（按 `(content_sha256, model_sha256)` 批量查 `embedding_cache`，仅对 miss 项发 HTTP 请求并 `ON CONFLICT DO NOTHING` 回写）。
+  * **严格 Fail-Fast**：配置缺失、连接失败、超时、非 200 响应、返回条数不匹配、维度 `!= 1024` 或向量含 `NaN/Inf` 时，一律抛出 `EmbeddingServiceUnavailable`，禁止任何静默降级或返回空/零向量。
+
+### 2.3 本地 MPS 服务扩容
+* 将 `127.0.0.1:8081` 服务端的 `EMBED_MAX_LEN` 默认值从 `1024` 调整为 **`2048`**，并在 `/health`（或 `/info`）端点暴露 `model_sha256` / 模型标识供客户端缓存键使用。
 
 ---
 
-## 4. 验收标准与测试规范
+## 3. M2.3：标准条文与附表全量入库口径
 
-### 4.1 测试归口与库名规范
+### 3.1 独立入库管线与 `citable` 双轨制
+* 不改动 `pipeline/wave03_store.py` 既有的 `_CLAUSES` 严格核验过滤逻辑，新增独立入库脚本 `pipeline/standards_chunk_ingest.py`。
+* 本轮所有标准条文与表格 chunk 一律写入 **`citable = false`**。
+* **未来翻标原子事务契约（防口径分叉）**：
+  * 因 G3-04 链路及 `search_standards_clauses` 运行时读取的是 `clauses.transcription_verified` 与 review ledger 哈希，而非仅看 `kb_chunk.citable`，未来核验台账建立后，翻标必须在**单个数据库事务**内按以下严格顺序执行（无需重算向量）：
+    1. 写入 `standard_review_ledger`
+    2. 更新 `clauses.transcription_verified` 及 `review_*_sha256`
+    3. 同步更新 `kb_chunk.citable = true`
 
-* 所有新增单测严格归口至仓库既有目录 **`tests/standards_v2/`** 与 **`tests/wave04/`**（不新建 `tests/retrieval/`、`tests/indexing/`），并遵守 `pipeline/indexing/postgres.py:31` 的 disposable 测试库命名约束。
+### 3.2 快照归属、前置 `import_batch` 与确定性指纹
+* **前置 `import_batch`**：因 `governance_publish.batch_id NOT NULL REFERENCES import_batch`，新建标准发布行前必须先插入对应的 `import_batch` 行（显式填充非空 `source_file`、`source_namespace`（如 `standards_wave02`）、`source_sha256` 及 `mapping_version`，满足 `(source_namespace, source_sha256, mapping_version)` 唯一约束）。
+* **独立 `governance_publish` 行**：
+  * 首轮全量：`wave02-standards-v1`
+  * OCR 第二波回归：`wave02-standards-v2`
+  * *架构隔离依据*：`app/repo/building_repo.py` 与 `app/repo/case_repo.py` 中的 `resolve_active_publish_id` / `get_active_publish_id` 均强校验 `EXISTS published_timeline_snapshot`，无 timeline 快照行的标准 publish 不会劫持案例基线 `wave01-v1`。
+* **五键 64 位 hex 指纹（全确定性，不继承 `wave01-v1`）**：
+  * 因 `wave03_index` 当前为 0 行，无历史指纹可继承，五键全部采用确定性计算：
+    * `clauses` 键：对参与入库的**原始**条文与附表记录按主键排序后，计算 `(source_type, id, raw_text_sha256)` 序列的 SHA256。
+    * `manifest` 键：对**切片规则版本号 + 加前缀后的最终 chunks** 按 `(chunk_id, content_sha256)` 排序计算 SHA256（与 `clauses` 原始文本解耦，避免重刷时触发 `already bound to different fingerprints` 漂移）。
+    * 其余未涉及的案例相关键：统一写入空集固定常量 SHA256（如 `sha256(b"").hexdigest()`）。
 
-| 测试项 | 核心验收点 |
-|---|---|
-| 迁移 `0011` 与快照灌库 | `upgrade`/`downgrade` 正常；`kb_embedding` HNSW 索引生效；二次跑快照命中 `model_cache` 零重复推理 |
-| Fail-Fast 契约 | 语义检索时断开 `8081` 端口，API 明确返回 HTTP `503`；纯精确条号查询不受影响 |
-| G3-04 红线回归 | `tests/wave04/test_review_standard_provenance.py` 100% 通过，`search_standards_clauses` 行为零漂移 |
-| QA 接线回归 | `s3_qa.py` 非 272 版次优先命中 `cited_clause_nos` + 动态补召回条文与附表；端到端验证 `/c/166` |
+### 3.3 切片与超长表格策略
+1. **条文切片（`view='clause'`）**：
+   * 移除不存在的 `{section_title}` 强依赖，统一前缀模板：
+     `[{标准号} {标准简称}] 条文 {clause_no}`（若 `standard_topic_map` 命中主题，可选追加主题标签）。
+   * 目标长度 **≤ 850 字**，硬上限 **900 字**；优先按句号、分号、换行边界切分，相邻分片保留约 **100 字 overlap**。
+2. **附表切片（`view='table'`）**：
+   * 全部 1,655 张表（包括 585 张挂在条文说明/附录或 `clause_id` 为空的表）均作为独立 `view='table'` chunk 向量化入库。
+   * **超长表格策略**（覆盖 62 张 >1,200 字、最长 48,435 字的表格）：按 Markdown 数据行切分，每片 **≤ 800 字**；**每一片强制重复「表号/表名 + 关联条文号 + Markdown 表头行 + 分隔行」**，`footnotes` 附于末片；所有分片共享 `table_id`、`page_from`、`page_to` 与递增分片序号。
+3. **定位器（Locator）**：
+   * 条文与表格均完整写入 `edition_id`、`clause_no` / `table_id`、`page_from`、`page_to` 及可读性审计引用，支持前端直达原文页。
 
-### 4.2 性能与资源验收（先 Spike 后定线）
+---
 
-* **半天 Spike 实测**：M2.2 完成后先用 `--limit 500` 实测 M1 Pro 上 `bge-m3`（FP16 + MPS）的真实吞吐（chunk/s）、峰值常驻内存（目标 ≤ 3.8 GB）与稳态单次 Query 延迟（冷启动单独计时），确认无重度 swap 后再跑全量 2.4 万 chunk 快照。
+## 4. M2.4：混合检索与排序策略
+
+升级 `app/services/standards_search_service.py` 与 `app/services/s3_qa.py`：
+
+1. **HNSW 向量召回查询契约（防索引失效与截断）**：
+   * 向量召回子查询必须执行 **`SET LOCAL hnsw.ef_search = 100`**（或 `>= max(100, limit * 2)`，避免默认值 40 导致 `LIMIT 50` 召回截断）。
+   * 向量召回子查询严格采用**单键排序 `ORDER BY emb <=> :query_vec LIMIT :k`**，确保 `EXPLAIN ANALYZE` 走原生 HNSW Index Scan；`edition_id`、`clause_no` 等并列 tie-breaker 统一放在外层融合排序或应用层处理。
+2. **双模式检索契约（`citable_only: bool`）**：
+   * **QA 辅助模式（`citable_only=False`，当前默认）**：全量召回标准条文与附表，返回结果显式透出 `citable`、版次状态及页码 locator，前端与回答层标注“待核验参考”。
+   * **正式引用模式（`citable_only=True`）**：严格过滤仅返回已核验条文（当前核验台账为空时正常返回空集，绝不伪造正式引用）。
+3. **版次状态三档软加权**：
+   * **`现行 (1.0) > unknown (0.85) > 废止 (0.50)`**，只降权不过滤（兼顾老旧建筑溯源查旧规范需求）。
+   * *并行数据治理项*：导出 40 个 `unknown` 版次清单批量核对状态并回写元数据表，无需重算向量。
+4. **附表独立召回 + 正文关联召回**：
+   * 既支持用户查询直接命中 `view='table'` chunk（覆盖 585 张未挂正文条的附表），也支持命中正文条文时按 `clause_id` / `parent_clause_no` 关联附带相关附表。
+
+---
+
+## 5. 四步推进路线图与验收标准
+
+| 阶段 | 核心任务 | 关键验收指标 | 依赖关系 |
+| :--- | :--- | :--- | :--- |
+| **Step 1（当前）** | Plan v2.2 落盘 + M2.2 硬前置收尾（迁移 `0011`、在线 `EmbeddingClient` + `embedding_cache`、MPS `MAX_LEN=2048`） | `alembic current` 在 `0011` 且 `downgrade`/`upgrade` 可逆；`\d kb_embedding` 见 HNSW 索引；`pytest` 覆盖 Fail-Fast 与缓存 100% 命中；5 条真实中文（含 1,200 字长文）在线冒烟通过 | **无阻塞，立即执行** |
+| **Step 2** | M2.3 首轮全量入库（`standards_chunk_ingest.py` + `import_batch` + `wave02-standards-v1` + 24,019 条/表向量化） | 全量 chunk 与向量无缺失；`SET LOCAL hnsw.ef_search = 100` + 单键 `ORDER BY emb <=> :q LIMIT 50` 的 `EXPLAIN ANALYZE` 确认走 `ix_kb_embedding_emb_hnsw`；超长表分片均含表头且页码 locator 完整 | 依赖 Step 1 验收；**不等 OCR 第二波** |
+| **Step 3** | M2.4 混合检索改造（`standards_search_service.py` + `s3_qa.py` + `ef_search>=100` + 三档加权 + 双模式 `citable_only` + 附表召回） | 典型工程问答召回相关条文与附表；现行版次排在废止版次之前；`citable` 标志与页码 locator 透出正确 | 依赖 Step 2；可并行清洗 40 个 `unknown` 版次 |
+| **Step 4** | OCR 第二波增量重刷（`wave02-standards-v2`）+ 核验台账单事务翻标 `citable=true` | 老条文全走 `embedding_cache` 零重算；新快照平滑切换；正式引用模式可返回已核验条文 | 等待 OCR 第二波与核验台账就绪 |
