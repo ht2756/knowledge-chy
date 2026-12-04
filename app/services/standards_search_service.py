@@ -411,6 +411,7 @@ def _vector_candidates(
                 JOIN standard_edition se ON se.edition_id = c.edition_id
                 JOIN standards s ON s.standard_id = se.standard_id
                 WHERE {_COMMON_WHERE}
+                  AND b.corpus = 'standard'
                   AND b.model = :model
                 ORDER BY b.emb <=> CAST(:q_vec AS {halfvec})
                 LIMIT :vec_limit"""
