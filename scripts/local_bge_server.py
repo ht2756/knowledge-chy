@@ -53,11 +53,11 @@ DTYPE_NAME = "float16"
 DIM = 1024
 BATCH_SIZE = max(1, int(os.environ.get("EMBED_BATCH_SIZE", "32")))
 # Upper bound on characters (≈ tokens for Chinese) per batch. A batch of 32
-# long clauses padded to 1024 tokens reserves gigabytes of MPS scratch on a
+# long clauses padded to 2048 tokens reserves gigabytes of MPS scratch on a
 # 16 GB machine; the budget keeps peak memory bounded without changing the
 # 32-item ceiling.
 TOKEN_BUDGET = max(1024, int(os.environ.get("EMBED_TOKEN_BUDGET", "16384")))
-MAX_LEN = max(32, int(os.environ.get("EMBED_MAX_LEN", "1024")))
+MAX_LEN = max(32, int(os.environ.get("EMBED_MAX_LEN", "2048")))
 EMPTY_CACHE_EVERY = max(1, int(os.environ.get("EMBED_EMPTY_CACHE_EVERY", "20")))
 # A bulk request shorter than EMPTY_CACHE_EVERY batches would otherwise leave
 # the MPS allocator holding several GB of scratch after it finishes. Release
@@ -205,7 +205,7 @@ def _embed(texts: list[str]) -> list[list[float]]:
 
     Sorting matters: padding a batch to its longest member is cheap only when
     the batch is length-homogeneous. With mixed order, one long clause forces
-    all 31 neighbours to the 1024-token cap and throughput collapses.
+    all 31 neighbours to the 2048-token cap and throughput collapses.
     """
     model = STATE["model"]
     if model is None:
