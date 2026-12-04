@@ -92,6 +92,13 @@ DIRECTORY_TAIL_RE: re.Pattern[str] = re.compile(
 LEADING_NUMBER_RE: re.Pattern[str] = re.compile(
     r"^\s*(?:\d{1,2}[、.．)）]|[一二三四五六七八九十]{1,3}[、.．]|（[一二三四五六七八九十\d]{1,3}）|\([一二三四五六七八九十\d]{1,3}\))\s*"
 )
+# A segment carrying a narrative/negation predicate is real content, never a
+# directory heading, even when it happens to end in a heading-like noun.
+DIRECTORY_NARRATIVE_RE: re.Pattern[str] = re.compile(
+    r"未见|未发现|未出现|无明显|不存在|经(?:现场)?检查|经检测"
+    r"|现场检查(?:发现|表明|显示)"
+)
+DIRECTORY_INLINE_PUNCT_RE: re.Pattern[str] = re.compile(r"[，,]")
 PUNCT_RE: re.Pattern[str] = re.compile(
     r"[\s。；，,.：:;、（）()【】\[\]《》\"'“”‘’!?！？/\\|_\-—–~·]+"
 )
@@ -248,7 +255,9 @@ TAG_NEGATION_RE: re.Pattern[str] = re.compile(
     r"|没有发现|没有出现|未发现|未见|不存在|没有|未出现|未发生"
     r"|无|不能排除|不排除|疑似|可能|不详|待核"
 )
-TAG_CONTRAST_RE: re.Pattern[str] = re.compile(r"但|却|仍|存在|发现|可见|出现|有")
+TAG_CONTRAST_RE: re.Pattern[str] = re.compile(
+    r"但|但是|然而|却|不过|唯独|仅见|仅局部|只是"
+)
 TAG_CLAUSE_SPLIT_RE: re.Pattern[str] = re.compile(r"[。；;！？!?，,\n]+")
 TAG_SUFFIX_UNCERTAIN_RE: re.Pattern[str] = re.compile(
     r"^[\s，,、:：]*(?:不详|待核|未确认|不明确|未确定|不能排除|不排除|疑似|可能|不存在)"
@@ -350,6 +359,13 @@ def _is_directory_title(segment: str) -> bool:
     if not text or len(text) > 40:
         return False
     if _has_defect_term(text):
+        return False
+    # A narrative/negation predicate marks real content even when the segment
+    # ends in a heading-like noun (e.g. "未发现…损伤").
+    if DIRECTORY_NARRATIVE_RE.search(text):
+        return False
+    # A long segment with an inline comma is a sentence, not a heading.
+    if len(text) > 20 and DIRECTORY_INLINE_PUNCT_RE.search(text):
         return False
     return bool(DIRECTORY_TAIL_RE.search(text))
 

@@ -14,10 +14,12 @@ import pytest
 from core.cases_5d.chunker import (
     MAX_BLOCK_CHARS,
     MIN_BLOCK_TARGET,
+    _is_directory_title,
     build_house_header,
     build_observations,
     extract_defect_tags,
     has_label_leakage,
+    pointer_residual,
     rule_self_check,
     split_semantic_blocks,
     strip_rating_clauses,
@@ -203,6 +205,32 @@ def test_defect_tags_handle_empty_input() -> None:
 
 
 # ---------------------------------------------------------------------------
+# 4b. Negation scope must not be flipped by bare existence/occurrence verbs
+# ---------------------------------------------------------------------------
+
+
+def test_defect_tags_do_not_flip_negation_on_bare_existence_verbs() -> None:
+    # P0-1: 存在/发现/有 are not contrast cues; only real contrast words flip.
+    assert extract_defect_tags("未见上部承重结构存在因沉降引起的裂缝和倾斜") == []
+
+
+def test_defect_tags_keep_post_contrast_positive_term() -> None:
+    assert extract_defect_tags("未见裂缝但存在渗漏") == ["渗漏"]
+
+
+def test_defect_tags_scope_negation_per_clause() -> None:
+    assert extract_defect_tags("地基无不均匀沉降，外墙存在空鼓脱落") == ["空鼓", "脱落"]
+
+
+def test_defect_tags_pure_negation_with_existence_verb() -> None:
+    assert extract_defect_tags("未发现主体结构存在裂缝和倾斜") == []
+
+
+def test_defect_tags_mixed_negation_and_local_defect() -> None:
+    assert extract_defect_tags("未见明显裂缝，外墙局部存在空鼓") == ["空鼓"]
+
+
+# ---------------------------------------------------------------------------
 # 5. Header
 # ---------------------------------------------------------------------------
 
@@ -360,3 +388,59 @@ def test_split_semantic_blocks_respects_size_targets() -> None:
     assert len(blocks) > 1
     assert all(len(block) <= MAX_BLOCK_CHARS for block in blocks)
     assert all(len(block) >= MIN_BLOCK_TARGET for block in blocks)
+
+
+# ---------------------------------------------------------------------------
+# 8. Directory-title narrowing must keep real narrative observations
+# ---------------------------------------------------------------------------
+
+MISCLASSIFIED_INSPECTION_AD = [
+    (
+        "legacy:2c90cef695adf6100195f50b03ae0d7a",
+        "经现场检查，未发现该建筑可检查区域范围内主体结构存在缺陷与损伤",
+    ),
+    (
+        "legacy:2c90cef67511f80e01766f8229581896",
+        "经现场检查，乐园东小区甲6号楼-Ⅱ段主体结构未发现明显影响结构承载能力的损伤",
+    ),
+    (
+        "legacy:2c90cef689b6592f018a2045dbca0853",
+        "经现场检查，2栋锅炉房具备检测条件的区域未发现明显影响结构承载能力的损伤",
+    ),
+    (
+        "legacy:2c90cef697905d060197a12677560548",
+        "该建筑可检查区域范围内部分混凝土构件未发现明显损伤",
+    ),
+    (
+        "legacy:2c90cef697905d0601984ef54f403fa8",
+        "该建筑可检查区域范围内未见明显外观质量缺陷",
+    ),
+]
+
+
+@pytest.mark.parametrize("inspection_id,ad_text", MISCLASSIFIED_INSPECTION_AD)
+def test_directory_title_keeps_narrative_inspection_text(
+    inspection_id: str, ad_text: str
+) -> None:
+    # P1-6: narrative/negation predicates mean real content even when the
+    # segment ends in a heading-like noun such as 损伤/缺陷.
+    assert _is_directory_title(ad_text) is False, inspection_id
+    assert pointer_residual(ad_text) == ad_text, inspection_id
+    chunks = build_observations(ad_text)
+    assert len(chunks) == 1, inspection_id
+    assert chunks[0].display_content == ad_text, inspection_id
+    assert ad_text in chunks[0].content, inspection_id
+
+
+def test_directory_title_still_accepts_short_numbered_headings() -> None:
+    assert _is_directory_title("一、现场检查") is True
+    assert _is_directory_title("二、检测结果") is True
+    assert _is_directory_title("1、结构体系及构件平面布置情况核查") is True
+
+
+def test_directory_title_rejects_long_comma_sentence() -> None:
+    text = "对房屋结构体系及构件平面布置情况进行核查，并按相关要求记录现状"
+    # No narrative predicate and no defect term; only the inline-comma + length
+    # rule can reject it.
+    assert len(text) > 20
+    assert _is_directory_title(text) is False

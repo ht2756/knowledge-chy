@@ -106,6 +106,36 @@ def _record_attr_history(
     observed_at: date | None,
     source_raw_id: str,
 ) -> None:
+    params = {
+        "building_id": building_id,
+        "field": field,
+        "old_value": None if old_value is None else str(old_value),
+        "value": None if value is None else str(value),
+        "change_type": change_type,
+        "observed_at": observed_at,
+        "source_raw_id": source_raw_id,
+    }
+    # Idempotent rerun guard: re-ingesting the same source event must not append
+    # a second identical history row.
+    already_recorded = conn.execute(
+        text(
+            """
+            SELECT 1 FROM building_attribute_history
+            WHERE building_id = :building_id
+              AND field = :field
+              AND change_type = :change_type
+              AND observed_at IS NOT DISTINCT FROM :observed_at
+              AND source_raw_id IS NOT DISTINCT FROM :source_raw_id
+              AND old_value IS NOT DISTINCT FROM :old_value
+              AND value IS NOT DISTINCT FROM :value
+            LIMIT 1
+            """
+        ),
+        params,
+    ).first()
+    if already_recorded is not None:
+        return
+
     conn.execute(
         text(
             """
@@ -117,15 +147,7 @@ def _record_attr_history(
             )
             """
         ),
-        {
-            "building_id": building_id,
-            "field": field,
-            "old_value": None if old_value is None else str(old_value),
-            "value": None if value is None else str(value),
-            "change_type": change_type,
-            "observed_at": observed_at,
-            "source_raw_id": source_raw_id,
-        },
+        params,
     )
 
 
@@ -381,7 +403,8 @@ def _reconcile_building_for_row(
             # never enter published_building_track_timeline.
             conn.execute(
                 text(
-                    "UPDATE buildings SET identity_conflict = true, updated_at = now() WHERE building_id = :bid"
+                    "UPDATE buildings SET identity_conflict = true, updated_at = now() "
+                    "WHERE building_id = :bid AND identity_conflict = false"
                 ),
                 {"bid": b_id},
             )

@@ -4,11 +4,13 @@ from __future__ import annotations
 
 import json
 import os
+from collections.abc import Iterator
+from contextlib import contextmanager
 from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any
 
-from sqlalchemy import Engine, text
+from sqlalchemy import Connection, Engine, text
 
 from .db import get_engine
 from .excel import (
@@ -75,6 +77,33 @@ def preflight_excel(
     )
 
 
+@contextmanager
+def _active_connection(
+    external_conn: Connection | None,
+    db_engine: Engine | None,
+    *,
+    transactional: bool,
+) -> Iterator[Connection]:
+    """Yield the caller-supplied connection, or a locally managed one.
+
+    When ``external_conn`` is given it is reused as-is: this function never
+    calls ``begin()``, ``commit()``, ``rollback()`` or ``close()`` on it, so
+    the caller owns the transaction and its rollback. Otherwise ``db_engine``
+    is used to open (and close) a connection or transaction as before.
+    """
+    if external_conn is not None:
+        yield external_conn
+        return
+    if db_engine is None:
+        raise RuntimeError("db_engine is required when conn is not provided")
+    if transactional:
+        with db_engine.begin() as active_conn:
+            yield active_conn
+    else:
+        with db_engine.connect() as active_conn:
+            yield active_conn
+
+
 def load_excel(
     xlsx_path: str | Path,
     *,
@@ -83,6 +112,7 @@ def load_excel(
     imported_by: str | None = None,
     engine: Engine | None = None,
     database_url: str | None = None,
+    conn: Connection | None = None,
     chunk_size: int = 500,
 ) -> LoadResult:
     """Idempotently load Excel rows into ``import_batch`` and ``raw_rows``.
@@ -93,6 +123,9 @@ def load_excel(
     - If an interrupted batch exists in ``('loading', 'failed')``, resumes
       inserting missing ``raw_rows`` with ``ON CONFLICT DO NOTHING`` and marks
       the batch ``'loaded'``.
+    - If ``conn`` is supplied, all reads and writes reuse that connection and
+      ``load_excel`` never begins, commits, rolls back or closes it; the
+      caller owns the surrounding transaction.
     """
     ns = source_namespace.strip()
     if not ns:
@@ -105,12 +138,14 @@ def load_excel(
             f"Missing required Excel headers in {path}: {pf.missing_required_headers}"
         )
 
-    db_engine = engine or get_engine(database_url)
+    db_engine: Engine | None = None
+    if conn is None:
+        db_engine = engine or get_engine(database_url)
     actor = imported_by or os.environ.get("USER") or "cli"
 
     # Check if batch already exists for (source_namespace, source_sha256)
-    with db_engine.connect() as conn:
-        existing = conn.execute(
+    with _active_connection(conn, db_engine, transactional=False) as active_conn:
+        existing = active_conn.execute(
             text(
                 """
                 SELECT batch_id, status, row_count
@@ -141,9 +176,9 @@ def load_excel(
     resumed = existing is not None
     inserted_total = 0
 
-    with db_engine.begin() as conn:
+    with _active_connection(conn, db_engine, transactional=True) as active_conn:
         if existing is None:
-            row = conn.execute(
+            row = active_conn.execute(
                 text(
                     """
                     INSERT INTO import_batch (
@@ -169,7 +204,7 @@ def load_excel(
             batch_id = int(row[0])
         else:
             batch_id = int(existing["batch_id"])
-            conn.execute(
+            active_conn.execute(
                 text(
                     """
                     UPDATE import_batch
@@ -203,22 +238,22 @@ def load_excel(
                 }
             )
             if len(buf) >= chunk_size:
-                res = conn.execute(insert_stmt, buf)
+                res = active_conn.execute(insert_stmt, buf)
                 inserted_total += int(res.rowcount or 0)
                 buf.clear()
 
         if buf:
-            res = conn.execute(insert_stmt, buf)
+            res = active_conn.execute(insert_stmt, buf)
             inserted_total += int(res.rowcount or 0)
             buf.clear()
 
         actual_count = int(
-            conn.execute(
+            active_conn.execute(
                 text("SELECT COUNT(*) FROM raw_rows WHERE batch_id = :batch_id"),
                 {"batch_id": batch_id},
             ).scalar_one()
         )
-        conn.execute(
+        active_conn.execute(
             text(
                 """
                 UPDATE import_batch

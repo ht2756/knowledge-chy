@@ -19,6 +19,7 @@ import hashlib
 import json
 import re
 import sys
+import traceback
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from datetime import date, datetime
@@ -71,6 +72,7 @@ DEFAULT_INDEX_VERSION = "case-5d-v1"
 CASE_INDEX_NAMESPACE = "case_5d_index"
 CASE_INDEX_MODEL = "bge-m3"
 CHUNK_BATCH_SIZE = 200
+CASE_INDEX_VERSION_RE = re.compile(r"^case-5d-[a-z0-9._-]+$")
 
 _MULTI_AF_RE = re.compile(r"[ABCD](su|se|eu)(?![A-Za-z])", re.IGNORECASE)
 
@@ -158,9 +160,16 @@ def _row_from_payload(payload: Sequence[dict[str, Any]]) -> list[Any]:
     return row
 
 
-def _building_key(building_id: Any, zhuang_id: Any, inspection_id: str) -> str:
+def _building_key(
+    building_id: Any,
+    zhuang_id: Any,
+    inspection_id: str,
+    candidate_building_id: Any = None,
+) -> str:
     if building_id is not None:
         return f"bldg:{building_id}"
+    if candidate_building_id is not None:
+        return f"bldg:{candidate_building_id}"
     if _clean(zhuang_id):
         return f"zhuang:{zhuang_id}"
     return f"insp:{inspection_id}"
@@ -250,7 +259,14 @@ def compute_row(
         detection_date=detection_date,
     )
 
-    conclusions = extract_conclusions(_conclusion_input(row))
+    conclusion_input = _conclusion_input(row)
+    conclusions = extract_conclusions(conclusion_input)
+    has_conclusion_wave01 = bool(
+        conclusion_input.conclusion_name
+        or conclusion_input.conclusion_code
+        or conclusion_input.safety_conclusion_name
+        or conclusion_input.safety_conclusion_code
+    )
     appraisal_area = _parse_area(cell_value(row, "appraisal_area"))
     building_area = _parse_area(cell_value(row, "building_area"))
     org_code = _clean(cell_value(row, "org_code"))
@@ -346,6 +362,7 @@ def compute_row(
         "has_mapped_conclusion": any(
             conclusion.status == "mapped" for conclusion in conclusions.values()
         ),
+        "has_conclusion_wave01": has_conclusion_wave01,
     }
     return ComputedRow(
         row_no=row_no,
@@ -377,6 +394,80 @@ def _suggestion_text(row: Sequence[Any]) -> str | None:
 # ---------------------------------------------------------------------------
 # Write layer
 # ---------------------------------------------------------------------------
+
+
+def _assert_case_publish_safe(
+    conn: Connection,
+    *,
+    index_version: str,
+    publish_id: int,
+    status: str,
+) -> None:
+    """Fail closed before reusing an existing case index version.
+
+    A case index may only be rewritten while it is still ``draft`` and still
+    points at the case-only publish namespace; otherwise the caller must bump
+    ``--index-version`` instead of silently mutating a published corpus.
+    """
+    if status != "draft":
+        raise ValueError(
+            "refusing to reuse existing wave03_index: "
+            f"index_version={index_version!r} publish_id={publish_id} "
+            f"status={status!r} (required 'draft')"
+        )
+
+    namespace = conn.scalar(
+        text(
+            """
+            SELECT b.source_namespace
+            FROM governance_publish p
+            JOIN import_batch b ON b.batch_id = p.batch_id
+            WHERE p.publish_id = :pid
+            """
+        ),
+        {"pid": publish_id},
+    )
+    if namespace != CASE_INDEX_NAMESPACE:
+        raise ValueError(
+            "refusing to reuse existing wave03_index: "
+            f"index_version={index_version!r} publish_id={publish_id} "
+            f"governance_publish.import_batch.source_namespace={namespace!r} "
+            f"(required {CASE_INDEX_NAMESPACE!r})"
+        )
+
+    standard_chunks = conn.scalar(
+        text(
+            """
+            SELECT count(*) FROM kb_chunk
+            WHERE index_version = :iv AND corpus = 'standard'
+            """
+        ),
+        {"iv": index_version},
+    )
+    if standard_chunks:
+        raise ValueError(
+            "refusing to reuse existing wave03_index: "
+            f"index_version={index_version!r} publish_id={publish_id} "
+            f"has {int(standard_chunks)} kb_chunk rows with corpus='standard' "
+            "(required 0)"
+        )
+
+    snapshot_rows = conn.scalar(
+        text(
+            """
+            SELECT count(*) FROM published_timeline_snapshot
+            WHERE publish_id = :pid
+            """
+        ),
+        {"pid": publish_id},
+    )
+    if snapshot_rows:
+        raise ValueError(
+            "refusing to reuse existing wave03_index: "
+            f"index_version={index_version!r} publish_id={publish_id} "
+            f"has {int(snapshot_rows)} published_timeline_snapshot rows "
+            "(required 0)"
+        )
 
 
 def _ensure_case_publish(
@@ -439,28 +530,40 @@ def _ensure_case_publish(
                     batch_id, mapping_version, status, stats
                 )
                 VALUES (
-                    :bid, :mv, 'superseded',
-                    '{"corpus": "case", "index_version": "case-5d-v1"}'::jsonb
+                    :bid, :mv, 'superseded', CAST(:stats AS jsonb)
                 )
                 RETURNING publish_id
                 """
             ),
-            {"bid": batch_id, "mv": index_version},
+            {
+                "bid": batch_id,
+                "mv": index_version,
+                "stats": json.dumps(
+                    {"corpus": "case", "index_version": index_version}
+                ),
+            },
         )
     publish_id = int(publish_id)
 
     index_row = conn.execute(
         text(
             """
-            SELECT publish_id FROM wave03_index
+            SELECT publish_id, status FROM wave03_index
             WHERE index_version = :iv
             ORDER BY publish_id DESC LIMIT 1
             """
         ),
         {"iv": index_version},
-    ).first()
+    ).mappings().first()
     if index_row is not None:
-        return batch_id, int(index_row[0])
+        existing_publish_id = int(index_row["publish_id"])
+        _assert_case_publish_safe(
+            conn,
+            index_version=index_version,
+            publish_id=existing_publish_id,
+            status=str(index_row["status"]),
+        )
+        return batch_id, existing_publish_id
 
     fingerprints = {
         key: _sha256(f"{index_version}:{key}")
@@ -584,7 +687,7 @@ def _upsert_inspection(
             "raw_id": raw_id,
             "ingest_status": computed.decision.ingest_status,
             "damage_boilerplate": computed.intercepted,
-            "has_conclusion": f["has_mapped_conclusion"],
+            "has_conclusion": f["has_conclusion_wave01"],
         },
     )
 
@@ -916,94 +1019,119 @@ def _detect_conflicts(
     active_rows = conn.execute(
         text(
             """
-            SELECT inspection_id, building_id, zhuang_id, detection_date
-            FROM inspections
-            WHERE source_namespace = :ns AND ingest_status = 'active'
-            ORDER BY inspection_id
+            SELECT i.inspection_id, i.building_id, i.zhuang_id, i.detection_date,
+                   i.raw_id,
+                   CAST(NULLIF(q.detail->>'candidate_building_id', '') AS bigint)
+                       AS candidate_building_id
+            FROM inspections i
+            LEFT JOIN building_conflict_queue q
+              ON q.raw_id = i.raw_id
+             AND q.conflict_type = 'attr_mismatch'
+            WHERE i.source_namespace = :ns AND i.ingest_status = 'active'
+            ORDER BY i.inspection_id
             """
         ),
         {"ns": source_namespace},
     ).mappings().all()
     by_key = {
         row["inspection_id"]: _building_key(
-            row["building_id"], row["zhuang_id"], row["inspection_id"]
+            row["building_id"],
+            row["zhuang_id"],
+            row["inspection_id"],
+            row["candidate_building_id"],
         )
         for row in active_rows
     }
 
-    conflict_buildings = conn.execute(
-        text(
-            """
-            SELECT building_id, zhuang_id
-            FROM buildings
-            WHERE source_namespace = :ns AND identity_conflict = true
-            """
-        ),
-        {"ns": source_namespace},
-    ).mappings().all()
-    conflict_ids = {int(row["building_id"]) for row in conflict_buildings}
-    conflict_zhuangs = {
-        str(row["zhuang_id"]) for row in conflict_buildings if row["zhuang_id"]
+    conflict_ids = {
+        int(row["building_id"])
+        for row in conn.execute(
+            text(
+                """
+                SELECT building_id
+                FROM buildings
+                WHERE source_namespace = :ns AND identity_conflict = true
+                """
+            ),
+            {"ns": source_namespace},
+        ).mappings()
     }
 
-    identity_groups: dict[str, list[str]] = defaultdict(list)
+    # Identity groups keep two member sets strictly separate: known buildings
+    # already flagged identity_conflict, and every unresolved (building_id IS
+    # NULL) active row.  A pending row is never folded into a known building's
+    # group, so the pending update cannot disable a reconciled building's axes.
+    identity_groups_known: dict[str, list[str]] = defaultdict(list)
+    identity_groups_pending: dict[str, list[str]] = defaultdict(list)
     for row in active_rows:
         building_id = row["building_id"]
-        zhuang_id = row["zhuang_id"]
-        is_conflict = (
-            building_id is not None and int(building_id) in conflict_ids
-        ) or (
-            building_id is None
-            and zhuang_id is not None
-            and str(zhuang_id) in conflict_zhuangs
-        )
-        if is_conflict:
-            identity_groups[by_key[row["inspection_id"]]].append(row["inspection_id"])
+        inspection_id = row["inspection_id"]
+        building_key = by_key[inspection_id]
+        if building_id is None:
+            if inspection_id not in identity_groups_pending[building_key]:
+                identity_groups_pending[building_key].append(inspection_id)
+        elif int(building_id) in conflict_ids:
+            if inspection_id not in identity_groups_known[building_key]:
+                identity_groups_known[building_key].append(inspection_id)
 
     identity_groups_written = 0
-    for building_key, inspection_ids in sorted(identity_groups.items()):
-        group_id = conn.scalar(
-            text(
-                """
-                INSERT INTO case_conflict_audit (
-                    batch_id, conflict_type, building_key, detection_date, axis,
-                    inspection_ids, grades, detail, review_status
-                )
-                VALUES (
-                    :bid, 'identity_conflict', :building_key, NULL, NULL,
-                    CAST(:ids AS text[]), '{}'::text[], CAST(:detail AS jsonb), 'pending'
-                )
-                RETURNING conflict_group_id
-                """
-            ),
-            {
-                "bid": case_batch_id,
-                "building_key": building_key,
-                "ids": inspection_ids,
-                "detail": json.dumps(
-                    {"reason": "buildings.identity_conflict"}, ensure_ascii=False
+    for reason, identity_groups in (
+        ("buildings.identity_conflict", identity_groups_known),
+        ("building_id IS NULL", identity_groups_pending),
+    ):
+        for building_key, inspection_ids in sorted(identity_groups.items()):
+            group_id = conn.scalar(
+                text(
+                    """
+                    INSERT INTO case_conflict_audit (
+                        batch_id, conflict_type, building_key, detection_date, axis,
+                        inspection_ids, grades, detail, review_status
+                    )
+                    VALUES (
+                        :bid, 'identity_conflict', :building_key, NULL, NULL,
+                        CAST(:ids AS text[]), '{}'::text[], CAST(:detail AS jsonb), 'pending'
+                    )
+                    RETURNING conflict_group_id
+                    """
                 ),
-            },
-        )
-        conn.execute(
-            text(
-                """
-                UPDATE inspection_conclusions
-                SET vote_eligible = false, conflict_group_id = :gid, updated_at = now()
-                WHERE inspection_id = ANY(CAST(:ids AS text[]))
-                """
-            ),
-            {"gid": group_id, "ids": inspection_ids},
-        )
-        identity_groups_written += 1
+                {
+                    "bid": case_batch_id,
+                    "building_key": building_key,
+                    "ids": inspection_ids,
+                    "detail": json.dumps(
+                        {
+                            "reason": reason,
+                            "inspection_count": len(inspection_ids),
+                        },
+                        ensure_ascii=False,
+                    ),
+                },
+            )
+            conn.execute(
+                text(
+                    """
+                    UPDATE inspection_conclusions
+                    SET vote_eligible = false, conflict_group_id = :gid, updated_at = now()
+                    WHERE inspection_id = ANY(CAST(:ids AS text[]))
+                    """
+                ),
+                {"gid": group_id, "ids": inspection_ids},
+            )
+            identity_groups_written += 1
 
     mapped = conn.execute(
         text(
             """
             SELECT i.inspection_id, i.building_id, i.zhuang_id, i.detection_date,
+                   i.raw_id,
+                   CAST(NULLIF(q.detail->>'candidate_building_id', '') AS bigint)
+                       AS candidate_building_id,
                    c.axis, c.grade_code
             FROM inspections i
             JOIN inspection_conclusions c ON c.inspection_id = i.inspection_id
+            LEFT JOIN building_conflict_queue q
+              ON q.raw_id = i.raw_id
+             AND q.conflict_type = 'attr_mismatch'
             WHERE i.source_namespace = :ns
               AND i.ingest_status = 'active'
               AND c.status = 'mapped'
@@ -1020,7 +1148,12 @@ def _detect_conflicts(
     zhuang_members: dict[tuple[str, date, str], list[str]] = defaultdict(list)
     for row in mapped:
         key = (
-            _building_key(row["building_id"], row["zhuang_id"], row["inspection_id"]),
+            _building_key(
+                row["building_id"],
+                row["zhuang_id"],
+                row["inspection_id"],
+                row["candidate_building_id"],
+            ),
             row["detection_date"],
             row["axis"],
         )
@@ -1109,6 +1242,7 @@ def _detect_conflicts(
 
     return {
         "identity_groups": identity_groups_written,
+        "pending_identity": len(identity_groups_pending),
         "same_day_groups": same_day_written,
         "same_day_groups_by_zhuang": zhuang_conflict_groups,
         "same_day_groups_all_zhuang": all_zhuang_date_groups,
@@ -1428,7 +1562,9 @@ def _write_report(
         "同日分组键严格为 `detection_date (K)`；冲突轴 `vote_eligible=false`，同日一致轴不受影响。"
     )
     lines.append(
-        f"锁定口径按 `building_key` 为 **{conflict_stats.get('same_day_groups', 0)}** 组；"
+        f"锁定口径按 `conflict_building_key`"
+        f"（`building_id` → `building_conflict_queue.candidate_building_id` → `zhuang_id`）"
+        f"为 **{conflict_stats.get('same_day_groups', 0)}** 组；"
         f"按幢id 对照口径为 **{conflict_stats.get('same_day_groups_by_zhuang', 0)}** 组"
         "（方案早期的 87 组是“同幢同日全部组”，含结论一致者，不是冲突组数）。"
     )
@@ -1437,9 +1573,10 @@ def _write_report(
         f"**{conflict_stats.get('same_day_rows_all_zhuang', 0)}** 行；"
         "其中满足“≥2 条 mapped 且 grade 不一致”的按幢id 为 "
         f"{conflict_stats.get('same_day_groups_by_zhuang', 0)} 组。"
-        f"按 building_key 少出的 "
-        f"{conflict_stats.get('same_day_groups_by_zhuang', 0) - conflict_stats.get('same_day_groups', 0)} 组，"
-        "是 reconciled building identity 将同幢拆成不同单体/塔所致，不应误并。"
+        "幢id 口径与 `conflict_building_key` 口径的差异同时来自两种情况："
+        "pending 行按唯一候选楼栋归并（可能减少组数），"
+        "以及已确认的不同 `building_id`（多塔/多单体）保持分离（可能增加组数）；"
+        "不能再简单解释为“全部是不同单体”。"
     )
     lines.append("")
     lines.append("## 6. 双清洗复扫")
@@ -1530,6 +1667,12 @@ def run_ingest(
     engine: Engine | None = None,
     database_url: str | None = None,
 ) -> dict[str, Any]:
+    if not CASE_INDEX_VERSION_RE.fullmatch(index_version or ""):
+        raise ValueError(
+            "invalid --index-version: "
+            f"{index_version!r} (must match {CASE_INDEX_VERSION_RE.pattern})"
+        )
+
     path = Path(input_path)
     if dry_run:
         return _dry_run(
@@ -1541,28 +1684,28 @@ def run_ingest(
 
     pf = inspect_excel_preflight(path)
     validate_headers([header.header for header in pf.headers])
-    load_result = load_excel(
-        path,
-        source_namespace=source_namespace,
-        database_url=database_url,
-    )
-    raw_batch_id = load_result.batch_id
     db_engine = engine or get_engine(database_url)
     stats = RunStats()
 
+    # One transaction owns the whole batch so any failure rolls back loader,
+    # inspections, conclusions, chunks, publish rows and conflict audits.
     with db_engine.begin() as conn:
+        load_result = load_excel(
+            path,
+            source_namespace=source_namespace,
+            conn=conn,
+        )
+        raw_batch_id = load_result.batch_id
         case_batch_id, publish_id = _ensure_case_publish(conn, index_version)
 
-    raw_rows = None
-    with db_engine.connect() as conn:
         raw_rows = _iter_raw_rows(conn, raw_batch_id)
-    if not raw_rows:
-        raise RuntimeError(
-            f"no raw_rows found for batch_id={raw_batch_id}; load_excel did not persist rows"
-        )
+        if not raw_rows:
+            raise RuntimeError(
+                f"no raw_rows found for batch_id={raw_batch_id}; "
+                "load_excel did not persist rows"
+            )
 
-    existing: dict[str, dict[str, Any]] = {}
-    with db_engine.connect() as conn:
+        existing: dict[str, dict[str, Any]] = {}
         for row in conn.execute(
             text(
                 """
@@ -1575,10 +1718,9 @@ def run_ingest(
         ).mappings():
             existing[row["inspection_id"]] = dict(row)
 
-    computed_rows: list[tuple[ComputedRow, list[Any]]] = []
-    for index in range(0, len(raw_rows), CHUNK_BATCH_SIZE):
-        batch = raw_rows[index:index + CHUNK_BATCH_SIZE]
-        with db_engine.begin() as conn:
+        computed_rows: list[tuple[ComputedRow, list[Any]]] = []
+        for index in range(0, len(raw_rows), CHUNK_BATCH_SIZE):
+            batch = raw_rows[index:index + CHUNK_BATCH_SIZE]
             for raw in batch:
                 row = _row_from_payload(raw["payload"])
                 raw_id = str(raw["raw_id"])
@@ -1639,15 +1781,17 @@ def run_ingest(
                         text(
                             """
                             UPDATE inspections
-                            SET has_conclusion = false, has_mapped_conclusion = false,
+                            SET has_conclusion = :hc, has_mapped_conclusion = false,
                                 updated_at = now()
                             WHERE inspection_id = :iid
                             """
                         ),
-                        {"iid": computed.inspection_id},
+                        {
+                            "iid": computed.inspection_id,
+                            "hc": computed.fields["has_conclusion_wave01"],
+                        },
                     )
 
-    with db_engine.begin() as conn:
         conn.execute(
             text(
                 """
@@ -1741,15 +1885,19 @@ def _parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
 
 def main(argv: Sequence[str] | None = None) -> int:
     args = _parse_args(argv)
-    summary = run_ingest(
-        args.input,
-        source_namespace=args.namespace,
-        index_version=args.index_version,
-        exclude_returned_status3=args.exclude_returned_status3,
-        dry_run=args.dry_run,
-        report_path=None if args.dry_run else args.report,
-        database_url=args.database_url,
-    )
+    try:
+        summary = run_ingest(
+            args.input,
+            source_namespace=args.namespace,
+            index_version=args.index_version,
+            exclude_returned_status3=args.exclude_returned_status3,
+            dry_run=args.dry_run,
+            report_path=None if args.dry_run else args.report,
+            database_url=args.database_url,
+        )
+    except Exception:
+        traceback.print_exc(file=sys.stderr)
+        return 1
     if not args.quiet:
         print(json.dumps(summary, ensure_ascii=False, indent=2, default=str))
     return 0

@@ -113,8 +113,8 @@
 
 | 阶段 | 交付 | 关键门禁 |
 |---|---|---|
-| M1b | `pipeline/cases_5d_ingest.py` 跑 4,000 行 | 分区精确对齐；87 组同日冲突轴 100% 入审计表且不投票；字段可用率如实输出 |
-| M2 | 6,615 Chunk MPS 灌库 + 离线回测 | 缓存二遍 100% 命中；`EXPLAIN` 命中各自 partial HNSW；标准检索 Recall@10 零下降；按幢分组防泄露 |
+| M1b | `pipeline/cases_5d_ingest.py` 跑 4,000 行 | 分区精确对齐；同日冲突按 `conflict_building_key` 19 组/53 行 100% 入审计且不投票；跨 identity 15 组两侧冲突轴全禁投；所有 `building_id IS NULL` pending 行全轴禁投；字段可用率如实输出 |
+| M2 | 6,613 Chunk MPS 灌库 + 离线回测 | 缓存二遍 100% 命中；`EXPLAIN` 命中各自 partial HNSW；标准检索 Recall@10 零下降；按幢分组防泄露 |
 | M3 | 在线混合检索 + 12 读路径切换 + `0013` | P95 < 200ms；同楼一票/同日隔离/权限隔离/双口径全绿 |
 | M4 | 追问与领导报告闭环 | 5 个典型问询可溯源；272 三项门禁与近票护栏生效；再导入全量 41,626 行 |
 
@@ -127,9 +127,11 @@
 
 - 互斥分区：`active 3,144 / excluded_shell 552 / excluded_inactive 304 / excluded_returned 0`；`inspections` 仍为 4,000 行，无重复。
 - 8 轴结论 6,552 行；mapped：`safety 921 / seismic 716 / comprehensive 573 / dangerous 214 / repair_fund 1112 / repair_scope 663 / safety_assessment 58 / condition_grade 30`；`vote_eligible` 已扣除同日/身份冲突。
-- case chunks 6,607（profile 3,144 + observation 3,463）；`kb_embedding(corpus='case') = 0`（M2 再灌）。
+- case chunks 6,613（profile 3,144 + observation 3,469）；`kb_embedding(corpus='case') = 0`（M2 再灌）。
 - 双清洗复扫：评级泄露 0、纯指针残留 0、>450 字源块 0、`display_content` 缺失 0。
-- 同日冲突：同幢同日全部组 87 组 / 198 行；满足“≥2 条 mapped 且 grade 不一致”的按幢id 32 组、按锁定 `building_key` 10 组（其余 22 组被 reconciled building identity 拆为不同单体/塔）；身份冲突 3 组。
+- 同日冲突：同幢同日全部组 87 组 / 198 行；满足“≥2 条 mapped 且 grade 不一致”的按幢id 32 组、按 `conflict_building_key`（`building_id` → `building_conflict_queue.candidate_building_id` → `zhuang_id`）19 组 / 53 行，全部入审计且不投票；其中跨 identity 15 组，known 侧冲突轴全禁投、非冲突轴仍可投（11 条）。
+- 身份冲突：`identity_conflict` 47 组 / 73 行（known 2 组 + pending 45 组）；71 条 `building_id IS NULL` active 行的 147 条结论全轴 `vote_eligible=false`。
+- `has_conclusion` 恢复 Wave-01 语义（3,410 = active 3,144 + excluded_inactive 266），`has_mapped_conclusion` 保持 2,915；两列口径独立，不再要求相等。
 - 字段双口径（active 分母 3,144）：建造年代 canonical 90.36% / 方案四位数口径 91.25%；层数 canonical 98.73% / 纯数字口径 90.39%；结构 100%；S 99.59%；J 94.66%；BS 53.28%。
-- 幂等：连续重跑 `inspections / inspection_conclusions / kb_chunk(case) / case_conflict_audit / inspection_source` 行数完全不变；空壳补齐 `K/AD/AF` 后重跑自动翻 `active` 并补结论与 profile。
+- 幂等：连续重跑 `inspections / inspection_conclusions / kb_chunk(case) / case_conflict_audit / inspection_source` 行数完全不变；`building_attribute_history` 与 `buildings.updated_at` 两轮重跑零增长；空壳补齐 `K/AD/AF` 后重跑自动翻 `active` 并补结论与 profile。
 - 案例发布：专属 `import_batch` + `governance_publish(status='superseded')` + `wave03_index(status='draft')`；`resolve_active_publish_id` 指针未被改变。

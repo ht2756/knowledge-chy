@@ -130,6 +130,8 @@ def test_data_small_gates_axes_and_chunk_scan():
     for axis, expected in AXIS_MAPPED.items():
         assert axis_status[axis]["mapped"] == expected, axis
     assert mapped_rows == 2915
-    assert chunks == 3463
+    # P1-6 restored five fully-dropped observation blocks plus one partial
+    # block: 3463 -> 3469 (case chunks 6607 -> 6613 with 3,144 profiles).
+    assert chunks == 3469
     assert leakage == 0
     assert overlong == 0
