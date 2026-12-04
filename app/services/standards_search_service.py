@@ -458,6 +458,10 @@ def _lexical_candidates(
                     ) AS query
                 ),
                 fts_hits AS (
+                    -- The inner LIMIT must keep the best-ranked hits, not an
+                    -- arbitrary heap sample: without ORDER BY, physical row
+                    -- order (changed by any kb_chunk UPDATE) silently decides
+                    -- which lexemes reach the outer ranking.
                     SELECT c.chunk_id
                     FROM kb_chunk c
                     CROSS JOIN lexical_query lq
@@ -465,6 +469,10 @@ def _lexical_candidates(
                       AND c.corpus = 'standard'
                       AND c.active
                       AND c.tsv @@ lq.query
+                    ORDER BY ts_rank_cd(c.tsv, lq.query) DESC,
+                             c.edition_id ASC,
+                             c.clause_no ASC NULLS LAST,
+                             c.fragment_no ASC
                     LIMIT :lex_limit
                 )
                 SELECT {_COMMON_SELECT},

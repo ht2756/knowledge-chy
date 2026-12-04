@@ -5,6 +5,7 @@
 * **索引**：`wave02-standards-v1`（`publish_id=43`, `batch_id=40`, `status=ready`）
 * **模型**：`BAAI/bge-m3`，`model_sha256=c16c0580…`，halfvec(1024)
 * **范围**：M2.4 混合检索、API 参数/503、s3_qa 动态参考；未改动 M2.3 灌库模块与迁移。
+* **后续修订（同日）**：完成 40 条已入库 `unknown` 版次状态清洗，并修复词法召回内层 `LIMIT` 无排序导致的 Top-5 漂移；见 §9。
 
 ---
 
@@ -29,6 +30,7 @@
 - 精确命中排序键补 `NULLS LAST`，避免 `false OR false OR NULL` 的布尔排序把精确条号/标准号压到普通结果之后。
 - `jiebacfg` 改为从 `pg_extension`/`pg_namespace` 动态解析并以 `CAST(:jieba_cfg AS regconfig)` 绑定，兼容 pg_jieba 不在 `search_path` 的部署。
 - 词法 FTS 拆为独立 `fts_hits` CTE，再用 `chunk_id IN (...)` 合并，修复“标准号+条号”组合精确查询被 `@@`/CROSS JOIN 吞掉的问题。
+- `fts_hits` 内层 `LIMIT :lex_limit` 原先没有 `ORDER BY`，实际取任意堆序样本；已补 `ORDER BY ts_rank_cd(c.tsv, lq.query) DESC, c.edition_id, c.clause_no NULLS LAST, c.fragment_no`，保证词法候选是真实最优 50 条（详见 §9.2）。
 - 新增 FastAPI 全局 `EmbeddingServiceUnavailable` / `StandardsIndexUnavailable` 503 handler，覆盖案例消息等端点。
 
 ## 2. 检索契约
@@ -78,6 +80,8 @@ Execution Time: 1.722 ms
 ```
 
 ## 5. 3 条真实业务查询 Top-5
+
+> 以下 5.1–5.3 为 2026-12-04 状态清洗前的基线（当时 40 条已入库版次为 `unknown`，且词法召回仍是无序采样）。清洗与排序修复后的实测见 §9.3。
 
 ### 5.1 表格/限值
 `建筑结构荷载规范中雪荷载准永久值系数分区和基本雪压取值是多少？`
@@ -157,5 +161,90 @@ citable_only=True:
 2. **`include_unverified` 兼容**：混合模式下 `include_unverified=False` 等价于 `citable_only=True`。
 3. **e2e 残留**：`tests/wave04/test_wave04_e2e.py` 有 3 条既有断言失败（Q1/Q2/browser 期望答案包含“无法确认/未核验”，实际为首轮现场信息确认），失败点在案例问答文案，不在标准检索；S6 DB/API 与 provenance 33 条均通过。**对照实验**：临时用 `HEAD` 版 `s3_qa.py`（M2.4 前）单跑 Q1 仍失败，确认该 3 条与本次 M2.4 改动无关；测试后已恢复 M2.4 版本。
 4. **旧版 wave04 head 断言**：已由 `0010` 更新为 `0011`，以匹配当前 Alembic head。
-5. **版次软加权**：严格按 1.0/0.85/0.50 乘权，不做硬过滤；5.3 老旧危房查询现行 2024 已排第 1，5.2 条文查询 Top-2 仍为 unknown 的检查评定规程（融合分更高），但 2024 现行前移、废止标准已被显著压后。
+5. **版次软加权**：严格按 1.0/0.85/0.50 乘权，不做硬过滤；5.3 老旧危房查询现行 2024 已排第 1，5.2 条文查询 Top-2 仍为 unknown 的检查评定规程（融合分更高），但 2024 现行前移、废止标准已被显著压后。（以上为清洗前基线；清洗后见 §9.3。）
 6. **表 E.5 折叠**：30 个后续分片折叠到同一条目，页码范围 p114–161 保留；前端可按 `folded_pages` 展开。
+
+---
+
+## 9. 后续修订（2026-12-04 同日）：unknown 状态清洗与词法排序确定性修复
+
+### 9.1 40 条已入库 unknown 版次状态清洗
+
+- 范围：69 个已入库版次中的 40 条 `status='unknown'`；另有 40 条空壳版次（0 条文 / 0 表格）不在本轮范围，保持 `unknown`。
+- 核定结果：**38 条 `现行`，2 条 `废止`**：
+  - `GB 50165-1992`：已被 `GB/T 50165-2020` 替代。
+  - `京建发〔2011〕316号`：2011 年老导则，已有现行京标 `DB11/T 882-2023` / `DB11/T 1004-2023` 替代。
+- 持久化：
+  - `standard_edition.status` 在**单个数据库事务**中更新，rowcount 严格为 38 + 2；任一行数或后置断言不符即回滚。
+  - `data/standards_work/inventory/standards_inventory.json` 同步为 38 条 `current` + 2 条 `superseded`，避免后续 `ingest_v2` 重跑覆盖回 `unknown`。
+  - `data/standards_work/unknown_editions_review.csv` 仅作本地审查表（`data/standards_work/*` 被 gitignore，不随提交）。
+- `kb_chunk.locator.edition_status` 快照同步刷新 **12,143** 条；`kb_chunk` / `kb_embedding` 行数保持 **25,040**，`citable`、`kb_embedding`、`wave03_index` 均未改动，未重算任何向量。
+- 清洗后 69 个已入库版次：**现行 56 / 废止 13 / unknown 0**；全库 `unknown` 仅剩 40 条空壳。
+
+### 9.2 词法召回确定性修复
+
+- 问题：`_lexical_candidates` 的 `fts_hits` CTE 使用 `LIMIT :lex_limit` 但没有 `ORDER BY`，返回的是任意堆序样本；外层才按 `ts_rank_cd` 排序。任何 `kb_chunk` UPDATE（例如 9.1 的 12,143 条 locator 刷新）或并发写都会改变采样，导致 Top-5 漂移。
+- 实证：`DB11/T 1004-2023 5.2.4` 的真实 FTS 排名为 **21/9042**，但未被无序采样的 50 条选中；清洗前 Q2 第 1 名（0.020010），清洗后、排序修复前一度跌到仅靠向量召回的 fused 第 34 名（0.010640）。
+- 修复：在 `fts_hits` 内层补
+  `ORDER BY ts_rank_cd(c.tsv, lq.query) DESC, c.edition_id, c.clause_no NULLS LAST, c.fragment_no` 后再 `LIMIT`。
+- 验证：pytest 结束后连续 3 次运行 3 条业务查询，Top-5 完全一致；3 条查询整脚本耗时 **2.98s**（含 3 次 query embedding）。
+
+### 9.3 修复后 Top-5
+
+#### Q1 雪荷载
+`建筑结构荷载规范中雪荷载准永久值系数分区和基本雪压取值是多少？`
+
+| 排名 | 命中 | 状态 | 视图 | 条/表号 | 页码 | score | matched_by |
+|---|---|---|---|---|---|---:|---|
+| 1 | `GB 50009-2012` | 现行 | table | `__unnamed_p140_1` | 140 | 0.016393 | vector |
+| 2 | `GB 50009-2012` | 现行 | table | `__unnamed_p120_1` | 120 | 0.016129 | vector |
+| 3 | `GB 50009-2012` | 现行 | table | `__unnamed_p142_1` | 142 | 0.015873 | vector |
+| 4 | `GB 50009-2012` | 现行 | table | `E.5` | 114–161 | 0.015625 | vector |
+| 5 | `JGJ 102-2003` | 现行 | clause | `5.4.1` | 116–117 | 0.013115 | lexical |
+
+#### Q2 楼板贯穿裂缝
+`现浇钢筋混凝土楼板出现贯穿裂缝时应如何评定？`
+
+| 排名 | 命中 | 状态 | 视图 | 条/表号 | 页码 | score | matched_by |
+|---|---|---|---|---|---|---:|---|
+| 1 | `DB11/T 882-2023` | 现行 | clause | `6.2.8` | 22 | 0.027506 | lexical,vector |
+| 2 | `DB11/T 637-2024` | 现行 | table | `7.2.5` | 64 | 0.026061 | lexical,vector |
+| 3 | `DB11/T 1004-2023` | 现行 | table | `5.3.4` | 22 | 0.023016 | lexical,vector |
+| 4 | `DB11/T 849-2021` | 现行 | clause | `5.2.10` | 31 | 0.021969 | lexical,vector |
+| 5 | `DB11/T 882-2023` | 现行 | clause | `5.2.3` | 19–20 | 0.020520 | lexical,vector |
+
+#### Q3 老旧砖混房屋
+`上世纪八十年代建造的砖混结构老旧房屋承重墙开裂，安全性鉴定应执行什么标准？`
+
+| 排名 | 命中 | 状态 | 视图 | 条/表号 | 页码 | score | matched_by |
+|---|---|---|---|---|---|---:|---|
+| 1 | `DB11/T 849-2021` | 现行 | clause | `A.0.7` | 98–99 | 0.025604 | lexical,vector |
+| 2 | `DB11/T 849-2021` | 现行 | clause | `A.0.1` | 97 | 0.023152 | lexical,vector |
+| 3 | `DB11/T 849-2021` | 现行 | clause | `3.0.9` | 20–21 | 0.022174 | lexical,vector |
+| 4 | `DB11/T 849-2021` | 现行 | clause | `6.4.1` | 47–48 | 0.021260 | lexical,vector |
+| 5 | `DB11/T 637-2024` | 现行 | clause | `3.6.1` | 227–228 | 0.020523 | lexical,vector |
+
+#### 状态效果
+
+- `GB 50009-2012`：现行，Q1 第 1–4 名。
+- `DB11/T 1004-2023`：现行，Q2 第 3 名（修复后重新进入 Top-5）。
+- `GB 50165-1992`：废止，fused 第 **79** 名（0.007812）；清洗前为第 4 名（0.013281），降权比例约 `0.5/0.85`，确认已跌出 Top-5。
+- 15 条命中全部为 `现行`，无废止/unknown 混入 Top-5。
+
+> **相关性说明**：修复后 Q3 由 `DB11/T 849-2021` 主导，`建村函〔2019〕200号 S4.2` 跌出 Top-5。这是修正采样后真实词法排序的结果，不是状态清洗造成的；本轮按要求不调整 `LEXICAL_RRF_WEIGHT`，也不回退 `ORDER BY` 修复。
+
+### 9.4 回归
+
+```text
+pytest tests/standards_v2/ -q
+176 passed, 6 warnings in 53.64s
+```
+
+数据库行列数保持 25,040 / 25,040；`wave02-standards-v1` 仍为 `ready`；未重算向量、未改 `citable`。
+
+### 9.5 提交范围
+
+- `app/services/standards_search_service.py`：词法排序确定性修复。
+- `data/standards_work/inventory/standards_inventory.json`：40 条版次状态持久化。
+- `docs/2026-12-04-m24-hybrid-search-acceptance.md`：本节记录。
+- `data/standards_work/unknown_editions_review.csv`、`_ops/` 下的决策文件与执行脚本为本地工作产物（gitignore），不进入提交。
